@@ -22,6 +22,7 @@ When you share ALM or something made from it, keep this file and the notice abov
   file formats and refer to the game's and other mods' aircraft and weapons by their file names.
 - Other mods. ALM reads them from your own installation and contains none of their files.
 - Packages the build downloads (for example Krafs.Publicizer and xunit). They come under their own licenses.
+- Copies of other people's works in `research/`. Each keeps its own status; [research/SOURCES.md](research/SOURCES.md) names them.
 - The facts collected in `research/` (dates, weights, operators). Facts are free for anyone; the license covers the
   way they are collected and written up here.
 

@@ -58,7 +58,8 @@ package `alm2/` from the installed game and the installed aircraft mods. `FORMAT
 - The game's files and assemblies, and files of other mods. The generator reads them from your own installation.
 - The generated aircraft sheets. They are in the released mod and are rebuilt by `python -m alm2 build`.
 - Packaged model zips, exported previews and work textures (the shipped models and textures are in `payload/`).
-- Downloaded pages, photos and documents used as references. The research files list their sources as links.
+- Pages, photos and documents that belong to others. [research/SOURCES.md](research/SOURCES.md) links every source; copies are
+  included only where the work is in the public domain or its license allows it.
 
 ## License
 
