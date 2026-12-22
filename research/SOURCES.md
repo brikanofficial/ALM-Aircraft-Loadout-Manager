@@ -1,6 +1,6 @@
 # Sources
 
-ALM's research and models cite 3186 web addresses on 861 sites. [SOURCES.tsv](SOURCES.tsv) lists every one with the files that
+ALM's research and models cite 3208 web addresses on 866 sites. [SOURCES.tsv](SOURCES.tsv) lists every one with the files that
 cite it.
 
 The pages, photos and documents behind these links belong to their authors, so they are linked here and not copied. Copies
@@ -37,6 +37,8 @@ Aircraft pages of AviationsMilitaires.net, read for weapon and service data (plu
 - `buoys/audit/hnsa_cat-0390_AN-SSQ-2_page1.png`: Listening Sonobuoy AN/SSQ-2, one page of the US Navy equipment catalog
   NavShips 900,116, dated November 28, 1951. A work of the US Government, in the public domain; published by the Historic
   Naval Ships Association at https://maritime.org/doc/cat-0390.htm. The 1951 security marking on the page is historical.
+- `photos/ter-9a/`: 15 reference pictures of the TER-9/A and its parent rack, 14 of them US Government works and one under
+  CC BY-SA 3.0. [photos/ter-9a/CREDITS.md](photos/ter-9a/CREDITS.md) names the author and the source of each.
 
 ## Most cited sites
 
@@ -74,11 +76,11 @@ Aircraft pages of AviationsMilitaires.net, read for weapon and service data (plu
 | ja.wikipedia.org | 13 |
 | jproc.ca | 13 |
 | defense.gouv.fr | 13 |
+| bulletpicker.com | 13 |
 | flightglobal.com | 13 |
 | iiss.org | 13 |
 | generalstaff.org | 12 |
 | designation-systems.info | 12 |
 | boe.es | 12 |
-| bulletpicker.com | 12 |
 | navweaps.com | 12 |
 | key.aero | 12 |

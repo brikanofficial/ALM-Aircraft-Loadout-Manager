@@ -760,6 +760,7 @@ bulletpicker.com	https://bulletpicker.com/pdf/NWC-TP-6979-Vol1.pdf	research/weap
 bulletpicker.com	https://www.bulletpicker.com/bomb_-300-lb-depth_-an-mk-54.html	research/weapons/game_dates_1212.json
 bulletpicker.com	https://www.bulletpicker.com/pdf/AFEO-Bulletin-7.pdf	research/weapons/family_ref/out/applied/v3_state/06.json; research/weapons/family_ref/out/evidence.tsv; research/weapons/family_ref/out/v3/06.base5.json
 bulletpicker.com	https://www.bulletpicker.com/pdf/Bazalt.pdf	research/buoys/master/master_rows_1212.json; research/buoys/master/master_rows_1212_before_62b.json; research/buoys/master/master_rows_1212b.json; research/buoys/master/out_M4.json
+bulletpicker.com	https://www.bulletpicker.com/pdf/NAVEDTRA-12309.pdf	research/photos/ter-9a/CREDITS.md
 bulletpicker.com	https://www.bulletpicker.com/pdf/NWC-TP-6979-Vol1.pdf	research/weapons/family_ref/out/applied/v3_state/03.json; research/weapons/family_ref/out/evidence.tsv; research/weapons/family_ref/out/v3/03.base34.json
 bulletpicker.com	https://www.bulletpicker.com/pdf/OP-1280-1955.pdf	research/weapons/family_ref/docs/round3/r3_results_as_returned/r3_06.tsv; research/weapons/family_ref/out/applied/v3_state/03.json; research/weapons/family_ref/out/applied/v3_state/06.json; research/weapons/family_ref/out/evidence.tsv (+6 more)
 bulletpicker.com	https://www.bulletpicker.com/pdf/OP-1280-1955.pdf…	research/weapons/family_ref/out/round3/SUMMARY.md
@@ -826,7 +827,11 @@ commi.narod.ru	https://commi.narod.ru/txt/1987/0416.htm	research/weapons/family_
 commi.narod.ru	https://commi.narod.ru/txt/shirad/352.htm	research/weapons/family_ref/out/evidence.tsv
 commi.narod.ru	https://commi.narod.ru/txt/shirad/411.htm	research/weapons/family_ref/docs/round3/r3_results_as_returned/r3_06.tsv; research/weapons/family_ref/out/applied/v3_state/03.json; research/weapons/family_ref/out/round3/03.base21.json; research/weapons/family_ref/out/round3/SUMMARY.md (+3 more)
 commons.wikimedia.org	https://commons.wikimedia.org	research/buoys/audit/hqs6_rgb25_years.json
+commons.wikimedia.org	https://commons.wikimedia.org/wiki/File:A_US_Air_Force_(USAF)_410th_Air_Expeditionary_Wing_(AEW)_member_prepares_a_BRU-42_Triple_Ejector_Rack_(TER)_pylon_on_an_F-16_Fighting_Falcon_at_a_forward_deployed_location_during_Op_-_DPLA_-_76a468bb12c69de3a6bac6934e601a32.jpeg	research/photos/ter-9a/CREDITS.md
 commons.wikimedia.org	https://commons.wikimedia.org/wiki/File:HQS-6B_Sonobuoy_in_JMSDF_1st_Service_School_May_6,_2019.jpg	research/buoys/audit/hqs6_rgb25_years.json
+commons.wikimedia.org	https://commons.wikimedia.org/wiki/File:JASDF_TER-9A_Triple_Ejector_Rack_20131124.JPG	research/photos/ter-9a/CREDITS.md
+commons.wikimedia.org	https://commons.wikimedia.org/wiki/File:On_the_F-16_Fighting_Falcon_BRU-42_Triple_Ejector_Rack_(TER),_US_Air_Force_(USAF)_AIRMAN_First_Class_(A1C)_Thomas_Stephens,_Aircraft_Armament_Journeyman,_31st_Aircraft_Maintenance_S_-_DPLA_-_a1b8dbe43c7b40be07a93b95a5d8fe45.jpeg	research/photos/ter-9a/CREDITS.md
+commons.wikimedia.org	https://commons.wikimedia.org/wiki/File:U.S._Air_Force_AIRMAN_1ST_Class_Sonya_Newman,_Weapons_Loader,_388th_Fighter_Wing,_Hill_Air_Force_Base,_UT,_deployed_to_the_332nd_Air_Expeditionary_Wing,_Balad_Air_Base,_Iraq,_prepar_-_DPLA_-_0f51d8e1c1cd5088ca44ad9e36d809f1.jpeg	research/photos/ter-9a/CREDITS.md
 community.gaijin.net	https://community.gaijin.net/issues/p/warthunder/i/935Q1QRCyBL4	research/weapons/family_ref/data/fuel_tanks.json; research/weapons/family_ref/out/evidence.tsv
 congreso.es	https://www.congreso.es/public_oficiales/L7/CONG/DS/CO/CO_847.PDF	research/weapons/family_ref/out/applied/v3_state/01.json; research/weapons/family_ref/out/evidence.tsv
 congreso.es	https://www.congreso.es/public_oficiales/L8/CONG/DS/CO/CO_099.PDF	research/weapons/family_ref/out/applied/v3_state/01.json; research/weapons/family_ref/out/evidence.tsv
@@ -837,6 +842,7 @@ contractsfinder.service.gov.uk	https://www.contractsfinder.service.gov.uk/Notice
 courtlistener.com	https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states	research/buoys/audit/audit_rows.json; research/buoys/audit/audit_variants.json; research/buoys/audit/out_A1.json; research/buoys/buoy_research.json (+6 more)
 courtlistener.com	https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states	research/buoys/audit/audit_rows.json; research/buoys/audit/audit_variants.json; research/buoys/audit/out_A1.json; research/buoys/buoy_research.json (+4 more)
 courtlistener.com	https://www.courtlistener.com/opinion/6776275/sparton-corp-v-united-states	research/buoys/audit/audit_rows.json; research/buoys/audit/audit_variants.json; research/buoys/audit/out_A1.json; research/buoys/master/master_rows_1212.json (+3 more)
+creativecommons.org	https://creativecommons.org/licenses/by-sa/3.0	research/photos/ter-9a/CREDITS.md
 csis-website-prod.s3.amazonaws.com	https://csis-website-prod.s3.amazonaws.com/s3fs-public/publication/161013_China_Missile_Forces_AHC.pdf	research/weapons/family_ref/docs/round4/r4_results_as_returned/r4_01.tsv; research/weapons/family_ref/out/applied/v3_state/02.json; research/weapons/family_ref/out/round4/02.base27.json; research/weapons/family_ref/out/round4/master.base231.json (+3 more)
 csis-website-prod.s3.amazonaws.com	https://csis-website-prod.s3.amazonaws.com/s3fs-public/publication/161013_China…	research/weapons/family_ref/out/round4/SUMMARY.md
 csis-website-prod.s3.amazonaws.com	https://csis-website-prod.s3.amazonaws.com/s3fs-public/publ…	research/weapons/family_ref/out/round4/SUMMARY.md
@@ -1015,6 +1021,7 @@ djvu.online	https://djvu.online/file/6KNelb0vMibfK	research/buoys/master/master_
 djvu.online	https://djvu.online/file/ArH0YhfmXiR3q	research/weapons/family_ref/docs/round3/r3_results_as_returned/r3_06.tsv; research/weapons/family_ref/out/applied/v3_state/03.json; research/weapons/family_ref/out/round3/03.base21.json; research/weapons/family_ref/out/round3/master.base228.json (+2 more)
 djvu.online	https://djvu.online/file/KpqfskrFZoDoU	research/weapons/family_ref/out/applied/v3_state/08.json; research/weapons/family_ref/out/evidence.tsv; research/weapons/family_ref/out/v3/08.base35.json
 djvu.online	https://djvu.online/file/gNiSpO4AAsTtG	research/weapons/family_ref/out/applied/v3_state/02.json; research/weapons/family_ref/out/evidence.tsv; research/weapons/family_ref/out/v3/02.base49.json
+dm.af.mil	https://www.dm.af.mil/Media/Photos/igphoto/2000400838/	research/photos/ter-9a/CREDITS.md
 dn760001.eu.archive.org	https://dn760001.eu.archive.org/0/items/mirage_202108/Mirage_text.pdf	research/RACK_RESEARCH.md; research/charts/G2_european_other.json; research/charts/clearance_todo.json; research/rack_research.json (+2 more)
 dn760105.eu.archive.org	https://dn760105.eu.archive.org/0/items/f-8-crusader-2/F-8%20Crusader%20%282%29_text.pdf	research/weapons/family_ref/out/applied/v3_state/08.json; research/weapons/family_ref/out/evidence.tsv; research/weapons/family_ref/out/v3/08.base35.json
 docdroid.com	https://www.docdroid.com/file/download/hJD07Js/kaman-sh-2-seasprite-flight-manual-pdf.pdf	research/weapons/family_ref/data/fuel_tanks.json; research/weapons/family_ref/out/evidence.tsv
@@ -1050,7 +1057,13 @@ dstorm.eu	https://www.dstorm.eu/pages/loadout/miragef1.html	research/RACK_RESEAR
 dtaq.re.kr	https://www.dtaq.re.kr/out/file/20101224/airforce-04.pdf	research/weapons/family_ref/out/applied/v3_state/08.json; research/weapons/family_ref/out/round2/08.json; research/weapons/family_ref/out/round2/SUMMARY.md; research/weapons/family_ref/research/round2/results/r2_05.tsv
 dunsfoldairfield.org	https://dunsfoldairfield.org/harrier-part-2-of-3	research/_work/new203/c_rn.json; research/charts/G2_european_other.json; research/charts/clearance_G2_european_other.json; research/weapons/family_ref/data/fuel_tanks.json (+1 more)
 dutchdefencepress.com	https://www.dutchdefencepress.com/sagem-aasm-precision-guided-air-to-ground-munition-goes-laser	research/weapons/family_ref/out/evidence.tsv
+dvidshub.net	https://www.dvidshub.net/image/1036876/jersey-devil-fighter-ops	research/photos/ter-9a/CREDITS.md
+dvidshub.net	https://www.dvidshub.net/image/1036877/jersey-devil-fighter-ops	research/photos/ter-9a/CREDITS.md
 dvidshub.net	https://www.dvidshub.net/image/4587003/canadian-cp-140-aurora-participates-submarine-hunting-scenario-during-rimpac-2018	research/buoys/_work/sheet_rows_live.json; research/buoys/_work/tabs_1212.json; research/buoys/_work/tabs_1212_before_62b.json; research/buoys/agents/buoys_airframes_c.json (+3 more)
+dvidshub.net	https://www.dvidshub.net/image/5595783/arms-shop-maintain-10-lethality	research/photos/ter-9a/CREDITS.md
+dvidshub.net	https://www.dvidshub.net/image/6730089/triple-nickel-f-16s-arrive-bulgaria-thracian-star-21	research/photos/ter-9a/CREDITS.md
+dvidshub.net	https://www.dvidshub.net/image/9241117/locked-and-loaded-555th-efgs-weapons-flight	research/photos/ter-9a/CREDITS.md
+dvidshub.net	https://www.dvidshub.net/image/9241123/locked-and-loaded-555th-efgs-weapons-flight	research/photos/ter-9a/CREDITS.md
 dvmuseum.ru	https://dvmuseum.ru/su-27	research/RACK_RESEARCH.md; research/rack_research.json
 easternorbat.com	https://easternorbat.com/html/nanchang_q-5_fantan_01_eng.html	research/weapons/family_ref/data/fuel_tanks.json
 ebooks.exakta.se	https://ebooks.exakta.se/tiff/tiff_2602/10	research/weapons/family_ref/docs/round3/r3_results_as_returned/r3_04.tsv; research/weapons/family_ref/research/round3/results/r3_04.tsv
@@ -2101,7 +2114,7 @@ man.fas.org	https://man.fas.org/dod-101/sys/ac/equip/lau-118.htm	research/weapon
 man.fas.org	https://man.fas.org/dod-101/sys/ac/equip/lau-hydra-19.htm	research/weapons/family_ref/out/evidence.tsv
 man.fas.org	https://man.fas.org/dod-101/sys/ac/equip/lau-hydra-7.htm	research/weapons/family_ref/out/applied/final/research_edits_08.json; research/weapons/family_ref/out/applied/v3_state/08.json; research/weapons/family_ref/out/round3/08.base21.json; research/weapons/family_ref/out/round3/master.base228.json (+4 more)
 man.fas.org	https://man.fas.org/dod-101/sys/ac/equip/mer.htm	research/rack_research.json; research/rack_research.task360.json; research/weapons/family_ref/research/results/chunk_09.tsv; research/weapons/family_ref/research/results/chunk_10.tsv
-man.fas.org	https://man.fas.org/dod-101/sys/ac/equip/ter.htm	research/weapons/family_ref/out/applied/final/research_edits_08.json; research/weapons/family_ref/out/applied/v3_state/08.json; research/weapons/family_ref/out/round3/08.base21.json; research/weapons/family_ref/out/round3/master.base228.json (+5 more)
+man.fas.org	https://man.fas.org/dod-101/sys/ac/equip/ter.htm	research/photos/ter-9a/CREDITS.md; research/weapons/family_ref/out/applied/final/research_edits_08.json; research/weapons/family_ref/out/applied/v3_state/08.json; research/weapons/family_ref/out/round3/08.base21.json (+6 more)
 man.fas.org	https://man.fas.org/dod-101/sys/ac/f-15.htm	research/charts/G1_us_built.json; research/charts/clearance_todo.json
 man.fas.org	https://man.fas.org/dod-101/sys/ac/p-3.htm	research/_work/v1.tsv; research/_work/variants2.py
 man.fas.org	https://man.fas.org/dod-101/sys/ac/p-3.htm,high	research/limits.before_mig28.csv; research/limits.csv
@@ -2147,6 +2160,10 @@ marines.mil	https://www.marines.mil/News/News-Display/Article/2782603/the-wake-i
 maritime.org	https://maritime.org/doc/cat-0390.htm	research/buoys/audit/audit_rows.json; research/buoys/audit/out_A2.json
 maritime.org	https://maritime.org/doc/jolie/part2.php	research/weapons/family_ref/out/applied/final/research_edits_05.json; research/weapons/family_ref/out/applied/final/research_edits_master.json; research/weapons/family_ref/out/applied/v3_state/05.json; research/weapons/family_ref/out/v3-send/05.base218.json (+2 more)
 maritime.org	https://maritime.org/sound/sonobuoyman/index.php	research/buoys/master/master_rows_1212.json; research/buoys/master/master_rows_1212_before_62b.json; research/buoys/master/master_rows_1212b.json; research/buoys/master/out_M1.json
+marvineng.com	https://marvineng.com/product/ter-9a-triple-ejector-rack/	research/photos/ter-9a/CREDITS.md
+marvineng.com	https://marvineng.com/product_category/ejector-racks/	research/photos/ter-9a/CREDITS.md
+marvineng.com	https://marvineng.com/wp-content/uploads/sites/5/2018/01/TER-9A.pdf	research/photos/ter-9a/CREDITS.md
+marvineng.com	https://marvineng.com/wp-content/uploads/sites/5/2026/05/20250221-TER-9-copy.pdf	research/photos/ter-9a/CREDITS.md
 masdf.com	https://www.masdf.com/spec/air/china/pl5.html	research/weapons/family_ref/out/applied/v3_state/01.json; research/weapons/family_ref/out/evidence.tsv; research/weapons/family_ref/out/round2/01.json; research/weapons/family_ref/out/v3-send/01.rest75.json (+2 more)
 mass-destruction-weapon.blogspot.com	http://mass-destruction-weapon.blogspot.com/2021/05/250-275-1.html	research/weapons/family_ref/docs/round3/r3_results_as_returned/r3_06.tsv; research/weapons/family_ref/out/applied/v3_state/03.json; research/weapons/family_ref/out/round3/03.base21.json; research/weapons/family_ref/out/round3/SUMMARY.md (+3 more)
 mass-destruction-weapon.blogspot.com	http://mass-destruction-weapon.blogspot.com/2021/05/250-275…	research/weapons/family_ref/out/round3/SUMMARY.md
@@ -2292,6 +2309,7 @@ militaryrussia.ru	http://militaryrussia.ru/blog/topic-965.html	research/weapons/
 militaryrussia.ru	http://www.militaryrussia.ru/blog/topic-38.html	research/weapons/family_ref/out/applied/v3_state/05.json; research/weapons/family_ref/out/evidence.tsv; research/weapons/family_ref/out/v3-send/05.base218.json; research/weapons/family_ref/out/v3/05.base18.json
 militaryrussia.ru	http://www.militaryrussia.ru/blog/topic-859.html	research/weapons/family_ref/out/applied/v3_state/02.json; research/weapons/family_ref/out/evidence.tsv; research/weapons/family_ref/out/v3/02.base49.json
 militarywatchmagazine.com	https://militarywatchmagazine.com/article/first-j-11bgh-fighters-with-aesa-radars-join-china-s-naval-aviation-how-capable-are-they	research/charts/clearance_G3_eastern.json
+militero.wordpress.com	https://militero.wordpress.com/wp-content/uploads/2010/10/weapons-file-2003-2004.pdf	research/photos/ter-9a/CREDITS.md
 minister.defence.gov.au	https://www.minister.defence.gov.au/media-releases/2014-05-28/minister-defence-jassm-achieves-final-operational-capability	research/weapons/family_ref/data/as_fixwave/bc_moves.tsv; research/weapons/family_ref/data/as_sent/bc_moves.tsv; research/weapons/family_ref/data/bc_moves.tsv; research/weapons/family_ref/out/applied/v3_state/02.json (+3 more)
 minister.defence.gov.au	https://www.minister.defence.gov.au/media-releases/2014-05-…	research/weapons/family_ref/out/round5/SUMMARY.md
 minister.defence.gov.au	https://www.minister.defence.gov.au/med…	research/weapons/family_ref/out/round5/SUMMARY.md
@@ -2325,6 +2343,9 @@ museumofflight.org	https://www.museumofflight.org/exhibits-and-events/aircraft/d
 museumofflight.org	https://www.museumofflight.org/exhibits-and-events/aircraft/douglas-4f-skyhawk-ii,low	research/limits.before_mig28.csv; research/limits.csv
 muzejvazduhoplovstva.mod.gov.rs	https://www.muzejvazduhoplovstva.mod.gov.rs/eng/286/kamov-ka-28-286	research/buoys/agents/buoys_east.json; research/buoys/buoy_research.json; research/buoys/buoy_research_draft.json
 muzeumlotnictwa.pl	https://muzeumlotnictwa.pl/eksponaty/wsk-mi-2urp	research/weapons/family_ref/data/fuel_tanks.json; research/weapons/family_ref/out/evidence.tsv
+nara.getarchive.net	https://nara.getarchive.net/media/388th-equipment-maintenance-squadron-load-ter-9a-bomb-racks-onto-trailers-during-7d03c5	research/photos/ter-9a/CREDITS.md
+nara.getarchive.net	https://nara.getarchive.net/media/personnel-from-the-388th-equipment-maintenance-squadron-load-ter-9a-bomb-racks-8c5ec9	research/photos/ter-9a/CREDITS.md
+nara.getarchive.net	https://nara.getarchive.net/media/us-air-force-usaf-airman-first-class-a1c-anthony-corker-an-a-10a-thunderbolt-ea6b4f	research/photos/ter-9a/CREDITS.md
 nasa.gov	https://www.nasa.gov/wp-content/uploads/2015/06/elegance_in_flight.pdf	research/charts/G1_us_built.json; research/charts/clearance_todo.json
 nasledie-vvia.ru	http://nasledie-vvia.ru/fileadmin/user_upload/glavkom.pdf	research/weapons/family_ref/docs/round3/r3_results_as_returned/r3_06.tsv; research/weapons/family_ref/out/applied/v3_state/03.json; research/weapons/family_ref/out/round3/03.base21.json; research/weapons/family_ref/out/round3/master.base228.json (+2 more)
 nasledie-vvia.ru	http://nasledie-vvia.ru/fileadmin/user…	research/weapons/family_ref/out/round3/SUMMARY.md
@@ -2494,6 +2515,7 @@ opoccuu.com	https://www.opoccuu.com/tu-4.htm,medium	research/limits.csv
 orca-oruka.hatenablog.com	https://orca-oruka.hatenablog.com/entry/2025/09/25/235121	research/buoys/audit/audit_rows.json; research/buoys/audit/audit_variants.json; research/buoys/audit/out_A3.json; research/buoys/master/master_rows_1212.json (+3 more)
 ordnance.com	https://ordnance.com/2-75-inch-lau-3-a-19-shot-folding-fin-aerial-rocket-pod-with-warhead-display-cart-options	research/weapons/family_ref/docs/round3/r3_results_as_returned/r3_03.tsv; research/weapons/family_ref/out/applied/v3_state/08.json; research/weapons/family_ref/out/round3/08.base21.json; research/weapons/family_ref/out/round3/master.base228.json (+4 more)
 ordtech-industries.com	https://ordtech-industries.com/ter-triple-ejector-rack-mer-multiple-ejector-rack	research/rack_research.json; research/rack_research.task360.json
+ordtech-industries.com	https://ordtech-industries.com/ter-triple-ejector-rack-mer-multiple-ejector-rack/	research/photos/ter-9a/CREDITS.md
 orfonline.org	https://www.orfonline.org/public/uploads/upload/20261014064644.pdf	research/weapons/family_ref/out/applied/v3_state/01.json; research/weapons/family_ref/out/round2/01.json; research/weapons/family_ref/out/v3-send/01.rest75.json; research/weapons/family_ref/out/v3/01.base43.json (+1 more)
 oruzhie.info	http://oruzhie.info/raketi/266-kh-41-moskit	research/weapons/family_ref/docs/round4/r4_results_as_returned/r4_02.tsv; research/weapons/family_ref/out/applied/v3_state/02.json; research/weapons/family_ref/out/round4/02.base27.json; research/weapons/family_ref/out/round4/SUMMARY.md (+3 more)
 oruzhie.info	http://oruzhie.info/raketi/266-kh-41-mo…	research/weapons/family_ref/out/round4/SUMMARY.md
