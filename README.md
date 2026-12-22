@@ -32,3 +32,9 @@ game folder.
 
 The build uses [Krafs.Publicizer](https://github.com/krafs/Publicizer) to reach non-public members of the game's
 script assembly at compile time, as BepInEx plugins commonly do.
+
+## License
+
+ALM is open for noncommercial use: you may use, study, change and share it, but not sell it or use it commercially
+without the author's written permission. The code is under the PolyForm Noncommercial License 1.0.0; the models,
+textures, data, research and documentation are under Creative Commons BY-NC 4.0. See [LICENSE.md](LICENSE.md).
