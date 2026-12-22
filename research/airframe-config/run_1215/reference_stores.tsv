@@ -1,0 +1,826 @@
+store	workbook	page	block	block_ioc	block_foc	game_ioc	game_foc	source	used_by_alm	type
+wp_dc_shell_helicopter	ASW missiles, rockets, charges	BB-1	BB-1	1933	1935			Sea Power (base game)	✗ unused: no aircraft carries it	RBU
+usn_haawc_p8	ASW missiles, rockets, charges	HAAWC	HAAWC	2022	2024			US Naval Aviation	✓ 2 aircraft (this copy wins load order)	Missile
+usn_haawc_p8	ASW missiles, rockets, charges	HAAWC	HAAWC	2022	2024			Euromod - Modern Royal Australian Navy Mod	✗ unused: loses load order to the US Naval Aviation copy	Missile
+plan_ksb-2_dc	ASW missiles, rockets, charges	DUK001	DUK001	2020	2022	1990	1995	PLAN Pack	✓ 2 aircraft	AirDepthCharge
+rn_dc_mk11	ASW missiles, rockets, charges	Mark XI	Mark XI / Mark XI* (WWII)	1942	1943		1941	Sea Power (base game)	✓ 10 aircraft	AirDepthCharge
+rnn_mk_11	ASW missiles, rockets, charges	Mark XI	Mk 11 Mod 3	1971	1973			Euromod - Cold War Dutch Navy	✓ 3 aircraft	AirDepthCharge
+rn_mk_11	ASW missiles, rockets, charges	Mark XI	Mk 11 Mod 3	1971	1973			Euromod - South Korea Navy	✗ unused: no aircraft carries it	AirDepthCharge
+usn_mk54_dc	ASW missiles, rockets, charges	MK 54 Depth Bomb	Mk 54 Mod 0	1944	1946		1943	Sea Power (base game)	✓ 31 aircraft	AirDepthCharge
+wp_plab-100	ASW missiles, rockets, charges	PLAB-100	PLAB-100	1940	1942			Sea Power (base game)	✓ 9 aircraft	AirDepthCharge
+alm_plab-250-120	ASW missiles, rockets, charges	PLAB-250-120	PLAB-250-120	1963	1965	1963	1965	ALM (built, not yet released)	✓ 9 aircraft (built, not yet released): extra version in the PLAB-100 slot on Ka-25, Ka-27, Mi-14, Be-12, Be-12N, Il-38, Mi-4M, Mi-4ME, Ka-28; counts follow PLAB-100; one game year (1963), per-nation years not applied in game	AirDepthCharge
+alm_plab-50	ASW missiles, rockets, charges	PLAB-50	PLAB-50-64	1964	1966	1964	1966	ALM (built, not yet released)	✓ 8 aircraft (built, not yet released): extra version in the PLAB-100 slot on Ka-25, Ka-27, Mi-14, Be-12, Be-12N, Il-38, Mi-4M, Mi-4ME; counts follow PLAB-100; one game year (1964), per-nation years not applied in game	AirDepthCharge
+usaf_aim-120a	Air-to-air missiles	AIM-120	AIM-120A	1991	1993			Italian Navy mod	✓ 1 aircraft	Missile
+usn_aim-120b	Air-to-air missiles	AIM-120	AIM-120B	1994	1996			Euromod - Modern Royal Australian Navy Mod	✓ 27 aircraft	Missile
+spa_aim-120b	Air-to-air missiles	AIM-120	AIM-120B	1994	1996	1994	1996	Spanish Navy Mod (Modern)	✓ 4 aircraft	Missile
+mr_gripen_rb99	Air-to-air missiles	AIM-120	AIM-120B	1994	1996			Swedish Armed Forces	✓ 3 aircraft	Missile
+usn_aim-120c7	Air-to-air missiles	AIM-120	AIM-120C7	2006	2008			US Naval Aviation	✓ 28 aircraft	Missile
+usn_aim-120c5	Air-to-air missiles	AIM-120	AIM-120C-5	2000	2002			Euromod - Modern Royal Australian Navy Mod	✓ 28 aircraft	Missile
+spa_aim-120c	Air-to-air missiles	AIM-120	AIM-120C-5	2000	2002	2006	2008	Spanish Navy Mod (Modern)	✓ 4 aircraft	Missile
+usn_aim-120d	Air-to-air missiles	AIM-120	AIM-120D	2015	2017			US Naval Aviation	✓ 28 aircraft	Missile
+usn_aim-120d3	Air-to-air missiles	AIM-120	AIM-120D3	2024	2026			US Naval Aviation	✓ 28 aircraft	Missile
+raf_aim-132	Air-to-air missiles	AIM-132	AIM-132	2002	2004			Euromod - Modern Royal Australian Navy Mod	✓ 2 aircraft	Missile
+usn_aim-174b	Air-to-air missiles	AIM-174	AIM-174B	2024	2026			US Naval Aviation	✓ 3 aircraft	Missile
+swe_rb27	Air-to-air missiles	AIM-26	AIM-26B	1962	1964	1965	1967	Swedish Armed Forces	✓ 2 aircraft	Missile
+swe_rb28	Air-to-air missiles	AIM-4	AIM-4C	1957	1959	1965	1967	Swedish Armed Forces	✓ 2 aircraft	Missile
+usn_aim-424	Air-to-air missiles	AIM-424	AIM-424	2026	2028			US Naval Aviation	✓ 7 aircraft	Missile
+usn_aim-54a	Air-to-air missiles	AIM-54	AIM-54A	1975	1977	1975	1980	Sea Power (base game)	✓ 3 aircraft	Missile
+usn_aim-54c	Air-to-air missiles	AIM-54	AIM-54C	1986	1988	1984	1984	US Naval Aviation	✓ 3 aircraft	Missile
+usn_aim-7d	Air-to-air missiles	AIM-7	AIM-7D	1959	1961		1959	Sea Power (base game)		Missile
+usn_aim-7e	Air-to-air missiles	AIM-7	AIM-7E	1963	1965		1963	Sea Power (base game)	✓ 29 aircraft	Missile
+usn_aim-7e2	Air-to-air missiles	AIM-7	AIM-7E-2	1969	1971		1969	Sea Power (base game)	✓ 29 aircraft	Missile
+usn_aim-7e4	Air-to-air missiles	AIM-7	AIM-7E-4	1975	1977		1974	Sea Power (base game)	✓ 29 aircraft	Missile
+usn_aim-7f	Air-to-air missiles	AIM-7	AIM-7F	1976	1978	1976	1980	Sea Power (base game)	✓ 29 aircraft	Missile
+usn_aim-7m	Air-to-air missiles	AIM-7	AIM-7M	1982	1984	1982	1985	Sea Power (base game)	✓ 29 aircraft	Missile
+usn_aim-7p	Air-to-air missiles	AIM-7	AIM-7P	1987	1989			US Naval Aviation	✓ 29 aircraft	Missile
+usn_aim-9b	Air-to-air missiles	AIM-9	AIM-9B	1956	1958	1955	1958	Sea Power (base game)	✓ 106 aircraft	Missile
+swe_rb24	Air-to-air missiles	AIM-9	AIM-9B	1956	1958	1955	1958	Euromod - Main Pack		Missile
+usn_aim-9c	Air-to-air missiles	AIM-9	AIM-9C	1965	1967	1965		Sea Power (base game)		Missile
+usn_aim-9d	Air-to-air missiles	AIM-9	AIM-9D	1965	1967	1965	1969	Sea Power (base game)	✓ 106 aircraft	Missile
+usaf_aim-9e	Air-to-air missiles	AIM-9	AIM-9E	1967	1969		1967	Sea Power (base game)	✓ 29 aircraft	Missile
+usn_aim-9g	Air-to-air missiles	AIM-9	AIM-9G	1970	1972	1969	1972	Sea Power (base game)	✓ 106 aircraft	Missile
+usn_aim-9h	Air-to-air missiles	AIM-9	AIM-9H	1972	1974	1972	1974	Sea Power (base game)	✓ 106 aircraft	Missile
+usaf_aim-9j	Air-to-air missiles	AIM-9	AIM-9J	1972	1974	1972	1975	Sea Power (base game)	✓ 30 aircraft	Missile
+spa_aim-9juli	Air-to-air missiles	AIM-9	AIM-9JULI	1996	1998	1983	1985	Spanish Navy Mod (Cold War) (alias of usaf_aim-9j)	✓ 6 aircraft	Missile
+usn_aim-9l	Air-to-air missiles	AIM-9	AIM-9L	1978	1980			US Naval Aviation	✓ 106 aircraft	Missile
+usn_aim-9l	Air-to-air missiles	AIM-9	AIM-9L	1978	1980	1978	1982	Sea Power (base game)	✗ unused (US Naval Aviation copy loads first; its 1978/1982 dates are dropped in game)	Missile
+swe_rb24l	Air-to-air missiles	AIM-9	AIM-9L	1978	1980	1978	1982	Euromod - Main Pack		Missile
+mr_viggen_rb74	Air-to-air missiles	AIM-9	AIM-9L	1978	1980		1986	Swedish Armed Forces	✓ 2 aircraft	Missile
+mr_gripen_rb74	Air-to-air missiles	AIM-9	AIM-9L	1978	1980			Swedish Armed Forces	✓ 2 aircraft	Missile
+ger_aim-9l-i	Air-to-air missiles	AIM-9	AIM-9L/I	1989	1991		1981	Euromod - Main Pack		Missile
+usn_aim-9m	Air-to-air missiles	AIM-9	AIM-9M	1983	1985			US Naval Aviation	✓ 106 aircraft	Missile
+usn_aim-9m	Air-to-air missiles	AIM-9	AIM-9M	1983	1985	1981	1986	Sea Power (base game)	✗ unused (US Naval Aviation copy loads first; its 1981/1986 dates are dropped in game)	Missile
+usaf_aim-9p	Air-to-air missiles	AIM-9	AIM-9P	1978	1980		1978	Sea Power (base game)	✓ 30 aircraft	Missile
+usaf_aim-9p-3	Air-to-air missiles	AIM-9	AIM-9P-3	1977	1979		1979	Euromod - Main Pack		Missile
+swe_rb24j	Air-to-air missiles	AIM-9	AIM-9P-3	1977	1979		1978	Euromod - Main Pack		Missile
+mr_viggen_rb24j	Air-to-air missiles	AIM-9	AIM-9P-3	1977	1979		1978	Swedish Armed Forces	✓ 3 aircraft	Missile
+usaf_aim-9p-4	Air-to-air missiles	AIM-9	AIM-9P-4	1986	1988		1980	Euromod - Main Pack		Missile
+usaf_aim-9p-5	Air-to-air missiles	AIM-9	AIM-9P-5	1986	1988		1982	Euromod - Main Pack		Missile
+usn_aim-9s	Air-to-air missiles	AIM-9	AIM-9S	1993	1995		1986	Euromod - Main Pack		Missile
+usn_aim-9x	Air-to-air missiles	AIM-9	AIM-9X	2002	2004			US Naval Aviation	✓ 106 aircraft	Missile
+usa_aim-92	Air-to-air missiles	AIM-92	AIM-92	1987	1990			US Naval Aviation	✓ 3 aircraft	Missile
+am_aspide_1_air	Air-to-air missiles	Aspide	Aspide Mk. 1A	1988	1990	1977	1979	Euromod - Main Pack	✓ 1 aircraft	Missile
+plaaf_aspide-1a	Air-to-air missiles	Aspide	Aspide Mk. 1A	1988	1990			PLAAF Aircraft Pack	✓ 1 aircraft	Missile
+rn_starstreak_air	Air-to-air missiles	ATASK	ATASK	2005	2007		2008	Euromod - Main Pack	✓ 1 aircraft	Missile
+is_derby	Air-to-air missiles	Derby	Derby	2002	2004			Euromod - Modern Armada de Chile	✓ 1 aircraft	Missile
+lgt_firestreak	Air-to-air missiles	Firestreak	Firestreak	1958	1960	1958	1959	English Electric Lightning pack	✓ 5 aircraft	Missile
+spa_iris-t	Air-to-air missiles	IRIS-T	IRIS-T	2005	2007	2005	2007	Spanish Navy Mod (Modern)	✓ 6 aircraft	Missile
+mr_gripen_rb98	Air-to-air missiles	IRIS-T	IRIS-T	2005	2007			Swedish Armed Forces	✓ 2 aircraft	Missile
+mbda_meteor	Air-to-air missiles	Meteor	Meteor	2016	2018	2016	2018	Euromod - Main Pack		Missile
+eu_meteor	Air-to-air missiles	Meteor	Meteor	2016	2018	2016	2018	Euromod - Main Pack (alias of mbda_meteor)		Missile
+spa_meteor	Air-to-air missiles	Meteor	Meteor	2016	2018	2016	2018	Euromod - Main Pack (alias of mbda_meteor)	✓ 1 aircraft	Missile
+spa_meteor	Air-to-air missiles	Meteor	Meteor	2016	2018	2016	2018	Spanish Navy Mod (Modern)	✗ unused (Euromod Main Pack copy loads first)	Missile
+fr_meteor	Air-to-air missiles	Meteor	Meteor	2016	2018			French Air Force	✓ 9 aircraft (the only fr_meteor file; no game dates)	Missile
+fr_meteor_lqs	Air-to-air missiles	Meteor	Meteor	2016	2018	2016	2018	Euromod - Main Pack (alias of mbda_meteor)		Missile
+mr_gripen_meteor	Air-to-air missiles	Meteor	Meteor	2016	2018	2016	2018	Euromod - Main Pack (alias of mbda_meteor)	✓ 2 aircraft	Missile
+mr_gripen_meteor	Air-to-air missiles	Meteor	Meteor	2016	2018			Swedish Armed Forces	✗ unused (Euromod Main Pack copy loads first)	Missile
+mbda_meteor_mod	Air-to-air missiles	Meteor	Meteor (F-35 fins)	2030	2032	2016	2018	Euromod - Main Pack (alias of mbda_meteor)		Missile
+plaaf_pl-10	Air-to-air missiles	PL-10	PL-10	2015	2017			PLAAF Aircraft Pack	✓ 8 aircraft	Missile
+plaaf_pl-12	Air-to-air missiles	PL-12	PL-12	2005	2007			PLAAF Aircraft Pack	✓ 11 aircraft	Missile
+plaaf_pl-12a	Air-to-air missiles	PL-12	PL-12A	2016	2018			PLAAF Aircraft Pack	✓ 11 aircraft	Missile
+plaaf_pl-15	Air-to-air missiles	PL-15	PL-15	2017	2019			PLAAF Aircraft Pack	✓ 8 aircraft	Missile
+plaaf_pl-15_s	Air-to-air missiles	PL-15	PL-15	2017	2019			PLAAF Aircraft Pack	✓ 8 aircraft	Missile
+plaaf_pl-17	Air-to-air missiles	PL-17	PL-17	2022	2024			PLAAF Aircraft Pack	✓ 2 aircraft	Missile
+pla_pl-2b	Air-to-air missiles	PL-2	PL-2B	1981	1983	1976	1981	Sea Power (base game)	✓ 3 aircraft	Missile
+pla_pl-2	Air-to-air missiles	PL-2	PL-2	1967	1970	1967	1970	Sea Power (base game)	✓ 2 aircraft	Missile
+plaaf_pl-2	Air-to-air missiles	PL-2	PL-2	1967	1970	1967	1970	PLAAF Aircraft Pack	✓ 1 aircraft	Missile
+pla_pl-5b	Air-to-air missiles	PL-5	PL-5B	1986	1991	1983	1987	Sea Power (base game)	✓ 2 aircraft	Missile
+plaaf_pl-5b	Air-to-air missiles	PL-5	PL-5B	1986	1991	1983	1987	PLAAF Aircraft Pack	✓ 5 aircraft	Missile
+pla_pl-5c	Air-to-air missiles	PL-5	PL-5C	1992	1994	1989	1994	Sea Power (base game)	✓ 2 aircraft	Missile
+plaaf_pl-5c	Air-to-air missiles	PL-5	PL-5C	1992	1994	1989	1994	PLAAF Aircraft Pack	✓ 5 aircraft	Missile
+plaaf_pl-8	Air-to-air missiles	PL-8	PL-8	1986	1991			PLAAF Aircraft Pack	✓ 8 aircraft	Missile
+plaaf_pl-8b	Air-to-air missiles	PL-8	PL-8B	1994	1996			PLAAF Aircraft Pack	✓ 8 aircraft	Missile
+is_python3	Air-to-air missiles	Python 3	Python 3	1978	1980			Euromod - Cold War Armada de Chile	✓ 1 aircraft	Missile
+is_python3	Air-to-air missiles	Python 3	Python 3	1978	1980			Euromod - Modern Armada de Chile	✗ unused (Cold War Armada de Chile copy loads first)	Missile
+is_python4	Air-to-air missiles	Python 4	Python 4	1993	1995			Euromod - Modern Armada de Chile	✓ 1 aircraft	Missile
+wp_aa-2d	Air-to-air missiles	R-13	R-13M	1974	1976		1974	Sea Power (base game)	✓ 19 aircraft	Missile
+wp_aa-2-2	Air-to-air missiles	R-13	R-13M1	1977	1982	1977	1980	Sea Power (base game)	✓ 5 aircraft	Missile
+wp_aa-7a	Air-to-air missiles	R-23	R-23R	1974	1976			More MiGs	✓ 6 aircraft	Missile
+wp_aa-7b	Air-to-air missiles	R-23	R-23T	1974	1976			More MiGs	✓ 6 aircraft	Missile
+wp_aa-7c	Air-to-air missiles	R-24	R-24R	1981	1983		1980	Sea Power (base game)	✓ 6 aircraft	Missile
+wp_aa-7d	Air-to-air missiles	R-24	R-24T	1981	1983		1980	Sea Power (base game)	✓ 6 aircraft	Missile
+wp_aa-10c	Air-to-air missiles	R-27	R-27ER	1990	1992		1990	Sea Power (base game)	✓ 14 aircraft	Missile
+wp_aa-10d	Air-to-air missiles	R-27	R-27ET	1990	1992	1987	1990	Sea Power (base game)	✓ 14 aircraft	Missile
+su_aa-10d	Air-to-air missiles	R-27	R-27ET	1990	1992	1987	1990	Sukhoi Su-27	✓ 2 aircraft	Missile
+wp_aa-10a	Air-to-air missiles	R-27	R-27R	1983	1985	1983	1985	Sea Power (base game)	✓ 14 aircraft	Missile
+wp_aa-10b	Air-to-air missiles	R-27	R-27T	1983	1985	1983	1985	Sea Power (base game)	✓ 14 aircraft	Missile
+wp_aa-2c	Air-to-air missiles	R-3	R-3R	1967	1969	1967	1970	Sea Power (base game)	✓ 19 aircraft	Missile
+wp_aa-2a	Air-to-air missiles	R-3	R-3S	1960	1962		1962	Sea Power (base game)	✓ 19 aircraft	Missile
+wp_aa-13	Air-to-air missiles	R-37	R-37	1988	1990			Ulyanovsk	✓ 1 aircraft	Missile
+su_aa-13	Air-to-air missiles	R-37	R-37M	2014	2018		1998	Sukhoi Su-27	✓ 2 aircraft	Missile
+su_aa-13_folding_fin	Air-to-air missiles	R-37	R-37M	2014	2018		1998	Su-47K	✓ 2 aircraft	Missile
+wp_aa-6a	Air-to-air missiles	R-40	R-40R	1970	1972		1971	Sea Power (base game)	✓ 3 aircraft	Missile
+wp_aa-6c	Air-to-air missiles	R-40	R-40RD	1979	1980	1978	1980	Sea Power (base game)	✓ 3 aircraft	Missile
+wp_aa-6b	Air-to-air missiles	R-40	R-40T	1970	1972		1971	Sea Power (base game)	✓ 3 aircraft	Missile
+wp_aa-6d	Air-to-air missiles	R-40	R-40TD	1979	1980	1978	1980	Sea Power (base game)	✓ 3 aircraft	Missile
+wp_aa-8a	Air-to-air missiles	R-60	R-60	1974	1976			More MiGs	✓ 22 aircraft	Missile
+wp_aa-8	Air-to-air missiles	R-60	R-60M	1978	1982		1982	Sea Power (base game)	✓ 24 aircraft	Missile
+wp_aa-11	Air-to-air missiles	R-73	R-73A	1984	1986	1982	1985	Sea Power (base game)	✓ 20 aircraft	Missile
+su_aa-11	Air-to-air missiles	R-73	R-73A	1984	1986	1982	1985	Sukhoi Su-27	✓ 1 aircraft	Missile
+su_aa-12	Air-to-air missiles	R-77	R-77	1994	1996		1994	Sukhoi Su-27	✓ 6 aircraft	Missile
+wp_aa-12	Air-to-air missiles	R-77	R-77	1994	1996			PLAAF Aircraft Pack	✓ 4 aircraft	Missile
+wp_aa-12	Air-to-air missiles	R-77	R-77	1994	1996		1994	Ulyanovsk	✗ unused (PLAAF Aircraft Pack copy loads first; its FOC 1994 is dropped in game)	Missile
+su_aa-12_1	Air-to-air missiles	R-77	R-77-1	2011	2017		2010	Sukhoi Su-27	✓ 6 aircraft	Missile
+su_aa-12_m	Air-to-air missiles	R-77	R-77M	2025	2027		2018	Sukhoi Su-27	✓ 6 aircraft	Missile
+wp_aa-3e	Air-to-air missiles	R-98	R-98MR	1975	1977		1973	Sea Power (base game)	✓ 2 aircraft	Missile
+wp_aa-3f	Air-to-air missiles	R-98	R-98MT	1975	1977		1973	Sea Power (base game)	✓ 2 aircraft	Missile
+fr_r530em	Air-to-air missiles	R.530	R.530 EM	1964	1966		1962	Sea Power (base game)	✓ 2 aircraft	Missile
+fr_r550	Air-to-air missiles	R.550	R.550 Magic	1975	1977	1968	1974	Sea Power (base game)	✓ 40 aircraft	Missile
+fr_r550_magic_2	Air-to-air missiles	R.550	R.550 Magic 2	1985	1987		1986	Euromod - Main Pack	✓ 40 aircraft	Missile
+fr_r550-2	Air-to-air missiles	R.550	R.550 Magic 2	1985	1987			French Air Force	✓ 19 aircraft	Missile
+fr_r550-2	Air-to-air missiles	R.550	R.550 Magic 2	1985	1987			F-8 Crusader	✗ unused (French Air Force copy loads first)	Missile
+lgt_red_top	Air-to-air missiles	Red Top	Red Top	1964	1966	1964	1966	English Electric Lightning pack	✓ 5 aircraft	Missile
+isaf_shafrir_2	Air-to-air missiles	Shafrir 2	Shafrir 2	1969	1971		1969	Euromod - Main Pack	✓ 2 aircraft	Missile
+am_slyflash	Air-to-air missiles	Skyflash	Skyflash	1978	1980		1978	Euromod - Main Pack	✓ 1 aircraft	Missile
+swe_rb71	Air-to-air missiles	Skyflash	Skyflash	1978	1980		1978	Euromod - Main Pack	✗ unused (no aircraft carries it; the Swedish Armed Forces copy is used)	Missile
+mr_viggen_rb71	Air-to-air missiles	Skyflash	Skyflash	1978	1980		1980	Swedish Armed Forces	✓ 1 aircraft	Missile
+fr_super-530f	Air-to-air missiles	Super 530F	Super 530F	1979	1981	1975	1980	Sea Power (base game)	✓ 23 aircraft	Missile
+knm_3sm_tyrfing	Air-to-surface missiles	3SM	3SM	2035	2037	2035	2037	Euromod - Main Pack	✗ unused (no aircraft loads it; ALM scan Dec 15 2026)	Missile
+wp_at-6	Air-to-surface missiles	9M114	9M114	1976	1978			Sea Power (base game)	✓ 1 aircraft (wp_ka-29, on rack wp_at-6_rack; ALM scan Dec 15 2026)	Missile
+sov_mi24d_9m17p	Air-to-surface missiles	9M17	9M17P	1972	1973			Warsaw Pact Air Power	✓ 1 aircraft (sov_mi24d, on rack sov_mi24d_9m17_twin; ALM scan Dec 15 2026)	Missile
+sov_mi8tv_9m17p	Air-to-surface missiles	9M17	9M17P	1972	1973			Warsaw Pact Air Power	✓ 1 aircraft (sov_mi8tv, on rack sov_mi8tv_9m17_twin; ALM scan Dec 15 2026)	Missile
+usn_adm-160b	Air-to-surface missiles	ADM-160	ADM-160B	2009	2010			US Naval Aviation	✓ 4 aircraft	Missile
+usa_agm-114b_zz	Air-to-surface missiles	AGM-114	AGM-114B	1986	1988			US Naval Aviation	✓ 18 aircraft	Missile
+usa_agm-114k_hh	Air-to-surface missiles	AGM-114	AGM-114K	1994	1996			US Naval Aviation	✓ 18 aircraft	Missile
+usa_agm-114k	Air-to-surface missiles	AGM-114	AGM-114K	1994	1996			French Helicopter Package	✓ 18 aircraft	Missile
+uav_agm-114k	Air-to-surface missiles	AGM-114	AGM-114K	1994	1996			French Air Force	✓ 1 aircraft	Missile
+usa_agm-114l_mm	Air-to-surface missiles	AGM-114	AGM-114L	1998	2000			US Naval Aviation	✓ 18 aircraft	Missile
+usa_agm-114m_bf	Air-to-surface missiles	AGM-114	AGM-114M	2000	2002			French Helicopter Package	✓ 18 aircraft (copy unconfirmed)	Missile
+usa_agm-114m_bf	Air-to-surface missiles	AGM-114	AGM-114M	2000	2002			Euromod - Modern Royal Australian Navy Mod	✓ 18 aircraft (copy unconfirmed)	Missile
+spa_agm-114m	Air-to-surface missiles	AGM-114	AGM-114M	2000	2002	2000	2002	Spanish Navy Mod (Modern)	✓ 2 aircraft	Missile
+usa_agm-114r_mp	Air-to-surface missiles	AGM-114	AGM-114R	2012	2014			French Helicopter Package	✓ 18 aircraft (copy unconfirmed)	Missile
+usa_agm-114r_mp	Air-to-surface missiles	AGM-114	AGM-114R	2012	2014			Euromod - Modern Royal Australian Navy Mod	✓ 18 aircraft (copy unconfirmed)	Missile
+usa_agm-114r2_hob	Air-to-surface missiles	AGM-114	AGM-114R2	2015	2017			Euromod - Modern Royal Australian Navy Mod	✓ 18 aircraft	Missile
+usn_agm-12b	Air-to-surface missiles	AGM-12	AGM-12B	1960	1962		1965	Sea Power (base game)	✓ 16 aircraft	Missile
+usn_agm-122a	Air-to-surface missiles	AGM-122	AGM-122A	1986	1988	1986		Sea Power (base game)	✓ 4 aircraft	Missile
+usn_agm-123	Air-to-surface missiles	AGM-123	AGM-123	1985	1987		1985	Sea Power (base game)	✓ 3 aircraft	Missile
+raaf_agm-142e	Air-to-surface missiles	AGM-142	AGM-142E	2006	2008			Euromod - Modern Royal Australian Navy Mod	✓ 1 aircraft	Missile
+usn_agm-154c	Air-to-surface missiles	AGM-154	AGM-154C	2005	2007		2012	US Naval Aviation	✓ 5 aircraft	Missile
+raaf_agm-154c	Air-to-surface missiles	AGM-154	AGM-154C	2005	2007		2012	Euromod - Modern Royal Australian Navy Mod	✓ 1 aircraft	Missile
+raaf_agm-154c-1	Air-to-surface missiles	AGM-154	AGM-154C-1	2016	2018		2016	Euromod - Modern Royal Australian Navy Mod	✓ 1 aircraft	Missile
+raaf_agm-158a	Air-to-surface missiles	AGM-158	AGM-158A	2003	2005			Euromod - Modern Royal Australian Navy Mod	✓ 3 aircraft	Missile
+usn_agm-158b-2	Air-to-surface missiles	AGM-158	AGM-158B-2	2024	2026			US Naval Aviation	✓ 17 aircraft	Missile
+usn_agm-158c-3	Air-to-surface missiles	AGM-158	AGM-158C-3	2027	2029			US Naval Aviation	✓ 17 aircraft	Missile
+usn_agm-45	Air-to-surface missiles	AGM-45	AGM-45A	1964	1966		1965	Sea Power (base game)	✓ 20 aircraft	Missile
+mr_gripen_rb75	Air-to-surface missiles	AGM-65	AGM-65A	1972	1974			Swedish Armed Forces	✓ 3 aircraft	Missile
+usn_agm-65b	Air-to-surface missiles	AGM-65	AGM-65B	1975	1977		1975	Sea Power (base game)	✓ 38 aircraft	Missile
+usaf_agm-65d	Air-to-surface missiles	AGM-65	AGM-65D	1983	1986	1986	1988	Euromod - Main Pack	✗ unused (no aircraft loads it; ALM scan Dec 15 2026)	Missile
+usn_agm-65d	Air-to-surface missiles	AGM-65	AGM-65D	1983	1986		1975	P.1154	✓ 39 aircraft (copy unconfirmed)	Missile
+usn_agm-65d	Air-to-surface missiles	AGM-65	AGM-65D	1983	1986			US Naval Aviation	✓ 39 aircraft (copy unconfirmed)	Missile
+usaf_agm-65d2	Air-to-surface missiles	AGM-65	AGM-65D-2	2007	2009	1990	1991	Euromod - Main Pack	✓ 6 aircraft	Missile
+usmc_agm-65e	Air-to-surface missiles	AGM-65	AGM-65E	1985	1987		1985	Euromod - Main Pack	✓ 1 aircraft	Missile
+usn_agm-65e	Air-to-surface missiles	AGM-65	AGM-65E	1985	1987			US Naval Aviation	✓ 38 aircraft	Missile
+usn_agm-65f	Air-to-surface missiles	AGM-65	AGM-65F	1991	1993		1986	Euromod - Main Pack	✓ 38 aircraft (copy unconfirmed)	Missile
+usn_agm-65f	Air-to-surface missiles	AGM-65	AGM-65F	1991	1993			US Naval Aviation	✓ 38 aircraft (copy unconfirmed)	Missile
+spa_agm-65f	Air-to-surface missiles	AGM-65	AGM-65F	1991	1993	1989	1991	Spanish Navy Mod (Modern) (alias of usn_agm-65b)	✓ 4 aircraft	Missile
+usaf_agm-65g	Air-to-surface missiles	AGM-65	AGM-65G	1989	1991		1989	Euromod - Main Pack	✗ unused (no aircraft loads it; ALM scan Dec 15 2026)	Missile
+usaf_agm-65g2	Air-to-surface missiles	AGM-65	AGM-65G-2	1999	2001	1990	1991	Euromod - Main Pack	✓ 6 aircraft	Missile
+mr_viggen_rb75t	Air-to-surface missiles	AGM-65	RB 75T	1989	1991		1990	Swedish Armed Forces	✓ 2 aircraft	Missile
+usn_agm-78	Air-to-surface missiles	AGM-78	AGM-78D	1973	1975		1973	Sea Power (base game)	✓ 4 aircraft	Missile
+usn_agm-84a	Air-to-surface missiles	AGM-84	AGM-84A	1979	1981	1977	1982	Sea Power (base game)	✓ 32 aircraft	Missile
+usn_agm-84c	Air-to-surface missiles	AGM-84	AGM-84C	1982	1984	1982	1985	Sea Power (base game)	✓ 32 aircraft	Missile
+usn_agm-84d	Air-to-surface missiles	AGM-84	AGM-84D	1985	1987	1985	1988	Sea Power (base game)	✓ 33 aircraft	Missile
+usaf_agm-86c	Air-to-surface missiles	AGM-86	AGM-86C	1986	1993	1986	1991	Sea Power (base game)	✓ 1 aircraft	Missile
+usn_agm-88a	Air-to-surface missiles	AGM-88	AGM-88A	1983	1985	1983	1986	Sea Power (base game)	✓ 23 aircraft	Missile
+usn_agm-88b	Air-to-surface missiles	AGM-88	AGM-88B Block II	1987	1989		1987	Euromod - Main Pack	✓ 23 aircraft	Missile
+usn_agm-88b_blk3a	Air-to-surface missiles	AGM-88	AGM-88B Block IIIA	1999	2001	2000	2001	Euromod - Main Pack	✓ 23 aircraft	Missile
+usn_agm-88c	Air-to-surface missiles	AGM-88	AGM-88C	1993	1995		1993	Euromod - Main Pack	✗ unused (only a candidate for rok_kf16's missing usn_agm-88; ALM picked usn_agm-88a; ALM scan Dec 15 2026)	Missile
+usn_agm-88c_blk5	Air-to-surface missiles	AGM-88	AGM-88C Block V	2000	2002	2000	2001	Euromod - Main Pack	✗ unused (only a candidate for rok_kf16's missing usn_agm-88; ALM picked usn_agm-88a; ALM scan Dec 15 2026)	Missile
+usn_agm-88e	Air-to-surface missiles	AGM-88	AGM-88E	2012	2014	2009	2012	Euromod - Main Pack	✓ 23 aircraft (copy unconfirmed)	Missile
+usn_agm-88e	Air-to-surface missiles	AGM-88	AGM-88E	2012	2014			US Naval Aviation	✓ 23 aircraft (copy unconfirmed)	Missile
+usn_agm-88g	Air-to-surface missiles	AGM-88	AGM-88G	2026	2028			US Naval Aviation	✓ 23 aircraft	Missile
+tsr_martel_aj168	Air-to-surface missiles	AJ.168	AJ.168	1972	1974		1972	BAC TSR-2 what-if pack	✓ 5 aircraft	Missile
+plaaf_akf-98	Air-to-surface missiles	AKF-98	AKF-98	2022	2024			PLAAF Aircraft Pack	✓ 4 aircraft	Missile
+plaaf_akf-98a	Air-to-surface missiles	AKF-98	AKF-98A	2022	2024			PLAAF Aircraft Pack	✓ 4 aircraft	Missile
+fr_am-39	Air-to-surface missiles	AM-39	AM-39 B1	1979	1981		1979	Sea Power (base game)	✓ 44 aircraft	Missile
+fr_am-39_blk2_mod1	Air-to-surface missiles	AM-39	AM-39 B2M1	1992	1994	1992	1992	Euromod - Main Pack	✗ unused (ALM's stand-in for French Air Force fr_am-39_b2, but no aircraft loads that; ALM scan Dec 15 2026)	Missile
+fr_am-39_b2	Air-to-surface missiles	AM-39	AM-39 B2M1	1992	1994		1992	French Air Force	✓ 44 aircraft	Missile
+fr_am-39_blk2_mod2	Air-to-surface missiles	AM-39	AM-39 B2M2	2012	2013	2012	2012	Euromod - Main Pack	✗ unused (no aircraft loads it; ALM scan Dec 15 2026)	Missile
+fr_as11	Air-to-surface missiles	AS.11	AS.11	1956	1958			French Helicopter Package	✓ 8 aircraft (copy unconfirmed)	Missile
+fr_as11	Air-to-surface missiles	AS.11	AS.11	1956	1958		1956	Sea Power (base game)	✓ 8 aircraft (copy unconfirmed)	Missile
+gre_as11	Air-to-surface missiles	AS.11	AS.11	1956	1958	1956	1956	Euromod - Main Pack	✓ 8 aircraft (stands in for French Helicopter Package fr_as11, which ALM treats as outdated; ALM scan Dec 15 2026)	Missile
+fr_as12	Air-to-surface missiles	AS.12	AS.12	1960	1962			French Helicopter Package	✓ 9 aircraft (copy unconfirmed)	Missile
+fr_as12	Air-to-surface missiles	AS.12	AS.12	1960	1962		1960	Sea Power (base game)	✓ 9 aircraft (copy unconfirmed)	Missile
+gre_as12	Air-to-surface missiles	AS.12	AS.12	1960	1962	1961	1961	Euromod - Main Pack	✓ 9 aircraft (stands in for French Helicopter Package fr_as12, which ALM treats as outdated; ALM scan Dec 15 2026)	Missile
+am_as34	Air-to-surface missiles	AS.34	AS.34 Kormoran	1977	1979		1977	Euromod - Main Pack	✓ 5 aircraft	Missile
+am_as34_2	Air-to-surface missiles	AS.34	AS.34 Kormoran 2	1991	1993		1991	Euromod - Main Pack	✓ 5 aircraft	Missile
+tsr_martel_as37	Air-to-surface missiles	AS.37	AS.37	1972	1974	1969	1972	BAC TSR-2 what-if pack	✓ 5 aircraft	Missile
+jasdf_asm-1	Air-to-surface missiles	ASM-1	ASM-1	1980	1982	1980	1982	Sea Power (base game)	✓ 5 aircraft	Missile
+usa_bgm-71a	Air-to-surface missiles	BGM-71	BGM-71A	1970	1972			Ground upgrade: IFV	✓ 7 aircraft (copy unconfirmed)	Missile
+usa_bgm-71a	Air-to-surface missiles	BGM-71	BGM-71A	1970	1972	1970	1972	Sea Power (base game)	✓ 7 aircraft (copy unconfirmed)	Missile
+usa_bgm-71c	Air-to-surface missiles	BGM-71	BGM-71C	1981	1983	1981	1984	Sea Power (base game)	✓ 7 aircraft	Missile
+usa_bgm-71d	Air-to-surface missiles	BGM-71	BGM-71D	1983	1985	1983	1986	Sea Power (base game)	✓ 7 aircraft	Missile
+mr_gripen_brimstone	Air-to-surface missiles	Brimstone	Brimstone	2005	2005			Swedish Armed Forces	✓ 2 aircraft (mr_gripen_jas39c, mr_gripen_jas39e, on rail mr_gripen_brimstone_rail; ALM scan Dec 15 2026)	Missile
+plaaf_hs-90a	Air-to-surface missiles	BRM-90	BRM-90A	2012	2014			PLAAF Aircraft Pack	✓ 2 aircraft (plaaf_j-16, plan_j-15t, on rack plaaf_hf-20_hs-90; ALM scan Dec 15 2026)	Missile
+plaaf_cj-20	Air-to-surface missiles	CJ-20	CJ-20	2012	2014			PLAAF Aircraft Pack	✓ 4 aircraft	Missile
+is_gabriel_3as	Air-to-surface missiles	Gabriel 3AS	Gabriel 3AS	1982	1984	1978	1982	Sea Power (base game)	✓ 1 aircraft	Missile
+plaaf_jl-1	Air-to-surface missiles	JL-1	JL-1	2024	2026			PLAAF Aircraft Pack	✓ 1 aircraft	Missile
+usn_jsm	Air-to-surface missiles	JSM	JSM	2025	2027			US Naval Aviation	✓ 9 aircraft	Missile
+usn_jsm_land	Air-to-surface missiles	JSM	JSM LAND	2025	2027			US Naval Aviation	✓ 3 aircraft	Missile
+wp_as-2	Air-to-surface missiles	K-10	K-10S	1961	1963			Sea Power (base game)	✓ 1 aircraft	Missile
+wp_as-2b	Air-to-surface missiles	K-10	K-10SP	1979	1981			Sea Power (base game)	✓ 1 aircraft	Missile
+plaaf_kd-63	Air-to-surface missiles	KD-63	KD-63	2004	2006			PLAAF Aircraft Pack	✓ 4 aircraft	Missile
+plaaf_kd-63b	Air-to-surface missiles	KD-63	KD-63B	2013	2015			PLAAF Aircraft Pack	✓ 4 aircraft	Missile
+plaaf_kd-63c	Air-to-surface missiles	KD-63	KD-63C	2024	2026			PLAAF Aircraft Pack	✓ 4 aircraft	Missile
+plaaf_kd-88	Air-to-surface missiles	KD-88	KD-88	2006	2008			PLAAF Aircraft Pack	✓ 8 aircraft	Missile
+plaaf_kd-88a	Air-to-surface missiles	KD-88	KD-88A	2017	2019			PLAAF Aircraft Pack	✓ 8 aircraft	Missile
+mr_gripen_kepd350	Air-to-surface missiles	KEPD-350	KEPD 350	2005	2007			Swedish Armed Forces	✓ 2 aircraft	Missile
+spa_kepd-350	Air-to-surface missiles	KEPD-350	KEPD 350	2005	2007	2005	2008	Spanish Navy Mod (Modern)	✓ 2 aircraft	Missile
+wp_as-4c	Air-to-surface missiles	Kh-22	Kh-22P	1976	1978			More MiGs	✓ 2 aircraft	Missile
+wp_as-4	Air-to-surface missiles	Kh-22	Kh-22PG	1968	1970			Sea Power (base game)	✓ 2 aircraft	Missile
+wp_as-4b	Air-to-surface missiles	Kh-22	Kh-22PSI	1971	1973			Sea Power (base game)	✓ 2 aircraft	Missile
+wp_as-7	Air-to-surface missiles	Kh-23	Kh-23	1973	1975			Sea Power (base game)	✓ 12 aircraft	Missile
+wp_as-10	Air-to-surface missiles	Kh-25	Kh-25	1975	1977			Sea Power (base game)	✓ 5 aircraft	Missile
+wp_as-12	Air-to-surface missiles	Kh-25	Kh-25MP	1980	1982			Sea Power (base game)	✓ 7 aircraft	Missile
+wp_as-6	Air-to-surface missiles	Kh-26	Kh-26	1969	1971			Sea Power (base game)	✓ 1 aircraft	Missile
+wp_as-14a	Air-to-surface missiles	Kh-29	Kh-29L	1980	1982			Sea Power (base game)	✓ 16 aircraft	Missile
+wp_as-14b	Air-to-surface missiles	Kh-29	Kh-29T	1980	1982			Sea Power (base game)	✓ 16 aircraft	Missile
+plaaf_kh-29te	Air-to-surface missiles	Kh-29	Kh-29TE	1997	1999			PLAAF Aircraft Pack	✓ 1 aircraft	Missile
+su_as-17	Air-to-surface missiles	Kh-31	Kh-31A	1989	1991		1988	Sukhoi Su-27	✓ 5 aircraft	Missile
+wp_as-17b	Air-to-surface missiles	Kh-31	Kh-31A	1989	1991			Ulyanovsk	✓ 10 aircraft	Missile
+su_as-17a	Air-to-surface missiles	Kh-31	Kh-31P	1988	1990		1989	Sukhoi Su-27	✓ 5 aircraft	Missile
+wp_as-17a	Air-to-surface missiles	Kh-31	Kh-31P	1988	1990			Ulyanovsk	✓ 5 aircraft	Missile
+su_as-20	Air-to-surface missiles	Kh-35	Kh-35	2015	2017		2003	Sukhoi Su-27	✓ 3 aircraft	Missile
+su_kh-35	Air-to-surface missiles	Kh-35	Kh-35	2015	2017		2003	Sukhoi Su-27	✓ 1 aircraft	Missile
+wp_as-20	Air-to-surface missiles	Kh-35	Kh-35	2015	2017		2003	Ulyanovsk	✓ 2 aircraft	Missile
+su_kh-38	Air-to-surface missiles	Kh-38	Kh-38ME	2015	2017		2012	Sukhoi Su-27	✓ 2 aircraft	Missile
+wp_as-27	Air-to-surface missiles	Kh-41	Kh-41	1992	1994			Ulyanovsk	✓ 1 aircraft	Missile
+wp_as-11	Air-to-surface missiles	Kh-58	Kh-58	1980	1982			Sea Power (base game)	✓ 8 aircraft	Missile
+wp_as-11a	Air-to-surface missiles	Kh-58	Kh-58	1980	1982			Ulyanovsk	✓ 8 aircraft	Missile
+wp_as-13	Air-to-surface missiles	Kh-59	Kh-59	1984	1986			Sea Power (base game)	✓ 3 aircraft	Missile
+su_as-18	Air-to-surface missiles	Kh-59	Kh-59M	1988	1990		1994	Sukhoi Su-27	✓ 5 aircraft	Missile
+wp_kh-66	Air-to-surface missiles	Kh-66	Kh-66	1968	1970			More MiGs	✓ 1 aircraft	Missile
+sov_tu4ks_ks1	Air-to-surface missiles	KS-1	KS-1 Komet	1953	1955	1953	1955	Warsaw Pact Air Power	✓ 1 aircraft	Missile
+plaaf_ld-8a	Air-to-surface missiles	LD-8	LD-8A	2024	2026			PLAAF Aircraft Pack	✓ 3 aircraft	Missile
+plaaf_ld-8a_s	Air-to-surface missiles	LD-8	LD-8A	2024	2026			PLAAF Aircraft Pack	✓ 3 aircraft	Missile
+usa_apkws_2_m282	Air-to-surface missiles	M282	M282	2018	2020			Euromod - Modern Royal Australian Navy Mod	✓ 1 aircraft (adf_ah-64e, in launcher usn_agr-20b_apache; ALM scan Dec 15 2026)	Missile
+mm_marte	Air-to-surface missiles	Marte	Marte MK 2/S	2007	2008		1990	Euromod - Main Pack	✓ 4 aircraft	Missile
+it_marte_mk2	Air-to-surface missiles	Marte	Marte MK 2/S	2007	2008			French Helicopter Package	✓ 2 aircraft (copy unconfirmed)	Missile
+it_marte_mk2	Air-to-surface missiles	Marte	Marte MK 2/S	2007	2008			Euromod - Modern Italian Navy	✓ 2 aircraft (copy unconfirmed)	Missile
+knm_penguin_mk2	Air-to-surface missiles	Penguin	Penguin Mk 2	1980	1982		1972	Sea Power (base game)	✓ 1 aircraft	Missile
+spa_agm-119b	Air-to-surface missiles	Penguin	Penguin Mk 2 Mod 7	1993	1995	1993	1994	Spanish Navy Mod (Modern) (alias of knm_penguin_mk2)	✓ 2 aircraft	Missile
+usn_agm-119_air	Air-to-surface missiles	Penguin	Penguin Mk 2 Mod 7	1993	1995			US Naval Aviation	✓ 6 aircraft	Missile
+swe_rb04c	Air-to-surface missiles	RB 04	RB 04C	1961	1963		1959	Swedish Armed Forces	✓ 1 aircraft (swe_a32a, on load package swe_lp_rb04c; ALM scan Dec 15 2026)	Missile
+swe_rb04d	Air-to-surface missiles	RB 04	RB 04D	1969	1971		1967	Swedish Armed Forces	✓ 1 aircraft (swe_a32a, on load package swe_lp_rb04d; ALM scan Dec 15 2026)	Missile
+mr_viggen_rb04e	Air-to-surface missiles	RB 04	RB 04E	1975	1977		1975	Swedish Armed Forces	✓ 2 aircraft	Missile
+mr_viggen_rb05a	Air-to-surface missiles	RB 05	RB 05A	1972	1974		1972	Swedish Armed Forces	✓ 2 aircraft	Missile
+mr_gripen_rb15f	Air-to-surface missiles	RB 15	RB 15F	1989	1991			Swedish Armed Forces	✓ 2 aircraft	Missile
+mr_viggen_rb15f	Air-to-surface missiles	RB 15	RB 15F	1989	1991	1989	1991	Swedish Armed Forces	✓ 1 aircraft	Missile
+mr_gripen_e_rbs15mk4	Air-to-surface missiles	RB 15	RBS 15 Mk4	2026	2028			Swedish Armed Forces	✓ 1 aircraft	Missile
+tsr_sea_eagle	Air-to-surface missiles	Sea Eagle	Sea Eagle	1985	1987	1983	1985	BAC TSR-2 what-if pack	✓ 5 aircraft	Missile
+it_seakiller_2	Air-to-surface missiles	Sea Killer	Sea Killer MK 2	1977	1979		1971	Sea Power (base game)	✗ unused (no aircraft loads it; ALM scan Dec 15 2026)	Missile
+rn_sea_skua	Air-to-surface missiles	Sea Skua	Sea Skua	1982	1984			Euromod - Modern Royal Australian Navy Mod	✓ 6 aircraft (copy unconfirmed)	Missile
+rn_sea_skua	Air-to-surface missiles	Sea Skua	Sea Skua	1982	1984			Euromod-South Korea Navy	✓ 6 aircraft (copy unconfirmed)	Missile
+rn_sea_skua	Air-to-surface missiles	Sea Skua	Sea Skua	1982	1984		1981	Sea Power (base game)	✓ 6 aircraft (copy unconfirmed)	Missile
+plaaf_wz-8	Air-to-surface missiles	WZ-8	WZ-8 Recon Drone	2019	2021			PLAAF Aircraft Pack	✓ 1 aircraft	Missile
+pla_yj-1	Air-to-surface missiles	YJ-1	YJ-1	1983	1985	1986		Sea Power (base game)	✓ 1 aircraft	Missile
+plaaf_yj-12	Air-to-surface missiles	YJ-12	YJ-12	2013	2015			PLAAF Aircraft Pack	✓ 4 aircraft	Missile
+plan_yj-15	Air-to-surface missiles	YJ-15	YJ-15	2025	2027			PLAAF Aircraft Pack	✓ 2 aircraft	Missile
+plaaf_yj-21	Air-to-surface missiles	YJ-21	YJ-21	2025	2027			PLAAF Aircraft Pack	✓ 3 aircraft	Missile
+pla_yj-6	Air-to-surface missiles	YJ-6	YJ-6	1987	1989	1983	1986	Sea Power (base game)	✓ 1 aircraft	Missile
+plan_yj-83kh	Air-to-surface missiles	YJ-83	YJ-83KH	2017	2019			PLAAF Aircraft Pack	✓ 2 aircraft	Missile
+plan_yj-9	Air-to-surface missiles	YJ-9	YJ-9	2016	2018	1996	2001	PLAN Pack	✓ 4 aircraft	Missile
+plaaf_yj-91_l111	Air-to-surface missiles	YJ-91	YJ-91 (L-111)	2007	2009			PLAAF Aircraft Pack	✓ 8 aircraft	Missile
+plaaf_yj-91_l112	Air-to-surface missiles	YJ-91	YJ-91 (L-112)	2007	2009			PLAAF Aircraft Pack	✓ 8 aircraft	Missile
+plaaf_yj-91_l113	Air-to-surface missiles	YJ-91	YJ-91 (L-113)	2007	2009			PLAAF Aircraft Pack	✓ 8 aircraft	Missile
+plaaf_yj-91a	Air-to-surface missiles	YJ-91	YJ-91A	2007	2009			PLAAF Aircraft Pack	✓ 8 aircraft	Missile
+plaaf_yj-98	Air-to-surface missiles	YJ-98	YJ-98	2022	2024			PLAAF Aircraft Pack	✓ 2 aircraft	Missile
+swe_ls_bomb100	Bombs	100 kg bomb	100 kg bomb					Swedish Armed Forces	✓ 1 aircraft	Bomb
+rn_mk13_1000lb	Bombs	1000 lb MC Mk 13	1000 lb MC Mk 13	1970	1972			Sea Power (base game)	✓ 48 aircraft	Bomb
+rn_cp123	Bombs	1000 lb Paveway II	1000 lb Paveway II	1978	1980		1980	Sea Power (base game)	✓ 1 aircraft	Bomb
+swe_ls_bomb250	Bombs	250 kg bomb	250 kg bomb	1950	1952			Swedish Armed Forces	✓ 1 aircraft	Bomb
+swe_ls_bomb500	Bombs	500 kg bomb	500 kg bomb	1956	1958			Swedish Armed Forces	✓ 1 aircraft	Bomb
+swe_ls_bomb600	Bombs	600 kg bomb	600 kg bomb	1950	1952			Swedish Armed Forces	✓ 1 aircraft	Bomb
+usn_walleye	Bombs	AGM-62	AGM-62A	1967	1969			Skyhawk Emporium - A-4s "R" Us	✓ 2 aircraft	Bomb
+usn_walleye2	Bombs	AGM-62	AGM-62B	1974	1976		1975	Sea Power (base game)	✓ 4 aircraft	Bomb
+usn_agm-62e	Bombs	AGM-62	AGM-62E	1975	1977			US Naval Aviation	✓ 3 aircraft	Bomb
+plaaf_bbm2	Bombs	BBM2	BBM2	2016	2018			PLAAF Aircraft Pack		Missile
+mr_viggen_bk90	Bombs	BK 90	BK 90	1997	1999		1997	Swedish Armed Forces	✓ 1 aircraft	Bomb
+mr_gripen_bk90	Bombs	BK 90	BK 90	1997	1999			Swedish Armed Forces	✓ 3 aircraft	Bomb
+raf_bl755	Bombs	BL755	BL755	1972	1974		1972	Sea Power (base game)	✓ 26 aircraft	Bomb
+spa_bme-330	Bombs	BME-330	BME-330	1990	1992		1968	Spanish Navy Mod (Cold War) (alias of usn_rockeye)	✓ 7 aircraft	Bomb
+spa_bmep-330	Bombs	BMEP-330	BMEP-330	1990	1992		1968	Spanish Navy Mod (Cold War) (alias of usn_rockeye)	✓ 7 aircraft	Bomb
+spa_br-125	Bombs	BR-125	BR-125	1978	1980			Spanish Navy Mod (Cold War) (alias of usn_mk-82); target copy unconfirmed	✓ 1 aircraft	Bomb
+spa_br-250	Bombs	BR-250	BR-250	1978	1980			Spanish Navy Mod (Cold War) (alias of usn_mk-82); target copy unconfirmed	✓ 5 aircraft	Bomb
+spa_br-500	Bombs	BR-500	BR-500	1982	1984			Spanish Navy Mod (Cold War) (alias of usn_mk-83); target copy unconfirmed	✓ 6 aircraft	Bomb
+spa_brp-250	Bombs	BRP-250	BRP-250	1978	1980			Spanish Navy Mod (Cold War) (alias of usn_mk-82); target copy unconfirmed	✓ 5 aircraft	Bomb
+spa_brps-250	Bombs	BRPS-250	BRPS-250	2000	2002			Spanish Navy Mod (Cold War) (alias of usn_mk-82); target copy unconfirmed	✓ 5 aircraft	Bomb
+spa_brps-500	Bombs	BRPS-500	BRPS-500					Spanish Navy Mod (Cold War) (alias of usn_mk-83); target copy unconfirmed	✓ 6 aircraft	Bomb
+usn_rockeye	Bombs	CBU-100	CBU-100	1968	1970		1968	Sea Power (base game)	✓ 35 aircraft	Bomb
+usaf_cbu-24	Bombs	CBU-24	CBU-24	1966	1967		1965	Sea Power (base game)	✓ 2 aircraft	Bomb
+wp_fab-1500_m54	Bombs	FAB-1500	FAB-1500 M-54	1954	1956			Sea Power (base game)	✓ 10 aircraft	Bomb
+wp_fab-250	Bombs	FAB-250	FAB-250 M-62	1962	1964			Sea Power (base game)	✓ 49 aircraft	Bomb
+wp_fab-3000_m54	Bombs	FAB-3000	FAB-3000 M-54	1954	1956			Sea Power (base game)	✓ 6 aircraft	Bomb
+wp_fab-500_m54	Bombs	FAB-500	FAB-500 M-54	1954	1956			Sea Power (base game)	✓ 49 aircraft	Bomb
+wp_fab-500	Bombs	FAB-500	FAB-500 M-62	1962	1964			Sea Power (base game)	✓ 49 aircraft	Bomb
+wp_fab-9000_m54	Bombs	FAB-9000	FAB-9000 M-54	1954	1956			Sea Power (base game)	✓ 3 aircraft	Bomb
+plaaf_gb-1000	Bombs	GB-1000	GB-1000	2012	2014			PLAAF Aircraft Pack	✓ 2 aircraft	Bomb
+plaaf_gb-250	Bombs	GB-250	GB-250	2012	2014			PLAAF Aircraft Pack	✓ 3 aircraft	Bomb
+plaaf_gb-3	Bombs	GB-3	GB-3	2012	2014			PLAAF Aircraft Pack	✓ 4 aircraft	Missile
+plaaf_gb-500	Bombs	GB-500	GB-500	2017	2019			PLAAF Aircraft Pack	✓ 3 aircraft	Bomb
+usn_gbu-10	Bombs	GBU-10	GBU-10/B	1976	1978		1977	Sea Power (base game)	✓ 25 aircraft	Bomb
+usn_gbu-12	Bombs	GBU-12	GBU-12/B	1976	1978		1977	Sea Power (base game)	✓ 47 aircraft	Bomb
+fr_gbu-12	Bombs	GBU-12	GBU-12/B	1976	1978			French Air Force	✓ 21 aircraft	Bomb
+usn_gbu-12d	Bombs	GBU-12	GBU-12D	1976	1978			Italian Navy mod	✓ 49 aircraft (copy unconfirmed)	Bomb
+usn_gbu-12d	Bombs	GBU-12	GBU-12D	1976	1978			US Naval Aviation	✓ 49 aircraft (copy unconfirmed)	Bomb
+uav_gbu-12d	Bombs	GBU-12	GBU-12D	1976	1978			French Air Force	✓ 1 aircraft	Bomb
+usaf_gbu-15	Bombs	GBU-15	GBU-15	1985	1987		1985	Sea Power (base game)	✓ 2 aircraft	Bomb
+usn_gbu-16	Bombs	GBU-16	GBU-16/B	1976	1978		1977	Sea Power (base game)	✓ 26 aircraft	Bomb
+usaf_gbu-2	Bombs	GBU-2	GBU-2	1968	1970		1968	Sea Power (base game)	✓ 4 aircraft	Bomb
+usn_gbu-24	Bombs	GBU-24	GBU-24	1983	1985			US Naval Aviation	✓ 12 aircraft (copy unconfirmed)	Bomb
+usn_gbu-24	Bombs	GBU-24	GBU-24	1983	1985	1983	1986	Sea Power (base game)	✓ 12 aircraft (copy unconfirmed)	Bomb
+fr_gbu-24	Bombs	GBU-24	GBU-24	1983	1985			French Air Force	✓ 35 aircraft	Bomb
+usn_gbu-31v1	Bombs	GBU-31	GBU-31(V)1	1998	2001			US Naval Aviation	✓ 18 aircraft	Missile
+usn_gbu-31v4	Bombs	GBU-31	GBU-31(V)4	1999	2001			US Naval Aviation	✓ 18 aircraft	Missile
+usn_gbu-32v2	Bombs	GBU-32	GBU-32(V)2	2002	2004			US Naval Aviation	✓ 11 aircraft	Missile
+usn_gbu-39	Bombs	GBU-39	GBU-39	2006	2008			US Naval Aviation	✓ 2 aircraft	Missile
+mr_gripen_gbu39	Bombs	GBU-39	GBU-39	2006	2008			Swedish Armed Forces	✓ 2 aircraft	Missile
+uav_gbu-49	Bombs	GBU-49	GBU-49	2007	2009			French Air Force	✓ 1 aircraft	Bomb
+mr_gripen_gbu49	Bombs	GBU-49	GBU-49	2007	2009			Swedish Armed Forces	✓ 2 aircraft	Bomb
+fr_gbu-49	Bombs	GBU-49	GBU-49	2007	2009			French Air Force	✓ 2 aircraft	Bomb
+usn_gbu-53	Bombs	GBU-53	GBU-53	2020	2022			US Naval Aviation	✓ 8 aircraft	Missile
+usn_gbu-75_jdam_lr	Bombs	GBU-75	GBU-75	2026	2028			US Naval Aviation	✓ 5 aircraft	Missile
+su_kab-1500kr	Bombs	KAB-1500	KAB-1500Kr	1996	1998		1985	Sukhoi Su-27	✓ 3 aircraft	Bomb
+plaaf_kab-1500kr	Bombs	KAB-1500	KAB-1500Kr	1996	1998			PLAAF Aircraft Pack	✓ 1 aircraft	Bomb
+wp_kab-500l	Bombs	KAB-500	KAB-500L	1976	1979			Sea Power (base game)	✓ 10 aircraft	Bomb
+am_kb44	Bombs	KB 44	KB 44	1984	1986			Euromod - Main Pack	✓ 2 aircraft	Bomb
+plaaf_ls-6_500_zc	Bombs	LS-6	LS-6 500kg (ER)	2014	2016			PLAAF Aircraft Pack	✓ 11 aircraft	Missile
+plaaf_ls-6_250	Bombs	LS-6	LS-6/250	2019	2021			PLAAF Aircraft Pack	✓ 6 aircraft	Missile
+plaaf_ls-6_500	Bombs	LS-6	LS-6/500	2010	2012			PLAAF Aircraft Pack	✓ 11 aircraft	Missile
+mr_viggen_m71	Bombs	m-71	m/71	1971	1973		1960	Swedish Armed Forces	✓ 2 aircraft	Bomb
+usaf_m117	Bombs	M117	M117	1955	1957		1950	Sea Power (base game)	✓ 28 aircraft	Bomb
+usaf_m118	Bombs	M118	M118	1955	1957		1950	Sea Power (base game)	✓ 2 aircraft	Bomb
+usn_mk-81	Bombs	MK 81	MK 81	1955	1957		1960	Sea Power (base game)	✓ 16 aircraft	Bomb
+usn_mk-82	Bombs	MK 82	MK 82	1955	1957			US Naval Aviation	✓ 134 aircraft (copy unconfirmed)	Bomb
+usn_mk-82	Bombs	MK 82	MK 82	1955	1957		1960	Sea Power (base game)	✓ 134 aircraft (copy unconfirmed)	Bomb
+usn_bsu-49	Bombs	MK 82	MK 82 AIR	1982	1983			US Naval Aviation	✓ 1 aircraft	Bomb
+usn_mk-82_snakeye	Bombs	MK 82	MK 82 Snakeye	1964	1966		1960	Sea Power (base game)	✓ 134 aircraft	Bomb
+usn_mk-83	Bombs	MK 83	MK 83	1955	1957			US Naval Aviation	✓ 82 aircraft (copy unconfirmed)	Bomb
+usn_mk-83	Bombs	MK 83	MK 83	1955	1957		1960	Sea Power (base game)	✓ 82 aircraft (copy unconfirmed)	Bomb
+usn_mk-84	Bombs	MK 84	MK 84	1955	1957			US Naval Aviation	✓ 57 aircraft (copy unconfirmed)	Bomb
+usn_mk-84	Bombs	MK 84	MK 84	1955	1957		1960	Sea Power (base game)	✓ 57 aircraft (copy unconfirmed)	Bomb
+wp_fab-100	Bombs	OFAB-100	OFAB-100-120	1961	1963			Sea Power (base game)	✓ 31 aircraft	Bomb
+sov_il102_fab250	Bombs	OFAB-250	OFAB-250-270	1959	1961			Warsaw Pact Air Power	✓ 2 aircraft	Bomb
+wp_rbk-250	Bombs	RBK-250	RBK-250	1960	1962			Sea Power (base game)	✓ 15 aircraft	Bomb
+wp_rbk-500	Bombs	RBK-500	RBK-500	1987	1989			Sea Power (base game)	✓ 5 aircraft	Bomb
+tsr_red_beard	Bombs	Red Beard	Red Beard	1961	1963		1962	BAC TSR-2 what-if pack	✓ 1 aircraft	Bomb
+fr_samp_t21	Bombs	SAMP Type 21	SAMP Type 21	1970	1972			Sea Power (base game)	✓ 19 aircraft	Bomb
+fr_samp_t25	Bombs	SAMP Type 25	SAMP Type 25	1970	1972			Sea Power (base game)	✓ 22 aircraft	Bomb
+swe_sb47	Bombs	sb m-47	sb m/47	1947	1949		1947	Swedish Armed Forces	✓ 1 aircraft	Bomb
+swe_sb61	Bombs	sb m-61	sb m/61	1961	1963		1961	Swedish Armed Forces	✓ 1 aircraft	Bomb
+am_stabo	Bombs	STABO	STABO	1987	1989			Euromod - Main Pack	✓ 2 aircraft	Bomb
+suicide_bomb	Bombs	Suicide bomb	Suicide bomb					Sea Power (base game)		Bomb
+pla_type-2	Bombs	Type 100	Type 100-2	1979	1981			Sea Power (base game)	✓ 5 aircraft	Bomb
+pla_type-3-250	Bombs	Type 250	Type 250-3	1993	1995			Sea Power (base game)	✓ 19 aircraft	Bomb
+plaaf_500-ⅱ	Bombs	Type 500	Type 500-2	1979	1981			PLAAF Aircraft Pack	✓ 4 aircraft	Bomb
+plaaf_500-ⅲ	Bombs	Type 500	Type 500-3	1993	1995			PLAAF Aircraft Pack	✓ 9 aircraft	Bomb
+pla_type-3-500	Bombs	Type 500	Type 500-3	1993	1995			Sea Power (base game)	✓ 8 aircraft	Bomb
+tsr_we177a	Bombs	WE.177	WE.177A	1969	1971		1966	BAC TSR-2 what-if pack	✓ 3 aircraft	Bomb
+tsr_we177b	Bombs	WE.177	WE.177B	1966	1968		1966	BAC TSR-2 what-if pack	✓ 3 aircraft	Bomb
+tsr_we177c	Bombs	WE.177	WE.177C	1973	1977		1971	BAC TSR-2 what-if pack	✓ 3 aircraft	Bomb
+rcaf_cf-18_tank_1820	Pods and racks	Fuel tanks	1817 l. Droptank	1982	1984			Canadian Armed Forces	✓ 2 aircraft	Fueltank
+plaaf_750l_fueltank	Pods and racks	Fuel tanks	750L Fuel Tank	1980	1982			PLAAF Aircraft Pack	✓ 2 aircraft	Fueltank
+pla_fueltank760	Pods and racks	Fuel tanks	760 l. Droptank	1955	1957			Sea Power (base game)	✓ 3 aircraft	Fueltank
+plaaf_800l_fueltank_j-10	Pods and racks	Fuel tanks	800 l. Droptank	2003	2005			PLAAF Aircraft Pack	✓ 2 aircraft	Fueltank
+plaaf_800l_fueltank_new	Pods and racks	Fuel tanks	800 l. Droptank (J-8F finish)	1981	1983			PLAAF Aircraft Pack	✓ 2 aircraft	Fueltank
+plaaf_800l_fueltank	Pods and racks	Fuel tanks	800 l. Droptank (J-8I finish)	1981	1983			PLAAF Aircraft Pack	✓ 3 aircraft	Fueltank
+plaaf_1400l_fueltank	Pods and racks	Fuel tanks	1400L Fuel Tank	1995	1997			PLAAF Aircraft Pack	✓ 2 aircraft	Fueltank
+plaaf_1400l_fueltank_new	Pods and racks	Fuel tanks	1400L Fuel Tank	1995	1997			PLAAF Aircraft Pack	✓ 2 aircraft	Fueltank
+plaaf_1600l_fueltank_j-10	Pods and racks	Fuel tanks	1600 l. Droptank	2003	2005			PLAAF Aircraft Pack	✓ 2 aircraft	Fueltank
+fr_tank_1170_f1	Pods and racks	Fuel tanks	1170 l. Droptank	1973	1975			Sea Power (base game)	✓ 10 aircraft	Fueltank
+gre_tank_225	Pods and racks	Fuel tanks	851L	1956	1958			Euromod-Greek Navy	✓ 2 aircraft	Fueltank
+gre_tank_300	Pods and racks	Fuel tanks	1100L	1975	1977			Euromod-Greek Navy	✓ 1 aircraft	Fueltank
+gre_tank_450	Pods and racks	Fuel tanks	1700L	1957	1959			Euromod-Greek Navy	✓ 2 aircraft	Fueltank
+hun_tank_100	Pods and racks	Fuel tanks	455 l. Droptank	1955	1957			Hawker Hunter pack	✓ 18 aircraft	Fueltank
+hun_tank_230	Pods and racks	Fuel tanks	1045 l. Droptank	1960	1962			Hawker Hunter pack	✓ 18 aircraft	Fueltank
+iriaf_tank_370_f-4e	Pods and racks	Fuel tanks	1400 l. Droptank (IRIAF)	1968	1970			Sea Power (base game)	✓ 2 aircraft	Fueltank
+iriaf_tank_600_f-4e	Pods and racks	Fuel tanks	2270 l. Droptank (IRIAF)	1968	1970			Sea Power (base game)	✓ 2 aircraft	Fueltank
+am_f104_tank	Pods and racks	Fuel tanks	1500 l. Droptank	1963	1965			Italian Navy mod	✓ 3 aircraft	Fueltank
+am_tornado_adv_tank	Pods and racks	Fuel tanks	1800 l. Droptank	1981	1983			Italian Navy mod	✓ 1 aircraft	Fueltank
+am_tornado_ids_tank	Pods and racks	Fuel tanks	1800 l. Droptank	1981	1983			Italian Navy mod	✓ 5 aircraft	Fueltank
+jasdf_tank_830_f-1	Pods and racks	Fuel tanks	830 l. Droptank	1975	1977			Sea Power (base game)	✓ 2 aircraft	Fueltank
+rnn_tank_685	Pods and racks	Fuel tanks	685 l. Cabin tank	1979	1981			Euromod-Cold War Dutch Navy	✓ 2 aircraft	Fueltank
+nl_tank_685	Pods and racks	Fuel tanks	685 l. Cabin tank	1979	1981			Euromod-South Korea Navy	✓ 2 aircraft	Fueltank
+pol_mi2urn_tank_l	Pods and racks	Fuel tanks	238 l. Tank	1967	1969			Warsaw Pact Air Power	✓ 1 aircraft	Fueltank
+pol_mi2urn_tank_r	Pods and racks	Fuel tanks	238 l. Tank	1967	1969			Warsaw Pact Air Power	✓ 1 aircraft	Fueltank
+wp_fueltank400_w	Pods and racks	Fuel tanks	400 l. Droptank	1952	1954			Sea Power (base game)	✓ 9 aircraft	Fueltank
+wp_fueltank450_w	Pods and racks	Fuel tanks	450 l. Droptank	1959	1961			Sea Power (base game)	✓ 12 aircraft	Fueltank
+wp_fueltank600_f	Pods and racks	Fuel tanks	600 l. Droptank	1960	1962			Sea Power (base game)	✓ 1 aircraft	Fueltank
+wp_fueltank800_f	Pods and racks	Fuel tanks	800 l. Droptank	1969	1971			Sea Power (base game)	✓ 14 aircraft	Fueltank
+wp_fueltank800_w	Pods and racks	Fuel tanks	800 l. Droptank	1969	1971			Sea Power (base game)	✓ 12 aircraft	Fueltank
+wp_tank_800_ko-45	Pods and racks	Fuel tanks	800 l. Droptank	1969	1971			Sea Power (base game)	✓ 3 aircraft	Fueltank
+wp_fueltank3000_w	Pods and racks	Fuel tanks	3000 l. Droptank	1973	1975			Sea Power (base game)	✓ 3 aircraft	Fueltank
+wp_tank_5280_mig-25	Pods and racks	Fuel tanks	5280 l Droptank	1970	1972			Sea Power (base game)	✓ 2 aircraft	Fueltank
+spa_tank_230_av-8s	Pods and racks	Fuel tanks	454 l. Droptank	1976	1978			Spanish Navy Mod (Cold War) (alias of usaf_tank_230_av-8a)	✓ 1 aircraft	Fueltank
+spa_sh-60b_120gal_tank	Pods and racks	Fuel tanks	455 l. Droptank	1988	1990			Spanish Navy Mod (Modern) (alias of usaf_tank_600_f-4e)	✓ 4 aircraft	Fueltank
+spa_f-104_tank	Pods and racks	Fuel tanks	645 l. Droptank	1965	1965			Spanish Navy Mod (Cold War) (alias of usaf_tank_600_f-4e)	✓ 1 aircraft	Fueltank
+spa_ef2000_fueltank	Pods and racks	Fuel tanks	1000 l. Droptank	2004	2006			Spanish Navy Mod (Modern) (alias of usaf_tank_600_f-4e)	✓ 1 aircraft	Fueltank
+spa_av-8b_tank_left	Pods and racks	Fuel tanks	1135 l. Droptank	1987	1988			Spanish Navy Mod (Modern) (alias of usaf_tank_600_f-4e)	✓ 2 aircraft	Fueltank
+spa_av-8b_tank_right	Pods and racks	Fuel tanks	1135 l. Droptank	1987	1988			Spanish Navy Mod (Modern) (alias of usaf_tank_600_f-4e)	✓ 2 aircraft	Fueltank
+spa_f-18a_fueltank	Pods and racks	Fuel tanks	1249 l. Droptank	1986	1988			Spanish Navy Mod (Modern) (alias of usaf_tank_600_f-4e)	✓ 2 aircraft	Fueltank
+spa_miii_fueltank_1300	Pods and racks	Fuel tanks	RP62 1300lt fueltank.	1970	1972			Spanish Navy Mod (Cold War) (alias of fr_tank_1170_f1)	✓ 1 aircraft	Fueltank
+spa_miii_fueltank_500	Pods and racks	Fuel tanks	RPK-10 500 l tank	1970	1972			Spanish Navy Mod (Cold War)	✗ unused	Fueltank
+spa_miii_fueltank_rpk10_l	Pods and racks	Fuel tanks	RPK-10 500 l tank	1970	1972			Spanish Navy Mod (Cold War) (alias of spa_mIII_fueltank_500)	✗ unused	Fueltank
+spa_miii_fueltank_rpk10_r	Pods and racks	Fuel tanks	RPK-10 500 l tank	1970	1972			Spanish Navy Mod (Cold War) (alias of spa_mIII_fueltank_500)	✗ unused	Fueltank
+mr_gripen_tank1100	Pods and racks	Fuel tanks	1100 l. Droptank	1996	1997			Swedish Armed Forces	✓ 3 aircraft	Fueltank
+lgt_tank_260	Pods and racks	Fuel tanks	260 gal overwing tank	1966	1968			English Electric Lightning pack	✓ 4 aircraft	Fueltank
+tsr_tank_450	Pods and racks	Fuel tanks	450 gal tank	1967	1969			BAC TSR-2 what-if pack	✓ 7 aircraft	Fueltank
+rn_tank_230_frs	Pods and racks	Fuel tanks	454 l. Droptank	1979	1981			Sea Power (base game)	✓ 1 aircraft	Fueltank
+rn_tank_230_frs1	Pods and racks	Fuel tanks	rn_tank_230_frs1	1979	1981			Sea Power (base game)	✗ unused	Fueltank
+usn_tank_60gal_sh-2	Pods and racks	Fuel tanks	227 l. Droptank	1963	1965			Sea Power (base game)	✓ 2 aircraft	Fueltank
+usaf_tank_230_av-8a	Pods and racks	Fuel tanks	454 l. Droptank	1969	1971			Sea Power (base game)	✓ 6 aircraft	Fueltank
+usaf_tank_150_f-5	Pods and racks	Fuel tanks	567 l. Droptank	1964	1966			Sea Power (base game)	✓ 5 aircraft	Fueltank
+usn_tank_150_v-19a	Pods and racks	Fuel tanks	567 l. Droptank	1964	1966			Sea Power (base game)	✓ 1 aircraft	Fueltank
+usaf_tank_150_f-5a	Pods and racks	Fuel tanks	567 l. Droptank	1964	1966			Sea Power (base game)	✓ 1 aircraft	Fueltank
+usn_sh60_tank	Pods and racks	Fuel tanks	750 l. Droptank	1984	1986			US Naval Aviation	✓ 13 aircraft	Fueltank
+usmc_tank_230_av-8b	Pods and racks	Fuel tanks	871 l. Droptank	1983	1985			Italian Navy mod	✓ 2 aircraft (copy unconfirmed)	Fueltank
+usmc_tank_230_av-8b	Pods and racks	Fuel tanks	871 l. Droptank	1983	1985			US Naval Aviation	✓ 2 aircraft (copy unconfirmed)	Fueltank
+usn_tank_267_f-14	Pods and racks	Fuel tanks	1010 l. Droptank	1972	1974			Sea Power (base game)	✓ 2 aircraft	Fueltank
+usn_tank_300_a-6	Pods and racks	Fuel tanks	1135 l. Droptank	1963	1965			Sea Power (base game)	✓ 12 aircraft	Fueltank
+usn_tank_300_a-6_c	Pods and racks	Fuel tanks	1135 l. Droptank (custom paint)	1963	1965			Sea Power (base game)	✓ 5 aircraft	Fueltank
+usn_fa-18_tank_330	Pods and racks	Fuel tanks	1250 l. Droptank	1980	1983			Sea Power (base game)	✓ 4 aircraft	Fueltank
+usaf_tank_370_f-4e	Pods and racks	Fuel tanks	1400 l. Droptank	1960	1962			Sea Power (base game)	✓ 7 aircraft	Fueltank
+usaf_tank_370_f-5	Pods and racks	Fuel tanks	1400 l. Droptank	1960	1962			Sea Power (base game)	✓ 4 aircraft	Fueltank
+usn_tank_370_f-4j	Pods and racks	Fuel tanks	1400 l. Droptank	1960	1962			Sea Power (base game)	✓ 2 aircraft	Fueltank
+usaf_tank_600_f-4e	Pods and racks	Fuel tanks	2270 l. Droptank	1960	1962			Sea Power (base game)	✓ 6 aircraft	Fueltank
+usn_tank_600_f-4j	Pods and racks	Fuel tanks	2270 l. Droptank	1960	1962			Sea Power (base game)	✓ 2 aircraft	Fueltank
+usaf_tank_610_f-15	Pods and racks	Fuel tanks	2309 l. Droptank	1974	1976			Sea Power (base game)	✓ 3 aircraft	Fueltank
+usn_tank_aero1d	Pods and racks	Fuel tanks	Aero 1D	1956	1958			Skyhawk Emporium - A-4s "R" Us	✓ 11 aircraft	Fueltank
+usn_tank_370_f-18	Pods and racks	Fuel tanks	F-18 Fuel Tanks	1980	1983			US Naval Aviation	✓ 3 aircraft	Fueltank
+usn_tank_1200_f-18	Pods and racks	Fuel tanks	F/A-18E/F Center Mount Tank	1999	2001			US Naval Aviation	✓ 2 aircraft	Fueltank
+usn_tank_610_f-18	Pods and racks	Fuel tanks	F/A-18E/F Fuel Tank	1999	2001			US Naval Aviation	✓ 10 aircraft	Fueltank
+usn_tank_280_f-14	Pods and racks	Fuel tanks	usn_tank_280_f-14	1972	1974			Sea Power (base game)	✗ unused	Fueltank
+swe_lp_pod_adrian	Pods and racks	Active electronic jamming pods	Adrian	1972	1974			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_pod_mera	Pods and racks	Active electronic jamming pods	Mera	1972	1974			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_pod_petrus	Pods and racks	Active electronic jamming pods	Petrus	1972	1974			Swedish Armed Forces	✓ 1 aircraft	Container
+usn_alq-99	Pods and racks	Active electronic jamming pods	AN/ALQ-99	1971	1973			Sea Power (base game)	✓ 2 aircraft	Container
+usn_alq-167	Pods and racks	Active electronic jamming pods	AN/ALQ-167	1980	1982			US Naval Aviation	✓ 9 aircraft	Container
+am_boz	Pods and racks	Chaff dispenser pods	BOZ chaff pod	1982	1984			Italian Navy mod	✓ 3 aircraft	Container
+swe_lp_pod_box3	Pods and racks	Chaff dispenser pods	BOX 3	1966	1968			Swedish Armed Forces	✓ 1 aircraft	Container
+plaaf_rkl-700a	Pods and racks	Defensive jamming pods	RKL-700A EW Pod	2013	2015			PLAAF Aircraft Pack	✓ 5 aircraft	Container
+wp_pod_siren_jammer_f	Pods and racks	Defensive jamming pods	SPS-141	1969	1971			Sea Power (base game)	✓ 5 aircraft	Container
+wp_pod_siren_jammer_w	Pods and racks	Defensive jamming pods	SPS-141	1969	1971			Sea Power (base game)		Container
+usaf_alq-119	Pods and racks	Defensive jamming pods	AN/ALQ-119	1972	1974			Sea Power (base game)	✓ 6 aircraft	Container
+usaf_alq-131v2+	Pods and racks	Defensive jamming pods	AN/ALQ-131	1986	1988			Euromod - Modern Royal Australian Navy Mod	✓ 1 aircraft	Container
+usmc_alq-164	Pods and racks	Defensive jamming pods	AN/ALQ-164	1991	1993			Italian Navy mod	✓ 2 aircraft (copy unconfirmed)	Container
+usmc_alq-164	Pods and racks	Defensive jamming pods	AN/ALQ-164	1991	1993			US Naval Aviation	✓ 2 aircraft (copy unconfirmed)	Container
+plaaf_h-6j_esm_pod	Pods and racks	ELINT and ESM pods	RKL-600 ESM Pod	2018	2020			PLAAF Aircraft Pack	✓ 2 aircraft	Container
+wp_fantasmagoria	Pods and racks	ELINT and ESM pods	Fantasmagoria	1982	1984			Sea Power (base game)	✓ 4 aircraft	Container
+wp_pod_tangazh_elint	Pods and racks	ELINT and ESM pods	SRS-14	1977	1979			Sea Power (base game)	✓ 4 aircraft	Container
+plaaf_kd-88_pod	Pods and racks	Guidance and data-link pods	KD-88 Data-link Pod	2006	2008			PLAAF Aircraft Pack	✓ 8 aircraft	Container
+wp_apk-9	Pods and racks	Guidance and data-link pods	APK-9	1980	1982			Sea Power (base game)	✓ 6 aircraft	Container
+wp_pod_delta_fcr	Pods and racks	Guidance and data-link pods	Delta-NG	1974	1976			Sea Power (base game)	✓ 10 aircraft	Container
+usn_pod_aww-9	Pods and racks	Guidance and data-link pods	AN/AWW-9	1975	1977			Sea Power (base game)	✓ 3 aircraft	Container
+idaf_radio_guide_pod	Pods and racks	Guidance and data-link pods	AN/ASW-55 data-link pod (Popeye / AGM-142)	1985	1987			Euromod - Modern Royal Australian Navy Mod	✓ 1 aircraft	Container
+bel_hmp-250	Pods and racks	Gun pods	FN HMP250	1985	1987			Sea Power (base game)	✓ 5 aircraft	Container
+pla_gun_pod_qjk-99_left	Pods and racks	Gun pods	QJK-99	2006	2008	2012	2016	PLAN Pack	✓ 1 aircraft	Container
+pla_gun_pod_qjk-99_right	Pods and racks	Gun pods	QJK-99	2006	2008	2012	2016	PLAN Pack	✓ 1 aircraft	Container
+fr_alouette_4xm2hb	Pods and racks	Gun pods	4 × M2HB					Sea Power (base game)	✓ 1 aircraft	Container
+fr_alouette_iii_4xm2hb	Pods and racks	Gun pods	4 × M2HB					Sea Power (base game)		Container
+wp_upk_23-250	Pods and racks	Gun pods	UPK-23-250	1971	1973			Sea Power (base game)	✓ 7 aircraft	Container
+sov_il102_upk23	Pods and racks	Gun pods	UPK-23-250	1971	1973			Warsaw Pact Air Power	✓ 1 aircraft	Container
+mr_viggen_akan55	Pods and racks	Gun pods	Akan m/55	1970	1972			Swedish Armed Forces	✓ 2 aircraft	Container
+rn_wessex_2xm2hb	Pods and racks	Gun pods	2 × M2HB					Sea Power (base game)	✓ 1 aircraft	Container
+usmc_25mm_gunpod	Pods and racks	Gun pods	GAU-12/U	1985	1987			Italian Navy mod	✓ 2 aircraft (copy unconfirmed)	Container
+usmc_25mm_gunpod	Pods and racks	Gun pods	GAU-12/U	1985	1987			US Naval Aviation	✓ 2 aircraft (copy unconfirmed)	Container
+spa_av-8b_gau12	Pods and racks	Gun pods	GAU-12/U	1985	1987	1983	1985	Spanish Navy Mod (Modern)	✓ 2 aircraft	Container
+usn_f-35_gun_pod	Pods and racks	Gun pods	GAU-22/A	2018	2020			US Naval Aviation	✓ 8 aircraft	Container
+usaf_suu-23	Pods and racks	Gun pods	SUU-23/A	1967	1969			Sea Power (base game)	✓ 3 aircraft	Container
+wp_pod_kkrm_vrecon	Pods and racks	Reconnaissance modules	KKR recon pod	1977	1979			Sea Power (base game)	✓ 4 aircraft	Container
+wp_pod_rfk-t_vrecon	Pods and racks	Reconnaissance modules	Recon pod	1977	1979			Sea Power (base game)	✓ 11 aircraft	Container
+mr_gripen_spk39	Pods and racks	Reconnaissance modules	SPK 39	2006	2008			Swedish Armed Forces	✓ 2 aircraft	Container
+usn_pod_tarps_late	Pods and racks	Reconnaissance modules	TARPS Pod	1996	1998			US Naval Aviation	✓ 1 aircraft	Container
+usn_d-704	Pods and racks	Refueling units	D-704 Refueling Pod	1957	1959			Sea Power (base game)	✓ 21 aircraft	Fueltank
+raaf_aas-38	Pods and racks	Sensor and acquisition pods	AN/AAS-38	1991	1993			Euromod - Modern Royal Australian Navy Mod	✓ 1 aircraft	Container
+plaaf_yings-iii	Pods and racks	Sensor and acquisition pods	YINGS-III	2023	2025			PLAAF Aircraft Pack	✓ 4 aircraft	Container
+fr_tv-ct_cldp	Pods and racks	Sensor and acquisition pods	CLDP	1993	1995			French Air Force	✓ 1 aircraft	Container
+am_cldp	Pods and racks	Sensor and acquisition pods	CLDP	1993	1995			Italian Navy mod	✓ 1 aircraft	Container
+spa_litening	Pods and racks	Sensor and acquisition pods	Litening	1994	1996			Spanish Navy Mod (Modern) (alias of usaf_alq-119)	✓ 2 aircraft	Container
+mr_gripen_litening	Pods and racks	Sensor and acquisition pods	Litening	1994	1996			Swedish Armed Forces	✓ 2 aircraft	Container
+usaf_aaq-28_litening	Pods and racks	Sensor and acquisition pods	Litening	1994	1996			Italian Navy mod	✓ 1 aircraft	Container
+usn_aaq-28_litening	Pods and racks	Sensor and acquisition pods	Litening	1994	1996			US Naval Aviation	✓ 2 aircraft	Container
+usaf_pave_spike	Pods and racks	Sensor and acquisition pods	AN/AVQ-23	1974	1976			Sea Power (base game)	✓ 9 aircraft	Container
+plaaf_j-10_bombx2_pyl	Pods and racks	Bomb racks	2-bomb rack	2004	2006			PLAAF Aircraft Pack	✓ 2 aircraft	Container
+plaaf_j-10c_gb-3_3	Pods and racks	Bomb racks	3-bomb rack	2018	2020			PLAAF Aircraft Pack	✓ 1 aircraft	Container
+plaaf_4xgj	Pods and racks	Bomb racks	4-bomb rack	2015	2017			PLAAF Aircraft Pack	✓ 3 aircraft	Container
+plaaf_mer_ls-6_250_6	Pods and racks	Bomb racks	MER	1996	1998			PLAAF Aircraft Pack	✓ 3 aircraft	Container
+plaaf_mer_ls-6_500_4l	Pods and racks	Bomb racks	MER	1996	1998			PLAAF Aircraft Pack	✓ 3 aircraft	Container
+plaaf_mer_ls-6_500_4r	Pods and racks	Bomb racks	MER	1996	1998			PLAAF Aircraft Pack	✓ 3 aircraft	Container
+plaaf_mer_type-3-250_6	Pods and racks	Bomb racks	MER	1996	1998			PLAAF Aircraft Pack	✓ 9 aircraft	Container
+plaaf_ter_gb-250_3	Pods and racks	Bomb racks	TER	2017	2019			PLAAF Aircraft Pack	✓ 2 aircraft	Container
+plaaf_ter_gb-3_3	Pods and racks	Bomb racks	TER	2017	2019			PLAAF Aircraft Pack	✓ 2 aircraft	Container
+wp_ua	Pods and racks	Bomb racks	BD3-UMK2B	1970	1974			Sea Power (base game)	✓ 8 aircraft	Container
+mbd_pyl_ofab-100	Pods and racks	Bomb racks	MBD3-U6-68	1968	1970			PLAAF Aircraft Pack	✓ 2 aircraft	Container
+swe_lp_a_strike_1	Pods and racks	Bomb racks	Twin bomb pylon (A 32A)	1950	1952			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strike_3	Pods and racks	Bomb racks	Twin bomb pylon (A 32A)	1950	1952			Swedish Armed Forces	✓ 1 aircraft	Container
+mr_viggen_m71_rack4	Pods and racks	Bomb racks	4-bomb rack	1971	1973			Swedish Armed Forces	✓ 2 aircraft	Container
+swe_lp_a_strikelight_1	Pods and racks	Bomb racks	4-bomb rack	1971	1973			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikelight_3	Pods and racks	Bomb racks	4-bomb rack	1971	1973			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikelight100_1	Pods and racks	Bomb racks	4-bomb rack	1971	1973			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikelight100_3	Pods and racks	Bomb racks	4-bomb rack	1971	1973			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikelightearly_1	Pods and racks	Bomb racks	Bomb pylon (A 32A)	1947	1949			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikelightearly_2	Pods and racks	Bomb racks	Bomb pylon (A 32A)	1947	1949			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikelightearly_3	Pods and racks	Bomb racks	Bomb pylon (A 32A)	1947	1949			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikelightearly_4	Pods and racks	Bomb racks	Bomb pylon (A 32A)	1947	1949			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikelightearly_5	Pods and racks	Bomb racks	Bomb pylon (A 32A)	1947	1949			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikelightearly_6	Pods and racks	Bomb racks	Bomb pylon (A 32A)	1947	1949			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikelightearly_7	Pods and racks	Bomb racks	Bomb pylon (A 32A)	1947	1949			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikelightearly_8	Pods and racks	Bomb racks	Bomb pylon (A 32A)	1947	1949			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikeheavy_1	Pods and racks	Bomb racks	Bomb pylon (A 32A)	1947	1949			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikeheavy_5	Pods and racks	Bomb racks	Bomb pylon (A 32A)	1947	1949			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikelongrange_1	Pods and racks	Bomb racks	Bomb pylon (A 32A)	1947	1949			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_strikelongrange_5	Pods and racks	Bomb racks	Bomb pylon (A 32A)	1947	1949			Swedish Armed Forces	✓ 1 aircraft	Container
+usn_gbu-39_quad	Pods and racks	Bomb racks	BRU-61/A	2006	2008			US Naval Aviation	✓ 2 aircraft	Container
+usn_bru-61a_storm	Pods and racks	Bomb racks	BRU-61/A	2006	2008			US Naval Aviation	✓ 4 aircraft	Container
+usn_gbu-53_quad	Pods and racks	Bomb racks	BRU-61/A	2006	2008			US Naval Aviation	✓ 2 aircraft	Container
+mr_gripen_e_gbu39_bru61s	Pods and racks	Bomb racks	BRU-61/A	2006	2008			Swedish Armed Forces	✓ 1 aircraft	Container
+mr_gripen_gbu39_bru61	Pods and racks	Bomb racks	BRU-61/A	2006	2008			Swedish Armed Forces	✓ 2 aircraft	Container
+usn_mer_rockeye_6	Pods and racks	Bomb racks	MER	1964	1966			Sea Power (base game)	✓ 1 aircraft	Container
+usn_mer_mk82_6	Pods and racks	Bomb racks	MER	1964	1966			Sea Power (base game)	✓ 7 aircraft	Container
+usn_mer_mk82_snakeye_6	Pods and racks	Bomb racks	MER	1964	1966			Sea Power (base game)	✓ 1 aircraft	Container
+usn_mer	Pods and racks	Bomb racks	MER (bare rack)	1964	1966			Sea Power (base game) (no gameplay values)		
+usn_ter_mk82_3	Pods and racks	Bomb racks	TER	1965	1967			Sea Power (base game)	✓ 10 aircraft	Container
+usn_ter_mk82_snakeye_3	Pods and racks	Bomb racks	TER	1965	1967			Sea Power (base game)	✓ 8 aircraft	Container
+usn_ter_gbu12	Pods and racks	Bomb racks	TER (3 × GBU-12)	1965	1967			Sea Power (base game)		Container
+usn_ter_mk83_3	Pods and racks	Bomb racks	TER (3 × Mk 83)	1965	1967			Sea Power (base game)		Container
+usn_ter	Pods and racks	Bomb racks	TER (bare rack)	1965	1967			Sea Power (base game) (no gameplay values)		
+gre_hvar_rack	Pods and racks	Launch rails	HVAR rails	1949	1951			Euromod-Greek Navy	✓ 1 aircraft	Container
+sov_mi24d_9m17_twin	Pods and racks	Launch rails	9M17P twin rail	1973	1975			Warsaw Pact Air Power	✓ 1 aircraft	Container
+sov_mi8tv_9m17_twin	Pods and racks	Launch rails	9M17P twin rail	1973	1975			Warsaw Pact Air Power	✓ 1 aircraft	Container
+wp_at-6_rack	Pods and racks	Launch rails	9M114 twin rail	1976	1978			Sea Power (base game)	✓ 1 aircraft	Container
+wp_aku-58	Pods and racks	Launch rails	AKU-58	1980	1982			Sea Power (base game)	✓ 2 aircraft	Container
+swe_lp_rb04c	Pods and racks	Launch rails	Rb 04C pylon (A 32A)	1961	1963			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_rb04d	Pods and racks	Launch rails	Rb 04D pylon (A 32A)	1969	1971			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_rb24	Pods and racks	Launch rails	Rb 24 launch rail (J 32B)	1960	1962			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_cas_1	Pods and racks	Launch rails	Rocket rails (A 32A)	1951	1953			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_cas_2	Pods and racks	Launch rails	Rocket rails (A 32A)	1951	1953			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_cas_3	Pods and racks	Launch rails	Rocket rails (A 32A)	1951	1953			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_cas_4	Pods and racks	Launch rails	Rocket rails (A 32A)	1951	1953			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_casr_1	Pods and racks	Launch rails	Rocket rails (A 32A)	1951	1953			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_casr_2	Pods and racks	Launch rails	Rocket rails (A 32A)	1951	1953			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_casr_3	Pods and racks	Launch rails	Rocket rails (A 32A)	1951	1953			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_casr_4	Pods and racks	Launch rails	Rocket rails (A 32A)	1951	1953			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_antishipheavy_1	Pods and racks	Launch rails	Rocket rails (A 32A)	1951	1953			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_antishipheavy_2	Pods and racks	Launch rails	Rocket rails (A 32A)	1951	1953			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_antishipheavy_3	Pods and racks	Launch rails	Rocket rails (A 32A)	1951	1953			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_antishipheavy_5	Pods and racks	Launch rails	Rocket rails (A 32A)	1951	1953			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_antishipheavy_6	Pods and racks	Launch rails	Rocket rails (A 32A)	1951	1953			Swedish Armed Forces	✓ 1 aircraft	Container
+swe_lp_a_antishipheavy_7	Pods and racks	Launch rails	Rocket rails (A 32A)	1951	1953			Swedish Armed Forces	✓ 1 aircraft	Container
+mr_gripen_brimstone_rail	Pods and racks	Launch rails	Brimstone launcher	2005	2005			Swedish Armed Forces	✓ 2 aircraft	Container
+usn_lau-117	Pods and racks	Launch rails	LAU-117/A	1988	1990			Sea Power (base game) (no gameplay values)		
+usn_lau-118	Pods and racks	Launch rails	LAU-118/A	1983	1985			Sea Power (base game) (no gameplay values)		
+usmc_quad_tow	Pods and racks	Launch rails	TOW quad launcher (AH-1)	1978	1980			Sea Power (base game) (no gameplay values)		
+rcn_pod_crv7_he	Pods and racks	Rocket and missile pods	LAU-5003 (CRV7 HE)	1978	1980			Canadian Armed Forces	✓ 12 aircraft	Container
+rcn_pod_crv7_ap	Pods and racks	Rocket and missile pods	LAU-5003 (CRV7 SAP)	1978	1981			Canadian Armed Forces	✓ 12 aircraft	Container
+rnzaf_lau-5003	Pods and racks	Rocket and missile pods	LAU-5003 (variant not stated)					Skyhawk Emporium - A-4s "R" Us	✓ 3 aircraft	Container
+plaaf_hf-6	Pods and racks	Rocket and missile pods	HF-6	2002	2004			PLAAF Aircraft Pack	✓ 7 aircraft	Container
+plaaf_hf-14	Pods and racks	Rocket and missile pods	HF-14	2019	2021			PLAAF Aircraft Pack	✓ 4 aircraft	Container
+plaaf_hf-20_hs-90	Pods and racks	Rocket and missile pods	HF-20 (HS-90)	2019	2021			PLAAF Aircraft Pack	✓ 2 aircraft	Container
+plaaf_hf-20	Pods and racks	Rocket and missile pods	HF-20 (90-I)	2019	2021			PLAAF Aircraft Pack	✓ 2 aircraft	Container
+fr_type155_sneb	Pods and racks	Rocket and missile pods	Matra Type 155	1966	1968			Sea Power (base game)	✓ 32 aircraft	Container
+wp_b8m-1	Pods and racks	Rocket and missile pods	B-8M1	1982	1984			Sea Power (base game)	✓ 24 aircraft	Container
+sov_il102_b13l	Pods and racks	Rocket and missile pods	B-13L	1983	1985			Warsaw Pact Air Power	✓ 1 aircraft	Container
+wp_oro-57k	Pods and racks	Rocket and missile pods	ORO-57K	1955	1957			Sea Power (base game)	✓ 6 aircraft	Container
+wp_s-25_pod	Pods and racks	Rocket and missile pods	PU-O-25	1975	1977			Sea Power (base game)	✓ 6 aircraft	Container
+sov_yak28pp_ub16_chaff	Pods and racks	Rocket and missile pods	UB-16-57UM (S-5P chaff)	1966	1968			Warsaw Pact Air Power	✓ 1 aircraft	Container
+wp_ub-16-57	Pods and racks	Rocket and missile pods	UB-16-57	1960	1962			Sea Power (base game)	✓ 17 aircraft	Container
+wp_ub-16-57kv	Pods and racks	Rocket and missile pods	UB-16-57UV/UMV (helicopter)	1968	1970			Sea Power (base game)	✓ 5 aircraft	Container
+wp_ub-16-57um	Pods and racks	Rocket and missile pods	UB-16-57UM	1966	1968			Sea Power (base game)	✓ 3 aircraft	Container
+sov_mi24d_ub32	Pods and racks	Rocket and missile pods	UB-32	1968	1970			Warsaw Pact Air Power	✓ 1 aircraft	Container
+sov_mi8tv_ub32	Pods and racks	Rocket and missile pods	UB-32	1968	1970			Warsaw Pact Air Power	✓ 1 aircraft	Container
+wp_ub-32-57	Pods and racks	Rocket and missile pods	UB-32	1968	1970			PLAAF Aircraft Pack	✓ 1 aircraft	Container
+wp_ub-32	Pods and racks	Rocket and missile pods	UB-32	1968	1970			Ulyanovsk	✓ 2 aircraft	Container
+mr_viggen_m70_pod	Pods and racks	Rocket and missile pods	Raketkapsel m/70	1970	1972			Swedish Armed Forces	✓ 3 aircraft	Container
+mr_gripen_m70_pod	Pods and racks	Rocket and missile pods	Raketkapsel m/70	1970	1972			Swedish Armed Forces	✓ 3 aircraft	Container
+lgt_rocket_pack	Pods and racks	Rocket and missile pods	2 in rocket pack (22)	1968	1970			English Electric Lightning pack	✓ 2 aircraft	Container
+f4d_aero6a	Pods and racks	Rocket and missile pods	Aero 6A rocket pod (7)	1954	1956			Douglas F4D Skyray	✓ 1 aircraft	Container
+f4d_aero7a	Pods and racks	Rocket and missile pods	Aero 7A rocket pod (19)	1956	1958			Douglas F4D Skyray	✓ 1 aircraft	Container
+usn_lau-3a	Pods and racks	Rocket and missile pods	LAU-3/A	1966	1968			Sea Power (base game)	✓ 26 aircraft	Container
+usn_lau-3a_apache	Pods and racks	Rocket and missile pods	LAU-3/A	1966	1968			Euromod - Modern US Navy	✓ 1 aircraft	Container
+usa_lau-3a_apache	Pods and racks	Rocket and missile pods	LAU-3/A	1966	1968			Euromod - Modern Royal Australian Navy Mod	✓ 1 aircraft	Container
+usn_lau-10a	Pods and racks	Rocket and missile pods	LAU-10A/A	1957	1959			Sea Power (base game)	✓ 35 aircraft	Container
+usn_lau-33	Pods and racks	Rocket and missile pods	LAU-33/A	1964	1966			F-8 Crusader		Container
+usn_lau-33	Pods and racks	Rocket and missile pods	LAU-33/A	1964	1966			Sea Power (base game)		Container
+usn_lau-35	Pods and racks	Rocket and missile pods	LAU-35/A	1964	1966			Sea Power (base game)		Container
+adf_lau-68	Pods and racks	Rocket and missile pods	LAU-68	1969	1971			French Helicopter Package	✓ 1 aircraft (copy unconfirmed)	Container
+adf_lau-68	Pods and racks	Rocket and missile pods	LAU-68	1969	1971			Euromod - Modern Royal Australian Navy Mod	✓ 1 aircraft (copy unconfirmed)	Container
+usn_lau-68	Pods and racks	Rocket and missile pods	LAU-68D/A	1985	1987			Sea Power (base game)	✓ 17 aircraft	Container
+usn_pod_m260	Pods and racks	Rocket and missile pods	M260	1989	1991			Sea Power (base game)	✓ 1 aircraft	Container
+usn_agr-20b_apache	Pods and racks	Rocket and missile pods	M260 (APKWS II)	2012	2014			Euromod - Modern Royal Australian Navy Mod	✓ 1 aircraft	Container
+usn_lau-3a_apkws	Pods and racks	Rocket and missile pods	M261 (APKWS II)	2012	2014			Euromod - Modern Royal Australian Navy Mod	✓ 2 aircraft	Container
+mr_viggen_m70	Rockets	13.5 cm m-70	13.5 cm m/70	1973	1975		1957	Swedish Armed Forces		AerialRocket
+mr_gripen_m70	Rockets	13.5 cm m-70	13.5 cm m/70	1973	1975			Swedish Armed Forces		AerialRocket
+plaaf_130-ⅱ_rocket	Rockets	130-2 FFAR	130-2 FFAR	2002	2004			PLAAF Aircraft Pack		AerialRocket
+lgt_2in_rocket	Rockets	2 in rocket	2 in rocket	1959	1961		1960	English Electric Lightning pack		AerialRocket
+f4d_ffar_mk4	Rockets	2.75 in FFAR	2.75 in FFAR MK 4	1953	1954		1953	Douglas F4D Skyray		AerialRocket
+gre_hvar	Rockets	5 in HVAR	5 in HVAR	1952	1953			Euromod-Greek Navy		AerialRocket
+plaaf_90-ⅰ_rocket	Rockets	90-1 FFAR	90-1 FFAR	2002	2004			PLAAF Aircraft Pack		AerialRocket
+rcn_crv7_he	Rockets	CRV7	CRV7 (HE)	1979	1981	1970	1972	Canadian Armed Forces		AerialRocket
+rcn_crv7_ap	Rockets	CRV7	CRV7 (SAP)	1979	1981	1971	1973	Canadian Armed Forces		AerialRocket
+rnzaf_crv7	Rockets	CRV7	CRV7 (SAP)	1979	1981			Skyhawk Emporium - A-4s "R" Us		AerialRocket
+adf_fz90	Rockets	FZ90 70 mm	FZ90 70 mm	2004	2006			French Helicopter Package	✗ outdated French Helicopter Package copy (sidelined, Dec 12 rule). Byte-identical to the Euromod RAN copy (sha1 95e5193d) but wins load order (#20 vs #102)	AerialRocket
+adf_fz90	Rockets	FZ90 70 mm	FZ90 70 mm	2004	2006			Euromod - Modern Royal Australian Navy Mod		AerialRocket
+swe_ls_rak180	Rockets	hpsrak m-49B	hpsrak m/49B	1955	1957			Swedish Armed Forces		AerialRocket
+usn_hydra	Rockets	Hydra 70	Hydra 70	1986	1986			Sea Power (base game)		AerialRocket
+swe_ls_rak145	Rockets	psrak m-49B	psrak m/49B	1955	1957		1955	Swedish Armed Forces		AerialRocket
+sov_il102_s13	Rockets	S-13	S-13	1983	1985			Warsaw Pact Air Power		AerialRocket
+wp_s-24	Rockets	S-24	S-24	1960	1964			Sea Power (base game)	✓ 21 aircraft	AerialRocket
+wp_s-25	Rockets	S-25	S-25	1975	1977			Sea Power (base game)		AerialRocket
+wp_s-5	Rockets	S-5	S-5	1955	1957			Sea Power (base game)		AerialRocket
+sov_mi24d_s5	Rockets	S-5	S-5M	1959	1960			Warsaw Pact Air Power		AerialRocket
+sov_mi8tv_s5	Rockets	S-5	S-5M	1959	1960			Warsaw Pact Air Power		AerialRocket
+wp_s-8	Rockets	S-8	S-8KOM	1986	1988			Sea Power (base game)		AerialRocket
+fr_sneb	Rockets	SNEB	SNEB	1955	1957			French Helicopter Package	✗ outdated French Helicopter Package copy (sidelined, Dec 12 rule). While that mod is enabled (load order #20) its file replaces the base fr_sneb for every carrier: Power 3 vs 6, max range 1 vs 2.2 nm, no FOCDate, Hydra meshes	AerialRocket
+fr_sneb	Rockets	SNEB	SNEB	1955	1957		1955	Sea Power (base game)	✓ 1 aircraft (base game copy is the primary)	AerialRocket
+swe_ls_srak15	Rockets	srak m-51	srak m/51	1951	1953		1955	Swedish Armed Forces		AerialRocket
+usn_zuni	Rockets	Zuni	Zuni	1958	1959		1957	Sea Power (base game)	✓ 1 aircraft	AerialRocket
+alm_g-alfea	Sonobuoys	G-ALFEA	G-ALFEA	2022	2024	2022	2024	Aircraft Loadout Manager (alias of rn_ssq-926)	✓ 2 aircraft	Sonobuoy
+alm_hqs-12	Sonobuoys	HQS-12	HQS-12	1982	1984	1982	1984	Aircraft Loadout Manager (alias of usn_ssq-41b)	✓ 1 aircraft	Sonobuoy
+alm_hqs-13b	Sonobuoys	HQS-13	HQS-13B	1986	1988	1986	1988	Aircraft Loadout Manager (alias of usn_ssq-53b)	✓ 1 aircraft	Sonobuoy
+alm_hqs-13d	Sonobuoys	HQS-13	HQS-13D	1999	2001	1999	2001	Aircraft Loadout Manager (alias of usn_ssq-53d); target copy unconfirmed	✓ 2 aircraft	Sonobuoy
+alm_hqs-13f	Sonobuoys	HQS-13	HQS-13F	2006	2008	2006	2008	Aircraft Loadout Manager (alias of usn_ssq-53f); target copy unconfirmed	✓ 2 aircraft	Sonobuoy
+alm_hqs-13g-1	Sonobuoys	HQS-13	HQS-13G-1	2010	2012	2010	2012	Aircraft Loadout Manager (alias of usn_ssq-53g)	✓ 2 aircraft	Sonobuoy
+alm_hqs-13h	Sonobuoys	HQS-13	HQS-13H	2022	2024	2022	2024	Aircraft Loadout Manager (alias of usn_ssq-53h)	✓ 2 aircraft	Sonobuoy
+alm_hqs-32	Sonobuoys	HQS-32	HQS-32	1983	1985	1983	1985	Aircraft Loadout Manager (alias of usn_ssq-47)	✓ 1 aircraft	Sonobuoy
+alm_hqs-33	Sonobuoys	HQS-33	HQS-33	1985	1987	1985	1987	Aircraft Loadout Manager (alias of usn_ssq-62)	✓ 1 aircraft	Sonobuoy
+alm_hqs-33b	Sonobuoys	HQS-33	HQS-33B	1999	2001	1999	2001	Aircraft Loadout Manager (alias of usn_ssq-62b)	✓ 1 aircraft	Sonobuoy
+alm_hqs-33c	Sonobuoys	HQS-33	HQS-33C	2003	2005	2003	2005	Aircraft Loadout Manager (alias of usn_ssq-62c); target copy unconfirmed	✓ 2 aircraft	Sonobuoy
+alm_hqs-33d	Sonobuoys	HQS-33	HQS-33D	2009	2011	2009	2011	Aircraft Loadout Manager (alias of usn_ssq-62c); target copy unconfirmed	✓ 2 aircraft	Sonobuoy
+alm_hqs-6	Sonobuoys	HQS-6	HQS-6A	1970	1972	1970	1972	Aircraft Loadout Manager (alias of usn_ssq-41b)	✓ 1 aircraft	Sonobuoy
+alm_hqs-6b	Sonobuoys	HQS-6	HQS-6B	1979	1981	1979	1981	Aircraft Loadout Manager (alias of usn_ssq-41b)	✓ 1 aircraft	Sonobuoy
+alm_hqs-7	Sonobuoys	HQS-7	HQS-7	1971	1973	1971	1973	Aircraft Loadout Manager (alias of usn_ssq-41)	✓ 1 aircraft	Sonobuoy
+alm_hqs-8	Sonobuoys	HQS-8	HQS-8	1971	1973	1971	1973	Aircraft Loadout Manager (alias of usn_ssq-41)	✓ 1 aircraft	Sonobuoy
+alm_hqs-9	Sonobuoys	HQS-9	HQS-9	1971	1973	1971	1973	Aircraft Loadout Manager (alias of usn_ssq-41)	✓ 1 aircraft	Sonobuoy
+alm_mk1c	Sonobuoys	MK 1	Mk 1C	1961	1963	1961	1963	Aircraft Loadout Manager (alias of usn_ssq-41)	✓ 1 aircraft	Sonobuoy
+alm_rgb-1	Sonobuoys	RGB-1	RGB-1	1969	1971	1969	1971	Aircraft Loadout Manager (alias of wp_rgb-1)	✓ 1 aircraft	Sonobuoy
+wp_rgb-1	Sonobuoys	RGB-1	RGB-1	1969	1971			Sea Power (base game)	✓ 4 aircraft	Sonobuoy
+alm_rgb-1a	Sonobuoys	RGB-1	RGB-1A	1980	1982	1980	1982	Aircraft Loadout Manager (alias of wp_rgb-1)	✓ 2 aircraft	Sonobuoy
+alm_rgb-15	Sonobuoys	RGB-15	RGB-15	1980	1982	1980	1982	Aircraft Loadout Manager (alias of wp_rgb-15_sonobuoy)	✓ 2 aircraft	Sonobuoy
+wp_rgb-15_sonobuoy	Sonobuoys	RGB-15	RGB-15	1980	1982			Sea Power (base game)	✓ 1 aircraft	Sonobuoy
+alm_rgb-16	Sonobuoys	RGB-16	RGB-16	1993	1995	1993	1995	Aircraft Loadout Manager (alias of wp_rgb-75_sonobuoy)	✓ 3 aircraft	Sonobuoy
+alm_rgb-16mk	Sonobuoys	RGB-16	RGB-16MK	2016	2018	2016	2018	Aircraft Loadout Manager (alias of wp_rgb-75_sonobuoy)	✓ 3 aircraft	Sonobuoy
+alm_rgb-2	Sonobuoys	RGB-2	RGB-2	1969	1971	1969	1971	Aircraft Loadout Manager (alias of wp_rgb-2)	✓ 4 aircraft	Sonobuoy
+wp_rgb-2	Sonobuoys	RGB-2	RGB-2	1969	1971			Sea Power (base game)		Sonobuoy
+alm_rgb-25	Sonobuoys	RGB-25	RGB-25	1980	1982	1980	1982	Aircraft Loadout Manager (alias of wp_rgb-25_sonobuoy)	✓ 1 aircraft	Sonobuoy
+wp_rgb-25_sonobuoy	Sonobuoys	RGB-25	RGB-25	1980	1982			Sea Power (base game)	✓ 1 aircraft	Sonobuoy
+alm_rgb-25b	Sonobuoys	RGB-25	RGB-25B	1989	1991	1989	1991	Aircraft Loadout Manager (alias of wp_rgb-25_sonobuoy)	✓ 2 aircraft	Sonobuoy
+alm_rgb-25k	Sonobuoys	RGB-25	RGB-25K	1980	1982	1980	1982	Aircraft Loadout Manager (alias of wp_rgb-25_sonobuoy)	✓ 2 aircraft	Sonobuoy
+alm_rgb-26	Sonobuoys	RGB-26	RGB-26	1993	1995	1993	1995	Aircraft Loadout Manager (alias of wp_rgb-25_sonobuoy)	✓ 1 aircraft	Sonobuoy
+alm_rgb-3	Sonobuoys	RGB-3	RGB-3	1969	1971	1969	1971	Aircraft Loadout Manager (alias of wp_rgb-3)	✓ 1 aircraft	Sonobuoy
+wp_rgb-3	Sonobuoys	RGB-3	RGB-3	1969	1971			Sea Power (base game)	✓ 3 aircraft	Sonobuoy
+alm_rgb-36	Sonobuoys	RGB-36	RGB-36	1993	1995	1993	1995	Aircraft Loadout Manager (alias of wp_rgb-55_sonobuoy)	✓ 1 aircraft	Sonobuoy
+alm_rgb-41	Sonobuoys	RGB-41	RGB-41	2006	2008	2006	2008	Aircraft Loadout Manager (alias of wp_rgb-75_sonobuoy)	✓ 2 aircraft	Sonobuoy
+alm_rgb-48	Sonobuoys	RGB-48	RGB-48	2006	2008	2006	2008	Aircraft Loadout Manager (alias of wp_rgb-25_sonobuoy)	✓ 2 aircraft	Sonobuoy
+alm_rgb-55a	Sonobuoys	RGB-55	RGB-55A	1980	1982	1980	1982	Aircraft Loadout Manager (alias of wp_rgb-55_sonobuoy)	✓ 2 aircraft	Sonobuoy
+wp_rgb-55_sonobuoy	Sonobuoys	RGB-55	RGB-55A	1980	1982			Sea Power (base game)	✓ 1 aircraft	Sonobuoy
+alm_rgb-75	Sonobuoys	RGB-75	RGB-75	1980	1982	1980	1982	Aircraft Loadout Manager (alias of wp_rgb-75_sonobuoy)	✓ 3 aircraft	Sonobuoy
+wp_rgb-75_sonobuoy	Sonobuoys	RGB-75	RGB-75	1980	1982			Sea Power (base game)	✓ 1 aircraft	Sonobuoy
+alm_rgb-n	Sonobuoys	RGB-N	RGB-N	1955	1957	1955	1957	Aircraft Loadout Manager (alias of wp_rgb-nm1)	✓ 3 aircraft	Sonobuoy
+alm_rgb-nm	Sonobuoys	RGB-N	RGB-NM	1961	1963	1961	1963	Aircraft Loadout Manager (alias of wp_rgb-nm1)	✓ 5 aircraft	Sonobuoy
+alm_rgb-nm-1	Sonobuoys	RGB-N	RGB-NM-1	1973	1975	1973	1975	Aircraft Loadout Manager (alias of wp_rgb-nm1)	✓ 5 aircraft	Sonobuoy
+wp_rgb-nm1	Sonobuoys	RGB-N	RGB-NM-1	1973	1975			Sea Power (base game)	✓ 6 aircraft	Sonobuoy
+alm_skf-1	Sonobuoys	SKF-1	SKF-1	1975	1977	1975	1977	Aircraft Loadout Manager (alias of plan_skf-1)	✓ 1 aircraft	Sonobuoy
+plan_skf-1	Sonobuoys	SKF-1	SKF-1	1975	1977		1975	Sea Power (base game)	✓ 1 aircraft	Sonobuoy
+plan_skf-12	Sonobuoys	SKF-12	SKF-12			1990	1995	PLAN Pack	✓ 1 aircraft	Sonobuoy
+plan_skf-14	Sonobuoys	SKF-14	SKF-14			1995	2000	PLAN Pack	✓ 1 aircraft	Sonobuoy
+plan_skf-15	Sonobuoys	SKF-15	SKF-15			1998	2003	PLAN Pack	✓ 1 aircraft	Sonobuoy
+plan_skf-16	Sonobuoys	SKF-16	SKF-16			2002	2008	PLAN Pack	✓ 3 aircraft	Sonobuoy
+plan_skf-18	Sonobuoys	SKF-18	SKF-18			2006	2012	PLAN Pack	✓ 2 aircraft	Sonobuoy
+alm_skf-2	Sonobuoys	SKF-2	SKF-2	1980	1982	1980	1982	Aircraft Loadout Manager (alias of plan_skf-2)	✓ 1 aircraft	Sonobuoy
+plan_skf-2	Sonobuoys	SKF-2	SKF-2	1980	1982		1980	Sea Power (base game)	✓ 1 aircraft	Sonobuoy
+plan_skf-20	Sonobuoys	SKF-20	SKF-20			2010	2015	PLAN Pack	✓ 3 aircraft	Sonobuoy
+alm_ssq-101	Sonobuoys	SSQ-101	AN/SSQ-101	2001	2003	2001	2003	Aircraft Loadout Manager (alias of usn_ssq-101); target copy unconfirmed	✓ 11 aircraft	Sonobuoy
+alm_ssq-101a	Sonobuoys	SSQ-101	AN/SSQ-101A	2010	2012	2010	2012	Aircraft Loadout Manager (alias of usn_ssq-101); target copy unconfirmed	✓ 12 aircraft	Sonobuoy
+usn_ssq-101	Sonobuoys	SSQ-101	AN/SSQ-101A	2010	2012			Euromod - Main Pack	✓ 4 aircraft (copy unconfirmed)	Sonobuoy
+usn_ssq-101	Sonobuoys	SSQ-101	AN/SSQ-101A	2010	2012	1999	2005	Sea Power (base game)	✓ 4 aircraft (copy unconfirmed)	Sonobuoy
+alm_ssq-101b	Sonobuoys	SSQ-101	AN/SSQ-101B	2018	2020	2018	2020	Aircraft Loadout Manager (alias of usn_ssq-101); target copy unconfirmed	✓ 11 aircraft	Sonobuoy
+alm_ssq-101c	Sonobuoys	SSQ-101	AN/SSQ-101C	2026	2028	2026	2028	Aircraft Loadout Manager (alias of usn_ssq-101); target copy unconfirmed	✓ 1 aircraft	Sonobuoy
+alm_ssq-125b	Sonobuoys	SSQ-125	AN/SSQ-125B	2026	2028	2026	2028	Aircraft Loadout Manager (alias of usn_ssq-62g)	✓ 1 aircraft	Sonobuoy
+alm_ssq-2	Sonobuoys	SSQ-2	AN/SSQ-2B	1951	1956		1956	Aircraft Loadout Manager (alias of usn_ssq-41)	✓ 8 aircraft	Sonobuoy
+alm_ssq-23	Sonobuoys	SSQ-23	AN/SSQ-23A	1957	1959	1957	1959	Aircraft Loadout Manager (alias of usn_ssq-41)		Sonobuoy
+alm_ssq-23b	Sonobuoys	SSQ-23	AN/SSQ-23B	1961	1963	1961	1963	Aircraft Loadout Manager (alias of usn_ssq-41)	✓ 3 aircraft	Sonobuoy
+alm_ssq-28	Sonobuoys	SSQ-28	AN/SSQ-28	1960	1962	1960	1962	Aircraft Loadout Manager (alias of usn_ssq-41)	✓ 2 aircraft	Sonobuoy
+alm_ssq-41	Sonobuoys	SSQ-41	AN/SSQ-41	1965	1967	1965	1967	Aircraft Loadout Manager (alias of usn_ssq-41)	✓ 15 aircraft	Sonobuoy
+usn_ssq-41	Sonobuoys	SSQ-41	AN/SSQ-41	1965	1967		1965	Sea Power (base game)	✓ 36 aircraft	Sonobuoy
+alm_ssq-41a	Sonobuoys	SSQ-41	AN/SSQ-41A	1971	1973	1971	1973	Aircraft Loadout Manager (alias of usn_ssq-41)	✓ 11 aircraft	Sonobuoy
+alm_ssq-41b	Sonobuoys	SSQ-41	AN/SSQ-41B	1975	1977	1975	1977	Aircraft Loadout Manager (alias of usn_ssq-41b)	✓ 24 aircraft	Sonobuoy
+usn_ssq-41b	Sonobuoys	SSQ-41	AN/SSQ-41B	1975	1977			Euromod - Main Pack		Sonobuoy
+alm_ssq-41n	Sonobuoys	SSQ-41	AN/SSQ-41N	1975	1977	1975	1977	Aircraft Loadout Manager (alias of usn_ssq-41b)	✓ 8 aircraft	Sonobuoy
+usn_ssq-47	Sonobuoys	SSQ-47	AN/SSQ-47	1968	1970		1968	Sea Power (base game)	✓ 28 aircraft	Sonobuoy
+alm_ssq-47a	Sonobuoys	SSQ-47	AN/SSQ-47A	1968	1970	1968	1970	Aircraft Loadout Manager (alias of usn_ssq-47)	✓ 19 aircraft	Sonobuoy
+alm_ssq-47b	Sonobuoys	SSQ-47	AN/SSQ-47B	1975	1977	1975	1977	Aircraft Loadout Manager (alias of usn_ssq-47)	✓ 13 aircraft	Sonobuoy
+alm_ssq-48	Sonobuoys	SSQ-48	AN/SSQ-48	1965	1967	1965	1967	Aircraft Loadout Manager (alias of usn_ssq-41)	✓ 2 aircraft	Sonobuoy
+alm_ssq-50	Sonobuoys	SSQ-50	AN/SSQ-50A	1969	1971	1969	1971	Aircraft Loadout Manager (alias of usn_ssq-47)	✓ 6 aircraft	Sonobuoy
+alm_ssq-53	Sonobuoys	SSQ-53	AN/SSQ-53	1968	1970	1968	1970	Aircraft Loadout Manager (alias of usn_ssq-53)	✓ 9 aircraft	Sonobuoy
+usn_ssq-53	Sonobuoys	SSQ-53	AN/SSQ-53	1968	1970	1972	1980	Sea Power (base game)	✓ 37 aircraft	Sonobuoy
+spa_ssq-53	Sonobuoys	SSQ-53	AN/SSQ-53	1968	1970	1972	1980	Spanish Navy Mod (Modern) (alias of usn_ssq-53)	✓ 4 aircraft	Sonobuoy
+alm_ssq-53a	Sonobuoys	SSQ-53	AN/SSQ-53A	1974	1976	1974	1976	Aircraft Loadout Manager (alias of usn_ssq-53)	✓ 13 aircraft	Sonobuoy
+alm_ssq-53b	Sonobuoys	SSQ-53	AN/SSQ-53B	1981	1983	1981	1983	Aircraft Loadout Manager (alias of usn_ssq-53b)	✓ 36 aircraft	Sonobuoy
+usn_ssq-53b	Sonobuoys	SSQ-53	AN/SSQ-53B	1981	1983			Euromod - Main Pack	✓ 5 aircraft	Sonobuoy
+alm_ssq-53d	Sonobuoys	SSQ-53	AN/SSQ-53D	1989	1991	1989	1991	Aircraft Loadout Manager (alias of usn_ssq-53d); target copy unconfirmed	✓ 29 aircraft	Sonobuoy
+usn_ssq-53d	Sonobuoys	SSQ-53	AN/SSQ-53D	1989	1991			Euromod - Main Pack	✓ 7 aircraft (copy unconfirmed)	Sonobuoy
+usn_ssq-53d	Sonobuoys	SSQ-53	AN/SSQ-53D	1989	1991			US Naval Aviation	✓ 7 aircraft (copy unconfirmed)	Sonobuoy
+alm_kan-ssq-53d	Sonobuoys	SSQ-53	AN/SSQ-53D	1989	1991	2015	2017	Aircraft Loadout Manager (alias of usn_ssq-53d); target copy unconfirmed	✓ 1 aircraft	Sonobuoy
+alm_ssq-53e	Sonobuoys	SSQ-53	AN/SSQ-53E	1998	2000	1998	2000	Aircraft Loadout Manager (alias of usn_ssq-53d); target copy unconfirmed	✓ 10 aircraft	Sonobuoy
+alm_ssq-53f	Sonobuoys	SSQ-53	AN/SSQ-53F	2000	2002	2000	2002	Aircraft Loadout Manager (alias of usn_ssq-53f); target copy unconfirmed	✓ 26 aircraft	Sonobuoy
+usn_ssq-53f	Sonobuoys	SSQ-53	AN/SSQ-53F	2000	2002			Euromod - Main Pack	✓ 11 aircraft (copy unconfirmed)	Sonobuoy
+usn_ssq-53f	Sonobuoys	SSQ-53	AN/SSQ-53F	2000	2002			US Naval Aviation	✓ 11 aircraft (copy unconfirmed)	Sonobuoy
+alm_ssq-53g	Sonobuoys	SSQ-53	AN/SSQ-53G	2017	2019	2017	2019	Aircraft Loadout Manager (alias of usn_ssq-53g)	✓ 38 aircraft	Sonobuoy
+usn_ssq-53g	Sonobuoys	SSQ-53	AN/SSQ-53G	2017	2019			Euromod - Main Pack		Sonobuoy
+alm_ssq-53h	Sonobuoys	SSQ-53	AN/SSQ-53H	2024	2026	2024	2026	Aircraft Loadout Manager (alias of usn_ssq-53h)	✓ 22 aircraft	Sonobuoy
+usn_ssq-53h	Sonobuoys	SSQ-53	AN/SSQ-53H	2024	2026			Euromod - Main Pack	✓ 12 aircraft	Sonobuoy
+alm_ssq-530	Sonobuoys	SSQ-530	AN/SSQ-530	1980	1982	1980	1982	Aircraft Loadout Manager (alias of usn_ssq-53b)	✓ 1 aircraft	Sonobuoy
+alm_ssq-62	Sonobuoys	SSQ-62	AN/SSQ-62	1980	1983	1980	1983	Aircraft Loadout Manager (alias of usn_ssq-62)	✓ 7 aircraft	Sonobuoy
+usn_ssq-62	Sonobuoys	SSQ-62	AN/SSQ-62	1980	1983	1980	1983	Sea Power (base game)	✓ 34 aircraft	Sonobuoy
+spa_ssq-62	Sonobuoys	SSQ-62	AN/SSQ-62	1980	1983	1980	1983	Spanish Navy Mod (Modern) (alias of usn_ssq-62)	✓ 4 aircraft	Sonobuoy
+alm_ssq-62a	Sonobuoys	SSQ-62	AN/SSQ-62A	1981	1983	1981	1983	Aircraft Loadout Manager (alias of usn_ssq-62)	✓ 5 aircraft	Sonobuoy
+alm_ssq-62b	Sonobuoys	SSQ-62	AN/SSQ-62B	1982	1984	1982	1984	Aircraft Loadout Manager (alias of usn_ssq-62b)	✓ 28 aircraft	Sonobuoy
+usn_ssq-62b	Sonobuoys	SSQ-62	AN/SSQ-62B	1982	1984			Euromod - Main Pack	✓ 5 aircraft	Sonobuoy
+alm_ssq-62c	Sonobuoys	SSQ-62	AN/SSQ-62C	1995	1997	1995	1997	Aircraft Loadout Manager (alias of usn_ssq-62c); target copy unconfirmed	✓ 22 aircraft	Sonobuoy
+usn_ssq-62c	Sonobuoys	SSQ-62	AN/SSQ-62C	1995	1997			Euromod - Main Pack	✓ 6 aircraft (copy unconfirmed)	Sonobuoy
+usn_ssq-62c	Sonobuoys	SSQ-62	AN/SSQ-62C	1995	1997			US Naval Aviation	✓ 6 aircraft (copy unconfirmed)	Sonobuoy
+alm_ssq-62d	Sonobuoys	SSQ-62	AN/SSQ-62D	1997	1999	1997	1999	Aircraft Loadout Manager (alias of usn_ssq-62c); target copy unconfirmed	✓ 12 aircraft	Sonobuoy
+usn_ssq-62d	Sonobuoys	SSQ-62	AN/SSQ-62D	1997	1999			Euromod - Modern Royal Australian Navy Mod	✓ 1 aircraft	Sonobuoy
+alm_ssq-62e	Sonobuoys	SSQ-62	AN/SSQ-62E	1999	2001	1999	2001	Aircraft Loadout Manager (alias of usn_ssq-62e); target copy unconfirmed	✓ 41 aircraft	Sonobuoy
+usn_ssq-62e	Sonobuoys	SSQ-62	AN/SSQ-62E	1999	2001			Euromod - Main Pack	✓ 9 aircraft (copy unconfirmed)	Sonobuoy
+usn_ssq-62e	Sonobuoys	SSQ-62	AN/SSQ-62E	1999	2001			US Naval Aviation	✓ 9 aircraft (copy unconfirmed)	Sonobuoy
+alm_ssq-62f	Sonobuoys	SSQ-62	AN/SSQ-62F	2016	2018	2016	2018	Aircraft Loadout Manager (alias of usn_ssq-62f)	✓ 24 aircraft	Sonobuoy
+usn_ssq-62f	Sonobuoys	SSQ-62	AN/SSQ-62F	2016	2018			Euromod - Main Pack		Sonobuoy
+alm_ssq-62g	Sonobuoys	SSQ-62	AN/SSQ-62G	2024	2026	2024	2026	Aircraft Loadout Manager (alias of usn_ssq-62g)	✓ 19 aircraft	Sonobuoy
+usn_ssq-62g	Sonobuoys	SSQ-62	AN/SSQ-62G	2024	2026			Euromod - Main Pack	✓ 12 aircraft	Sonobuoy
+alm_ssq-75	Sonobuoys	SSQ-75	AN/SSQ-75	1993	1995	1993	1995	Aircraft Loadout Manager (alias of usn_ssq-75)	✓ 2 aircraft	Sonobuoy
+alm_ssq-77	Sonobuoys	SSQ-77	AN/SSQ-77	1980	1982	1980	1982	Aircraft Loadout Manager (alias of usn_ssq-77)	✓ 6 aircraft	Sonobuoy
+usn_ssq-77	Sonobuoys	SSQ-77	AN/SSQ-77	1980	1982	1980	1986	Sea Power (base game)	✓ 23 aircraft	Sonobuoy
+alm_ssq-77a	Sonobuoys	SSQ-77	AN/SSQ-77A	1981	1983	1981	1983	Aircraft Loadout Manager (alias of usn_ssq-77)	✓ 12 aircraft	Sonobuoy
+alm_ssq-77b	Sonobuoys	SSQ-77	AN/SSQ-77B	1989	1991	1989	1991	Aircraft Loadout Manager (alias of usn_ssq-77b)	✓ 17 aircraft	Sonobuoy
+usn_ssq-77b	Sonobuoys	SSQ-77	AN/SSQ-77B	1989	1991			Euromod - Main Pack	✓ 1 aircraft	Sonobuoy
+alm_ssq-77c	Sonobuoys	SSQ-77	AN/SSQ-77C	2004	2006	2004	2006	Aircraft Loadout Manager (alias of usn_ssq-77c)	✓ 19 aircraft	Sonobuoy
+usn_ssq-77c	Sonobuoys	SSQ-77	AN/SSQ-77C	2004	2006			Euromod - Main Pack	✓ 5 aircraft	Sonobuoy
+alm_ssq-801	Sonobuoys	SSQ-801	SSQ-801A Barra	1980	1982	1980	1982	Aircraft Loadout Manager (alias of usn_ssq-41)	✓ 5 aircraft	Sonobuoy
+ran_ssq-801	Sonobuoys	SSQ-801	SSQ-801A Barra	1980	1982			Euromod - Modern Royal Australian Navy Mod	✓ 3 aircraft	Sonobuoy
+ran_ssq-801b	Sonobuoys	SSQ-801	SSQ-801B Barra	1996	1998			Euromod - Modern Royal Australian Navy Mod	✓ 3 aircraft	Sonobuoy
+alm_ssq-904	Sonobuoys	SSQ-904	SSQ-904	1982	1984	1982	1984	Aircraft Loadout Manager (alias of rn_ssq-904)	✓ 4 aircraft	Sonobuoy
+rn_ssq-904	Sonobuoys	SSQ-904	SSQ-904	1982	1984		1982	Euromod - Main Pack	✓ 3 aircraft	Sonobuoy
+rn_ssq-906	Sonobuoys	SSQ-906	SSQ-906	1989	1991		1989	Euromod - Main Pack	✓ 4 aircraft	Sonobuoy
+alm_ssq-906g	Sonobuoys	SSQ-906	SSQ-906G	2010	2012	2010	2012	Aircraft Loadout Manager (alias of rn_ssq-906g)	✓ 4 aircraft	Sonobuoy
+rn_ssq-906g	Sonobuoys	SSQ-906	SSQ-906G	2010	2012		2010	Euromod - Main Pack	✓ 4 aircraft	Sonobuoy
+alm_ssq-926	Sonobuoys	SSQ-926	SSQ-926	2019	2021	2019	2021	Aircraft Loadout Manager (alias of rn_ssq-926)	✓ 2 aircraft	Sonobuoy
+rn_ssq-926	Sonobuoys	SSQ-926	SSQ-926	2019	2021		2002	Euromod - Main Pack	✓ 2 aircraft	Sonobuoy
+rn_ssq-954	Sonobuoys	SSQ-954	SSQ-954				1986	Euromod - Main Pack		Sonobuoy
+alm_ssq-955a	Sonobuoys	SSQ-955	SSQ-955	1999	2000	1999	2000	Aircraft Loadout Manager (alias of rn_ssq-955)	✓ 2 aircraft	Sonobuoy
+rn_ssq-955	Sonobuoys	SSQ-955	SSQ-955	1999	2000		2004	Euromod - Main Pack	✓ 2 aircraft	Sonobuoy
+alm_ssq-955b	Sonobuoys	SSQ-955	SSQ-955B	2012	2014	2012	2014	Aircraft Loadout Manager (alias of rn_ssq-955b)	✓ 3 aircraft	Sonobuoy
+rn_ssq-955b	Sonobuoys	SSQ-955	SSQ-955B	2012	2014		2012	Euromod - Main Pack	✓ 3 aircraft	Sonobuoy
+alm_ssq-963a	Sonobuoys	SSQ-963	SSQ-963A	1979	1981	1979	1981	Aircraft Loadout Manager (alias of rn_ssq-963a)	✓ 1 aircraft	Sonobuoy
+rn_ssq-963a	Sonobuoys	SSQ-963	SSQ-963A	1979	1981		1979	Euromod - Main Pack	✓ 1 aircraft	Sonobuoy
+alm_ssq-963b	Sonobuoys	SSQ-963	SSQ-963B	1984	1986	1984	1986	Aircraft Loadout Manager (alias of rn_ssq-963b)	✓ 3 aircraft	Sonobuoy
+rn_ssq-963b	Sonobuoys	SSQ-963	SSQ-963B	1984	1986		1984	Euromod - Main Pack	✓ 3 aircraft	Sonobuoy
+alm_ssq-963c	Sonobuoys	SSQ-963	SSQ-963C	1997	1999	1997	1999	Aircraft Loadout Manager (alias of rn_ssq-963c)	✓ 4 aircraft	Sonobuoy
+rn_ssq-963c	Sonobuoys	SSQ-963	SSQ-963C	1997	1999		1997	Euromod - Main Pack	✓ 3 aircraft	Sonobuoy
+alm_ssq-963d	Sonobuoys	SSQ-963	SSQ-963D	2004	2006	2004	2006	Aircraft Loadout Manager (alias of rn_ssq-963d)	✓ 5 aircraft	Sonobuoy
+rn_ssq-963d	Sonobuoys	SSQ-963	SSQ-963D	2004	2006		2004	Euromod - Main Pack	✓ 3 aircraft	Sonobuoy
+sov_m4_45-36nu	Torpedoes	45-36ANU	45-36ANU	1949	1951		1936	Warsaw Pact Air Power	✓ 1 aircraft	Torpedo
+sov_il28_45-36nu	Torpedoes	45-36ANU	45-36ANU	1949	1951		1936	Warsaw Pact Air Power	✓ 1 aircraft	Torpedo
+mm_a244_air	Torpedoes	A.244	A.244	1975	1977		1975	Euromod - Main Pack	✓ 8 aircraft	Torpedo
+mm_a244s_air	Torpedoes	A.244	A.244/S	1982	1984		1984	Euromod - Main Pack	✓ 8 aircraft · second A.244/S id (Euromod - Main Pack): GuidanceType 10, FOC 1984; Italian aircraft (mm_ab212, mm_br1150, mm_sh-3, mgp_ab212, mgp_ash-3d)	Torpedo
+it_a-244s_air	Torpedoes	A.244	A.244/S	1982	1984		1984	Sea Power (base game)	✓ 7 aircraft · base-game id: GuidanceType 7, FOC 1984, Mk 44 model. Carriers include usn_p-2h, usn_s-2e and rn_lynx_has2, though the USA and UK never used A.244/S	Torpedo
+mm_a244s_mod1_air	Torpedoes	A.244	A.244/S M1	1987	1989		1987	Euromod - Main Pack	✓ 8 aircraft	Torpedo
+wp_apr-2	Torpedoes	APR-2	APR-2	1976	1978			Sea Power (base game)		Torpedo
+wp_at-1	Torpedoes	AT-1	AT-1	1963	1965			Sea Power (base game)	✓ 4 aircraft	Torpedo
+wp_at-2	Torpedoes	AT-2	AT-2M	1972	1974			Sea Power (base game)	✓ 3 aircraft · no IOC/FOC in the file (ALM reads 0/0); sheet AT-2M dates 1972/1974	Torpedo
+usn_mk13	Torpedoes	MK 13	Mk-13	1938	1940		1936	Sea Power (base game)	✓ 1 aircraft	Torpedo
+rcn_mk30_air	Torpedoes	MK 30	Mk 30	1954	1956		1954	Canadian Armed Forces	✓ 6 aircraft	Torpedo
+spa_mk43_mod3_air	Torpedoes	MK 43	Mk-43 M3	1955	1957	1951	1953	Spanish Navy Mod (Cold War) (alias of usn_mk44_air)	✓ 1 aircraft (spa_s-55) · alias of usn_mk44_air, but sets its own Mk 43 mass, dates (1951/1953), Power, speeds, seeker and model; only unset fields come from Mk 44	Torpedo
+rcn_mk43_air	Torpedoes	MK 43	Mk NC 43 Mod 3	1958	1960		1951	Canadian Armed Forces	✓ 8 aircraft	Torpedo
+usn_mk44_air	Torpedoes	MK 44	MK 44	1957	1959		1959	Sea Power (base game)	✓ 48 aircraft	Torpedo
+usn_mk46_mod0_air	Torpedoes	MK 46	MK 46 M0	1965	1967		1966	Euromod - Main Pack		Torpedo
+usn_mk46_mod1_air	Torpedoes	MK 46	MK 46 M1	1967	1969		1968	Euromod - Main Pack		Torpedo
+usn_mk46_air	Torpedoes	MK 46	MK 46 M2	1972	1975	1967	1970	Sea Power (base game)	✓ 67 aircraft · game dates 1967/1970 fit Mod 0/1, not Mod 2 (sheet 1972/1975); model usn_mk46_mod2. 56 aircraft carry it in the ALM build scan Dec 15	Torpedo
+usn_mk46_5_air	Torpedoes	MK 46	MK 46 M5	1979	1984			Euromod - Main Pack	✓ 67 aircraft · second Mod 5 id (Euromod - Main Pack): no dates (ALM reads 0/0); only be_nh90 uses it	Torpedo
+usn_mk46_mod5_air	Torpedoes	MK 46	MK 46 M5	1979	1984	1979	1984	Sea Power (base game)	✓ 67 aircraft · main Mod 5 id (base game, 1979/1984); 40 aircraft carry it in the ALM build scan Dec 15	Torpedo
+usn_mk50_air	Torpedoes	MK 50	MK 50	1992	1994	1991	1992	Euromod - Main Pack	✓ 5 aircraft · this copy loads (Euromod - Main Pack, load order 7; ALM build scan Dec 15). Game dates 1991/1992	Torpedo
+usn_mk50_air	Torpedoes	MK 50	MK 50	1992	1994			US Naval Aviation	✗ not loaded: overridden by the Euromod - Main Pack copy (load order 7 beats 72). Differs: no dates, Power 20 (Main Pack 40)	Torpedo
+usn_mk54_air	Torpedoes	MK 54	MK 54 M0	2004	2006			Euromod - Main Pack	✓ 15 aircraft · this copy loads (Euromod - Main Pack, load order 7; ALM build scan Dec 15). No IOC/FOC in the file, so ALM reads 0/0	Torpedo
+usn_mk54_air	Torpedoes	MK 54	MK 54 M0	2004	2006			US Naval Aviation	✗ not loaded: overridden by the Euromod - Main Pack copy (load order 7 beats 72). Differs: Power 20 (Main Pack 27)	Torpedo
+usn_mk54_air	Torpedoes	MK 54	MK 54 M0	2004	2006			Euromod-South Korea Navy	✗ not loaded: overridden by the Euromod - Main Pack copy (load order 7 beats 105). Same values, no speed lines	Torpedo
+usn_mk54_1_air	Torpedoes	MK 54	MK 54 M1	2023	2025		2021	Euromod - Main Pack		Torpedo
+usn_mk54_2_air	Torpedoes	MK 54	MK 54 M2	2031	2033	2027	2028	Euromod - Main Pack	✓ 15 aircraft	Torpedo
+eu_mu_90_air	Torpedoes	MU90	MU90	2007	2009		1999	Euromod - Main Pack (alias of eu_mu_90_ship)	✓ 1 aircraft	Torpedo
+fr_mu_90_air	Torpedoes	MU90	MU90	2007	2009		1999	Euromod - Main Pack (alias of eu_mu_90_air)	✓ 4 aircraft · this copy loads (Euromod - Main Pack alias of eu_mu_90_air, load order 7; ALM build scan Dec 15)	Torpedo
+fr_mu_90_air	Torpedoes	MU90	MU90	2007	2009			French Helicopter Package	✗ not loaded: overridden by the Euromod - Main Pack copy (load order 7 beats 20). Differs: no dates, AmmoPoints 460 (608), GuidanceType 7 (10)	Torpedo
+fr_mu_90_air	Torpedoes	MU90	MU90	2007	2009			Euromod - Modern German Navy	✗ not loaded: overridden by the Euromod - Main Pack copy (load order 7 beats 102). Differs: no dates, AmmoPoints 260 (608), GuidanceType 7 (10)	Torpedo
+fr_mu90_air	Torpedoes	MU90	MU90	2007	2009		1999	Euromod - Main Pack (alias of eu_mu_90_air)		Torpedo
+it_mu_90_air	Torpedoes	MU90	MU90	2007	2009			French Helicopter Package	✓ 1 aircraft (ita_sh90) · only in the outdated French Helicopter Package; no dates (ALM reads 0/0), GuidanceType 7. Main Pack has mm_mu_90 / eu_mu_90_air	Torpedo
+mm_mu_90	Torpedoes	MU90	MU90	2007	2009		1999	Euromod - Main Pack (alias of eu_mu_90_air)	✓ 1 aircraft	Torpedo
+rn_stingray_mod0_air	Torpedoes	Stingray	Stingray M0	1983	1985		1982	Euromod - Main Pack	✓ 5 aircraft	Torpedo
+rn_stingray_air	Torpedoes	Stingray	Stingray M0	1983	1985			Euromod - Main Pack		Torpedo
+rn_stingray	Torpedoes	Stingray	Stingray M0	1983	1985			Euromod - Main Pack		Torpedo
+rn_stingray_mod1_air	Torpedoes	Stingray	Stingray M1	2006	2008		2006	Euromod - Main Pack	✓ 5 aircraft	Torpedo
+swe_torped_45	Torpedoes	Torped 45	Torped 45	1993	1995			Euromod - Main Pack		Torpedo
+swe_torped_47	Torpedoes	Torped 47	Torped 47	2022	2023			Euromod - Main Pack		Torpedo
+wp_umgt-1	Torpedoes	UMGT-1	UMGT-1	1984	1986			Sea Power (base game)	✓ 3 aircraft	Torpedo
+wp_umgt-1m	Torpedoes	UMGT-1	UMGT-1M	1991	1993			Euromod - Main Pack		Torpedo
+plan_yu-12_air	Torpedoes	Yu-12	Yu-12	2025	2027	2012	2016	PLAN Pack	✓ 4 aircraft	Torpedo
+plan_yu-12_ship	Torpedoes	Yu-12	Yu-12	2025	2027	2012	2016	PLAN Pack	✓ 4 aircraft	Torpedo
+plan_yu-7c_air	Torpedoes	Yu-7	Y-7C	2000	2002	2000	2005	PLAN Pack	✓ 3 aircraft	Torpedo
+plan_yu-7_air	Torpedoes	Yu-7	Yu-7	1994	1996	1990	1998	PLAN Pack	✓ 3 aircraft	Torpedo

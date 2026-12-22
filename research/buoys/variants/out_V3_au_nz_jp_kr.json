@@ -1,0 +1,1654 @@
+{
+ "nation_procurement": {
+  "Australia": {
+   "SSQ-801": {
+    "first_year": 1980,
+    "how": "domestic",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.defence.gov.au/news-events/news/2022-12-28/invention-seek-out-enemy-subs",
+    "quote": "The first production Barra was presented to the United Kingdom's High Commissioner for Australia in 1980",
+    "note": "Initial AWA production contract 1977; production of the original model ended mid-1994 (FI). Store ran_ssq-801."
+   },
+   "SSQ-801A": {
+    "first_year": 1982,
+    "how": "domestic",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+    "quote": "The SSQ-801A has been in service with the RAAF Lockheed P-3C Orion ASW fixed-wing aircraft and the Sikorsky Sea Hawk SH-70B since 1982.",
+    "note": "Production-standard original Barra; no separate store (use ran_ssq-801 / alm_ssq-801). 1982 applies to the P-3C; the S-70B-2 only entered service in 1988."
+   },
+   "SSQ-801B": {
+    "first_year": 1996,
+    "how": "domestic",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+    "quote": "1996 B version enters service with Royal Australian Air Force and Navy",
+    "note": "RAAF ordered 13,000 in May 1995; deliveries from Aug 1996; Australian production probably ended 2001. Store ran_ssq-801b."
+   },
+   "SSQ-981E": {
+    "first_year": 2012,
+    "how": "bought",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+    "quote": "In May 2012, Australia placed an AUD2.889 million ($3.052 million) order with Avalon Systems (a business unit of Ultra Electronics) for the SSQ-981E version.",
+    "note": "UK Ultra Barra; catalog store alm_ssq-801. FI forecast lists the Australian customer as 'Navy'."
+   },
+   "AN/SSQ-53D(3)": {
+    "first_year": 2008,
+    "how": "bought",
+    "equivalent_of": "AN/SSQ-53D",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://govmarket.com.au/contract/supply-of-an-ssq-53-d-3-sonobuoys-to-the-department-of-defence-1092133",
+    "quote": "Supply of AN/SSQ-53(D)3 Sonobuoys to the Department of Defence ... Awarded 09 Oct 2008",
+    "note": "Ultra Canada 53D derivative (catalog: use usn_ssq-53d). AusTender record via GovMarket. AusTender holds only FY2007/08 onward, so earlier Australian 53-series buys are not found."
+   },
+   "AN/SSQ-53F": {
+    "first_year": 2011,
+    "how": "bought",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://govmarket.com.au/contract/supply-of-2-500-an-ssq-53f-sonobuoys-to-the-department-of-defence-922913",
+    "quote": "Supply of 2,500 AN/SSQ-53F Sonobuoys to the Department of Defence ... Awarded 27 Apr 2011",
+    "note": "Also AN/SSQ-53F with AN/SSQ-62E (28 May 2011)."
+   },
+   "AN/SSQ-53F (GPS)": {
+    "first_year": 2011,
+    "how": "bought",
+    "equivalent_of": "AN/SSQ-53F",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://govmarket.com.au/contract/supply-of-an-ssq-53f-gps-difar-sonobuoys-to-department-of-defence-946670",
+    "quote": "Supply of AN/SSQ-53F GPS DIFAR Sonobuoys to Department of Defence ... Awarded 29 Jul 2011",
+    "source2": "https://www.tenders.gov.au/Cn/Show/053cc4f6ce5014e878babbcf75ed369b",
+    "quote2": "Sonobuoy AN/SSQ-53 GPS DIFAR ... Contract Period: 27-Aug-2013 to 28-Feb-2014",
+    "note": "Export GPS model; more 'AN/SSQ-53 GPS DIFAR' buys 2013-2015 (AusTender CN1746631, CN2169841, CN2845242). Map to usn_ssq-53f."
+   },
+   "AN/SSQ-53G": {
+    "first_year": 2018,
+    "how": "bought",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042114d0025-n0001918f2643",
+    "quote": "An/SSQ-53G (FY18) - OPN and an/SSQ-53G (FY18) - australian coop",
+    "note": "US Navy delivery order of 11 Apr 2018 with an Australian cooperative lot."
+   },
+   "AN/SSQ-62E": {
+    "first_year": 2011,
+    "how": "bought",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://govmarket.com.au/contract/supply-of-an-ssq-53f-and-an-ssq-62e-sonobuoys-to-department-of-defence-929874",
+    "quote": "Supply of AN/SSQ-53F and AN/SSQ-62E Sonobuoys to Department of Defence ... Awarded 28 May 2011",
+    "note": "Further 62E contracts 21 Dec 2011 and 18 Apr 2012 (AusTender via GovMarket)."
+   }
+  },
+  "New Zealand": {
+   "SSQ-981 (variant not stated)": {
+    "first_year": null,
+    "how": "bought",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+    "quote": "Operational with the United Kingdom and Australia/New Zealand.",
+    "note": "Barra family in RNZAF (P-3K era); variant and year not found."
+   },
+   "AN/SSQ-53 (variant not stated)": {
+    "first_year": 2026,
+    "how": "planned",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-22/html/2026-14761.htm",
+    "quote": "AN/SSQ-53 directional frequency analysis and recording sonobuoys; AN/SSQ-62 directional command activated sonobuoy system sonobuoys",
+    "note": "DSCA 26-37 (RNZN MH-60R, reported to Congress 4 Jun 2026). Not variant-specific. The P-8A notice (DSCA 17-13) lists no sonobuoys; no NZ lot found in US Navy sonobuoy orders FY14-FY26."
+   },
+   "AN/SSQ-62 (variant not stated)": {
+    "first_year": 2026,
+    "how": "planned",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-07-22/html/2026-14761.htm",
+    "quote": "AN/SSQ-53 directional frequency analysis and recording sonobuoys; AN/SSQ-62 directional command activated sonobuoy system sonobuoys",
+    "note": "As above; no variant found."
+   }
+  },
+  "Japan": {
+   "HQS-6": {
+    "first_year": null,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-41B",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "海上自衛隊のAN/APR-58ジュリー／AN/AQA-3ジェゼベル用ソノブイ。…使用深度18-305m、作動時間１／３／８時間。",
+    "source2": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+    "quote2": "ＨＱＳ－６ パッシブタイプソノブイ。ＨＱＳ－３とＨＱＳー４の両方の機能を併せ持つソノブイです。",
+    "note": "Jezebel/Julie LOFAR; 60/1000 ft depths and 1/3/8 h life match the SSQ-41B. Year not found (listed in The March No.39, 1987). Earlier passive HQS-2/3/3B/4 exist, no data."
+   },
+   "HQS-6B": {
+    "first_year": null,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-41B",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+    "quote": "ＨＱＳ－６Ｂ パッシブタイプソノブイ。落下方式が自動回転翼からパラシュートに変更され",
+    "note": "Parachute instead of rotor; dye marker removed. Year not found (museum display text)."
+   },
+   "HQS-7": {
+    "first_year": null,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-41 (long-life LOFAR)",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "海上自衛隊のAN/AQA-3ジェゼベル用ソノブイ。重量7.8kg。…作動時間８時間以上。",
+    "note": "Oki-made (Kanoya museum). Year not found."
+   },
+   "HQS-8": {
+    "first_year": null,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-41 (long-life LOFAR)",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "海上自衛隊のAN/AQA-3ジェゼベル用ソノブイ。重量8.0kg。…作動時間24時間以上。",
+    "note": "Year not found."
+   },
+   "HQS-9": {
+    "first_year": null,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-41 (long-life LOFAR)",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "海上自衛隊のAN/AQA-3ジェゼベル用ソノブイ。重量9.0kg。…作動時間60時間以上。",
+    "note": "Year not found."
+   },
+   "HQS-11": {
+    "first_year": null,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-53A/B",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "DIFARソノブイでSSQ-53A/Bの同格品。マーチ 39号(1987年）に記載あり。",
+    "note": "SSQ-53 line, listed for completeness only (not remapped). Blogger suspects a typo for HQS-12."
+   },
+   "HQS-12": {
+    "first_year": 1983,
+    "how": "domestic",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "海上自衛隊のパッシブ・ソノブイ。1983年に制式化され、HSS-2B対潜ヘリに搭載された。",
+    "source2": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote2": "沖電気製。55年度試作、56年度試験、57年度量産開始。",
+    "note": "'Type 83 sonobuoy passive II'. FY1982 production start, standardized 1983. US class not stated: museum text puts it in the passive HQS-2/3/4/6 line with a float-mounted transmitter; blog thinks the DIFAR 'HQS-11' may really be HQS-12."
+   },
+   "HQS-41": {
+    "first_year": 1983,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-77 (unconfirmed)",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "海上自衛隊のパッシブ・ソノブイ。1983年に制式化され、HSS-2B対潜ヘリに搭載された。",
+    "note": "'Type 83 sonobuoy passive I'. Blog: TRDI 50-year history describes array technology, so probably VLAD (blogger's inference)."
+   },
+   "HQS-31": {
+    "first_year": 1973,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-47",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "防衛庁の中央調達史によると昭和 48 年度から昭和 52 年度まで生産。総生産数約 3,600 本ほど。",
+    "source2": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote2": "海上自衛隊のピンガー・ソノブイ。…周波数帯域は13-21kHzの6chで、発振間隔10秒。",
+    "note": "Specs match the SSQ-47 (six CW frequencies, 10 s pings). Produced FY1973-77."
+   },
+   "HQS-31B": {
+    "first_year": 1978,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-47",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "昭和 53 年度から昭和 56 年度まで生産。総生産数約 4,200 本ほど。",
+    "note": "Produced FY1978-81."
+   },
+   "HQS-31C": {
+    "first_year": 1980,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-47",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "昭和 55 年度(1980年)から平成 2 年度(1991年)。総生産数約 10,000 本ほど",
+    "note": "Produced FY1980-91. Kanoya museum also shows an 'HQS-31CB' active buoy."
+   },
+   "HQS-32": {
+    "first_year": 1983,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-50",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "海上自衛隊のCASS…作動時間30分または60分。1983年に制式化され、HSS-2B対潜ヘリに搭載された。",
+    "source2": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote2": "CASSブイ。SSQ-50の同格品。",
+    "note": "'Type 83 high-performance sonobuoy'; procured FY1982-86, about 3,500 (blog; its '1986' for FY57 is a typo for 1982)."
+   },
+   "HQS-33": {
+    "first_year": 1985,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-62",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "DICASSブイ。防衛庁の中央調達史によると昭和60年度(1985年)から調達を始めたようだ。",
+    "source2": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote2": "海上自衛隊のDICASS用アクティブ・ソノブイ。",
+    "note": "Procurement from FY1985."
+   },
+   "HQS-33B": {
+    "first_year": 1999,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-62",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "DICASSブイ。1999年の自衛隊装備年鑑で確認できる。",
+    "note": "Earliest record, not introduction year. Listed on the JMSDF P-3C (aobamil)."
+   },
+   "HQS-33C": {
+    "first_year": 2003,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-62",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "DICASSブイ。2003年の自衛隊装備年鑑では既にこれ。",
+    "note": "Earliest record. NEC-made; listed on the P-1 (aobamil)."
+   },
+   "HQS-33D": {
+    "first_year": 2009,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-62",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www2.njss.info/offers/view/42396",
+    "quote": "ソノブイ(HQS-33D・DICASS用) - 2009年01月21日登録",
+    "note": "Earliest procurement notice (ATLA predecessor). NEC-made."
+   },
+   "HQS-35": {
+    "first_year": 2011,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-62 family (low-frequency DICASS)",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "海上自衛隊のDICASS用低周波アクティブ・ソノブイ。…GPSにより正確な投下位置を把握可能とした。",
+    "note": "Developed with the P-1; first notice 2011 (blog). NEC-made."
+   },
+   "HQS-42": {
+    "first_year": null,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-77",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "海上自衛隊のVLAD（Vertical Line Array DIFAR）。重量13.1kg。作動時間４／８時間。沖電気工業製。",
+    "note": "Year not found; aobamil cites The March No.39 (1987), so possibly in service by 1987 (unconfirmed)."
+   },
+   "HQS-42B": {
+    "first_year": 2008,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-77",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "HQS-42B 2008年の公示 2009年の公示(最終)",
+    "note": "Procurement notices 2008 and 2009 (last). NEC or Oki."
+   },
+   "HQS-43": {
+    "first_year": 2015,
+    "how": "domestic",
+    "equivalent_of": "AN/SSQ-77 (VLAD lineage per blog; officially 'high-performance DIFAR')",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www2.njss.info/offers/view/7356874",
+    "quote": "ソノブイ(HQS-43・高性能ダイファーブイ) 66EA - 2015年12月29日登録",
+    "note": "Contract 11 Mar 2016 to Oki. Developed with the P-1. The blog's '2011' date links to the 2009 HQS-42B notice, so not used."
+   }
+  },
+  "South Korea": {
+   "KAN/SSQ-53D": {
+    "first_year": 2015,
+    "how": "licensed",
+    "equivalent_of": "AN/SSQ-53D",
+    "licence_date": null,
+    "licence_production_from": "2015-12",
+    "source": "http://metanetworks.co.kr/eng/01_com/com_05.html",
+    "quote": "2015. 12 Passed inspection of the first product of SONOBUOY ( Sonic Detection Buoy ).",
+    "source2": "http://metanetworks.co.kr/eng/01_com/com_05.html",
+    "quote2": "2007. 07 Approval acheived for developing AN/SSQ-53D(sonobuoy) by korean ministry of national defence",
+    "source3": "https://contents.premium.naver.com/weaponinfor/19190411/contents/240821200909337nw",
+    "quote3": "한화 시스템 KAN/SSQ-53D mod IIIA1 DIFAR 기존 면허생산하던 메타 네트웍스에서 한화 시스템 등으로 생산 주체가 변경된 것으로 추정됩니다.",
+    "note": "Straight copy: use the US store usn_ssq-53d. Licence agreement date not found; Meta Networks (ex-Vegatech) calls it localization: MND development approval Jul 2007, Navy production approval May 2012, DAPA contract Sep 2014, first article accepted Dec 2015. Maker's catalog: 'Same as SSQ-53D(3) Performance'. Production reportedly moved to Hanwha Systems."
+   },
+   "AN/SSQ-53D": {
+    "first_year": null,
+    "how": "bought",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "http://metanetworks.co.kr/eng/01_com/com_05.html",
+    "quote": "2007. 07 Approval acheived for developing AN/SSQ-53D(sonobuoy) by korean ministry of national defence",
+    "note": "Imported 53D implied by the 2007 localization approval; ROK import start year not found."
+   },
+   "AN/SSQ-53F": {
+    "first_year": 2017,
+    "how": "bought",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://contents.premium.naver.com/weaponinfor/19190411/contents/240821200909337nw",
+    "quote": "AN/SSQ-53F DIFAR … AW-159 와일드캣 해상작전 헬기 도입과 함께 전력화된 수동음탐 소노부이입니다.",
+    "source2": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03899926615826256",
+    "quote2": "해군은 지난해 두 차례에 걸쳐 인수한 와일드캣 8대 중 4대를 이날 실전 배치했다.",
+    "note": "Fielded with the AW-159 Wildcat (8 delivered 2016, first 4 deployed 1 Feb 2017)."
+   },
+   "AN/SSQ-53G": {
+    "first_year": 2023,
+    "how": "bought",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.usaspending.gov/award/CONT_IDV_N0001919D0032_9700",
+    "quote": "FY23 ORDER FOR AN/SSQ-53G (UK), AN/SSQ-53G (ROK), AN/SSQ-53G (BAHRAIN), AN/SSQ-62F (UK), AN/SSQ-62F(ROK)",
+    "note": "FMS lot in the FY23 US Navy order of 29 Mar 2023."
+   },
+   "AN/SSQ-62F": {
+    "first_year": 2023,
+    "how": "bought",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.usaspending.gov/award/CONT_IDV_N0001919D0032_9700",
+    "quote": "FY23 ORDER FOR AN/SSQ-53G (UK), AN/SSQ-53G (ROK), AN/SSQ-53G (BAHRAIN), AN/SSQ-62F (UK), AN/SSQ-62F(ROK)",
+    "note": "FMS lot in the FY23 US Navy order of 29 Mar 2023."
+   },
+   "AN/SSQ-62E": {
+    "first_year": null,
+    "how": "bought",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://contents.premium.naver.com/weaponinfor/19190411/contents/240821200909337nw",
+    "quote": "AN/SSQ-62A/E DICASS(DIrectional Command Activated Sonobuoy System)",
+    "note": "ROKN buoy list (2024); adoption year not found."
+   },
+   "AN/SSQ-62A": {
+    "first_year": null,
+    "how": "bought",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://contents.premium.naver.com/weaponinfor/19190411/contents/240821200909337nw",
+    "quote": "AN/SSQ-62A/E DICASS(DIrectional Command Activated Sonobuoy System)",
+    "note": "ROKN buoy list (2024); year not found. No catalog key or store; nearest is the unlettered usn_ssq-62."
+   },
+   "AN/SSQ-41B": {
+    "first_year": null,
+    "how": "bought",
+    "equivalent_of": null,
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://contents.premium.naver.com/weaponinfor/19190411/contents/240821200909337nw",
+    "quote": "AN/SSQ-41B Jezebel LOFAR",
+    "note": "ROKN buoy list (2024); adoption year not found. Store usn_ssq-41b."
+   }
+  }
+ },
+ "aircraft": {
+  "jmsdf_hss-2": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41 (generic link 1979) and stock usn_ssq-41",
+     "keep_original_until": 1982,
+     "variants": [
+      {
+       "variant": "HQS-12",
+       "from": 1983,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+        "quote": "海上自衛隊のパッシブ・ソノブイ。1983年に制式化され、HSS-2B対潜ヘリに搭載された。"
+       },
+       "airframe_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+        "quote": "1983年、HQS-41パッシブ・ソノブイ型、HQS-12パッシブ・ソノブイ型、HQS-32CASSソノブイが制式化され、使用可能となっている。"
+       },
+       "store_hint": "US class not stated; museum puts it in the passive LOFAR line (usn_ssq-41b closest); if it is the DIFAR 'HQS-11', usn_ssq-53b"
+      },
+      {
+       "variant": "HQS-41",
+       "from": 1983,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+        "quote": "海上自衛隊のパッシブ・ソノブイ。1983年に制式化され、HSS-2B対潜ヘリに搭載された。"
+       },
+       "airframe_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+        "quote": "1983年、HQS-41パッシブ・ソノブイ型、HQS-12パッシブ・ソノブイ型、HQS-32CASSソノブイが制式化され、使用可能となっている。"
+       },
+       "store_hint": "probably VLAD (blog inference) -> usn_ssq-77; unconfirmed"
+      },
+      {
+       "variant": "HQS-6",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+        "quote": "海上自衛隊のAN/APR-58ジュリー／AN/AQA-3ジェゼベル用ソノブイ。…使用深度18-305m、作動時間１／３／８時間。"
+       },
+       "airframe_basis": {
+        "reasoning": "Before 1983 the HSS-2B buoy is unnamed (aobamil lists AN/AQA-5 passive buoy processing, AKT-22 relay to the DDH's OQA-201). HQS-6 is the Japanese Jezebel LOFAR of that era, but no source ties it to the HSS-2B."
+       },
+       "from_basis": "HQS-6 year not found",
+       "store_hint": "usn_ssq-41b"
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-47 (generic link 1979)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "HQS-31B",
+       "from": 1979,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+        "quote": "昭和 53 年度から昭和 56 年度まで生産。総生産数約 4,200 本ほど。"
+       },
+       "airframe_basis": {
+        "reasoning": "No source ties a pinger buoy to the HSS-2B; its documented active buoy is HQS-32 CASS from 1983."
+       },
+       "from_basis": "HSS-2B delivery Dec 1979; HQS-31B produced FY1978-81",
+       "store_hint": "usn_ssq-47"
+      },
+      {
+       "variant": "HQS-31C",
+       "from": 1980,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+        "quote": "昭和 55 年度(1980年)から平成 2 年度(1991年)。総生産数約 10,000 本ほど"
+       },
+       "airframe_basis": {
+        "reasoning": "As HQS-31B; blog guesses HQS-31C was for the P-2J."
+       },
+       "store_hint": "usn_ssq-47"
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-50 (other link, ai_lead 1982)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "HQS-32",
+       "from": 1983,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+        "quote": "CASSブイ。SSQ-50の同格品。"
+       },
+       "airframe_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+        "quote": "海上自衛隊のCASS…1983年に制式化され、HSS-2B対潜ヘリに搭載された。"
+       },
+       "store_hint": "no SSQ-50 store in catalog; ALM-made store needed"
+      }
+     ]
+    }
+   ],
+   "notes": "Only the HSS-2B (first delivered 25 Dec 1979) carried buoys: 12 chutes, data relayed by AKT-22 to the DDH's OQA-201 SDPS. HSS-2/2A had dipping sonar only. HQS-12, HQS-41 and HQS-32 were standardized in 1983 for the HSS-2B (aobamil citing Sekai no Kansen 7/2023). 1979-1982 buoy not named, so the generic SSQ-41 store is kept until 1982 as a stand-in. Japanese buoys had a 3-year storage life (Board of Audit 2006)."
+  },
+  "jmsdf_ps-1": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41 (generic link 1971)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "HQS-6",
+       "from": null,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+        "quote": "海上自衛隊のAN/APR-58ジュリー／AN/AQA-3ジェゼベル用ソノブイ。…使用深度18-305m、作動時間１／３／８時間。"
+       },
+       "airframe_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/P.html",
+        "quote": "AN/AQA-3ジェゼベル聴音装置、AN/APR-58ジュリー音響探知機、ソノブイ20個も装備。"
+       },
+       "from_basis": "HQS-6 year not found (listed 1987); PS-1 Jezebel fit from the 3rd Buildup Plan, unit service Mar 1973",
+       "store_hint": "usn_ssq-41b (specs match)"
+      },
+      {
+       "variant": "HQS-6B",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+        "quote": "ＨＱＳ－６Ｂ パッシブタイプソノブイ。落下方式が自動回転翼からパラシュートに変更され"
+       },
+       "airframe_basis": {
+        "reasoning": "Improved HQS-6; airframe tie only through HQS-6."
+       },
+       "from_basis": "not found",
+       "store_hint": "usn_ssq-41b"
+      },
+      {
+       "variant": "HQS-7",
+       "from": null,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+        "quote": "海上自衛隊のAN/AQA-3ジェゼベル用ソノブイ。重量7.8kg。…作動時間８時間以上。"
+       },
+       "airframe_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/P.html",
+        "quote": "AN/AQA-3ジェゼベル聴音装置、AN/APR-58ジュリー音響探知機、ソノブイ20個も装備。"
+       },
+       "from_basis": "not found",
+       "store_hint": "usn_ssq-41"
+      },
+      {
+       "variant": "HQS-8",
+       "from": null,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+        "quote": "海上自衛隊のAN/AQA-3ジェゼベル用ソノブイ。重量8.0kg。…作動時間24時間以上。"
+       },
+       "airframe_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/P.html",
+        "quote": "AN/AQA-3ジェゼベル聴音装置、AN/APR-58ジュリー音響探知機、ソノブイ20個も装備。"
+       },
+       "from_basis": "not found",
+       "store_hint": "usn_ssq-41"
+      },
+      {
+       "variant": "HQS-9",
+       "from": null,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+        "quote": "海上自衛隊のAN/AQA-3ジェゼベル用ソノブイ。重量9.0kg。…作動時間60時間以上。"
+       },
+       "airframe_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/P.html",
+        "quote": "AN/AQA-3ジェゼベル聴音装置、AN/APR-58ジュリー音響探知機、ソノブイ20個も装備。"
+       },
+       "from_basis": "not found",
+       "store_hint": "usn_ssq-41"
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-47 (generic link 1973, ai_lead)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "HQS-31",
+       "from": 1973,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+        "quote": "防衛庁の中央調達史によると昭和 48 年度から昭和 52 年度まで生産。総生産数約 3,600 本ほど。"
+       },
+       "airframe_basis": {
+        "reasoning": "Pinger matches SSQ-47 specs, but no source ties HQS-31 to the PS-1 (blog suggests the P-2J)."
+       },
+       "store_hint": "usn_ssq-47"
+      },
+      {
+       "variant": "HQS-31B",
+       "from": 1978,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+        "quote": "昭和 53 年度から昭和 56 年度まで生産。総生産数約 4,200 本ほど。"
+       },
+       "airframe_basis": {
+        "reasoning": "As HQS-31."
+       },
+       "store_hint": "usn_ssq-47"
+      },
+      {
+       "variant": "HQS-31C",
+       "from": 1980,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+        "quote": "昭和 55 年度(1980年)から平成 2 年度(1991年)。総生産数約 10,000 本ほど"
+       },
+       "airframe_basis": {
+        "reasoning": "As HQS-31."
+       },
+       "store_hint": "usn_ssq-47"
+      }
+     ]
+    },
+    {
+     "replaces": "stock usn_ssq-62",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "HQS-33",
+       "from": 1985,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+        "quote": "DICASSブイ。防衛庁の中央調達史によると昭和60年度(1985年)から調達を始めたようだ。"
+       },
+       "airframe_basis": {
+        "reasoning": "Weak: the PS-1's suite (AQA-3 Jezebel, APR-58 Julie) is not documented as DICASS-capable; PS-1 retired Mar 1989. Consider dropping the stock store."
+       },
+       "store_hint": "usn_ssq-62 family"
+      }
+     ]
+    }
+   ],
+   "notes": "PS-1: AN/AQA-3 Jezebel + AN/APR-58 Julie, 20 buoys; unit service from 1 Mar 1973, last retired 17 Mar 1989 (aobamil). HQS-6 is the buoy 'for AN/APR-58 Julie / AN/AQA-3 Jezebel' and HQS-7/8/9 are AQA-3 Jezebel buoys, so the processor chain is sourced but their years are not found: if they cannot be dated, keep the generic SSQ-41 link as a stand-in. Stock usn_ssq-53 is in the SSQ-53 line (not remapped); pre-1986 Japanese DIFAR candidates are HQS-11/HQS-12 (no PS-1 tie)."
+  },
+  "jmsdf_sh-60j": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-62 (generic link 1991, ai_lead)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "HQS-33",
+       "from": 1991,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+        "quote": "DICASSブイ。防衛庁の中央調達史によると昭和60年度(1985年)から調達を始めたようだ。"
+       },
+       "airframe_basis": {
+        "reasoning": "No source names the SH-60J's DICASS buoy. SH-60J: 25-tube launcher, ARR-75 receiver, data to the ship via HS-LINK."
+       },
+       "store_hint": "usn_ssq-62b closest"
+      },
+      {
+       "variant": "HQS-33B",
+       "from": 1999,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+        "quote": "DICASSブイ。1999年の自衛隊装備年鑑で確認できる。"
+       },
+       "airframe_basis": {
+        "reasoning": "As HQS-33."
+       },
+       "from_basis": "earliest record"
+      },
+      {
+       "variant": "HQS-33C",
+       "from": 2003,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+        "quote": "DICASSブイ。2003年の自衛隊装備年鑑では既にこれ。"
+       },
+       "airframe_basis": {
+        "reasoning": "As HQS-33."
+       },
+       "from_basis": "earliest record"
+      },
+      {
+       "variant": "HQS-33D",
+       "from": 2009,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www2.njss.info/offers/view/42396",
+        "quote": "ソノブイ(HQS-33D・DICASS用) - 2009年01月21日登録"
+       },
+       "airframe_basis": {
+        "reasoning": "As HQS-33."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77 (generic link 1991, ai_lead)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "HQS-42",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+        "quote": "海上自衛隊のVLAD（Vertical Line Array DIFAR）。重量13.1kg。作動時間４／８時間。沖電気工業製。"
+       },
+       "airframe_basis": {
+        "reasoning": "No source ties a VLAD buoy to the SH-60J."
+       },
+       "from_basis": "HQS-42 year not found",
+       "store_hint": "usn_ssq-77"
+      },
+      {
+       "variant": "HQS-42B",
+       "from": 2008,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+        "quote": "HQS-42B 2008年の公示 2009年の公示(最終)"
+       },
+       "airframe_basis": {
+        "reasoning": "As HQS-42."
+       },
+       "store_hint": "usn_ssq-77b/77c"
+      },
+      {
+       "variant": "HQS-43",
+       "from": 2015,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www2.njss.info/offers/view/7356874",
+        "quote": "ソノブイ(HQS-43・高性能ダイファーブイ) 66EA - 2015年12月29日登録"
+       },
+       "airframe_basis": {
+        "reasoning": "Developed with the P-1 (fixed-wing); no SH-60J tie."
+       },
+       "store_hint": "usn_ssq-77c"
+      }
+     ]
+    }
+   ],
+   "notes": "SSQ-53 line already mapped (not redone). Japanese sources (ja.wikipedia, aobamil) give only buoy count (25), ARR-75 receiver and ship data link; no buoy types. Board of Audit 2006: helicopter buoys are used jointly with escort ships and some types serve both helicopters and fixed-wing (types not named). HQS-32 (SSQ-50 class) was procured only FY1982-86, so with a 3-year storage life it is unlikely for the SH-60J; the US SSQ-50/53 export approval (Taiwanese source) is left as is."
+  },
+  "jmsdf_sh-60k": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-62 (generic link 2005, ai_lead)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "HQS-33C",
+       "from": 2005,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+        "quote": "DICASSブイ。2003年の自衛隊装備年鑑では既にこれ。"
+       },
+       "airframe_basis": {
+        "reasoning": "No source names a DICASS buoy for the SH-60K; aobamil's SH-60K entry names only the DIFAR HQS-13D."
+       },
+       "store_hint": "usn_ssq-62c/d closest"
+      },
+      {
+       "variant": "HQS-33D",
+       "from": 2009,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www2.njss.info/offers/view/42396",
+        "quote": "ソノブイ(HQS-33D・DICASS用) - 2009年01月21日登録"
+       },
+       "airframe_basis": {
+        "reasoning": "As HQS-33C."
+       }
+      },
+      {
+       "variant": "HQS-35",
+       "from": 2011,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+        "quote": "海上自衛隊のDICASS用低周波アクティブ・ソノブイ。…GPSにより正確な投下位置を把握可能とした。"
+       },
+       "airframe_basis": {
+        "reasoning": "Developed with the P-1; no SH-60K tie."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "New support for the existing HQS-13D link: aobamil SH-60K entry 'ソノブイはHSD-13D' (typo for HQS-13D), launched from a 5x5 launcher, with onboard as well as shipboard analysis (ja.wikipedia: onboard buoy analysis strengthened). No source ties DICASS (HQS-33/35) or VLAD to the SH-60K."
+  },
+  "raaf_ap-3c": {
+   "proposals": [
+    {
+     "replaces": "SSQ-801 (link 2002)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "SSQ-801B",
+       "from": 2002,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "1996 B version enters service with Royal Australian Air Force and Navy"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "The usual platforms are the P-3C Orion maritime patrol aircraft and the Sikorsky Sea Hawk and Merlin HMA.1 helicopters."
+       },
+       "store_hint": "ran_ssq-801b"
+      },
+      {
+       "variant": "SSQ-981E",
+       "from": 2012,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+        "quote": "In May 2012, Australia placed an AUD2.889 million ($3.052 million) order with Avalon Systems (a business unit of Ultra Electronics) for the SSQ-981E version."
+       },
+       "airframe_basis": {
+        "reasoning": "Barra family, and the AP-3C and S-70B-2 were Australia's Barra-capable aircraft in 2012, but no source names the platform for the 981E order."
+       },
+       "store_hint": "alm_ssq-801"
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-53 (generic link 2002, user_ai)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 2008,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://govmarket.com.au/contract/supply-of-an-ssq-53-d-3-sonobuoys-to-the-department-of-defence-1092133",
+        "quote": "Supply of AN/SSQ-53(D)3 Sonobuoys to the Department of Defence ... Awarded 09 Oct 2008"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "It accepts inputs from any existing U.S. inventory sonobuoy through any standard sonobuoy telemetry receiver."
+       },
+       "source2": "https://australianaviation.com.au/1995/04/ap-3c-orion-upgrade/",
+       "quote2": "The AP-3C upgrade will see the current GEC-Marconi AQS-901 acoustics processor replaced with a CDC UYS-503 unit",
+       "earlier_lead_from": 2002,
+       "note": "Bought as Ultra SSQ-53D(3); AusTender has no records before FY2007/08, so 2002-2007 use is a lead.",
+       "store_hint": "usn_ssq-53d"
+      },
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2011,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://govmarket.com.au/contract/supply-of-2-500-an-ssq-53f-sonobuoys-to-the-department-of-defence-922913",
+        "quote": "Supply of 2,500 AN/SSQ-53F Sonobuoys to the Department of Defence ... Awarded 27 Apr 2011"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "It accepts inputs from any existing U.S. inventory sonobuoy through any standard sonobuoy telemetry receiver."
+       },
+       "note": "Includes the 53F GPS export model (2011-2015 buys).",
+       "store_hint": "usn_ssq-53f"
+      },
+      {
+       "variant": "AN/SSQ-53G",
+       "from": 2018,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042114d0025-n0001918f2643",
+        "quote": "An/SSQ-53G (FY18) - OPN and an/SSQ-53G (FY18) - australian coop"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "It accepts inputs from any existing U.S. inventory sonobuoy through any standard sonobuoy telemetry receiver."
+       },
+       "note": "National buy (likely for P-8A); AP-3C served to 2023.",
+       "store_hint": "usn_ssq-53g"
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62 (generic link 2002, user_ai)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2011,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://govmarket.com.au/contract/supply-of-an-ssq-53f-and-an-ssq-62e-sonobuoys-to-department-of-defence-929874",
+        "quote": "Supply of AN/SSQ-53F and AN/SSQ-62E Sonobuoys to Department of Defence ... Awarded 28 May 2011"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "It accepts inputs from any existing U.S. inventory sonobuoy through any standard sonobuoy telemetry receiver."
+       },
+       "earlier_lead_from": 2002,
+       "note": "Pre-2011 Australian DICASS variant not found.",
+       "store_hint": "usn_ssq-62e"
+      }
+     ]
+    }
+   ],
+   "notes": "AP-3C: UYS-503 (accepts any US inventory buoy) plus Barra side processing; Sonix variants were also fitted. The original SSQ-801/801A ended production mid-1994 and had a 5-year shelf life, so it is not proposed for 2002+. AusTender records start FY2007/08: 2002-2007 US-buoy variants are not found (leads only)."
+  },
+  "raaf_p8": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53 (generic link 2016)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2016,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://govmarket.com.au/contract/supply-of-2-500-an-ssq-53f-sonobuoys-to-the-department-of-defence-922913",
+        "quote": "Supply of 2,500 AN/SSQ-53F Sonobuoys to the Department of Defence ... Awarded 27 Apr 2011"
+       },
+       "airframe_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/P.html",
+        "quote": "使用ソノブイはAN/SSQ-36BTブイ、AN/SSQ-53Fパッシブソノブイ、AN/SSQ-62Eアクティブソノブイ、AN/SSQ-101…"
+       },
+       "store_hint": "usn_ssq-53f"
+      },
+      {
+       "variant": "AN/SSQ-53G",
+       "from": 2018,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042114d0025-n0001918f2643",
+        "quote": "An/SSQ-53G (FY18) - OPN and an/SSQ-53G (FY18) - australian coop"
+       },
+       "airframe_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+        "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2"
+       },
+       "store_hint": "usn_ssq-53g"
+      },
+      {
+       "variant": "AN/SSQ-53H",
+       "from": 2026,
+       "status": "lead",
+       "nation_basis": {
+        "reasoning": "No Australian buy of 53H found (USAspending orders FY24-26 name no foreign lots)."
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+        "quote": "the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft"
+       },
+       "store_hint": "usn_ssq-53h"
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62 (generic link 2016)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2016,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://govmarket.com.au/contract/supply-of-an-ssq-53f-and-an-ssq-62e-sonobuoys-to-department-of-defence-929874",
+        "quote": "Supply of AN/SSQ-53F and AN/SSQ-62E Sonobuoys to Department of Defence ... Awarded 28 May 2011"
+       },
+       "airframe_basis": {
+        "source": "https://aobamil.sakura.ne.jp/mil-dic/P.html",
+        "quote": "使用ソノブイはAN/SSQ-36BTブイ、AN/SSQ-53Fパッシブソノブイ、AN/SSQ-62Eアクティブソノブイ、AN/SSQ-101…"
+       },
+       "store_hint": "usn_ssq-62e"
+      },
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2016,
+       "status": "lead",
+       "nation_basis": {
+        "reasoning": "No Australian buy of 62F found (AusTender lists generic 'sonobuoys' 2014-2021; no Australian lot in US orders)."
+       },
+       "airframe_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+        "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2"
+       },
+       "store_hint": "usn_ssq-62f"
+      },
+      {
+       "variant": "AN/SSQ-62G",
+       "from": 2026,
+       "status": "lead",
+       "nation_basis": {
+        "reasoning": "No Australian buy found."
+       },
+       "airframe_basis": {
+        "reasoning": "Ultra's 62G sheet names no platform: the recommended DICASS sonobuoy for customers requiring GPS capability"
+       },
+       "store_hint": "usn_ssq-62g"
+      }
+     ]
+    }
+   ],
+   "notes": "Corrects the input's 53G/62F 'sourced 2022' (that date came from Ultra's datasheet, not an Australian buy): Australia's 53G is the FY18 cooperative lot (Apr 2018); no Australian 62F, 53H or 62G found. 53F/62E stocks were bought 2011-2012 and the US P-8A uses both (aobamil). Barra is not supported on the P-8A."
+  },
+  "ran_mh-60r": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53 (generic link 2013)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 2013,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://govmarket.com.au/contract/supply-of-an-ssq-53-d-3-sonobuoys-to-the-department-of-defence-1092133",
+        "quote": "Supply of AN/SSQ-53(D)3 Sonobuoys to the Department of Defence ... Awarded 09 Oct 2008"
+       },
+       "airframe_basis": {
+        "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+        "quote": "AN/SSQ-53D/E Directional Frequency Analysis and Recording (DIFAR) - a passive sonobuoy deployed by MPA aircraft and MH-60R helicopters."
+       },
+       "store_hint": "usn_ssq-53d"
+      },
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2013,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://govmarket.com.au/contract/supply-of-2-500-an-ssq-53f-sonobuoys-to-the-department-of-defence-922913",
+        "quote": "Supply of 2,500 AN/SSQ-53F Sonobuoys to the Department of Defence ... Awarded 27 Apr 2011"
+       },
+       "airframe_basis": {
+        "source": "https://www.navair.navy.mil/product/Air-ASW-Systems",
+        "quote": "(AN/SSQ-36, AN/SSQ-53, AN/SSQ-62, AN/SSQ-101, and AN/SSQ-125); currently support the MH-60R and P-8A platforms"
+       },
+       "source2": "https://sam.gov/opp/fa0d56c2257904131edbc309cfa58984/view",
+       "quote2": "Naval Air Warfare Center Aircraft Division requires AN/SSQ-36B, AN/SSQ-53F, AN/SSQ-62E and AN/SSQ-77C Sonobuoys",
+       "note": "Chain: MH-60R supports SSQ-53; 53F was the USN production DIFAR in 2011-13.",
+       "store_hint": "usn_ssq-53f"
+      },
+      {
+       "variant": "AN/SSQ-53G",
+       "from": 2018,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042114d0025-n0001918f2643",
+        "quote": "An/SSQ-53G (FY18) - OPN and an/SSQ-53G (FY18) - australian coop"
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-53G-DIFAR-Sonobuoy-Feb-2024.pdf",
+        "quote": "recommended DIFAR sonobuoy for international customers flying P-8A and MA-60R aircraft"
+       },
+       "store_hint": "usn_ssq-53g"
+      },
+      {
+       "variant": "AN/SSQ-53H",
+       "from": 2026,
+       "status": "lead",
+       "nation_basis": {
+        "reasoning": "No Australian buy found."
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+        "quote": "the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft"
+       },
+       "store_hint": "usn_ssq-53h"
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62 (generic link 2013)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2013,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://govmarket.com.au/contract/supply-of-an-ssq-53f-and-an-ssq-62e-sonobuoys-to-department-of-defence-929874",
+        "quote": "Supply of AN/SSQ-53F and AN/SSQ-62E Sonobuoys to Department of Defence ... Awarded 28 May 2011"
+       },
+       "airframe_basis": {
+        "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+        "quote": "AN/SSQ-62C Directional Command Activated Sonobuoy System (DICASS) - sonobuoy that operates under direct command from ASW fixed-wing aircraft or MH-60R helicopters"
+       },
+       "source2": "https://sam.gov/opp/fa0d56c2257904131edbc309cfa58984/view",
+       "quote2": "Naval Air Warfare Center Aircraft Division requires AN/SSQ-36B, AN/SSQ-53F, AN/SSQ-62E and AN/SSQ-77C Sonobuoys",
+       "note": "Chain: MH-60R commands DICASS (62C named); 62E was the USN production DICASS in 2011-13.",
+       "store_hint": "usn_ssq-62e"
+      },
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2013,
+       "status": "lead",
+       "nation_basis": {
+        "reasoning": "No Australian buy of 62F found."
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-62F-DICASS-Sonobuoy-Feb-2024.pdf",
+        "quote": "recommended DICASS sonobuoy for international customers flying P-8A and MH-60R aircraft"
+       },
+       "store_hint": "usn_ssq-62f"
+      },
+      {
+       "variant": "AN/SSQ-62G",
+       "from": 2026,
+       "status": "lead",
+       "nation_basis": {
+        "reasoning": "No Australian buy found."
+       },
+       "airframe_basis": {
+        "reasoning": "Ultra's 62G sheet names no platform."
+       },
+       "store_hint": "usn_ssq-62g"
+      }
+     ]
+    },
+    {
+     "replaces": "stock usn_ssq-77",
+     "keep_original_until": null,
+     "variants": []
+    }
+   ],
+   "notes": "No Australian VLAD (SSQ-77) buy found; FI (1997): 'The US Navy is the only know user of the SSQ-77A/Bs.' No variant proposed for the stock usn_ssq-77 (leave stock as is or drop). 53G date corrected from 2022 to the Apr 2018 Australian cooperative lot. No Barra link."
+  },
+  "ran_s-70b-2_seahawk": {
+   "proposals": [
+    {
+     "replaces": "SSQ-801 (link 1988)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "SSQ-801A",
+       "from": 1988,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "The SSQ-801A has been in service with the RAAF Lockheed P-3C Orion ASW fixed-wing aircraft and the Sikorsky Sea Hawk SH-70B since 1982."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "Because of the need for UYS-503s to operate in conjunction with the U.K./Australian Barra sonobuoy, CDC developed the Barra Side Processor 1 (BSP 1)."
+       },
+       "note": "Same store as SSQ-801 (ran_ssq-801).",
+       "store_hint": "ran_ssq-801"
+      },
+      {
+       "variant": "SSQ-801B",
+       "from": 1996,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "1996 B version enters service with Royal Australian Air Force and Navy"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "The usual platforms are the P-3C Orion maritime patrol aircraft and the Sikorsky Sea Hawk and Merlin HMA.1 helicopters."
+       },
+       "store_hint": "ran_ssq-801b"
+      },
+      {
+       "variant": "SSQ-981E",
+       "from": 2012,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+        "quote": "In May 2012, Australia placed an AUD2.889 million ($3.052 million) order with Avalon Systems (a business unit of Ultra Electronics) for the SSQ-981E version."
+       },
+       "airframe_basis": {
+        "reasoning": "Barra family; FI lists the Australian SSQ-981E customer as 'Navy', but no source names the S-70B-2."
+       },
+       "store_hint": "alm_ssq-801"
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-53 (generic link 1988, user_ai)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 2008,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://govmarket.com.au/contract/supply-of-an-ssq-53-d-3-sonobuoys-to-the-department-of-defence-1092133",
+        "quote": "Supply of AN/SSQ-53(D)3 Sonobuoys to the Department of Defence ... Awarded 09 Oct 2008"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "It accepts inputs from any existing U.S. inventory sonobuoy through any standard sonobuoy telemetry receiver."
+       },
+       "earlier_lead_from": 1991,
+       "note": "53D in US service from 1991; Australian buys before FY2007/08 not on record.",
+       "store_hint": "usn_ssq-53d"
+      },
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2011,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://govmarket.com.au/contract/supply-of-2-500-an-ssq-53f-sonobuoys-to-the-department-of-defence-922913",
+        "quote": "Supply of 2,500 AN/SSQ-53F Sonobuoys to the Department of Defence ... Awarded 27 Apr 2011"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "It accepts inputs from any existing U.S. inventory sonobuoy through any standard sonobuoy telemetry receiver."
+       },
+       "store_hint": "usn_ssq-53f"
+      },
+      {
+       "variant": "AN/SSQ-53B",
+       "from": 1988,
+       "status": "lead",
+       "nation_basis": {
+        "reasoning": "US production DIFAR when the S-70B-2 entered service; no Australian record."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "It accepts inputs from any existing U.S. inventory sonobuoy through any standard sonobuoy telemetry receiver."
+       },
+       "store_hint": "usn_ssq-53b"
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62 (generic link 1988, user_ai)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2011,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://govmarket.com.au/contract/supply-of-an-ssq-53f-and-an-ssq-62e-sonobuoys-to-department-of-defence-929874",
+        "quote": "Supply of AN/SSQ-53F and AN/SSQ-62E Sonobuoys to Department of Defence ... Awarded 28 May 2011"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "It accepts inputs from any existing U.S. inventory sonobuoy through any standard sonobuoy telemetry receiver."
+       },
+       "store_hint": "usn_ssq-62e"
+      }
+     ]
+    }
+   ],
+   "notes": "UYS-503 with Barra Side Processor 1 (RAN contract Feb 1986); Sonix variants later fitted (FI). Gap: 1988-2007 DIFAR and 1988-2010 DICASS variants not found for Australia; if the generic usn_ssq-53/usn_ssq-62 links are dropped, the S-70B-2 has no US-type buoys before 2008/2011. 801B entered service with the RAAF and RAN in 1996."
+  },
+  "ran_sea_lynx_3": {
+   "proposals": [
+    {
+     "replaces": "stock ran_ssq-801",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "SSQ-801A",
+       "from": 1982,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "The SSQ-801A has been in service with the RAAF Lockheed P-3C Orion ASW fixed-wing aircraft and the Sikorsky Sea Hawk SH-70B since 1982."
+       },
+       "airframe_basis": {
+        "reasoning": "What-if airframe (RAN never flew the Lynx); mirrors the S-70B-2 Barra set."
+       },
+       "store_hint": "ran_ssq-801"
+      },
+      {
+       "variant": "SSQ-801B",
+       "from": 1996,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "1996 B version enters service with Royal Australian Air Force and Navy"
+       },
+       "airframe_basis": {
+        "reasoning": "What-if; mirrors the S-70B-2."
+       },
+       "store_hint": "ran_ssq-801b"
+      }
+     ]
+    }
+   ],
+   "notes": "Unidentified what-if sheet: no real acoustic system, so everything is a lead. If kept, use the S-70B-2's Barra dates."
+  },
+  "rnzaf_p8": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53 (generic link 2023)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53G",
+       "from": 2023,
+       "status": "lead",
+       "nation_basis": {
+        "reasoning": "No NZ buy found: DSCA 17-13 lists no buoys; no NZ lot in US Navy sonobuoy orders FY14-FY26."
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-53G-DIFAR-Sonobuoy-Feb-2024.pdf",
+        "quote": "recommended DIFAR sonobuoy for international customers flying P-8A and MA-60R aircraft"
+       },
+       "store_hint": "usn_ssq-53g"
+      },
+      {
+       "variant": "AN/SSQ-53H",
+       "from": 2026,
+       "status": "lead",
+       "nation_basis": {
+        "reasoning": "No NZ buy found."
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+        "quote": "the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft"
+       },
+       "store_hint": "usn_ssq-53h"
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62 (generic link 2023)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2023,
+       "status": "lead",
+       "nation_basis": {
+        "reasoning": "No NZ buy found."
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-62F-DICASS-Sonobuoy-Feb-2024.pdf",
+        "quote": "recommended DICASS sonobuoy for international customers flying P-8A and MH-60R aircraft"
+       },
+       "store_hint": "usn_ssq-62f"
+      },
+      {
+       "variant": "AN/SSQ-62G",
+       "from": 2026,
+       "status": "lead",
+       "nation_basis": {
+        "reasoning": "No NZ buy found."
+       },
+       "airframe_basis": {
+        "reasoning": "Ultra's 62G sheet names no platform."
+       },
+       "store_hint": "usn_ssq-62g"
+      }
+     ]
+    }
+   ],
+   "notes": "Downgrades the input's 53G/62F 'sourced 2023' to lead: only the airframe step is sourced. NZ bought the P-8A by FMS (LOA accepted 9 Jul 2018; DSCA 17-13 names the AQQ-2 acoustic system, no buoys). Only NZ buoy plan found is generic SSQ-36/53/62 for the RNZN MH-60R (DSCA 26-37, 2026)."
+  },
+  "rok_mh60": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53 (generic link 2024)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53G",
+       "from": 2024,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.usaspending.gov/award/CONT_IDV_N0001919D0032_9700",
+        "quote": "FY23 ORDER FOR AN/SSQ-53G (UK), AN/SSQ-53G (ROK), AN/SSQ-53G (BAHRAIN), AN/SSQ-62F (UK), AN/SSQ-62F(ROK)"
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-53G-DIFAR-Sonobuoy-Feb-2024.pdf",
+        "quote": "recommended DIFAR sonobuoy for international customers flying P-8A and MA-60R aircraft"
+       },
+       "store_hint": "usn_ssq-53g"
+      },
+      {
+       "variant": "KAN/SSQ-53D",
+       "from": 2024,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://metanetworks.co.kr/eng/01_com/com_05.html",
+        "quote": "2015. 12 Passed inspection of the first product of SONOBUOY ( Sonic Detection Buoy )."
+       },
+       "airframe_basis": {
+        "reasoning": "Korean-made 53D in ROKN stock; MH-60R handles DIFAR, but no source ties it to the MH-60R."
+       },
+       "store_hint": "usn_ssq-53d"
+      },
+      {
+       "variant": "AN/SSQ-53H",
+       "from": 2026,
+       "status": "lead",
+       "nation_basis": {
+        "reasoning": "No ROK buy found (FY24-26 US orders name no foreign 53H lots)."
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+        "quote": "the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft"
+       },
+       "store_hint": "usn_ssq-53h"
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62 (generic link 2024)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2024,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.usaspending.gov/award/CONT_IDV_N0001919D0032_9700",
+        "quote": "FY23 ORDER FOR AN/SSQ-53G (UK), AN/SSQ-53G (ROK), AN/SSQ-53G (BAHRAIN), AN/SSQ-62F (UK), AN/SSQ-62F(ROK)"
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-62F-DICASS-Sonobuoy-Feb-2024.pdf",
+        "quote": "recommended DICASS sonobuoy for international customers flying P-8A and MH-60R aircraft"
+       },
+       "store_hint": "usn_ssq-62f"
+      },
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2024,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://contents.premium.naver.com/weaponinfor/19190411/contents/240821200909337nw",
+        "quote": "AN/SSQ-62A/E DICASS(DIrectional Command Activated Sonobuoy System)"
+       },
+       "airframe_basis": {
+        "reasoning": "ROKN stock (P-3C era); no source ties it to the MH-60R."
+       },
+       "store_hint": "usn_ssq-62e"
+      },
+      {
+       "variant": "AN/SSQ-62G",
+       "from": 2026,
+       "status": "lead",
+       "nation_basis": {
+        "reasoning": "No ROK buy found."
+       },
+       "airframe_basis": {
+        "reasoning": "Ultra's 62G sheet names no platform."
+       },
+       "store_hint": "usn_ssq-62g"
+      }
+     ]
+    },
+    {
+     "replaces": "stock usn_ssq-77",
+     "keep_original_until": null,
+     "variants": []
+    }
+   ],
+   "notes": "FY23 US Navy order (29 Mar 2023) includes 53G and 62F lots for the ROK; DSCA 19-43 (2019) covered 1,000 generic SSQ-36/53/62. No ROK VLAD buy found (FI 1997: US Navy only known user of 77A/B), so no variant for the stock usn_ssq-77. 53H downgraded from the input's 'sourced 2026' to lead."
+  },
+  "rok_p-3c": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41 and stock usn_ssq-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41B",
+       "from": 1995,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://contents.premium.naver.com/weaponinfor/19190411/contents/240821200909337nw",
+        "quote": "AN/SSQ-41B Jezebel LOFAR"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/sonobuoys.htm",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C"
+       },
+       "source2": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=102",
+       "quote2": "Included in the total contract are eight systems and two replacement sets for South Korea's P-3C",
+       "from_basis": "ROK adoption year not found; 1995 = P-3C service start",
+       "store_hint": "usn_ssq-41b"
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-53 (generic link 1995, user_ai)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 2007,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://metanetworks.co.kr/eng/01_com/com_05.html",
+        "quote": "2007. 07 Approval acheived for developing AN/SSQ-53D(sonobuoy) by korean ministry of national defence"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/sonobuoys.htm",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C"
+       },
+       "from_basis": "earliest Korean record (2007 localization approval implies 53D use); import start not found",
+       "store_hint": "usn_ssq-53d"
+      },
+      {
+       "variant": "KAN/SSQ-53D",
+       "from": 2015,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "http://metanetworks.co.kr/eng/01_com/com_05.html",
+        "quote": "2015. 12 Passed inspection of the first product of SONOBUOY ( Sonic Detection Buoy )."
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/sonobuoys.htm",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C"
+       },
+       "source2": "https://contents.premium.naver.com/weaponinfor/19190411/contents/240821200909337nw",
+       "quote2": "한화 시스템 KAN/SSQ-53D mod IIIA1 DIFAR 기존 면허생산하던 메타 네트웍스에서 한화 시스템 등으로 생산 주체가 변경된 것으로 추정됩니다.",
+       "note": "Licence-built/localized straight copy: use US store usn_ssq-53d.",
+       "store_hint": "usn_ssq-53d"
+      },
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2017,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://contents.premium.naver.com/weaponinfor/19190411/contents/240821200909337nw",
+        "quote": "AN/SSQ-53F DIFAR … AW-159 와일드캣 해상작전 헬기 도입과 함께 전력화된 수동음탐 소노부이입니다."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "The UYS-505 VENOM 3U provides passive acoustic processing for all common passive sonobuoy types, including LOFAR, DIFAR, and HIDAR."
+       },
+       "note": "ROK P-3C VENOM (UYS-505) processors from 2016 (GD 2013 contract; first upgraded aircraft Jul 2016).",
+       "store_hint": "usn_ssq-53f"
+      },
+      {
+       "variant": "AN/SSQ-53G",
+       "from": 2023,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.usaspending.gov/award/CONT_IDV_N0001919D0032_9700",
+        "quote": "FY23 ORDER FOR AN/SSQ-53G (UK), AN/SSQ-53G (ROK), AN/SSQ-53G (BAHRAIN), AN/SSQ-62F (UK), AN/SSQ-62F(ROK)"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "The UYS-505 VENOM 3U provides passive acoustic processing for all common passive sonobuoy types, including LOFAR, DIFAR, and HIDAR."
+       },
+       "note": "National FMS buy (likely for MH-60R/P-8A); DIFAR mode usable by VENOM.",
+       "store_hint": "usn_ssq-53g"
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62 (generic link 1995, user_ai)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62A",
+       "from": 1995,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://contents.premium.naver.com/weaponinfor/19190411/contents/240821200909337nw",
+        "quote": "AN/SSQ-62A/E DICASS(DIrectional Command Activated Sonobuoy System)"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/sonobuoys.htm",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C"
+       },
+       "from_basis": "ROK year not found; 1995 = P-3C service start",
+       "store_hint": "no catalog store; nearest usn_ssq-62"
+      },
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 1999,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://contents.premium.naver.com/weaponinfor/19190411/contents/240821200909337nw",
+        "quote": "AN/SSQ-62A/E DICASS(DIrectional Command Activated Sonobuoy System)"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/sonobuoys.htm",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C"
+       },
+       "from_basis": "62E US service 1999 (catalog); ROK adoption year not found",
+       "store_hint": "usn_ssq-62e"
+      },
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2023,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.usaspending.gov/award/CONT_IDV_N0001919D0032_9700",
+        "quote": "FY23 ORDER FOR AN/SSQ-53G (UK), AN/SSQ-53G (ROK), AN/SSQ-53G (BAHRAIN), AN/SSQ-62F (UK), AN/SSQ-62F(ROK)"
+       },
+       "airframe_basis": {
+        "reasoning": "ROK P-3C active (DICASS) processing after the 2016 VENOM upgrade is not documented."
+       },
+       "store_hint": "usn_ssq-62f"
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77 (generic link 1995, user_ai)",
+     "keep_original_until": null,
+     "variants": []
+    }
+   ],
+   "notes": "ROKN buoy list (Naver 'About Military', 2024): KAN/SSQ-53D mod IIIA1, SSQ-53F, SSQ-62A/E, SSQ-41B, no VLAD. 1995-2006 DIFAR variant not found. No variant for SSQ-77: no ROK VLAD buy found and FI (1997) names the US Navy as the only known SSQ-77A/B user, so the generic SSQ-77 link should be downgraded to lead. Licence: no licence agreement date found; MND approval Jul 2007, production approval May 2012, DAPA contract Sep 2014, first production article accepted Dec 2015 (Meta Networks)."
+  }
+ }
+}

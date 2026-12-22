@@ -1,0 +1,59 @@
+decision	title	file	designation	operator_code
+1	AGM-45B: an upper bound at the end of the early 1970s: 1973/1975, Low			
+2	CJ-20: Low; the link of USCC's 2012 fielding to the CJ-20 is an inference, and the basis says so			
+3	GBU-75: dated by its first test, 2026 (not yet delivered)			
+4	JL-1: the designer row takes 2024/2026, Medium, CHN, first test 2016; the CHN row merges into it			
+5	AS.34 Kormoran and Kormoran 2 move to Germany as designer; Italy's old Kormoran 1 data becomes an ITA row			
+6	The rest of r4_01 as researched (AGM-65D-2, AKF-98, AKF-98A, BRM-90A)			
+7	Kormoran 1: DEU designer row 1977/1979, first test 1969, local designation Kormoran 1; the ITA row takes r4_02's ITA line			
+8	YJ-1 dated by its first flight (1983); YJ-98 speculative identification; Kh-41 announcement, designer used: no			
+9	The rest of r4_02 as researched (KD-63B, KD-63C, LD-8A, Rb 04D, YJ-15, YJ-83KH)			
+10	Sonobuoy rows keep their sourced FOC where a line only derives one (SSQ-2B, SSQ-41A)			
+11	No line for HQS-7/8/9 or the SKF series; both queued			
+12	Dropped: IOC upper bounds later than the sourced FOC (SSQ-75, SSQ-904) and family-level SSQ-50A			
+13	SSQ-48 and SSQ-926: IOC only; their FOC stays (ruling 10)			
+14	psrak m/49B and hpsrak m/49B dropped (airframe-tied bound); they stay undated			
+15	R-37, AIM-424 and ATASK dated by their first tests, designer used: no			
+16	The rest of r4_05 as researched (AIM-7E-4, AIM-92, Derby, PL-12A, 90-1 FFAR)			
+17	A.244/S: 1982/1984, Medium, designer used: no (Nigeria's first A244S delivery); no ITA, no NGA row			
+18	US chaff: RR-144 1991/1993, Low, and the page heading becomes RR-144; Yu-12: IOC 2026 (its FOC: ruling 27)			
+19	France AIM-9B: 1965/1967, Low (Mirage IIIC of EC 2/2 in 1965)			
+20	LS-6 500kg (ER): Serbia's row 2026/2028, Low (by size class only); the ER designer row stays pending			
+21	AIM-9P-4: 1986/1988, Low; designer use not established, so the USA code stays			
+22	AIM-9S: 1993/1995, Medium; export only, designer used: no (USA off the designer row and G)			
+23	Aspide Mk. 1A: ITA 1988/1990; China's row 1990/1992, Medium (clears the last early IOC)			
+24	JSM and JSM LAND move to Norway as designer: NOR 2025/2027, High; USA off until a US delivery is confirmed			
+25	Kh-31M = Kh-31AD: RUS 2015/2017, Low; Algeria's 2007 row moves to Kh-31 (variant not stated)			
+26	Alternate names in column D of the designer rows (r4_08); GB-3 and GB-250 note they are the same bomb			
+27	Yu-12: IOC 2026, FOC 2028 (FOC = IOC + 2); its 2027 was unsourced (announcement 2025 + 2), like JL-1's			
+28	LAU-3/A and SPS-141: the combined-entry notes their pages lost in round 3 go back under their sources			
+29	China's Aspide row: its sources add the SIPRI register record its basis cites			
+30	Kormoran 1: ruling 7's Feb 1978 sentence is not appended (the basis already gives the timetable date)			
+6		r4_01.tsv	AGM-65D-2	USA
+6		r4_01.tsv	AKF-98	CHN
+6		r4_01.tsv	AKF-98A	CHN
+6		r4_01.tsv	BRM-90A	CHN
+9		r4_02.tsv	KD-63B	CHN
+9		r4_02.tsv	KD-63C	CHN
+9		r4_02.tsv	LD-8A	CHN
+9		r4_02.tsv	RB 04D	SWE
+9		r4_02.tsv	YJ-15	CHN
+9		r4_02.tsv	YJ-83KH	CHN
+8		r4_02.tsv	Kh-41	RUS
+7		r4_02.tsv	AS.34 Kormoran	DEU
+10		r4_03.tsv	AN/SSQ-41A	USA
+13		r4_04.tsv	AN/SSQ-48	USA
+13		r4_04.tsv	SSQ-926	GBR
+16		r4_05.tsv	AIM-7E-4	USA
+16		r4_05.tsv	AIM-92	USA
+16		r4_05.tsv	PL-12A	CHN
+27		r4_06.tsv	Yu-12	CHN
+18		r4_06.tsv	Chaff	USA
+26		r4_08.tsv	BBM2	CHN
+26		r4_08.tsv	GB-1000	CHN
+26		r4_08.tsv	GB-250	CHN
+26		r4_08.tsv	GB-3	CHN
+26		r4_08.tsv	OFAB-250-270	SUN
+26		r4_08.tsv	RBK-250	SUN
+26		r4_08.tsv	OFAB-100-120	SUN
+26		r4_08.tsv	AIM-26B	USA

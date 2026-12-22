@@ -1,0 +1,19 @@
+f14a	F-14A Tomcat	33724	18189		https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/f/f-14a-tomcat.html	high	NNAM: gross 74,349 lb, empty 40,100 lb; max payload 14,500 lb (6,577 kg) per aerospaceweb.org
+f14b	F-14B Tomcat	33724	18951		http://www.anft.net/f-14/f14-specification.htm	high	anft.net (non-official): max 74,349 lb, empty 41,780 lb
+f18ad	F/A-18A-D Hornet	23537	10433		https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2383479/fa-18a-d-hornet-and-fa-18ef-super-hornet-strike-fighter/	high	Navy fact file: 51,900 lb; empty ~23,000 lb (Britannica)
+f18ef	F/A-18E/F Super Hornet	29937	14552		https://www.boeing.com/defense/fa-18-super-hornet/	high	Boeing: 66,000 lb; Navy fact file gives 29,932 kg; empty 32,100 lb (Britannica)
+ea18g	EA-18G Growler	29937	15011		https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2166036/ea-18g-growler-airborne-electronic-attack-aircraft/	high	Boeing page 66,000 lb MTOW; Navy fact file empty 33,094 lb
+f15c	F-15C Eagle	30844			https://www.af.mil/about-us/fact-sheets/display/article/104501/f-15-eagle/	high	USAF fact sheet: 68,000 lb (C/D models)
+b52h	B-52H Stratofortress	221350			https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104465/b-52-stratofortress/b-52h-stratofortress	high	USAF fact sheet states 488,000 lb (219,600 kg listed); 488,000 lb = 221,353 kg
+f4c	F-4C Phantom II	27073	13104		https://archive.org/stream/F-4Phantom/Air%20Vanguard%20-%20007%20-%20USAF%20McDonnell%20Douglas%20F-4%20Phantom%20II_djvu.txt	high	Air Vanguard table: max T/O 59,689 lb, empty 28,890 lb (normal max 58,000 lb)
+f4d	F-4D Phantom II	26980	13255		https://archive.org/stream/F-4Phantom/Air%20Vanguard%20-%20007%20-%20USAF%20McDonnell%20Douglas%20F-4%20Phantom%20II_djvu.txt	high	Air Vanguard table: 59,483 lb, empty 29,224 lb (normal max 58,000 lb)
+f4e	F-4E Phantom II	28030	14449		https://www.163atkw.ang.af.mil/About-Us/Fact-Sheets/Display/Article/452913/mcdonnell-douglas-f-4e-phantom-ii	high	USAF fact sheet: 61,795 lb; empty 31,853 lb per Air Vanguard
+f4j	F-4J Phantom II	28030	13757		https://mapsairmuseum.org/mcdonnell-douglas-f-4s-phantom-ii/	medium	MAPS page lists 61,795 lb / empty 30,328 lb for the J/S; Patriots Point lists a lower 54,485 lb figure for an F-4J (likely a normal gross weight)
+a4e	A-4E Skyhawk	11113	4469		https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/a/a-4-skyhawk.html	high	NNAM: gross 24,500 lb, empty 9,853 lb (J52-P-6A A-4)
+a4f	A-4F Skyhawk	11113	4750		https://www.museumofflight.org/exhibits-and-events/aircraft/douglas-4f-skyhawk-ii	high	Museum of Flight: gross 24,500 lb; empty 10,000 lb (skytamer: 10,450 lb)
+a4b	A-4B Skyhawk (as A-4P/A-4Q)	10206	4149		http://www.theworldwars.net/weapons/entry.php?b=air&m=a-4	high	theworldwars.net datafile for A-4B (22,500 lb); A-4P/Q are rebuilt A-4B
+p3c	P-3C Orion	63394			https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2166367/p-3c-orion/	high	Navy fact file 139,760 lb
+p3a	P-3A Orion	57833			https://man.fas.org/dod-101/sys/ac/p-3.htm	high	FAS table: P-3A 127,500 lb; P-3B(L) 127,500, P-3B(H) 139,760
+s3	S-3A/S-3B Viking	23830	12088		https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/s/s-3b-viking--navy-one-.html	high	NNAM S-3B: gross 52,539 lb, empty 26,650 lb
+s2e	S-2E Tracker	11135	7544		https://patriotspoint.org/things-to-do/aircraft/s-2e-tracker	high	Patriots Point: 24,548 lb, empty 16,600 lb
+p2h	P-2H Neptune	36240			https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune	medium	reference value 79,895 lb (not opened); Pima page lists 75,500 lb loaded for AP-2H

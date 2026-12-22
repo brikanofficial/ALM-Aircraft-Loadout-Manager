@@ -1,0 +1,794 @@
+{
+ "Air-to-air missiles": {
+  "stores": [
+   [
+    4,
+    "pla_pl-2, plaaf_pl-2"
+   ],
+   [
+    29,
+    "spa_aim-9juli"
+   ],
+   [
+    31,
+    "swe_rb28"
+   ],
+   [
+    32,
+    "mr_gripen_rb98"
+   ],
+   [
+    33,
+    "swe_rb24"
+   ],
+   [
+    34,
+    "swe_rb24j, mr_viggen_rb24j"
+   ],
+   [
+    35,
+    "swe_rb24l, mr_viggen_rb74, mr_gripen_rb74"
+   ],
+   [
+    67,
+    "swe_rb27"
+   ],
+   [
+    68,
+    "swe_rb71, mr_viggen_rb71"
+   ],
+   [
+    88,
+    "mr_gripen_rb99"
+   ],
+   [
+    30,
+    "spa_iris-t"
+   ],
+   [
+    58,
+    "am_slyflash"
+   ]
+  ],
+  "notes_before": [
+   [
+    4,
+    "Combined entry: plaaf_pl-2 (PLAAF Aircraft Pack, named 'PL-2' in its file) merged 2026-12-13; same file as pla_pl-2 (75 kg, same model and seeker, game dates 1967 / 1970). No aircraft carries both."
+   ],
+   [
+    29,
+    null
+   ],
+   [
+    31,
+    null
+   ],
+   [
+    32,
+    null
+   ],
+   [
+    33,
+    null
+   ],
+   [
+    34,
+    "Combined entry: Euromod's swe_rb24j (primary) and the Swedish Armed Forces mod's mr_viggen_rb24j are the same weapon with the same dates, so one row covers both. Name as read: Euromod RB24J, Swedish Armed Forces Rb 24J. Only the Swedish Armed Forces store is carried by an aircraft in the game files."
+   ],
+   [
+    35,
+    "Combined entry: Euromod's swe_rb24l (primary) and the Swedish Armed Forces mod's two carrier stores, mr_viggen_rb74 (Viggen) and mr_gripen_rb74 (Gripen), are the same weapon, the AIM-9L (Rb 74 in Swedish service), with the same dates, so one row covers all three. Name as read: Euromod RB24L, Swedish Armed Forces Rb 74. Introduced as read: Euromod 1978, Viggen store 1986, Gripen store none. Game IOC / FOC as read: Euromod 1978 / 1982, Swedish Armed Forces - / 1986. Only the Swedish Armed Forces stores are carried by aircraft in the game files."
+   ],
+   [
+    67,
+    null
+   ],
+   [
+    68,
+    "Combined entry: Euromod's swe_rb71 (primary) and the Swedish Armed Forces mod's mr_viggen_rb71 are the same weapon, the Skyflash (Rb 71 in Swedish service), with the same dates, so one row covers both. Name as read: Euromod RB71, Swedish Armed Forces Rb 71. Introduced as read: Euromod 1978, Swedish Armed Forces 1980. Game IOC / FOC as read: Euromod - / 1978, Swedish Armed Forces - / 1980. Only the Swedish Armed Forces store is carried by an aircraft in the game files."
+   ],
+   [
+    88,
+    null
+   ],
+   [
+    30,
+    null
+   ],
+   [
+    58,
+    null
+   ]
+  ],
+  "after": [
+   {
+    "row": 4,
+    "country": "Soviet Union / Russia",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     1959,
+     1960,
+     1962
+    ],
+    "notes_col": "S",
+    "designer_row": 22
+   },
+   {
+    "row": 29,
+    "country": "Germany",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 31,
+    "country": "United States",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 32,
+    "country": "Germany",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 33,
+    "country": "United States",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     1956,
+     1958
+    ],
+    "notes_col": "S",
+    "designer_row": 40
+   },
+   {
+    "row": 34,
+    "country": "United States",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     1983,
+     1985
+    ],
+    "notes_col": "S",
+    "designer_row": 49
+   },
+   {
+    "row": 35,
+    "country": "United States",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     1972,
+     1977,
+     1979
+    ],
+    "notes_col": "S",
+    "designer_row": 46
+   },
+   {
+    "row": 67,
+    "country": "United States",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 68,
+    "country": "United Kingdom",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 88,
+    "country": "United States",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     1994,
+     1996
+    ],
+    "notes_col": "S",
+    "designer_row": 92
+   },
+   {
+    "row": 30,
+    "country": "Germany",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 58,
+    "country": "United Kingdom",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   }
+  ]
+ },
+ "Air-to-surface missiles": {
+  "stores": [
+   [
+    8,
+    "mr_gripen_kepd350"
+   ],
+   [
+    26,
+    "raaf_agm-154c-1"
+   ],
+   [
+    27,
+    "raaf_agm-158a"
+   ],
+   [
+    32,
+    "spa_agm-119b"
+   ],
+   [
+    33,
+    "spa_kepd-350"
+   ],
+   [
+    125,
+    "raaf_agm-142e"
+   ],
+   [
+    128,
+    "plaaf_kh-29te"
+   ],
+   [
+    132,
+    "mr_gripen_rb75"
+   ],
+   [
+    133,
+    "mr_viggen_rb75t"
+   ],
+   [
+    115,
+    "mr_gripen_brimstone"
+   ]
+  ],
+  "notes_before": [
+   [
+    8,
+    null
+   ],
+   [
+    26,
+    null
+   ],
+   [
+    27,
+    null
+   ],
+   [
+    32,
+    null
+   ],
+   [
+    33,
+    null
+   ],
+   [
+    125,
+    null
+   ],
+   [
+    128,
+    null
+   ],
+   [
+    132,
+    null
+   ],
+   [
+    133,
+    null
+   ],
+   [
+    115,
+    null
+   ]
+  ],
+  "after": [
+   {
+    "row": 8,
+    "country": "Germany",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 26,
+    "country": "United States",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 27,
+    "country": "United States",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 32,
+    "country": "Norway",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 33,
+    "country": "Germany",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 125,
+    "country": "Israel",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 128,
+    "country": "Soviet Union / Russia",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 132,
+    "country": "United States",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 133,
+    "country": "United States",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 115,
+    "country": "United Kingdom",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   }
+  ]
+ },
+ "Bombs": {
+  "stores": [
+   [
+    69,
+    "mr_gripen_gbu49"
+   ]
+  ],
+  "notes_before": [
+   [
+    69,
+    null
+   ]
+  ],
+  "after": [
+   {
+    "row": 69,
+    "country": "United States",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   }
+  ]
+ },
+ "Torpedoes": {
+  "stores": [
+   [
+    6,
+    "rcn_mk43_air"
+   ],
+   [
+    11,
+    "spa_mk43_mod3_air"
+   ],
+   [
+    14,
+    "rcn_mk30_air"
+   ]
+  ],
+  "notes_before": [
+   [
+    6,
+    null
+   ],
+   [
+    11,
+    null
+   ],
+   [
+    14,
+    null
+   ]
+  ],
+  "after": [
+   {
+    "row": 6,
+    "country": "United States",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 11,
+    "country": "United States",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   },
+   {
+    "row": 14,
+    "country": "United Kingdom",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "S",
+    "designer_row": null
+   }
+  ]
+ },
+ "Sonobuoys": {
+  "stores": [
+   [
+    66,
+    "alm_kan-ssq-53d"
+   ]
+  ],
+  "notes_before": [
+   [
+    66,
+    null
+   ]
+  ],
+  "after": [
+   {
+    "row": 66,
+    "country": "United States",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     1989,
+     1991
+    ],
+    "notes_col": "S",
+    "designer_row": 73
+   }
+  ]
+ },
+ "Pods and racks": {
+  "stores": [
+   [
+    51,
+    "spa_litening"
+   ],
+   [
+    63,
+    "mr_gripen_litening"
+   ],
+   [
+    78,
+    "usaf_aaq-28_litening, usn_aaq-28_litening"
+   ],
+   [
+    62,
+    "mr_gripen_brimstone_rail"
+   ]
+  ],
+  "notes_before": [
+   [
+    51,
+    null
+   ],
+   [
+    63,
+    null
+   ],
+   [
+    78,
+    "Combined entry: the Italian Navy mod's usaf_aaq-28_litening and US Naval Aviation's usn_aaq-28_litening are the same AN/AAQ-28 Litening pod (208 kg, same model). One row covers both, dated from the first US deliveries (USAF, 1999). The Navy Department accepted its first pod (USMC AV-8B) on 7 Dec 2001 (Naval Aviation News, March-April 2002)."
+   ],
+   [
+    62,
+    null
+   ]
+  ],
+  "after": [
+   {
+    "row": 51,
+    "country": "Israel",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "T",
+    "designer_row": null
+   },
+   {
+    "row": 63,
+    "country": "Israel",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "T",
+    "designer_row": null
+   },
+   {
+    "row": 78,
+    "country": "Israel",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "T",
+    "designer_row": null
+   },
+   {
+    "row": 62,
+    "country": "United Kingdom",
+    "date_cols": [
+     "N",
+     "O",
+     "P"
+    ],
+    "dates": [
+     null,
+     null,
+     null
+    ],
+    "notes_col": "T",
+    "designer_row": null
+   }
+  ]
+ }
+}

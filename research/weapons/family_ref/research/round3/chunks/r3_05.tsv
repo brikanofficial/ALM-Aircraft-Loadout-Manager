@@ -1,0 +1,16 @@
+kind	category	family	designation	country	stores	workbook	sheet	page_row	round1	basis	question
+designer_dates	Bombs	100 kg bomb	100 kg bomb	Sweden	swe_ls_bomb100	03	100 kg bomb	3	no	not datable: Likely the 120 kg sb m/61 (see W0288) loosely called 100 kg. No sourced 100 kg year; left null.	
+designer_dates	Bombs	1000 lb MC Mk 13	1000 lb MC Mk 13	United Kingdom	rn_mk13_1000lb	03	1000 lb MC Mk 13	3	yes	n/a; Post-war British 1000 lb MC; absent from TM 9-1985-1 (July 1952), which lists only 1000 lb MC Mks I-II, so Mk 13 entered service after 1952; Mk 13/18 later	page operators: ARG, GBR
+designer_dates	Bombs	BBM2	BBM2	China	plaaf_bbm2	03	BBM2	3	yes	n/a; confidence low	page operators: CHN
+designer_dates	Bombs	BR-125	BR-125	Spain	spa_br-125	03	BR-125	3	yes	n/a; confidence low	page operators: ARG
+designer_dates	Bombs	BR-250	BR-250	Spain	spa_br-250	03	BR-250	3	yes	n/a; confidence low	page operators: ARG, ESP
+designer_dates	Bombs	BR-500	BR-500	Spain	spa_br-500	03	BR-500	3	yes	n/a; confidence low	page operators: ARG, ESP
+designer_dates	Bombs	BRP-250	BRP-250	Spain	spa_brp-250	03	BRP-250	3	no	approximate (source: 'Entered service 1970s') 1970; FOC = IOC + 2; confidence low; conflicts: Argentina bought 250 kg BR/BRP in 1978 (so Spanish service <=1978)	page operators: ARG
+designer_dates	Bombs	BRPS-250	BRPS-250	Spain	spa_brps-250	03	BRPS-250	3	yes	n/a; confidence low	page operators: ESP
+designer_dates	Bombs	BRPS-500	BRPS-500	Spain	spa_brps-500	03	BRPS-500	3	no	n/a; confidence low	
+designer_dates	Bombs	GB-1000	GB-1000	China	plaaf_gb-1000	03	GB-1000	3	yes	announcement 2012; FOC = announcement + 2; Norinco/Harbin Jiancheng; shown as TG1000 at Zhuhai 2012; PLAAF service year not found (Chinese 2021 articles say man	page operators: CHN
+designer_dates	Bombs	GB-250	GB-250	China	plaaf_gb-250	03	GB-250	3	yes	announcement 2012; FOC = announcement + 2; Norinco/Harbin Jiancheng; no PLAAF service-entry source found. Game file comment (GBU-12 Paveway) is wrong.; confiden	page operators: CHN
+designer_dates	Bombs	GB-3	GB-3	China	plaaf_gb-3	03	GB-3	3	yes	announcement 2012; FOC = announcement + 2; PLAAF service of the 250 kg GB3 itself not confirmed; shown as TG250 at Zhuhai Nov 2012, renamed GB series at Zhuhai 	page operators: CHN
+designer_dates	Bombs	KB 44	KB 44	Italy	am_kb44	03	KB 44	3	yes	n/a; German-made. Italy bought 100 MW-1 (agreement mid-1986) loaded entirely with STABO, so no Italian KB 44 service is documented; confidence low; conflicts: E	page operators: DEU
+designer_dates	Bombs	LS-6	LS-6 500kg (ER)	China	plaaf_ls-6_500_zc	03	LS-6	3	yes	announcement 2006; FOC = announcement + 2; Export-oriented CASC/Luoyang kit; PLAAF adoption unconfirmed (Diplomat 2018: LS family not adopted by PLA widely). Re	page operators: CHN, PAK, SRB, ZMB
+designer_dates	Bombs	LS-6	LS-6/250	China	plaaf_ls-6_250	03	LS-6	7	yes	announcement 2006; FOC = announcement + 2; Export-oriented CASC/Luoyang kit; PLAAF adoption unconfirmed (Diplomat 2018: LS family not adopted by PLA widely). Re	page operators: CHN, PAK, SRB, ZMB

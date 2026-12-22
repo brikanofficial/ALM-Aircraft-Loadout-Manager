@@ -1,0 +1,21 @@
+name	family	reason
+Y-7C	Yu-7	# typo-like name; store plan_yu-7c_air and the Yu-7 row show the same torpedo line
+KEPD 350	KEPD-350	# spacing variant of the Spanish KEPD-350 row
+MBDA Marte ER	Marte	# regex cannot see that this is the Marte line (other row: Marte MK 2/S)
+MK 54 Depth Bomb	MK 54 Depth Bomb	# depth bomb, not the MK 54 torpedo (different tab, different weapon)
+1000 lb MC Mk 13	1000 lb MC Mk 13	# bomb, not the Mk-13 torpedo
+9M114 twin rail	9M114 twin rail	# launch rail, not the AT-6 missile
+9M17P twin rail	9M17 twin rail	# launch rail, not the AT-2C missile
+JSM LAND	JSM	# land-attack variant of JSM
+usn_mer	MER	# unnamed row; store id is the generic MER rack
+usn_ter	TER	# unnamed row; store id is the generic TER rack
+usn_ter_mk83_3	TER	# unnamed row; TER loaded with Mk 83
+usn_ter_gbu12	TER	# unnamed row; TER loaded with GBU-12
+2 × M2HB	2 × M2HB	# regex cut the name to "2 ×"; keep the full name
+4 × M2HB	4 × M2HB	# regex cut the name to "4 ×"; keep the full name
+AS-11A	Kh-58	# Brikan review: AS-11A is the Kh-58 line (NATO AS-11), so it sits on the Kh-58 page; its heading stays AS-11A (master rows 70 and 100 carry separate dates and conflict notes)
+RB 75T	AGM-65	# Swedish conversion of the AGM-65A (Maverick Alternate Warhead): its own designation on the AGM-65 page since the move back to Sweden (Brikan, Dec 14)
+MU 90	MU90	# hidden-sheet spelling of the MU90 torpedo (Italian and French rows)
+AGM 114 K	AGM-114	# hidden-sheet spelling of the AGM-114K Hellfire (US row)
+Aspide-1A	Aspide	# hidden-sheet spelling of the Aspide Mk. 1A (Chinese row)
+fr_tv-ct_cldp	CLDP	# round 2 (Brikan, Dec 14): the unnamed French hidden-sheet pod is the Thomson-CSF CLDP (PDL-CT), on the CLDP page as its designer row

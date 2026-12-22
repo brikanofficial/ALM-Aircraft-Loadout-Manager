@@ -1,0 +1,2204 @@
+{
+ "_doc": {
+  "scope": "Canadian and British aircraft (batch V2), researched 2026-12-11.",
+  "status": "sourced = the nation procured that exact variant AND this airframe's processor is sourced to handle it (class-level processor evidence accepted); otherwise lead.",
+  "keep_original_until": "Last year the unlettered store is offered for that link: the year before the first SOURCED lettered variant reaches this aircraft. A value below the aircraft's service year means never offered; null = no end.",
+  "from": "null = the variant's own year was not found (rule 5). 41A 1971 and 47B 1975 are earliest dated documents (spec / manual), not service dates.",
+  "stock": "Stock stores are joined, not replaced (stock stays unless a source rules it out).",
+  "extra_keys": "'note', 'original_status' and 'original_basis' on proposals and 'reasoning' in bases are explanations only. original_status 'sourced' = the unlettered buoy itself is sourced for this aircraft and no lettered variant applies."
+ },
+ "nation_procurement": {
+  "Canada": {
+   "AN/SSQ-53 (variant not stated)": {
+    "first_year": 1984,
+    "how": "tested",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+    "quote": "we went off to sea in May of 1984 ... start dropping the directional DIFAR sonobuoys"
+   },
+   "AN/SSQ-53D": {
+    "first_year": 1996,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+    "quote": "Size A sonobuoys (AN/SSQ-36, -53D, and -62) are carried in 36 unpressurized sonobuoy launch tubes (SLT) loaded on the ground."
+   },
+   "AN/SSQ-53F": {
+    "first_year": 2013,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/w8485-12ks01001qf",
+    "quote": "AN/SSQ-53F DIFAR GPS SONOBUOYS ... Contract award date 2013/09/25 ... Quantity: 144"
+   },
+   "AN/SSQ-53G": {
+    "first_year": 2023,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/cb-754-25184218",
+    "quote": "requirement for the supply of quantity 2372 AN/SSQ-53G (GPS) DIFAR sonobuoys"
+   },
+   "AN/SSQ-62 (variant not stated)": {
+    "first_year": null,
+    "how": "tested",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+    "quote": "instrumental in getting DICASS sonobuoys diverted off the US production line for the CALYPSO trials"
+   },
+   "AN/SSQ-62E": {
+    "first_year": 2012,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/pw-qf-100-23064",
+    "quote": "requirement for the procurement of 2 lots (2,372) AN/SSQ-62E Directional Command Active Sonobuoy System (DICASS) Sonobuoys"
+   },
+   "AN/SSQ-62F": {
+    "first_year": 2022,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/pw-21-00962643-999118",
+    "quote": "Contract award date 2022/03/25 ... supply of quantity 1186 AN/SSQ-62F (GPS) DICASS sonobuoys"
+   },
+   "AN/SSQ-77 (variant not stated)": {
+    "first_year": null,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+    "quote": "As sonobuoys evolved, DND included DIFAR (Directional Frequency Analysis and Recording sonobuoys) and VLAD (Vertical Line Array DIFAR) sonobuoys."
+   },
+   "AN/SSQ-47 (as AN/SSQ-522, unverified forum claim)": {
+    "first_year": null,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+    "quote": "AN/SQS-522: DND designation for US AN/SSQ-47"
+   }
+  },
+  "United Kingdom": {
+   "SSQ-801": {
+    "first_year": 1980,
+    "how": "bought",
+    "licence_date": 1987,
+    "licence_production_from": 1987,
+    "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+    "quote": "In 1987, Plessey Naval Systems received a $38 million contract to produce under license 7,000 Barra sonobuoys for the Royal Air Force"
+   },
+   "SSQ-801B": {
+    "first_year": 1994,
+    "how": "planned",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+    "quote": "1994 SSQ-801B Barra specified for Merlin HAS.1"
+   },
+   "SSQ-981A": {
+    "first_year": 1990,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+    "quote": "In 1990, the original SSQ-801 Barra sonobuoy was being upgraded – so much so that this upgraded variant was designated the SSQ-981A."
+   },
+   "SSQ-981B": {
+    "first_year": 1996,
+    "how": "planned",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+    "quote": "This was redesigned in the U.K. in 1990 to become the SSQ-981A; in 1996, it became the SSQ-981B."
+   },
+   "SSQ-981E": {
+    "first_year": 2004,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+    "quote": "This new system entered service in February 2004 on the Merlin HMA.1"
+   },
+   "SSQ-981F": {
+    "first_year": 2019,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/6a46045b-b75d-4f32-b7cb-1a7006f41212",
+    "quote": "Annex M - Stock HELSME/0001 ... BARRA SSQ981E U BARRA SSQ981F U"
+   },
+   "SSQ-906G": {
+    "first_year": 2019,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+    "quote": "ANNEX B - SONOBUOY SPECIFICATION & RANGE CRITERIA ... LOFAR SSQ 906G"
+   },
+   "SSQ-955": {
+    "first_year": 2019,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+    "quote": "HIDAR SSQ 955 SSQ 955A (Calibrated) SSQ 955B (GPS)"
+   },
+   "SSQ-955A": {
+    "first_year": 2019,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+    "quote": "HIDAR SSQ 955 SSQ 955A (Calibrated) SSQ 955B (GPS)"
+   },
+   "SSQ-955B": {
+    "first_year": 2019,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+    "quote": "HIDAR SSQ 955 SSQ 955A (Calibrated) SSQ 955B (GPS)"
+   },
+   "AN/SSQ-62F": {
+    "first_year": 2021,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.usaspending.gov/award/CONT_IDV_N0001919D0032_9700",
+    "quote": "FY21 ORDER FOR AN/SSQ-62F FOR USN AND UK"
+   },
+   "AN/SSQ-53G": {
+    "first_year": 2022,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.usaspending.gov/award/CONT_IDV_N0001919D0032_9700",
+    "quote": "AN/SSQ-53G (FY22) UK"
+   }
+  }
+ },
+ "aircraft": {
+  "rcaf_ch-124": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-47B",
+       "from": 1981,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+        "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+        "reasoning": "Single forum post (SQS/SSQ typo), listed as a shipboard/possible helicopter buoy; no DND or jproc source names Canada's active buoy."
+       },
+       "airframe_basis": {
+        "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+        "quote": "AN/ARR-52A sonobuoy receivers were installed to provide sonobuoy receiving capability, including racks for carrying up to 18 sonobuoys",
+        "reasoning": "SKUP 1981-84; no active-buoy processor or buoy type named (jproc: Alphas used dipping sonar or active buoys)."
+       }
+      }
+     ],
+     "note": "Keep the unlettered store; 47B existed by 1975 (operating manual) but no source names Canada's active buoy."
+    },
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41B",
+       "from": 1989,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "The UYS-503 inputs data from the receiver, producing, with passive buoys, a LOFAR (low-frequency analysis and recording) history.",
+        "reasoning": "Class-level; DND says omnidirectional passive buoys were judged unsuited to helicopters and DIFAR was preferred."
+       }
+      }
+     ],
+     "note": "No Canadian SSQ-41 of any variant found."
+    },
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1995,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53B",
+       "from": 1986,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "procured AN/SSQ-53B sonobuoys from Hermes Corp. (Hermes) under Contract No. N00019-76-C-0507",
+        "reasoning": "Hermes (Dartmouth, N.S.) built 53B for the US Navy, and DND says Canada's early DIFAR was 'being produced by Hermes Electronics in Dartmouth', but no source names the variant Canada bought."
+       },
+       "airframe_basis": {
+        "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+        "quote": "we went off to sea in May of 1984 ... start dropping the directional DIFAR sonobuoys",
+        "reasoning": "1984 Sea King trials with the CALYPSO aircraft; DIFAR variant not stated (DND: DIFAR then 'being produced by Hermes Electronics in Dartmouth')."
+       }
+      },
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 1996,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+        "quote": "Size A sonobuoys (AN/SSQ-36, -53D, and -62) are carried in 36 unpressurized sonobuoy launch tubes (SLT) loaded on the ground.",
+        "reasoning": "Air Fan International, July 1996 (quoted by jproc). Ultra still makes Canadian-spec 53D(3)/53D(4); 53D and 53D(2) obsolete per Ultra's 2021 card."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "It accepts inputs from any existing U.S. inventory sonobuoy through any standard sonobuoy telemetry receiver.",
+        "reasoning": "DND (Wings for the Fleet): CH124B HELTAS fit (1992-95) was 'an AN/UYS-503 acoustic processor / sonobouy command system, AN/ARR-75 sonobouy receiver system'; UYS-503 tested on CH12411 1986-89."
+       }
+      },
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2013,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/w8485-12ks01001qf",
+        "quote": "AN/SSQ-53F DIFAR GPS SONOBUOYS ... Contract award date 2013/09/25 ... Quantity: 144"
+       },
+       "airframe_basis": {
+        "reasoning": "Bought by DND in 2013 and flight-qualified for the CP-140; no Sea King clearance found. DND says Canada's helicopter DIFAR was the G-size Q-553G."
+       }
+      }
+     ],
+     "note": "KOU 1995 = year before 53D (first dated Canadian lettered DIFAR). 53G (2023) left out: bought after the Sea King's 2018 retirement and qualified only for P-3/CP-140."
+    },
+    {
+     "replaces": "usn_ssq-62",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62B",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+        "quote": "instrumental in getting DICASS sonobuoys diverted off the US production line for the CALYPSO trials",
+        "reasoning": "Canada tested US-production DICASS c.1980-84 (CALYPSO fitted 'around 1980'); US production then included SSQ-62 and SSQ-62B (Raytheon contracts, Sparton v. US stipulation), but the variant is not stated."
+       },
+       "airframe_basis": {
+        "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+        "quote": "an AN/ARC-164 UHF transceiver for DICASS commands",
+        "reasoning": "HELTAS (contract 30 Mar 1990; last CH124B delivered Mar 1993) gave DICASS command; DICASS was also trialled on the CALYPSO Sea King c.1980-84. DND's later DICASS buys require P-3/CP-140 qualification only."
+       }
+      },
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2012,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/pw-qf-100-23064",
+        "quote": "requirement for the procurement of 2 lots (2,372) AN/SSQ-62E Directional Command Active Sonobuoy System (DICASS) Sonobuoys",
+        "reasoning": "RFP W8484-12WA18 published 13 Aug 2012, delivery by 31 Aug 2013. Defense Industry Daily also lists Canada among 62E buyers (no year). Earlier Canadian 62 variants not found."
+       },
+       "airframe_basis": {
+        "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+        "quote": "an AN/ARC-164 UHF transceiver for DICASS commands",
+        "reasoning": "HELTAS (contract 30 Mar 1990; last CH124B delivered Mar 1993) gave DICASS command; DICASS was also trialled on the CALYPSO Sea King c.1980-84. DND's later DICASS buys require P-3/CP-140 qualification only."
+       }
+      }
+     ],
+     "note": "Stock store stays: DND documents DICASS trials on the Sea King (CALYPSO, c.1980-84; AETE cleared release from all six chutes) and HELTAS DICASS command (1990-93). 62B own year not found. 62F (2022) is after retirement."
+    },
+    {
+     "replaces": "usn_ssq-77",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-77B",
+       "from": 1992,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As sonobuoys evolved, DND included DIFAR (Directional Frequency Analysis and Recording sonobuoys) and VLAD (Vertical Line Array DIFAR) sonobuoys.",
+        "reasoning": "Generic, no variant named. Forecast International (Nov 1997): 'The US Navy is the only know user of the SSQ-77A/Bs.' Hermes (Canada) was only a US Navy second source for 77B."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "System capability growth is also possible, widening the range of compatible sonobuoys to include ... Vertical Line Array DIFAR (VLAD) sonobuoy",
+        "reasoning": "VLAD is listed only as possible growth for the UYS-503, not baseline."
+       }
+      }
+     ],
+     "note": "Stock store kept only under the 'stock stays unless ruled out' rule; neither step is sourced for any VLAD variant."
+    }
+   ],
+   "notes": "Sea King buoy use comes only via SKUP (1981-84), the HAPS UYS-503 testbed (1986-89) and the CH124B HELTAS conversion (1992-95). Canada's helicopter DIFAR/BT were the G-size Q-553G and Q-536 (DND), not in the catalog."
+  },
+  "rcaf_ch-124a": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-47B",
+       "from": 1981,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+        "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+        "reasoning": "Single forum post (SQS/SSQ typo), listed as a shipboard/possible helicopter buoy; no DND or jproc source names Canada's active buoy."
+       },
+       "airframe_basis": {
+        "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+        "quote": "AN/ARR-52A sonobuoy receivers were installed to provide sonobuoy receiving capability, including racks for carrying up to 18 sonobuoys",
+        "reasoning": "SKUP 1981-84; no active-buoy processor or buoy type named (jproc: Alphas used dipping sonar or active buoys)."
+       }
+      }
+     ],
+     "note": "Keep the unlettered store; 47B existed by 1975 (operating manual) but no source names Canada's active buoy."
+    },
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41B",
+       "from": 1989,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "The UYS-503 inputs data from the receiver, producing, with passive buoys, a LOFAR (low-frequency analysis and recording) history.",
+        "reasoning": "Class-level; DND says omnidirectional passive buoys were judged unsuited to helicopters and DIFAR was preferred."
+       }
+      }
+     ],
+     "note": "No Canadian SSQ-41 of any variant found."
+    },
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1995,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53B",
+       "from": 1986,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "procured AN/SSQ-53B sonobuoys from Hermes Corp. (Hermes) under Contract No. N00019-76-C-0507",
+        "reasoning": "Hermes (Dartmouth, N.S.) built 53B for the US Navy, and DND says Canada's early DIFAR was 'being produced by Hermes Electronics in Dartmouth', but no source names the variant Canada bought."
+       },
+       "airframe_basis": {
+        "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+        "quote": "we went off to sea in May of 1984 ... start dropping the directional DIFAR sonobuoys",
+        "reasoning": "1984 Sea King trials with the CALYPSO aircraft; DIFAR variant not stated (DND: DIFAR then 'being produced by Hermes Electronics in Dartmouth')."
+       }
+      },
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 1996,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+        "quote": "Size A sonobuoys (AN/SSQ-36, -53D, and -62) are carried in 36 unpressurized sonobuoy launch tubes (SLT) loaded on the ground.",
+        "reasoning": "Air Fan International, July 1996 (quoted by jproc). Ultra still makes Canadian-spec 53D(3)/53D(4); 53D and 53D(2) obsolete per Ultra's 2021 card."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "It accepts inputs from any existing U.S. inventory sonobuoy through any standard sonobuoy telemetry receiver.",
+        "reasoning": "DND (Wings for the Fleet): CH124B HELTAS fit (1992-95) was 'an AN/UYS-503 acoustic processor / sonobouy command system, AN/ARR-75 sonobouy receiver system'; UYS-503 tested on CH12411 1986-89."
+       }
+      },
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2013,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/w8485-12ks01001qf",
+        "quote": "AN/SSQ-53F DIFAR GPS SONOBUOYS ... Contract award date 2013/09/25 ... Quantity: 144"
+       },
+       "airframe_basis": {
+        "reasoning": "Bought by DND in 2013 and flight-qualified for the CP-140; no Sea King clearance found. DND says Canada's helicopter DIFAR was the G-size Q-553G."
+       }
+      }
+     ],
+     "note": "KOU 1995 = year before 53D (first dated Canadian lettered DIFAR). 53G (2023) left out: bought after the Sea King's 2018 retirement and qualified only for P-3/CP-140."
+    },
+    {
+     "replaces": "usn_ssq-62",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62B",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+        "quote": "instrumental in getting DICASS sonobuoys diverted off the US production line for the CALYPSO trials",
+        "reasoning": "Canada tested US-production DICASS c.1980-84 (CALYPSO fitted 'around 1980'); US production then included SSQ-62 and SSQ-62B (Raytheon contracts, Sparton v. US stipulation), but the variant is not stated."
+       },
+       "airframe_basis": {
+        "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+        "quote": "an AN/ARC-164 UHF transceiver for DICASS commands",
+        "reasoning": "HELTAS (contract 30 Mar 1990; last CH124B delivered Mar 1993) gave DICASS command; DICASS was also trialled on the CALYPSO Sea King c.1980-84. DND's later DICASS buys require P-3/CP-140 qualification only."
+       }
+      },
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2012,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/pw-qf-100-23064",
+        "quote": "requirement for the procurement of 2 lots (2,372) AN/SSQ-62E Directional Command Active Sonobuoy System (DICASS) Sonobuoys",
+        "reasoning": "RFP W8484-12WA18 published 13 Aug 2012, delivery by 31 Aug 2013. Defense Industry Daily also lists Canada among 62E buyers (no year). Earlier Canadian 62 variants not found."
+       },
+       "airframe_basis": {
+        "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+        "quote": "an AN/ARC-164 UHF transceiver for DICASS commands",
+        "reasoning": "HELTAS (contract 30 Mar 1990; last CH124B delivered Mar 1993) gave DICASS command; DICASS was also trialled on the CALYPSO Sea King c.1980-84. DND's later DICASS buys require P-3/CP-140 qualification only."
+       }
+      }
+     ],
+     "note": "Stock store stays: DND documents DICASS trials on the Sea King (CALYPSO, c.1980-84; AETE cleared release from all six chutes) and HELTAS DICASS command (1990-93). 62B own year not found. 62F (2022) is after retirement."
+    },
+    {
+     "replaces": "usn_ssq-77",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-77B",
+       "from": 1992,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As sonobuoys evolved, DND included DIFAR (Directional Frequency Analysis and Recording sonobuoys) and VLAD (Vertical Line Array DIFAR) sonobuoys.",
+        "reasoning": "Generic, no variant named. Forecast International (Nov 1997): 'The US Navy is the only know user of the SSQ-77A/Bs.' Hermes (Canada) was only a US Navy second source for 77B."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+        "quote": "System capability growth is also possible, widening the range of compatible sonobuoys to include ... Vertical Line Array DIFAR (VLAD) sonobuoy",
+        "reasoning": "VLAD is listed only as possible growth for the UYS-503, not baseline."
+       }
+      }
+     ],
+     "note": "Stock store kept only under the 'stock stays unless ruled out' rule; neither step is sourced for any VLAD variant."
+    }
+   ],
+   "notes": "Sea King buoy use comes only via SKUP (1981-84), the HAPS UYS-503 testbed (1986-89) and the CH124B HELTAS conversion (1992-95). Canada's helicopter DIFAR/BT were the G-size Q-553G and Q-536 (DND), not in the catalog."
+  },
+  "rcaf_cp-107_mk1": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41A",
+       "from": 1971,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "With two AQA's aboard the Argus, it was possible yo monitor the output of 8 sonobuoys.",
+        "reasoning": "AN/AQA-5 Jezebel (LOFAR) recorders handle SSQ-41-type omni buoys."
+       }
+      },
+      {
+       "variant": "AN/SSQ-41B",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "With two AQA's aboard the Argus, it was possible yo monitor the output of 8 sonobuoys.",
+        "reasoning": "AN/AQA-5 Jezebel (LOFAR) recorders handle SSQ-41-type omni buoys."
+       }
+      }
+     ],
+     "note": "41A year = 1971 MIL-S-22793C spec revision (earliest dated evidence, not a service date); 41B own year not found. Canada's documented equivalents are SSQ-503/504 (already linked)."
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-47B",
+       "from": 1975,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+        "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+        "reasoning": "Single forum post (SQS/SSQ typo), listed as a shipboard/possible helicopter buoy; no DND or jproc source names Canada's active buoy."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "JEZ and JULIE used the same sonobouys in the early years until Active Sonobuoys were introduced.",
+        "reasoning": "No active buoy type, processor or year named."
+       }
+      }
+     ],
+     "note": "1975 = 47B operating manual date (earliest evidence). jproc: active buoys 'were seldom used' on the Argus."
+    },
+    {
+     "replaces": "usn_ssq-53",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    },
+    {
+     "replaces": "usn_ssq-62",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    },
+    {
+     "replaces": "usn_ssq-77",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    }
+   ],
+   "notes": "Argus (1957-81/82) buoys documented: SSQ-2B Mod 9 (1963), SSQ-36B BT and Canadian-made SSQ-503/504 ('later fitting'). No Canadian SSQ-41 or SSQ-47 purchase found, so all variants are leads. The stock SSQ-53/62/77 have no processor support; the author decides whether that counts as 'ruled out'."
+  },
+  "rcaf_cp-107_mk1_early": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41A",
+       "from": 1971,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "With two AQA's aboard the Argus, it was possible yo monitor the output of 8 sonobuoys.",
+        "reasoning": "AN/AQA-5 Jezebel (LOFAR) recorders handle SSQ-41-type omni buoys."
+       }
+      },
+      {
+       "variant": "AN/SSQ-41B",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "With two AQA's aboard the Argus, it was possible yo monitor the output of 8 sonobuoys.",
+        "reasoning": "AN/AQA-5 Jezebel (LOFAR) recorders handle SSQ-41-type omni buoys."
+       }
+      }
+     ],
+     "note": "41A year = 1971 MIL-S-22793C spec revision (earliest dated evidence, not a service date); 41B own year not found. Canada's documented equivalents are SSQ-503/504 (already linked)."
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-47B",
+       "from": 1975,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+        "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+        "reasoning": "Single forum post (SQS/SSQ typo), listed as a shipboard/possible helicopter buoy; no DND or jproc source names Canada's active buoy."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "JEZ and JULIE used the same sonobouys in the early years until Active Sonobuoys were introduced.",
+        "reasoning": "No active buoy type, processor or year named."
+       }
+      }
+     ],
+     "note": "1975 = 47B operating manual date (earliest evidence). jproc: active buoys 'were seldom used' on the Argus."
+    },
+    {
+     "replaces": "usn_ssq-53",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    },
+    {
+     "replaces": "usn_ssq-62",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    },
+    {
+     "replaces": "usn_ssq-77",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    }
+   ],
+   "notes": "Argus (1957-81/82) buoys documented: SSQ-2B Mod 9 (1963), SSQ-36B BT and Canadian-made SSQ-503/504 ('later fitting'). No Canadian SSQ-41 or SSQ-47 purchase found, so all variants are leads. The stock SSQ-53/62/77 have no processor support; the author decides whether that counts as 'ruled out'."
+  },
+  "rcaf_cp-107_mk1_late": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41A",
+       "from": 1971,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "With two AQA's aboard the Argus, it was possible yo monitor the output of 8 sonobuoys.",
+        "reasoning": "AN/AQA-5 Jezebel (LOFAR) recorders handle SSQ-41-type omni buoys."
+       }
+      },
+      {
+       "variant": "AN/SSQ-41B",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "With two AQA's aboard the Argus, it was possible yo monitor the output of 8 sonobuoys.",
+        "reasoning": "AN/AQA-5 Jezebel (LOFAR) recorders handle SSQ-41-type omni buoys."
+       }
+      }
+     ],
+     "note": "41A year = 1971 MIL-S-22793C spec revision (earliest dated evidence, not a service date); 41B own year not found. Canada's documented equivalents are SSQ-503/504 (already linked)."
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-47B",
+       "from": 1975,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+        "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+        "reasoning": "Single forum post (SQS/SSQ typo), listed as a shipboard/possible helicopter buoy; no DND or jproc source names Canada's active buoy."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "JEZ and JULIE used the same sonobouys in the early years until Active Sonobuoys were introduced.",
+        "reasoning": "No active buoy type, processor or year named."
+       }
+      }
+     ],
+     "note": "1975 = 47B operating manual date (earliest evidence). jproc: active buoys 'were seldom used' on the Argus."
+    },
+    {
+     "replaces": "usn_ssq-53",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    },
+    {
+     "replaces": "usn_ssq-62",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    },
+    {
+     "replaces": "usn_ssq-77",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    }
+   ],
+   "notes": "Argus (1957-81/82) buoys documented: SSQ-2B Mod 9 (1963), SSQ-36B BT and Canadian-made SSQ-503/504 ('later fitting'). No Canadian SSQ-41 or SSQ-47 purchase found, so all variants are leads. The stock SSQ-53/62/77 have no processor support; the author decides whether that counts as 'ruled out'."
+  },
+  "rcaf_cp-107_mk2": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41A",
+       "from": 1971,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "With two AQA's aboard the Argus, it was possible yo monitor the output of 8 sonobuoys.",
+        "reasoning": "AN/AQA-5 Jezebel (LOFAR) recorders handle SSQ-41-type omni buoys."
+       }
+      },
+      {
+       "variant": "AN/SSQ-41B",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "With two AQA's aboard the Argus, it was possible yo monitor the output of 8 sonobuoys.",
+        "reasoning": "AN/AQA-5 Jezebel (LOFAR) recorders handle SSQ-41-type omni buoys."
+       }
+      }
+     ],
+     "note": "41A year = 1971 MIL-S-22793C spec revision (earliest dated evidence, not a service date); 41B own year not found. Canada's documented equivalents are SSQ-503/504 (already linked)."
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-47B",
+       "from": 1975,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+        "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+        "reasoning": "Single forum post (SQS/SSQ typo), listed as a shipboard/possible helicopter buoy; no DND or jproc source names Canada's active buoy."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "JEZ and JULIE used the same sonobouys in the early years until Active Sonobuoys were introduced.",
+        "reasoning": "No active buoy type, processor or year named."
+       }
+      }
+     ],
+     "note": "1975 = 47B operating manual date (earliest evidence). jproc: active buoys 'were seldom used' on the Argus."
+    },
+    {
+     "replaces": "usn_ssq-53",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    },
+    {
+     "replaces": "usn_ssq-62",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    },
+    {
+     "replaces": "usn_ssq-77",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    }
+   ],
+   "notes": "Argus (1957-81/82) buoys documented: SSQ-2B Mod 9 (1963), SSQ-36B BT and Canadian-made SSQ-503/504 ('later fitting'). No Canadian SSQ-41 or SSQ-47 purchase found, so all variants are leads. The stock SSQ-53/62/77 have no processor support; the author decides whether that counts as 'ruled out'."
+  },
+  "rcaf_cp-107_mk2_early": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41A",
+       "from": 1971,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "With two AQA's aboard the Argus, it was possible yo monitor the output of 8 sonobuoys.",
+        "reasoning": "AN/AQA-5 Jezebel (LOFAR) recorders handle SSQ-41-type omni buoys."
+       }
+      },
+      {
+       "variant": "AN/SSQ-41B",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "With two AQA's aboard the Argus, it was possible yo monitor the output of 8 sonobuoys.",
+        "reasoning": "AN/AQA-5 Jezebel (LOFAR) recorders handle SSQ-41-type omni buoys."
+       }
+      }
+     ],
+     "note": "41A year = 1971 MIL-S-22793C spec revision (earliest dated evidence, not a service date); 41B own year not found. Canada's documented equivalents are SSQ-503/504 (already linked)."
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-47B",
+       "from": 1975,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+        "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+        "reasoning": "Single forum post (SQS/SSQ typo), listed as a shipboard/possible helicopter buoy; no DND or jproc source names Canada's active buoy."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "JEZ and JULIE used the same sonobouys in the early years until Active Sonobuoys were introduced.",
+        "reasoning": "No active buoy type, processor or year named."
+       }
+      }
+     ],
+     "note": "1975 = 47B operating manual date (earliest evidence). jproc: active buoys 'were seldom used' on the Argus."
+    },
+    {
+     "replaces": "usn_ssq-53",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    },
+    {
+     "replaces": "usn_ssq-62",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    },
+    {
+     "replaces": "usn_ssq-77",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    }
+   ],
+   "notes": "Argus (1957-81/82) buoys documented: SSQ-2B Mod 9 (1963), SSQ-36B BT and Canadian-made SSQ-503/504 ('later fitting'). No Canadian SSQ-41 or SSQ-47 purchase found, so all variants are leads. The stock SSQ-53/62/77 have no processor support; the author decides whether that counts as 'ruled out'."
+  },
+  "rcaf_cp-107_mk2_late": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41A",
+       "from": 1971,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "With two AQA's aboard the Argus, it was possible yo monitor the output of 8 sonobuoys.",
+        "reasoning": "AN/AQA-5 Jezebel (LOFAR) recorders handle SSQ-41-type omni buoys."
+       }
+      },
+      {
+       "variant": "AN/SSQ-41B",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "With two AQA's aboard the Argus, it was possible yo monitor the output of 8 sonobuoys.",
+        "reasoning": "AN/AQA-5 Jezebel (LOFAR) recorders handle SSQ-41-type omni buoys."
+       }
+      }
+     ],
+     "note": "41A year = 1971 MIL-S-22793C spec revision (earliest dated evidence, not a service date); 41B own year not found. Canada's documented equivalents are SSQ-503/504 (already linked)."
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-47B",
+       "from": 1975,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+        "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+        "reasoning": "Single forum post (SQS/SSQ typo), listed as a shipboard/possible helicopter buoy; no DND or jproc source names Canada's active buoy."
+       },
+       "airframe_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "JEZ and JULIE used the same sonobouys in the early years until Active Sonobuoys were introduced.",
+        "reasoning": "No active buoy type, processor or year named."
+       }
+      }
+     ],
+     "note": "1975 = 47B operating manual date (earliest evidence). jproc: active buoys 'were seldom used' on the Argus."
+    },
+    {
+     "replaces": "usn_ssq-53",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    },
+    {
+     "replaces": "usn_ssq-62",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    },
+    {
+     "replaces": "usn_ssq-77",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed. The Argus fit is AN/AQA-3/-4/-5/-10 and AN/AJH-501 only (jproc, CASPIR): no DIFAR demultiplexer, VLAD processing or DICASS command system, and jproc lists only SSQ-2B, SSQ-36B and SSQ-503/504 for the Argus."
+    }
+   ],
+   "notes": "Argus (1957-81/82) buoys documented: SSQ-2B Mod 9 (1963), SSQ-36B BT and Canadian-made SSQ-503/504 ('later fitting'). No Canadian SSQ-41 or SSQ-47 purchase found, so all variants are leads. The stock SSQ-53/62/77 have no processor support; the author decides whether that counts as 'ruled out'."
+  },
+  "rcaf_cp-140_early": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41A",
+       "from": 1980,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1021",
+        "quote": "The aircraft also carries in its complement the following search stores: SSQ-41A (LOFAR), SSQ-53 (DIFAR), SSQ-50 (CASS)",
+        "reasoning": "S-3 Viking stores list; the CP-140 used S-3A-derived acoustics (OL-5004/AYS) from 1980 (Canadian Encyclopedia)."
+       }
+      },
+      {
+       "variant": "AN/SSQ-41B",
+       "from": 1980,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1021",
+        "quote": "The aircraft also carries in its complement the following search stores: SSQ-41A (LOFAR), SSQ-53 (DIFAR), SSQ-50 (CASS)",
+        "reasoning": "The S-3A-derived suite handles LOFAR buoys; no source names SSQ-41B for the CP-140."
+       }
+      }
+     ],
+     "note": "Airframe step sourced for 41A via the S-3A suite; Canadian purchase not found. Canada's documented CP-140 passive buoys are DIFAR."
+    },
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1995,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53A",
+       "from": 1980,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+        "quote": "An \"A\" size, 31 channel Jezebel Sonobuoy with Directional LOFAR (DIFAR) capability. Made by Sparton. ... An improved version of the AN/SSQ-53A.",
+        "reasoning": "Describes the Canadian AN/SSQ-530(3), a 53A derivative (2004 photo); no Canadian buy of SSQ-53A itself found."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1021",
+        "quote": "The aircraft also carries in its complement the following search stores: SSQ-41A (LOFAR), SSQ-53 (DIFAR), SSQ-50 (CASS)",
+        "reasoning": "The S-3A-derived suite handles DIFAR; the airframe step is fine, the nation step is not sourced."
+       }
+      },
+      {
+       "variant": "AN/SSQ-53B",
+       "from": 1984,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "procured AN/SSQ-53B sonobuoys from Hermes Corp. (Hermes) under Contract No. N00019-76-C-0507",
+        "reasoning": "Hermes (Dartmouth, N.S.) built 53B for the US Navy, and DND says Canada's early DIFAR was 'being produced by Hermes Electronics in Dartmouth', but no source names the variant Canada bought."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1021",
+        "quote": "The aircraft also carries in its complement the following search stores: SSQ-41A (LOFAR), SSQ-53 (DIFAR), SSQ-50 (CASS)",
+        "reasoning": "The S-3A-derived suite handles DIFAR; the airframe step is fine, the nation step is not sourced."
+       }
+      },
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 1996,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+        "quote": "Size A sonobuoys (AN/SSQ-36, -53D, and -62) are carried in 36 unpressurized sonobuoy launch tubes (SLT) loaded on the ground.",
+        "reasoning": "Air Fan International, July 1996 (quoted by jproc). Ultra still makes Canadian-spec 53D(3)/53D(4); 53D and 53D(2) obsolete per Ultra's 2021 card."
+       },
+       "airframe_basis": {
+        "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+        "quote": "Size A sonobuoys (AN/SSQ-36, -53D, and -62) are carried in 36 unpressurized sonobuoy launch tubes (SLT) loaded on the ground."
+       }
+      },
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2013,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/w8485-12ks01001qf",
+        "quote": "AN/SSQ-53F DIFAR GPS SONOBUOYS ... Contract award date 2013/09/25 ... Quantity: 144"
+       },
+       "airframe_basis": {
+        "source": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/8354/w8485-247823---53g-%28gps-sonobuoy-procurement_fr_acan.pdf",
+        "quote": "une version améliorée des bouées acoustiques AN/SSQ-53F GPS, qui sont homologuées pour le vol pour un aéronef CP-140 Aurora",
+        "reasoning": "French-language DND notice (2023): 53F GPS buoys are flight-qualified for the CP-140."
+       }
+      },
+      {
+       "variant": "AN/SSQ-53G",
+       "from": 2023,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/cb-754-25184218",
+        "quote": "requirement for the supply of quantity 2372 AN/SSQ-53G (GPS) DIFAR sonobuoys",
+        "reasoning": "Contract W8485-247823 awarded 29 Sep 2023."
+       },
+       "airframe_basis": {
+        "source": "https://hansenjohnson.org/files/publications/2021-binder.pdf",
+        "quote": "The primary passive sonar sensors used by the RCAF’s CP140 Aurora fixed-wing aircraft and CH148 Cyclone helicopters are DIFAR sonobuoys (AN-SSQ 53D, 53F, and 53G)",
+        "reasoning": "The 2023 DND notice also says the 53G must suit 'DND's CP140 aircraft stores release systems'."
+       }
+      }
+     ],
+     "note": "KOU 1995 = year before 53D (in use by 1996). Canadian-spec 53D(3)/53D(4) and SSQ-530(3) are not catalog variants."
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 2011,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62B",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+        "quote": "instrumental in getting DICASS sonobuoys diverted off the US production line for the CALYPSO trials",
+        "reasoning": "Canada tested US-production DICASS c.1980-84 (CALYPSO fitted 'around 1980'); US production then included SSQ-62 and SSQ-62B (Raytheon contracts, Sparton v. US stipulation), but the variant is not stated."
+       },
+       "airframe_basis": {
+        "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+        "quote": "Size A sonobuoys (AN/SSQ-36, -53D, and -62) are carried in 36 unpressurized sonobuoy launch tubes (SLT) loaded on the ground.",
+        "reasoning": "The CP-140 carries the SSQ-62 DICASS family and was DND's fixed-wing DICASS platform when 62E was bought; no CP-140-specific 62E clearance text found."
+       }
+      },
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2012,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/pw-qf-100-23064",
+        "quote": "requirement for the procurement of 2 lots (2,372) AN/SSQ-62E Directional Command Active Sonobuoy System (DICASS) Sonobuoys",
+        "reasoning": "RFP W8484-12WA18 published 13 Aug 2012, delivery by 31 Aug 2013. Defense Industry Daily also lists Canada among 62E buyers (no year). Earlier Canadian 62 variants not found."
+       },
+       "airframe_basis": {
+        "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+        "quote": "Size A sonobuoys (AN/SSQ-36, -53D, and -62) are carried in 36 unpressurized sonobuoy launch tubes (SLT) loaded on the ground.",
+        "reasoning": "The CP-140 carries the SSQ-62 DICASS family and was DND's fixed-wing DICASS platform when 62E was bought; no CP-140-specific 62E clearance text found."
+       }
+      },
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2022,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/pw-21-00962643-999118",
+        "quote": "Contract award date 2022/03/25 ... supply of quantity 1186 AN/SSQ-62F (GPS) DICASS sonobuoys",
+        "reasoning": "Further 6-lot 62F (GPS) contract awarded 27 Sep 2023 (W8485-226517)."
+       },
+       "airframe_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/pw-qf-130-28867",
+        "quote": "The product must be currently flight qualified on either the P-3 Orion or CP-140 Aurora aircraft"
+       }
+      }
+     ],
+     "note": "KOU 2011 = year before 62E. No Canadian 62C/62D/62G buy found; 62B own year not found."
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-77A",
+       "from": 1981,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As sonobuoys evolved, DND included DIFAR (Directional Frequency Analysis and Recording sonobuoys) and VLAD (Vertical Line Array DIFAR) sonobuoys.",
+        "reasoning": "Generic, no variant named. Forecast International (Nov 1997): 'The US Navy is the only know user of the SSQ-77A/Bs.' Hermes (Canada) was only a US Navy second source for 77B."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1389",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King",
+        "reasoning": "The S-3A was a VLAD platform and the CP-140 used S-3A-derived acoustics; for the CP-140M, GD says the UYS-504 'can process information from any sonobuoy in fleet use today'."
+       }
+      },
+      {
+       "variant": "AN/SSQ-77B",
+       "from": 1990,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As sonobuoys evolved, DND included DIFAR (Directional Frequency Analysis and Recording sonobuoys) and VLAD (Vertical Line Array DIFAR) sonobuoys.",
+        "reasoning": "Generic, no variant named. Forecast International (Nov 1997): 'The US Navy is the only know user of the SSQ-77A/Bs.' Hermes (Canada) was only a US Navy second source for 77B."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1389",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King",
+        "reasoning": "The S-3A was a VLAD platform and the CP-140 used S-3A-derived acoustics; for the CP-140M, GD says the UYS-504 'can process information from any sonobuoy in fleet use today'."
+       }
+      },
+      {
+       "variant": "AN/SSQ-77C",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As sonobuoys evolved, DND included DIFAR (Directional Frequency Analysis and Recording sonobuoys) and VLAD (Vertical Line Array DIFAR) sonobuoys.",
+        "reasoning": "Generic, no variant named. Forecast International (Nov 1997): 'The US Navy is the only know user of the SSQ-77A/Bs.' Hermes (Canada) was only a US Navy second source for 77B."
+       },
+       "airframe_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/cb-754-25184218",
+        "quote": "Production Sonobuoy Specification for Bathythermograph Transmitting Set AN/SSQ-36B and Sonobuoys AN/SSQ-53F, 62E, 77C and 101A (PSS)",
+        "reasoning": "DND cites the US PSS covering 77C only as a build specification for other buoys; own 77C year not found."
+       }
+      }
+     ],
+     "note": "All VLAD variants are leads: DND's VLAD use is stated only generically and FI (1997) names the US Navy as the only 77A/B user."
+    }
+   ],
+   "notes": "Post-2004 variants (53F, 53G, 62E, 62F) reach the legacy entry through the AIMP/ASLEP modernization of the same airframes, following the input's pattern (SSQ-530 from 2004). Canadian-built buoys came from Hermes (Dartmouth) and Sparton of Canada (London, Ont.) under DND/US Navy contracts; no licence agreement or date found."
+  },
+  "rcaf_cp-140_late": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 2011,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2014,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/pw-qf-100-23064",
+        "quote": "requirement for the procurement of 2 lots (2,372) AN/SSQ-62E Directional Command Active Sonobuoy System (DICASS) Sonobuoys",
+        "reasoning": "RFP W8484-12WA18 published 13 Aug 2012, delivery by 31 Aug 2013. Defense Industry Daily also lists Canada among 62E buyers (no year). Earlier Canadian 62 variants not found."
+       },
+       "airframe_basis": {
+        "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+        "quote": "Size A sonobuoys (AN/SSQ-36, -53D, and -62) are carried in 36 unpressurized sonobuoy launch tubes (SLT) loaded on the ground.",
+        "reasoning": "The CP-140 carries the SSQ-62 DICASS family and was DND's fixed-wing DICASS platform when 62E was bought; no CP-140-specific 62E clearance text found."
+       }
+      },
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2022,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/pw-21-00962643-999118",
+        "quote": "Contract award date 2022/03/25 ... supply of quantity 1186 AN/SSQ-62F (GPS) DICASS sonobuoys",
+        "reasoning": "Further 6-lot 62F (GPS) contract awarded 27 Sep 2023 (W8485-226517)."
+       },
+       "airframe_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/pw-qf-130-28867",
+        "quote": "The product must be currently flight qualified on either the P-3 Orion or CP-140 Aurora aircraft"
+       }
+      }
+     ],
+     "note": "KOU 2011 (below the 2014 entry) = unlettered SSQ-62 never offered on the CP-140M."
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-77A",
+       "from": 2014,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As sonobuoys evolved, DND included DIFAR (Directional Frequency Analysis and Recording sonobuoys) and VLAD (Vertical Line Array DIFAR) sonobuoys.",
+        "reasoning": "Generic, no variant named. Forecast International (Nov 1997): 'The US Navy is the only know user of the SSQ-77A/Bs.' Hermes (Canada) was only a US Navy second source for 77B."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1389",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King",
+        "reasoning": "The S-3A was a VLAD platform and the CP-140 used S-3A-derived acoustics; for the CP-140M, GD says the UYS-504 'can process information from any sonobuoy in fleet use today'."
+       }
+      },
+      {
+       "variant": "AN/SSQ-77B",
+       "from": 2014,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As sonobuoys evolved, DND included DIFAR (Directional Frequency Analysis and Recording sonobuoys) and VLAD (Vertical Line Array DIFAR) sonobuoys.",
+        "reasoning": "Generic, no variant named. Forecast International (Nov 1997): 'The US Navy is the only know user of the SSQ-77A/Bs.' Hermes (Canada) was only a US Navy second source for 77B."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1389",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King",
+        "reasoning": "The S-3A was a VLAD platform and the CP-140 used S-3A-derived acoustics; for the CP-140M, GD says the UYS-504 'can process information from any sonobuoy in fleet use today'."
+       }
+      },
+      {
+       "variant": "AN/SSQ-77C",
+       "from": 2014,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As sonobuoys evolved, DND included DIFAR (Directional Frequency Analysis and Recording sonobuoys) and VLAD (Vertical Line Array DIFAR) sonobuoys.",
+        "reasoning": "Generic, no variant named. Forecast International (Nov 1997): 'The US Navy is the only know user of the SSQ-77A/Bs.' Hermes (Canada) was only a US Navy second source for 77B."
+       },
+       "airframe_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/cb-754-25184218",
+        "quote": "Production Sonobuoy Specification for Bathythermograph Transmitting Set AN/SSQ-36B and Sonobuoys AN/SSQ-53F, 62E, 77C and 101A (PSS)",
+        "reasoning": "DND cites the US PSS covering 77C only as a build specification for other buoys; own 77C year not found."
+       }
+      }
+     ],
+     "note": "Years floored at the CP-140M's 2014 entry; all leads."
+    },
+    {
+     "replaces": "usn_ssq-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41B",
+       "from": 2014,
+       "status": "lead",
+       "nation_basis": {
+        "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+        "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys which were of Canadian manufacture.",
+        "reasoning": "No Canadian purchase, test or licence of any SSQ-41 variant found (English and French searches). Canada's documented Jezebel buoys are SSQ-2B and the Canadian SSQ-503/504."
+       },
+       "airframe_basis": {
+        "source": "https://gdmissionsystems.ca/articles/2012/11/19/general-dynamics-canada-completes-delivery-of-advanced-airborne-acoustic-processing-system-on-cp-140",
+        "quote": "It can process information from any sonobuoy in fleet use today",
+        "reasoning": "AN/UYS-504 MVASP, CP-140M (Block III IOC 2014)."
+       }
+      }
+     ],
+     "note": "Stock kept (stock-stays rule). Binder et al. (2022) list only DIFAR 53D/53F/53G as the CP-140's primary passive buoys."
+    },
+    {
+     "replaces": "usn_ssq-53",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 2014,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+        "quote": "Size A sonobuoys (AN/SSQ-36, -53D, and -62) are carried in 36 unpressurized sonobuoy launch tubes (SLT) loaded on the ground.",
+        "reasoning": "Air Fan International, July 1996 (quoted by jproc). Ultra still makes Canadian-spec 53D(3)/53D(4); 53D and 53D(2) obsolete per Ultra's 2021 card."
+       },
+       "airframe_basis": {
+        "source": "https://www.dvidshub.net/image/4587003/canadian-cp-140-aurora-participates-submarine-hunting-scenario-during-rimpac-2018",
+        "quote": "launches a 53D Sonobouy as part of a submarine hunting scenario",
+        "reasoning": "RIMPAC 2018 photo caption (CP-140M)."
+       }
+      },
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2014,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/w8485-12ks01001qf",
+        "quote": "AN/SSQ-53F DIFAR GPS SONOBUOYS ... Contract award date 2013/09/25 ... Quantity: 144"
+       },
+       "airframe_basis": {
+        "source": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/8354/w8485-247823---53g-%28gps-sonobuoy-procurement_fr_acan.pdf",
+        "quote": "une version améliorée des bouées acoustiques AN/SSQ-53F GPS, qui sont homologuées pour le vol pour un aéronef CP-140 Aurora",
+        "reasoning": "French-language DND notice (2023): 53F GPS buoys are flight-qualified for the CP-140."
+       }
+      },
+      {
+       "variant": "AN/SSQ-53G",
+       "from": 2023,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/cb-754-25184218",
+        "quote": "requirement for the supply of quantity 2372 AN/SSQ-53G (GPS) DIFAR sonobuoys",
+        "reasoning": "Contract W8485-247823 awarded 29 Sep 2023."
+       },
+       "airframe_basis": {
+        "source": "https://hansenjohnson.org/files/publications/2021-binder.pdf",
+        "quote": "The primary passive sonar sensors used by the RCAF’s CP140 Aurora fixed-wing aircraft and CH148 Cyclone helicopters are DIFAR sonobuoys (AN-SSQ 53D, 53F, and 53G)",
+        "reasoning": "The 2023 DND notice also says the 53G must suit 'DND's CP140 aircraft stores release systems'."
+       }
+      }
+     ],
+     "note": "Stock kept (stock-stays rule); variants join it. 53D/53F floored at 2014."
+    }
+   ],
+   "notes": "CP-140M (UYS-504 MVASP). SSQ-573/565 production in Halifax began 2007 (Ultra history), but no DND buy of either was found; outside this task's families."
+  },
+  "rn_merlin_hm1": {
+   "proposals": [
+    {
+     "replaces": "SSQ-981",
+     "keep_original_until": 2003,
+     "variants": [
+      {
+       "variant": "SSQ-981E",
+       "from": 2004,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "This new system entered service in February 2004 on the Merlin HMA.1",
+        "reasoning": "Development and production contract to Ultra in August 2002 (same report)."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "This new system entered service in February 2004 on the Merlin HMA.1"
+       }
+      },
+      {
+       "variant": "SSQ-981F",
+       "from": 2019,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/6a46045b-b75d-4f32-b7cb-1a7006f41212",
+        "quote": "BARRA SSQ981E U BARRA SSQ981F U",
+        "reasoning": "Stock report of Merlin Mk2 support contract HELSME/0001 (awarded 19 Dec 2018, start 1 Jan 2019). Own service year not found; 981F is not in the variant catalog."
+       },
+       "airframe_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/6a46045b-b75d-4f32-b7cb-1a7006f41212",
+        "quote": "BARRA SSQ981E U BARRA SSQ981F U",
+        "reasoning": "Annex M is the stock report of HELSME/0001, which 'Provides support of the Merlin Mk2 sonobuoys'."
+       }
+      },
+      {
+       "variant": "SSQ-981A",
+       "from": 2001,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+        "quote": "In 1990, the original SSQ-801 Barra sonobuoy was being upgraded – so much so that this upgraded variant was designated the SSQ-981A."
+       },
+       "airframe_basis": {
+        "source": "https://rochesteravionicarchives.co.uk/items/sonobuoy-receiver",
+        "quote": "The system can process data from LOFAR, DIFAR, HIDAR, Barra, DICASS and CAMBS buoys.",
+        "reasoning": "AQS-903 handles Barra and 981A was in UK stock, but no source shows Merlin using pre-981E Barra (FI dates Merlin Barra service to Feb 2004)."
+       }
+      },
+      {
+       "variant": "SSQ-981B",
+       "from": 2001,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "This was redesigned in the U.K. in 1990 to become the SSQ-981A; in 1996, it became the SSQ-981B.",
+        "reasoning": "The designation exists from 1996, but the same report says British Barra production paused after mid-1994 until the 2002 SSQ-981E contract; no UK 981B order found."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "1994 SSQ-801B Barra specified for Merlin HAS.1",
+        "reasoning": "981B is 'apparently identical to SSQ-801B but produced by Ultra'; 801B was specified for Merlin, but no UK 981B order found."
+       }
+      }
+     ],
+     "note": "KOU 2003 = unlettered SSQ-981 never offered (link starts 2004). 981F comes via the HM2 conversion stock list (2019); it is not in the variant catalog."
+    },
+    {
+     "replaces": "SSQ-906",
+     "keep_original_until": 2018,
+     "variants": [
+      {
+       "variant": "SSQ-906G",
+       "from": 2019,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+        "quote": "LOFAR SSQ 906G",
+        "reasoning": "Earliest dated evidence (contract start 2019); own service year not found."
+       },
+       "airframe_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/dd8d50a1-affa-44fa-b28d-ff50d4ea73a6",
+        "quote": "Provides support of the Merlin Mk2 sonobuoys for a period of 3 years with a further 3 x 1 year option periods",
+        "reasoning": "Annex B of this contract lists the variant for the Merlin Mk2."
+       }
+      }
+     ],
+     "note": "Only 906G is listed for Merlin Mk2 (KOU 2018 = unlettered never offered on this 2019 link). 906H (UK spec, shallow water) is not in any Merlin list and not in the catalog."
+    },
+    {
+     "replaces": "SSQ-955",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "SSQ-955A",
+       "from": 2019,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+        "quote": "HIDAR SSQ 955 SSQ 955A (Calibrated) SSQ 955B (GPS)",
+        "reasoning": "Earliest dated evidence (contract start 2019); own service years not found."
+       },
+       "airframe_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/dd8d50a1-affa-44fa-b28d-ff50d4ea73a6",
+        "quote": "Provides support of the Merlin Mk2 sonobuoys for a period of 3 years with a further 3 x 1 year option periods",
+        "reasoning": "Annex B of this contract lists the variant for the Merlin Mk2."
+       }
+      },
+      {
+       "variant": "SSQ-955B",
+       "from": 2019,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+        "quote": "HIDAR SSQ 955 SSQ 955A (Calibrated) SSQ 955B (GPS)",
+        "reasoning": "Earliest dated evidence (contract start 2019); own service years not found."
+       },
+       "airframe_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/dd8d50a1-affa-44fa-b28d-ff50d4ea73a6",
+        "quote": "Provides support of the Merlin Mk2 sonobuoys for a period of 3 years with a further 3 x 1 year option periods",
+        "reasoning": "Annex B of this contract lists the variant for the Merlin Mk2."
+       }
+      }
+     ],
+     "note": "Unlettered SSQ-955 stays (it is itself on the Merlin Mk2 list). 955C (UK spec, coastal) is not on any Merlin list."
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2021,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.usaspending.gov/award/CONT_IDV_N0001919D0032_9700",
+        "quote": "FY21 ORDER FOR AN/SSQ-62F FOR USN AND UK",
+        "reasoning": "UK FMS buy for the P-8A Poseidon MRA1 (a 2018 modification of the FY17 order may predate it). Not in either Merlin Mk2 sonobuoy list (HELSME/0001 Annexes B and M)."
+       },
+       "airframe_basis": {
+        "source": "https://rochesteravionicarchives.co.uk/items/sonobuoy-receiver",
+        "quote": "The system can process data from LOFAR, DIFAR, HIDAR, Barra, DICASS and CAMBS buoys.",
+        "reasoning": "Class-level only (AQS-903 on Merlin HM1). No Merlin source names any SSQ-62 variant, and neither Merlin Mk2 sonobuoy list (2019) includes one."
+       }
+      }
+     ],
+     "note": "No UK SSQ-62 of any variant is tied to Merlin; the UK active buoy on the Merlin Mk2 list is the CAMBS SSQ-963D."
+    }
+   ],
+   "notes": "2019 items come from the Merlin Mk2 support contract HELSME/0001 (awarded Dec 2018) and reach HM1 via the HM2 conversion, as in the input. SSQ-955 unlettered kept from the input's 2001 (AQS-903 HIDAR class); its own service year was not found."
+  },
+  "rn_merlin_hm2": {
+   "proposals": [
+    {
+     "replaces": "SSQ-981",
+     "keep_original_until": 2013,
+     "variants": [
+      {
+       "variant": "SSQ-981E",
+       "from": 2014,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "This new system entered service in February 2004 on the Merlin HMA.1",
+        "reasoning": "Development and production contract to Ultra in August 2002 (same report)."
+       },
+       "airframe_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/6a46045b-b75d-4f32-b7cb-1a7006f41212",
+        "quote": "BARRA SSQ981E U BARRA SSQ981F U",
+        "reasoning": "Annex M is the stock report of HELSME/0001, which 'Provides support of the Merlin Mk2 sonobuoys'."
+       }
+      },
+      {
+       "variant": "SSQ-981F",
+       "from": 2019,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/6a46045b-b75d-4f32-b7cb-1a7006f41212",
+        "quote": "BARRA SSQ981E U BARRA SSQ981F U",
+        "reasoning": "Stock report of Merlin Mk2 support contract HELSME/0001 (awarded 19 Dec 2018, start 1 Jan 2019). Own service year not found; 981F is not in the variant catalog."
+       },
+       "airframe_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/6a46045b-b75d-4f32-b7cb-1a7006f41212",
+        "quote": "BARRA SSQ981E U BARRA SSQ981F U",
+        "reasoning": "Annex M is the stock report of HELSME/0001, which 'Provides support of the Merlin Mk2 sonobuoys'."
+       }
+      }
+     ],
+     "note": "Both Barra variants appear in the Merlin Mk2 stock report (HELSME/0001 Annex M). KOU 2013 = unlettered never offered. 981F is not in the variant catalog."
+    },
+    {
+     "replaces": "SSQ-906",
+     "keep_original_until": 2018,
+     "variants": [
+      {
+       "variant": "SSQ-906G",
+       "from": 2019,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+        "quote": "LOFAR SSQ 906G",
+        "reasoning": "Earliest dated evidence (contract start 2019); own service year not found."
+       },
+       "airframe_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/dd8d50a1-affa-44fa-b28d-ff50d4ea73a6",
+        "quote": "Provides support of the Merlin Mk2 sonobuoys for a period of 3 years with a further 3 x 1 year option periods",
+        "reasoning": "Annex B of this contract lists the variant for the Merlin Mk2."
+       }
+      }
+     ],
+     "note": "Only 906G is listed for Merlin Mk2 (KOU 2018 = unlettered never offered on this 2019 link). 906H (UK spec, shallow water) is not in any Merlin list and not in the catalog."
+    },
+    {
+     "replaces": "SSQ-955",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "SSQ-955A",
+       "from": 2019,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+        "quote": "HIDAR SSQ 955 SSQ 955A (Calibrated) SSQ 955B (GPS)",
+        "reasoning": "Earliest dated evidence (contract start 2019); own service years not found."
+       },
+       "airframe_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/dd8d50a1-affa-44fa-b28d-ff50d4ea73a6",
+        "quote": "Provides support of the Merlin Mk2 sonobuoys for a period of 3 years with a further 3 x 1 year option periods",
+        "reasoning": "Annex B of this contract lists the variant for the Merlin Mk2."
+       }
+      },
+      {
+       "variant": "SSQ-955B",
+       "from": 2019,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+        "quote": "HIDAR SSQ 955 SSQ 955A (Calibrated) SSQ 955B (GPS)",
+        "reasoning": "Earliest dated evidence (contract start 2019); own service years not found."
+       },
+       "airframe_basis": {
+        "source": "https://www.contractsfinder.service.gov.uk/Notice/dd8d50a1-affa-44fa-b28d-ff50d4ea73a6",
+        "quote": "Provides support of the Merlin Mk2 sonobuoys for a period of 3 years with a further 3 x 1 year option periods",
+        "reasoning": "Annex B of this contract lists the variant for the Merlin Mk2."
+       }
+      }
+     ],
+     "note": "Unlettered SSQ-955 stays (it is itself on the Merlin Mk2 list). 955C (UK spec, coastal) is not on any Merlin list."
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2021,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.usaspending.gov/award/CONT_IDV_N0001919D0032_9700",
+        "quote": "FY21 ORDER FOR AN/SSQ-62F FOR USN AND UK",
+        "reasoning": "UK FMS buy for the P-8A Poseidon MRA1 (a 2018 modification of the FY17 order may predate it). Not in either Merlin Mk2 sonobuoy list (HELSME/0001 Annexes B and M)."
+       },
+       "airframe_basis": {
+        "source": "https://rochesteravionicarchives.co.uk/items/sonobuoy-receiver",
+        "quote": "The system can process data from LOFAR, DIFAR, HIDAR, Barra, DICASS and CAMBS buoys.",
+        "reasoning": "Class-level only (AQS-903 on Merlin HM1). No Merlin source names any SSQ-62 variant, and neither Merlin Mk2 sonobuoy list (2019) includes one."
+       }
+      }
+     ],
+     "note": "No UK SSQ-62 of any variant is tied to Merlin; the UK active buoy on the Merlin Mk2 list is the CAMBS SSQ-963D."
+    }
+   ],
+   "notes": "Merlin Mk2 lists (2019): SSQ-926, 937D, 955/955A/955B, 963D, 906G and Barra 981E/981F; no US buoys. The Ultra contracts of Feb 2025 (GBP 18M) and Feb 2026 (GBP 40M) name no types."
+  },
+  "rn_nimrod_mr1": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41A",
+       "from": 1971,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/jezebel/overview/",
+        "quote": "Produced by Ultra Electronics, it was based on the SSQ-48 sonobuoy and featured improved frequency response and greater hydrophone depth range.",
+        "reasoning": "No UK purchase, test or licence of any SSQ-41 variant found; the RAF/RN 'Jezebel' was an Ultra-built UK buoy derived from the US SSQ-48 (no licence date found)."
+       },
+       "airframe_basis": {
+        "source": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+        "quote": "However, the twin AQA-5 acoustics suite (Jezebel) was new.",
+        "reasoning": "The Nimrod MR1 processed Jezebel (LOFAR) buoys on two US AN/AQA-5 sets, so an SSQ-41-type buoy is processable."
+       }
+      },
+      {
+       "variant": "AN/SSQ-41B",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/jezebel/overview/",
+        "quote": "Produced by Ultra Electronics, it was based on the SSQ-48 sonobuoy and featured improved frequency response and greater hydrophone depth range.",
+        "reasoning": "No UK purchase, test or licence of any SSQ-41 variant found; the RAF/RN 'Jezebel' was an Ultra-built UK buoy derived from the US SSQ-48 (no licence date found)."
+       },
+       "airframe_basis": {
+        "source": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+        "quote": "However, the twin AQA-5 acoustics suite (Jezebel) was new.",
+        "reasoning": "The Nimrod MR1 processed Jezebel (LOFAR) buoys on two US AN/AQA-5 sets, so an SSQ-41-type buoy is processable."
+       }
+      }
+     ],
+     "note": "Airframe step sourced (twin AQA-5); nation step fails. RAF HS: MR1 Jezebel buoys were about 3 ft long with 31 RF channels."
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed: MR1 active buoys were the UK Sonics Mk 1C (RAF HS Journal 64); MR2 active was CAMBS (SSQ-963). No UK SSQ-47 found."
+    },
+    {
+     "replaces": "SSQ-801",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "Keep the unlettered SSQ-801 from 1980: it is the version the UK bought (AWA-built from 1980, Plessey licence-built 1987-94; licence contract 1987). No lettered SSQ-801 applies: SSQ-801B was only specified for Merlin; its UK twin is SSQ-981B (see SSQ-981).",
+     "original_status": "sourced",
+     "original_basis": {
+      "nation_basis": {
+       "source": "https://www.defence.gov.au/news-events/news/2022-12-28/invention-seek-out-enemy-subs",
+       "quote": "The first production Barra was presented to the United Kingdom’s High Commissioner for Australia in 1980, marking the beginning of deliveries",
+       "reasoning": "UK licence: Plessey Naval Systems contract 1987, production from late 1987 (Forecast International)."
+      },
+      "airframe_basis": {
+       "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+       "quote": "In service with BAE Nimrod MR.2 and MRA.4 maritime patrol aircraft and Westland Sea King HAS.6 and Merlin HMA.1 ASW helicopters."
+      }
+     }
+    },
+    {
+     "replaces": "SSQ-981",
+     "keep_original_until": 1989,
+     "variants": [
+      {
+       "variant": "SSQ-981A",
+       "from": 1990,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+        "quote": "In 1990, the original SSQ-801 Barra sonobuoy was being upgraded – so much so that this upgraded variant was designated the SSQ-981A."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "In service with BAE Nimrod MR.2 and MRA.4 maritime patrol aircraft and Westland Sea King HAS.6 and Merlin HMA.1 ASW helicopters."
+       }
+      },
+      {
+       "variant": "SSQ-981B",
+       "from": 1996,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "This was redesigned in the U.K. in 1990 to become the SSQ-981A; in 1996, it became the SSQ-981B.",
+        "reasoning": "The designation exists from 1996, but the same report says British Barra production paused after mid-1994 until the 2002 SSQ-981E contract; no UK 981B order found."
+       },
+       "airframe_basis": {
+        "reasoning": "Same Barra family as 981A ('apparently identical to SSQ-801B', FI), so the processor could handle it; UK order not found."
+       }
+      },
+      {
+       "variant": "SSQ-981E",
+       "from": 2004,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "This new system entered service in February 2004 on the Merlin HMA.1",
+        "reasoning": "Development and production contract to Ultra in August 2002 (same report)."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "procurement of the SSQ-981E as equipment for the Merlin HMA.1 and the rebuilt BAE Systems Nimrod MRA.4",
+        "reasoning": "Planned only for Merlin and Nimrod MRA4; no source ties 981E to this airframe's processor."
+       }
+      }
+     ],
+     "note": "FI: 'SSQ-981 introduced' 1990, the same year as 981A, so no years exist for an unlettered SSQ-981 (KOU 1989 = never offered). All 981 variants share the alm_ssq-801 stand-in store."
+    },
+    {
+     "replaces": "SSQ-906",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No lettered variant: SSQ-906G (G-size, digital, post-SSQ-955) is tied only to Merlin Mk2; no source ties any SSQ-906 to the AQS-901/971. Unlettered 906 year not found."
+    },
+    {
+     "replaces": "usn_ssq-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41A",
+       "from": 1971,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/jezebel/overview/",
+        "quote": "Produced by Ultra Electronics, it was based on the SSQ-48 sonobuoy and featured improved frequency response and greater hydrophone depth range.",
+        "reasoning": "No UK purchase, test or licence of any SSQ-41 variant found; the RAF/RN 'Jezebel' was an Ultra-built UK buoy derived from the US SSQ-48 (no licence date found)."
+       },
+       "airframe_basis": {
+        "source": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+        "quote": "However, the twin AQA-5 acoustics suite (Jezebel) was new.",
+        "reasoning": "The Nimrod MR1 processed Jezebel (LOFAR) buoys on two US AN/AQA-5 sets, so an SSQ-41-type buoy is processable."
+       }
+      },
+      {
+       "variant": "AN/SSQ-41B",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/jezebel/overview/",
+        "quote": "Produced by Ultra Electronics, it was based on the SSQ-48 sonobuoy and featured improved frequency response and greater hydrophone depth range.",
+        "reasoning": "No UK purchase, test or licence of any SSQ-41 variant found; the RAF/RN 'Jezebel' was an Ultra-built UK buoy derived from the US SSQ-48 (no licence date found)."
+       },
+       "airframe_basis": {
+        "source": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+        "quote": "However, the twin AQA-5 acoustics suite (Jezebel) was new.",
+        "reasoning": "The Nimrod MR1 processed Jezebel (LOFAR) buoys on two US AN/AQA-5 sets, so an SSQ-41-type buoy is processable."
+       }
+      }
+     ],
+     "note": "Airframe step sourced (twin AQA-5); nation step fails. RAF HS: MR1 Jezebel buoys were about 3 ft long with 31 RF channels."
+    }
+   ],
+   "notes": "The MR1 never had the AQS-901: Barra and SSQ-906 reach it only through the MR2 conversion, which the game also models as rn_nimrod_mr2. Consider limiting the MR1 to AQA-5-era buoys (Mk 1C, UK Jezebel)."
+  },
+  "rn_nimrod_mr2": {
+   "proposals": [
+    {
+     "replaces": "SSQ-801",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "Keep the unlettered SSQ-801 from 1980: it is the version the UK bought (AWA-built from 1980, Plessey licence-built 1987-94; licence contract 1987). No lettered SSQ-801 applies: SSQ-801B was only specified for Merlin; its UK twin is SSQ-981B (see SSQ-981).",
+     "original_status": "sourced",
+     "original_basis": {
+      "nation_basis": {
+       "source": "https://www.defence.gov.au/news-events/news/2022-12-28/invention-seek-out-enemy-subs",
+       "quote": "The first production Barra was presented to the United Kingdom’s High Commissioner for Australia in 1980, marking the beginning of deliveries",
+       "reasoning": "UK licence: Plessey Naval Systems contract 1987, production from late 1987 (Forecast International)."
+      },
+      "airframe_basis": {
+       "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+       "quote": "In service with BAE Nimrod MR.2 and MRA.4 maritime patrol aircraft and Westland Sea King HAS.6 and Merlin HMA.1 ASW helicopters."
+      }
+     }
+    },
+    {
+     "replaces": "SSQ-981",
+     "keep_original_until": 1989,
+     "variants": [
+      {
+       "variant": "SSQ-981A",
+       "from": 1990,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+        "quote": "In 1990, the original SSQ-801 Barra sonobuoy was being upgraded – so much so that this upgraded variant was designated the SSQ-981A."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "In service with BAE Nimrod MR.2 and MRA.4 maritime patrol aircraft and Westland Sea King HAS.6 and Merlin HMA.1 ASW helicopters."
+       }
+      },
+      {
+       "variant": "SSQ-981B",
+       "from": 1996,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "This was redesigned in the U.K. in 1990 to become the SSQ-981A; in 1996, it became the SSQ-981B.",
+        "reasoning": "The designation exists from 1996, but the same report says British Barra production paused after mid-1994 until the 2002 SSQ-981E contract; no UK 981B order found."
+       },
+       "airframe_basis": {
+        "reasoning": "Same Barra family as 981A ('apparently identical to SSQ-801B', FI), so the processor could handle it; UK order not found."
+       }
+      },
+      {
+       "variant": "SSQ-981E",
+       "from": 2004,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "This new system entered service in February 2004 on the Merlin HMA.1",
+        "reasoning": "Development and production contract to Ultra in August 2002 (same report)."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "procurement of the SSQ-981E as equipment for the Merlin HMA.1 and the rebuilt BAE Systems Nimrod MRA.4",
+        "reasoning": "Planned only for Merlin and Nimrod MRA4; no source ties 981E to this airframe's processor."
+       }
+      }
+     ],
+     "note": "FI: 'SSQ-981 introduced' 1990, the same year as 981A, so no years exist for an unlettered SSQ-981 (KOU 1989 = never offered). All 981 variants share the alm_ssq-801 stand-in store."
+    },
+    {
+     "replaces": "SSQ-906",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No lettered variant tied to the MR2; keep the unlettered store as the input's lead."
+    },
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41B",
+       "from": 1979,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/jezebel/overview/",
+        "quote": "Produced by Ultra Electronics, it was based on the SSQ-48 sonobuoy and featured improved frequency response and greater hydrophone depth range.",
+        "reasoning": "No UK purchase, test or licence of any SSQ-41 variant found; the RAF/RN 'Jezebel' was an Ultra-built UK buoy derived from the US SSQ-48 (no licence date found)."
+       },
+       "airframe_basis": {
+        "source": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+        "quote": "The acoustics suite was completely remodelled with the British ASQ-901 system, and several new types of passive and active sonobuoys were introduced.",
+        "reasoning": "No source names a US SSQ-41/47/53 for the AQS-901 or the AQS-971 (fleet-wide July 2002)."
+       }
+      }
+     ],
+     "note": "41B was the US mainstay until replaced by 53B (Military Periscope), so it existed by 1979; nation step fails."
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed: the MR2 active buoy was CAMBS SSQ-963 (RAF HS Journal 33). No UK SSQ-47 found."
+    },
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53B",
+       "from": 1984,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-954d-difar/overview/",
+        "quote": "The SSQ-954 is a G-size miniature passive DIFAR (direction finding and ranging) sonobuoy.",
+        "reasoning": "The UK's own DIFAR was the SSQ-954. No UK purchase, test or licence of SSQ-53A/B/D found; the only UK SSQ-53 buy found is SSQ-53G via FMS in FY22 for the P-8A, after the MR2 retired."
+       },
+       "airframe_basis": {
+        "source": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+        "quote": "The acoustics suite was completely remodelled with the British ASQ-901 system, and several new types of passive and active sonobuoys were introduced.",
+        "reasoning": "No source names a US SSQ-41/47/53 for the AQS-901 or the AQS-971 (fleet-wide July 2002)."
+       }
+      },
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 1991,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-954d-difar/overview/",
+        "quote": "The SSQ-954 is a G-size miniature passive DIFAR (direction finding and ranging) sonobuoy.",
+        "reasoning": "The UK's own DIFAR was the SSQ-954. No UK purchase, test or licence of SSQ-53A/B/D found; the only UK SSQ-53 buy found is SSQ-53G via FMS in FY22 for the P-8A, after the MR2 retired."
+       },
+       "airframe_basis": {
+        "source": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+        "quote": "The acoustics suite was completely remodelled with the British ASQ-901 system, and several new types of passive and active sonobuoys were introduced.",
+        "reasoning": "No source names a US SSQ-41/47/53 for the AQS-901 or the AQS-971 (fleet-wide July 2002)."
+       }
+      }
+     ],
+     "note": "Both steps unsourced; the UK DIFAR on the MR2 would be SSQ-954 (other link)."
+    },
+    {
+     "replaces": "usn_ssq-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41B",
+       "from": 1979,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/jezebel/overview/",
+        "quote": "Produced by Ultra Electronics, it was based on the SSQ-48 sonobuoy and featured improved frequency response and greater hydrophone depth range.",
+        "reasoning": "No UK purchase, test or licence of any SSQ-41 variant found; the RAF/RN 'Jezebel' was an Ultra-built UK buoy derived from the US SSQ-48 (no licence date found)."
+       },
+       "airframe_basis": {
+        "source": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+        "quote": "The acoustics suite was completely remodelled with the British ASQ-901 system, and several new types of passive and active sonobuoys were introduced.",
+        "reasoning": "No source names a US SSQ-41/47/53 for the AQS-901 or the AQS-971 (fleet-wide July 2002)."
+       }
+      }
+     ],
+     "note": "41B was the US mainstay until replaced by 53B (Military Periscope), so it existed by 1979; nation step fails."
+    }
+   ],
+   "notes": "RAF HS Journal 64: the MR2 brought 'several new types' of mostly smaller UK buoys with 99 RF channels. The AQS-971 (2002) derives from CDC's UYS-503 (forum), which accepts US-inventory buoys, but no UK purchase of US buoys before the P-8 era was found (Hansard 2001 only mentions US Navy sonobuoy prices)."
+  },
+  "rn_sea_king_has5": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41B",
+       "from": 1981,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/jezebel/overview/",
+        "quote": "Produced by Ultra Electronics, it was based on the SSQ-48 sonobuoy and featured improved frequency response and greater hydrophone depth range.",
+        "reasoning": "No UK purchase, test or licence of any SSQ-41 variant found; the RAF/RN 'Jezebel' was an Ultra-built UK buoy derived from the US SSQ-48 (no licence date found)."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?ARC_ID=1053",
+        "quote": "JEZEBEL passive sonobuoys, associated GEC Avionics LAPADS data processing equipment",
+        "reasoning": "Class-level only; Military Periscope says the UK F-size SSQ-904/905 'Jezebel' buoys suit the AQA-5 and AQS-901/902/903."
+       }
+      }
+     ],
+     "note": "UK equivalent is the SSQ-904 mini-Jezebel (already linked)."
+    },
+    {
+     "replaces": "SSQ-801",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "Keep the unlettered SSQ-801 from 1990: it is the version the UK bought (AWA-built from 1980, Plessey licence-built 1987-94; licence contract 1987). No lettered SSQ-801 applies: SSQ-801B was only specified for Merlin; its UK twin is SSQ-981B (see SSQ-981).",
+     "original_status": "sourced",
+     "original_basis": {
+      "nation_basis": {
+       "source": "https://www.defence.gov.au/news-events/news/2022-12-28/invention-seek-out-enemy-subs",
+       "quote": "The first production Barra was presented to the United Kingdom’s High Commissioner for Australia in 1980, marking the beginning of deliveries",
+       "reasoning": "UK licence: Plessey Naval Systems contract 1987, production from late 1987 (Forecast International)."
+      },
+      "airframe_basis": {
+       "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+       "quote": "In service with BAE Nimrod MR.2 and MRA.4 maritime patrol aircraft and Westland Sea King HAS.6 and Merlin HMA.1 ASW helicopters."
+      }
+     }
+    },
+    {
+     "replaces": "SSQ-981",
+     "keep_original_until": 1989,
+     "variants": [
+      {
+       "variant": "SSQ-981A",
+       "from": 1990,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+        "quote": "In 1990, the original SSQ-801 Barra sonobuoy was being upgraded – so much so that this upgraded variant was designated the SSQ-981A."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "In service with BAE Nimrod MR.2 and MRA.4 maritime patrol aircraft and Westland Sea King HAS.6 and Merlin HMA.1 ASW helicopters."
+       }
+      },
+      {
+       "variant": "SSQ-981B",
+       "from": 1996,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "This was redesigned in the U.K. in 1990 to become the SSQ-981A; in 1996, it became the SSQ-981B.",
+        "reasoning": "The designation exists from 1996, but the same report says British Barra production paused after mid-1994 until the 2002 SSQ-981E contract; no UK 981B order found."
+       },
+       "airframe_basis": {
+        "reasoning": "Same Barra family as 981A ('apparently identical to SSQ-801B', FI), so the processor could handle it; UK order not found."
+       }
+      },
+      {
+       "variant": "SSQ-981E",
+       "from": 2004,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "This new system entered service in February 2004 on the Merlin HMA.1",
+        "reasoning": "Development and production contract to Ultra in August 2002 (same report)."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "procurement of the SSQ-981E as equipment for the Merlin HMA.1 and the rebuilt BAE Systems Nimrod MRA.4",
+        "reasoning": "Planned only for Merlin and Nimrod MRA4; no source ties 981E to this airframe's processor."
+       }
+      }
+     ],
+     "note": "FI: 'SSQ-981 introduced' 1990, the same year as 981A, so no years exist for an unlettered SSQ-981 (KOU 1989 = never offered). All 981 variants share the alm_ssq-801 stand-in store."
+    },
+    {
+     "replaces": "usn_ssq-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41B",
+       "from": 1981,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/jezebel/overview/",
+        "quote": "Produced by Ultra Electronics, it was based on the SSQ-48 sonobuoy and featured improved frequency response and greater hydrophone depth range.",
+        "reasoning": "No UK purchase, test or licence of any SSQ-41 variant found; the RAF/RN 'Jezebel' was an Ultra-built UK buoy derived from the US SSQ-48 (no licence date found)."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?ARC_ID=1053",
+        "quote": "JEZEBEL passive sonobuoys, associated GEC Avionics LAPADS data processing equipment",
+        "reasoning": "Class-level only; Military Periscope says the UK F-size SSQ-904/905 'Jezebel' buoys suit the AQA-5 and AQS-901/902/903."
+       }
+      }
+     ],
+     "note": "UK equivalent is the SSQ-904 mini-Jezebel (already linked)."
+    }
+   ],
+   "notes": "Barra (1990) comes via the HAS.6 conversion (Mk 6 upgrades completed 1991, FI)."
+  },
+  "rn_sea_king_has6": {
+   "proposals": [
+    {
+     "replaces": "SSQ-801",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "Keep the unlettered SSQ-801 from 1990: it is the version the UK bought (AWA-built from 1980, Plessey licence-built 1987-94; licence contract 1987). No lettered SSQ-801 applies: SSQ-801B was only specified for Merlin; its UK twin is SSQ-981B (see SSQ-981).",
+     "original_status": "sourced",
+     "original_basis": {
+      "nation_basis": {
+       "source": "https://www.defence.gov.au/news-events/news/2022-12-28/invention-seek-out-enemy-subs",
+       "quote": "The first production Barra was presented to the United Kingdom’s High Commissioner for Australia in 1980, marking the beginning of deliveries",
+       "reasoning": "UK licence: Plessey Naval Systems contract 1987, production from late 1987 (Forecast International)."
+      },
+      "airframe_basis": {
+       "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+       "quote": "In service with BAE Nimrod MR.2 and MRA.4 maritime patrol aircraft and Westland Sea King HAS.6 and Merlin HMA.1 ASW helicopters."
+      }
+     }
+    },
+    {
+     "replaces": "SSQ-981",
+     "keep_original_until": 1989,
+     "variants": [
+      {
+       "variant": "SSQ-981A",
+       "from": 1990,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+        "quote": "In 1990, the original SSQ-801 Barra sonobuoy was being upgraded – so much so that this upgraded variant was designated the SSQ-981A."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "In service with BAE Nimrod MR.2 and MRA.4 maritime patrol aircraft and Westland Sea King HAS.6 and Merlin HMA.1 ASW helicopters."
+       }
+      },
+      {
+       "variant": "SSQ-981B",
+       "from": 1996,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "This was redesigned in the U.K. in 1990 to become the SSQ-981A; in 1996, it became the SSQ-981B.",
+        "reasoning": "The designation exists from 1996, but the same report says British Barra production paused after mid-1994 until the 2002 SSQ-981E contract; no UK 981B order found."
+       },
+       "airframe_basis": {
+        "reasoning": "Same Barra family as 981A ('apparently identical to SSQ-801B', FI), so the processor could handle it; UK order not found."
+       }
+      },
+      {
+       "variant": "SSQ-981E",
+       "from": 2004,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "This new system entered service in February 2004 on the Merlin HMA.1",
+        "reasoning": "Development and production contract to Ultra in August 2002 (same report)."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+        "quote": "procurement of the SSQ-981E as equipment for the Merlin HMA.1 and the rebuilt BAE Systems Nimrod MRA.4",
+        "reasoning": "Planned only for Merlin and Nimrod MRA4; no source ties 981E to this airframe's processor."
+       }
+      }
+     ],
+     "note": "FI: 'SSQ-981 introduced' 1990, the same year as 981A, so no years exist for an unlettered SSQ-981 (KOU 1989 = never offered). All 981 variants share the alm_ssq-801 stand-in store."
+    },
+    {
+     "replaces": "SSQ-906",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No lettered variant tied to the HAS.6 (AQS-902G-DS); keep the unlettered store."
+    },
+    {
+     "replaces": "rn_ssq-906",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "Stock kept; no SSQ-906 variant is tied to the HAS.6. SSQ-906G is documented only for Merlin Mk2."
+    }
+   ],
+   "notes": "LAPADS AQS-902G-DS processed sonobuoys plus the Type 195M/2069 dipper; buoy types beyond Barra are not documented."
+  },
+  "rn_sea_lynx_has3": {
+   "proposals": [
+    {
+     "replaces": "rn_ssq-906",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed: the RN Lynx had no sonobuoy receiver or processor (input research; an ex-RN aviator says Lynx delivered weapons while Sea Kings provided sonar). Stock kept only under the stock-stays rule."
+    }
+   ],
+   "notes": "Role source: https://forums.matrixgames.com/viewtopic.php?t=260090"
+  },
+  "rn_sea_lynx_mk8": {
+   "proposals": [
+    {
+     "replaces": "rn_ssq-906",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed: the RN Lynx had no sonobuoy receiver or processor (input research; an ex-RN aviator says Lynx delivered weapons while Sea Kings provided sonar). Stock kept only under the stock-stays rule."
+    },
+    {
+     "replaces": "rn_ssq-955",
+     "keep_original_until": null,
+     "variants": [],
+     "note": "No variant proposed: the RN Lynx had no sonobuoy receiver or processor (input research; an ex-RN aviator says Lynx delivered weapons while Sea Kings provided sonar). Stock kept only under the stock-stays rule."
+    }
+   ],
+   "notes": "Role source: https://forums.matrixgames.com/viewtopic.php?t=260090"
+  }
+ }
+}

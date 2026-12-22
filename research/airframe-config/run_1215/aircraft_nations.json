@@ -1,0 +1,7466 @@
+{
+"adf_ah-64e": {
+"files": 1,
+"nations": {
+"Australia": 3
+},
+"service": {
+"Australia": [
+2028,
+0
+]
+}
+},
+"am_f104g": {
+"files": 1,
+"nations": {
+"Italy": 8
+},
+"service": {
+"Italy": [
+1963,
+1993
+]
+}
+},
+"am_f104s": {
+"files": 1,
+"nations": {
+"Italy": 8
+},
+"service": {
+"Italy": [
+1969,
+2004
+]
+}
+},
+"am_f104sasa": {
+"files": 1,
+"nations": {
+"Italy": 8
+},
+"service": {
+"Italy": [
+1975,
+2004
+]
+}
+},
+"am_tornado_adv": {
+"files": 1,
+"nations": {
+"Italy": 3
+},
+"service": {
+"Italy": [
+1995,
+2004
+]
+}
+},
+"am_tornado_ecr": {
+"files": 1,
+"nations": {
+"Italy": 2
+},
+"service": {
+"Italy": [
+1996,
+0
+]
+}
+},
+"am_tornado_ids": {
+"files": 1,
+"nations": {
+"Italy": 3
+},
+"service": {
+"Italy": [
+1979,
+1995
+]
+}
+},
+"am_tornado_ids_95": {
+"files": 1,
+"nations": {
+"Italy": 3
+},
+"service": {
+"Italy": [
+1995,
+0
+]
+}
+},
+"ara_a-4p": {
+"files": 1,
+"nations": {
+"Argentina": 4
+},
+"service": {
+"Argentina": [
+1959,
+1992
+]
+}
+},
+"ara_a-4q": {
+"files": 1,
+"nations": {
+"Argentina": 2
+},
+"service": {
+"Argentina": [
+1959,
+1992
+]
+}
+},
+"ara_b-707": {
+"files": 1,
+"nations": {
+"Argentina": 2
+},
+"service": {
+"Argentina": [
+1975,
+0
+]
+}
+},
+"ara_dagger": {
+"files": 1,
+"nations": {
+"Argentina": 3
+},
+"service": {
+"Argentina": [
+1979,
+1986
+]
+}
+},
+"ara_p-3b": {
+"files": 1,
+"nations": {
+"Argentina": 2
+},
+"service": {}
+},
+"ara_p-95": {
+"files": 1,
+"nations": {
+"Argentina": 2
+},
+"service": {
+"Argentina": [
+1971,
+1982
+]
+}
+},
+"ara_pucara": {
+"files": 1,
+"nations": {
+"Argentina": 2
+},
+"service": {
+"Argentina": [
+1971,
+0
+]
+}
+},
+"ara_s-61": {
+"files": 1,
+"nations": {
+"Argentina": 5
+},
+"service": {}
+},
+"ara_s-61d": {
+"files": 1,
+"nations": {
+"Argentina": 3
+},
+"service": {
+"Argentina": [
+1975,
+0
+]
+}
+},
+"ara_s-61d-4": {
+"files": 1,
+"nations": {
+"Argentina": 3
+},
+"service": {}
+},
+"ara_uh1": {
+"files": 1,
+"nations": {
+"Argentina": 6,
+"NewZealand": 1
+},
+"service": {
+"Argentina": [
+1969,
+0
+]
+}
+},
+"arg_a-4p_new": {
+"files": 1,
+"nations": {
+"Argentina": 2
+},
+"service": {
+"Argentina": [
+1966,
+1999
+]
+}
+},
+"arg_a-4q_new": {
+"files": 1,
+"nations": {
+"Argentina": 2
+},
+"service": {
+"Argentina": [
+1971,
+1986
+]
+}
+},
+"aus_a330_mrtt": {
+"files": 2,
+"nations": {
+"Australia": 2
+},
+"service": {
+"Australia": [
+2011,
+0
+]
+}
+},
+"aus_ec_665_had-e": {
+"files": 2,
+"nations": {
+"Australia": 3
+},
+"service": {
+"Australia": [
+2004,
+2026
+]
+}
+},
+"aus_mrh90_tth": {
+"files": 2,
+"nations": {
+"Australia": 3
+},
+"service": {
+"Australia": [
+2007,
+2023
+]
+}
+},
+"be_nh90": {
+"files": 1,
+"nations": {
+"Belgium": 2
+},
+"service": {}
+},
+"bel_a400m_airdroop-para": {
+"files": 1,
+"nations": {
+"Belgium": 2,
+"Luxemburg": 1
+},
+"service": {}
+},
+"bel_a400m_tankers": {
+"files": 1,
+"nations": {
+"Belgium": 2,
+"Luxemburg": 1
+},
+"service": {}
+},
+"br_a330_mrtt": {
+"files": 1,
+"nations": {
+"Brazil": 2
+},
+"service": {}
+},
+"bre_m2kb": {
+"files": 1,
+"nations": {
+"Brazil": 2
+},
+"service": {}
+},
+"bre_m2kc_rdi": {
+"files": 1,
+"nations": {
+"Brazil": 2
+},
+"service": {}
+},
+"bw_ec_665_had-e": {
+"files": 1,
+"nations": {
+"Germany": 2
+},
+"service": {}
+},
+"ca_a330_mrtt": {
+"files": 1,
+"nations": {
+"Canada": 2
+},
+"service": {}
+},
+"ch_canberra": {
+"files": 1,
+"nations": {
+"Chile": 4
+},
+"service": {
+"Chile": [
+1982,
+1995
+]
+}
+},
+"ch_e3d": {
+"files": 1,
+"nations": {
+"Chile": 3
+},
+"service": {
+"Chile": [
+2021,
+0
+]
+}
+},
+"ch_f-16": {
+"files": 1,
+"nations": {
+"Chile": 2
+},
+"service": {
+"Chile": [
+2006,
+0
+]
+}
+},
+"ch_f-16_mlu": {
+"files": 1,
+"nations": {
+"Chile": 3
+},
+"service": {
+"Chile": [
+2006,
+0
+]
+}
+},
+"ch_f-5e": {
+"files": 1,
+"nations": {
+"Chile": 3
+},
+"service": {
+"Chile": [
+1998,
+2010
+]
+}
+},
+"ch_kc135": {
+"files": 1,
+"nations": {
+"Chile": 2
+},
+"service": {}
+},
+"ch_mirage_v_pantera": {
+"files": 1,
+"nations": {
+"Chile": 2
+},
+"service": {
+"Chile": [
+1988,
+2007
+]
+}
+},
+"ch_mirage_vc": {
+"files": 1,
+"nations": {
+"Chile": 2
+},
+"service": {
+"Chile": [
+1980,
+1988
+]
+}
+},
+"ch_mirage_vfc": {
+"files": 1,
+"nations": {
+"Chile": 2
+},
+"service": {
+"Chile": [
+1980,
+1988
+]
+}
+},
+"ch_p-3a": {
+"files": 1,
+"nations": {
+"Chile": 2
+},
+"service": {
+"Chile": [
+1993,
+2013
+]
+}
+},
+"ch_p-3ach": {
+"files": 1,
+"nations": {
+"Chile": 2
+},
+"service": {
+"Chile": [
+2013,
+0
+]
+}
+},
+"ch_sa-319": {
+"files": 1,
+"nations": {
+"Chile": 2,
+"France": 1
+},
+"service": {
+"Chile": [
+1976,
+1991
+]
+}
+},
+"ch_shu_16b_albatros": {
+"files": 1,
+"nations": {
+"Chile": 2
+},
+"service": {
+"Chile": [
+1963,
+1979
+]
+}
+},
+"chi_hunter_fga71": {
+"files": 1,
+"nations": {
+"Chile": 4
+},
+"service": {
+"Chile": [
+1967,
+1995
+]
+}
+},
+"chi_hunter_t72": {
+"files": 1,
+"nations": {
+"Chile": 3
+},
+"service": {
+"Chile": [
+1967,
+1995
+]
+}
+},
+"civ_707": {
+"files": 1,
+"nations": {
+"Argentina": 1,
+"Australia": 1,
+"Germany": 1,
+"Japan": 1,
+"South_Korea": 1,
+"UK": 1,
+"US": 4
+},
+"service": {
+"US": [
+1958,
+0
+]
+}
+},
+"civ_c340": {
+"files": 1,
+"nations": {
+"US": 1
+},
+"service": {
+"US": [
+1972,
+0
+]
+}
+},
+"civ_dc-10": {
+"files": 1,
+"nations": {
+"France": 1,
+"Germany": 1,
+"Italy": 1,
+"Japan": 1,
+"Singapore": 1,
+"Thailand": 1,
+"UK": 2,
+"US": 4
+},
+"service": {
+"US": [
+1971,
+0
+]
+}
+},
+"civ_e100": {
+"files": 1,
+"nations": {
+"Brazil": 1
+},
+"service": {
+"Brazil": [
+1971,
+0
+]
+}
+},
+"civ_h700": {
+"files": 1,
+"nations": {
+"US": 1
+},
+"service": {
+"US": [
+1977,
+0
+]
+}
+},
+"civ_il-18": {
+"files": 1,
+"nations": {
+"Cuba": 1,
+"Czech": 1,
+"DDR": 1,
+"Ghana": 1,
+"Mali": 1,
+"North_Korea": 1,
+"Poland": 1,
+"Romania": 1,
+"Soviet": 3,
+"Vietnam": 1
+},
+"service": {
+"Soviet": [
+1958,
+0
+]
+}
+},
+"civ_il-62": {
+"files": 1,
+"nations": {
+"Czech": 1,
+"DDR": 1,
+"North_Korea": 1,
+"Poland": 1,
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1967,
+0
+]
+}
+},
+"civ_tu-154": {
+"files": 1,
+"nations": {
+"Cuba": 1,
+"DDR": 1,
+"North_Korea": 1,
+"Poland": 1,
+"Romania": 1,
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1972,
+0
+]
+}
+},
+"civ_v35": {
+"files": 1,
+"nations": {
+"US": 1
+},
+"service": {
+"US": [
+1966,
+0
+]
+}
+},
+"co_a330_mrtt": {
+"files": 1,
+"nations": {
+"South_Korea": 2
+},
+"service": {}
+},
+"de_nh90": {
+"files": 1,
+"nations": {
+"Germany": 2
+},
+"service": {}
+},
+"dk_mh-60r": {
+"files": 1,
+"nations": {
+"Denmark": 10
+},
+"service": {}
+},
+"eaf_m2kbm": {
+"files": 1,
+"nations": {
+"Egypt": 2
+},
+"service": {}
+},
+"eaf_m2kem": {
+"files": 1,
+"nations": {
+"Egypt": 2
+},
+"service": {}
+},
+"exp_rafale_b": {
+"files": 1,
+"nations": {
+"Croatia": 1,
+"Egypt": 1,
+"Greece": 1,
+"India": 2,
+"Indonesia": 1,
+"Qatar": 1,
+"Serbia": 1,
+"UAE": 1
+},
+"service": {}
+},
+"exp_rafale_b_l": {
+"files": 1,
+"nations": {
+"Croatia": 1,
+"Egypt": 1,
+"Greece": 1,
+"India": 2,
+"Indonesia": 1,
+"Qatar": 1,
+"Serbia": 1,
+"UAE": 1
+},
+"service": {}
+},
+"exp_rafale_c": {
+"files": 1,
+"nations": {
+"Croatia": 1,
+"Egypt": 1,
+"Greece": 1,
+"India": 2,
+"Indonesia": 1,
+"Qatar": 1,
+"Serbia": 1,
+"UAE": 1
+},
+"service": {}
+},
+"exp_rafale_c_l": {
+"files": 1,
+"nations": {
+"Croatia": 1,
+"Egypt": 1,
+"Greece": 1,
+"India": 2,
+"Indonesia": 1,
+"Qatar": 1,
+"Serbia": 1,
+"UAE": 1
+},
+"service": {}
+},
+"exp_rafale_m": {
+"files": 1,
+"nations": {
+"India": 2
+},
+"service": {}
+},
+"exp_rafale_m_l": {
+"files": 1,
+"nations": {
+"India": 2
+},
+"service": {}
+},
+"fab_c-95": {
+"files": 1,
+"nations": {
+"Brazil": 1
+},
+"service": {
+"Brazil": [
+1971,
+0
+]
+}
+},
+"fap_m2kdp": {
+"files": 1,
+"nations": {
+"Peru": 4
+},
+"service": {}
+},
+"fap_m2kp": {
+"files": 1,
+"nations": {
+"Peru": 4
+},
+"service": {}
+},
+"fi_mig-21bis": {
+"files": 1,
+"nations": {
+"Finland": 3
+},
+"service": {}
+},
+"fi_mig-21f": {
+"files": 1,
+"nations": {
+"Finland": 3
+},
+"service": {}
+},
+"fi_nh90_tth": {
+"files": 1,
+"nations": {
+"Finland": 2
+},
+"service": {}
+},
+"fin_j35fs": {
+"files": 1,
+"nations": {
+"Finland": 3
+},
+"service": {
+"Finland": [
+1976,
+2000
+]
+}
+},
+"fr_a330_mrtt": {
+"files": 1,
+"nations": {
+"France": 3
+},
+"service": {}
+},
+"fr_a400m_airdroop-para": {
+"files": 1,
+"nations": {
+"France": 5
+},
+"service": {}
+},
+"fr_a400m_sf": {
+"files": 1,
+"nations": {
+"France": 2
+},
+"service": {}
+},
+"fr_a400m_tankers": {
+"files": 1,
+"nations": {
+"France": 5
+},
+"service": {}
+},
+"fr_alouette_ii": {
+"files": 1,
+"nations": {
+"Belgium": 1,
+"Brazil": 1,
+"France": 2,
+"Germany": 1,
+"Philippines": 1,
+"Portugal": 1,
+"Spain": 1,
+"Sweden": 1,
+"Switzerland": 1,
+"Turkey": 1
+},
+"service": {
+"France": [
+1957,
+0
+]
+}
+},
+"fr_alouette_iii": {
+"files": 1,
+"nations": {
+"Argentina": 2,
+"France": 2,
+"Portugal": 1,
+"Spain": 1,
+"Switzerland": 1
+},
+"service": {
+"France": [
+1957,
+0
+]
+}
+},
+"fr_as-350": {
+"files": 1,
+"nations": {
+"Australia": 1,
+"France": 1,
+"US": 1
+},
+"service": {
+"France": [
+1966,
+1992
+]
+}
+},
+"fr_as-565_sa": {
+"files": 1,
+"nations": {
+"France": 2
+},
+"service": {}
+},
+"fr_as_332b": {
+"files": 1,
+"nations": {
+"France": 2,
+"Spain": 5
+},
+"service": {}
+},
+"fr_as_332f": {
+"files": 1,
+"nations": {
+"Brazil": 1,
+"Chile": 1,
+"France": 2
+},
+"service": {}
+},
+"fr_as_332m": {
+"files": 1,
+"nations": {
+"France": 4
+},
+"service": {}
+},
+"fr_as_532c": {
+"files": 1,
+"nations": {
+"Spain": 6
+},
+"service": {}
+},
+"fr_as_532l": {
+"files": 1,
+"nations": {
+"France": 4
+},
+"service": {}
+},
+"fr_as_532l2": {
+"files": 1,
+"nations": {
+"France": 2,
+"Netherlands": 2
+},
+"service": {}
+},
+"fr_as_532sc": {
+"files": 1,
+"nations": {
+"Chile": 1,
+"France": 1
+},
+"service": {}
+},
+"fr_camcopters": {
+"files": 1,
+"nations": {
+"France": 2
+},
+"service": {}
+},
+"fr_ec_665_had-e": {
+"files": 1,
+"nations": {
+"France": 2
+},
+"service": {}
+},
+"fr_ec_725": {
+"files": 1,
+"nations": {
+"Brazil": 1,
+"France": 2,
+"Netherlands": 1
+},
+"service": {}
+},
+"fr_f-8efn": {
+"files": 1,
+"nations": {
+"France": 3
+},
+"service": {
+"France": [
+1964,
+1997
+]
+}
+},
+"fr_f-8efn_early": {
+"files": 1,
+"nations": {
+"France": 3
+},
+"service": {
+"France": [
+1964,
+1997
+]
+}
+},
+"fr_f-8p": {
+"files": 1,
+"nations": {
+"France": 2
+},
+"service": {
+"France": [
+1990,
+1999
+]
+}
+},
+"fr_f1a": {
+"files": 1,
+"nations": {
+"France": 5,
+"Libya": 1,
+"South_Africa": 1
+},
+"service": {
+"France": [
+1974,
+0
+],
+"Libya": [
+1978,
+0
+],
+"South_Africa": [
+1975,
+0
+]
+}
+},
+"fr_f1c": {
+"files": 1,
+"nations": {
+"France": 5,
+"Greece": 2,
+"Jordan": 1,
+"Kuwait": 1,
+"South_Africa": 1,
+"Spain": 2
+},
+"service": {
+"France": [
+1974,
+0
+]
+}
+},
+"fr_f1e": {
+"files": 1,
+"nations": {
+"Ecuador": 1,
+"France": 5,
+"Iraq": 2,
+"Jordan": 1,
+"Libya": 1,
+"Qatar": 1,
+"Spain": 1
+},
+"service": {
+"France": [
+1974,
+0
+]
+}
+},
+"fr_h700": {
+"files": 1,
+"nations": {
+"US": 1
+},
+"service": {
+"US": [
+1977,
+0
+]
+}
+},
+"fr_m2k-5f": {
+"files": 1,
+"nations": {
+"France": 6
+},
+"service": {}
+},
+"fr_m2kc_rdi": {
+"files": 1,
+"nations": {
+"France": 3
+},
+"service": {}
+},
+"fr_m2kc_rdm": {
+"files": 1,
+"nations": {
+"France": 2
+},
+"service": {}
+},
+"fr_m2kd": {
+"files": 1,
+"nations": {
+"France": 10
+},
+"service": {}
+},
+"fr_m2kd_rmv": {
+"files": 1,
+"nations": {
+"France": 10
+},
+"service": {}
+},
+"fr_mirage_iii": {
+"files": 1,
+"nations": {
+"Argentina": 1,
+"Australia": 4,
+"France": 1,
+"Switzerland": 1
+},
+"service": {
+"Australia": [
+1965,
+1988
+],
+"France": [
+1974,
+0
+]
+}
+},
+"fr_mq-9a": {
+"files": 1,
+"nations": {
+"France": 7
+},
+"service": {}
+},
+"fr_nh90": {
+"files": 1,
+"nations": {
+"France": 2
+},
+"service": {}
+},
+"fr_nh90_tth": {
+"files": 1,
+"nations": {
+"France": 2
+},
+"service": {}
+},
+"fr_nh90_tth_special_forces": {
+"files": 1,
+"nations": {
+"France": 2
+},
+"service": {}
+},
+"fr_rafale_b": {
+"files": 1,
+"nations": {
+"France": 20
+},
+"service": {}
+},
+"fr_rafale_b_l": {
+"files": 1,
+"nations": {
+"France": 20
+},
+"service": {}
+},
+"fr_rafale_b_l_nuclear": {
+"files": 1,
+"nations": {
+"France": 9
+},
+"service": {}
+},
+"fr_rafale_c": {
+"files": 1,
+"nations": {
+"France": 21
+},
+"service": {}
+},
+"fr_rafale_c_l": {
+"files": 1,
+"nations": {
+"France": 20
+},
+"service": {}
+},
+"fr_rafale_m": {
+"files": 1,
+"nations": {
+"France": 4
+},
+"service": {}
+},
+"fr_rafale_m_l": {
+"files": 1,
+"nations": {
+"France": 4
+},
+"service": {}
+},
+"fr_rafale_m_l_nuclear": {
+"files": 1,
+"nations": {
+"France": 4
+},
+"service": {}
+},
+"fr_rafale_m_tanker": {
+"files": 1,
+"nations": {
+"France": 4
+},
+"service": {}
+},
+"fr_sa-319": {
+"files": 2,
+"nations": {
+"Argentina": 2,
+"France": 5,
+"Grecee": 1,
+"Greece": 2
+},
+"service": {}
+},
+"fr_sa-321": {
+"files": 2,
+"nations": {
+"France": 4,
+"Iraq": 2
+},
+"service": {
+"Iraq": [
+1966,
+0
+]
+}
+},
+"fr_sa-321g": {
+"files": 1,
+"nations": {
+"France": 4,
+"Iraq": 1
+},
+"service": {}
+},
+"fr_sa-321ga": {
+"files": 1,
+"nations": {
+"France": 4,
+"Iraq": 1
+},
+"service": {}
+},
+"fr_sa_342_gazelle": {
+"files": 1,
+"nations": {
+"France": 2
+},
+"service": {}
+},
+"fr_sa_342_gazelle_special_forces": {
+"files": 1,
+"nations": {
+"France": 2
+},
+"service": {}
+},
+"fr_super_etendard": {
+"files": 1,
+"nations": {
+"Argentina": 1,
+"France": 3
+},
+"service": {
+"France": [
+1972,
+0
+]
+}
+},
+"fr_vsr700": {
+"files": 1,
+"nations": {
+"France": 3
+},
+"service": {}
+},
+"ger_a400m_airdroop-para": {
+"files": 1,
+"nations": {
+"Germany": 2
+},
+"service": {}
+},
+"ger_a400m_tankers": {
+"files": 1,
+"nations": {
+"Germany": 2
+},
+"service": {}
+},
+"ger_nh90": {
+"files": 1,
+"nations": {},
+"service": {}
+},
+"ger_nh90_tth": {
+"files": 1,
+"nations": {
+"Germany": 2
+},
+"service": {}
+},
+"ger_sea_lynx_mk88": {
+"files": 1,
+"nations": {},
+"service": {}
+},
+"gre_ab212": {
+"files": 1,
+"nations": {
+"Greece": 2
+},
+"service": {
+"Greece": [
+1979,
+0
+]
+}
+},
+"gre_f-4e": {
+"files": 1,
+"nations": {
+"Greece": 7
+},
+"service": {
+"Greece": [
+1974,
+0
+]
+}
+},
+"gre_f-84": {
+"files": 1,
+"nations": {
+"Greece": 9
+},
+"service": {
+"Greece": [
+1957,
+1983
+]
+}
+},
+"gre_hu_16b": {
+"files": 1,
+"nations": {
+"Greece": 2
+},
+"service": {}
+},
+"gre_m2k-5_bg": {
+"files": 1,
+"nations": {
+"Greece": 2
+},
+"service": {}
+},
+"gre_m2k-5_mk2": {
+"files": 1,
+"nations": {
+"Greece": 2
+},
+"service": {}
+},
+"gre_m2k-5_mk2_late": {
+"files": 1,
+"nations": {
+"Greece": 2
+},
+"service": {}
+},
+"gre_m2kbg": {
+"files": 1,
+"nations": {
+"Greece": 2
+},
+"service": {}
+},
+"gre_m2keg": {
+"files": 1,
+"nations": {
+"Greece": 2
+},
+"service": {}
+},
+"gre_nh90_tth": {
+"files": 1,
+"nations": {
+"Greece": 2
+},
+"service": {}
+},
+"gre_rf-84": {
+"files": 1,
+"nations": {
+"Greece": 3
+},
+"service": {
+"Greece": [
+1957,
+1991
+]
+}
+},
+"hn_mh-60r": {
+"files": 1,
+"nations": {
+"Greece": 2
+},
+"service": {}
+},
+"iaf_f-4e_kurnass": {
+"files": 1,
+"nations": {
+"Israel": 6
+},
+"service": {
+"Israel": [
+1969,
+0
+]
+}
+},
+"iaf_m2kh": {
+"files": 1,
+"nations": {
+"India": 2
+},
+"service": {}
+},
+"iaf_m2ki": {
+"files": 1,
+"nations": {
+"India": 2
+},
+"service": {}
+},
+"iaf_m2kth": {
+"files": 1,
+"nations": {
+"India": 2
+},
+"service": {}
+},
+"iaf_m2kti": {
+"files": 1,
+"nations": {
+"India": 2
+},
+"service": {}
+},
+"iaf_md500": {
+"files": 1,
+"nations": {
+"Israel": 3,
+"US": 1
+},
+"service": {
+"Israel": [
+1967,
+0
+]
+}
+},
+"idf_a-4h": {
+"files": 1,
+"nations": {
+"Israel": 1
+},
+"service": {
+"Israel": [
+1968,
+2002
+]
+}
+},
+"idn_a-4e": {
+"files": 1,
+"nations": {
+"Indonesia": 4
+},
+"service": {
+"Indonesia": [
+1980,
+2004
+]
+}
+},
+"iiaf_tsr2_gr50": {
+"files": 1,
+"nations": {
+"Iran": 4
+},
+"service": {
+"Iran": [
+1973,
+1979
+]
+}
+},
+"ind_a400m_airdroop-para": {
+"files": 1,
+"nations": {
+"Indonesia": 2
+},
+"service": {}
+},
+"ind_a400m_tankers": {
+"files": 1,
+"nations": {
+"Indonesia": 2
+},
+"service": {}
+},
+"ind_hunter_f56": {
+"files": 1,
+"nations": {
+"India": 7
+},
+"service": {
+"India": [
+1957,
+2001
+]
+}
+},
+"ind_hunter_t66": {
+"files": 1,
+"nations": {
+"India": 3
+},
+"service": {
+"India": [
+1959,
+2001
+]
+}
+},
+"iqaf_md500": {
+"files": 1,
+"nations": {
+"Iraq": 4,
+"US": 1
+},
+"service": {
+"Iraq": [
+1967,
+0
+]
+}
+},
+"iriaf_ah-1j": {
+"files": 1,
+"nations": {
+"Iran": 4
+},
+"service": {
+"Iran": [
+1971,
+0
+]
+}
+},
+"iriaf_f-14a": {
+"files": 1,
+"nations": {
+"Iran": 4
+},
+"service": {
+"Iran": [
+1976,
+0
+]
+}
+},
+"iriaf_f-4d": {
+"files": 1,
+"nations": {
+"Iran": 3
+},
+"service": {
+"Iran": [
+1968,
+0
+]
+}
+},
+"iriaf_f-4e": {
+"files": 1,
+"nations": {
+"Iran": 12
+},
+"service": {
+"Iran": [
+1971,
+0
+]
+}
+},
+"iriaf_tsr2_gr50": {
+"files": 1,
+"nations": {
+"Iran": 4
+},
+"service": {
+"Iran": [
+1979,
+1992
+]
+}
+},
+"irina_sh-3d": {
+"files": 1,
+"nations": {
+"Iran": 4
+},
+"service": {
+"Iran": [
+1970,
+0
+]
+}
+},
+"irq_hunter_fga59": {
+"files": 1,
+"nations": {
+"Iraq": 4
+},
+"service": {
+"Iraq": [
+1957,
+1990
+]
+}
+},
+"irq_hunter_t69": {
+"files": 1,
+"nations": {
+"Iraq": 2
+},
+"service": {
+"Iraq": [
+1964,
+1990
+]
+}
+},
+"it_nh90_tth": {
+"files": 1,
+"nations": {
+"Italy": 2
+},
+"service": {}
+},
+"ita_sh-101a": {
+"files": 1,
+"nations": {
+"Italy": 3
+},
+"service": {
+"Italy": [
+2001,
+0
+]
+}
+},
+"ita_sh90": {
+"files": 1,
+"nations": {
+"Italy": 2
+},
+"service": {}
+},
+"jasdf_f-1": {
+"files": 1,
+"nations": {
+"Japan": 4
+},
+"service": {
+"Japan": [
+1977,
+0
+]
+}
+},
+"jasdf_f-35b": {
+"files": 1,
+"nations": {
+"Japan": 2
+},
+"service": {
+"Japan": [
+2026,
+0
+]
+}
+},
+"jasdf_f-4ej": {
+"files": 1,
+"nations": {
+"Japan": 7
+},
+"service": {
+"Japan": [
+1972,
+0
+]
+}
+},
+"jasdf_t-2": {
+"files": 1,
+"nations": {
+"Japan": 7
+},
+"service": {
+"Japan": [
+1975,
+0
+]
+}
+},
+"jgsdf_mv-22b": {
+"files": 1,
+"nations": {
+"Japan": 3
+},
+"service": {
+"Japan": [
+2020,
+0
+]
+}
+},
+"jmsdf_hss-2": {
+"files": 1,
+"nations": {
+"Japan": 2
+},
+"service": {
+"Japan": [
+1964,
+0
+]
+}
+},
+"jmsdf_mch-101": {
+"files": 1,
+"nations": {
+"Japan": 2
+},
+"service": {
+"Japan": [
+2006,
+0
+]
+}
+},
+"jmsdf_ps-1": {
+"files": 1,
+"nations": {
+"Japan": 2
+},
+"service": {
+"Japan": [
+1971,
+0
+]
+}
+},
+"jmsdf_sh-60j": {
+"files": 1,
+"nations": {
+"Japan": 6
+},
+"service": {}
+},
+"jmsdf_sh-60k": {
+"files": 1,
+"nations": {
+"Japan": 6
+},
+"service": {}
+},
+"jmsdf_us-1": {
+"files": 1,
+"nations": {
+"Japan": 2
+},
+"service": {
+"Japan": [
+1975,
+0
+]
+}
+},
+"jor_hunter_fga73": {
+"files": 1,
+"nations": {
+"Jordan": 3
+},
+"service": {
+"Jordan": [
+1958,
+1975
+]
+}
+},
+"jor_hunter_t66b": {
+"files": 1,
+"nations": {
+"Jordan": 2
+},
+"service": {
+"Jordan": [
+1960,
+1975
+]
+}
+},
+"kaf_lightning_f53k": {
+"files": 1,
+"nations": {
+"Kuwait": 2
+},
+"service": {
+"Kuwait": [
+1968,
+1977
+]
+}
+},
+"kaloija_yak-38m1": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {}
+},
+"kaz_a400m_airdroop-para": {
+"files": 1,
+"nations": {
+"Kazakhstan": 2
+},
+"service": {}
+},
+"kaz_a400m_tankers": {
+"files": 1,
+"nations": {
+"Kazakhstan": 2
+},
+"service": {}
+},
+"kuw_hunter_fga57": {
+"files": 1,
+"nations": {
+"Kuwait": 2
+},
+"service": {
+"Kuwait": [
+1965,
+1977
+]
+}
+},
+"kuw_hunter_t67": {
+"files": 1,
+"nations": {
+"Kuwait": 2
+},
+"service": {
+"Kuwait": [
+1965,
+1977
+]
+}
+},
+"mal_a400m_airdroop-para": {
+"files": 1,
+"nations": {
+"Malaysia": 2
+},
+"service": {}
+},
+"mal_a400m_tankers": {
+"files": 1,
+"nations": {
+"Malaysia": 2
+},
+"service": {}
+},
+"mgp_ab212": {
+"files": 1,
+"nations": {
+"Peru": 2
+},
+"service": {
+"Peru": [
+1978,
+0
+]
+}
+},
+"mgp_ash-3d": {
+"files": 1,
+"nations": {
+"Peru": 2
+},
+"service": {
+"Peru": [
+1978,
+0
+]
+}
+},
+"mgp_canberra_mk56": {
+"files": 1,
+"nations": {
+"Peru": 2
+},
+"service": {
+"Peru": [
+1974,
+2005
+]
+}
+},
+"mgp_canberra_mk72": {
+"files": 1,
+"nations": {
+"Peru": 2
+},
+"service": {
+"Peru": [
+1966,
+2005
+]
+}
+},
+"mgp_mirage_5p": {
+"files": 1,
+"nations": {
+"Peru": 3
+},
+"service": {
+"Peru": [
+1968,
+1985
+]
+}
+},
+"mgp_mirage_5p4": {
+"files": 1,
+"nations": {
+"Peru": 3
+},
+"service": {
+"Peru": [
+1986,
+2002
+]
+}
+},
+"mm_ab212": {
+"files": 1,
+"nations": {
+"Italy": 4
+},
+"service": {
+"Italy": [
+1976,
+1991
+]
+}
+},
+"mm_ab212_91": {
+"files": 1,
+"nations": {
+"Italy": 4
+},
+"service": {
+"Italy": [
+1991,
+2017
+]
+}
+},
+"mm_ab47j": {
+"files": 1,
+"nations": {
+"Italy": 3
+},
+"service": {
+"Italy": [
+1957,
+1970
+]
+}
+},
+"mm_av-8b_plus": {
+"files": 1,
+"nations": {
+"Italy": 2
+},
+"service": {
+"Italy": [
+1994,
+0
+]
+}
+},
+"mm_br1150": {
+"files": 1,
+"nations": {
+"Italy": 3
+},
+"service": {
+"Italy": [
+1972,
+2017
+]
+}
+},
+"mm_s-2f_tracker": {
+"files": 1,
+"nations": {
+"Italy": 1,
+"US": 1
+},
+"service": {
+"Italy": [
+1957,
+1978
+],
+"US": [
+1957,
+1978
+]
+}
+},
+"mm_sh-3": {
+"files": 1,
+"nations": {
+"Italy": 3
+},
+"service": {
+"Italy": [
+1968,
+1991
+]
+}
+},
+"mm_sh-3_91": {
+"files": 1,
+"nations": {
+"Italy": 4
+},
+"service": {
+"Italy": [
+1991,
+2014
+]
+}
+},
+"mr_gripen_jas39a": {
+"files": 1,
+"nations": {
+"Sweden": 2
+},
+"service": {}
+},
+"mr_gripen_jas39c": {
+"files": 1,
+"nations": {
+"Sweden": 2
+},
+"service": {}
+},
+"mr_gripen_jas39e": {
+"files": 1,
+"nations": {
+"Sweden": 2
+},
+"service": {}
+},
+"mr_viggen_aj37": {
+"files": 1,
+"nations": {
+"Sweden": 2
+},
+"service": {
+"Sweden": [
+1973,
+0
+]
+}
+},
+"mr_viggen_ajs37": {
+"files": 1,
+"nations": {
+"Sweden": 2
+},
+"service": {
+"Sweden": [
+1993,
+0
+]
+}
+},
+"mr_viggen_ja37": {
+"files": 1,
+"nations": {
+"Sweden": 2
+},
+"service": {
+"Sweden": [
+1980,
+0
+]
+}
+},
+"ms_p1154": {
+"files": 1,
+"nations": {
+"UK": 4
+},
+"service": {}
+},
+"nl_nh90": {
+"files": 1,
+"nations": {
+"Netherlands": 2
+},
+"service": {}
+},
+"nl_nh90_tth": {
+"files": 1,
+"nations": {
+"Netherlands": 2
+},
+"service": {}
+},
+"otan_a330_mrtt": {
+"files": 1,
+"nations": {
+"Belgium": 1,
+"Czech": 1,
+"Denmark": 1,
+"Germany": 1,
+"Luxemburg": 1,
+"Netherlands": 2,
+"Norway": 1,
+"Sweden": 1
+},
+"service": {}
+},
+"ph_f-8h": {
+"files": 1,
+"nations": {
+"Philippines": 2
+},
+"service": {
+"Philippines": [
+1977,
+1988
+]
+}
+},
+"pla_f-5": {
+"files": 1,
+"nations": {
+"China": 3,
+"North_Korea": 1,
+"Pakistan": 1
+},
+"service": {
+"China": [
+1957,
+0
+]
+}
+},
+"pla_h-6a": {
+"files": 1,
+"nations": {
+"China": 7
+},
+"service": {
+"China": [
+1968,
+0
+]
+}
+},
+"pla_h-6d": {
+"files": 1,
+"nations": {
+"China": 7
+},
+"service": {
+"China": [
+1980,
+0
+]
+}
+},
+"pla_j-5": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+1957,
+0
+]
+}
+},
+"pla_j-7c": {
+"files": 1,
+"nations": {
+"China": 3,
+"North_Korea": 1
+},
+"service": {
+"China": [
+1989,
+0
+]
+}
+},
+"pla_q-5": {
+"files": 1,
+"nations": {
+"China": 9,
+"Cuba": 1,
+"Pakistan": 1
+},
+"service": {
+"China": [
+1970,
+0
+]
+}
+},
+"pla_q-5a": {
+"files": 1,
+"nations": {
+"China": 9
+},
+"service": {
+"China": [
+1983,
+0
+]
+}
+},
+"pla_z-8": {
+"files": 1,
+"nations": {
+"China": 8,
+"North_Korea": 1
+},
+"service": {
+"China": [
+1985,
+0
+]
+}
+},
+"plaaf_h-6j": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2018,
+0
+]
+}
+},
+"plaaf_h-6k_early": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2006,
+0
+]
+}
+},
+"plaaf_h-6k_late": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2017,
+0
+]
+}
+},
+"plaaf_h-6n": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2020,
+0
+]
+}
+},
+"plaaf_j-10a": {
+"files": 1,
+"nations": {
+"China": 14
+},
+"service": {}
+},
+"plaaf_j-10c": {
+"files": 1,
+"nations": {
+"China": 15
+},
+"service": {}
+},
+"plaaf_j-11": {
+"files": 1,
+"nations": {
+"China": 3
+},
+"service": {}
+},
+"plaaf_j-11a": {
+"files": 1,
+"nations": {
+"China": 5
+},
+"service": {}
+},
+"plaaf_j-11b": {
+"files": 1,
+"nations": {
+"China": 4
+},
+"service": {}
+},
+"plaaf_j-11bg": {
+"files": 1,
+"nations": {
+"China": 3
+},
+"service": {}
+},
+"plaaf_j-11bgh": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {}
+},
+"plaaf_j-11bh": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {}
+},
+"plaaf_j-16": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2015,
+0
+]
+}
+},
+"plaaf_j-16d": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2018,
+0
+]
+}
+},
+"plaaf_j-7e": {
+"files": 1,
+"nations": {
+"China": 3
+},
+"service": {}
+},
+"plaaf_j-7ii": {
+"files": 1,
+"nations": {
+"China": 4
+},
+"service": {}
+},
+"plaaf_j-7iiia": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {}
+},
+"plaaf_j-8b": {
+"files": 1,
+"nations": {
+"China": 4
+},
+"service": {}
+},
+"plaaf_j-8e": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {}
+},
+"plaaf_j-8f": {
+"files": 1,
+"nations": {
+"China": 3
+},
+"service": {}
+},
+"plaaf_jz-8f": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {}
+},
+"plaaf_kj-500": {
+"files": 1,
+"nations": {
+"China": 3
+},
+"service": {
+"China": [
+2015,
+0
+]
+}
+},
+"plaaf_kj-500a": {
+"files": 1,
+"nations": {
+"China": 3
+},
+"service": {}
+},
+"plaaf_y-9dz": {
+"files": 1,
+"nations": {
+"China": 3
+},
+"service": {
+"China": [
+2020,
+0
+]
+}
+},
+"plaaf_y-9jz": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2018,
+0
+]
+}
+},
+"plaaf_y-9lg": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2019,
+0
+]
+}
+},
+"plan_j-15dt": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2021,
+0
+]
+}
+},
+"plan_j-15t": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2021,
+0
+]
+}
+},
+"plan_j-35": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2024,
+0
+]
+}
+},
+"plan_ka-28": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+1997,
+0
+]
+}
+},
+"plan_ka-31": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2009,
+0
+]
+}
+},
+"plan_kj-600": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2024,
+0
+]
+}
+},
+"plan_sh-5": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+1986,
+0
+]
+}
+},
+"plan_y-8fq": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2016,
+0
+]
+}
+},
+"plan_y-9fq": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2021,
+0
+]
+}
+},
+"plan_z-18fa": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2018,
+0
+]
+}
+},
+"plan_z-18ja": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2018,
+0
+]
+}
+},
+"plan_z-18y": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2002,
+0
+]
+}
+},
+"plan_z-20f": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2024,
+0
+]
+}
+},
+"plan_z-8j": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2002,
+0
+]
+}
+},
+"plan_z-9c": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+1987,
+0
+]
+}
+},
+"plan_z-9d": {
+"files": 1,
+"nations": {
+"China": 4
+},
+"service": {
+"China": [
+2008,
+0
+]
+}
+},
+"plan_z-9f": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2016,
+0
+]
+}
+},
+"plan_z-9f_(2020)": {
+"files": 1,
+"nations": {
+"China": 2
+},
+"service": {
+"China": [
+2020,
+0
+]
+}
+},
+"pol_a330_mrtt": {
+"files": 1,
+"nations": {
+"Poland": 2
+},
+"service": {}
+},
+"pol_mi2urn": {
+"files": 1,
+"nations": {
+"Poland": 2
+},
+"service": {
+"Poland": [
+1973,
+2010
+]
+}
+},
+"pol_mi4me": {
+"files": 1,
+"nations": {
+"DDR": 1,
+"Egypt": 1,
+"Poland": 2
+},
+"service": {
+"DDR": [
+1965,
+1980
+],
+"Egypt": [
+1966,
+1980
+],
+"Poland": [
+1965,
+1980
+]
+}
+},
+"profile_": {
+"files": 1,
+"nations": {
+"China": 3
+},
+"service": {}
+},
+"qeaf_m2k-5dda": {
+"files": 1,
+"nations": {
+"Qatar": 2
+},
+"service": {}
+},
+"qeaf_m2k-5dda_late": {
+"files": 1,
+"nations": {
+"Qatar": 2
+},
+"service": {}
+},
+"qeaf_m2k-5eda": {
+"files": 1,
+"nations": {
+"Qatar": 2
+},
+"service": {}
+},
+"qeaf_m2k-5eda_late": {
+"files": 1,
+"nations": {
+"Qatar": 2
+},
+"service": {}
+},
+"raac_ah_mk_1": {
+"files": 1,
+"nations": {
+"UK": 7
+},
+"service": {
+"UK": [
+2003,
+0
+]
+}
+},
+"raac_lynx_ah7": {
+"files": 1,
+"nations": {
+"UK": 8
+},
+"service": {
+"UK": [
+1980,
+2012
+]
+}
+},
+"raac_lynx_ah9": {
+"files": 1,
+"nations": {
+"UK": 3
+},
+"service": {
+"UK": [
+2004,
+2011
+]
+}
+},
+"raac_lynx_ah9a": {
+"files": 1,
+"nations": {
+"UK": 6
+},
+"service": {
+"UK": [
+2009,
+2016
+]
+}
+},
+"raac_merlin_hc3": {
+"files": 1,
+"nations": {
+"UK": 2
+},
+"service": {
+"UK": [
+2001,
+2015
+]
+}
+},
+"raac_merlin_hc3i": {
+"files": 1,
+"nations": {
+"UK": 3
+},
+"service": {
+"UK": [
+2015,
+2022
+]
+}
+},
+"raaf_ap-3c": {
+"files": 1,
+"nations": {
+"Australia": 3
+},
+"service": {
+"Australia": [
+2002,
+2023
+]
+}
+},
+"raaf_e-7a": {
+"files": 1,
+"nations": {
+"Australia": 2,
+"South": 1,
+"Turkey": 1,
+"UK": 1
+},
+"service": {
+"Australia": [
+2012,
+0
+],
+"South": [
+2012,
+0
+],
+"Turkey": [
+2014,
+0
+],
+"UK": [
+2027,
+0
+]
+}
+},
+"raaf_ea-18g": {
+"files": 1,
+"nations": {
+"Australia": 2
+},
+"service": {
+"Australia": [
+2019,
+2025
+]
+}
+},
+"raaf_ea-18g_2026": {
+"files": 1,
+"nations": {
+"Australia": 2
+},
+"service": {
+"Australia": [
+2026,
+0
+]
+}
+},
+"raaf_f-111c": {
+"files": 1,
+"nations": {
+"Australia": 3
+},
+"service": {
+"Australia": [
+1973,
+2010
+]
+}
+},
+"raaf_f-111c_aup": {
+"files": 1,
+"nations": {
+"Australia": 3
+},
+"service": {
+"Australia": [
+1996,
+2010
+]
+}
+},
+"raaf_f-35a": {
+"files": 1,
+"nations": {
+"Australia": 4
+},
+"service": {
+"Australia": [
+2020,
+2029
+]
+}
+},
+"raaf_f-35a_blk4": {
+"files": 1,
+"nations": {
+"Australia": 4
+},
+"service": {
+"Australia": [
+2028,
+0
+]
+}
+},
+"raaf_fa-18a": {
+"files": 1,
+"nations": {
+"Australia": 4
+},
+"service": {
+"Australia": [
+2002,
+2010
+]
+}
+},
+"raaf_fa-18a_2011": {
+"files": 1,
+"nations": {
+"Australia": 4
+},
+"service": {
+"Australia": [
+2011,
+2021
+]
+}
+},
+"raaf_fa-18f": {
+"files": 1,
+"nations": {
+"Australia": 2
+},
+"service": {
+"Australia": [
+2010,
+0
+]
+}
+},
+"raaf_n22": {
+"files": 1,
+"nations": {
+"Australia": 1,
+"Indonesia": 2,
+"Philippines": 1,
+"Thailand": 1,
+"US": 2
+},
+"service": {
+"US": [
+1975,
+1993
+]
+}
+},
+"raaf_p8": {
+"files": 1,
+"nations": {
+"Australia": 2
+},
+"service": {
+"Australia": [
+2018,
+0
+]
+}
+},
+"raaf_searchmaster_b": {
+"files": 1,
+"nations": {
+"Australia": 1,
+"Indonesia": 1,
+"US": 1
+},
+"service": {
+"US": [
+1975,
+1993
+]
+}
+},
+"raaf_searchmaster_l": {
+"files": 1,
+"nations": {
+"Australia": 1,
+"Indonesia": 1,
+"US": 1
+},
+"service": {
+"US": [
+1975,
+1993
+]
+}
+},
+"raaf_tsr2_gr52": {
+"files": 1,
+"nations": {
+"Australia": 4
+},
+"service": {
+"Australia": [
+1969,
+1995
+]
+}
+},
+"raf_gr1": {
+"files": 1,
+"nations": {
+"UK": 8
+},
+"service": {
+"UK": [
+1969,
+1987
+]
+}
+},
+"raf_gr3": {
+"files": 1,
+"nations": {
+"UK": 7
+},
+"service": {
+"UK": [
+1976,
+1989
+]
+}
+},
+"raf_hunter_fga9": {
+"files": 1,
+"nations": {
+"UK": 10
+},
+"service": {
+"UK": [
+1960,
+1984
+]
+}
+},
+"raf_hunter_t7": {
+"files": 1,
+"nations": {
+"UK": 5
+},
+"service": {
+"UK": [
+1958,
+1991
+]
+}
+},
+"raf_lightning_f2a": {
+"files": 1,
+"nations": {
+"UK": 3
+},
+"service": {
+"UK": [
+1968,
+1977
+]
+}
+},
+"raf_lightning_f6": {
+"files": 1,
+"nations": {
+"UK": 6
+},
+"service": {
+"UK": [
+1964,
+1975
+]
+}
+},
+"raf_lightning_f6_dg": {
+"files": 1,
+"nations": {
+"UK": 5
+},
+"service": {
+"UK": [
+1972,
+1988
+]
+}
+},
+"raf_sc-7": {
+"files": 1,
+"nations": {
+"Argentina": 5,
+"Guyana": 1,
+"Japan": 1,
+"Oman": 1,
+"Singapore": 1,
+"UK": 2
+},
+"service": {
+"Argentina": [
+1965,
+1993
+]
+}
+},
+"raf_scout_ah1": {
+"files": 1,
+"nations": {
+"UK": 2
+},
+"service": {
+"UK": [
+1963,
+0
+]
+}
+},
+"raf_tsr2_gr1": {
+"files": 1,
+"nations": {
+"UK": 12
+},
+"service": {
+"UK": [
+1967,
+1985
+]
+}
+},
+"raf_tsr2_gr2": {
+"files": 1,
+"nations": {
+"UK": 11
+},
+"service": {
+"UK": [
+1982,
+1998
+]
+}
+},
+"raf_victor": {
+"files": 1,
+"nations": {
+"UK": 2
+},
+"service": {
+"UK": [
+1965,
+0
+]
+}
+},
+"raf_victor_k2": {
+"files": 1,
+"nations": {
+"UK": 3
+},
+"service": {
+"UK": [
+1965,
+0
+]
+}
+},
+"raf_vulcan": {
+"files": 1,
+"nations": {
+"NewZealand": 1,
+"UK": 4
+},
+"service": {
+"UK": [
+1958,
+0
+]
+}
+},
+"ran_a-4au_new": {
+"files": 1,
+"nations": {
+"Australia": 2
+},
+"service": {
+"Australia": [
+1984,
+2004
+]
+}
+},
+"ran_a-4g": {
+"files": 1,
+"nations": {
+"Australia": 1,
+"NewZealand": 1,
+"US": 1
+},
+"service": {
+"US": [
+1959,
+1975
+]
+}
+},
+"ran_a-4g_new": {
+"files": 1,
+"nations": {
+"Australia": 4,
+"NewZealand": 2
+},
+"service": {
+"Australia": [
+1968,
+1988
+],
+"NewZealand": [
+1984,
+1988
+]
+}
+},
+"ran_f-35b": {
+"files": 1,
+"nations": {
+"Australia": 2
+},
+"service": {
+"Australia": [
+2022,
+2027
+]
+}
+},
+"ran_f-35b_late": {
+"files": 1,
+"nations": {
+"Australia": 2
+},
+"service": {
+"Australia": [
+2028,
+0
+]
+}
+},
+"ran_mh-60r": {
+"files": 1,
+"nations": {
+"Australia": 3
+},
+"service": {
+"Australia": [
+2016,
+0
+]
+}
+},
+"ran_s-70b-2_seahawk": {
+"files": 1,
+"nations": {
+"Australia": 2
+},
+"service": {
+"Australia": [
+1988,
+2017
+]
+}
+},
+"ran_sea_lynx_3": {
+"files": 1,
+"nations": {
+"Australia": 2
+},
+"service": {
+"Australia": [
+1989,
+2017
+]
+}
+},
+"ran_seakingmk50ab": {
+"files": 1,
+"nations": {
+"Australia": 2
+},
+"service": {
+"Australia": [
+1998,
+2011
+]
+}
+},
+"ran_uh-60m": {
+"files": 1,
+"nations": {
+"Australia": 2
+},
+"service": {
+"Australia": [
+2023,
+0
+]
+}
+},
+"rcaf_cf-18": {
+"files": 1,
+"nations": {
+"Canada": 13
+},
+"service": {
+"Canada": [
+1982,
+0
+]
+}
+},
+"rcaf_ch-124": {
+"files": 1,
+"nations": {
+"Canada": 3
+},
+"service": {
+"Canada": [
+1963,
+1974
+]
+}
+},
+"rcaf_ch-124a": {
+"files": 1,
+"nations": {
+"Canada": 4
+},
+"service": {
+"Canada": [
+1972,
+2018
+]
+}
+},
+"rcaf_cp-107_mk1": {
+"files": 1,
+"nations": {
+"Canada": 5
+},
+"service": {
+"Canada": [
+1968,
+1974
+]
+}
+},
+"rcaf_cp-107_mk1_early": {
+"files": 1,
+"nations": {
+"Canada": 4
+},
+"service": {
+"Canada": [
+1958,
+1968
+]
+}
+},
+"rcaf_cp-107_mk1_late": {
+"files": 1,
+"nations": {
+"Canada": 5
+},
+"service": {
+"Canada": [
+1974,
+1981
+]
+}
+},
+"rcaf_cp-107_mk2": {
+"files": 1,
+"nations": {
+"Canada": 5
+},
+"service": {
+"Canada": [
+1968,
+1974
+]
+}
+},
+"rcaf_cp-107_mk2_early": {
+"files": 1,
+"nations": {
+"Canada": 4
+},
+"service": {
+"Canada": [
+1958,
+1968
+]
+}
+},
+"rcaf_cp-107_mk2_late": {
+"files": 1,
+"nations": {
+"Canada": 5
+},
+"service": {
+"Canada": [
+1974,
+1981
+]
+}
+},
+"rcaf_cp-140_early": {
+"files": 1,
+"nations": {
+"Canada": 3
+},
+"service": {
+"Canada": [
+1980,
+1985
+]
+}
+},
+"rcaf_cp-140_late": {
+"files": 1,
+"nations": {
+"Canada": 5
+},
+"service": {
+"Canada": [
+1985,
+0
+]
+}
+},
+"rcaf_cp-140a": {
+"files": 1,
+"nations": {
+"Canada": 2
+},
+"service": {
+"Canada": [
+1993,
+2011
+]
+}
+},
+"rcaf_ef-188b": {
+"files": 1,
+"nations": {
+"Canada": 2
+},
+"service": {
+"Canada": [
+1982,
+0
+]
+}
+},
+"rcaf_ep-140b": {
+"files": 1,
+"nations": {
+"Canada": 2
+},
+"service": {
+"Canada": [
+1980,
+0
+]
+}
+},
+"rn_canberra": {
+"files": 1,
+"nations": {
+"Argentina": 2,
+"Australia": 1,
+"UK": 9
+},
+"service": {
+"Argentina": [
+1970,
+2000
+],
+"UK": [
+1951,
+2006
+]
+}
+},
+"rn_frs1": {
+"files": 1,
+"nations": {
+"UK": 9
+},
+"service": {
+"UK": [
+1971,
+2006
+]
+}
+},
+"rn_hunter_ga11": {
+"files": 1,
+"nations": {
+"UK": 4
+},
+"service": {
+"UK": [
+1962,
+1995
+]
+}
+},
+"rn_hunter_t8": {
+"files": 1,
+"nations": {
+"UK": 4
+},
+"service": {
+"UK": [
+1958,
+1995
+]
+}
+},
+"rn_lynx_has2": {
+"files": 1,
+"nations": {
+"Argentina": 1,
+"Denmark": 1,
+"France": 1,
+"Netherlands": 1,
+"UK": 2
+},
+"service": {
+"UK": [
+1981,
+0
+]
+}
+},
+"rn_merlin_hm1": {
+"files": 1,
+"nations": {
+"UK": 5
+},
+"service": {
+"UK": [
+2000,
+2014
+]
+}
+},
+"rn_merlin_hm2": {
+"files": 1,
+"nations": {
+"UK": 5
+},
+"service": {
+"UK": [
+2013,
+0
+]
+}
+},
+"rn_nimrod_mr1": {
+"files": 1,
+"nations": {
+"UK": 3
+},
+"service": {}
+},
+"rn_nimrod_mr2": {
+"files": 1,
+"nations": {
+"UK": 3
+},
+"service": {}
+},
+"rn_sea_king_has5": {
+"files": 1,
+"nations": {
+"UK": 6
+},
+"service": {
+"UK": [
+1970,
+0
+]
+}
+},
+"rn_sea_king_has6": {
+"files": 1,
+"nations": {
+"UK": 7
+},
+"service": {
+"UK": [
+1988,
+2003
+]
+}
+},
+"rn_sea_king_hc4": {
+"files": 1,
+"nations": {
+"UK": 4
+},
+"service": {
+"UK": [
+1979,
+2016
+]
+}
+},
+"rn_sea_lynx_has3": {
+"files": 1,
+"nations": {
+"UK": 3
+},
+"service": {
+"UK": [
+1981,
+1995
+]
+}
+},
+"rn_sea_lynx_mk8": {
+"files": 1,
+"nations": {
+"UK": 2
+},
+"service": {
+"UK": [
+1991,
+2017
+]
+}
+},
+"rn_tsr2_s1": {
+"files": 1,
+"nations": {
+"UK": 4
+},
+"service": {
+"UK": [
+1969,
+1985
+]
+}
+},
+"rn_wasp_has1": {
+"files": 1,
+"nations": {
+"Brazil": 1,
+"Indonesia": 1,
+"Malaysia": 1,
+"Netherlands": 1,
+"NewZealand": 1,
+"Philippines": 1,
+"South_Africa": 1,
+"UK": 8
+},
+"service": {
+"UK": [
+1964,
+0
+]
+}
+},
+"rn_wessex_has1": {
+"files": 1,
+"nations": {
+"UK": 2
+},
+"service": {
+"UK": [
+1958,
+1991
+]
+}
+},
+"rn_wessex_has3": {
+"files": 1,
+"nations": {
+"UK": 2
+},
+"service": {
+"UK": [
+1958,
+1991
+]
+}
+},
+"rn_wessex_hu5": {
+"files": 1,
+"nations": {
+"UK": 4
+},
+"service": {
+"UK": [
+1958,
+1991
+]
+}
+},
+"rnn_ah-12a": {
+"files": 1,
+"nations": {
+"Netherlands": 2
+},
+"service": {
+"Netherlands": [
+1966,
+1981
+]
+}
+},
+"rnn_sh-14a": {
+"files": 1,
+"nations": {
+"Netherlands": 2
+},
+"service": {
+"Netherlands": [
+1977,
+1993
+]
+}
+},
+"rnn_sh-14b": {
+"files": 1,
+"nations": {
+"Netherlands": 2
+},
+"service": {
+"Netherlands": [
+1978,
+1993
+]
+}
+},
+"rnn_sh-14c": {
+"files": 1,
+"nations": {
+"Netherlands": 2
+},
+"service": {
+"Netherlands": [
+1981,
+1993
+]
+}
+},
+"rnzaf_a-4_kahu": {
+"files": 1,
+"nations": {
+"NewZealand": 4
+},
+"service": {
+"NewZealand": [
+1988,
+2001
+]
+}
+},
+"rnzaf_a-4gk": {
+"files": 1,
+"nations": {
+"NewZealand": 3
+},
+"service": {
+"NewZealand": [
+1984,
+1988
+]
+}
+},
+"rnzaf_a-4k": {
+"files": 1,
+"nations": {
+"NewZealand": 3
+},
+"service": {
+"NewZealand": [
+1970,
+1988
+]
+}
+},
+"rnzaf_p8": {
+"files": 1,
+"nations": {
+"NewZealand": 2
+},
+"service": {
+"NewZealand": [
+2023,
+0
+]
+}
+},
+"rok_f15k": {
+"files": 1,
+"nations": {
+"South_Korea": 1
+},
+"service": {}
+},
+"rok_f35a": {
+"files": 1,
+"nations": {
+"South_Korea": 1
+},
+"service": {}
+},
+"rok_f4e": {
+"files": 1,
+"nations": {
+"South_Korea": 1
+},
+"service": {}
+},
+"rok_f5e": {
+"files": 1,
+"nations": {
+"South_Korea": 1
+},
+"service": {}
+},
+"rok_fa50": {
+"files": 1,
+"nations": {
+"South_Korea": 1
+},
+"service": {}
+},
+"rok_kf16": {
+"files": 1,
+"nations": {
+"South_Korea": 1
+},
+"service": {}
+},
+"rok_kf21": {
+"files": 1,
+"nations": {
+"South_Korea": 1
+},
+"service": {}
+},
+"rok_kuh1": {
+"files": 1,
+"nations": {
+"South_Korea": 1
+},
+"service": {}
+},
+"rok_mh60": {
+"files": 1,
+"nations": {
+"South_Korea": 2
+},
+"service": {}
+},
+"rok_mk99": {
+"files": 1,
+"nations": {
+"South_Korea": 3
+},
+"service": {
+"South_Korea": [
+1993,
+2000
+]
+}
+},
+"rok_mk99_a": {
+"files": 1,
+"nations": {
+"South_Korea": 3
+},
+"service": {
+"South_Korea": [
+1999,
+2016
+]
+}
+},
+"rok_p-3c": {
+"files": 1,
+"nations": {
+"South_Korea": 1
+},
+"service": {}
+},
+"rok_uh60": {
+"files": 1,
+"nations": {
+"South_Korea": 2
+},
+"service": {}
+},
+"rs_a330_mrtt": {
+"files": 1,
+"nations": {
+"Saudi": 2
+},
+"service": {}
+},
+"rsaf_lightning_f53": {
+"files": 1,
+"nations": {
+"Saudi": 5
+},
+"service": {
+"Saudi": [
+1968,
+1986
+]
+}
+},
+"rsaf_tsr2_gr51": {
+"files": 1,
+"nations": {
+"Saudi": 4
+},
+"service": {
+"Saudi": [
+1972,
+1995
+]
+}
+},
+"sin_hunter_fga74": {
+"files": 1,
+"nations": {
+"Singapore": 3
+},
+"service": {
+"Singapore": [
+1971,
+1992
+]
+}
+},
+"sin_hunter_t75": {
+"files": 1,
+"nations": {
+"Singapore": 3
+},
+"service": {
+"Singapore": [
+1972,
+1992
+]
+}
+},
+"sing_a330_mrtt": {
+"files": 1,
+"nations": {
+"Singapore": 2
+},
+"service": {}
+},
+"sov_be12": {
+"files": 1,
+"nations": {
+"Soviet": 4,
+"Vietnam": 1
+},
+"service": {
+"Soviet": [
+1965,
+0
+],
+"Vietnam": [
+1981,
+0
+]
+}
+},
+"sov_be12n": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1972,
+0
+]
+}
+},
+"sov_il102": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1984,
+1995
+]
+}
+},
+"sov_il28": {
+"files": 1,
+"nations": {
+"Algeria": 1,
+"China": 1,
+"Czech": 1,
+"DDR": 1,
+"Egypt": 1,
+"North_Korea": 1,
+"Poland": 1,
+"Soviet": 2,
+"Vietnam": 1
+},
+"service": {
+"Algeria": [
+1965,
+1980
+],
+"China": [
+1953,
+2000
+],
+"Czech": [
+1955,
+1973
+],
+"DDR": [
+1954,
+1982
+],
+"Egypt": [
+1956,
+1980
+],
+"North_Korea": [
+1955,
+2025
+],
+"Poland": [
+1952,
+1977
+],
+"Soviet": [
+1950,
+1985
+],
+"Vietnam": [
+1965,
+1975
+]
+}
+},
+"sov_il28reb": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1960,
+1987
+]
+}
+},
+"sov_il28t": {
+"files": 1,
+"nations": {
+"Indonesia": 1,
+"Soviet": 2
+},
+"service": {
+"Indonesia": [
+1964,
+1972
+],
+"Soviet": [
+1952,
+1975
+]
+}
+},
+"sov_m4": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1955,
+1985
+]
+}
+},
+"sov_mi24d": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1976,
+1995
+]
+}
+},
+"sov_mi26": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1983,
+0
+]
+}
+},
+"sov_mi4a": {
+"files": 1,
+"nations": {
+"Bulgaria": 1,
+"Czech": 1,
+"DDR": 1,
+"Egypt": 1,
+"Hungary": 1,
+"Iraq": 1,
+"Poland": 1,
+"Romania": 1,
+"Soviet": 2,
+"Syria": 1
+},
+"service": {
+"Bulgaria": [
+1956,
+1985
+],
+"Czech": [
+1956,
+1985
+],
+"DDR": [
+1957,
+1985
+],
+"Egypt": [
+1958,
+1985
+],
+"Hungary": [
+1956,
+1985
+],
+"Iraq": [
+1960,
+1985
+],
+"Poland": [
+1956,
+1985
+],
+"Romania": [
+1956,
+1985
+],
+"Soviet": [
+1953,
+1985
+],
+"Syria": [
+1967,
+1980
+]
+}
+},
+"sov_mi4m": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1955,
+1977
+]
+}
+},
+"sov_mi4ps": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1958,
+1980
+]
+}
+},
+"sov_mi6": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1959,
+2002
+]
+}
+},
+"sov_mi8tv": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1974,
+1992
+]
+}
+},
+"sov_mig19s": {
+"files": 1,
+"nations": {
+"Bulgaria": 1,
+"China": 1,
+"Cuba": 1,
+"Czech": 1,
+"DDR": 1,
+"Egypt": 1,
+"Hungary": 1,
+"Indonesia": 1,
+"Iran": 1,
+"Iraq": 1,
+"North_Korea": 1,
+"Pakistan": 1,
+"Poland": 1,
+"Romania": 1,
+"Soviet": 3,
+"Sudan": 1,
+"Syria": 1,
+"Vietnam": 1
+},
+"service": {
+"Bulgaria": [
+1958,
+1978
+],
+"China": [
+1960,
+2005
+],
+"Cuba": [
+1961,
+1966
+],
+"Czech": [
+1958,
+1972
+],
+"DDR": [
+1959,
+1968
+],
+"Egypt": [
+1961,
+1972
+],
+"Hungary": [
+1960,
+1973
+],
+"Indonesia": [
+1961,
+1970
+],
+"Iran": [
+1984,
+2000
+],
+"Iraq": [
+1963,
+1991
+],
+"North_Korea": [
+1961,
+2025
+],
+"Pakistan": [
+1966,
+2002
+],
+"Poland": [
+1958,
+1974
+],
+"Romania": [
+1958,
+1974
+],
+"Soviet": [
+1956,
+1980
+],
+"Sudan": [
+1973,
+2020
+],
+"Syria": [
+1958,
+1968
+],
+"Vietnam": [
+1969,
+1985
+]
+}
+},
+"sov_su25": {
+"files": 1,
+"nations": {
+"Czech": 1,
+"Soviet": 4
+},
+"service": {
+"Czech": [
+1984,
+1993
+],
+"Soviet": [
+1981,
+1991
+]
+}
+},
+"sov_su7bm": {
+"files": 1,
+"nations": {
+"Czech": 2,
+"Poland": 1,
+"Soviet": 3
+},
+"service": {
+"Czech": [
+1964,
+1990
+],
+"Poland": [
+1964,
+1990
+],
+"Soviet": [
+1961,
+1986
+]
+}
+},
+"sov_su7bmk": {
+"files": 1,
+"nations": {
+"Algeria": 1,
+"Egypt": 2,
+"India": 1,
+"Iraq": 1,
+"North_Korea": 1,
+"Syria": 2
+},
+"service": {
+"Algeria": [
+1971,
+1988
+],
+"Egypt": [
+1967,
+1985
+],
+"India": [
+1968,
+1986
+],
+"Iraq": [
+1967,
+1992
+],
+"North_Korea": [
+1971,
+2030
+],
+"Syria": [
+1967,
+1995
+]
+}
+},
+"sov_su7um": {
+"files": 1,
+"nations": {
+"Czech": 1,
+"Poland": 1,
+"Soviet": 3
+},
+"service": {
+"Czech": [
+1966,
+1989
+],
+"Poland": [
+1969,
+1990
+],
+"Soviet": [
+1966,
+1988
+]
+}
+},
+"sov_tu126": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1965,
+1984
+]
+}
+},
+"sov_tu22b": {
+"files": 1,
+"nations": {
+"Iraq": 1,
+"Libya": 1,
+"Soviet": 2
+},
+"service": {
+"Iraq": [
+1974,
+1991
+],
+"Libya": [
+1977,
+1992
+],
+"Soviet": [
+1962,
+1985
+]
+}
+},
+"sov_tu22kd": {
+"files": 1,
+"nations": {
+"Iraq": 1,
+"Soviet": 3
+},
+"service": {
+"Iraq": [
+1981,
+1991
+],
+"Soviet": [
+1967,
+1994
+]
+}
+},
+"sov_tu22pd": {
+"files": 1,
+"nations": {
+"Soviet": 3
+},
+"service": {
+"Soviet": [
+1966,
+1994
+]
+}
+},
+"sov_tu22rd": {
+"files": 1,
+"nations": {
+"Soviet": 3
+},
+"service": {
+"Soviet": [
+1962,
+1994
+]
+}
+},
+"sov_tu4": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1949,
+1965
+]
+}
+},
+"sov_tu4ks": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1953,
+1960
+]
+}
+},
+"sov_yak28p": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1964,
+1983
+]
+}
+},
+"sov_yak28pp": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1970,
+1992
+]
+}
+},
+"sp_a330_mrtt": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {}
+},
+"sp_ec_665_had-e": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+2013,
+2040
+]
+}
+},
+"sp_nh90_mspt": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {}
+},
+"sp_nh90_tth": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {}
+},
+"spa_a400m_airdroop-para": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {}
+},
+"spa_a400m_tankers": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {}
+},
+"spa_ab212": {
+"files": 1,
+"nations": {
+"Spain": 3
+},
+"service": {
+"Spain": [
+1974,
+2024
+]
+}
+},
+"spa_ab212v1": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+1974,
+2024
+]
+}
+},
+"spa_ah-1g": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+1972,
+1984
+]
+}
+},
+"spa_av-8a": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+1976,
+1990
+]
+}
+},
+"spa_av-8b": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+1987,
+1996
+]
+}
+},
+"spa_av-8b_plus": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+1997,
+2030
+]
+}
+},
+"spa_ef2000": {
+"files": 1,
+"nations": {
+"Spain": 5
+},
+"service": {
+"Spain": [
+2012,
+2040
+]
+}
+},
+"spa_f-18a": {
+"files": 1,
+"nations": {
+"Spain": 6
+},
+"service": {
+"Spain": [
+1986,
+2026
+]
+}
+},
+"spa_f-18m": {
+"files": 1,
+"nations": {
+"Spain": 5
+},
+"service": {
+"Spain": [
+2004,
+2030
+]
+}
+},
+"spa_f-4c": {
+"files": 1,
+"nations": {
+"Spain": 3
+},
+"service": {
+"Spain": [
+1971,
+1990
+]
+}
+},
+"spa_f104g": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+1965,
+1972
+]
+}
+},
+"spa_f1c": {
+"files": 1,
+"nations": {
+"Spain": 3
+},
+"service": {
+"Spain": [
+1975,
+2013
+]
+}
+},
+"spa_f1e": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+1982,
+2013
+]
+}
+},
+"spa_md500": {
+"files": 1,
+"nations": {
+"Spain": 3
+},
+"service": {
+"Spain": [
+1972,
+2023
+]
+}
+},
+"spa_mirage_iii": {
+"files": 1,
+"nations": {
+"Spain": 4
+},
+"service": {
+"Spain": [
+1970,
+1992
+]
+}
+},
+"spa_p-3a": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+1973,
+2012
+]
+}
+},
+"spa_s-55": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+1957,
+1978
+]
+}
+},
+"spa_sh-3d": {
+"files": 1,
+"nations": {
+"Spain": 3
+},
+"service": {
+"Spain": [
+1966,
+2022
+]
+}
+},
+"spa_sh-3d_aew": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+1987,
+2016
+]
+}
+},
+"spa_sh-3dv1": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+1966,
+2022
+]
+}
+},
+"spa_sh-60b": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+1989,
+2001
+]
+}
+},
+"spa_sh-60b_block1": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+2002,
+2030
+]
+}
+},
+"spa_sh-60bv1": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+1989,
+2001
+]
+}
+},
+"spa_sh-60bv1_block1": {
+"files": 1,
+"nations": {
+"Spain": 2
+},
+"service": {
+"Spain": [
+2002,
+2030
+]
+}
+},
+"sui_hunter_f58": {
+"files": 1,
+"nations": {
+"Switzerland": 9
+},
+"service": {
+"Switzerland": [
+1958,
+1994
+]
+}
+},
+"sui_hunter_t68": {
+"files": 1,
+"nations": {
+"Switzerland": 3
+},
+"service": {
+"Switzerland": [
+1974,
+1994
+]
+}
+},
+"swe_a32a": {
+"files": 1,
+"nations": {
+"Sweden": 2
+},
+"service": {
+"Sweden": [
+1956,
+1978
+]
+}
+},
+"swe_j29f": {
+"files": 1,
+"nations": {
+"Sweden": 2
+},
+"service": {
+"Sweden": [
+1955,
+1967
+]
+}
+},
+"swe_j32b": {
+"files": 1,
+"nations": {
+"Sweden": 2
+},
+"service": {
+"Sweden": [
+1958,
+1973
+]
+}
+},
+"swe_j32e": {
+"files": 1,
+"nations": {
+"Sweden": 2
+},
+"service": {
+"Sweden": [
+1972,
+1999
+]
+}
+},
+"swe_j35f": {
+"files": 1,
+"nations": {
+"Sweden": 2
+},
+"service": {
+"Sweden": [
+1976,
+1985
+]
+}
+},
+"swe_loyaleye": {
+"files": 1,
+"nations": {
+"Sweden": 2
+},
+"service": {
+"Sweden": [
+2027,
+2060
+]
+}
+},
+"thai_a330_mrtt": {
+"files": 1,
+"nations": {
+"Thailand": 2
+},
+"service": {}
+},
+"tur_a400m_airdroop-para": {
+"files": 1,
+"nations": {
+"Turkey": 2
+},
+"service": {}
+},
+"tur_a400m_tankers": {
+"files": 1,
+"nations": {
+"Turkey": 2
+},
+"service": {}
+},
+"tw_m2k-5di": {
+"files": 1,
+"nations": {
+"RoC": 2
+},
+"service": {}
+},
+"tw_m2k-5ei": {
+"files": 1,
+"nations": {
+"RoC": 2
+},
+"service": {}
+},
+"uae_a330_mrtt": {
+"files": 1,
+"nations": {
+"UAE": 2
+},
+"service": {}
+},
+"uae_m2k-9": {
+"files": 1,
+"nations": {
+"UAE": 3
+},
+"service": {}
+},
+"uae_m2k-9_dad": {
+"files": 1,
+"nations": {
+"UAE": 3
+},
+"service": {}
+},
+"uae_m2k_dad": {
+"files": 1,
+"nations": {
+"UAE": 3
+},
+"service": {}
+},
+"uae_m2k_ead": {
+"files": 1,
+"nations": {
+"UAE": 3
+},
+"service": {}
+},
+"uae_m2k_rad": {
+"files": 1,
+"nations": {
+"UAE": 3
+},
+"service": {}
+},
+"uk_a330_mrtt": {
+"files": 1,
+"nations": {
+"UK": 3
+},
+"service": {}
+},
+"uk_a400m_airdroop-para": {
+"files": 1,
+"nations": {
+"UK": 3
+},
+"service": {}
+},
+"uk_a400m_tankers": {
+"files": 1,
+"nations": {
+"UK": 3
+},
+"service": {}
+},
+"ukr_m2k-5f": {
+"files": 1,
+"nations": {
+"Ukraine": 2
+},
+"service": {}
+},
+"usaf_b-52d": {
+"files": 1,
+"nations": {
+"US": 3
+},
+"service": {
+"US": [
+1956,
+1983
+]
+}
+},
+"usaf_b-52g": {
+"files": 1,
+"nations": {
+"US": 5
+},
+"service": {
+"US": [
+1958,
+2013
+]
+}
+},
+"usaf_b29a": {
+"files": 1,
+"nations": {
+"US": 2
+},
+"service": {
+"US": [
+1946,
+1954
+]
+}
+},
+"usaf_b47e": {
+"files": 1,
+"nations": {
+"US": 2
+},
+"service": {
+"US": [
+1953,
+1966
+]
+}
+},
+"usaf_c-130": {
+"files": 1,
+"nations": {
+"Argentina": 1,
+"Iran": 1,
+"UK": 1,
+"US": 3
+},
+"service": {
+"US": [
+1958,
+0
+]
+}
+},
+"usaf_c-141b": {
+"files": 1,
+"nations": {
+"US": 3
+},
+"service": {
+"US": [
+1965,
+2006
+]
+}
+},
+"usaf_e-3a": {
+"files": 1,
+"nations": {
+"US": 3
+},
+"service": {
+"US": [
+1977,
+0
+]
+}
+},
+"usaf_e-3c": {
+"files": 1,
+"nations": {
+"US": 3
+},
+"service": {
+"US": [
+1977,
+0
+]
+}
+},
+"usaf_f-15a": {
+"files": 1,
+"nations": {
+"US": 8
+},
+"service": {
+"US": [
+1972,
+1997
+]
+}
+},
+"usaf_f-15c": {
+"files": 1,
+"nations": {
+"US": 13
+},
+"service": {
+"US": [
+1979,
+2025
+]
+}
+},
+"usaf_f-4d": {
+"files": 1,
+"nations": {
+"US": 10
+},
+"service": {
+"US": [
+1966,
+1990
+]
+}
+},
+"usaf_f-4e": {
+"files": 1,
+"nations": {
+"US": 13
+},
+"service": {
+"US": [
+1967,
+1996
+]
+}
+},
+"usaf_f-5a": {
+"files": 1,
+"nations": {
+"Greece": 3,
+"Netherlands": 4,
+"Norway": 3,
+"Philippines": 1,
+"South_Vietnam": 7,
+"Spain": 1,
+"Turkey": 2,
+"US": 4
+},
+"service": {
+"US": [
+1962,
+0
+]
+}
+},
+"usaf_f-5e": {
+"files": 1,
+"nations": {
+"Brazil": 2,
+"Chile": 1,
+"Indonesia": 1,
+"Iran": 10,
+"Jordan": 3,
+"Malaysia": 1,
+"Mexico": 1,
+"Morocco": 2,
+"RoC": 13,
+"Saudi": 4,
+"South_Korea": 8,
+"Sudan": 1,
+"Switzerland": 5,
+"Thailand": 4,
+"Tunisia": 1,
+"US": 3,
+"Vietnam": 1
+},
+"service": {
+"US": [
+1972,
+0
+]
+}
+},
+"usaf_f100d": {
+"files": 1,
+"nations": {
+"US": 7
+},
+"service": {
+"US": [
+1966,
+1971
+]
+}
+},
+"usaf_hh-3": {
+"files": 1,
+"nations": {
+"US": 3
+},
+"service": {
+"US": [
+1966,
+1992
+]
+}
+},
+"usaf_kc-10": {
+"files": 1,
+"nations": {
+"US": 1
+},
+"service": {
+"US": [
+1971,
+0
+]
+}
+},
+"usaf_sr-71a": {
+"files": 1,
+"nations": {
+"US": 5
+},
+"service": {
+"US": [
+1968,
+1989
+]
+}
+},
+"usaf_vc-137c": {
+"files": 1,
+"nations": {
+"US": 2
+},
+"service": {
+"US": [
+1972,
+2001
+]
+}
+},
+"usmc_ah-1t": {
+"files": 1,
+"nations": {
+"US": 9
+},
+"service": {
+"US": [
+1977,
+1995
+]
+}
+},
+"usmc_ah-1w": {
+"files": 1,
+"nations": {
+"US": 12
+},
+"service": {
+"US": [
+1986,
+2003
+]
+}
+},
+"usmc_ah-1w_late": {
+"files": 1,
+"nations": {
+"US": 12
+},
+"service": {
+"US": [
+2003,
+2010
+]
+}
+},
+"usmc_ah-1z": {
+"files": 1,
+"nations": {
+"US": 12
+},
+"service": {
+"US": [
+2003,
+2010
+]
+}
+},
+"usmc_av-8a": {
+"files": 1,
+"nations": {
+"US": 6
+},
+"service": {
+"US": [
+1971,
+1987
+]
+}
+},
+"usmc_av-8b+": {
+"files": 1,
+"nations": {
+"US": 10
+},
+"service": {}
+},
+"usmc_ch-46e": {
+"files": 1,
+"nations": {
+"US": 18
+},
+"service": {
+"US": [
+1964,
+2015
+]
+}
+},
+"usmc_ch-53d": {
+"files": 1,
+"nations": {
+"US": 12
+},
+"service": {
+"US": [
+1981,
+0
+]
+}
+},
+"usmc_ch-53k": {
+"files": 1,
+"nations": {
+"US": 3
+},
+"service": {
+"US": [
+2022,
+0
+]
+}
+},
+"usmc_f-35b": {
+"files": 1,
+"nations": {
+"US": 10
+},
+"service": {
+"US": [
+2012,
+0
+]
+}
+},
+"usmc_f-35b_blk4": {
+"files": 1,
+"nations": {
+"US": 10
+},
+"service": {
+"US": [
+2028,
+0
+]
+}
+},
+"usmc_kc-130j": {
+"files": 1,
+"nations": {
+"US": 5
+},
+"service": {
+"US": [
+2002,
+0
+]
+}
+},
+"usmc_kc-130t": {
+"files": 1,
+"nations": {
+"US": 5
+},
+"service": {
+"US": [
+1983,
+2021
+]
+}
+},
+"usmc_mv-22b": {
+"files": 1,
+"nations": {
+"US": 22
+},
+"service": {
+"US": [
+1999,
+2021
+]
+}
+},
+"usmc_uh-1y": {
+"files": 1,
+"nations": {
+"US": 11
+},
+"service": {}
+},
+"usn_a-3b": {
+"files": 1,
+"nations": {
+"US": 6
+},
+"service": {
+"US": [
+1956,
+1991
+]
+}
+},
+"usn_a-4e": {
+"files": 1,
+"nations": {
+"US": 18
+},
+"service": {
+"US": [
+1964,
+1971
+]
+}
+},
+"usn_a-4f": {
+"files": 1,
+"nations": {
+"US": 12
+},
+"service": {
+"US": [
+1967,
+1975
+]
+}
+},
+"usn_a-6e": {
+"files": 1,
+"nations": {
+"US": 12
+},
+"service": {
+"US": [
+1979,
+1997
+]
+}
+},
+"usn_a-7e": {
+"files": 1,
+"nations": {
+"US": 24
+},
+"service": {
+"US": [
+1969,
+1991
+]
+}
+},
+"usn_ad-5": {
+"files": 1,
+"nations": {
+"South_Vietnam": 1,
+"US": 4
+},
+"service": {
+"South_Vietnam": [
+1964,
+1975
+],
+"US": [
+1953,
+1968
+]
+}
+},
+"usn_ad-5n": {
+"files": 1,
+"nations": {
+"US": 4
+},
+"service": {
+"US": [
+1954,
+1964
+]
+}
+},
+"usn_ad-5w": {
+"files": 1,
+"nations": {
+"US": 5
+},
+"service": {
+"US": [
+1954,
+1966
+]
+}
+},
+"usn_ad-6": {
+"files": 1,
+"nations": {
+"South_Vietnam": 1,
+"US": 9
+},
+"service": {
+"South_Vietnam": [
+1964,
+1975
+],
+"US": [
+1953,
+1972
+]
+}
+},
+"usn_ad-7": {
+"files": 1,
+"nations": {
+"US": 5
+},
+"service": {
+"US": [
+1956,
+1968
+]
+}
+},
+"usn_ch-46": {
+"files": 1,
+"nations": {
+"US": 11
+},
+"service": {
+"US": [
+1964,
+2015
+]
+}
+},
+"usn_ch-46d": {
+"files": 1,
+"nations": {
+"US": 7
+},
+"service": {}
+},
+"usn_e-2c": {
+"files": 1,
+"nations": {
+"US": 11
+},
+"service": {
+"US": [
+1973,
+1990
+]
+}
+},
+"usn_e-2d": {
+"files": 1,
+"nations": {
+"US": 10
+},
+"service": {
+"US": [
+2020,
+0
+]
+}
+},
+"usn_e1b": {
+"files": 1,
+"nations": {
+"US": 2
+},
+"service": {
+"US": [
+1960,
+1977
+]
+}
+},
+"usn_ea-18g": {
+"files": 1,
+"nations": {
+"US": 20
+},
+"service": {}
+},
+"usn_ea-18g_2020": {
+"files": 1,
+"nations": {
+"US": 20
+},
+"service": {}
+},
+"usn_ea-6b": {
+"files": 1,
+"nations": {
+"US": 11
+},
+"service": {
+"US": [
+1976,
+1990
+]
+}
+},
+"usn_eka-3b": {
+"files": 1,
+"nations": {
+"US": 3
+},
+"service": {
+"US": [
+1967,
+1976
+]
+}
+},
+"usn_ep-3e": {
+"files": 1,
+"nations": {
+"US": 3
+},
+"service": {}
+},
+"usn_ep-3e_late": {
+"files": 1,
+"nations": {
+"US": 3
+},
+"service": {}
+},
+"usn_es-3a": {
+"files": 1,
+"nations": {
+"US": 13
+},
+"service": {
+"US": [
+1992,
+1999
+]
+}
+},
+"usn_f-14a": {
+"files": 1,
+"nations": {
+"US": 22
+},
+"service": {
+"US": [
+1975,
+1991
+]
+}
+},
+"usn_f-14b": {
+"files": 1,
+"nations": {
+"US": 8
+},
+"service": {}
+},
+"usn_f-35c": {
+"files": 1,
+"nations": {
+"US": 14
+},
+"service": {
+"US": [
+2012,
+2018
+]
+}
+},
+"usn_f-35c_blk4": {
+"files": 1,
+"nations": {
+"US": 14
+},
+"service": {
+"US": [
+2028,
+0
+]
+}
+},
+"usn_f-4j": {
+"files": 1,
+"nations": {
+"US": 21
+},
+"service": {
+"US": [
+1966,
+1997
+]
+}
+},
+"usn_f-8a": {
+"files": 1,
+"nations": {
+"US": 7
+},
+"service": {
+"US": [
+1957,
+1968
+]
+}
+},
+"usn_f-8b": {
+"files": 1,
+"nations": {
+"US": 2
+},
+"service": {
+"US": [
+1958,
+1968
+]
+}
+},
+"usn_f-8c": {
+"files": 1,
+"nations": {
+"US": 5
+},
+"service": {
+"US": [
+1959,
+1968
+]
+}
+},
+"usn_f-8d": {
+"files": 1,
+"nations": {
+"US": 3
+},
+"service": {
+"US": [
+1960,
+1968
+]
+}
+},
+"usn_f-8e": {
+"files": 1,
+"nations": {
+"US": 5
+},
+"service": {
+"US": [
+1961,
+1968
+]
+}
+},
+"usn_f-8h": {
+"files": 1,
+"nations": {
+"US": 2
+},
+"service": {
+"US": [
+1968,
+1975
+]
+}
+},
+"usn_f-8j": {
+"files": 1,
+"nations": {
+"US": 2
+},
+"service": {
+"US": [
+1968,
+1975
+]
+}
+},
+"usn_f-8k": {
+"files": 1,
+"nations": {
+"US": 3
+},
+"service": {
+"US": [
+1970,
+1975
+]
+}
+},
+"usn_f-8l": {
+"files": 1,
+"nations": {
+"US": 2
+},
+"service": {
+"US": [
+1970,
+1970
+]
+}
+},
+"usn_f11f-1": {
+"files": 1,
+"nations": {
+"US": 10
+},
+"service": {
+"US": [
+1957,
+1969
+]
+}
+},
+"usn_f2h-2": {
+"files": 1,
+"nations": {
+"US": 4
+},
+"service": {
+"US": [
+1949,
+1959
+]
+}
+},
+"usn_f2h-2p": {
+"files": 1,
+"nations": {
+"US": 5
+},
+"service": {
+"US": [
+1951,
+1959
+]
+}
+},
+"usn_f2h-3": {
+"files": 1,
+"nations": {
+"US": 5
+},
+"service": {
+"US": [
+1952,
+1959
+]
+}
+},
+"usn_f2h-4": {
+"files": 1,
+"nations": {
+"US": 3
+},
+"service": {
+"US": [
+1953,
+1959
+]
+}
+},
+"usn_f3h-2": {
+"files": 1,
+"nations": {
+"US": 8
+},
+"service": {
+"US": [
+1956,
+1964
+]
+}
+},
+"usn_f4d-1": {
+"files": 1,
+"nations": {
+"US": 5
+},
+"service": {
+"US": [
+1956,
+1964
+]
+}
+},
+"usn_f9f-2": {
+"files": 1,
+"nations": {
+"Argentina": 1,
+"US": 5
+},
+"service": {
+"Argentina": [
+1958,
+1969
+],
+"US": [
+1949,
+1956
+]
+}
+},
+"usn_f9f-5": {
+"files": 1,
+"nations": {
+"US": 6
+},
+"service": {
+"US": [
+1951,
+1958
+]
+}
+},
+"usn_f9f-5p": {
+"files": 1,
+"nations": {
+"US": 4
+},
+"service": {
+"US": [
+1952,
+1957
+]
+}
+},
+"usn_f9f-6": {
+"files": 1,
+"nations": {
+"US": 5
+},
+"service": {
+"US": [
+1952,
+1962
+]
+}
+},
+"usn_f9f-6p": {
+"files": 1,
+"nations": {
+"US": 4
+},
+"service": {
+"US": [
+1952,
+1962
+]
+}
+},
+"usn_f9f-8": {
+"files": 1,
+"nations": {
+"US": 7
+},
+"service": {
+"US": [
+1954,
+1974
+]
+}
+},
+"usn_f9f-8b": {
+"files": 1,
+"nations": {
+"US": 4
+},
+"service": {
+"US": [
+1954,
+1974
+]
+}
+},
+"usn_f9f-8p": {
+"files": 1,
+"nations": {
+"US": 4
+},
+"service": {
+"US": [
+1954,
+1974
+]
+}
+},
+"usn_f9f-8t": {
+"files": 1,
+"nations": {
+"Argentina": 1,
+"US": 5
+},
+"service": {
+"Argentina": [
+1962,
+1971
+],
+"US": [
+1954,
+1974
+]
+}
+},
+"usn_fa-18a": {
+"files": 1,
+"nations": {
+"Australia": 3,
+"Canada": 7,
+"Spain": 4,
+"US": 7
+},
+"service": {
+"US": [
+1984,
+1997
+]
+}
+},
+"usn_fa-18a+": {
+"files": 1,
+"nations": {
+"US": 17
+},
+"service": {
+"US": [
+1992,
+0
+]
+}
+},
+"usn_fa-18c(n)": {
+"files": 1,
+"nations": {
+"US": 33
+},
+"service": {
+"US": [
+1996,
+0
+]
+}
+},
+"usn_fa-18d": {
+"files": 1,
+"nations": {
+"US": 7
+},
+"service": {
+"US": [
+1993,
+0
+]
+}
+},
+"usn_fa-18e": {
+"files": 1,
+"nations": {
+"US": 50
+},
+"service": {}
+},
+"usn_fa-18e_blk3": {
+"files": 1,
+"nations": {
+"US": 43
+},
+"service": {}
+},
+"usn_fa-18f": {
+"files": 1,
+"nations": {
+"US": 25
+},
+"service": {
+"US": [
+2001,
+0
+]
+}
+},
+"usn_fa-18f_blk3": {
+"files": 1,
+"nations": {
+"US": 25
+},
+"service": {
+"US": [
+2020,
+0
+]
+}
+},
+"usn_fa-18f_blk3c": {
+"files": 1,
+"nations": {
+"US": 14
+},
+"service": {
+"US": [
+2020,
+0
+]
+}
+},
+"usn_hh-60h": {
+"files": 1,
+"nations": {
+"US": 13
+},
+"service": {}
+},
+"usn_ka-3b": {
+"files": 1,
+"nations": {
+"US": 5
+},
+"service": {
+"US": [
+1956,
+1991
+]
+}
+},
+"usn_mh-60r": {
+"files": 1,
+"nations": {
+"US": 20
+},
+"service": {
+"US": [
+2005,
+0
+]
+}
+},
+"usn_mh-60r_p2": {
+"files": 1,
+"nations": {
+"US": 20
+},
+"service": {
+"US": [
+2026,
+0
+]
+}
+},
+"usn_mh-60s": {
+"files": 1,
+"nations": {
+"US": 19
+},
+"service": {
+"US": [
+2002,
+2023
+]
+}
+},
+"usn_p-2h": {
+"files": 1,
+"nations": {
+"Argentina": 1,
+"Australia": 1,
+"Canada": 1,
+"France": 1,
+"Japan": 2,
+"Netherlands": 1,
+"Portugal": 1,
+"US": 7
+},
+"service": {
+"Argentina": [
+1958,
+1982
+],
+"US": [
+1954,
+1982
+]
+}
+},
+"usn_p-3c": {
+"files": 1,
+"nations": {
+"Australia": 2,
+"Japan": 9,
+"NewZealand": 1,
+"Norway": 1,
+"US": 22
+},
+"service": {
+"US": [
+1977,
+1995
+]
+}
+},
+"usn_p-8a": {
+"files": 1,
+"nations": {
+"US": 15
+},
+"service": {
+"US": [
+2013,
+0
+]
+}
+},
+"usn_qh-50c": {
+"files": 1,
+"nations": {
+"US": 2
+},
+"service": {
+"US": [
+1962,
+1970
+]
+}
+},
+"usn_qh-50d": {
+"files": 1,
+"nations": {
+"Japan": 1,
+"US": 2
+},
+"service": {
+"Japan": [
+1966,
+1976
+],
+"US": [
+1966,
+1970
+]
+}
+},
+"usn_ra-3b": {
+"files": 1,
+"nations": {
+"US": 3
+},
+"service": {
+"US": [
+1956,
+1991
+]
+}
+},
+"usn_ra-5c": {
+"files": 1,
+"nations": {
+"US": 11
+},
+"service": {
+"US": [
+1962,
+1979
+]
+}
+},
+"usn_rf-8a": {
+"files": 1,
+"nations": {
+"US": 14
+},
+"service": {
+"US": [
+1957,
+1969
+]
+}
+},
+"usn_rf-8g": {
+"files": 1,
+"nations": {
+"US": 5
+},
+"service": {
+"US": [
+1966,
+1987
+]
+}
+},
+"usn_s-2e": {
+"files": 1,
+"nations": {
+"Argentina": 2,
+"US": 1
+},
+"service": {
+"Argentina": [
+1978,
+1990
+],
+"US": [
+1962,
+1978
+]
+}
+},
+"usn_s-3a": {
+"files": 1,
+"nations": {
+"US": 11
+},
+"service": {
+"US": [
+1974,
+1990
+]
+}
+},
+"usn_s-3b": {
+"files": 1,
+"nations": {
+"US": 11
+},
+"service": {
+"US": [
+1984,
+2016
+]
+}
+},
+"usn_sh-2f": {
+"files": 1,
+"nations": {
+"US": 12
+},
+"service": {
+"US": [
+1973,
+2001
+]
+}
+},
+"usn_sh-3h": {
+"files": 1,
+"nations": {
+"Iran": 1,
+"US": 2
+},
+"service": {
+"US": [
+1975,
+2006
+]
+}
+},
+"usn_sh-60b": {
+"files": 1,
+"nations": {
+"US": 14
+},
+"service": {}
+},
+"usn_sh-60b_late": {
+"files": 1,
+"nations": {
+"US": 14
+},
+"service": {
+"US": [
+2000,
+0
+]
+}
+},
+"usn_sh-60f": {
+"files": 1,
+"nations": {
+"US": 13
+},
+"service": {}
+},
+"usn_v-19a": {
+"files": 1,
+"nations": {
+"US": 4
+},
+"service": {
+"US": [
+1980,
+0
+]
+}
+},
+"wp_il-38": {
+"files": 1,
+"nations": {
+"Soviet": 4
+},
+"service": {
+"Soviet": [
+1969,
+0
+]
+}
+},
+"wp_ka-25": {
+"files": 1,
+"nations": {
+"Soviet": 5
+},
+"service": {
+"Soviet": [
+1967,
+0
+]
+}
+},
+"wp_ka-25ts": {
+"files": 1,
+"nations": {
+"Soviet": 5
+},
+"service": {
+"Soviet": [
+1971,
+0
+]
+}
+},
+"wp_ka-27": {
+"files": 1,
+"nations": {
+"Soviet": 9
+},
+"service": {
+"Soviet": [
+1977,
+0
+]
+}
+},
+"wp_ka-29": {
+"files": 1,
+"nations": {
+"Soviet": 4
+},
+"service": {
+"Soviet": [
+1985,
+0
+]
+}
+},
+"wp_lim-6": {
+"files": 1,
+"nations": {
+"DDR": 1,
+"Poland": 4
+},
+"service": {
+"Poland": [
+1963,
+0
+]
+}
+},
+"wp_mi-14": {
+"files": 1,
+"nations": {
+"DDR": 1,
+"Poland": 1,
+"Soviet": 5
+},
+"service": {
+"Soviet": [
+1973,
+0
+]
+}
+},
+"wp_mig-17": {
+"files": 1,
+"nations": {
+"Algeria": 2,
+"Cuba": 1,
+"Egypt": 1,
+"Soviet": 1,
+"Syria": 1,
+"Vietnam": 10
+},
+"service": {
+"Soviet": [
+1951,
+0
+]
+}
+},
+"wp_mig-17as": {
+"files": 1,
+"nations": {
+"Cuba": 1,
+"Soviet": 1
+},
+"service": {
+"Cuba": [
+1964,
+1986
+],
+"Soviet": [
+1964,
+0
+]
+}
+},
+"wp_mig-17f": {
+"files": 1,
+"nations": {
+"Algeria": 2,
+"Cuba": 1,
+"Egypt": 3,
+"Soviet": 1,
+"Syria": 1,
+"Vietnam": 10
+},
+"service": {
+"Egypt": [
+1956,
+1967
+],
+"Soviet": [
+1951,
+0
+]
+}
+},
+"wp_mig-21": {
+"files": 1,
+"nations": {
+"Cuba": 1,
+"DDR": 5,
+"Egypt": 14,
+"Poland": 2,
+"South_Yemen": 1,
+"Soviet": 16,
+"Syria": 13,
+"Vietnam": 2
+},
+"service": {
+"Soviet": [
+1970,
+0
+]
+}
+},
+"wp_mig-21bis": {
+"files": 1,
+"nations": {
+"Cuba": 1,
+"North_Korea": 1,
+"Poland": 2,
+"South_Yemen": 1,
+"Soviet": 15,
+"Syria": 4,
+"Vietnam": 2
+},
+"service": {
+"Cuba": [
+1981,
+2025
+],
+"North_Korea": [
+1999,
+0
+],
+"Poland": [
+1974,
+1999
+],
+"South_Yemen": [
+1982,
+1990
+],
+"Soviet": [
+1972,
+0
+],
+"Syria": [
+1983,
+2025
+],
+"Vietnam": [
+1979,
+2007
+]
+}
+},
+"wp_mig-21bis_lazur-m": {
+"files": 1,
+"nations": {
+"DDR": 2
+},
+"service": {
+"DDR": [
+1975,
+1982
+]
+}
+},
+"wp_mig-21bis_lazur-m_82": {
+"files": 1,
+"nations": {
+"DDR": 2
+},
+"service": {
+"DDR": [
+1982,
+1990
+]
+}
+},
+"wp_mig-21mf": {
+"files": 1,
+"nations": {
+"Cuba": 1,
+"DDR": 5,
+"Egypt": 5,
+"North_Korea": 1,
+"Poland": 3,
+"South_Yemen": 1,
+"Syria": 4,
+"Vietnam": 1
+},
+"service": {
+"Cuba": [
+1972,
+2025
+],
+"DDR": [
+1970,
+1990
+],
+"Egypt": [
+1973,
+2017
+],
+"North_Korea": [
+1972,
+0
+],
+"Poland": [
+1970,
+2003
+],
+"South_Yemen": [
+1973,
+1990
+],
+"Syria": [
+1971,
+2025
+],
+"Vietnam": [
+1972,
+2015
+]
+}
+},
+"wp_mig-21pfm": {
+"files": 1,
+"nations": {
+"Cuba": 1,
+"DDR": 5,
+"Egypt": 3,
+"North_Korea": 8,
+"Poland": 2,
+"Soviet": 15,
+"Syria": 4,
+"Vietnam": 1
+},
+"service": {
+"Cuba": [
+1964,
+1993
+],
+"DDR": [
+1966,
+1990
+],
+"Egypt": [
+1968,
+1981
+],
+"North_Korea": [
+1968,
+0
+],
+"Poland": [
+1966,
+1995
+],
+"Soviet": [
+1964,
+0
+],
+"Syria": [
+1968,
+1979
+],
+"Vietnam": [
+1972,
+2012
+]
+}
+},
+"wp_mig-21sm": {
+"files": 1,
+"nations": {
+"Soviet": 15
+},
+"service": {
+"Soviet": [
+1969,
+0
+]
+}
+},
+"wp_mig-23a": {
+"files": 2,
+"nations": {
+"Soviet": 7
+},
+"service": {
+"Soviet": [
+1982,
+0
+]
+}
+},
+"wp_mig-23m": {
+"files": 1,
+"nations": {
+"Soviet": 20
+},
+"service": {
+"Soviet": [
+1973,
+0
+]
+}
+},
+"wp_mig-23mf": {
+"files": 1,
+"nations": {
+"Cuba": 1,
+"DDR": 1,
+"Iraq": 3,
+"Libya": 1,
+"Soviet": 1,
+"Syria": 3
+},
+"service": {
+"Cuba": [
+1984,
+0
+],
+"DDR": [
+1978,
+1990
+],
+"Iraq": [
+1982,
+2003
+],
+"Libya": [
+1982,
+2011
+],
+"Soviet": [
+1978,
+0
+],
+"Syria": [
+1978,
+2012
+]
+}
+},
+"wp_mig-23ml": {
+"files": 1,
+"nations": {
+"Cuba": 1,
+"DDR": 1,
+"Iraq": 3,
+"Soviet": 20,
+"Syria": 3
+},
+"service": {
+"Cuba": [
+1984,
+0
+],
+"DDR": [
+1982,
+1990
+],
+"Iraq": [
+1984,
+2003
+],
+"Soviet": [
+1975,
+0
+],
+"Syria": [
+1982,
+2024
+]
+}
+},
+"wp_mig-23mla": {
+"files": 1,
+"nations": {
+"DDR": 1,
+"Libya": 4,
+"Soviet": 20
+},
+"service": {
+"DDR": [
+1982,
+1990
+],
+"Libya": [
+1986,
+2011
+],
+"Soviet": [
+1978,
+0
+]
+}
+},
+"wp_mig-23mld": {
+"files": 2,
+"nations": {
+"Cuba": 1,
+"DDR": 1,
+"Soviet": 21
+},
+"service": {
+"Soviet": [
+1982,
+0
+]
+}
+},
+"wp_mig-23ms": {
+"files": 2,
+"nations": {
+"Cuba": 1,
+"Iraq": 3,
+"Libya": 5,
+"Soviet": 1,
+"Syria": 3
+},
+"service": {
+"Cuba": [
+1974,
+0
+],
+"Iraq": [
+1974,
+2003
+],
+"Libya": [
+1974,
+2011
+],
+"Soviet": [
+1973,
+0
+],
+"Syria": [
+1974,
+2010
+]
+}
+},
+"wp_mig-25bm": {
+"files": 1,
+"nations": {
+"Soviet": 4
+},
+"service": {
+"Soviet": [
+1977,
+0
+]
+}
+},
+"wp_mig-25p": {
+"files": 1,
+"nations": {
+"Iraq": 1,
+"Libya": 2,
+"Soviet": 3
+},
+"service": {
+"Soviet": [
+1970,
+0
+]
+}
+},
+"wp_mig-25pd": {
+"files": 1,
+"nations": {
+"Soviet": 7
+},
+"service": {
+"Soviet": [
+1978,
+0
+]
+}
+},
+"wp_mig-25pu": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1970,
+0
+]
+}
+},
+"wp_mig-25rb": {
+"files": 1,
+"nations": {
+"Iraq": 1,
+"Libya": 1,
+"Soviet": 5
+},
+"service": {
+"Soviet": [
+1970,
+0
+]
+}
+},
+"wp_mig-27": {
+"files": 1,
+"nations": {
+"Soviet": 9
+},
+"service": {
+"Soviet": [
+1972,
+0
+]
+}
+},
+"wp_mig-28": {
+"files": 1,
+"nations": {
+"Cuba": 1,
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1986,
+0
+]
+}
+},
+"wp_p-42": {
+"files": 1,
+"nations": {
+"Soviet": 4
+},
+"service": {
+"Soviet": [
+1982,
+0
+]
+}
+},
+"wp_p-42_rldn": {
+"files": 1,
+"nations": {
+"Soviet": 4
+},
+"service": {
+"Soviet": [
+1982,
+0
+]
+}
+},
+"wp_su-15": {
+"files": 1,
+"nations": {
+"Soviet": 18
+},
+"service": {
+"Soviet": [
+1965,
+0
+]
+}
+},
+"wp_su-24a": {
+"files": 1,
+"nations": {
+"Soviet": 5
+},
+"service": {
+"Soviet": [
+1972,
+0
+]
+}
+},
+"wp_su-24km": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {
+"Soviet": [
+1989,
+0
+]
+}
+},
+"wp_su-24m": {
+"files": 1,
+"nations": {
+"Soviet": 4
+},
+"service": {
+"Soviet": [
+1979,
+0
+]
+}
+},
+"wp_su-27": {
+"files": 1,
+"nations": {
+"Soviet": 5
+},
+"service": {}
+},
+"wp_su-27k": {
+"files": 1,
+"nations": {
+"Soviet": 5
+},
+"service": {}
+},
+"wp_su-27km": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {}
+},
+"wp_su-27ku": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {}
+},
+"wp_su-27kub": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {}
+},
+"wp_su-27sm": {
+"files": 1,
+"nations": {
+"Soviet": 4
+},
+"service": {}
+},
+"wp_su-30m": {
+"files": 1,
+"nations": {
+"Soviet": 2
+},
+"service": {}
+},
+"wp_su-30mkk": {
+"files": 1,
+"nations": {
+"China": 2,
+"Soviet": 1
+},
+"service": {}
+},
+"wp_su-30sm": {
+"files": 1,
+"nations": {
+"Erusea": 1,
+"Soviet": 4
+},
+"service": {}
+},
+"wp_su-35s": {
+"files": 1,
+"nations": {
+"China": 1,
+"Soviet": 4
+},
+"service": {}
+},
+"wp_su-47k": {
+"files": 1,
+"nations": {
+"Soviet": 3
+},
+"service": {
+"Soviet": [
+1997,
+0
+]
+}
+},
+"wp_taifun": {
+"files": 1,
+"nations": {
+"Soviet": 4
+},
+"service": {
+"Soviet": [
+1982,
+0
+]
+}
+},
+"wp_taifun_ew": {
+"files": 1,
+"nations": {
+"Soviet": 4
+},
+"service": {
+"Soviet": [
+1982,
+0
+]
+}
+},
+"wp_tu-142m": {
+"files": 1,
+"nations": {
+"Soviet": 5
+},
+"service": {
+"Soviet": [
+1975,
+0
+]
+}
+},
+"wp_tu-16": {
+"files": 1,
+"nations": {
+"Egypt": 2,
+"Iraq": 1,
+"Soviet": 4
+},
+"service": {
+"Soviet": [
+1954,
+0
+]
+}
+},
+"wp_tu-16k": {
+"files": 1,
+"nations": {
+"Soviet": 13
+},
+"service": {
+"Soviet": [
+1959,
+0
+]
+}
+},
+"wp_tu-16p": {
+"files": 1,
+"nations": {
+"Soviet": 7
+},
+"service": {
+"Soviet": [
+1959,
+0
+]
+}
+},
+"wp_tu-22m2": {
+"files": 2,
+"nations": {
+"Soviet": 15
+},
+"service": {
+"Soviet": [
+1976,
+0
+]
+}
+},
+"wp_tu-95rt": {
+"files": 1,
+"nations": {
+"Soviet": 5
+},
+"service": {
+"Soviet": [
+1963,
+0
+]
+}
+},
+"wp_yak-38": {
+"files": 1,
+"nations": {
+"Soviet": 5
+},
+"service": {
+"Soviet": [
+1976,
+0
+]
+}
+},
+"wp_yak-44": {
+"files": 1,
+"nations": {
+"Soviet": 5
+},
+"service": {}
+}
+}

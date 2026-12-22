@@ -1,0 +1,21 @@
+kind	category	family	designation	country	stores	workbook	sheet	page_row	round1	basis
+designer_dates	Air-to-air missiles	AIM-7	AIM-7C	United States		01	AIM-7	3	no	SIPRI deliveries only
+designer_dates	Air-to-air missiles	AIM-9	AIM-9JULI	Germany	spa_aim-9juli	01	AIM-9	87	yes	master row, not the designer's
+designer_dates	Air-to-air missiles	AIM-9	AIM-9L/I	United States	ger_aim-9l-i	01	AIM-9	120	no	master row, not the designer's
+designer_dates	Air-to-air missiles	PL-15	PL-15E	China		01	PL-15	5	no	SIPRI deliveries only
+designer_dates	Air-to-air missiles	PL-5	PL-5E	China		01	PL-5	8	no	SIPRI deliveries only
+designer_dates	Air-to-surface missiles	AGM-45	AGM-45A	United States		02	AGM-45	3	no	SIPRI deliveries only
+designer_dates	Air-to-surface missiles	AGM-84	AGM-84H	United States		02	AGM-84	9	no	SIPRI deliveries only
+designer_dates	Air-to-surface missiles	AGM-88	AGM-88F	United States		02	AGM-88	29	no	SIPRI deliveries only
+designer_dates	Air-to-surface missiles	Brimstone	Brimstone-2	United Kingdom		02	Brimstone	9	no	SIPRI deliveries only
+designer_dates	Air-to-surface missiles	Kh-31	Kh-31A1	Soviet Union / Russia		02	Kh-31	5	no	SIPRI deliveries only
+designer_dates	Air-to-surface missiles	Kh-31	Kh-31M	Soviet Union / Russia		02	Kh-31	16	no	SIPRI deliveries only
+designer_dates	Air-to-surface missiles	Kh-58	Kh-58A	Soviet Union / Russia		02	Kh-58	7	no	SIPRI deliveries only
+designer_dates	Air-to-surface missiles	Kh-58	Kh-58U	Soviet Union / Russia		02	Kh-58	10	no	SIPRI deliveries only
+designer_dates	Air-to-surface missiles	Kh-59	Kh-59ME	Soviet Union / Russia		02	Kh-59	9	no	SIPRI deliveries only
+designer_dates	Air-to-surface missiles	Kh-59	Kh-59MK	Soviet Union / Russia		02	Kh-59	14	no	SIPRI deliveries only
+designer_dates	Air-to-surface missiles	Marte	Marte-1	Italy		02	Marte	5	no	SIPRI deliveries only
+designer_dates	Air-to-surface missiles	YJ-9	YJ-9E	China		02	YJ-9	5	no	SIPRI deliveries only
+designer_dates	Pods and racks	AVQ-23	AVQ-23E	United States		08	AVQ-23	5	no	SIPRI deliveries only
+designer_dates	Pods and racks	Litening	Litening	Israel	spa_litening | mr_gripen_litening | usaf_aaq-28_litening, usn_aaq-28_litening	08	Litening	3	yes	master row, not the designer's
+designer_dates	Pods and racks	Litening	Litening-5	Israel		08	Litening	8	no	SIPRI deliveries only

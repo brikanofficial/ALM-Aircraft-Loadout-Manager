@@ -1,0 +1,1460 @@
+[
+ {
+  "family": "SSQ-904",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "SSQ-904",
+   "service_year": null,
+   "end_year": null,
+   "basis": "No lettered SSQ-904 (904A, 904B ...) found in any source searched (Military Periscope, Ultra datasheets and 2021 reference card, NSN lists, Flight archive). Military Periscope describes SSQ-904/905 as F-size buoys with the original Jezebel's characteristics at one-third the length and half the weight; Flight International (26 Nov 1977) advertises the 'new UEL Mini-Jezebel' in the same words, so SSQ-904 is very probably the Mini-Jezebel, but no source states the name and number together. Service year not found; 1977 is only the year it was announced as new.",
+   "sources": [
+    {
+     "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-904-lofar/overview/",
+     "quote": "The SSQ-904 and SSQ-905 LOFAR ... sonobuoys are F-size sonobuoys that have the same operating characteristics as the original Jezebel, but are one-third as long",
+     "language": "en",
+     "translation": null
+    },
+    {
+     "url": "https://web.archive.org/web/2016id_/http://www.flightglobal.com/FlightPDFArchive/1977/1977%20-%203595.PDF",
+     "quote": "the new UEL Mini-Jezebel Sonobuoy ... One-third the size and half the weight of conventional sonobuoys",
+     "language": "en",
+     "translation": null
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "SSQ-904",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "Only model. F-size (305 mm long, Jezebel diameter) passive omni LOFAR. If it is the Mini-Jezebel (lead): 8 h life, 450 ft (137 m) operating depth, 99 RF channels, works with AQA-5, AQA-7 and AQS-901.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-904-lofar/overview/",
+      "quote": "are one-third as long (12 in; 305 mm) and half the weight. They have the same diameter as the Jezebel.",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-904-lofar/overview/",
+      "quote": "compatible with the current AN/AQA-5 signal processor, as well as with the AQS-901, -902 and -903 systems under development",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://web.archive.org/web/2016id_/http://www.flightglobal.com/FlightPDFArchive/1977/1977%20-%203595.PDF",
+      "quote": "Mini-Jezebel has an 8-hour life, 450 feet operating depth and a choice of 99 RF channels.",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://www.ultra.group/our-global-footprint/100-years-of-ultra",
+      "quote": "In 1961 Ultra begins manufacturing sonobuoys, including the “Jezebel” and “Mini-Jezebel” product lines",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?ARC_ID=1053",
+      "quote": "The Mk 5 is fitted with Decca 71 radar and Tactical Air Navigation System, JEZEBEL passive sonobuoys, associated GEC Avionics LAPADS",
+      "language": "en",
+      "translation": null
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "rn_ssq-904",
+    "best_match": "SSQ-904",
+    "why": "Only known model, and the name already is the specific designation. Specs are not sourced: mass 2.5 kg, FOC 1982, life 1 h and depth 100 ft (30.5 m). If SSQ-904 is the Mini-Jezebel, the ad gives 8 h life and 450 ft (137 m) depth.",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "SSQ-904",
+    "store_id": "alm_ssq-904",
+    "name": "SSQ-904",
+    "nick": "Mini-Jezebel",
+    "alias_of": "rn_ssq-904",
+    "set": {
+     "Life_h": 8,
+     "Depth_m": [
+      137
+     ]
+    },
+    "optional": true,
+    "condition": "Only if Brikan accepts SSQ-904 = Mini-Jezebel (two matching descriptions, never stated together). Otherwise no ALM store is needed: rn_ssq-904 already names the only model.",
+    "sources": [
+     {
+      "url": "https://web.archive.org/web/2016id_/http://www.flightglobal.com/FlightPDFArchive/1977/1977%20-%203595.PDF",
+      "quote": "Mini-Jezebel has an 8-hour life, 450 feet operating depth and a choice of 99 RF channels.",
+      "language": "en",
+      "translation": null
+     }
+    ]
+   }
+  ],
+  "master_row": "keep",
+  "blocked_sites": [
+   "https://dowtyheritage.org.uk/content/dowty-group/dowty-marine/dowty-sonobuoys (Cloudflare check; has a c.1990 'Dowty Electronics Publication - Mini Jezebel Sonobuoy' brochure image that may show the SSQ number)"
+  ],
+  "notes": "SSQ-905 is a separate number (Military Periscope pairs it with SSQ-904 as the other F-size LOFAR); what differs is not found, so it is not treated as a variant. Year: Mini-Jezebel was new in Nov 1977 (ad); Euromod's FOC 1982 is unsourced but not contradicted (the Sea King HAS5, fitted with 'JEZEBEL passive sonobuoys' and LAPADS, entered service in 1981). Mass not found: 'half the weight' of the A-size Jezebel, whose mass is not sourced. Brikan to decide whether the Mini-Jezebel figures (8 h, 137 m) may be applied to SSQ-904."
+ },
+ {
+  "family": "SSQ-906",
+  "unlettered_is": "family name only",
+  "first_model": {
+   "designation": "SSQ-906 (pre-G model, letter not found)",
+   "service_year": null,
+   "end_year": null,
+   "basis": "Ultra calls today's buoy the 'SSQ-906G variant' and lists 'Variants: SSQ 906G ... SSQ 906H', so SSQ-906 is the family. Military Periscope describes an older 'Ultra SSQ-906 LOFAR' covering 4 Hz-3 kHz (the 906G covers 10 Hz-20 kHz), so a pre-G model existed; its letter, size, mass and year were not found. Letters G and H suggest earlier letters, none found.",
+   "sources": [
+    {
+     "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-906-lofar/overview/",
+     "quote": "The Ultra SSQ-906 LOFAR is an omni-directional passive sonobuoy that covers an acoustic range of 4Hz to 3,000Hz.",
+     "language": "en",
+     "translation": null
+    },
+    {
+     "url": "https://umaritime.com/wp-content/uploads/2026/03/906G.pdf",
+     "quote": "Variants SSQ 906G: High performance, omni-directional SSQ 906H: Shallow water, low salinity variant",
+     "language": "en",
+     "translation": null
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "SSQ-906 (pre-G, letter unknown)",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "Older analog omni LOFAR, 4 Hz-3 kHz, low self-noise. Size, mass, depths, letter and year not found.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-906-lofar/overview/",
+      "quote": "covers an acoustic range of 4Hz to 3,000Hz ... The Ultra SSQ-906 is fully compatible with all known processors in production",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+      "quote": "英国 Ultra Electronic 公司的 LOFAR 浮标 SSQ-906,HIDAR 浮标 SSQ-955",
+      "language": "zh",
+      "translation": "the UK Ultra Electronics company's LOFAR buoy SSQ-906, HIDAR buoy SSQ-955 (listed among NATO-standard digital buoys developed after the 1990s)"
+     }
+    ]
+   },
+   {
+    "designation": "SSQ-906G",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "G-size (419 mm) with the digital in-buoy electronics of the SSQ-955 HIDAR; 10 Hz-20 kHz; 5.6 kg; depths 30/140/300 m; life 1-7 h (datasheet) or 1-6 h (2021 reference card); 99 RF channels; AFS. Introduction year not found; earliest dated records: French DGA order Dec 2015, UK MoD contract HELSME/0001 Annex B (2019).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://umaritime.com/wp-content/uploads/2026/03/906G.pdf",
+      "quote": "SSQ-906G variant ... combines a high-performance, wide frequency band omni-directional sensor with the proven in-buoy digital electronics of the Ultra Maritime SSQ-955 HIDAR sonobuoy",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://umaritime.com/wp-content/uploads/2026/03/906G.pdf",
+      "quote": "Weight: 5.6 kg (12.3 lbs) ... Operating Depth AFS programmable settings: SSQ 906G 30 m 140 m 300 m",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://umaritime.com/wp-content/uploads/2026/03/906G.pdf",
+      "quote": "Operating Life AFS programmable 1 to 7 hours in 1 hour increments (Automatic Scuttle)",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+      "quote": "ANNEX B - SONOBUOY SPECIFICATION & RANGE CRITERIA ... LOFAR SSQ 906G",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://fr.openprocurements.com/buyer/dga-sca/",
+      "quote": "2015-12-17 Fourniture de bouées acoustiques de type OTAN «Lofar SSQ 906g» et «Hidar SSQ 955»",
+      "language": "fr",
+      "translation": "17 Dec 2015: supply of NATO-type sonobuoys 'Lofar SSQ 906g' and 'Hidar SSQ 955' (French DGA, for Atlantique 2 aircraft and ASW helicopters)."
+     }
+    ]
+   },
+   {
+    "designation": "SSQ-906H",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "Shallow-water, low-salinity version of the 906G (fresh water to 3.6% salinity); depths 15/30/60 m; 5.1 kg on the 2021 reference card (the datasheet gives 5.6 kg for both); optional GPS.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://umaritime.com/wp-content/uploads/2026/03/906G.pdf",
+      "quote": "The SSQ-906H variant is designed primarily for shallow water operations close to the shoreline, or in the fresh water run-off environment of river estuaries.",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+      "quote": "AN/SSQ 906H G 5.1kg (11.2 lb) 15, 30, 60 99 1, 2, 3, 4, 5, 6 1W GBR Wideband shallow water and low salinity",
+      "language": "en",
+      "translation": null
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "rn_ssq-906",
+    "best_match": "SSQ-906 (pre-G, letter unknown)",
+    "why": "Family name; FOC 1989 predates any G-size 906. Mass 2.5 kg, FOC 1989, 1 h life and the SSQ-53B (DIFAR) sonar are all unsourced. On the Merlin HM1/HM2 'from 2019' it duplicates rn_ssq-906g: the 2019 MoD annex lists only SSQ-906G.",
+    "confidence": "low"
+   },
+   {
+    "store": "rn_ssq-906g",
+    "best_match": "SSQ-906G",
+    "why": "Name, 5.6 kg and 7 h life match the Ultra datasheet; 30.5 m depth is the 30 m shallow setting. FOC 2010 is unsourced.",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "SSQ-906H",
+    "store_id": "alm_ssq-906h",
+    "name": "SSQ-906H",
+    "nick": "",
+    "alias_of": "rn_ssq-906g",
+    "set": {
+     "Mass_kg": 5.1,
+     "Depth_m": [
+      15,
+      30,
+      60
+     ]
+    },
+    "optional": true,
+    "condition": "Only if Brikan wants the shallow-water variant offered; no source ties SSQ-906H to a specific airframe, and no year was found.",
+    "sources": [
+     {
+      "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+      "quote": "AN/SSQ 906H G 5.1kg (11.2 lb) 15, 30, 60 99 1, 2, 3, 4, 5, 6 1W GBR Wideband shallow water and low salinity",
+      "language": "en",
+      "translation": null
+     }
+    ]
+   }
+  ],
+  "master_row": "split into SSQ-906 (pre-G, letter unknown, kept until the letter is found) and SSQ-906H (new row); the SSQ-906G row already exists",
+  "blocked_sites": [],
+  "notes": "No ALM store is needed for SSQ-906G (the Euromod store is the specific variant and matches the datasheet). For the pre-G model no letter can be given, so rn_ssq-906 stays a family-name stand-in on the Sea King HAS6 and Lynx HAS3/Mk8 (from 1989, unsourced) or is hidden; Brikan to decide. Recommend dropping rn_ssq-906 from the Merlin HM1/HM2 ('from 2019'): the Merlin contract annex (HELSME/0001) lists only 'LOFAR SSQ 906G', which rn_ssq-906g covers. Military Periscope is paywalled (free summary only)."
+ },
+ {
+  "family": "SSQ-908",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "SSQ-908",
+   "service_year": null,
+   "end_year": null,
+   "basis": "Only Ultra's 2021 reference card gives data. No lettered SSQ-908 found. Year and users not found.",
+   "sources": [
+    {
+     "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+     "quote": "AN/SSQ 908 2/3A 8.1kg (17.8 lb) 15, 30, 60 99 1, 4, 12 or max 1W GBR Wideband anchored (25 to 120m) and low salinity",
+     "language": "en",
+     "translation": null
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "SSQ-908",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "Only model: 2/3 A-size anchored wideband LOFAR, 8.1 kg, depths 15/30/60 m, anchors in 25-120 m of water, life 1/4/12 h or max, low salinity.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+      "quote": "AN/SSQ 908 2/3A 8.1kg (17.8 lb) 15, 30, 60 99 1, 4, 12 or max 1W GBR Wideband anchored (25 to 120m) and low salinity",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+      "quote": "AN/SSQ-908 イギリス製。Gサイズ。",
+      "language": "ja",
+      "translation": "AN/SSQ-908: British-made, G-size. (Conflicts with Ultra's '2/3A'; Ultra used.)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [],
+  "proposed_alm_stores": [],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "No game store and no aircraft link, so no ALM store is proposed. A Japanese hobby blog calls it G-size; the maker's card says 2/3 A-size."
+ },
+ {
+  "family": "SSQ-926",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "SSQ-926",
+   "service_year": null,
+   "end_year": null,
+   "basis": "Ultra's ALFEA has no lettered variants in any source. A G-size 'G-ALFEA' exists only as a test item (2 buoys bought in 2022) and has no confirmed SSQ number. First service year not found: it was 'originally targeted at the NIMROD MRA4' (canceled 2010); earliest dated RN use is the 2019 Merlin list (earlier ALM research); a Feb 2025 Merlin order included SSQ-926.",
+   "sources": [
+    {
+     "url": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-926-Active-Multi-static-Source-Sonobuoy-ALFEA-Feb-2024.pdf",
+     "quote": "designed specifically for use as a high power, low frequency electro-acoustic source in Multistatic buoy fields",
+     "language": "en",
+     "translation": null
+    },
+    {
+     "url": "https://fw-mag.com/shownews/476/ultra-maritime-announces-the-progress-of-its-g-size-multistatic-active-receive-sonobuoy-msars-for-the-royal-navy",
+     "quote": "It was originally targeted at the NIMROD MRA4 patrol aircraft.",
+     "language": "en",
+     "translation": null
+    },
+    {
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+     "quote": "ALFEA SSQ 926",
+     "language": "en",
+     "translation": null
+    },
+    {
+     "url": "https://battle-updates.com/update/contract-news-in-brief-1088",
+     "quote": "Janes understands that the order includes both SSQ-926 Active Low Frequency Electro-Acoustic (ALFEA) and SSQ-955 ... sonobuoys.",
+     "language": "en",
+     "translation": null
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "SSQ-926",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "Only production model: A-size coherent LF source, 1.6-2 kHz, 15.9 kg, 3 selectable depths (not published), life 1-6 h, GPS, UHF command.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-926-Active-Multi-static-Source-Sonobuoy-ALFEA-Feb-2024.pdf",
+      "quote": "Weight: 15.9 kg (35.1 lbs) ... Operating Life AFS programmable 1, 2, 3, 4, 5 and 6 hours.",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-926-Active-Multi-static-Source-Sonobuoy-ALFEA-Feb-2024.pdf",
+      "quote": "Acoustic Output Frequency Range: 1600 to 2000 Hz",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+      "quote": "ALFEA AN/SSQ 926 A 15.9kg (35 lb) 3 depths 99 6hr/200 pingsec 1W GBR Coherent Electro-Acoustic Source, GPS",
+      "language": "en",
+      "translation": null
+     }
+    ]
+   },
+   {
+    "designation": "G-ALFEA (SSQ number not confirmed)",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "G-size development of ALFEA; 2 buoys bought for modification, calibration and testing (contract Nov 2022, research program). Possibly the 'AN/SSQ 92X' G-size active buoy 'in development' on the 2021 card (7.8 kg, 20/60/250 m, 1-8 h) - not confirmed.",
+    "status": "lead",
+    "sources": [
+     {
+      "url": "http://bidstats.uk/tenders/2022/W45/786563581",
+      "quote": "intends to award a contract to Ultra Electronics Ltd for the purchase, modification, calibration and testing of 2 off G-ALFEA sonobuoys.",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+      "quote": "AN/SSQ 92X G 7.8kg (17.2 lb) 20, 60, 250 99 1 - 8 1W GBR G-Size active buoy compatible with HIDAR and variants (in development)",
+      "language": "en",
+      "translation": null
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "rn_ssq-926",
+    "best_match": "SSQ-926",
+    "why": "Only production model; 15.9 kg and 6 h (21,600 s) life match the datasheet. FOC 2002 is unsourced; depth 30.5 m is a placeholder (depths not published).",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "No ALM store is needed: the Euromod store already names the only model with the right mass and life. G-ALFEA is a test item, not tied to any airframe. Euromod's FOC 2002 is unsourced; the aircraft links already start in 2019, matching the earliest dated record."
+ },
+ {
+  "family": "SSQ-937",
+  "unlettered_is": "family name only",
+  "first_model": {
+   "designation": "SSQ-937A",
+   "service_year": null,
+   "end_year": null,
+   "basis": "No unlettered SSQ-937 model is described anywhere; the earliest letter found is 937A (F-size BT), then 937B and 937C (names only), then the current G-size 937D. Years of A-C not found.",
+   "sources": [
+    {
+     "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-937/overview/",
+     "quote": "The SSQ-937A is the F-size version of the AN/SSQ-36 bathythermograph (water-temperature profile) sonobuoy",
+     "language": "en",
+     "translation": null
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "SSQ-937A",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "F-size BT buoy; temperature data from the surface to 1,000 ft (300 m); probe descends to 1,400 ft (427 m); 5 min life.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-937/overview/",
+      "quote": "provides data on thermal conditions from the surface down to 1,000 feet (300 m) ... Operational life is limited to 5 minutes.",
+      "language": "en",
+      "translation": null
+     }
+    ]
+   },
+   {
+    "designation": "SSQ-937B",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "Name only (a section heading on a hobbyist page); no details.",
+    "status": "lead",
+    "sources": [
+     {
+      "url": "https://prc68.com/I/Sonobuoy.shtml",
+      "quote": "SSQ-937B",
+      "language": "en",
+      "translation": null
+     }
+    ]
+   },
+   {
+    "designation": "SSQ-937C",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "Name only (hobbyist table: BT); no details.",
+    "status": "lead",
+    "sources": [
+     {
+      "url": "https://prc68.com/I/Sonobuoy.shtml",
+      "quote": "SSQ-937C BT",
+      "language": "en",
+      "translation": null
+     }
+    ]
+   },
+   {
+    "designation": "SSQ-937D",
+    "service_year": 2007,
+    "end_year": null,
+    "what_differs": "G-size (419 mm) Canadian-made BT buoy qualified for the UK MoD, based on the SSQ-536G design (2007); profiles 0-800 m within 10 min; 12 min max life; 4.0 kg (datasheet; 3.9 kg on the 2021 card). 2007 is the design year, not a delivery date.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-536G-Bathythermograph-Buoy-Feb-2024.pdf",
+      "quote": "The SSQ-536G design became the basis for the UK's G-size SSQ-937D in 2007.",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://umaritime.com/wp-content/uploads/2026/03/937D.pdf",
+      "quote": "The Ultra Maritime SSQ-937D bathythermograph buoy has been designed, built, and qualified for use by the UK MoD.",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://umaritime.com/wp-content/uploads/2026/03/937D.pdf",
+      "quote": "Mass: 4.0 kg (8.81 lbs) ... Operation Depth: Continuous 0 to 800 m ... Operating Life: 12 minutes maximum",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "http://www.wilkoaero.com/uploaded/product/1866/catalog_d7a3f32ff6990d755023ef85754d0a6e0.pdf",
+      "quote": "AN/SSQ-937D BATHYTHERMOGRAPH BUOY 5845-99-497-9138",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+      "quote": "Bathy SSQ 937D",
+      "language": "en",
+      "translation": null
+     }
+    ]
+   }
+  ],
+  "store_matches": [],
+  "proposed_alm_stores": [],
+  "master_row": "split into SSQ-937A and SSQ-937D (add SSQ-937B and SSQ-937C only if sourced)",
+  "blocked_sites": [],
+  "notes": "No game store and no aircraft link (BT buoys have no game sonar), so no ALM store is proposed."
+ },
+ {
+  "family": "SSQ-954",
+  "unlettered_is": "family name only",
+  "first_model": {
+   "designation": "unknown (only SSQ-954D found)",
+   "service_year": null,
+   "end_year": null,
+   "basis": "Military Periscope uses 'SSQ-954' for the G-size miniature DIFAR type and describes the specific SSQ-954D. The letter D implies earlier models, but no 954A/B/C was found in any source. Maker, mass and years not found.",
+   "sources": [
+    {
+     "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-954d-difar/overview/",
+     "quote": "The SSQ-954 is a G-size miniature passive DIFAR (direction finding and ranging) sonobuoy.",
+     "language": "en",
+     "translation": null
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "SSQ-954D",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "G-size miniature passive DIFAR; depth, life and RF channel can be selected remotely; 'capabilities of the SSQ-904 plus passive echo ranging'.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-954d-difar/overview/",
+      "quote": "The SSQ-954D has the capabilities of the SSQ-904 passive sonobuoy plus passive echo ranging to pinpoint the bearing of the target.",
+      "language": "en",
+      "translation": null
+     },
+     {
+      "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-954d-difar/overview/",
+      "quote": "The depth, lifespan and radio frequency channel of the sonobuoy can be selected remotely.",
+      "language": "en",
+      "translation": null
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "rn_ssq-954",
+    "best_match": "SSQ-954D (only variant known)",
+    "why": "Family name. G-size-like mass (5.0 kg) but mass, FOC 1986 and 1 h life are unsourced, and its SSQ-41B sonar is an omni LOFAR sonar, not DIFAR. No aircraft is given this store.",
+    "confidence": "low"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "SSQ-954D",
+    "store_id": "alm_ssq-954d",
+    "name": "SSQ-954D",
+    "nick": "Miniature DIFAR",
+    "alias_of": "rn_ssq-954",
+    "set": {},
+    "optional": true,
+    "condition": "Only if Brikan wants SSQ-954 offered at all: no source ties it to the Nimrod (AQS-901), Sea King (AQS-902), Lynx or Merlin, and no aircraft gets rn_ssq-954 today. No sourced mass, life, depth or year exists to override. rn_ssq-955 has a DIFAR sonar if a directional sonar matters more than keeping the Euromod 954 file.",
+    "sources": [
+     {
+      "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-954d-difar/overview/",
+      "quote": "The SSQ-954 is a G-size miniature passive DIFAR (direction finding and ranging) sonobuoy.",
+      "language": "en",
+      "translation": null
+     }
+    ]
+   }
+  ],
+  "master_row": "rename to SSQ-954D",
+  "blocked_sites": [],
+  "notes": "Military Periscope is paywalled (free summary only); its full SSQ-954D page may hold the maker and year."
+ },
+ {
+  "family": "HQS-6",
+  "unlettered_is": "first model (also the family name)",
+  "first_model": {
+   "designation": "HQS-6",
+   "service_year": null,
+   "end_year": null,
+   "basis": "The Kanoya Air Base museum shows HQS-6 and a later HQS-6B side by side, the B changing the rotor retarder to a parachute, so HQS-6 is the first model of a two-model family. Year not found for either (HQS-6 is listed in The March No. 39, 1987).",
+   "sources": [
+    {
+     "url": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+     "quote": "ＨＱＳ－６ パッシブタイプソノブイ。ＨＱＳ－３とＨＱＳー４の両方の機能を併せ持つソノブイです。",
+     "language": "ja",
+     "translation": "HQS-6 passive-type sonobuoy: a sonobuoy that combines the functions of both the HQS-3 and the HQS-4."
+    },
+    {
+     "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+     "quote": "海上自衛隊のAN/APR-58ジュリー／AN/AQA-3ジェゼベル用ソノブイ。",
+     "language": "ja",
+     "translation": "JMSDF sonobuoy for the AN/APR-58 Julie / AN/AQA-3 Jezebel gear."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "HQS-6",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "Passive omni (Jezebel/Julie) buoy, 9.0 kg, 10-10,000 Hz, depths 18-305 m, life 1/3/8 h (matches the SSQ-41B); auto-rotating rotor retarder.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "重量9.0kg。周波数帯域10-10000Hz、使用深度18-305m、作動時間１／３／８時間。",
+      "language": "ja",
+      "translation": "Weight 9.0 kg. Frequency band 10-10,000 Hz, operating depth 18-305 m, operating time 1/3/8 hours. (Cites The March No. 39.)"
+     }
+    ]
+   },
+   {
+    "designation": "HQS-6B",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "Parachute instead of the auto-rotating rotor; sea-surface dye (green marker) deleted. Mass and year not found.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+      "quote": "ＨＱＳ－６Ｂ パッシブタイプソノブイ。落下方式が自動回転翼からパラシュートに変更され、海面着色剤、グリーンマーカが廃止されました。",
+      "language": "ja",
+      "translation": "HQS-6B passive-type sonobuoy: the descent method was changed from an auto-rotating rotor to a parachute, and the sea dye (green marker) was deleted."
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "alm_hqs-6",
+    "best_match": "HQS-6",
+    "why": "Name and the SSQ-41B base (1/3/8 h, 18-305 m) match HQS-6, but the aliased mass 9.5 kg should be 9.0 kg. FOC 1975 is unsourced.",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "HQS-6",
+    "store_id": "alm_hqs-6",
+    "name": "HQS-6",
+    "nick": "LOFAR",
+    "alias_of": "usn_ssq-41b",
+    "set": {
+     "Mass_kg": 9.0
+    },
+    "note": "Existing store; correct the mass only.",
+    "sources": [
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "重量9.0kg。周波数帯域10-10000Hz、使用深度18-305m、作動時間１／３／８時間。",
+      "language": "ja",
+      "translation": "Weight 9.0 kg; band 10-10,000 Hz; depth 18-305 m; life 1/3/8 h."
+     }
+    ]
+   },
+   {
+    "variant": "HQS-6B",
+    "store_id": "alm_hqs-6b",
+    "name": "HQS-6B",
+    "nick": "LOFAR",
+    "alias_of": "alm_hqs-6",
+    "set": {},
+    "optional": true,
+    "condition": "Only once a year for HQS-6B is found; without one it cannot be dated against HQS-6 and adds nothing in game (same specs).",
+    "sources": [
+     {
+      "url": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+      "quote": "ＨＱＳ－６Ｂ パッシブタイプソノブイ。落下方式が自動回転翼からパラシュートに変更され",
+      "language": "ja",
+      "translation": "HQS-6B passive-type sonobuoy: descent changed from auto-rotating rotor to parachute."
+     }
+    ]
+   }
+  ],
+  "master_row": "split into HQS-6, HQS-6B",
+  "blocked_sites": [],
+  "notes": "Years for HQS-6/6B not found in Japanese sources searched (aobamil, kc45-jp, Kanoya museum, Japanese Wikipedia, Diet records). ALM's FOC 1975 for alm_hqs-6 is unsourced. HQS-13 is described as an improved HQS-6 (kc45-jp)."
+ },
+ {
+  "family": "HQS-7",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "HQS-7",
+   "service_year": null,
+   "end_year": null,
+   "basis": "Long-life Jezebel LOFAR buoy. No lettered HQS-7 appears in aobamil, the kc45-jp list (which shows HQS-6, 7, 8, 9 with no letters) or the Kanoya museum. Year not found.",
+   "sources": [
+    {
+     "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+     "quote": "HQS-6 HQS-7 HQS-8 HQS-9",
+     "language": "ja",
+     "translation": "The blog's list of passive HQS buoys shows HQS-6 to HQS-9 with no lettered versions."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "HQS-7",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "Only model: 7.8 kg, 10-10,000 Hz, depths 18-305 m, life 8 h or more.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "AN/AQA-3ジェゼベル用ソノブイ。重量7.8kg。…使用深度18-305m、作動時間８時間以上。",
+      "language": "ja",
+      "translation": "Sonobuoy for the AN/AQA-3 Jezebel. Weight 7.8 kg ... depth 18-305 m, operating time 8 hours or more. (Cites The March No. 39.)"
+     },
+     {
+      "url": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+      "quote": "パッシブソノブイ(ＨＱＳ－７)です。減速装置兼スタビライザが落下傘ではなく金属の外筒を４分割した自動回転翼を展開する構造",
+      "language": "ja",
+      "translation": "Passive sonobuoy (HQS-7): its retarder/stabilizer is not a parachute but an auto-rotating rotor formed by splitting the metal outer case into four."
+     },
+     {
+      "url": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+      "quote": "これって沖電気製だったのですね。",
+      "language": "ja",
+      "translation": "So this was made by Oki Electric."
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "alm_hqs-7",
+    "best_match": "HQS-7",
+    "why": "Name, mass 7.8 kg and 8 h life already match aobamil; 30.5 m depth lies within 18-305 m. FOC 1971 is unsourced.",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "No change needed: alm_hqs-7 already carries the sourced name, mass and life. Its FOC 1971 (PS-1 era) has no buoy-specific source."
+ },
+ {
+  "family": "HQS-8",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "HQS-8",
+   "service_year": null,
+   "end_year": null,
+   "basis": "Long-life Jezebel LOFAR buoy. No lettered HQS-8 appears in aobamil, the kc45-jp list (which shows HQS-6, 7, 8, 9 with no letters) or the Kanoya museum. Year not found.",
+   "sources": [
+    {
+     "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+     "quote": "HQS-6 HQS-7 HQS-8 HQS-9",
+     "language": "ja",
+     "translation": "The blog's list of passive HQS buoys shows HQS-6 to HQS-9 with no lettered versions."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "HQS-8",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "Only model: 8.0 kg, 10-10,000 Hz, depths 18-305 m, life 24 h or more.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "AN/AQA-3ジェゼベル用ソノブイ。重量8.0kg。…使用深度18-305m、作動時間24時間以上。",
+      "language": "ja",
+      "translation": "Sonobuoy for the AN/AQA-3 Jezebel. Weight 8.0 kg ... depth 18-305 m, operating time 24 hours or more. (Cites The March No. 39.)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "alm_hqs-8",
+    "best_match": "HQS-8",
+    "why": "Name, mass 8.0 kg and 24 h life already match aobamil; 30.5 m depth lies within 18-305 m. FOC 1971 is unsourced.",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "No change needed: alm_hqs-8 already carries the sourced name, mass and life. Its FOC 1971 (PS-1 era) has no buoy-specific source."
+ },
+ {
+  "family": "HQS-9",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "HQS-9",
+   "service_year": null,
+   "end_year": null,
+   "basis": "Long-life Jezebel LOFAR buoy. No lettered HQS-9 appears in aobamil, the kc45-jp list (which shows HQS-6, 7, 8, 9 with no letters) or the Kanoya museum. Year not found.",
+   "sources": [
+    {
+     "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+     "quote": "HQS-6 HQS-7 HQS-8 HQS-9",
+     "language": "ja",
+     "translation": "The blog's list of passive HQS buoys shows HQS-6 to HQS-9 with no lettered versions."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "HQS-9",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "Only model: 9.0 kg, 10-10,000 Hz, depths 18-305 m, life 60 h or more.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "AN/AQA-3ジェゼベル用ソノブイ。重量9.0kg。…使用深度18-305m、作動時間60時間以上。",
+      "language": "ja",
+      "translation": "Sonobuoy for the AN/AQA-3 Jezebel. Weight 9.0 kg ... depth 18-305 m, operating time 60 hours or more. (Cites The March No. 39.)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "alm_hqs-9",
+    "best_match": "HQS-9",
+    "why": "Name, mass 9.0 kg and 60 h life already match aobamil; 30.5 m depth lies within 18-305 m. FOC 1971 is unsourced.",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "No change needed: alm_hqs-9 already carries the sourced name, mass and life. Its FOC 1971 (PS-1 era) has no buoy-specific source."
+ },
+ {
+  "family": "HQS-12",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "HQS-12",
+   "service_year": 1983,
+   "end_year": null,
+   "basis": "Standardized in 1983 and carried on the HSS-2B (aobamil, citing Sekai no Kansen 7/2023); Oki prototype FY1980, tests FY1981, mass production from FY1982 (kc45-jp, citing official histories). No lettered HQS-12 found. Passive, A-size, about 10 kg; LOFAR or DIFAR not stated.",
+   "sources": [
+    {
+     "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+     "quote": "海上自衛隊のパッシブ・ソノブイ。1983年に制式化され、HSS-2B対潜ヘリに搭載された。",
+     "language": "ja",
+     "translation": "JMSDF passive sonobuoy. Standardized in 1983 and carried on the HSS-2B ASW helicopter."
+    },
+    {
+     "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+     "quote": "沖電気製。55年度試作、56年度試験、57年度量産開始。",
+     "language": "ja",
+     "translation": "Made by Oki. FY1980 prototype, FY1981 tests, FY1982 start of mass production."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "HQS-12",
+    "service_year": 1983,
+    "end_year": null,
+    "what_differs": "Only model: 'Type 83 sonobuoy - Passive Type II'; 124 x 914 mm (A-size), about 10 kg; transmitter moved from inside the buoy to a surface float.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+      "quote": "サイズ:直径124mm,長さ914mm 重量:約10Kg (日本兵器工業会三十年史より)",
+      "language": "ja",
+      "translation": "Size: diameter 124 mm, length 914 mm; weight about 10 kg (from the Japan Ordnance Association 30-year history)."
+     },
+     {
+      "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+      "quote": "別名:83式ソノブイ - パッシブⅡ型",
+      "language": "ja",
+      "translation": "Also called: Type 83 sonobuoy - Passive Type II."
+     },
+     {
+      "url": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+      "quote": "ＨＱＳ－１２ パッシブタイプソノブイ。哨戒機に送信する送信機がソノブイ内からフロートによる海面浮揚型に変更されました。",
+      "language": "ja",
+      "translation": "HQS-12 passive-type sonobuoy: the transmitter that sends to the patrol aircraft was moved from inside the buoy to a surface float."
+     }
+    ]
+   }
+  ],
+  "store_matches": [],
+  "proposed_alm_stores": [
+   {
+    "variant": "HQS-12",
+    "store_id": "alm_hqs-12",
+    "name": "HQS-12",
+    "nick": "Passive",
+    "alias_of": "usn_ssq-41b",
+    "set": {
+     "FOCDate": 1983,
+     "Mass_kg": 10.0
+    },
+    "note": "For jmsdf_hss-2 from 1983 (both steps sourced: aobamil's HSS-2B entry and HQS-12 entry). usn_ssq-41b (omni LOFAR) is the closest file because the HSS-2B's buoy processing is given as AN/AQA-5 (Jezebel LOFAR); the buoy's own LOFAR/DIFAR type is not stated. Mass is an approximate figure ('about 10 kg').",
+    "sources": [
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "1983年、HQS-41パッシブ・ソノブイ型、HQS-12パッシブ・ソノブイ型、HQS-32CASSソノブイが制式化され",
+      "language": "ja",
+      "translation": "In 1983 the HQS-41 passive, HQS-12 passive and HQS-32 CASS sonobuoys were standardized (HSS-2B entry)."
+     },
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "AN/AQA-5パッシブ・ソノブイ（12本搭載。機体下部中央にソノブイシュート12基を持つ）",
+      "language": "ja",
+      "translation": "AN/AQA-5 passive sonobuoy [system] (12 carried; 12 sonobuoy chutes in the lower center fuselage) (HSS-2B entry)."
+     },
+     {
+      "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+      "quote": "重量:約10Kg",
+      "language": "ja",
+      "translation": "Weight: about 10 kg."
+     }
+    ]
+   }
+  ],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "HQS-12 is a sourced 1983 replacement for the stock usn_ssq-41 on jmsdf_hss-2 (HSS-2B). The related HQS-41 ('Type 83 Passive Type I', also standardized 1983 for the HSS-2B) is outside this audit's family list. The 'HQS-11' DIFAR (11.3 kg) in The March No. 39 remains unexplained."
+ },
+ {
+  "family": "HQS-15",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "HQS-15",
+   "service_year": 2011,
+   "end_year": null,
+   "basis": "All procurement records found use plain 'HQS-15' (first notice 28 Oct 2011, 100 buoys, Oki, contract 18 Jan 2012; still bought in FY2024). 2011 = first procurement, not a squadron date. The FY2024 plan adds an 'initial cost' lot with a revised spec, which may mean a new sub-version (lead only).",
+   "sources": [
+    {
+     "url": "https://www2.njss.info/offers/view/1535015",
+     "quote": "ソノブイ HQS-15 100EA - 2011年10月28日登録",
+     "language": "ja",
+     "translation": "Sonobuoy HQS-15, 100 each - registered 28 Oct 2011 (awarded to Oki Electric, 18 Jan 2012)."
+    },
+    {
+     "url": "https://orca-oruka.hatenablog.com/entry/2025/09/25/235121",
+     "quote": "HQS-15の調達について、確認できた中でもっとも古いものは2011年10月のものでした",
+     "language": "ja",
+     "translation": "Of the HQS-15 procurements found, the oldest was in October 2011."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "HQS-15",
+    "service_year": 2011,
+    "end_year": null,
+    "what_differs": "Only model: horizontal-array passive receiver (SSQ-101 class, ADAR) for multistatic use with the HQS-34 source; Oki; P-1.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "海上自衛隊のダイファー用水平型パッシブ・ソノブイ。受信素子をアレイ状に配列して指向性を持たせ、方位感度を向上させた。沖電気工業製。",
+      "language": "ja",
+      "translation": "JMSDF horizontal-type passive sonobuoy for DIFAR: receiving elements arranged in an array give directivity and better bearing sensitivity. Made by Oki."
+     },
+     {
+      "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+      "quote": "水平型ソノブイ。AN/SSQ-101の同格。",
+      "language": "ja",
+      "translation": "Horizontal-type sonobuoy, equivalent of the AN/SSQ-101."
+     },
+     {
+      "url": "https://web.archive.org/web/20240527104552id_/https://www.mod.go.jp/atla/souhon/pdf_choutatsuyotei/05_denon_r06.pdf",
+      "quote": "水平型ソノブイ ＨＱＳ－１５（初度費） 海自 1 R8.2 改",
+      "language": "ja",
+      "translation": "Horizontal-type sonobuoy HQS-15 (initial cost), JMSDF, 1 lot, due Feb 2026, revised spec (FY2024 plan)."
+     },
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/P.html",
+      "quote": "HQS-13F、HQS-15、HQS-21B、HQS-33C、HQS-34、HQS-43、HQS-51などの現用ソノブイ全てを使用でき",
+      "language": "ja",
+      "translation": "[The P-1] can use all current sonobuoys such as HQS-13F, HQS-15, HQS-21B, HQS-33C, HQS-34, HQS-43 and HQS-51."
+     }
+    ]
+   }
+  ],
+  "store_matches": [],
+  "proposed_alm_stores": [],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "No game store and no game airframe carries it (the documented carrier is the P-1, not in the game's JMSDF list). If a P-1 is added: alm_hqs-15, alias usn_ssq-101, FOCDate 2011."
+ },
+ {
+  "family": "HQS-31",
+  "unlettered_is": "first model (also the family name)",
+  "first_model": {
+   "designation": "HQS-31",
+   "service_year": 1973,
+   "end_year": null,
+   "basis": "Produced FY1973-FY1977 (about 3,600), followed by HQS-31B and HQS-31C (kc45-jp, citing the Defense Agency central procurement history). service_year = first production year; production end years are in what_differs (ALM sets no buoy end dates).",
+   "sources": [
+    {
+     "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+     "quote": "防衛庁の中央調達史によると昭和 48 年度から昭和 52 年度まで生産。総生産数約 3,600 本ほど。",
+     "language": "ja",
+     "translation": "Per the Defense Agency central procurement history, produced from FY1973 to FY1977; about 3,600 in total."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "HQS-31",
+    "service_year": 1973,
+    "end_year": null,
+    "what_differs": "First model, produced FY1973-77: range-only pinger (SSQ-47 class). Family figures: 14.8 kg, 13-21 kHz in 6 channels, 10 s pings, 18-244 m, 30 min.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+      "quote": "昭和 48 年度から昭和 52 年度まで生産。総生産数約 3,600 本ほど。",
+      "language": "ja",
+      "translation": "Produced FY1973-FY1977; about 3,600 in total."
+     },
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "ピンガー・ソノブイ。重量14.8kg。周波数帯域は13-21kHzの6chで、発振間隔10秒。使用深度18-244m、作動時間30分。",
+      "language": "ja",
+      "translation": "Pinger sonobuoy. Weight 14.8 kg. 13-21 kHz, 6 channels, 10 s ping interval. Depth 18-244 m, life 30 min (The March No. 39, 1987)."
+     }
+    ]
+   },
+   {
+    "designation": "HQS-31B",
+    "service_year": 1978,
+    "end_year": null,
+    "what_differs": "Second production model; differences not stated. Produced FY1978-FY1981 (about 4,200).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+      "quote": "防衛庁の中央調達史によると昭和 53 年度から昭和 56 年度まで生産。総生産数約 4,200 本ほど。",
+      "language": "ja",
+      "translation": "Per the central procurement history, produced FY1978-FY1981; about 4,200 in total."
+     }
+    ]
+   },
+   {
+    "designation": "HQS-31C",
+    "service_year": 1980,
+    "end_year": null,
+    "what_differs": "Third production model; differences not stated. Produced FY1980-FY1990 (Heisei 2; the blog writes 1991), about 10,000.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+      "quote": "防衛庁の中央調達史によると昭和 55 年度(1980年)から平成 2 年度(1991年)。総生産数約 10,000 本ほど",
+      "language": "ja",
+      "translation": "Per the central procurement history, from FY1980 to Heisei 2 [FY1990; blog writes 1991]; about 10,000 in total."
+     }
+    ]
+   },
+   {
+    "designation": "HQS-31CB",
+    "service_year": null,
+    "end_year": null,
+    "what_differs": "Museum label only (active buoy that emits its own pings); may be a sub-version of 31C or a label error.",
+    "status": "lead",
+    "sources": [
+     {
+      "url": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+      "quote": "ＨＱＳ－３１ＣＢ アクティブタイプソノブイ。自ら探信音を発するアクティブソナーです。",
+      "language": "ja",
+      "translation": "HQS-31CB active-type sonobuoy: an active sonar that emits its own pings."
+     }
+    ]
+   }
+  ],
+  "store_matches": [],
+  "proposed_alm_stores": [
+   {
+    "variant": "HQS-31",
+    "store_id": "alm_hqs-31",
+    "name": "HQS-31",
+    "nick": "Pinger",
+    "alias_of": "usn_ssq-47",
+    "set": {
+     "FOCDate": 1973,
+     "Mass_kg": 14.8,
+     "Life_h": 0.5,
+     "Depth_m": [
+      18,
+      244
+     ]
+    },
+    "optional": true,
+    "condition": "Only if a JMSDF airframe in the game gets a sourced link to HQS-31 (none found: the blog guesses the P-2J, not in the game). Mass, life and depths are the family figures from The March No. 39 (1987), most likely describing the then-current HQS-31C.",
+    "sources": [
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "ピンガー・ソノブイ。重量14.8kg。周波数帯域は13-21kHzの6chで、発振間隔10秒。使用深度18-244m、作動時間30分。",
+      "language": "ja",
+      "translation": "Pinger sonobuoy. Weight 14.8 kg. 13-21 kHz, 6 channels, 10 s ping interval. Depth 18-244 m, life 30 min (The March No. 39, 1987)."
+     }
+    ]
+   },
+   {
+    "variant": "HQS-31B",
+    "store_id": "alm_hqs-31b",
+    "name": "HQS-31B",
+    "nick": "Pinger",
+    "alias_of": "usn_ssq-47",
+    "set": {
+     "FOCDate": 1978,
+     "Mass_kg": 14.8,
+     "Life_h": 0.5,
+     "Depth_m": [
+      18,
+      244
+     ]
+    },
+    "optional": true,
+    "condition": "Only if a JMSDF airframe in the game gets a sourced link to HQS-31 (none found: the blog guesses the P-2J, not in the game). Mass, life and depths are the family figures from The March No. 39 (1987), most likely describing the then-current HQS-31C.",
+    "sources": [
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "ピンガー・ソノブイ。重量14.8kg。周波数帯域は13-21kHzの6chで、発振間隔10秒。使用深度18-244m、作動時間30分。",
+      "language": "ja",
+      "translation": "Pinger sonobuoy. Weight 14.8 kg. 13-21 kHz, 6 channels, 10 s ping interval. Depth 18-244 m, life 30 min (The March No. 39, 1987)."
+     }
+    ]
+   },
+   {
+    "variant": "HQS-31C",
+    "store_id": "alm_hqs-31c",
+    "name": "HQS-31C",
+    "nick": "Pinger",
+    "alias_of": "usn_ssq-47",
+    "set": {
+     "FOCDate": 1980,
+     "Mass_kg": 14.8,
+     "Life_h": 0.5,
+     "Depth_m": [
+      18,
+      244
+     ]
+    },
+    "optional": true,
+    "condition": "Only if a JMSDF airframe in the game gets a sourced link to HQS-31 (none found: the blog guesses the P-2J, not in the game). Mass, life and depths are the family figures from The March No. 39 (1987), most likely describing the then-current HQS-31C.",
+    "sources": [
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "ピンガー・ソノブイ。重量14.8kg。周波数帯域は13-21kHzの6chで、発振間隔10秒。使用深度18-244m、作動時間30分。",
+      "language": "ja",
+      "translation": "Pinger sonobuoy. Weight 14.8 kg. 13-21 kHz, 6 channels, 10 s ping interval. Depth 18-244 m, life 30 min (The March No. 39, 1987)."
+     }
+    ]
+   }
+  ],
+  "master_row": "split into HQS-31, HQS-31B, HQS-31C",
+  "blocked_sites": [],
+  "notes": "The active type is now sourced: a range-only pinger matching the SSQ-47 (6 channels 13-21 kHz, 10 s pings, 30 min). No source ties any HQS-31 to the PS-1 or HSS-2B. If Brikan wants a period Japanese active buoy on the PS-1 (which now shows the stock usn_ssq-62 DICASS from 0), HQS-31/31B/31C are the candidates, but the airframe link would be inferred."
+ },
+ {
+  "family": "HQS-32",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "HQS-32",
+   "service_year": 1983,
+   "end_year": null,
+   "basis": "Procured FY1982-FY1986 only (about 3,500; kc45-jp citing the central procurement history), standardized 1983 for the HSS-2B (aobamil). No lettered HQS-32 found. Last procurement FY1986 (end_year left empty: ALM sets no buoy end dates).",
+   "sources": [
+    {
+     "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+     "quote": "重量17.7kg。使用深度18-457m。作動時間30分または60分。1983年に制式化され、HSS-2B対潜ヘリに搭載された。",
+     "language": "ja",
+     "translation": "Weight 17.7 kg. Depth 18-457 m. Operating time 30 or 60 min. Standardized in 1983 and carried on the HSS-2B ASW helicopter."
+    },
+    {
+     "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+     "quote": "CASSブイ。SSQ-50の同格品。…昭和57年度(1986年)から昭和61年度(1986年)まで調達をしていたようだ。",
+     "language": "ja",
+     "translation": "CASS buoy, SSQ-50 equivalent. Per the central procurement history, procured from Showa 57 [FY1982; the blog misprints 1986] to Showa 61 (FY1986)."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "HQS-32",
+    "service_year": 1983,
+    "end_year": null,
+    "what_differs": "Only model: CASS (SSQ-50 class), 'Type 83 high-performance sonobuoy', 17.7 kg, depths 18-457 m, life 30 or 60 min.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "海上自衛隊のCASS（Command Active Sonobouy System）。重量17.7kg。",
+      "language": "ja",
+      "translation": "JMSDF CASS (Command Active Sonobuoy System). Weight 17.7 kg."
+     },
+     {
+      "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+      "quote": "別名:83式ソノブイ - 高性能ソノブイ",
+      "language": "ja",
+      "translation": "Also called: Type 83 sonobuoy - high-performance sonobuoy."
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "alm_hqs-32",
+    "best_match": "HQS-32",
+    "why": "Name, FOC 1983, 60 min life and 18.3 m depth match; the mass 17.2 kg (from the ALM SSQ-50 file) should be 17.7 kg.",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "HQS-32",
+    "store_id": "alm_hqs-32",
+    "name": "HQS-32",
+    "nick": "CASS",
+    "alias_of": "usn_ssq-47",
+    "set": {
+     "Mass_kg": 17.7
+    },
+    "note": "Existing store; correct the mass only.",
+    "sources": [
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "重量17.7kg。使用深度18-457m。作動時間30分または60分。",
+      "language": "ja",
+      "translation": "Weight 17.7 kg. Depth 18-457 m. Operating time 30 or 60 min."
+     }
+    ]
+   }
+  ],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "Procurement ended FY1986; with the 3-year buoy storage life (Board of Audit 2006) stocks would have run out around 1989-1990, but ALM sets no end dates for buoys."
+ },
+ {
+  "family": "HQS-33",
+  "unlettered_is": "first model (also the family name)",
+  "first_model": {
+   "designation": "HQS-33",
+   "service_year": 1985,
+   "end_year": null,
+   "basis": "DICASS procurement began FY1985 (kc45-jp citing the central procurement history); The March No. 39 (1987) lists a plain HQS-33 with its own figures, so the first model was unlettered. Later 33B, 33C and 33D follow.",
+   "sources": [
+    {
+     "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+     "quote": "DICASSブイ。防衛庁の中央調達史によると昭和60年度(1985年)から調達を始めたようだ。",
+     "language": "ja",
+     "translation": "DICASS buoy. Per the Defense Agency central procurement history, procurement seems to have begun in FY1985."
+    },
+    {
+     "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+     "quote": "＜ＨＱＳ−３３＞：重量16.3kg。パルス連続波またはリニアFM波のアクティブ発振で、作動時間30分。",
+     "language": "ja",
+     "translation": "HQS-33: weight 16.3 kg. Active transmission of pulsed CW or linear FM; operating time 30 min. (Cites The March No. 39.)"
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "HQS-33",
+    "service_year": 1985,
+    "end_year": null,
+    "what_differs": "First model: DICASS, 16.3 kg, CW pulse or linear FM, 30 min.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "＜ＨＱＳ−３３＞：重量16.3kg。パルス連続波またはリニアFM波のアクティブ発振で、作動時間30分。",
+      "language": "ja",
+      "translation": "HQS-33: weight 16.3 kg. Pulsed CW or linear FM active transmission; operating time 30 min."
+     }
+    ]
+   },
+   {
+    "designation": "HQS-33B",
+    "service_year": 1999,
+    "end_year": null,
+    "what_differs": "Special transceiver and magnetic compass; modes switched by aircraft command; P-3C fit. 1999 = earliest record (1999 equipment yearbook).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+      "quote": "DICASSブイ。1999年の自衛隊装備年鑑で確認できる。",
+      "language": "ja",
+      "translation": "DICASS buoy; confirmed in the 1999 SDF equipment yearbook."
+     },
+     {
+      "url": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+      "quote": "ＨＱＳ－３３Ｂ アクティブタイプソノブイ。特殊な送受信機と磁気コンパスを備え、哨戒機からの制御によってモードを切り替えることが出来ます。",
+      "language": "ja",
+      "translation": "HQS-33B active-type sonobuoy: has a special transceiver and magnetic compass; its mode can be switched by control from the patrol aircraft."
+     },
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/P.html",
+      "quote": "ソノブイ・システムはHQS-13Dパッシブ・ダイファー・ソノブイ、HQS-33Bアクティブ・ダイキャス・ソノブイ",
+      "language": "ja",
+      "translation": "[P-3C] The sonobuoy system consists of the HQS-13D passive DIFAR sonobuoy, the HQS-33B active DICASS sonobuoy ..."
+     }
+    ]
+   },
+   {
+    "designation": "HQS-33C",
+    "service_year": 2003,
+    "end_year": null,
+    "what_differs": "Made by NEC; NEC sole-source contracts 26 Feb and 1 Mar 2007 (JPY 2,048 million); P-1 fit. 2003 = earliest record (2003 yearbook).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+      "quote": "DICASSブイ。2003年の自衛隊装備年鑑では既にこれ。",
+      "language": "ja",
+      "translation": "DICASS buoy; already this model in the 2003 SDF equipment yearbook."
+     },
+     {
+      "url": "http://archive.dpj.or.jp/special/yobicyousa_h20/pdf/02/18_06.pdf",
+      "quote": "日本電気（株） H19. 3. 1 ソノブイＨＱＳ－３３Ｃ 2, 048",
+      "language": "ja",
+      "translation": "NEC, 1 Mar 2007, sonobuoy HQS-33C, JPY 2,048 million (FY2006 MoD sole-source list)."
+     },
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "＜ＨＱＳ−３３Ｃ＞：日本電気製。",
+      "language": "ja",
+      "translation": "HQS-33C: made by NEC."
+     }
+    ]
+   },
+   {
+    "designation": "HQS-33D",
+    "service_year": 2009,
+    "end_year": null,
+    "what_differs": "Made by NEC; procured from Jan 2009 and still in the FY2024 plan (two lots).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://www2.njss.info/offers/view/42396",
+      "quote": "ソノブイ(HQS-33D・DICASS用) - 2009年01月21日登録",
+      "language": "ja",
+      "translation": "Sonobuoy (HQS-33D, for DICASS) - registered 21 Jan 2009."
+     },
+     {
+      "url": "https://web.archive.org/web/20240527104552id_/https://www.mod.go.jp/atla/souhon/pdf_choutatsuyotei/05_denon_r06.pdf",
+      "quote": "ダイキャスブイ ＨＱＳ－３３Ｄ 海自 1 R8.5 旧",
+      "language": "ja",
+      "translation": "DICASS buoy HQS-33D, JMSDF, 1 lot, due May 2026 (FY2024 ATLA plan)."
+     },
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "＜ＨＱＳ−３３Ｄ＞：日本電気製。",
+      "language": "ja",
+      "translation": "HQS-33D: made by NEC."
+     }
+    ]
+   }
+  ],
+  "store_matches": [],
+  "proposed_alm_stores": [
+   {
+    "variant": "HQS-33",
+    "store_id": "alm_hqs-33",
+    "name": "HQS-33",
+    "nick": "DICASS",
+    "alias_of": "usn_ssq-62",
+    "set": {
+     "FOCDate": 1985,
+     "Mass_kg": 16.3,
+     "Life_h": 0.5
+    },
+    "optional": true,
+    "condition": "Only if Brikan applies the own-copy rule (Japan's buoy replaces the US one by letter) to the stock DICASS links of jmsdf_sh-60j (usn_ssq-62c) and jmsdf_sh-60k (usn_ssq-62e): no source names the SH-60J/K DICASS buoy. Documented carriers are the P-3C (33B) and P-1 (33C), not in the game.",
+    "sources": [
+     {
+      "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+      "quote": "昭和60年度(1985年)から調達を始めたようだ。",
+      "language": "ja",
+      "translation": "Procurement seems to have begun in FY1985."
+     },
+     {
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+      "quote": "重量16.3kg。…作動時間30分。",
+      "language": "ja",
+      "translation": "Weight 16.3 kg ... operating time 30 min."
+     }
+    ]
+   },
+   {
+    "variant": "HQS-33B",
+    "store_id": "alm_hqs-33b",
+    "name": "HQS-33B",
+    "nick": "DICASS",
+    "alias_of": "usn_ssq-62b",
+    "set": {
+     "FOCDate": 1999
+    },
+    "optional": true,
+    "condition": "Only if Brikan applies the own-copy rule (Japan's buoy replaces the US one by letter) to the stock DICASS links of jmsdf_sh-60j (usn_ssq-62c) and jmsdf_sh-60k (usn_ssq-62e): no source names the SH-60J/K DICASS buoy. Documented carriers are the P-3C (33B) and P-1 (33C), not in the game.",
+    "sources": [
+     {
+      "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+      "quote": "1999年の自衛隊装備年鑑で確認できる。",
+      "language": "ja",
+      "translation": "Confirmed in the 1999 SDF equipment yearbook."
+     }
+    ]
+   },
+   {
+    "variant": "HQS-33C",
+    "store_id": "alm_hqs-33c",
+    "name": "HQS-33C",
+    "nick": "DICASS",
+    "alias_of": "usn_ssq-62c",
+    "set": {
+     "FOCDate": 2003
+    },
+    "optional": true,
+    "condition": "Only if Brikan applies the own-copy rule (Japan's buoy replaces the US one by letter) to the stock DICASS links of jmsdf_sh-60j (usn_ssq-62c) and jmsdf_sh-60k (usn_ssq-62e): no source names the SH-60J/K DICASS buoy. Documented carriers are the P-3C (33B) and P-1 (33C), not in the game.",
+    "sources": [
+     {
+      "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+      "quote": "2003年の自衛隊装備年鑑では既にこれ。",
+      "language": "ja",
+      "translation": "Already this model in the 2003 SDF equipment yearbook."
+     }
+    ]
+   },
+   {
+    "variant": "HQS-33D",
+    "store_id": "alm_hqs-33d",
+    "name": "HQS-33D",
+    "nick": "DICASS",
+    "alias_of": "usn_ssq-62d",
+    "set": {
+     "FOCDate": 2009
+    },
+    "optional": true,
+    "condition": "Only if Brikan applies the own-copy rule (Japan's buoy replaces the US one by letter) to the stock DICASS links of jmsdf_sh-60j (usn_ssq-62c) and jmsdf_sh-60k (usn_ssq-62e): no source names the SH-60J/K DICASS buoy. Documented carriers are the P-3C (33B) and P-1 (33C), not in the game.",
+    "sources": [
+     {
+      "url": "https://www2.njss.info/offers/view/42396",
+      "quote": "ソノブイ(HQS-33D・DICASS用) - 2009年01月21日登録",
+      "language": "ja",
+      "translation": "Sonobuoy (HQS-33D, for DICASS) - registered 21 Jan 2009."
+     }
+    ]
+   }
+  ],
+  "master_row": "split into HQS-33, HQS-33B, HQS-33C, HQS-33D",
+  "blocked_sites": [],
+  "notes": "33B and 33C years are earliest records (equipment yearbooks via a blog), the same basis ALM used for HQS-13D (1999). The 30 min life and 16.3 kg are sourced only for the first model; later variants keep the aliased US values. Related: HQS-35 (low-frequency DICASS with GPS, P-1 era) is outside this audit."
+ }
+]

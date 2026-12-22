@@ -1,0 +1,10 @@
+kind	category	family	designation	country	stores	workbook
+operators	Fuel tanks		1045 l. Droptank	Hungary	hun_tank_230	
+operators	Fuel tanks		450 gal tank	United Kingdom	tsr_tank_450	
+operators	Fuel tanks		450 l. Droptank	Soviet Union / Russia	wp_fueltank450_w	
+operators	Fuel tanks		455 l. Droptank	Hungary	hun_tank_100	
+operators	Fuel tanks		685 l. Cabin tank	Netherlands	rnn_tank_685	
+operators	Fuel tanks		685 l. Cabin tank	Netherlands	nl_tank_685	
+operators	Fuel tanks		750L Fuel Tank	China	plaaf_750l_fueltank	
+operators	Countermeasures	Chaff (Soviet Union / Russia)	Chaff	Soviet Union / Russia	wp_aircraft_chaff	09
+operators	Countermeasures	Chaff (United States)	Chaff	United States	usn_rr144_chaff	09

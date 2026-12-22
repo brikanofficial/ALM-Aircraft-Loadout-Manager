@@ -1,0 +1,392 @@
+aircraft	family	store	variant	workbook	page	store_year	year	nations	not_for	confidence	copy	mass_kg	mass_ratio	layer	stations
+ara_s-61d-4	a-244	mm_a244_air	A.244	Torpedoes	A.244	1975	1976	ARG 1976		Medium	home copy (ITA)	220.0	0.94	workshop:3629144864	W1S1 W1S4 W1S5 W1S2
+ara_s-61d	a-244	mm_a244_air	A.244	Torpedoes	A.244	1975	1976	ARG 1976		Medium	home copy (ITA)	220.0	0.94	workshop:3629144864	W1S1 W1S2
+ch_f-16	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1976	CHL 1976		High	home copy (USA)	76.0	0.88	base	W1S1 W1S2
+ch_f-16_mlu	aim-9~2006	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1976	CHL 1976		High	home copy (USA)	76.0	1.06	base	W1S1 W1S2
+ch_mirage_v_pantera	aim-9~1988	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1976	CHL 1976		High	home copy (USA)	76.0	1.06	base	W1S1 W1S2
+ch_mirage_vc	aim-9~1995	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1976	CHL 1976		High	home copy (USA)	76.0	1.06	base	W1S1 W1S2
+ch_mirage_vfc	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1976	CHL 1976		High	home copy (USA)	76.0	1.06	base	W1S1 W1S2
+chi_hunter_fga71	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1976	CHL 1976		High	home copy (USA)	76.0	1.06	base	W1S1 W1S4
+dk_mh-60r	mk-54:torpedo	usn_mk54_1_air	MK 54 M1	Torpedoes	MK 54	2021	2025	DNK 2025		Low	home copy (USA)	230.0	1.0	workshop:3629144864	W1S1 W1S2
+fin_j35fs	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1974	FIN 1974		High	home copy (USA)	76.0	1.06	base	W1S1 W1S3 W1S4 W1S2
+fr_alouette_iii	mk-46~1974	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1968	FRA 1971 PRT 1968	ARG ESP CHE	Low/Medium	home copy (USA)	230.0	1.0	workshop:3629144864	W1S5 W1S6
+fr_as_332f	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1971	FRA 1971	BRA CHL	Low	home copy (USA)	230.0	1.0	workshop:3629144864	W1S1 W1S2
+fr_as_532sc	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1971	FRA 1971	CHL	Low	home copy (USA)	230.0	1.0	workshop:3629144864	W1S1 W1S2
+fr_ec_725	am-39	fr_am-39_blk2_mod2	AM-39 B2M2	Air-to-surface missiles	AM-39	2012	2012	FRA 2012	BRA NLD	Medium	own nation	670.0	1.0	workshop:3629144864	W1S1 W1S2
+fr_ec_725	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1971	FRA 1971	BRA NLD	Low	home copy (USA)	230.0	1.0	workshop:3629144864	W1S1 W1S2
+fr_mirage_iii	aim-9~1965	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1978	CHE 1978	ARG AUS FRA	High	home copy (USA)	76.0	1.06	base	W1S1 W1S5
+fr_rafale_b	am-39	fr_am-39_blk2_mod2	AM-39 B2M2	Air-to-surface missiles	AM-39	2012	2012	FRA 2012		Medium	own nation	670.0	1.0	workshop:3629144864	W1S5 W1S6
+fr_rafale_b	am-39~2012	fr_am-39_blk2_mod2	AM-39 B2M2	Air-to-surface missiles	AM-39	2012	2012	FRA 2012		Medium	own nation	670.0	1.0	workshop:3629144864	W1S11
+fr_rafale_b_l	am-39	fr_am-39_blk2_mod2	AM-39 B2M2	Air-to-surface missiles	AM-39	2012	2012	FRA 2012		Medium	own nation	670.0	1.0	workshop:3629144864	W1S5 W1S6
+fr_rafale_b_l_nuclear	am-39~2012	fr_am-39_blk2_mod2	AM-39 B2M2	Air-to-surface missiles	AM-39	2012	2012	FRA 2012		Medium	own nation	670.0	1.0	workshop:3629144864	W1S11
+fr_rafale_c	am-39	fr_am-39_blk2_mod2	AM-39 B2M2	Air-to-surface missiles	AM-39	2012	2012	FRA 2012		Medium	own nation	670.0	1.0	workshop:3629144864	W1S5 W1S6
+fr_rafale_c	am-39~2012	fr_am-39_blk2_mod2	AM-39 B2M2	Air-to-surface missiles	AM-39	2012	2012	FRA 2012		Medium	own nation	670.0	1.0	workshop:3629144864	W1S11
+fr_rafale_c_l	am-39	fr_am-39_blk2_mod2	AM-39 B2M2	Air-to-surface missiles	AM-39	2012	2012	FRA 2012		Medium	own nation	670.0	1.0	workshop:3629144864	W1S5 W1S6
+fr_rafale_m	am-39	fr_am-39_blk2_mod2	AM-39 B2M2	Air-to-surface missiles	AM-39	2012	2012	FRA 2012		Medium	own nation	670.0	1.0	workshop:3629144864	W1S11
+fr_rafale_m_l	am-39	fr_am-39_blk2_mod2	AM-39 B2M2	Air-to-surface missiles	AM-39	2012	2012	FRA 2012		Medium	own nation	670.0	1.0	workshop:3629144864	W1S11
+fr_rafale_m_l_nuclear	am-39~2012	fr_am-39_blk2_mod2	AM-39 B2M2	Air-to-surface missiles	AM-39	2012	2012	FRA 2012		Medium	own nation	670.0	1.0	workshop:3629144864	W1S11
+fr_sa-319	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1971	FRA 1971	ARG GRC GRC	Low	home copy (USA)	230.0	1.0	workshop:3629144864	W1S1 W1S2
+fr_sa-321	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1971	FRA 1971	IRQ	Low	home copy (USA)	230.0	1.0	workshop:3629144864	W1S1 W1S2
+fr_sa-321g	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1971	FRA 1971	IRQ	Low	home copy (USA)	230.0	1.0	workshop:3629144864	W1S1 W1S2
+gre_f-4e	aim-9	usn_aim-9b	AIM-9B	Air-to-air missiles	AIM-9	1955	1961	GRC 1961		High	home copy (USA)	72.0	0.95	base	W1S10 W1S12 W1S13 W1S11
+gre_f-4e	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	1978	1985	GRC 1985		High	home copy (USA)	84.0	1.11	workshop:3737267013	W1S10 W1S12 W1S13 W1S11
+iaf_f-4e_kurnass	agm-62	usn_walleye2	AGM-62B	Bombs	AGM-62	1975	1975	ISR 1975		Medium	home copy (USA)	1130.0	1.0	base	W1S6 W1S8
+iaf_f-4e_kurnass	aim-9	usn_aim-9s	AIM-9S	Air-to-air missiles	AIM-9	1986	1993	ISR 1993		High	home copy (USA)	84.0	1.0	workshop:3629144864	W1S1 W1S5 W1S2 W1S3 W1S7 W1S4
+idf_a-4h	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1976	ISR 1976		High	home copy (USA)	76.0	0.86	base	W1S1 W1S5
+idf_a-4h	aim-9	usn_aim-9s	AIM-9S	Air-to-air missiles	AIM-9	1986	1993	ISR 1993		High	home copy (USA)	84.0	0.95	workshop:3629144864	W1S1 W1S5
+idf_a-4h	aim-9~1965	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1976	ISR 1976		High	home copy (USA)	76.0	1.06	base	W1S2 W1S4
+idf_a-4h	aim-9~1965	usn_aim-9s	AIM-9S	Air-to-air missiles	AIM-9	1986	1993	ISR 1993		High	home copy (USA)	84.0	1.17	workshop:3629144864	W1S2 W1S4
+iriaf_f-14a	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	1978	1985	IRN 1985		High	home copy (USA)	84.0	1.11	workshop:3737267013	W1S1 W1S3 W1S4 W1S2
+iriaf_f-4d	aim-9	usn_aim-9b	AIM-9B	Air-to-air missiles	AIM-9	1955	1961	IRN 1961		High	home copy (USA)	72.0	0.95	base	W1S10 W1S12 W1S13 W1S11
+iriaf_f-4d	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	1978	1985	IRN 1985		High	home copy (USA)	84.0	1.11	workshop:3737267013	W1S10 W1S12 W1S13 W1S11
+iriaf_f-4e	aim-9	usn_aim-9b	AIM-9B	Air-to-air missiles	AIM-9	1955	1961	IRN 1961		High	home copy (USA)	72.0	0.95	base	W1S10 W1S12 W1S13 W1S11
+iriaf_f-4e	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	1978	1985	IRN 1985		High	home copy (USA)	84.0	1.11	workshop:3737267013	W1S10 W1S12 W1S13 W1S11
+iriaf_tsr2_gr50	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	1978	1985	IRN 1985		High	home copy (USA)	84.0	1.11	workshop:3737267013	W2S1 W2S4
+mm_av-8b_plus	aim-120	usn_aim-120c5	AIM-120C-5	Air-to-air missiles	AIM-120	2000	2003	ITA 2003		Low	home copy (USA)	160.0	1.02	workshop:3820759806	W1S25 W1S5 W1S6 W1S4
+mm_s-2f_tracker	mk-46	usn_mk46_mod0_air	MK 46 M0	Torpedoes	MK 46	1966	1966	USA 1966	ITA	Medium	own nation	230.0	1.0	workshop:3629144864	W2S5 W2S1 W2S2 W2S6
+mm_s-2f_tracker	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1968	USA 1968	ITA	High	own nation	230.0	1.0	workshop:3629144864	W2S5 W2S1 W2S2 W2S6
+mr_gripen_jas39a	mr_gripen_rb75	mr_viggen_rb75t	RB 75T	Air-to-surface missiles	AGM-65	1989	1989	SWE 1989		High	own nation	295.0	1.0	workshop:3836992660	W1S2 W1S3 W1S4 W1S5
+mr_gripen_jas39a	mr_gripen_rb99	usaf_aim-120a	AIM-120A	Air-to-air missiles	AIM-120	1991	1998	SWE 1998		High	home copy (USA)	157.0	1.03	workshop:3505420313	W1S2 W1S3 W1S4 W1S5
+mr_gripen_jas39a	mr_gripen_rb99	usn_aim-120c5	AIM-120C-5	Air-to-air missiles	AIM-120	2000	2005	SWE 2005		Medium	home copy (USA)	160.0	1.05	workshop:3820759806	W1S2 W1S3 W1S4 W1S5
+mr_gripen_jas39c	mr_gripen_rb75	mr_viggen_rb75t	RB 75T	Air-to-surface missiles	AGM-65	1989	1989	SWE 1989		High	own nation	295.0	1.0	workshop:3836992660	W1S2 W1S3 W1S4 W1S5
+mr_gripen_jas39c	mr_gripen_rb99	usn_aim-120c5	AIM-120C-5	Air-to-air missiles	AIM-120	2000	2005	SWE 2005		Medium	home copy (USA)	160.0	1.05	workshop:3820759806	W1S2 W1S3 W1S4 W1S5
+mr_gripen_jas39c	mr_gripen_rb15f	mr_gripen_e_rbs15mk4	RBS 15 Mk4	Air-to-surface missiles	RB 15	2026	2026	SWE 2026		Low	own nation	630.0	1.12	workshop:3836992660	W1S3 W1S4
+mr_gripen_jas39e	mr_gripen_rb75	mr_viggen_rb75t	RB 75T	Air-to-surface missiles	AGM-65	1989	1989	SWE 1989		High	own nation	295.0	1.0	workshop:3836992660	W1S3 W1S5 W1S6 W1S4
+mr_gripen_jas39e	mr_gripen_rb99	usn_aim-120c5	AIM-120C-5	Air-to-air missiles	AIM-120	2000	2005	SWE 2005		Medium	home copy (USA)	160.0	1.05	workshop:3820759806	W1S3 W1S5 W1S7 W1S9 W1S8 W1S6 W1S4
+mr_viggen_aj37	mr_viggen_rb24j	swe_rb24	AIM-9B	Air-to-air missiles	AIM-9	1955	1960	SWE 1960		High	own nation	72.0	0.89	workshop:3629144864	W1S1 W1S3 W1S4 W1S6
+mr_viggen_aj37	mr_viggen_rb24j	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1977	SWE 1977		High	home copy (USA)	76.0	0.94	base	W1S1 W1S3 W1S4 W1S6
+mr_viggen_aj37	mr_viggen_rb24j	mr_viggen_rb74	AIM-9L	Air-to-air missiles	AIM-9	1986	1986	SWE 1986		High	own nation	85.4	1.05	workshop:3836992660	W1S1 W1S3 W1S4 W1S6
+mr_viggen_aj37	mr_viggen_rb04e	swe_rb04d	RB 04D	Air-to-surface missiles	RB 04	1967	1969	SWE 1969		Low	own nation	610.0	0.99	workshop:3836992660	W1S2 W1S5
+mr_viggen_aj37	mr_viggen_rb75t	mr_gripen_rb75	AGM-65A	Air-to-surface missiles	AGM-65	1977	1977	SWE 1977		Medium	own nation	295.0	1.0	workshop:3836992660	W1S2 W1S3 W1S4 W1S5
+mr_viggen_ajs37	mr_viggen_rb24j	mr_viggen_rb74	AIM-9L	Air-to-air missiles	AIM-9	1986	1986	SWE 1986		High	own nation	85.4	1.05	workshop:3836992660	W1S3 W1S4
+mr_viggen_ja37	mr_viggen_rb24j	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1977	SWE 1977		High	home copy (USA)	76.0	0.94	base	W1S1 W1S3 W1S4 W1S6
+mr_viggen_ja37	mr_viggen_rb24j	mr_viggen_rb74	AIM-9L	Air-to-air missiles	AIM-9	1986	1986	SWE 1986		High	own nation	85.4	1.05	workshop:3836992660	W1S1 W1S3 W1S4 W1S6
+mr_viggen_ja37	mr_viggen_rb74	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1977	SWE 1977		High	home copy (USA)	76.0	0.89	base	W1S1 W1S3 W1S4 W1S6
+mr_viggen_ja37	mr_viggen_rb74	mr_viggen_rb24j	AIM-9P-3	Air-to-air missiles	AIM-9	1977	1977	SWE 1977		High	own nation	81.0	0.95	workshop:3836992660	W1S1 W1S3 W1S4 W1S6
+pla_h-6a	type-3-500	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S1
+pla_h-6d	type-3-500	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W2S1
+plaaf_h-6j	type-3-500~2019	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S5 W1S3 W1S1 W1S2 W1S4 W1S6
+plaaf_h-6j	plaaf_500-ⅱ	plaaf_500-ⅲ	Type 500-3	Bombs	Type 500	1993	1993	CHN 1993		Low	own nation	500.0	1.0	workshop:3812111085	W2S1
+plaaf_h-6k_early	type-3-500~2011	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S5 W1S3 W1S1 W1S2 W1S4 W1S6
+plaaf_h-6k_early	plaaf_500-ⅱ	plaaf_500-ⅲ	Type 500-3	Bombs	Type 500	1993	1993	CHN 1993		Low	own nation	500.0	1.0	workshop:3812111085	W2S1
+plaaf_h-6k_late	type-3-500~2011	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S5 W1S3 W1S1 W1S2 W1S4 W1S6
+plaaf_h-6k_late	plaaf_500-ⅱ	plaaf_500-ⅲ	Type 500-3	Bombs	Type 500	1993	1993	CHN 1993		Low	own nation	500.0	1.0	workshop:3812111085	W2S1
+plaaf_h-6n	type-3-500~2019	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S5 W1S3 W1S1 W1S2 W1S4 W1S6
+plaaf_j-10a	type-3-500	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S3 W1S5 W1S7 W1S6 W1S4
+plaaf_j-10c	type-3-500	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S3 W1S5 W1S7 W1S6 W1S4
+plaaf_j-11b	plaaf_500-ⅲ	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S6 W1S4 W1S1 W1S2 W1S3 W1S5
+plaaf_j-11bg	plaaf_500-ⅲ	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S6 W1S4 W1S1 W1S2 W1S3 W1S5
+plaaf_j-11bgh	plaaf_500-ⅲ	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S6 W1S4 W1S1 W1S2 W1S3 W1S5
+plaaf_j-11bh	plaaf_500-ⅲ	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S6 W1S4 W1S1 W1S2 W1S3 W1S5
+plaaf_j-7e	plaaf_500-ⅲ	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S4 W1S1 W1S2 W1S5
+plaaf_j-7ii	pl-2	pla_pl-2b	PL-2B	Air-to-air missiles	PL-2	1976	1981	CHN 1981		High	own nation	75.0	1.0	base	W1S1 W1S2
+plaaf_j-7iiia	plaaf_500-ⅲ	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S1 W1S3 W1S4 W1S2
+plaaf_j-8b	plaaf_500-ⅲ	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S3 W1S4
+plaaf_j-8e	plaaf_500-ⅲ	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S3 W1S4
+plaaf_j-8f	plaaf_500-ⅲ	plaaf_500-ⅱ	Type 500-2	Bombs	Type 500	1979	1979	CHN 1979		Low	own nation	500.0	1.0	workshop:3812111085	W1S3 W1S4
+raaf_f-35a	agm-158~2027	raaf_agm-158a	AGM-158A	Air-to-surface missiles	AGM-158	2003	2009	AUS 2009		Medium	own nation	1020.0	1.0	workshop:3820759806	W4S5 W4S6
+raaf_fa-18a	aim-132	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	1978	1983	AUS 1983		High	home copy (USA)	84.0	0.95	workshop:3737267013	W1S8 W1S3 W1S4 W1S9
+raaf_fa-18a	aim-132	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	2002	2009	AUS 2009		High	home copy (USA)	86.0	0.98	workshop:3737267013	W1S8 W1S3 W1S4 W1S9
+raaf_fa-18a	aim-120	usaf_aim-120a	AIM-120A	Air-to-air missiles	AIM-120	1991	2001	AUS 2001		High	home copy (USA)	157.0	0.98	workshop:3505420313	W1S3 W1S1 W1S6 W1S7 W1S2 W1S4
+raaf_fa-18a_2011	aim-120	usaf_aim-120a	AIM-120A	Air-to-air missiles	AIM-120	1991	2001	AUS 2001		High	home copy (USA)	157.0	0.98	workshop:3505420313	W1S3 W1S1 W1S6 W1S7 W1S2 W1S4
+raaf_fa-18f	aim-120	usaf_aim-120a	AIM-120A	Air-to-air missiles	AIM-120	1991	2001	AUS 2001		High	home copy (USA)	157.0	1.03	workshop:3505420313	W1S4 W1S26 W1S6 W1S24 W1S16 W1S12 W1S11 W1S15 W1S23 W1S5 W1S25 W1S3
+raaf_p8	agm-158	raaf_agm-158a	AGM-158A	Air-to-surface missiles	AGM-158	2003	2009	AUS 2009		Medium	own nation	1020.0	1.0	workshop:3820759806	W2S2 W2S4 W2S3 W2S1
+raaf_p8	mk-54:torpedo	usn_mk54_1_air	MK 54 M1	Torpedoes	MK 54	2021	2023	AUS 2023		Low	home copy (USA)	230.0	1.0	workshop:3629144864	W1S5 W1S4 W1S3 W1S2 W1S1
+ran_a-4g	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967	AUS NZL	Medium	own nation	76.0	1.06	base	W1S1 W1S2 W1S4 W1S5
+ran_a-4g	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972	AUS NZL	Medium	own nation	76.0	1.06	base	W1S1 W1S2 W1S4 W1S5
+ran_mh-60r	mk-54:torpedo	usn_mk54_1_air	MK 54 M1	Torpedoes	MK 54	2021	2023	AUS 2023		Low	home copy (USA)	230.0	1.0	workshop:3629144864	W1S1 W1S2
+ran_s-70b-2_seahawk	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1975	AUS 1975		Medium	home copy (USA)	230.0	1.0	workshop:3629144864	W1S1 W1S2
+ran_sea_lynx_3	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1975	AUS 1975		Medium	home copy (USA)	230.0	1.0	workshop:3629144864	W1S1 W1S2
+rcaf_cp-140_late	gbu-12	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	1960	1982	CAN 1982		Medium	home copy (USA)	230.0	0.92	base	W2S6 W2S10 W2S14 W1S2 W1S6 W1S4 W1S8 W1S3 W1S7 W1S1 W1S5 W2S13 W2S9 W2S5
+rn_lynx_has2	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1971	FRA 1971	ARG DNK NLD GBR	Low	home copy (USA)	230.0	1.0	workshop:3629144864	W1S1 W1S2
+rn_lynx_has2	a-244	mm_a244_air	A.244	Torpedoes	A.244	1975	1976	ARG 1976	DNK FRA NLD GBR	Medium	home copy (ITA)	220.0	0.94	workshop:3629144864	W1S1 W1S2
+rnzaf_a-4_kahu	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1989	NZL 1989		High	home copy (USA)	76.0	0.9	base	W1S1 W1S2 W1S4 W1S5
+rok_f15k	aim-9	ger_aim-9l-i	AIM-9L/I	Air-to-air missiles	AIM-9	1981	2012	KOR 2012		High	home copy (DEU)	84.0	0.98	workshop:3629144864	W1S1 W1S5 W1S6 W1S2
+rok_f35a	aim-9	ger_aim-9l-i	AIM-9L/I	Air-to-air missiles	AIM-9	1981	2012	KOR 2012		High	home copy (DEU)	84.0	0.98	workshop:3629144864	W2S1 W2S2
+rok_f4e	aim-9	ger_aim-9l-i	AIM-9L/I	Air-to-air missiles	AIM-9	1981	2012	KOR 2012		High	home copy (DEU)	84.0	1.0	workshop:3629144864	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+rok_f4e	aim-9	usn_aim-9s	AIM-9S	Air-to-air missiles	AIM-9	1986	1997	KOR 1997		High	home copy (USA)	84.0	1.0	workshop:3629144864	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+rok_f5e	aim-9	ger_aim-9l-i	AIM-9L/I	Air-to-air missiles	AIM-9	1981	2012	KOR 2012		High	home copy (DEU)	84.0	1.04	workshop:3629144864	W1S1 W1S2
+rok_f5e	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	1981	1998	KOR 1998		High	home copy (USA)	84.0	1.04	workshop:3737267013	W1S1 W1S2
+rok_f5e	aim-9	usn_aim-9s	AIM-9S	Air-to-air missiles	AIM-9	1986	1997	KOR 1997		High	home copy (USA)	84.0	1.04	workshop:3629144864	W1S1 W1S2
+rok_f5e	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	2002	2006	KOR 2006		High	home copy (USA)	86.0	1.06	workshop:3737267013	W1S1 W1S2
+rok_fa50	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1974	KOR 1974		High	home copy (USA)	76.0	0.9	base	W1S2 W1S1
+rok_fa50	aim-9	usn_aim-9s	AIM-9S	Air-to-air missiles	AIM-9	1986	1997	KOR 1997		High	home copy (USA)	84.0	1.0	workshop:3629144864	W1S2 W1S1
+rok_kf16	aim-9	ger_aim-9l-i	AIM-9L/I	Air-to-air missiles	AIM-9	1981	2012	KOR 2012		High	home copy (DEU)	84.0	0.98	workshop:3629144864	W1S1 W1S2
+rok_kf16	aim-9	usn_aim-9s	AIM-9S	Air-to-air missiles	AIM-9	1986	1997	KOR 1997		High	home copy (USA)	84.0	0.98	workshop:3629144864	W1S1 W1S2
+rok_p-3c	aim-9	usn_aim-9s	AIM-9S	Air-to-air missiles	AIM-9	1986	1997	KOR 1997		High	home copy (USA)	84.0	1.0	workshop:3629144864	W2S4 W2S1
+rsaf_tsr2_gr51	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1989	SAU 1989		High	home copy (USA)	81.0	0.96	workshop:3629144864	W2S1 W2S4
+sov_mig19s	aa-2	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977	BGR CHN CUB CSK DDR EGY HUN IDN IRN IRQ PRK PAK POL ROU SDN SYR VNM	Medium	own nation	90.0	1.2	base	W1S1 W1S2
+sov_su25	as-10	wp_as-12	Kh-25MP	Air-to-surface missiles	Kh-25	1980	1980	SUN 1980	CSK	Medium	own nation	310.0	1.03	base	W1S9 W1S5 W1S6 W1S10
+sov_su7um	as-12	wp_as-10	Kh-25	Air-to-surface missiles	Kh-25	1975	1975	SUN 1975	CSK POL	Medium	own nation	300.0	0.97	base	W1S4
+spa_av-8a	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1980	ESP 1980		High	home copy (USA)	76.0	0.9	base	W1S1 W1S5
+spa_av-8b	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1980	ESP 1980		High	home copy (USA)	76.0	0.9	base	W1S1 W1S2 W1S6 W1S7
+spa_av-8b	aim-9	spa_aim-9juli	AIM-9JULI	Air-to-air missiles	AIM-9	1983	1996	ESP 1996		Low	own nation	82.0	0.98	workshop:3630495619	W1S1 W1S2 W1S6 W1S7
+spa_av-8b	agm-65	usaf_agm-65g	AGM-65G	Air-to-surface missiles	AGM-65	1989	1990	ESP 1990		Medium	home copy (USA)	304.0	1.0	workshop:3629144864	W1S2 W1S3 W1S5 W1S6
+spa_av-8b_plus	aim-9	spa_aim-9juli	AIM-9JULI	Air-to-air missiles	AIM-9	1983	1996	ESP 1996		Low	own nation	82.0	0.98	workshop:3630495619	W1S1 W1S2 W1S6 W1S7
+spa_av-8b_plus	agm-65	usaf_agm-65g	AGM-65G	Air-to-surface missiles	AGM-65	1989	1990	ESP 1990		Medium	home copy (USA)	304.0	1.0	workshop:3629144864	W1S2 W1S3 W1S5 W1S6
+spa_av-8b_plus	aim-120	usaf_aim-120a	AIM-120A	Air-to-air missiles	AIM-120	1991	1999	ESP 1999		High	home copy (USA)	157.0	1.03	workshop:3505420313	W1S2 W1S3 W1S5 W1S6
+spa_av-8b_plus	aim-120	usn_aim-120d	AIM-120D	Air-to-air missiles	AIM-120	2015	2025	ESP 2025		High	home copy (USA)	153.0	1.01	workshop:3737267013	W1S2 W1S3 W1S5 W1S6
+spa_ef2000	aim-120	usn_aim-120d	AIM-120D	Air-to-air missiles	AIM-120	2015	2025	ESP 2025		High	home copy (USA)	153.0	0.95	workshop:3737267013	W1S11 W1S9 W1S10 W1S12
+spa_f-18a	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1980	ESP 1980		High	home copy (USA)	76.0	0.93	base	W1S1 W1S3 W1S4 W1S2
+spa_f-18a	aim-120	usaf_aim-120a	AIM-120A	Air-to-air missiles	AIM-120	1991	1999	ESP 1999		High	home copy (USA)	157.0	1.03	workshop:3505420313	W1S3 W1S7 W1S8 W1S4
+spa_f-18a	agm-65	usaf_agm-65g	AGM-65G	Air-to-surface missiles	AGM-65	1989	1990	ESP 1990		Medium	home copy (USA)	304.0	1.0	workshop:3629144864	W1S3 W1S5 W1S6 W1S4
+spa_f-18m	aim-120	usaf_aim-120a	AIM-120A	Air-to-air missiles	AIM-120	1991	1999	ESP 1999		High	home copy (USA)	157.0	1.03	workshop:3505420313	W1S3 W1S7 W1S8 W1S4
+spa_f-18m	aim-120	usn_aim-120d	AIM-120D	Air-to-air missiles	AIM-120	2015	2025	ESP 2025		High	home copy (USA)	153.0	1.01	workshop:3737267013	W1S3 W1S7 W1S8 W1S4
+spa_p-3a	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1980	ESP 1980		High	home copy (USA)	76.0	0.9	base	W2S4 W2S1
+spa_p-3a	aim-9	spa_aim-9juli	AIM-9JULI	Air-to-air missiles	AIM-9	1983	1996	ESP 1996		Low	own nation	82.0	0.98	workshop:3630495619	W2S4 W2S1
+sui_hunter_f58	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1978	CHE 1978		High	home copy (USA)	76.0	1.06	base	W1S1 W1S4
+swe_j35f	aim-9	swe_rb24j	AIM-9P-3	Air-to-air missiles	AIM-9	1978	1978	SWE 1978		High	own nation	81.0	1.12	workshop:3629144864	W1S1 W1S3 W1S4 W1S2
+usaf_f-15a	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S5 W1S6 W1S2
+usaf_f-15a	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S5 W1S6 W1S2
+usaf_f-15a	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S5 W1S6 W1S2
+usaf_f-15c	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	0.9	base	W1S1 W1S5 W1S6 W1S2
+usaf_f-15c	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	1978	1978	USA 1978		Medium	own nation	81.0	0.96	base	W1S1 W1S5 W1S6 W1S2
+usaf_f-15c	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S5 W1S6 W1S2
+usaf_f-15c	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S5 W1S6 W1S2
+usaf_f-15c	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S5 W1S6 W1S2
+usaf_f-4d	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	0.96	workshop:3629144864	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+usaf_f-4d	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	0.96	workshop:3629144864	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+usaf_f-4d	agm-65	usmc_agm-65e	AGM-65E	Air-to-surface missiles	AGM-65	1985	1985	USA 1985		Medium	own nation	285.0	1.36	workshop:3629144864	W1S3 W1S4
+usaf_f-4d	agm-65	usaf_agm-65g	AGM-65G	Air-to-surface missiles	AGM-65	1989	1989	USA 1989		High	own nation	304.0	1.45	workshop:3629144864	W1S3 W1S4
+usaf_f-4e	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	0.96	workshop:3629144864	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+usaf_f-4e	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	0.96	workshop:3629144864	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+usaf_f-4e	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	0.96	workshop:3629144864	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+usaf_f-4e	agm-65	usmc_agm-65e	AGM-65E	Air-to-surface missiles	AGM-65	1985	1985	USA 1985		Medium	own nation	285.0	1.36	workshop:3629144864	W1S3 W1S4
+usaf_f-4e	agm-65	usaf_agm-65g	AGM-65G	Air-to-surface missiles	AGM-65	1989	1989	USA 1989		High	own nation	304.0	1.45	workshop:3629144864	W1S3 W1S4
+usaf_f-5a	aim-9	usn_aim-9b	AIM-9B	Air-to-air missiles	AIM-9	1955	1956	GRC 1961 NLD 1958 NOR 1959 PHL 1963 TUR 1958 USA 1956	RVN ESP	High/Medium	own nation	72.0	0.89	base	W1S1 W1S2
+usaf_f-5a	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	1965	1965	USA 1965	GRC NLD NOR PHL RVN ESP TUR	Medium	own nation	95.0	1.17	base	W1S1 W1S2
+usaf_f-5a	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	1965	1965	USA 1965	GRC NLD NOR PHL RVN ESP TUR	Medium	own nation	88.0	1.09	base	W1S1 W1S2
+usaf_f-5a	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	1969	1970	USA 1970	GRC NLD NOR PHL RVN ESP TUR	Medium	own nation	88.0	1.09	base	W1S1 W1S2
+usaf_f-5a	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	1972	1972	USA 1972	GRC NLD NOR PHL RVN ESP TUR	Medium	own nation	88.0	1.09	base	W1S1 W1S2
+usaf_f-5a	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	1978	1978	GRC 1985 NLD 1979 NOR 1982 USA 1978	PHL RVN ESP TUR	High/Medium	own nation	84.0	1.04	workshop:3737267013	W1S1 W1S2
+usaf_f-5a	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	1981	1983	USA 1983	GRC NLD NOR PHL RVN ESP TUR	Medium	own nation	84.0	1.04	workshop:3737267013	W1S1 W1S2
+usaf_f-5a	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	TUR 1983 USA 1983	GRC NLD NOR PHL RVN ESP	High/Medium	own nation	81.0	1.0	workshop:3629144864	W1S1 W1S2
+usaf_f-5a	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986	GRC NLD NOR PHL RVN ESP TUR	Low	own nation	81.0	1.0	workshop:3629144864	W1S1 W1S2
+usaf_f-5e	aim-9	usn_aim-9b	AIM-9B	Air-to-air missiles	AIM-9	1955	1958	BRA 1975 MAR 1976 TWN 1958 KOR 1958 CHE 1963	CHL IDN IRN JOR MYS MEX SAU SDN THA TUN USA VNM	High	home copy (USA)	72.0	0.89	base	W1S1 W1S2
+usaf_f-5e	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	1965	1965	USA 1965	BRA CHL IDN IRN JOR MYS MEX MAR TWN SAU KOR SDN CHE THA TUN VNM	Medium	own nation	95.0	1.17	base	W1S1 W1S2
+usaf_f-5e	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	1965	1965	USA 1965	BRA CHL IDN IRN JOR MYS MEX MAR TWN SAU KOR SDN CHE THA TUN VNM	Medium	own nation	88.0	1.09	base	W1S1 W1S2
+usaf_f-5e	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	1969	1970	USA 1970	BRA CHL IDN IRN JOR MYS MEX MAR TWN SAU KOR SDN CHE THA TUN VNM	Medium	own nation	88.0	1.09	base	W1S1 W1S2
+usaf_f-5e	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	1972	1972	USA 1972	BRA CHL IDN IRN JOR MYS MEX MAR TWN SAU KOR SDN CHE THA TUN VNM	Medium	own nation	88.0	1.09	base	W1S1 W1S2
+usaf_f-5e	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	1978	1978	IRN 1985 MYS 1981 SAU 1982 KOR 1978 USA 1978	BRA CHL IDN JOR MEX MAR TWN SDN CHE THA TUN VNM	High/Medium	own nation	84.0	1.04	workshop:3737267013	W1S1 W1S2
+usaf_f-5e	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	1981	1983	MYS 1997 TWN 1997 SAU 1995 USA 1983	BRA CHL IDN IRN JOR MEX MAR KOR SDN CHE THA TUN VNM	High/Medium	own nation	84.0	1.04	workshop:3737267013	W1S1 W1S2
+usaf_f-5e	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983	BRA CHL IDN IRN JOR MYS MEX MAR TWN SAU KOR SDN CHE THA TUN VNM	Medium	own nation	81.0	1.0	workshop:3629144864	W1S1 W1S2
+usaf_f-5e	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1989	SAU 1989 USA 1994	BRA CHL IDN IRN JOR MYS MEX MAR TWN KOR SDN CHE THA TUN VNM	High/Low	own nation	81.0	1.0	workshop:3629144864	W1S1 W1S2
+usaf_f-5e	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986	BRA CHL IDN IRN JOR MYS MEX MAR TWN SAU KOR SDN CHE THA TUN VNM	Low	own nation	81.0	1.0	workshop:3629144864	W1S1 W1S2
+usaf_f-5e	aim-9	usn_aim-9s	AIM-9S	Air-to-air missiles	AIM-9	1986	1997	MYS 1997 TWN 1997 KOR 1997	BRA CHL IDN IRN JOR MEX MAR SAU SDN CHE THA TUN USA VNM	High	home copy (USA)	84.0	1.04	workshop:3629144864	W1S1 W1S2
+usaf_f-5e	agm-65	usmc_agm-65e	AGM-65E	Air-to-surface missiles	AGM-65	1985	1985	USA 1985	BRA CHL IDN IRN JOR MYS MEX MAR TWN SAU KOR SDN CHE THA TUN VNM	Medium	own nation	285.0	1.36	workshop:3629144864	W1S3 W1S4
+usaf_f-5e	agm-65	usaf_agm-65g	AGM-65G	Air-to-surface missiles	AGM-65	1989	1989	USA 1989	BRA CHL IDN IRN JOR MYS MEX MAR TWN SAU KOR SDN CHE THA TUN VNM	High	own nation	304.0	1.45	workshop:3629144864	W1S3 W1S4
+usaf_f100d	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	1.06	base	W1S5 W1S1 W1S2 W1S6
+usaf_f105d	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	1.06	base	W1S3 W1S4
+usaf_f105d	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	1.06	base	W1S3 W1S4
+usaf_f105d	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	1978	1978	USA 1978		Medium	own nation	81.0	1.12	base	W1S3 W1S4
+usaf_f105d	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	1.12	workshop:3629144864	W1S3 W1S4
+usaf_f105f	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	1.06	base	W1S3 W1S4
+usaf_f105f	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	1.06	base	W1S3 W1S4
+usaf_f105f	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	1978	1978	USA 1978		Medium	own nation	81.0	1.12	base	W1S3 W1S4
+usaf_f105f	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	1.12	workshop:3629144864	W1S3 W1S4
+usaf_f86f	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	IRN 1968 JPN 1968 PRT 1977 THA 1971 USA 1967	ARG AUS CAN DEU GRC NOR PAK PER PHL TWN SAU KOR ESP TUN TUR GBR	High/Medium	own nation	76.0	1.06	base	W1S1 W1S2
+usaf_f86f	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1973	IRN 1973 JPN 1979 TWN 1974 KOR 1974	ARG AUS CAN DEU GRC NOR PAK PER PHL PRT SAU ESP THA TUN TUR GBR USA	High/Low	home copy (USA)	76.0	1.06	base	W1S1 W1S2
+usmc_ah-1t	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	0.9	base	W1S1 W1S2
+usmc_ah-1t	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	0.9	base	W1S1 W1S2
+usmc_ah-1t	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	1978	1978	USA 1978		Medium	own nation	81.0	0.96	base	W1S1 W1S2
+usmc_ah-1t	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S2
+usmc_ah-1t	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S2
+usmc_ah-1t	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S2
+usmc_ah-1w	aim-9~1986	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	1978	1978	USA 1978		Medium	own nation	81.0	1.12	base	W1S1 W1S2
+usmc_ah-1w	aim-9~1986	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	1.12	workshop:3629144864	W1S1 W1S2
+usmc_ah-1w	aim-9~1986	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	1.12	workshop:3629144864	W1S1 W1S2
+usmc_ah-1w	aim-9~1986	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	1.12	workshop:3629144864	W1S1 W1S2
+usmc_ah-1w_late	aim-9~1986	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	1.12	workshop:3629144864	W1S1 W1S2
+usmc_ah-1z	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	0.96	workshop:3629144864	W1S6 W1S7
+usmc_av-8a	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	0.9	base	W1S1 W1S5
+usmc_av-8a	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	0.9	base	W1S1 W1S5
+usmc_av-8a	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	1978	1978	USA 1978		Medium	own nation	81.0	0.96	base	W1S1 W1S5
+usmc_av-8a	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S5
+usmc_av-8a	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S5
+usmc_av-8b+	agm-65	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	1990	2007	USA 2007		Low	own nation	220.0	1.05	workshop:3629144864	W1S25 W1S5 W1S6 W1S4
+usmc_av-8b+	agm-65	usaf_agm-65g2	AGM-65G-2	Air-to-surface missiles	AGM-65	1990	1999	USA 1999		Medium	own nation	304.0	1.45	workshop:3629144864	W1S25 W1S5 W1S6 W1S4
+usn_a-4e	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	1.06	base	W1S2 W1S4
+usn_a-4f	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	1.06	base	W1S2 W1S4
+usn_a-4f	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	1.06	base	W1S2 W1S4
+usn_a-6e	agm-88	usn_agm-88c	AGM-88C	Air-to-surface missiles	AGM-88	1993	1993	USA 1993		Medium	own nation	360.0	1.0	workshop:3629144864	W1S1 W1S5
+usn_a-6e	aim-9~1979	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	1.12	workshop:3629144864	W1S1 W1S2 W1S4 W1S5
+usn_a-6e	aim-9~1979	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	1.12	workshop:3629144864	W1S1 W1S2 W1S4 W1S5
+usn_a-6e	aim-9~1979	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	1.12	workshop:3629144864	W1S1 W1S2 W1S4 W1S5
+usn_a-7e	walleye-2	usn_agm-62e	AGM-62E	Bombs	AGM-62	1975	1975	USA 1975		Medium	own nation	1130.0	1.0	workshop:3737267013	W1S5 W1S4 W1S7 W1S8
+usn_a-7e	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	0.9	base	W1S1 W1S2
+usn_a-7e	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	0.9	base	W1S1 W1S2
+usn_a-7e	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	1978	1978	USA 1978		Medium	own nation	81.0	0.96	base	W1S1 W1S2
+usn_a-7e	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S2
+usn_a-7e	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S2
+usn_f-14a	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	0.9	base	W1S1 W1S3 W1S4 W1S2
+usn_f-14a	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	0.9	base	W1S1 W1S3 W1S4 W1S2
+usn_f-14a	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	1978	1978	USA 1978		Medium	own nation	81.0	0.96	base	W1S1 W1S3 W1S4 W1S2
+usn_f-14a	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S3 W1S4 W1S2
+usn_f-14a	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S3 W1S4 W1S2
+usn_f-14b	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	1978	1978	USA 1978		Medium	own nation	81.0	0.96	base	W1S1 W1S3 W1S4 W1S2
+usn_f-14b	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S3 W1S4 W1S2
+usn_f-14b	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S3 W1S4 W1S2
+usn_f-14b	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S3 W1S4 W1S2
+usn_f-4j	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	0.9	base	W1S10 W1S12 W1S13 W1S11
+usn_f-4j	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	0.9	base	W1S10 W1S12 W1S13 W1S11
+usn_f-4j	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	1978	1978	USA 1978		Medium	own nation	81.0	0.96	base	W1S10 W1S12 W1S13 W1S11
+usn_f-4j	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	0.96	workshop:3629144864	W1S10 W1S12 W1S13 W1S11
+usn_f-4j	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	0.96	workshop:3629144864	W1S10 W1S12 W1S13 W1S11
+usn_f-4j	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	0.96	workshop:3629144864	W1S10 W1S12 W1S13 W1S11
+usn_f-4j	aim-9~1965	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	1.06	base	W1S3 W1S4
+usn_f-4j	aim-9~1965	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	1.06	base	W1S3 W1S4
+usn_f-4j	aim-9~1965	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	1978	1978	USA 1978		Medium	own nation	81.0	1.12	base	W1S3 W1S4
+usn_f-4j	aim-9~1965	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	1.12	workshop:3629144864	W1S3 W1S4
+usn_f-4j	aim-9~1965	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	1.12	workshop:3629144864	W1S3 W1S4
+usn_f-4j	aim-9~1965	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	1.12	workshop:3629144864	W1S3 W1S4
+usn_f-8a	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	1.06	base	W1S2 W1S1
+usn_f-8b	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	1.06	base	W1S2 W1S1
+usn_f-8c	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	1.06	base	W1S2 W1S6 W1S1 W1S5
+usn_f-8d	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	1.06	base	W1S2 W1S6 W1S1 W1S5
+usn_f-8e	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	0.86	base	W1S2 W1S6 W1S1 W1S5
+usn_f-8h	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	0.86	base	W1S2 W1S6 W1S1 W1S5
+usn_f-8h	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	0.86	base	W1S2 W1S6 W1S1 W1S5
+usn_f-8j	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	0.86	base	W1S2 W1S6 W1S1 W1S5
+usn_f-8j	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	0.86	base	W1S2 W1S6 W1S1 W1S5
+usn_f-8k	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	0.86	base	W1S2 W1S6 W1S1 W1S5
+usn_f-8k	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	0.86	base	W1S2 W1S6 W1S1 W1S5
+usn_f-8l	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	0.86	base	W1S2 W1S6 W1S1 W1S5
+usn_f11f-1	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	1.06	base	W1S2 W1S1 W1S3 W1S4
+usn_f9f-8	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	1.06	base	W1S3 W1S2 W1S5 W1S6
+usn_f9f-8	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	1.06	base	W1S3 W1S2 W1S5 W1S6
+usn_f9f-8b	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967		Medium	own nation	76.0	1.06	base	W1S3 W1S2 W1S5 W1S6
+usn_f9f-8b	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972		Medium	own nation	76.0	1.06	base	W1S3 W1S2 W1S5 W1S6
+usn_f9f-8t	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	USA 1967	ARG	Medium	own nation	76.0	1.06	base	W1S3 W1S2 W1S5 W1S6
+usn_f9f-8t	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	USA 1972	ARG	Medium	own nation	76.0	1.06	base	W1S3 W1S2 W1S5 W1S6
+usn_fa-18a+	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S9 W1S11 W1S12 W1S10 W1S2
+usn_fa-18a+	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S9 W1S11 W1S12 W1S10 W1S2
+usn_fa-18a+	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S9 W1S11 W1S12 W1S10 W1S2
+usn_fa-18a+	agm-88	usn_agm-88c	AGM-88C	Air-to-surface missiles	AGM-88	1993	1993	USA 1993		Medium	own nation	360.0	1.0	workshop:3629144864	W1S3 W1S15 W1S16 W1S4
+usn_fa-18a+	agm-88	usn_agm-88c_blk5	AGM-88C Block V	Air-to-surface missiles	AGM-88	2000	2000	USA 2000		Medium	own nation	360.0	1.0	workshop:3629144864	W1S3 W1S15 W1S16 W1S4
+usn_fa-18a+	aim-120	usaf_aim-120a	AIM-120A	Air-to-air missiles	AIM-120	1991	1991	USA 1991		Medium	own nation	157.0	1.03	workshop:3505420313	W1S3 W1S7 W1S8 W1S4
+usn_fa-18a+	agm-65~1991	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	1990	2007	USA 2007		Low	own nation	220.0	1.05	workshop:3629144864	W1S3 W1S15 W1S16 W1S4
+usn_fa-18a+	agm-65~1991	usmc_agm-65e	AGM-65E	Air-to-surface missiles	AGM-65	1985	1985	USA 1985		Medium	own nation	285.0	1.36	workshop:3629144864	W1S3 W1S15 W1S16 W1S4
+usn_fa-18a+	agm-65~1991	usaf_agm-65g	AGM-65G	Air-to-surface missiles	AGM-65	1989	1989	USA 1989		High	own nation	304.0	1.45	workshop:3629144864	W1S3 W1S15 W1S16 W1S4
+usn_fa-18a+	agm-65~1991	usaf_agm-65g2	AGM-65G-2	Air-to-surface missiles	AGM-65	1990	1999	USA 1999		Medium	own nation	304.0	1.45	workshop:3629144864	W1S3 W1S15 W1S16 W1S4
+usn_fa-18a+	walleye-2	usn_agm-62e	AGM-62E	Bombs	AGM-62	1975	1975	USA 1975		Medium	own nation	1130.0	1.0	workshop:3737267013	W1S4
+usn_fa-18a	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1980	ESP 1980	AUS CAN USA	High	home copy (USA)	76.0	0.9	base	W1S8 W1S3 W1S4 W1S9
+usn_fa-18a	aim-9	spa_aim-9juli	AIM-9JULI	Air-to-air missiles	AIM-9	1983	1996	ESP 1996	AUS CAN USA	Low	own nation	82.0	0.98	workshop:3630495619	W1S8 W1S3 W1S4 W1S9
+usn_fa-18a	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	1978	1978	USA 1978	AUS CAN ESP	Medium	own nation	81.0	0.96	base	W1S8 W1S3 W1S4 W1S9
+usn_fa-18a	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983	AUS CAN ESP	Medium	own nation	81.0	0.96	workshop:3629144864	W1S8 W1S3 W1S4 W1S9
+usn_fa-18a	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994	AUS CAN ESP	Low	own nation	81.0	0.96	workshop:3629144864	W1S8 W1S3 W1S4 W1S9
+usn_fa-18a	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986	AUS CAN ESP	Low	own nation	81.0	0.96	workshop:3629144864	W1S8 W1S3 W1S4 W1S9
+usn_fa-18a	agm-88	usn_agm-88c	AGM-88C	Air-to-surface missiles	AGM-88	1993	1993	USA 1993	AUS CAN ESP	Medium	own nation	360.0	1.0	workshop:3629144864	W1S3 W1S1 W1S2 W1S4
+usn_fa-18a	walleye-2	usn_agm-62e	AGM-62E	Bombs	AGM-62	1975	1975	USA 1975	AUS CAN ESP	Medium	own nation	1130.0	1.0	workshop:3737267013	W1S3 W1S4
+usn_fa-18a	agm-65~1991	usmc_agm-65e	AGM-65E	Air-to-surface missiles	AGM-65	1985	1985	USA 1985	AUS CAN ESP	Medium	own nation	285.0	1.36	workshop:3629144864	W1S3 W1S1 W1S2 W1S4
+usn_fa-18a	agm-65~1991	usaf_agm-65g	AGM-65G	Air-to-surface missiles	AGM-65	1989	1989	ESP 1990 USA 1989	AUS CAN	High/Medium	own nation	304.0	1.45	workshop:3629144864	W1S3 W1S1 W1S2 W1S4
+usn_fa-18c(n)	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S2
+usn_fa-18c(n)	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S2
+usn_fa-18c(n)	agm-62	usn_walleye2	AGM-62B	Bombs	AGM-62	1975	1975	USA 1975		Medium	own nation	1130.0	1.0	base	W1S3 W1S4
+usn_fa-18c(n)	agm-65	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	1990	2007	USA 2007		Low	own nation	220.0	0.72	workshop:3629144864	W1S3 W1S5 W1S6 W1S4
+usn_fa-18c(n)	agm-65	usaf_agm-65g	AGM-65G	Air-to-surface missiles	AGM-65	1989	1989	USA 1989		High	own nation	304.0	1.0	workshop:3629144864	W1S3 W1S5 W1S6 W1S4
+usn_fa-18c(n)	agm-65	usaf_agm-65g2	AGM-65G-2	Air-to-surface missiles	AGM-65	1990	1999	USA 1999		Medium	own nation	304.0	1.0	workshop:3629144864	W1S3 W1S5 W1S6 W1S4
+usn_fa-18c(n)	agm-88	usn_agm-88c	AGM-88C	Air-to-surface missiles	AGM-88	1993	1993	USA 1993		Medium	own nation	360.0	1.0	workshop:3629144864	W1S3 W1S5 W1S6 W1S4
+usn_fa-18c(n)	agm-88	usn_agm-88c_blk5	AGM-88C Block V	Air-to-surface missiles	AGM-88	2000	2000	USA 2000		Medium	own nation	360.0	1.0	workshop:3629144864	W1S3 W1S5 W1S6 W1S4
+usn_fa-18c(n)	aim-120	usaf_aim-120a	AIM-120A	Air-to-air missiles	AIM-120	1991	1991	USA 1991		Medium	own nation	157.0	1.03	workshop:3505420313	W1S3 W1S5 W1S7 W1S8 W1S6 W1S4
+usn_fa-18d	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983		Medium	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S2
+usn_fa-18d	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S2
+usn_fa-18d	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986		Low	own nation	81.0	0.96	workshop:3629144864	W1S1 W1S2
+usn_fa-18d	agm-62	usn_walleye2	AGM-62B	Bombs	AGM-62	1975	1975	USA 1975		Medium	own nation	1130.0	1.0	base	W1S3 W1S4
+usn_fa-18d	agm-88	usn_agm-88c	AGM-88C	Air-to-surface missiles	AGM-88	1993	1993	USA 1993		Medium	own nation	360.0	1.0	workshop:3629144864	W1S3 W1S5 W1S6 W1S4
+usn_fa-18d	agm-88	usn_agm-88c_blk5	AGM-88C Block V	Air-to-surface missiles	AGM-88	2000	2000	USA 2000		Medium	own nation	360.0	1.0	workshop:3629144864	W1S3 W1S5 W1S6 W1S4
+usn_fa-18d	aim-120	usaf_aim-120a	AIM-120A	Air-to-air missiles	AIM-120	1991	1991	USA 1991		Medium	own nation	157.0	1.03	workshop:3505420313	W1S3 W1S5 W1S7 W1S8 W1S6 W1S4
+usn_fa-18d	agm-65~1991	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	1990	2007	USA 2007		Low	own nation	220.0	1.05	workshop:3629144864	W1S3 W1S4
+usn_fa-18d	agm-65~1991	usmc_agm-65e	AGM-65E	Air-to-surface missiles	AGM-65	1985	1985	USA 1985		Medium	own nation	285.0	1.36	workshop:3629144864	W1S3 W1S4
+usn_fa-18d	agm-65~1991	usaf_agm-65g	AGM-65G	Air-to-surface missiles	AGM-65	1989	1989	USA 1989		High	own nation	304.0	1.45	workshop:3629144864	W1S3 W1S4
+usn_fa-18d	agm-65~1991	usaf_agm-65g2	AGM-65G-2	Air-to-surface missiles	AGM-65	1990	1999	USA 1999		Medium	own nation	304.0	1.45	workshop:3629144864	W1S3 W1S4
+usn_fa-18d	agm-65	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	1990	2007	USA 2007		Low	own nation	220.0	0.72	workshop:3629144864	W1S5 W1S6
+usn_fa-18d	agm-65	usmc_agm-65e	AGM-65E	Air-to-surface missiles	AGM-65	1985	1985	USA 1985		Medium	own nation	285.0	0.94	workshop:3629144864	W1S5 W1S6
+usn_fa-18d	agm-65	usaf_agm-65g	AGM-65G	Air-to-surface missiles	AGM-65	1989	1989	USA 1989		High	own nation	304.0	1.0	workshop:3629144864	W1S5 W1S6
+usn_fa-18d	agm-65	usaf_agm-65g2	AGM-65G-2	Air-to-surface missiles	AGM-65	1990	1999	USA 1999		Medium	own nation	304.0	1.0	workshop:3629144864	W1S5 W1S6
+usn_fa-18e	agm-65	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	1990	2007	USA 2007		Low	own nation	220.0	0.72	workshop:3629144864	W1S4 W1S6 W1S5 W1S3
+usn_fa-18e_blk3	agm-65	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	1990	2007	USA 2007		Low	own nation	220.0	0.72	workshop:3629144864	W1S4 W1S6 W1S5 W1S3
+usn_fa-18f	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994		Low	own nation	81.0	0.94	workshop:3629144864	W1S2 W1S4 W1S3 W1S1
+usn_fa-18f	agm-65	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	1990	2007	USA 2007		Low	own nation	220.0	0.72	workshop:3629144864	W1S4 W1S6 W1S5 W1S3
+usn_fa-18f	agm-65	usaf_agm-65g2	AGM-65G-2	Air-to-surface missiles	AGM-65	1990	1999	USA 1999		Medium	own nation	304.0	1.0	workshop:3629144864	W1S4 W1S6 W1S5 W1S3
+usn_fa-18f	aim-120	usaf_aim-120a	AIM-120A	Air-to-air missiles	AIM-120	1991	1991	USA 1991		Medium	own nation	157.0	1.03	workshop:3505420313	W1S4 W1S26 W1S6 W1S24 W1S16 W1S12 W1S11 W1S15 W1S23 W1S5 W1S25 W1S3
+usn_fa-18f	agm-88~2001	usn_agm-88c	AGM-88C	Air-to-surface missiles	AGM-88	1993	1993	USA 1993		Medium	own nation	360.0	1.0	workshop:3629144864	W1S4 W1S3
+usn_fa-18f	agm-88~2001	usn_agm-88c_blk5	AGM-88C Block V	Air-to-surface missiles	AGM-88	2000	2000	USA 2000		Medium	own nation	360.0	1.0	workshop:3629144864	W1S4 W1S3
+usn_fa-18f	agm-88	usn_agm-88c	AGM-88C	Air-to-surface missiles	AGM-88	1993	1993	USA 1993		Medium	own nation	360.0	1.0	workshop:3629144864	W1S6 W1S16 W1S15 W1S5
+usn_fa-18f	agm-88	usn_agm-88c_blk5	AGM-88C Block V	Air-to-surface missiles	AGM-88	2000	2000	USA 2000		Medium	own nation	360.0	1.0	workshop:3629144864	W1S6 W1S16 W1S15 W1S5
+usn_fa-18f_blk3	agm-65	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	1990	2007	USA 2007		Low	own nation	220.0	0.72	workshop:3629144864	W1S4 W1S6 W1S5 W1S3
+usn_fa-18f_blk3c	agm-65	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	1990	2007	USA 2007		Low	own nation	220.0	0.72	workshop:3629144864	W1S4 W1S6 W1S5 W1S3
+usn_mh-60r	mk-54:torpedo	usn_mk54_1_air	MK 54 M1	Torpedoes	MK 54	2021	2023	USA 2023		Medium	own nation	230.0	1.0	workshop:3629144864	W1S1 W1S2
+usn_mh-60r_p2	mk-54:torpedo	usn_mk54_1_air	MK 54 M1	Torpedoes	MK 54	2021	2023	USA 2023		Medium	own nation	230.0	1.0	workshop:3629144864	W1S8 W1S7
+usn_p-2h	a-244	mm_a244_air	A.244	Torpedoes	A.244	1975	1976	ARG 1976	AUS CAN FRA JPN NLD PRT USA	Medium	home copy (ITA)	220.0	0.94	workshop:3629144864	W1S1 W1S2
+usn_p-3c	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	1967	1967	JPN 1968 USA 1967	AUS NZL NOR	High/Medium	own nation	76.0	0.9	base	W2S4 W2S1
+usn_p-3c	aim-9	usaf_aim-9j	AIM-9J	Air-to-air missiles	AIM-9	1972	1972	JPN 1979 NZL 1989 USA 1972	AUS NOR	High/Medium	own nation	76.0	0.9	base	W2S4 W2S1
+usn_p-3c	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	1978	1978	USA 1978	AUS JPN NZL NOR	Medium	own nation	81.0	0.96	base	W2S4 W2S1
+usn_p-3c	aim-9	usaf_aim-9p-3	AIM-9P-3	Air-to-air missiles	AIM-9	1979	1983	USA 1983	AUS JPN NZL NOR	Medium	own nation	81.0	0.96	workshop:3629144864	W2S4 W2S1
+usn_p-3c	aim-9	usaf_aim-9p-4	AIM-9P-4	Air-to-air missiles	AIM-9	1980	1994	USA 1994	AUS JPN NZL NOR	Low	own nation	81.0	0.96	workshop:3629144864	W2S4 W2S1
+usn_p-3c	aim-9	usaf_aim-9p-5	AIM-9P-5	Air-to-air missiles	AIM-9	1982	1986	USA 1986	AUS JPN NZL NOR	Low	own nation	81.0	0.96	workshop:3629144864	W2S4 W2S1
+usn_p-3c	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1968	AUS 1975 USA 1968	JPN NZL NOR	High/Medium	own nation	230.0	1.0	workshop:3629144864	W2S4 W2S3 W2S10 W2S9 W1S3 W1S7 W1S1 W1S5 W1S4 W1S8 W1S2 W1S6 W2S8 W2S7 W2S2 W2S1
+usn_p-8a	mk-54:torpedo	usn_mk54_1_air	MK 54 M1	Torpedoes	MK 54	2021	2023	USA 2023		Medium	own nation	230.0	1.0	workshop:3629144864	W1S5 W1S4 W1S3 W1S2 W1S1
+usn_qh-50c	mk-46	usn_mk46_mod0_air	MK 46 M0	Torpedoes	MK 46	1966	1966	USA 1966		Medium	own nation	230.0	1.0	workshop:3629144864	W1S3
+usn_qh-50c	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1968	USA 1968		High	own nation	230.0	1.0	workshop:3629144864	W1S3
+usn_qh-50d	mk-46	usn_mk46_mod0_air	MK 46 M0	Torpedoes	MK 46	1966	1966	USA 1966	JPN	Medium	own nation	230.0	1.0	workshop:3629144864	W1S3
+usn_qh-50d	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1968	USA 1968	JPN	High	own nation	230.0	1.0	workshop:3629144864	W1S3
+usn_s-2e	mk-46	usn_mk46_mod0_air	MK 46 M0	Torpedoes	MK 46	1966	1966	USA 1966	ARG	Medium	own nation	230.0	1.0	workshop:3629144864	W2S5 W2S1 W2S2 W2S6
+usn_s-2e	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1968	USA 1968	ARG	High	own nation	230.0	1.0	workshop:3629144864	W2S5 W2S1 W2S2 W2S6
+usn_s-2e	a-244	mm_a244_air	A.244	Torpedoes	A.244	1975	1976	ARG 1976	USA	Medium	home copy (ITA)	220.0	0.94	workshop:3629144864	W1S2 W1S1
+usn_s-3a	mk-46	usn_mk46_mod0_air	MK 46 M0	Torpedoes	MK 46	1966	1966	USA 1966		Medium	own nation	230.0	1.0	workshop:3629144864	W1S1 W1S2
+usn_s-3a	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1968	USA 1968		High	own nation	230.0	1.0	workshop:3629144864	W1S1 W1S2
+usn_s-3b	agm-65	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	1990	2007	USA 2007		Low	own nation	220.0	1.05	workshop:3629144864	W2S1 W2S2
+usn_s-3b	agm-65	usmc_agm-65e	AGM-65E	Air-to-surface missiles	AGM-65	1985	1985	USA 1985		Medium	own nation	285.0	1.36	workshop:3629144864	W2S1 W2S2
+usn_s-3b	agm-65	usaf_agm-65g	AGM-65G	Air-to-surface missiles	AGM-65	1989	1989	USA 1989		High	own nation	304.0	1.45	workshop:3629144864	W2S1 W2S2
+usn_s-3b	agm-65	usaf_agm-65g2	AGM-65G-2	Air-to-surface missiles	AGM-65	1990	1999	USA 1999		Medium	own nation	304.0	1.45	workshop:3629144864	W2S1 W2S2
+usn_sh-2f	mk-46	usn_mk46_mod0_air	MK 46 M0	Torpedoes	MK 46	1966	1966	USA 1966		Medium	own nation	230.0	1.0	workshop:3629144864	W1S1 W1S2
+usn_sh-2f	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1968	USA 1968		High	own nation	230.0	1.0	workshop:3629144864	W1S1 W1S2
+usn_sh-3h	mk-46	usn_mk46_mod0_air	MK 46 M0	Torpedoes	MK 46	1966	1966	USA 1966	IRN	Medium	own nation	230.0	1.0	workshop:3629144864	W1S1 W1S2
+usn_sh-3h	mk-46	usn_mk46_mod1_air	MK 46 M1	Torpedoes	MK 46	1968	1968	USA 1968	IRN	High	own nation	230.0	1.0	workshop:3629144864	W1S1 W1S2
+usn_sh-60b_late	mk-54:torpedo	usn_mk54_1_air	MK 54 M1	Torpedoes	MK 54	2021	2023	USA 2023		Medium	own nation	230.0	1.0	workshop:3629144864	W1S8 W1S7
+usn_sh-60f	mk-54:torpedo	usn_mk54_1_air	MK 54 M1	Torpedoes	MK 54	2021	2023	USA 2023		Medium	own nation	230.0	1.0	workshop:3629144864	W1S1 W1S2
+wp_ka-27	umgt-1	wp_umgt-1m	UMGT-1M	Torpedoes	UMGT-1	0	1991	SUN 1991		Medium	own nation	725.0	1.01	workshop:3629144864	W1S1
+wp_ka-27	as-10	wp_as-12	Kh-25MP	Air-to-surface missiles	Kh-25	1980	1980	SUN 1980		Medium	own nation	310.0	1.03	base	W2S4 W2S2
+wp_mig-17as	aa-2	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977	CUB	Medium	own nation	90.0	1.2	base	W1S1 W1S4
+wp_mig-21	aa-2	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977	CUB DDR EGY POL YMD SYR VNM	Medium	own nation	90.0	1.2	base	W1S1 W1S3 W1S4 W1S2
+wp_mig-21bis	aa-2	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977	CUB PRK POL YMD SYR VNM	Medium	own nation	90.0	1.03	base	W1S1 W1S3 W1S4 W1S2
+wp_mig-21pfm	aa-2	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977	CUB DDR EGY PRK POL SYR VNM	Medium	own nation	90.0	1.03	base	W1S1 W1S3 W1S4 W1S2
+wp_mig-21pfm	aa-2-2	wp_aa-2c	R-3R	Air-to-air missiles	R-3	1967	1967	POL 1980 SUN 1967 VNM 1979	CUB DDR EGY PRK SYR	High/Low	own nation	83.0	0.92	base	W1S1 W1S3 W1S4 W1S2
+wp_mig-21sm	aa-2-2	wp_aa-2c	R-3R	Air-to-air missiles	R-3	1967	1967	SUN 1967		High	own nation	83.0	0.92	base	W1S1 W1S3 W1S4 W1S2
+wp_mig-21sm	aa-2~1967	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977		Medium	own nation	90.0	1.2	base	W1S1 W1S2
+wp_mig-21sm	aa-2	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977		Medium	own nation	90.0	1.08	base	W1S3 W1S4
+wp_mig-23a	aa-11	wp_aa-2d	R-13M	Air-to-air missiles	R-13	1974	1974	SUN 1974		High	own nation	87.0	0.83	base	W1S1 W1S3 W1S4 W1S2
+wp_mig-23a	aa-2~1982	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977		Medium	own nation	90.0	1.2	base	W1S1 W1S3 W1S4 W1S2
+wp_mig-23m	aa-2~1974	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977		Medium	own nation	90.0	1.2	base	W1S1 W1S3 W1S4 W1S2
+wp_mig-23mf	aa-2~1978	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977	CUB DDR IRQ LBY SYR	Medium	own nation	90.0	1.2	base	W1S1 W1S2
+wp_mig-23mf	aa-2	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977	CUB DDR IRQ LBY SYR	Medium	own nation	90.0	1.03	base	W1S3 W1S4
+wp_mig-23ml	aa-2~1976	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977	CUB DDR IRQ SYR	Medium	own nation	90.0	1.2	base	W1S1 W1S3 W1S4 W1S2
+wp_mig-23mla	aa-2~1978	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977	DDR LBY	Medium	own nation	90.0	1.2	base	W1S1 W1S3 W1S4 W1S2
+wp_mig-23mld	aa-11	wp_aa-2d	R-13M	Air-to-air missiles	R-13	1974	1974	CUB 1976 DDR 1975 SUN 1974		High/Low/Medium	own nation	87.0	0.83	base	W1S1 W1S3 W1S4 W1S2
+wp_mig-23mld	aa-2~1982	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977	CUB DDR	Medium	own nation	90.0	1.2	base	W1S1 W1S3 W1S4 W1S2
+wp_mig-23ms	aa-2	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977	CUB IRQ LBY SYR	Medium	own nation	90.0	1.2	base	W1S1 W1S3 W1S4 W1S2
+wp_mig-27	as-12	wp_as-10	Kh-25	Air-to-surface missiles	Kh-25	1975	1975	SUN 1975		Medium	own nation	300.0	0.97	base	W1S1 W1S2
+wp_mig-27	aa-2~1975	wp_aa-2-2	R-13M1	Air-to-air missiles	R-13	1977	1977	SUN 1977		Medium	own nation	90.0	1.2	base	W1S1 W1S2
+wp_mig-28	aa-11	wp_aa-2d	R-13M	Air-to-air missiles	R-13	1974	1976	CUB 1976	SUN	Low	home copy (SUN)	87.0	0.83	base	W1S1 W1S3 W1S4 W1S2
+wp_p-42	umgt-1	wp_umgt-1m	UMGT-1M	Torpedoes	UMGT-1	0	1991	SUN 1991		Medium	own nation	725.0	1.01	workshop:3629144864	W1S1 W1S2
+wp_su-24km	as-10	wp_as-12	Kh-25MP	Air-to-surface missiles	Kh-25	1980	1980	SUN 1980		Medium	own nation	310.0	1.03	base	W1S7 W1S8
+wp_su-24km	as-13	su_as-18	Kh-59M	Air-to-surface missiles	Kh-59	2004	2004	SUN 2004		Low	home copy (SUN)	760.0	0.82	workshop:3434072450	W1S1 W1S4
+wp_su-24km	as-10~1983	wp_as-12	Kh-25MP	Air-to-surface missiles	Kh-25	1980	1980	SUN 1980		Medium	own nation	310.0	1.03	base	W1S1 W1S4
+wp_su-24m	as-10	wp_as-12	Kh-25MP	Air-to-surface missiles	Kh-25	1980	1980	SUN 1980		Medium	own nation	310.0	1.03	base	W1S7 W1S8
+wp_su-24m	as-12	wp_as-10	Kh-25	Air-to-surface missiles	Kh-25	1975	1975	SUN 1975		Medium	own nation	300.0	0.97	base	W1S7 W1S8
+wp_su-24m	as-13	su_as-18	Kh-59M	Air-to-surface missiles	Kh-59	2004	2004	SUN 2004		Low	home copy (SUN)	760.0	0.82	workshop:3434072450	W1S1 W1S4
+wp_su-24m	as-10~1983	wp_as-12	Kh-25MP	Air-to-surface missiles	Kh-25	1980	1980	SUN 1980		Medium	own nation	310.0	1.03	base	W1S1 W1S4
+wp_su-27km	as-10	wp_as-12	Kh-25MP	Air-to-surface missiles	Kh-25	1980	1980	SUN 1980		Medium	own nation	310.0	1.03	base	W4S5 W2S2 W4S6 W2S1 W1S2 W4S7 W1S1 W4S8
+wp_su-27km	aa-12	su_aa-12_1	R-77-1	Air-to-air missiles	R-77	2010	2011	SUN 2011		Medium	home copy (SUN)	190.0	1.09	workshop:3434072450	W2S2 W2S1 W1S2 W1S1
+wp_su-27km	aa-12	su_aa-12_m	R-77M	Air-to-air missiles	R-77	2018	2025	SUN 2025		Low	home copy (SUN)	175.0	1.0	workshop:3434072450	W2S2 W2S1 W1S2 W1S1
+wp_su-27km	aa-13	su_aa-13	R-37M	Air-to-air missiles	R-37	2014	2014	SUN 2014		Medium	home copy (SUN)	510.0	0.85	workshop:3434072450	W2S2 W2S1 W1S2 W1S1
+wp_su-27ku	aa-12~1999	su_aa-12_1	R-77-1	Air-to-air missiles	R-77	2010	2011	SUN 2011		Medium	home copy (SUN)	190.0	1.09	workshop:3434072450	W1S3 W1S5 W1S7 W1S9 W1S11 W1S12 W1S10 W1S8 W1S6 W1S4
+wp_su-27ku	as-10	wp_as-12	Kh-25MP	Air-to-surface missiles	Kh-25	1980	1980	SUN 1980		Medium	own nation	310.0	1.03	base	W1S5 W1S7 W1S11 W1S12 W1S8 W1S6
+wp_su-27kub	aa-12~1999	su_aa-12_1	R-77-1	Air-to-air missiles	R-77	2010	2011	SUN 2011		Medium	home copy (SUN)	190.0	1.09	workshop:3434072450	W1S3 W1S5 W1S7 W1S9 W1S11 W1S12 W1S10 W1S8 W1S6 W1S4
+wp_su-27sm	as-18~2004	wp_as-13	Kh-59	Air-to-surface missiles	Kh-59	1984	1984	SUN 1984		Medium	own nation	930.0	1.22	base	W1S1 W1S2
+wp_su-30mkk	as-14~2000	plaaf_kh-29te	Kh-29TE	Air-to-surface missiles	Kh-29	1995	2001	CHN 2001	SUN	Low	own nation	680.0	1.03	workshop:3812111085	W1S1 W1S8 W1S3 W1S4 W1S7 W1S2
+wp_su-35s	as-14~2014	plaaf_kh-29te	Kh-29TE	Air-to-surface missiles	Kh-29	1995	2001	CHN 2001	SUN	Low	own nation	680.0	1.03	workshop:3812111085	W1S2 W1S4 W1S5 W1S6 W1S3 W1S1
+wp_su-35s	aa-13	wp_aa-13	R-37	Air-to-air missiles	R-37	2014	2014	SUN 2014	CHN	Medium	own nation	600.0	1.18	workshop:3835497237	W1S7 W1S8
+wp_su-47k	aa-13	wp_aa-13	R-37	Air-to-air missiles	R-37	2014	2014	SUN 2014		Medium	own nation	600.0	1.18	workshop:3835497237	W2S2 W2S1 W1S2 W1S1
+wp_taifun	as-12	wp_as-10	Kh-25	Air-to-surface missiles	Kh-25	1975	1975	SUN 1975		Medium	own nation	300.0	0.97	base	W2S5 W2S6
+wp_taifun	as-13	su_as-18	Kh-59M	Air-to-surface missiles	Kh-59	2004	2004	SUN 2004		Low	home copy (SUN)	760.0	0.82	workshop:3434072450	W2S5 W2S6

@@ -1,0 +1,2 @@
+Lighter variant of v3 (Dec 20 17:20 UTC): OFAB_LITE=1 python3 build.py OUTDIR with v3/scripts. 24 body segments, 32 ring segments, fin ribs normal-map only, 6-sided lug bar, 4-sided weld beads, 3-step pad welds. NOT handed to the builder; the full v3 is the approved one.
+APPROVED FOR THE GAME (Brikan, Dec 20 2026 17:16 UTC: "use the lighter version"): 5,568 triangles. Use game-ready\weapons\alm_bombs\ from THIS folder, not v3\. Model notes and the [Models] block: ..\v3\FORMAT_NOTES.md (same pivot, size, textures layout and file names).

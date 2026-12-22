@@ -1,0 +1,998 @@
+{
+ "charts": {
+  "mgp_ab212": {
+   "airframe": "Agusta-Bell AB 212ASW",
+   "operator": "Peruvian Navy (Marina de Guerra del Perú), Naval Air Squadron 21",
+   "same_as": "",
+   "station_map": {},
+   "stations": {
+    "W1S1": {
+     "cleared": [
+      {
+       "store": "Mk 44 torpedo",
+       "family": "",
+       "kind": "torpedo",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 196,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (Navy)",
+       "status": "sourced",
+       "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+       "language": "es",
+       "quote": "van dotados en configuración antisubmarina de un par de torpedos MK-44",
+       "translation": "in anti-submarine configuration they are fitted with a pair of Mk-44 torpedoes",
+       "note": "Revista Defensa no. 371 (March 2009). A pair means one per side station. The Wikipedia Peruvian Navy table gives Mk 44 Mod 1. 196 kg per the Wikipedia Mark 44 page. The mod does not offer it on this station."
+      },
+      {
+       "store": "A244/S torpedo",
+       "family": "a-244",
+       "kind": "torpedo",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 235,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (Navy)",
+       "status": "sourced",
+       "source": "https://en.wikipedia.org/wiki/Peruvian_Navy",
+       "language": "en",
+       "quote": "324 mm lightweight torpedo A244/S Lupo-class AB-212ASW ASH-3D",
+       "translation": "",
+       "note": "Equipment table row, with the cells joined. The row cites no source, so confidence is medium. One per side assumed, as with the Mk 44 pair. 235 kg per NavWeaps (A-244/S); the Wikipedia A244 page gives 221 kg for Mod 0/1."
+      },
+      {
+       "store": "LAU-68A rocket launcher",
+       "family": "",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (Navy)",
+       "status": "sourced",
+       "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+       "language": "es",
+       "quote": "dos lanzacohetes LAU-68A (M-261) de 70 mm",
+       "translation": "two LAU-68A (M-261) 70 mm rocket launchers",
+       "note": "Scout and tactical-support fit, used with an FN MAG-58M door gun, which is not a pylon store. Two launchers, one per side station (inferred). The article mixes up the 7-tube LAU-68A and the 19-tube M261. The mod does not offer it."
+      },
+      {
+       "store": "Mk 46 torpedo",
+       "family": "",
+       "kind": "torpedo",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 235,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (Navy)",
+       "status": "ai_lead",
+       "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+       "language": "es",
+       "quote": "cuatro torpedos MK-44/MK-46",
+       "translation": "four Mk-44/Mk-46 torpedoes",
+       "note": "This quote is about Peru's Sea Kings: the Navy holds the Mk 46, but no source puts it on Peru's AB-212ASW. Recorded only."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 235,
+      "what": "1 x A244/S torpedo (518 lb / 235 kg per NavWeaps)",
+      "status": "sourced",
+      "source": "http://navweaps.com/Weapons/WTIT_List.php"
+     },
+     "limits": "No Peru or Agusta pylon rating found. Peru documents one store per side station: one Mk 44 (ASW fit) or one LAU-68A (scout/support fit)."
+    }
+   },
+   "searched": [
+    "Marina de Guerra del Perú AB-212 ASW torpedos A-244 armamento helicóptero",
+    "AB-212 ASW Peruvian Navy torpedo A244 / helicóptero AB-212 Marina de Guerra del Perú torpedos",
+    "AB-212 ASW Perú torpedos Mk 46 escuadrón aeronaval 21 / Peruvian Navy AB-212 torpedo launch exercise",
+    "AB-212 ASW Armada peso máximo despegue vacío / AB 212 ASW Marina Militare peso a vuoto",
+    "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+    "https://www.defensa.com/en-abierto/centenario-aviacion-naval-peruana",
+    "https://www.infodefensa.com/texto-diario/mostrar/4129319/helicopteros-fuerzas-armadas-peru",
+    "https://en.wikipedia.org/wiki/Peruvian_Navy",
+    "http://eeas.europa.eu/archives/csdp/missions-and-operations/eunavfor-med/pdf/esp__ab212.pdf",
+    "http://navweaps.com/Weapons/WTIT_List.php",
+    "https://en.wikipedia.org/wiki/A244_torpedo",
+    "https://en.wikipedia.org/wiki/Mark_44_torpedo"
+   ],
+   "summary": "Peru's AB-212ASWs, delivered in 1978, carried a pair of Mk 44 torpedoes in the ASW fit and two LAU-68A 70 mm launchers in the scout/support fit (Revista Defensa, 2009). Wikipedia also lists the A244/S. No source puts the Mk 46 on Peru's AB-212s."
+  },
+  "mgp_ash-3d": {
+   "airframe": "Agusta-Sikorsky ASH-3D Sea King",
+   "operator": "Peruvian Navy (Marina de Guerra del Perú), Naval Air Squadron 22",
+   "same_as": "",
+   "station_map": {},
+   "stations": {
+    "W1S1": {
+     "cleared": [
+      {
+       "store": "Mk 44 torpedo",
+       "family": "",
+       "kind": "torpedo",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 196,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (Navy)",
+       "status": "sourced",
+       "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+       "language": "es",
+       "quote": "o cuatro torpedos MK-44/MK-46 en las antisubmarinas",
+       "translation": "or four Mk-44/Mk-46 torpedoes in anti-submarine tasks",
+       "note": "Four torpedoes on four weapon stations means one per station. Pucará (Dec 2023) also says Mk 44/Mk 46. The mod does not offer it."
+      },
+      {
+       "store": "Mk 46 torpedo",
+       "family": "",
+       "kind": "torpedo",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 235,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (Navy)",
+       "status": "sourced",
+       "source": "https://www.pucara.org/post/los-sea-king-ex-espa%C3%B1oles-ya-son-oficialmente-de-la-aviaci%C3%B3n-naval-peruana",
+       "language": "es",
+       "quote": "armados con los misiles antibuque Aerospatiale AM-39 Exocet y los torpedos MK-44/MK-46",
+       "translation": "armed with Aerospatiale AM-39 Exocet anti-ship missiles and Mk-44/Mk-46 torpedoes",
+       "note": "Also in Revista Defensa 2009 (four Mk 44/Mk 46). The Mk 46 Mod is not stated; 235 kg (518 lb) is the US Navy fact-file figure. The mod does not offer it."
+      },
+      {
+       "store": "A244/S torpedo",
+       "family": "a-244",
+       "kind": "torpedo",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 235,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (Navy)",
+       "status": "sourced",
+       "source": "https://en.wikipedia.org/wiki/Peruvian_Navy",
+       "language": "en",
+       "quote": "324 mm lightweight torpedo A244/S Lupo-class AB-212ASW ASH-3D",
+       "translation": "",
+       "note": "Wikipedia equipment table row, uncited, so confidence is medium. Already offered by the mod."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 235,
+      "what": "1 x Mk 46 torpedo (518 lb per US Navy fact file; the A244/S is also 235 kg per NavWeaps)",
+      "status": "sourced",
+      "source": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167898"
+     },
+     "limits": "No pylon rating found. Peru documents two AM39 (attack fit) or four Mk 44/Mk 46 torpedoes (ASW fit) across the four weapon stations."
+    },
+    "W1S8": {
+     "cleared": [
+      {
+       "store": "AM39 Exocet",
+       "family": "am-39",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 670,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (Navy)",
+       "status": "sourced",
+       "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+       "language": "es",
+       "quote": "en tareas de ataque portan dos misiles antibuque AM-39 Exocet",
+       "translation": "in attack tasks they carry two AM-39 Exocet anti-ship missiles",
+       "note": "Two missiles, one per side. The aircraft arrived in March 1978 with the AM39 launch kit (Pucará 2022; Infodefensa 2023). Wikipedia lists AM39 Block 1. 670 kg is MBDA's current figure; Block 1 may be lighter."
+      },
+      {
+       "store": "Mk 44 torpedo",
+       "family": "",
+       "kind": "torpedo",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 196,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (Navy)",
+       "status": "sourced",
+       "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+       "language": "es",
+       "quote": "o cuatro torpedos MK-44/MK-46 en las antisubmarinas",
+       "translation": "or four Mk-44/Mk-46 torpedoes in anti-submarine tasks",
+       "note": "The four-torpedo ASW fit fills all four weapon stations, so this AM39 station also takes one torpedo (per-station split inferred). The mod offers no torpedo here."
+      },
+      {
+       "store": "Mk 46 torpedo",
+       "family": "",
+       "kind": "torpedo",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 235,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (Navy)",
+       "status": "sourced",
+       "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+       "language": "es",
+       "quote": "o cuatro torpedos MK-44/MK-46 en las antisubmarinas",
+       "translation": "or four Mk-44/Mk-46 torpedoes in anti-submarine tasks",
+       "note": "Same inference as the Mk 44 row. The mod offers no torpedo here."
+      },
+      {
+       "store": "A244/S torpedo",
+       "family": "",
+       "kind": "torpedo",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 235,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (Navy)",
+       "status": "sourced",
+       "source": "https://en.wikipedia.org/wiki/Peruvian_Navy",
+       "language": "en",
+       "quote": "324 mm lightweight torpedo A244/S Lupo-class AB-212ASW ASH-3D",
+       "translation": "",
+       "note": "Wikipedia lists the A244/S for the ASH-3D; placing it on this station follows the four-torpedo fit. Medium confidence. Not offered by the mod on this station."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 670,
+      "what": "1 x AM39 Exocet",
+      "status": "sourced",
+      "source": "https://www.mbda-systems.com/products/deep-strike/exocet-family/exocet-am39"
+     },
+     "limits": "No pylon rating found. This AM39 station also carries one torpedo in the four-torpedo ASW fit."
+    }
+   },
+   "searched": [
+    "ASH-3D Sea King Peru Exocet AM39 / SH-3D Sea King Marina de Guerra del Perú Exocet torpedos",
+    "Escuadrón Aeronaval 22 SH-3D torpedos A-244 Exocet Marina / Revista de Marina SH-3D Sea King AM-39 torpedos Perú",
+    "SH-3D Marina Militare peso massimo al decollo / Agusta ASH-3D peso massimo decollo",
+    "ASH-3D Sea King max takeoff weight / AM39 Exocet weight / Mark 44 torpedo weight",
+    "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+    "https://www.pucara.org/post/los-sea-king-ex-espa%C3%B1oles-ya-son-oficialmente-de-la-aviaci%C3%B3n-naval-peruana",
+    "https://www.pucara.org/post/los-nuevos-sh-3h-sea-king-de-la-marina-de-guerra-del-per%C3%BA",
+    "https://www.infodefensa.com/texto-diario/mostrar/4129319/helicopteros-fuerzas-armadas-peru",
+    "https://en.wikipedia.org/wiki/Peruvian_Navy",
+    "https://www.mbda-systems.com/products/deep-strike/exocet-family/exocet-am39",
+    "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167898",
+    "http://amartemilitares.es/REVISTAS/162/15-SIKORSKY-5.pdf",
+    "http://www.theworldwars.net/weapons/entry.php?b=air&m=sh-3",
+    "https://www.helis.com/database/model/ASH-3D"
+   ],
+   "summary": "Peru's ASH-3Ds, in service from March 1978, carry two AM39 Exocets in the attack fit or four Mk 44/Mk 46 torpedoes in the ASW fit (Revista Defensa 2009; Pucará 2023). Wikipedia adds the A244/S. Four torpedoes on four stations means the AM39 stations take a torpedo too."
+  },
+  "mgp_mirage_5p": {
+   "airframe": "Dassault Mirage 5P (pre-upgrade 5P/5P3)",
+   "operator": "Peruvian Air Force (Fuerza Aérea del Perú, FAP), Grupo Aéreo 6",
+   "same_as": "",
+   "station_map": {},
+   "stations": {
+    "W1S1": {
+     "cleared": [
+      {
+       "store": "R-3S (AA-2 Atoll)",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 75,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "sourced",
+       "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+       "language": "es",
+       "quote": "la configuración CAP estándar para los Mirage 5P3 peruanos era de dos R.3S",
+       "translation": "the standard CAP configuration for the Peruvian Mirage 5P3s was two R-3S",
+       "note": "Forum post quoting Tincopa, 'From the Voisin to the Mirage 2000' (2016): SEMAN fitted the R-3S in 1977-79 because Peru could not buy French or US missiles. defensa.com (2011) confirms Atolls on the FAP Mirage V. Two per aircraft, one per outer pylon, on adapted Soviet APU-28/APU-13 rails. It copies the AIM-9B but is not the aim-9 family; the mod's stock AIM-9B stands in for it. 75 kg per Wikipedia K-13."
+      },
+      {
+       "store": "R-13M (AA-2 Advanced Atoll)",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 90,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "sourced",
+       "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+       "language": "fr",
+       "quote": "monter sur ses Mirage 5 l'engin air-air Vympel R-13M (AA-2 Atoll",
+       "translation": "fit its Mirage 5s with the Vympel R-13M air-to-air missile (AA-2 Atoll",
+       "note": "Forum post quoting Chenel, Liébert and Moreau, 'Mirage III/5/50 en service à l'étranger' (2014), Peru chapter. The poster adds that photos show the R-3S and R-13M on 5P3/5P4s. Year not given. 90 kg per Wikipedia K-13. Not offered by the mod."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 90,
+      "what": "1 x R-13M (launch rail excluded)",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/K-13_(missile)"
+     },
+     "limits": "No pylon rating found. The outer pylons carry one AAM each (two R-3S in the 1981 CAP fit)."
+    },
+    "W1S3": {
+     "cleared": [
+      {
+       "store": "JL-100",
+       "family": "",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "ai_lead",
+       "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+       "language": "en",
+       "quote": "fully armed either with Matra JL-100 68mm SNEB rocket launcher/fuel tank combinations",
+       "translation": "",
+       "note": "Documented only on 5P4s in 1995 (Tincopa, quoted on the forum); not found on pre-upgrade 5Ps. Recorded only."
+      },
+      {
+       "store": "RPK-10",
+       "family": "",
+       "kind": "tank",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "ai_lead",
+       "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+       "language": "en",
+       "quote": "or with RPK-10 bomb rack/fuel tank containers",
+       "translation": "",
+       "note": "Documented only on 5P4s in 1995. Recorded only."
+      },
+      {
+       "store": "1,700 L drop tank",
+       "family": "",
+       "kind": "tank",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "ai_lead",
+       "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+       "language": "fr",
+       "quote": "l'avion emporte deux réservoirs largables du 1700 l et deux Magic",
+       "translation": "the aircraft carries two 1,700 L drop tanks and two Magic",
+       "note": "Tested only on the 5P4 prototype (ex-5P3 no. 110), 1985-86. Recorded only. The 1982 Argentine Air Force account confirms the 5Ps flew with external tanks, capacity not stated; the stock A-6 tank stands in."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 1360,
+      "what": "1 x 1,700 L drop tank, fuel only at ~0.8 kg/L (empty tank mass not found). Tested on the 5P4 prototype, same inboard pylon",
+      "status": "sourced",
+      "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5"
+     },
+     "limits": "No pylon rating found. No Peru-documented bomb load or multiple rack on this pylon before the 5P4 upgrade."
+    },
+    "W1S6": {
+     "cleared": [],
+     "heaviest": null,
+     "limits": "No Peru data found for the fuselage side stations. No FAP Mirage source mentions the stock British 1000 lb Mk 13 bomb."
+    },
+    "W1S5": {
+     "cleared": [
+      {
+       "store": "AS-30",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 520,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "sourced",
+       "source": "https://observatoriomalvinas.legisrn.gov.ar/malvinas-el-apoyo-de-peru-a-argentina-contado-por-protagonistas-de-ese-pais/",
+       "language": "es",
+       "quote": "Nosotros hemos ido con los misiles AS-30",
+       "translation": "We went [to Argentina] with the AS-30 missiles",
+       "note": "Account by the FAP Mirage technicians who took the 5Ps to Argentina in 1982. Radio-command AS-30, not AS-30L. defensa.com (2011) ties the AS30 to the 1968 Mirage purchase. Centerline station from France Aviation's Mirage III/5 text, not a Peru source. 520 kg per Wikipedia. Not offered by the mod."
+      },
+      {
+       "store": "Mk 82 Snakeye",
+       "family": "mk-82",
+       "kind": "bomb",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "ai_lead",
+       "source": "https://www.cavok.com.br/o-voo-do-mirage-5-meio-seculo-de-historia-na-fap",
+       "language": "pt",
+       "quote": "carregando o avião com as bombas Snakeye de freio MK.82",
+       "translation": "loading the aircraft with Mk.82 Snakeye retarded bombs",
+       "note": "Photo caption in Cavok's Portuguese version of the El Peruano (2018) article: Grupo Aéreo 6 armorers loading a Mirage 5P. A 2009 Peruvian press piece reposted on Zona Militar says the M5-P carried 500 lb bombs. Station, count and rack not stated; no TER/MER evidence. Recorded only."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 520,
+      "what": "1 x AS-30",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/AS-30"
+     },
+     "limits": "No pylon rating found. Mirage 5 total external stores up to 4,000 kg (amilarg; France Aviation)."
+    }
+   },
+   "searched": [
+    "Mirage 5P Fuerza Aérea del Perú armamento bombas / Peruvian Mirage 5P weapons Cenepa bombs",
+    "Mirage 5P R-3S Atoll SEMAN Peru / Mirage 5P misiles R-3S Atoll Perú",
+    "Mirage 5P AS-30 Perú misiles aire tierra",
+    "Mirage 5P bombas Snakeye Mk 82 Grupo Aéreo 6 / Mirage 5P bombas 1000 libras FAP",
+    "RPK-10 Mirage tanque bombas / Mirage 5P Peru bombs centerline rack photo",
+    "Mirage 5P Pérou armement bombes RPK / Mirage 5P Peru AS-30 centerline",
+    "Mirage 5P Snakeye Mk 82 Peru 1981 / Falso Paquisha configuration",
+    "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+    "https://acig.org/artman/publish/article_164.shtml",
+    "https://www.defensa.com/reportajes/misiles-latinos-amplio-espectro",
+    "https://observatoriomalvinas.legisrn.gov.ar/malvinas-el-apoyo-de-peru-a-argentina-contado-por-protagonistas-de-ese-pais/",
+    "https://elperuano.pe/noticia/68125-el-vuelo-del-mirage-5",
+    "https://www.cavok.com.br/o-voo-do-mirage-5-meio-seculo-de-historia-na-fap",
+    "https://foros.zona-militar.com/threads/los-mirage-peruanos.19276/",
+    "https://noticiasenvuelo.faa.mil.ar/public/articulos.php?idn=709",
+    "https://archive.org/stream/mirage_202108/Mirage_djvu.txt",
+    "https://www.tapatalk.com/groups/hyperscale/mirage-5-load-out-t485266.html",
+    "https://fsb.raafansw.org.au/docPDF/the_raaf_mirage_story_opt_1.pdf",
+    "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/mirage-5/",
+    "https://amilarg.com.ar/dassault-mirage5p.html",
+    "https://en.wikipedia.org/wiki/K-13_(missile)",
+    "https://en.wikipedia.org/wiki/AS-30"
+   ],
+   "summary": "Peru never had AIM-9s for the Mirage 5P: SEMAN fitted the Soviet R-3S, and later the R-13M, on the outer pylons from 1977-79, and radio-command AS-30s came with the 1968 purchase. Mk 82 Snakeye and 500 lb bombs are documented without station or rack. No Peruvian use of US TER/MER or the British 1000 lb bomb was found."
+  },
+  "mgp_mirage_5p4": {
+   "airframe": "Dassault Mirage 5P4 (1980s upgrade: Litton INS, HUD, laser rangefinder, refueling probe)",
+   "operator": "Peruvian Air Force (Fuerza Aérea del Perú, FAP), Grupo Aéreo 6",
+   "same_as": "",
+   "station_map": {},
+   "stations": {
+    "W1S1": {
+     "cleared": [
+      {
+       "store": "R-3S (AA-2 Atoll)",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 75,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "sourced",
+       "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+       "language": "es",
+       "quote": "Esta es tomada en Las Palmas y muestra al M5P4 s/n 190 con un Atoll",
+       "translation": "This one was taken at Las Palmas and shows M5P4 serial 190 with an Atoll",
+       "note": "Tincopa (2016, quoted on the same page) describes 5P4s on alert in 1995 armed with the R-3S. A Feb 1985 photo shows a 5P4 escort with Atolls. Not offered by the mod."
+      },
+      {
+       "store": "R-13M (AA-2 Advanced Atoll)",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 90,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "sourced",
+       "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+       "language": "fr",
+       "quote": "monter sur ses Mirage 5 l'engin air-air Vympel R-13M (AA-2 Atoll",
+       "translation": "fit its Mirage 5s with the Vympel R-13M air-to-air missile (AA-2 Atoll",
+       "note": "Chenel et al. (2014), quoted on the forum. The poster says photos show it on 5P3/5P4s on APU-13 rails. Not offered by the mod."
+      },
+      {
+       "store": "R.550 Magic (version not stated)",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 89,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "sourced",
+       "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+       "language": "es",
+       "quote": "pods lanzacohetes y misiles Magic en los soportes subalares externos",
+       "translation": "rocket pods and Magic missiles on the outer underwing pylons",
+       "note": "Tested only: the 5P4 prototype (ex-5P3 no. 110) carried two Magics, red dummies in photos, in trials at Istres, Sep 1985-Mar 1986 (Chenel et al. 2014). Magic was never bought for the Mirage 5 (ACIG; Tincopa). Probably Magic 1. 89 kg per Wikipedia."
+      },
+      {
+       "store": "R.550 Magic 2",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 89,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "sourced",
+       "source": "https://acig.org/artman/publish/article_164.shtml",
+       "language": "en",
+       "quote": "acquisition of Matra R.550 Magic Mk.I and Mk.II air-to-air missiles – were given up",
+       "translation": "",
+       "note": "Stock store. Planned only: part of the late-1970s 5P-4 upgrade plan, dropped for cost. ACIG says Peru bought Magic Mk.II only in 1998, for the Mirage 2000P. Counts only under the mod's 'planned' rule."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 90,
+      "what": "1 x R-13M (launch rail excluded)",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/K-13_(missile)"
+     },
+     "limits": "No pylon rating found. One AAM per outer pylon."
+    },
+    "W1S3": {
+     "cleared": [
+      {
+       "store": "1,700 L drop tank",
+       "family": "",
+       "kind": "tank",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "sourced",
+       "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+       "language": "fr",
+       "quote": "l'avion emporte deux réservoirs largables du 1700 l et deux Magic",
+       "translation": "the aircraft carries two 1,700 L drop tanks and two Magic",
+       "note": "5P4 prototype refueling and weapons trials at Istres, Sep 1985-Mar 1986 (Chenel et al. 2014, quoted on the forum). 1,700 L tanks hang on the inboard wing pylons. The mod's 300 US gal (1,136 L) A-6 tank is a stand-in, not this tank."
+      },
+      {
+       "store": "JL-100",
+       "family": "",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "sourced",
+       "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+       "language": "en",
+       "quote": "fully armed either with Matra JL-100 68mm SNEB rocket launcher/fuel tank combinations",
+       "translation": "",
+       "note": "Tincopa (2016) on 1995 Cenepa-war TV images of armed 5P4s on alert. JL-100 = 250 L tank plus 18-19 SNEB 68 mm rockets (Wikipedia SNEB page; France Aviation). Inboard-pylon store per standard Mirage 5 practice (Hyperscale thread). Not offered by the mod."
+      },
+      {
+       "store": "RPK-10",
+       "family": "",
+       "kind": "tank",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "sourced",
+       "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+       "language": "en",
+       "quote": "or with RPK-10 bomb rack/fuel tank containers",
+       "translation": "",
+       "note": "Same 1995 source. RPK-10 = 500 L tank with up to four bomb points (RAAF Mirage Story; Hyperscale). Bomb type and count on Peru's RPK-10s not stated. Not offered by the mod; see racks (FR_RPK4)."
+      },
+      {
+       "store": "Mk 82 Snakeye",
+       "family": "mk-82",
+       "kind": "bomb",
+       "count": 2,
+       "rack": "RPK-10",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "ai_lead",
+       "source": "https://www.cavok.com.br/o-voo-do-mirage-5-meio-seculo-de-historia-na-fap",
+       "language": "pt",
+       "quote": "carregando o avião com as bombas Snakeye de freio MK.82",
+       "translation": "loading the aircraft with Mk.82 Snakeye retarded bombs",
+       "note": "Peru used Mk 82 Snakeyes on Mirage 5Ps and RPK-10s on 5P4s, but no source links the two or gives a count. Count 2 follows RAAF practice (four Mk 82 on two RPK-10s, RAAF Mirage Story). Recorded only."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 1360,
+      "what": "1 x 1,700 L drop tank, fuel only at ~0.8 kg/L (empty tank mass not found)",
+      "status": "sourced",
+      "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5"
+     },
+     "limits": "No pylon rating found. Peru-documented stores: 1,700 L tank (trials), JL-100, RPK-10."
+    },
+    "W1S6": {
+     "cleared": [],
+     "heaviest": null,
+     "limits": "No Peru data found for the fuselage side stations; the stock British 1000 lb Mk 13 bomb is not documented for FAP Mirages."
+    },
+    "W1S5": {
+     "cleared": [
+      {
+       "store": "AS-30",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 520,
+       "rack_mass_kg": null,
+       "operator_scope": "Peru (FAP)",
+       "status": "ai_lead",
+       "source": "https://observatoriomalvinas.legisrn.gov.ar/malvinas-el-apoyo-de-peru-a-argentina-contado-por-protagonistas-de-ese-pais/",
+       "language": "es",
+       "quote": "Nosotros hemos ido con los misiles AS-30",
+       "translation": "We went [to Argentina] with the AS-30 missiles",
+       "note": "Documented only on pre-upgrade 5Ps up to 1982, when about 30 rounds went to Argentina (Zona Militar repost of Peruvian press). No evidence it stayed in use on 5P4s. Recorded only."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 520,
+      "what": "1 x AS-30, documented on the pre-upgrade 5P (same pylon); no 5P4 centerline load found",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/AS-30"
+     },
+     "limits": "No pylon rating found; Mirage 5 total external stores up to 4,000 kg."
+    }
+   },
+   "searched": [
+    "Mirage 5P4 Perú Magic 2 modernización / Mirage M-5P4 FAP modernización Magic 2 sonda reabastecimiento",
+    "Mirage 5P4 Peru upgrade refuelling probe laser rangefinder / Mirage 5P3 Peru Dassault upgrade 1980s",
+    "Mirage 5P4 RPK-10 JL-100 Peru / Tincopa Mirage 5P bombs RPK-10 Peru",
+    "Mirage 5P4 Pérou perche ravitaillement Magic essais Istres",
+    "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+    "https://acig.org/artman/publish/article_164.shtml",
+    "https://elperuano.pe/noticia/68125-el-vuelo-del-mirage-5",
+    "https://en.wikipedia.org/wiki/R.550_Magic",
+    "https://en.wikipedia.org/wiki/Matra_JL-100",
+    "https://fsb.raafansw.org.au/docPDF/the_raaf_mirage_story_opt_1.pdf",
+    "https://www.tapatalk.com/groups/hyperscale/mirage-5-load-out-t485266.html",
+    "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/mirage-5/",
+    "https://amilarg.com.ar/dassault-mirage5p.html"
+   ],
+   "summary": "The 5P4 kept the R-3S/R-13M. Magic was only tested (dummies) on the prototype in 1985-86, with two 1,700 L tanks; Magic Mk.II was planned but never bought for the Mirage 5. In 1995 5P4s stood alert with JL-100 rocket/fuel pods or RPK-10 tank/bomb carriers on the inboard wing pylons."
+  }
+ },
+ "clearance": {
+  "mgp_ab212|Mk 44 torpedo": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+   "status": "sourced",
+   "operator": "Peruvian Navy",
+   "quote": "van dotados en configuración antisubmarina de un par de torpedos MK-44",
+   "translation": "in anti-submarine configuration they are fitted with a pair of Mk-44 torpedoes",
+   "note": "First documented 2009. The AB-212ASW was delivered in 1978 (defensa.com 2020), so 1978 is the earliest possible year."
+  },
+  "mgp_ab212|LAU-68A rocket launcher": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+   "status": "sourced",
+   "operator": "Peruvian Navy",
+   "quote": "dos lanzacohetes LAU-68A (M-261) de 70 mm",
+   "translation": "two LAU-68A (M-261) 70 mm rocket launchers",
+   "note": "First documented 2009; start year not found."
+  },
+  "mgp_ab212|Mk 46 torpedo": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+   "status": "ai_lead",
+   "operator": "Peruvian Navy",
+   "quote": "cuatro torpedos MK-44/MK-46",
+   "translation": "four Mk-44/Mk-46 torpedoes",
+   "note": "The quote is about the Sea Kings. No source puts the Mk 46 on Peru's AB-212ASW."
+  },
+  "mgp_ash-3d|Mk 44 torpedo": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+   "status": "sourced",
+   "operator": "Peruvian Navy",
+   "quote": "o cuatro torpedos MK-44/MK-46 en las antisubmarinas",
+   "translation": "or four Mk-44/Mk-46 torpedoes in anti-submarine tasks",
+   "note": "Covers W1S1 and W1S8. ASH-3Ds were delivered in March 1978 (Pucará 2022), so that is the earliest possible year; first documented 2009."
+  },
+  "mgp_ash-3d|Mk 46 torpedo": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://www.pucara.org/post/los-sea-king-ex-espa%C3%B1oles-ya-son-oficialmente-de-la-aviaci%C3%B3n-naval-peruana",
+   "status": "sourced",
+   "operator": "Peruvian Navy",
+   "quote": "armados con los misiles antibuque Aerospatiale AM-39 Exocet y los torpedos MK-44/MK-46",
+   "translation": "armed with Aerospatiale AM-39 Exocet anti-ship missiles and Mk-44/Mk-46 torpedoes",
+   "note": "Covers W1S1 and W1S8. Documented 2009 and 2023; acquisition year not found."
+  },
+  "mgp_ash-3d|A244/S torpedo": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://en.wikipedia.org/wiki/Peruvian_Navy",
+   "status": "sourced",
+   "operator": "Peruvian Navy",
+   "quote": "324 mm lightweight torpedo A244/S Lupo-class AB-212ASW ASH-3D",
+   "translation": "",
+   "note": "Needed for W1S8 only; the stock already offers it on W1S1. Peru's purchase year not found; the helicopter-launch A244/S Mod 1 was ready in 1987 (Wikipedia A244 page)."
+  },
+  "mgp_mirage_5p|R-3S (AA-2 Atoll)": {
+   "cleared_from": 1979,
+   "never": false,
+   "until": null,
+   "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+   "status": "sourced",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "a project undertaken between 1977 and 1979",
+   "translation": "",
+   "note": "SEMAN integration project (Tincopa 2016, quoted on the forum). defensa.com (2011) says Atolls came to the Mirage V after the Su-22's 1977 debut."
+  },
+  "mgp_mirage_5p|R-13M (AA-2 Advanced Atoll)": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+   "status": "sourced",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "monter sur ses Mirage 5 l'engin air-air Vympel R-13M (AA-2 Atoll",
+   "translation": "fit its Mirage 5s with the Vympel R-13M air-to-air missile (AA-2 Atoll",
+   "note": "Year not given; after the Su-22 entered service in 1977."
+  },
+  "mgp_mirage_5p|AS-30": {
+   "cleared_from": 1968,
+   "never": false,
+   "until": null,
+   "source": "https://www.defensa.com/reportajes/misiles-latinos-amplio-espectro",
+   "status": "sourced",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "AS30 de los Mirage V adquiridos por la FAP (Fuerza Aérea del Perú) en 1968",
+   "translation": "AS30s of the Mirage Vs acquired by the FAP (Peruvian Air Force) in 1968",
+   "note": "Ties the AS30 to the 1968 purchase. About 30 rounds went to Argentina in 1982; whether any stayed in Peru is unknown."
+  },
+  "mgp_mirage_5p|AIM-9B": {
+   "cleared_from": null,
+   "never": true,
+   "until": null,
+   "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+   "status": "sourced",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "the purchase of French or US missiles was out of the question",
+   "translation": "",
+   "note": "Stock store, listed for the 'bought, tested or planned' check: Peru never had the AIM-9 for the Mirage 5P (Tincopa 2016). The R-3S copy replaced it in 1977-79."
+  },
+  "mgp_mirage_5p|JL-100": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+   "status": "ai_lead",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "fully armed either with Matra JL-100 68mm SNEB rocket launcher/fuel tank combinations",
+   "translation": "",
+   "note": "Documented only on 5P4s (1995)."
+  },
+  "mgp_mirage_5p|RPK-10": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+   "status": "ai_lead",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "or with RPK-10 bomb rack/fuel tank containers",
+   "translation": "",
+   "note": "Documented only on 5P4s (1995)."
+  },
+  "mgp_mirage_5p|1,700 L drop tank": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+   "status": "ai_lead",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "l'avion emporte deux réservoirs largables du 1700 l et deux Magic",
+   "translation": "the aircraft carries two 1,700 L drop tanks and two Magic",
+   "note": "Tested only on the 5P4 prototype (1985-86)."
+  },
+  "mgp_mirage_5p4|R-3S (AA-2 Atoll)": {
+   "cleared_from": 1979,
+   "never": false,
+   "until": null,
+   "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+   "status": "sourced",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "a project undertaken between 1977 and 1979",
+   "translation": "",
+   "note": "Carried over from the 5P; 5P4 conversions ran 1985-1990. Seen on 5P4s in 1985 and 1995."
+  },
+  "mgp_mirage_5p4|R-13M (AA-2 Advanced Atoll)": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+   "status": "sourced",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "monter sur ses Mirage 5 l'engin air-air Vympel R-13M (AA-2 Atoll",
+   "translation": "fit its Mirage 5s with the Vympel R-13M air-to-air missile (AA-2 Atoll",
+   "note": "Year not given."
+  },
+  "mgp_mirage_5p4|R.550 Magic (version not stated)": {
+   "cleared_from": 1985,
+   "never": false,
+   "until": null,
+   "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+   "status": "sourced",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "l'avion emporte deux réservoirs largables du 1700 l et deux Magic",
+   "translation": "the aircraft carries two 1,700 L drop tanks and two Magic",
+   "note": "Test only, with dummies, on the prototype during Istres trials Sep 1985-Mar 1986. The forum poster says the integration was ordered under the 1981 'Martillo X' contract. Never bought."
+  },
+  "mgp_mirage_5p4|R.550 Magic 2": {
+   "cleared_from": null,
+   "never": true,
+   "until": null,
+   "source": "https://acig.org/artman/publish/article_164.shtml",
+   "status": "sourced",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "acquisition of Matra R.550 Magic Mk.I and Mk.II air-to-air missiles – were given up",
+   "translation": "",
+   "note": "Stock store. Planned for the 5P-4 upgrade (late 1970s), then dropped. Peru bought Mk.II only in 1998, for the Mirage 2000P. Under the mod's 'planned' rule it may stay; no planned service year is given."
+  },
+  "mgp_mirage_5p4|1,700 L drop tank": {
+   "cleared_from": 1985,
+   "never": false,
+   "until": null,
+   "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+   "status": "sourced",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "l'avion emporte deux réservoirs largables du 1700 l et deux Magic",
+   "translation": "the aircraft carries two 1,700 L drop tanks and two Magic",
+   "note": "5P4 prototype trials at Istres, Sep 1985-Mar 1986."
+  },
+  "mgp_mirage_5p4|JL-100": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+   "status": "sourced",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "fully armed either with Matra JL-100 68mm SNEB rocket launcher/fuel tank combinations",
+   "translation": "",
+   "note": "First documented in 1995 (Cenepa alert); start year unknown."
+  },
+  "mgp_mirage_5p4|RPK-10": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+   "status": "sourced",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "or with RPK-10 bomb rack/fuel tank containers",
+   "translation": "",
+   "note": "First documented in 1995 (Cenepa alert); start year unknown."
+  },
+  "mgp_mirage_5p4|AS-30": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://observatoriomalvinas.legisrn.gov.ar/malvinas-el-apoyo-de-peru-a-argentina-contado-por-protagonistas-de-ese-pais/",
+   "status": "ai_lead",
+   "operator": "Peruvian Air Force (FAP)",
+   "quote": "Nosotros hemos ido con los misiles AS-30",
+   "translation": "We went [to Argentina] with the AS-30 missiles",
+   "note": "Documented only before 1982 on 5Ps; no 5P4 evidence."
+  }
+ },
+ "racks": {
+  "mgp_mirage_5p": {
+   "operator": "Peruvian Air Force (FAP), Grupo Aéreo 6",
+   "family": "Mirage 5 (Peru)",
+   "sources": [
+    "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+    "https://www.cavok.com.br/o-voo-do-mirage-5-meio-seculo-de-historia-na-fap",
+    "https://archive.org/stream/mirage_202108/Mirage_djvu.txt",
+    "https://www.tapatalk.com/groups/hyperscale/mirage-5-load-out-t485266.html"
+   ],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "No multiple bomb rack is documented on pre-upgrade FAP Mirage 5Ps, and there is no evidence Peru used the US TER (the stock usn_ter_mk82_3 is a stand-in). Direct single carriage is assumed from standard Mirage 5 practice, not a Peru source. The RPK-10 tank/bomb carrier appears only on 5P4s (1995).",
+     "sources": [
+      "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+      "https://www.tapatalk.com/groups/hyperscale/mirage-5-load-out-t485266.html"
+     ]
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "No centerline bomb rack (US TER/MER, FR_CLB4 four-bomb carrier, FR_PM3) is documented for FAP Mirages; the stock MER/TER loads have no Peru evidence. The AS-30 hangs singly on the centerline (France Aviation, Mirage III/5). Mk 82 Snakeye loading appears in a photo caption, with no station or rack. Unlike the Spain/Argentina/Chile research, no four-bomb centerline adaptor was found for Peru.",
+     "sources": [
+      "https://archive.org/stream/mirage_202108/Mirage_djvu.txt",
+      "https://www.cavok.com.br/o-voo-do-mirage-5-meio-seculo-de-historia-na-fap",
+      "https://observatoriomalvinas.legisrn.gov.ar/malvinas-el-apoyo-de-peru-a-argentina-contado-por-protagonistas-de-ese-pais/"
+     ]
+    }
+   }
+  },
+  "mgp_mirage_5p4": {
+   "operator": "Peruvian Air Force (FAP), Grupo Aéreo 6",
+   "family": "Mirage 5 (Peru)",
+   "sources": [
+    "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+    "https://fsb.raafansw.org.au/docPDF/the_raaf_mirage_story_opt_1.pdf",
+    "https://www.tapatalk.com/groups/hyperscale/mirage-5-load-out-t485266.html"
+   ],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_RPK4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "Tincopa (2016) describes 5P4s in 1995 with RPK-10 bomb rack/fuel tank containers, an inboard-wing store on Mirage 5s. The RPK-10 is a 500 L tank with up to four bomb points (RAAF Mirage Story; Hyperscale); mapped to FR_RPK4, so check that FR_RPK4 is the RPK-10. Bomb type and count on Peru's RPK-10s are not stated. Direct single-bomb carriage is assumed, not documented. No TER use documented.",
+     "sources": [
+      "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+      "https://fsb.raafansw.org.au/docPDF/the_raaf_mirage_story_opt_1.pdf",
+      "https://www.tapatalk.com/groups/hyperscale/mirage-5-load-out-t485266.html"
+     ]
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "No 5P4 centerline load documented. No four-bomb centerline adaptor (FR_CLB4), FR_PM3 or US MER/TER found for Peru.",
+     "sources": [
+      "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5"
+     ]
+    }
+   }
+  }
+ },
+ "limits": [
+  {
+   "aircraft_file": "mgp_ab212",
+   "real_type_variant": "Agusta-Bell AB 212ASW",
+   "mtow_kg": 5080,
+   "empty_weight_kg": 3420,
+   "max_external_load_kg": null,
+   "source_url": "http://eeas.europa.eu/archives/csdp/missions-and-operations/eunavfor-med/pdf/esp__ab212.pdf",
+   "confidence": "high",
+   "note": "EU NAVFOR data sheet for the Spanish Navy AB 212 ASW (data from armada.mde.es). Other sources give 5,000-5,070 kg MTOW and 2,965-3,420 kg empty. No Peru-specific figures found."
+  },
+  {
+   "aircraft_file": "mgp_ash-3d",
+   "real_type_variant": "Agusta-Sikorsky ASH-3D Sea King",
+   "mtow_kg": 9300,
+   "empty_weight_kg": 5382,
+   "max_external_load_kg": null,
+   "source_url": "http://amartemilitares.es/REVISTAS/162/15-SIKORSKY-5.pdf",
+   "confidence": "medium",
+   "note": "9.3 t is the Spanish Navy SH-3D MTOW (Amarte magazine). Empty 5,382 kg is from theworldwars.net SH-3D data, which gives 10,002 kg max. No Agusta ASH-3D-specific weights found."
+  },
+  {
+   "aircraft_file": "mgp_mirage_5p",
+   "real_type_variant": "Dassault Mirage 5P",
+   "mtow_kg": 13700,
+   "empty_weight_kg": 6660,
+   "max_external_load_kg": 4000,
+   "source_url": "https://amilarg.com.ar/dassault-mirage5p.html",
+   "confidence": "medium",
+   "note": "Empty weight is Dassault's official Mirage 5 unladen weight (https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/mirage-5/). amilarg gives 13,700 kg MTOW and 4,000 kg stores for the Mirage 5F (and 7,150 kg empty). France Aviation also says up to 4,000 kg."
+  },
+  {
+   "aircraft_file": "mgp_mirage_5p4",
+   "real_type_variant": "Dassault Mirage 5P4",
+   "mtow_kg": 13700,
+   "empty_weight_kg": 6660,
+   "max_external_load_kg": 4000,
+   "source_url": "https://amilarg.com.ar/dassault-mirage5p.html",
+   "confidence": "low",
+   "note": "Same airframe values as the 5P. The upgrade added Litton INS, HUD, laser rangefinder and refueling probe (ACIG; Wikipedia); no separate weight data found."
+  }
+ ],
+ "progress": "### Searched\n- About 15 web searches (English, Spanish, French) on armament of the Peruvian Navy AB-212ASW and ASH-3D, and on FAP Mirage 5P/5P4 missiles, bombs, racks, upgrade, weights and store masses.\n- About 35 pages opened: Revista Defensa (2009, 2011, 2020), Infodefensa (2023), Pucará (2022, 2023), El Peruano (2018), the Río Negro legislature's Malvinas observatory, the Argentine Air Force news site, ACIG, Dassault, MBDA, US Navy, the EU NAVFOR data sheet, Wikipedia, and a razonyfuerza forum page quoting Tincopa (2016) and Chenel/Liébert/Moreau (2014).\n\n### Not found\n- Any Peru, Agusta or Dassault pylon load rating, so max_kg is null.\n- Agusta ASH-3D-specific MTOW and empty weight; Spanish and Sikorsky SH-3D figures used instead.\n- Mirage 5P centerline and fuselage-station loads: no Peruvian use of US TER/MER, French CLB4/PM3 or the British 1000 lb Mk 13 bomb. The stock items on W1S5 and W1S6 remain unverified.\n- Station, rack and count for the Mk 82 Snakeye and 500 lb bombs Peru used on the Mirage 5P (kept as ai_lead).\n- A Peru-specific station for the AS-30 (centerline taken from a general Mirage III/5 description).\n- Masses of the JL-100, the RPK-10 and the empty 1,700 L tank; the 1,700 L heaviest counts fuel only (~0.8 kg/L).\n- Peru's acquisition years for the Mk 44, Mk 46 and A244/S (cleared_from null).\n- Any source putting the Mk 46 on Peru's AB-212ASW.\n\n### Caveats\n- The Tincopa and Chenel books were read only as quotes on a forum page; check against the books if possible.\n- Sources conflict: Wikipedia and MiGFlug say the 5P4 used Magic, while ACIG and the books say Magic was only tested and never bought for the Mirage 5. ACIG says 5P4s flew about a dozen strike sorties in 1995; El Peruano (a retired FAP colonel writing in the official gazette) says they only stood alert.\n- Three quotes are French or Portuguese (language fr/pt).\n- Per-station splits were inferred from totals: one Mk 44 or LAU-68A per AB-212 side, and four torpedoes on the ASH-3D's four weapon stations, so the AM39 stations also take one."
+}

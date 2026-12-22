@@ -1,0 +1,40 @@
+ALM 3.7.3 final mesh set "j11" (folder final_373/j11_j11a/)
+
+alm_pyl_j11_w: J-11 / J-11A inner-wing pylon for W1S5 / W1S6: Su-27SK fixed transition beam + BD3-USK-A-type beam holder (Chinese stencils)
+  aircraft family: J-11 / J-11A (plaaf_j-11, plaaf_j-11a), all dates; airframe j-11.obj = j-11a.obj (PLAAF Aircraft Pack); stations W1S5 (right) / W1S6 (left); one mesh fits both wings
+  pivot / origin = top attach point: the wing underside directly above the lock (game: station x, y 0.2794 m, z -2.1157 m)
+  LOD0/1/2 = 926/700/350 tris (objects alm_pyl_j11_w, alm_pyl_j11_w_lod1, alm_pyl_j11_w_lod2 in obj/alm_pyl_j11_w.obj); high-poly bake source 3512 tris
+  textures 2048 PNG: obj/alm_pyl_j11_w_diff / _spec (gloss in alpha) / _nrm (OpenGL +Y); obj/alm_pyl_j11_w_mat.ini (Marmoset/Bumped Specular IBL);
+    PBR set in textures/pbr/ (BaseColor, ORM, Normal, AO, Metallic, Roughness)
+  size 2.12 m long (1.06 m ahead of the lock, 1.06 m behind), 0.245 m wide over the sway braces, 0.571 m deep (+0.017 .. -0.554 m)
+  parts: transition beam 0.70 m long (front face 0.40 m ahead of the lock), 0.110 m wide, bottom 0.270 m below the origin;
+         holder 2.12 x 0.128 x 0.215 m, top 0.282 m below the origin
+  axes x right, y up, z forward, game units (1 = 67.2 m); no CORRECT_OBJ_ORIENTATION flag needed (same writer as the shipped racks)
+  container_place on W1S5 / W1S6 (station y -0.3203 m): 0,0.008924,0  (0.5997 m; ALM alm_lift should find the same)
+  store lug tops 0.487 m below the origin, store body top 0.528 m (41 mm lugs / pads); lugs 250 mm apart
+
+  Single store on the pylon (in-memory container, 1 attachment; axis = lock face - 0.041 - store radius):
+    AttachmentPosition1=0,-0.009860,0   AttachmentRotation1=0,0,0   (wp_fab-250 (FAB-250M-62, game mesh radius 0.1346 m); axis 0.663 m below the origin)
+    AttachmentPosition1=0,-0.010683,0   AttachmentRotation1=0,0,0   (wp_fab-500 (FAB-500M-62, game mesh radius 0.1899 m); axis 0.718 m below the origin)
+
+alm_rk_j11_pyl_mbd3: the pylon + ALM MBD3-U6-68 in one mesh (combined container)
+  LOD0/1/2 = 2426/1500/700 tris (objects alm_rk_j11_pyl_mbd3, _lod1, _lod2 in combo/obj/alm_rk_j11_pyl_mbd3.obj); high-poly bake source 26974 tris; one 2048 atlas
+  same origin and container_place as alm_pyl_j11_w (0,0.008924,0); MBD3 lug tops 0.487 m below the origin (-0.007247 units); pylon sway-brace screws 0.035 m longer than in the single-store mesh
+  MBD3 locks: 1/2 left front/rear, 3/4 right front/rear, 5/6 bottom front/rear (ALM MBD3 numbering); 35 mm lugs; Chinese stencils
+  wp_fab-250 (game mesh, 1.917 m): 3 per rack on locks 1, 4, 6 (the 1.84 m lock pitch is shorter than the bomb, so 4-6 overlap):
+    lock 1: AttachmentPosition=-0.003973,-0.010936,0.014583   AttachmentRotation=0,0,-40   <- 3-bomb load
+    lock 2: AttachmentPosition=-0.003973,-0.010936,-0.012798   AttachmentRotation=0,0,-40
+    lock 3: AttachmentPosition=0.003973,-0.010936,0.014583   AttachmentRotation=0,0,40
+    lock 4: AttachmentPosition=0.003973,-0.010936,-0.012798   AttachmentRotation=0,0,40   <- 3-bomb load
+    lock 5: AttachmentPosition=0,-0.014458,0.014583   AttachmentRotation=0,0,0
+    lock 6: AttachmentPosition=0,-0.014458,-0.012798   AttachmentRotation=0,0,0   <- 3-bomb load
+    as a 3-attachment container (locks 1, 4, 6):
+      AttachmentPosition1=-0.003973,-0.010936,0.014583   AttachmentRotation1=0,0,-40
+      AttachmentPosition2=0.003973,-0.010936,-0.012798   AttachmentRotation2=0,0,40
+      AttachmentPosition3=0,-0.014458,-0.012798   AttachmentRotation3=0,0,0
+  FAB-500: not on the MBD3-U6-68 (250 kg locks); single only, on alm_pyl_j11_w.
+
+  Mass (estimate): alm_pyl_j11_w about 65 kg (holder about 45 kg + transition beam about 20 kg (estimate; no source gives either)); alm_rk_j11_pyl_mbd3 = pylon + MBD3-U6-68 (<= 148 kg, stated) = about 213 kg.
+  Paint: light gray-blue (sRGB 150,160,168). Hooks, bolts and sway-brace screws plain zinc-plated steel; ejector feet / pads bare steel; bay roof gray primer.
+  All geometry, textures and stencils original (stencils: invented Chinese wording). Not shipped and not added to the game;
+  mat.ini texture paths use assets/alm_racks/ (draft prefix) - the build agent sets the final paths.

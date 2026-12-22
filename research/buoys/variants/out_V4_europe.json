@@ -1,0 +1,1072 @@
+{
+ "nation_procurement": {
+  "Spain": {
+   "AN/SSQ-41B": {
+    "first_year": null,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.revistaejercitos.com/articulos/hacia-una-nueva-patrulla-maritima-en-espana/",
+    "quote": "con las sonoboyas de entonces, las pasivas SSQ-41B y el seguimiento con las activas SSQ-47B RO"
+   },
+   "AN/SSQ-47B": {
+    "first_year": 1997,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-1997-15716",
+    "quote": "Reposición de sonoboyas AN/SSQ-53D y AN/SSQ-47B."
+   },
+   "AN/SSQ-53D": {
+    "first_year": 1997,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-1997-15716",
+    "quote": "Reposición de sonoboyas AN/SSQ-53D y AN/SSQ-47B."
+   },
+   "AN/SSQ-53F": {
+    "first_year": 2003,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2003-265014",
+    "quote": "Descripción del objeto: Adquisición sonoboyas tipo SSQ-53F."
+   },
+   "AN/SSQ-62E": {
+    "first_year": null,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+    "quote": "AN/SSQ62E is in large scale production, and has been bought by customers that include the USA, Australia, Canada, Japan, the Netherlands, and Spain."
+   },
+   "AN/SSQ-53G": {
+    "first_year": 2022,
+    "how": "planned",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.govinfo.gov/content/pkg/FR-2024-05-13/html/2024-10386.htm",
+    "quote": "AN/SSQ-62F sonobuoys; AN/SSQ-53G sonobuoys; AN/SSQ-36B sonobuoys"
+   },
+   "AN/SSQ-62F": {
+    "first_year": 2022,
+    "how": "planned",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.govinfo.gov/content/pkg/FR-2024-05-13/html/2024-10386.htm",
+    "quote": "AN/SSQ-62F sonobuoys; AN/SSQ-53G sonobuoys; AN/SSQ-36B sonobuoys"
+   },
+   "AN/SSQ-36B": {
+    "first_year": 2022,
+    "how": "planned",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.govinfo.gov/content/pkg/FR-2024-05-13/html/2024-10386.htm",
+    "quote": "AN/SSQ-62F sonobuoys; AN/SSQ-53G sonobuoys; AN/SSQ-36B sonobuoys"
+   }
+  },
+  "Italy": {
+   "AN/SSQ-53F": {
+    "first_year": 2017,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.difesa.it/assets/allegati/1259/8101ee49-ef73-4f9a-b475-0a58e0a24b97.pdf",
+    "quote": "Fornitura di Boe Sonore Passive AN/SSQ-53F e Segnalatori Acustici Subacquei ESU MK84 mod l per elicotteri SH90A"
+   },
+   "AN/SSQ-62E": {
+    "first_year": 2018,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.difesa.it/SGD-DNA/Staff/DT/NAVARM/Documents/indaginidimercato/boesonore.pdf",
+    "quote": "Boe Sonore Attive tipo AN/SSQ-62E NUC 5845-01-456-1317"
+   },
+   "AN/SSQ-36B": {
+    "first_year": 2018,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.difesa.it/SGD-DNA/Staff/DT/NAVARM/Documents/indaginidimercato/boesonore.pdf",
+    "quote": "Boe Batimetriche tipo AN/SSQ-36B NUC 6655-01-607-7360"
+   }
+  },
+  "Netherlands": {
+   "AN/SSQ-62E": {
+    "first_year": null,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+    "quote": "AN/SSQ62E is in large scale production, and has been bought by customers that include the USA, Australia, Canada, Japan, the Netherlands, and Spain."
+   }
+  },
+  "Belgium": {
+   "unspecified (NH-90 sonobuoys, type not stated)": {
+    "first_year": 2024,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://news.belgium.be/fr/marches-publics-pour-la-defense-110",
+    "quote": "achat de bouées acoustiques utilisées sur NH-90 via \"Belgian Military Supply Office\""
+   }
+  },
+  "Germany": {
+   "unspecified (Sonarbojen, types VS-NfD)": {
+    "first_year": 2026,
+    "how": "planned",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.bundestag.de/resource/blob/1244540/to_058.pdf",
+    "quote": "Abschluss eines Vertrages mit einem Volumen von mehr als 25 Mio. Euro im Einzelplan 14; Beschaffung von Sonarbojen"
+   }
+  },
+  "Denmark": {
+   "AN/SSQ-53": {
+    "first_year": 2019,
+    "how": "planned",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.federalregister.gov/documents/2019/12/20/2019-27491/arms-sales-notification",
+    "quote": "Also included are six hundred (600) AN/SSQ-36/53/62 Sonobuoys"
+   },
+   "AN/SSQ-62": {
+    "first_year": 2019,
+    "how": "planned",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.federalregister.gov/documents/2019/12/20/2019-27491/arms-sales-notification",
+    "quote": "Also included are six hundred (600) AN/SSQ-36/53/62 Sonobuoys"
+   }
+  },
+  "Greece": {
+   "AN/SSQ-53": {
+    "first_year": 2019,
+    "how": "planned",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.federalregister.gov/documents/full_text/html/2019/09/25/2019-20838.html",
+    "quote": "One-thousand (1,000) AN/SSQ-36/53/62 Sonobuoys"
+   },
+   "AN/SSQ-62": {
+    "first_year": 2019,
+    "how": "planned",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.federalregister.gov/documents/full_text/html/2019/09/25/2019-20838.html",
+    "quote": "One-thousand (1,000) AN/SSQ-36/53/62 Sonobuoys"
+   }
+  },
+  "France": {
+   "AN/SSQ-62E": {
+    "first_year": 2015,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://fr.openprocurements.com/tender/2015-fourniture-de-bouees-acoustiques-de-type-otan-dicass-ssq-62e/",
+    "quote": "Fourniture de bouées acoustiques de type OTAN «Dicass SSQ 62e»"
+   },
+   "AN/SSQ-53D": {
+    "first_year": 2024,
+    "how": "planned",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.opex360.com/2025/01/30/le-ministere-des-armees-a-commande-plusieurs-centaines-de-bouees-acoustiques-sonoflash-a-thales",
+    "quote": "actives [de type Otan AN/SSQ62E] et passives [de type Otan AN/SSQ 53D ou AN/SSQ 53G], sur une période de cinq ans"
+   },
+   "AN/SSQ-53G": {
+    "first_year": 2025,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://umaritime.com/ultra-maritime-asw-capabilities-france",
+    "quote": "Ultra Maritime will be supplying newly designed and qualified U.S.-built AN/SSQ 62E DICASS and AN/SSQ 53G DIFAR sonobuoys."
+   }
+  }
+ },
+ "aircraft": {
+  "be_nh90": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 2025,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53G",
+       "from": 2026,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://news.belgium.be/fr/marches-publics-pour-la-defense-110",
+        "quote": "achat de bouées acoustiques utilisées sur NH-90 via \"Belgian Military Supply Office\""
+       },
+       "airframe_basis": {
+        "reasoning": "Buoy type and Belgian processor not stated (two sonobuoy VHF receivers via NSPA approved Apr 2026, https://news.belgium.be/fr/marche-public-pour-la-defense-45). BMSO is Belgium's US purchasing channel; the only DIFAR in US production for FMS 2019-2025 was 53G (ERAPSCO FY19-23 IDIQ 36B/53G/62F/101B, https://govtribe.com/award/federal-idv-award/indefinite-delivery-contract-n0001919d0032)."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 2025,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2026,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://news.belgium.be/fr/marches-publics-pour-la-defense-110",
+        "quote": "achat de bouées acoustiques utilisées sur NH-90 via \"Belgian Military Supply Office\""
+       },
+       "airframe_basis": {
+        "reasoning": "Same basis as 53G: type not stated; 62F was the DICASS in US production for FMS 2019-2025 (https://govtribe.com/award/federal-idv-award/indefinite-delivery-contract-n0001919d0032). Alternative if bought commercially: 62E (Dutch/Italian NH90 NFH standard)."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). Belgian NFH had no ASW kit 2013-2025. Dec 2024 Council of Ministers approved NH-90 sonobuoys via BMSO; Apr 2026 two sonobuoy VHF receivers via NSPA. No Belgian document names a variant (FR/NL searches). If types surface, the buy year is 2024, earlier than the 2026 link."
+  },
+  "de_nh90": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 2024,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53G",
+       "from": 2025,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.bundestag.de/resource/blob/1244540/to_058.pdf",
+        "quote": "Beschaffung von Sonarbojen BMF-V 242/2026 VS-NfD"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/fistore/pdf_sample.cfm?FISSYS_RECNO=104&title=Naval-Warfare-Systems-Forecast",
+        "quote": "FLASH is compatible with all NATO-standard sonobuoys and the Thales SonoFlash."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 2024,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2025,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.bundestag.de/resource/blob/1244540/to_058.pdf",
+        "quote": "Beschaffung von Sonarbojen BMF-V 242/2026 VS-NfD"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/fistore/pdf_sample.cfm?FISSYS_RECNO=104&title=Naval-Warfare-Systems-Forecast",
+        "quote": "FLASH is compatible with all NATO-standard sonobuoys and the Thales SonoFlash."
+       }
+      },
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2025,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.bundestag.de/resource/blob/1244540/to_058.pdf",
+        "quote": "Beschaffung von Sonarbojen BMF-V 242/2026 VS-NfD"
+       },
+       "airframe_basis": {
+        "reasoning": "FLASH SONICS type evidence: French DGA buys 62E for 'Atl2 et les hélicoptères de lutte Anti Sous-Marine' (https://fr.openprocurements.com/tender/2017-fourniture-de-bouees-acoustiques-de-type-otan-dicass-ssq-62e-et-sus-mk84/); French NH90 Caïman uses FLASH SONICS like the Sea Tiger. No German purchase of 62E found."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No German source names a sonobuoy variant: Bundeswehr/Marineflieger only say active and passive buoys; German P-8A DSCA notices (2021, 2023, 2026) list no sonobuoys; the Dec 2026 Bundestag 25-Mio-Vorlage 'Beschaffung von Sonarbojen' is VS-NfD. 53G/62F = US FMS production; 62E = French FLASH SONICS practice. SonoFlash link unaffected. NTH Sea Lion: no buoys."
+  },
+  "ger_nh90": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 2024,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53G",
+       "from": 2025,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.bundestag.de/resource/blob/1244540/to_058.pdf",
+        "quote": "Beschaffung von Sonarbojen BMF-V 242/2026 VS-NfD"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/fistore/pdf_sample.cfm?FISSYS_RECNO=104&title=Naval-Warfare-Systems-Forecast",
+        "quote": "FLASH is compatible with all NATO-standard sonobuoys and the Thales SonoFlash."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 2024,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2025,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.bundestag.de/resource/blob/1244540/to_058.pdf",
+        "quote": "Beschaffung von Sonarbojen BMF-V 242/2026 VS-NfD"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/fistore/pdf_sample.cfm?FISSYS_RECNO=104&title=Naval-Warfare-Systems-Forecast",
+        "quote": "FLASH is compatible with all NATO-standard sonobuoys and the Thales SonoFlash."
+       }
+      },
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2025,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.bundestag.de/resource/blob/1244540/to_058.pdf",
+        "quote": "Beschaffung von Sonarbojen BMF-V 242/2026 VS-NfD"
+       },
+       "airframe_basis": {
+        "reasoning": "FLASH SONICS type evidence: French DGA buys 62E for 'Atl2 et les hélicoptères de lutte Anti Sous-Marine' (https://fr.openprocurements.com/tender/2017-fourniture-de-bouees-acoustiques-de-type-otan-dicass-ssq-62e-et-sus-mk84/); French NH90 Caïman uses FLASH SONICS like the Sea Tiger. No German purchase of 62E found."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "Same as de_nh90. KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No German source names a sonobuoy variant: Bundeswehr/Marineflieger only say active and passive buoys; German P-8A DSCA notices (2021, 2023, 2026) list no sonobuoys; the Dec 2026 Bundestag 25-Mio-Vorlage 'Beschaffung von Sonarbojen' is VS-NfD. 53G/62F = US FMS production; 62E = French FLASH SONICS practice. SonoFlash link unaffected. NTH Sea Lion: no buoys."
+  },
+  "dk_mh-60r": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 2022,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53G",
+       "from": 2023,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.federalregister.gov/documents/2019/12/20/2019-27491/arms-sales-notification",
+        "quote": "Also included are six hundred (600) AN/SSQ-36/53/62 Sonobuoys"
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2026/03/53G-US.pdf",
+        "quote": "This is the recommended DIFAR sonobuoy for international customers flying P-8A and MA-60R aircraft."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 2022,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2023,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.federalregister.gov/documents/2019/12/20/2019-27491/arms-sales-notification",
+        "quote": "Also included are six hundred (600) AN/SSQ-36/53/62 Sonobuoys"
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62F.pdf",
+        "quote": "This is the recommended DICASS sonobuoy for international customers flying P-8A and MH-60R aircraft."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "usn_ssq-77",
+     "keep_original_until": 2015,
+     "variants": []
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). DSCA 19-44 and Danish FMI (2020: 'sonarer, sonarbøjer og torpedoer', FMS case, deliveries 2023-2026, https://www.fmi.dk/da/nyheder/2020/sonarer-og-torpedoer-til-seahawk-helikopterne) give the family only. 53G/62F were the only 53/62 variants in US production 2019-2023 (https://govtribe.com/award/federal-idv-award/indefinite-delivery-contract-n0001919d0032), so near-certain, but variant not named = lead under rule 3. If KOU is applied without the leads the aircraft has no DIFAR/DICASS; author's call. 2025 DSCA (3 more MH-60R) and Dec 2025 P-8A notices list no sonobuoys. usn_ssq-77: no Danish VLAD buy (not in DSCA list); FI 1997: 'The US Navy is the only know user of the SSQ-77A/Bs' (https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888); rule 4 also ends the 1980 original before 2016."
+  },
+  "fr_as_332f": {
+   "proposals": [
+    {
+     "replaces": "usn_ssq-41",
+     "keep_original_until": null,
+     "variants": []
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No variant proposed: no operator dropped or processed sonobuoys from the AS 332F (Chile: HELRAS dipping sonar + torpedoes). No French purchase of any SSQ-41 variant found; stock SSQ-41 store has no airframe support."
+  },
+  "fr_as_532sc": {
+   "proposals": [
+    {
+     "replaces": "usn_ssq-41",
+     "keep_original_until": null,
+     "variants": []
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No variant proposed: Eurocopter ASW package = dipping sonar + torpedoes (UAE FLASH, Chile HELRAS); no sonobuoy processing found. No French SSQ-41-family purchase found."
+  },
+  "fr_ec_725": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 2012,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 2024,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.opex360.com/2025/01/30/le-ministere-des-armees-a-commande-plusieurs-centaines-de-bouees-acoustiques-sonoflash-a-thales",
+        "quote": "passives [de type Otan AN/SSQ 53D ou AN/SSQ 53G], sur une période de cinq ans"
+       },
+       "airframe_basis": {
+        "reasoning": "Proposal only: brochure lists 'a sonar, a sonobuoy dispenser' (https://www.aviatorsdatabase.com/wp-content/uploads/2013/07/The-Tiger-HAP-is-an-air.pdf) but no processor; no buoy types ever named for an ASW Caracal."
+       }
+      },
+      {
+       "variant": "AN/SSQ-53G",
+       "from": 2025,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://umaritime.com/ultra-maritime-asw-capabilities-france",
+        "quote": "U.S.-built AN/SSQ 62E DICASS and AN/SSQ 53G DIFAR sonobuoys"
+       },
+       "airframe_basis": {
+        "reasoning": "Same as 53D: proposed airframe, processor not specified."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 2014,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2015,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://fr.openprocurements.com/tender/2015-fourniture-de-bouees-acoustiques-de-type-otan-dicass-ssq-62e/",
+        "quote": "Fourniture de bouées acoustiques de type OTAN «Dicass SSQ 62e»"
+       },
+       "airframe_basis": {
+        "reasoning": "Proposed airframe, processor not specified. French ASW helicopters use the DGA buoys ('Atl2 et les hélicoptères de lutte Anti Sous-Marine', https://fr.openprocurements.com/tender/2017-fourniture-de-bouees-acoustiques-de-type-otan-dicass-ssq-62e-et-sus-mk84/) but the EC725 was never one of them."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "usn_ssq-41",
+     "keep_original_until": null,
+     "variants": []
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). Nation taken as France (fr_ sheet); Poland, the only planned ASW customer (2015, never contracted), not researched for buoys. France bought 62E from 2015 (2017 spec 'dicass ssq 62e FR Mod1'); its passive buoys 2017-2018 were UK SSQ-906 LOFAR / SSQ-955 HIDAR (https://fr.openprocurements.com/tender/2018-fourniture-de-bouees-acoustiques-actives-et-passives-aerolargables-referencees-otan-notamment-d/), so a French US-type DIFAR appears only 2024-2025: gap 2013-2023. Stock SSQ-41: no link to this airframe."
+  },
+  "gre_hu_16b": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": []
+    },
+    {
+     "replaces": "usn_ssq-53",
+     "keep_original_until": 1983,
+     "variants": []
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No Greek source names any sonobuoy for the HU-16B (Greek HAF/Ptisi/el.wikipedia searched in prior pass; no Greek MAP/procurement record found). SSQ-41A (spec MIL-S-22793C 1971) and 41B (intro year not found) have no Greek link, so the unlettered SSQ-41 stays. usn_ssq-53: rule 4 ends the original at 1983 (53B 1984; 53A shares the store); no DIFAR processor known on the HU-16B, so no variant."
+  },
+  "hn_mh-60r": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 2023,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53G",
+       "from": 2024,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.federalregister.gov/documents/full_text/html/2019/09/25/2019-20838.html",
+        "quote": "One-thousand (1,000) AN/SSQ-36/53/62 Sonobuoys"
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2026/03/53G-US.pdf",
+        "quote": "This is the recommended DIFAR sonobuoy for international customers flying P-8A and MA-60R aircraft."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 2023,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2024,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.federalregister.gov/documents/full_text/html/2019/09/25/2019-20838.html",
+        "quote": "One-thousand (1,000) AN/SSQ-36/53/62 Sonobuoys"
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62F.pdf",
+        "quote": "This is the recommended DICASS sonobuoy for international customers flying P-8A and MH-60R aircraft."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). DSCA 19-39 names the family only; no Greek-language source (ΓΕΝ, press, 'ηχοσημαντήρες') names a variant. 53G/62F were the only 53/62 variants in US production 2019-2023 (https://govtribe.com/award/federal-idv-award/indefinite-delivery-contract-n0001919d0032); lead under rule 3. Older MH-60R-capable variants (53D/E, 62C per US Navy GoA EIS 2011, https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf) have no Greek purchase record."
+  },
+  "mm_br1150": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": []
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": null,
+     "variants": []
+    },
+    {
+     "replaces": "usn_ssq-53",
+     "keep_original_until": 1983,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2017,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.difesa.it/assets/allegati/1259/8101ee49-ef73-4f9a-b475-0a58e0a24b97.pdf",
+        "quote": "Fornitura di Boe Sonore Passive AN/SSQ-53F ... per elicotteri SH90A"
+       },
+       "airframe_basis": {
+        "reasoning": "No DIFAR processor sourced for Italian Atlantics; ALCO added 'nuovi sensori acustici' (unspecified, https://www.giorgiociarini.it/index.php/reports-summary.html?catid=8:portfolio&id=229:atlantic-aeronautica-militare-farewell&view=article). Italian 53F buys were for SH-90A/NH-90 helicopters."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "usn_ssq-62",
+     "keep_original_until": 1994,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2018,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.difesa.it/SGD-DNA/Staff/DT/NAVARM/Documents/indaginidimercato/boesonore.pdf",
+        "quote": "Boe Sonore Attive tipo AN/SSQ-62E NUC 5845-01-456-1317"
+       },
+       "airframe_basis": {
+        "reasoning": "Italian pilot memoir: active buoys giving 'direzione e distanza' (DICASS-like, type unnamed, https://www.giorgiociarini.it/index.php/reports-summary.html?catid=8:portfolio&id=229:atlantic-aeronautica-militare-farewell&view=article); no DICASS processor sourced. Italian 62E buys were for NH-90."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No Italian purchase of SSQ-41A/41B or 47B found (Italian-language searches: difesa.it, Navarm, Gazzetta, Atlantic pages), so the unlettered 41/47 stay (47B shares usn_ssq-47). Stock 53/62: rule 4 ends the originals at 1983 (53B 1984; 53A shares usn_ssq-53) and 1994 (62C; 62B year not found). Italy's first documented lettered DIFAR/DICASS are 53F (2017) / 62E (2018), bought for helicopters, after the Atlantic retired (Nov 2017): leads only."
+  },
+  "mm_s-2f_tracker": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": []
+    },
+    {
+     "replaces": "usn_ssq-41",
+     "keep_original_until": null,
+     "variants": []
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No variant proposed. No Italian SSQ-41A/41B purchase found, and an Italian S2F/Atlantic pilot says Jezebel (LOFAR) equipment was new on the Atlantic and absent on the S2F (https://www.giorgiociarini.it/index.php/reports-summary.html?catid=8:portfolio&id=229:atlantic-aeronautica-militare-farewell&view=article), so no LOFAR processor supports any SSQ-41 variant on Italian Trackers."
+  },
+  "mm_sh-3": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": []
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": null,
+     "variants": []
+    },
+    {
+     "replaces": "usn_ssq-41",
+     "keep_original_until": null,
+     "variants": []
+    },
+    {
+     "replaces": "usn_ssq-53",
+     "keep_original_until": 1983,
+     "variants": []
+    },
+    {
+     "replaces": "usn_ssq-62",
+     "keep_original_until": 1994,
+     "variants": []
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No variant proposed: no Italian source names a sonobuoy, receiver or processor for the 1969 ASH-3D, and no Italian purchase of any SSQ-41/47/53/62 variant before 2017 was found. Stock 53/62 KOU follow rule 4 only (53B 1984, 53A shares usn_ssq-53; 62C 1995)."
+  },
+  "mm_sh-3_91": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": []
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": null,
+     "variants": []
+    },
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1990,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2017,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.difesa.it/assets/allegati/1259/8101ee49-ef73-4f9a-b475-0a58e0a24b97.pdf",
+        "quote": "Fornitura di Boe Sonore Passive AN/SSQ-53F ... per elicotteri SH90A"
+       },
+       "airframe_basis": {
+        "reasoning": "Italian SH-3H/AQS-18A sonobuoy processor not sourced; the Italian 53F buys were for SH-90A/NH-90, after the SH-3H left ASW."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 1994,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2018,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.difesa.it/SGD-DNA/Staff/DT/NAVARM/Documents/indaginidimercato/boesonore.pdf",
+        "quote": "Boe Sonore Attive tipo AN/SSQ-62E NUC 5845-01-456-1317"
+       },
+       "airframe_basis": {
+        "reasoning": "As for 53F: buy was for NH-90; no SH-3H DICASS processor sourced."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 1990,
+     "variants": []
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No Italian buy of 53B/D/E, 62B/C/D or 77A/B found for 1991-2016. SSQ-77: FI (Nov 1997) says 'The US Navy is the only know user of the SSQ-77A/Bs' (https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888), so rule 1 fails for Italy. 53 KOU 1990 = never offered (53B existed 1984); 62 kept to 1994 (62C 1995; 62B year not found)."
+  },
+  "nl_nh90": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 2009,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2010,
+       "status": "lead",
+       "nation_basis": {
+        "source": null,
+        "quote": "not found: no Dutch purchase of any SSQ-53 variant found (Defensie, Kamerstukken, TenderNed searched)"
+       },
+       "airframe_basis": {
+        "reasoning": "Dutch and Italian NFH share Leonardo's OTS-90 acoustic system: 'originally providing the OTS-90 acoustic system for Italian and Dutch NH90' (https://www.leonardo.com/en/press-release-detail/-/detail/leonardo-forms-partnerships-with-ultra-css-and-l3-technologies-to-offer-complete-next-gen-acoustic-sensor-system-for-anti-submarine-warfare). Italian Navy: its 53F/62E/36B buoys 'sono omologate e qualificate per interfacciarsi con il sonar di bordo' of the NH-90 (https://www.difesa.it/assets/allegati/52769/20220705_30_boe_sonore.2024.06.18.10.40.28.303.pdf)."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 2009,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2010,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+        "quote": "has been bought by customers that include the USA, Australia, Canada, Japan, the Netherlands, and Spain"
+       },
+       "airframe_basis": {
+        "reasoning": "Dutch and Italian NFH share Leonardo's OTS-90 acoustic system: 'originally providing the OTS-90 acoustic system for Italian and Dutch NH90' (https://www.leonardo.com/en/press-release-detail/-/detail/leonardo-forms-partnerships-with-ultra-css-and-l3-technologies-to-offer-complete-next-gen-acoustic-sensor-system-for-anti-submarine-warfare). Italian Navy: its 53F/62E/36B buoys 'sono omologate e qualificate per interfacciarsi con il sonar di bordo' of the NH-90 (https://www.difesa.it/assets/allegati/52769/20220705_30_boe_sonore.2024.06.18.10.40.28.303.pdf). Dutch NH90 buoys 'zenden ... onder water geluidsgolven uit' (active, https://magazines.defensie.nl/allehens/2017/12/02_fost)."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). 62E: Dutch purchase year not found (DID list c.2015; may date from P-3C era); 'from' = Dutch NFH service start. Airframe step is a two-source chain (shared OTS-90 + Italian NH-90 qualification). 53F stays a lead: Italy qualified it for the same system, but no Dutch buy found."
+  },
+  "spa_p-3a": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": 1972,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41B",
+       "from": 1973,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.revistaejercitos.com/articulos/hacia-una-nueva-patrulla-maritima-en-espana/",
+        "quote": "las sonoboyas de entonces, las pasivas SSQ-41B y el seguimiento con las activas SSQ-47B RO"
+       },
+       "airframe_basis": {
+        "source": "https://www.revistaejercitos.com/articulos/hacia-una-nueva-patrulla-maritima-en-espana/",
+        "quote": "procesador acústico de sonoboyas AQA-5(V), que en el lote inicial solo podían operar con 4 sonoboyas simultáneamente"
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 1997,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 1999,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+        "quote": "has been bought by customers that include the USA, Australia, Canada, Japan, the Netherlands, and Spain"
+       },
+       "airframe_basis": {
+        "source": "https://www.revistaejercitos.com/articulos/hacia-una-nueva-patrulla-maritima-en-espana/",
+        "quote": "SPAS-4A ... con capacidad de procesar 4 sonoboyas activas o pasivas simultáneamente, generar las órdenes para los modelos de sonoboyas más modernos"
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "usn_ssq-53",
+     "keep_original_until": 1972,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53B",
+       "from": 1988,
+       "status": "lead",
+       "nation_basis": {
+        "source": null,
+        "quote": "not found: no Spanish 53B buy; Forecast only lists Spain among AQA-7 P-3 operators (https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1292)"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=87",
+        "quote": "used in conjunction with the SSQ-53B DIFAR sonobuoy"
+       }
+      },
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 1997,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-1997-15716",
+        "quote": "Reposición de sonoboyas AN/SSQ-53D y AN/SSQ-47B."
+       },
+       "airframe_basis": {
+        "source": "https://www.revistaejercitos.com/articulos/hacia-una-nueva-patrulla-maritima-en-espana/",
+        "quote": "se reducía a 8 al procesar en modo direccional con las más modernas sonoboyas AN/SSQ-53 DIFAR"
+       }
+      },
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2003,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2003-265014",
+        "quote": "Descripción del objeto: Adquisición sonoboyas tipo SSQ-53F."
+       },
+       "airframe_basis": {
+        "source": "https://www.revistaejercitos.com/articulos/hacia-una-nueva-patrulla-maritima-en-espana/",
+        "quote": "se reducía a 8 al procesar en modo direccional con las más modernas sonoboyas AN/SSQ-53 DIFAR"
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). Buyer of 53D/47B (1997) and 53F (2003) was the Ejército del Aire, whose only sonobuoy user was the P-3; 2000-2006 buys of 'diversos tipos' (Ultra/Sparton) name no types. 41B 'from' 1973 = P-3A start; the source dates it only to the P-3A era (strict: 1979, LOFAR batch). The same source puts SSQ-47B in P-3A use, earlier than the 1997 link. Conflicts: Revista says the P-3B's AQA-7(V)2 'carecía de la funcionalidad de generar órdenes para ... AN/SSQ-62 DICASS', contradicting the 62B-from-1988 link; FI 1997 says the USN is the only SSQ-77A/B user, contradicting the 77A link. 62E year: Spanish buy year not found, uses 62E's own 1999; 1998 has no sourced DICASS."
+  },
+  "spa_sh-60b": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1987,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53B",
+       "from": 1988,
+       "status": "lead",
+       "nation_basis": {
+        "source": null,
+        "quote": "not found: no Spanish 53B purchase found"
+       },
+       "airframe_basis": {
+        "reasoning": "53B was the US Navy DIFAR from 1984 and the Spanish Block 0 SH-60B is 'virtually identical' to the US SH-60B (UYS-1); no source names 53B for it."
+       }
+      },
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 1997,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-1997-15716",
+        "quote": "Reposición de sonoboyas AN/SSQ-53D y AN/SSQ-47B."
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft"
+       }
+      },
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2003,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2003-265014",
+        "quote": "Descripción del objeto: Adquisición sonoboyas tipo SSQ-53F."
+       },
+       "airframe_basis": {
+        "source": "https://www.militaryaerospace.com/uncrewed/article/16715282/navy-makes-order-of-submarine-hunting-sonobuoys-for-helicopters-and-patrol-aircraft",
+        "quote": "the SH-60 Seahawk helicopter carry the AN/SSQ-53F sonobuoy, which can be deployed from altitudes between 40 and 30,000 feet"
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 1994,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 1999,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+        "quote": "has been bought by customers that include the USA, Australia, Canada, Japan, the Netherlands, and Spain"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft"
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 1987,
+     "variants": []
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). Processor UYS-1 (Revista Ejércitos). NTSP 1998 lists DIFAR as 53D/E and DICASS as 62B/C/D/E for SH-60B/F. Nation basis for 53D/53F is the Air Force BOE buys (nation level); the 53F airframe quote is a 2013 statement about the 'SH-60 Seahawk' family. 62E caveat: El Confidencial (2020) says 'los nuevos modelos de sonoboyas digitales activas (DICASS) no se pueden controlar con los procesadores de los Bravo' and 62E is 'all-digital' (https://www.militaryaerospace.com/sensors/article/14210969/anti-submarine-warfare-sonobuoys-sonar), though 'factory-configurable to AN/SSQ-62D or 62B standards'. 62 kept to 1994 (62C 1995; 62B year not found); no Spanish 62B/C/D buy found. SSQ-77: FI 1997 'US Navy is the only know user of the SSQ-77A/Bs' (https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888): rule 1 fails, recommend dropping. 62F/53G (DSCA 2022, for MH-60R) not proposed: no SH-60B support, 62F matches the El Confidencial warning."
+  },
+  "spa_sh-60bv1": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1987,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53B",
+       "from": 1988,
+       "status": "lead",
+       "nation_basis": {
+        "source": null,
+        "quote": "not found: no Spanish 53B purchase found"
+       },
+       "airframe_basis": {
+        "reasoning": "53B was the US Navy DIFAR from 1984 and the Spanish Block 0 SH-60B is 'virtually identical' to the US SH-60B (UYS-1); no source names 53B for it."
+       }
+      },
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 1997,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-1997-15716",
+        "quote": "Reposición de sonoboyas AN/SSQ-53D y AN/SSQ-47B."
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft"
+       }
+      },
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2003,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2003-265014",
+        "quote": "Descripción del objeto: Adquisición sonoboyas tipo SSQ-53F."
+       },
+       "airframe_basis": {
+        "source": "https://www.militaryaerospace.com/uncrewed/article/16715282/navy-makes-order-of-submarine-hunting-sonobuoys-for-helicopters-and-patrol-aircraft",
+        "quote": "the SH-60 Seahawk helicopter carry the AN/SSQ-53F sonobuoy, which can be deployed from altitudes between 40 and 30,000 feet"
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 1994,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 1999,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+        "quote": "has been bought by customers that include the USA, Australia, Canada, Japan, the Netherlands, and Spain"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft"
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 1987,
+     "variants": []
+    }
+   ],
+   "notes": "Treated as identical to spa_sh-60b. KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). Processor UYS-1 (Revista Ejércitos). NTSP 1998 lists DIFAR as 53D/E and DICASS as 62B/C/D/E for SH-60B/F. Nation basis for 53D/53F is the Air Force BOE buys (nation level); the 53F airframe quote is a 2013 statement about the 'SH-60 Seahawk' family. 62E caveat: El Confidencial (2020) says 'los nuevos modelos de sonoboyas digitales activas (DICASS) no se pueden controlar con los procesadores de los Bravo' and 62E is 'all-digital' (https://www.militaryaerospace.com/sensors/article/14210969/anti-submarine-warfare-sonobuoys-sonar), though 'factory-configurable to AN/SSQ-62D or 62B standards'. 62 kept to 1994 (62C 1995; 62B year not found); no Spanish 62B/C/D buy found. SSQ-77: FI 1997 'US Navy is the only know user of the SSQ-77A/Bs' (https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888): rule 1 fails, recommend dropping. 62F/53G (DSCA 2022, for MH-60R) not proposed: no SH-60B support, 62F matches the El Confidencial warning."
+  },
+  "spa_sh-60b_block1": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 2001,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 2002,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-1997-15716",
+        "quote": "Reposición de sonoboyas AN/SSQ-53D y AN/SSQ-47B."
+       },
+       "airframe_basis": {
+        "source": "https://www.revistaejercitos.com/articulos/hacia-una-nueva-patrulla-maritima-en-espana/",
+        "quote": "dando lugar al SPAS-8B, de 8 canales, en reemplazo del UYS-1 y emulando y mejorando las capacidades de este"
+       }
+      },
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2003,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2003-265014",
+        "quote": "Descripción del objeto: Adquisición sonoboyas tipo SSQ-53F."
+       },
+       "airframe_basis": {
+        "source": "https://www.revistaejercitos.com/articulos/hacia-una-nueva-patrulla-maritima-en-espana/",
+        "quote": "dando lugar al SPAS-8B, de 8 canales, en reemplazo del UYS-1 y emulando y mejorando las capacidades de este"
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 2001,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2002,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+        "quote": "has been bought by customers that include the USA, Australia, Canada, Japan, the Netherlands, and Spain"
+       },
+       "airframe_basis": {
+        "reasoning": "SPAS-8B emulates UYS-1 (Revista Ejércitos), but El Confidencial (2020) says new digital DICASS models cannot be controlled by the 'Bravo' processors (https://www.elconfidencial.com/tecnologia/2020-11-02/polemica-compra-espana-helicopteros-antisubmarinos_2815080); 62E is 'all-digital' (https://www.militaryaerospace.com/sensors/article/14210969/anti-submarine-warfare-sonobuoys-sonar)."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 2001,
+     "variants": []
+    }
+   ],
+   "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). Second-series SH-60B (Oct 2002) got SAES SPAS-8B; SAES confirms SPAS on Armada SH-60B LAMPS (https://www.infodefensa.com/texto-diario/mostrar/3146159/saes-suministra-subsistemas-acusticos-nuevos-c-295-armada-chile). 53D/53F airframe step = SPAS-8B emulates UYS-1, whose DIFAR use is in NTSP 1998 (53D/E) and MilAero 2013 ('SH-60 Seahawk ... carry the AN/SSQ-53F'); weaker chain than Block 0. No Spanish buy of 62B/C/D found, so no sourced DICASS for this sheet. SSQ-77: rule 1 fails (FI 1997: USN only known VLAD user); recommend dropping. 53G/62F (DSCA 2022, MH-60R) not proposed."
+  },
+  "spa_sh-60bv1_block1": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 2001,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53D",
+       "from": 2002,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-1997-15716",
+        "quote": "Reposición de sonoboyas AN/SSQ-53D y AN/SSQ-47B."
+       },
+       "airframe_basis": {
+        "source": "https://www.revistaejercitos.com/articulos/hacia-una-nueva-patrulla-maritima-en-espana/",
+        "quote": "dando lugar al SPAS-8B, de 8 canales, en reemplazo del UYS-1 y emulando y mejorando las capacidades de este"
+       }
+      },
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2003,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2003-265014",
+        "quote": "Descripción del objeto: Adquisición sonoboyas tipo SSQ-53F."
+       },
+       "airframe_basis": {
+        "source": "https://www.revistaejercitos.com/articulos/hacia-una-nueva-patrulla-maritima-en-espana/",
+        "quote": "dando lugar al SPAS-8B, de 8 canales, en reemplazo del UYS-1 y emulando y mejorando las capacidades de este"
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 2001,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62E",
+       "from": 2002,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+        "quote": "has been bought by customers that include the USA, Australia, Canada, Japan, the Netherlands, and Spain"
+       },
+       "airframe_basis": {
+        "reasoning": "SPAS-8B emulates UYS-1 (Revista Ejércitos), but El Confidencial (2020) says new digital DICASS models cannot be controlled by the 'Bravo' processors (https://www.elconfidencial.com/tecnologia/2020-11-02/polemica-compra-espana-helicopteros-antisubmarinos_2815080); 62E is 'all-digital' (https://www.militaryaerospace.com/sensors/article/14210969/anti-submarine-warfare-sonobuoys-sonar)."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 2001,
+     "variants": []
+    }
+   ],
+   "notes": "Treated as identical to spa_sh-60b_block1. KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). Second-series SH-60B (Oct 2002) got SAES SPAS-8B; SAES confirms SPAS on Armada SH-60B LAMPS (https://www.infodefensa.com/texto-diario/mostrar/3146159/saes-suministra-subsistemas-acusticos-nuevos-c-295-armada-chile). 53D/53F airframe step = SPAS-8B emulates UYS-1, whose DIFAR use is in NTSP 1998 (53D/E) and MilAero 2013 ('SH-60 Seahawk ... carry the AN/SSQ-53F'); weaker chain than Block 0. No Spanish buy of 62B/C/D found, so no sourced DICASS for this sheet. SSQ-77: rule 1 fails (FI 1997: USN only known VLAD user); recommend dropping. 53G/62F (DSCA 2022, MH-60R) not proposed."
+  }
+ }
+}

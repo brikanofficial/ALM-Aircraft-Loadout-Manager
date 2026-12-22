@@ -1,0 +1,2668 @@
+{
+ "_doc": {
+  "scope": "US Navy aircraft (batch V1). Nation = United States, which developed and bought every AN/SSQ variant listed, so no licence fields apply.",
+  "keep_original_until": "Last year the unlettered original is offered for that link: the year before the first lettered variant (sourced or lead) became available to this aircraft. A value below the aircraft's service year means the original should not be offered at all (the aircraft postdates it). Variants 41A, 47B, 53A, 62A and 77A share the original's game store, so only variants with their own store change the loadout. If the author applies only 'sourced' variants, keep the original link wherever the following years are covered only by leads.",
+  "from": "Year the variant became usable on the aircraft: the later of the variant's first US delivery/service year and the aircraft's own capability year. Where the airframe evidence is dated later (e.g. a 1998 or 2013 document), it is treated as proof of compatibility, not of first use; such cases carry a note.",
+  "status": "sourced = US procurement sourced AND a source names this airframe (or its processor) with the variant, or lists the airframe in a document specific to that variant. lead = variant inferred as the then-current production model of a family the airframe is sourced for.",
+  "extra_keys": "Variant entries add 'store' (game store from variant_catalog; null = no store) and an optional 'note'.",
+  "catalog_discrepancies": [
+   "SSQ-53B: court record shows Hermes deliveries from about Aug 1981; catalog says test 1983 / service 1984.",
+   "SSQ-53D: FY89 contract, deliveries from about Nov 1989; catalog says 1991.",
+   "SSQ-53A: pilot production FY74 (catalog year null).",
+   "SSQ-62B: deliveries about 1981-82 (catalog year null).",
+   "SSQ-41B: produced 1975-1982 per Russian Wikipedia/ZVO (catalog year null).",
+   "SSQ-47B: existed by 1975 (manual) (catalog year null).",
+   "SSQ-77C: first explicit award March 2004 (catalog year null).",
+   "SSQ-62A: exists (Magnavox deliveries 1981-93) but is missing from the catalog; no store.",
+   "SSQ-53E / SSQ-62C: a court filing lists deliveries from about Dec 1992 / Feb 1992, conflicting with the Navy budget (53E ECP FY97) and Forecast International (62C service 1995); budget/FI dates kept."
+  ]
+ },
+ "nation_procurement": {
+  "SSQ-41": {
+   "first_year": 1965,
+   "how": "bought",
+   "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+   "quote": "In 1965, the A-size AN/SSQ-41, an improved passive, omnidirectional LOFAR (10-6000 hertz) sonobuoy replaced both the AN/SSQ-23 Julie sonobuoy",
+   "note": "Original 4-element-array LOFAR. Store usn_ssq-41.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-41A": {
+   "first_year": 1971,
+   "how": "bought",
+   "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+   "quote": "Military Specification Sonobuoy AN/SSQ-41A, MIL-S-22793C(AS), 1971.",
+   "note": "Year = date of the 41A military specification (revision C), so it existed by 1971; introduction year not found. Shares store usn_ssq-41.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-41B": {
+   "first_year": 1975,
+   "how": "bought",
+   "source": "https://ru.wikipedia.org/wiki/AN/SSQ-41",
+   "quote": "Модификация SSQ-41B производилась в 1975—1982 годах.",
+   "note": "Russian Wikipedia (citing Zarubezhnoye Voyennoye Obozreniye 1993 No.8): 41B produced 1975-1982. FAS: 'produced in large numbers for the US Navy'. New 41B NSNs were still created in 1987 (Raytheon), so production ran past 1982. Store usn_ssq-41b.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-47": {
+   "first_year": null,
+   "how": "bought",
+   "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+   "quote": "The B-size AN/SSQ-15 was replaced in the late 1960s by the lighter A-size AN/SSQ-47 range-only active sonobuoy",
+   "note": "Only 'late 1960s' found; no exact year. Store usn_ssq-47.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-47B": {
+   "first_year": 1975,
+   "how": "bought",
+   "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+   "quote": "Tech Manual Operating Instructions Sonobuoy AN/SSQ-47B, NAVAIR 16-30SSQ47-100, 1975.",
+   "note": "Existed by 1975 (manual date); introduction year not found. FAS: 47B 'is the predecessor of the AN/SSQ-62 family'. Shares store usn_ssq-47.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-53": {
+   "first_year": 1968,
+   "how": "bought",
+   "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+   "quote": "production of the SSQ-53 sonobuoy first occurring in Fiscal Year 1968",
+   "note": "Joint stipulation of facts (US Government and Sparton), Sparton v. United States. Sparton third-source contract N00019-69-C-0465 awarded 5 March 1969. Catalog uses 1969.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-53A": {
+   "first_year": 1974,
+   "how": "bought",
+   "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+   "quote": "a specification and nomenclature change (from SSQ-53 to SSQ-53A) and the commencement of pilot production in FY74",
+   "note": "Sparton's proposed findings citing Navy records (dual-depth ECP of 1971, 300 test buoys delivered April-June 1972). 53A manual dated Dec 1975 (Holler). Magnavox 53A deliveries ran to about Oct 1985. Catalog year was null. Shares store usn_ssq-53.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-53B": {
+   "first_year": 1981,
+   "how": "bought",
+   "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+   "quote": "the SSQ-53B infringing sonobuoy delivery market was a one party (Hermes) market with the infringing period being from approximately August 1981",
+   "note": "Joint stipulation: 53B bought from Hermes under contract N00019-76-C-0507; later Hazeltine (1982-83), Rockwell (1984-85) and Hermes (to Dec 1989). Catalog has test 1983 / service 1984 from a Chinese review ('53B 于 1984 年开始装备'); the court record shows deliveries from about 1981. Store usn_ssq-53b.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-53D": {
+   "first_year": 1989,
+   "how": "bought",
+   "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+   "quote": "The Navy procured AN/SSQ-53D sonobuoy from Magnavox ... under each of three contracts: N00163-89-C-0012, N00163-90-C-0003 and N00163-91-C-0081",
+   "note": "FY89 contract; Sparton's proposed findings give 53D deliveries from about November 1989. Catalog uses 1991 (Chinese review 'entered service 1991'); Russian Wikipedia says produced from 1989. Store usn_ssq-53d.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-53E": {
+   "first_year": 1997,
+   "how": "bought",
+   "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+   "quote": "FY97 contracts were awarded to Hermes (17,843), Sparton (6,556) and Raytheon (3,717) for a total quantity of 28,116 AN/SSQ-53E's.",
+   "note": "Contracts April-May 1997; first deliveries Sept 1998-Jan 1999 (same exhibit). Fleet availability used for aircraft: 1998. A court filing also lists Magnavox/Hermes 'SSQ-53E' deliveries from about Dec 1992; this conflicts with the Navy budget (53E ECP developed in FY97), so the budget date is kept. No game store.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-53F": {
+   "first_year": 2000,
+   "how": "bought",
+   "source": "https://www.globalsecurity.org/military/library/budget/fy2002/navy/opnba3_fy02pb.pdf",
+   "quote": "A new configuration combining the functions of the AN/SSQ-53 and AN/SSQ-57 was procured (AN/SSQ-53F).",
+   "note": "FY00 contract (Sparton 11,941; USSI 31,184) per the FY2002 Navy budget (June 2001). First delivery date not found. Store usn_ssq-53f.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-53G": {
+   "first_year": 2015,
+   "how": "bought",
+   "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+   "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2",
+   "note": "April 2015 order for P-8A Increment 2 IOC training buoys; first production order FY17 (April 2017, USAspending). Store usn_ssq-53g.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-53H": {
+   "first_year": 2024,
+   "how": "bought",
+   "source": "https://umaritime.com/ultra-maritime-receives-99-million-other-transaction-agreement-from-u-s-navy-for-q53h-sonobuoys",
+   "quote": "for the AN/SSQ-53H Sonobuoy Low Rate Initial Production (LRIP)",
+   "note": "LRIP awards Sept-Oct 2024 (Ultra Maritime, Sparton); production delivery order June 2025. Delivery dates not found. Store usn_ssq-53h.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-62": {
+   "first_year": 1980,
+   "how": "bought",
+   "source": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-62.htm",
+   "quote": "In June 1980 the Navy granted Approval for Service Use (ASU) for two advanced sonobuoys.",
+   "note": "Raytheon SSQ-62 contracts FY77/FY79/FY81 (court joint stipulation). Store usn_ssq-62.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-62A": {
+   "first_year": 1981,
+   "how": "bought",
+   "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+   "quote": "the SSQ-62A infringing sonobuoy delivery market was a one party (Magnavox) market with the infringing period being from approximately August 1981",
+   "note": "NOT IN THE CATALOG and no game store. Magnavox 62A deliveries about Aug 1981 to July 1993. Holler also shows an 'AN/SSQ-62/62A' figure. If added, it would share store usn_ssq-62.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-62B": {
+   "first_year": 1981,
+   "how": "bought",
+   "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+   "quote": "the SSQ-62B infringing sonobuoy delivery market ... was essentially a one party (Raytheon) market with the infringing period being from approximately 1981-82",
+   "note": "Same passage: Magnavox 62B deliveries from about April 1982 to Oct 1993. Joint stipulation: Raytheon supplied SSQ-62 and 62B under contracts N00019-77-C-0224, -79-C-0220, -81-C-0346. Catalog year was null. Store usn_ssq-62b.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-62C": {
+   "first_year": 1995,
+   "how": "bought",
+   "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=433",
+   "quote": "This version completed development in 1994 and entered service in 1995.",
+   "note": "Development contracts late 1991 (FI). A court filing lists Magnavox 62C deliveries from about Feb 1992 (probably development/qualification units); FI service year kept. Store usn_ssq-62c.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-62D": {
+   "first_year": 1996,
+   "how": "bought",
+   "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+   "quote": "AN/SSQ-62D w/SLC 13,296 $938.69 NSWC CRANE 6/95 C/FFP SPARTON, FL 8/96 5/97",
+   "note": "FY94 lot: contract Aug 1996, first delivery May 1997 (fleet availability used: 1997). Store usn_ssq-62d.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-62E": {
+   "first_year": 1998,
+   "how": "bought",
+   "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+   "quote": "AN/SSQ-62E w/SLC* 21,461 $918.06 NSWC CRANE 10/97 C/FFP RAYTHEON, IN 2/98 * 8/99",
+   "note": "FY98 contracts Feb 1998; first deliveries June-Aug 1999 (fleet availability used: 1999). Store usn_ssq-62e.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-62F": {
+   "first_year": 2015,
+   "how": "bought",
+   "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+   "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2",
+   "note": "April 2015 P-8A Inc 2 training order; first production delivery order Nov 2016 (FY17). Store usn_ssq-62f.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-62G": {
+   "first_year": 2024,
+   "how": "bought",
+   "source": "https://umaritime.com/next-generation-sonobuoys-ordered-by-us-navy",
+   "quote": "awarded a Sole Sourced Firm Fixed Priced contract in the amount of $49,000,000.00 for the AN/SSQ-62G Sonobuoy Low Rate Initial Production (LRIP)",
+   "note": "LRIP 29 July 2024; production delivery order Oct 2025. Store usn_ssq-62g.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-77": {
+   "first_year": 1978,
+   "how": "tested",
+   "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+   "quote": "the procurement of nearly 2,000 Service Test Models (STMs) of the SSQ-77 for OPEVAL in FY78",
+   "note": "ASU June 1980 (FAS); Hazeltine VLAD deliveries from about Sept 1980 (court filing). Store usn_ssq-77 (catalog: likely represents 77A).",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-77A": {
+   "first_year": 1981,
+   "how": "bought",
+   "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+   "quote": "VLAD was produced as the AN/SSQ-77A in 1981",
+   "note": "Court filing: Magnavox/Sippican 77A deliveries from about Dec 1980; Navy still refurbishing 'AN/SSQ-77A(CZ)' buoys in 2003 (SAM notice N0016403R6729). Shares store usn_ssq-77.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-77B": {
+   "first_year": 1990,
+   "how": "bought",
+   "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+   "quote": "FY90 SSQ-77B entered production",
+   "note": "Court filing gives Magnavox 77B deliveries from about Sept 1989; ~199,595 built by end 1995. Store usn_ssq-77b.",
+   "licence_date": null,
+   "licence_production_from": null
+  },
+  "SSQ-77C": {
+   "first_year": 2004,
+   "how": "bought",
+   "source": "https://www.fbodaily.com/archive/2004/03-March/11-Mar-2004/FBO-00540479.htm",
+   "quote": "AWARD ... AN/SSQ-77C Sonobuoy | 11-Mar-04",
+   "note": "Earliest explicit 77C award found (FBO, 11 March 2004); Sparton backlog at Dec 2004 included 'over $6 million for the AN/SSQ-77C'. The FY2002 Navy budget funded an SSQ-77 'redesign resulting from parts obsolescence' (FY01) and 13,170 SSQ-77s in FY02 (first delivery planned 01/03), probably the 77C but not named so. Store usn_ssq-77c.",
+   "licence_date": null,
+   "licence_production_from": null
+  }
+ },
+ "aircraft": {
+  "usn_mh-60r": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 2005,
+     "variants": [
+      {
+       "variant": "SSQ-53D",
+       "from": 2006,
+       "status": "sourced",
+       "store": "usn_ssq-53d",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "The Navy procured AN/SSQ-53D sonobuoy from Magnavox ... under each of three contracts: N00163-89-C-0012, N00163-90-C-0003 and N00163-91-C-0081"
+       },
+       "airframe_basis": {
+        "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+        "quote": "AN/SSQ-53D/E Directional Frequency Analysis and Recording (DIFAR) – a passive sonobuoy deployed by MPA aircraft and MH-60R helicopters",
+        "note": "Navy Gulf of Alaska training EIS, Appendix H (March 2011)."
+       }
+      },
+      {
+       "variant": "SSQ-53E",
+       "from": 2006,
+       "status": "sourced",
+       "store": null,
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "FY97 contracts were awarded to Hermes (17,843), Sparton (6,556) and Raytheon (3,717) for a total quantity of 28,116 AN/SSQ-53E's."
+       },
+       "airframe_basis": {
+        "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+        "quote": "AN/SSQ-53D/E Directional Frequency Analysis and Recording (DIFAR) – a passive sonobuoy deployed by MPA aircraft and MH-60R helicopters",
+        "note": "Navy Gulf of Alaska training EIS, Appendix H (March 2011)."
+       },
+       "note": "No game store for 53E."
+      },
+      {
+       "variant": "SSQ-53F",
+       "from": 2006,
+       "status": "sourced",
+       "store": "usn_ssq-53f",
+       "nation_basis": {
+        "source": "https://www.globalsecurity.org/military/library/budget/fy2002/navy/opnba3_fy02pb.pdf",
+        "quote": "A new configuration combining the functions of the AN/SSQ-53 and AN/SSQ-57 was procured (AN/SSQ-53F)."
+       },
+       "airframe_basis": {
+        "source": "https://files.simpler.grants.gov/opportunities/1974a485-622c-43c6-91bb-3413ac4a49e1/attachments/a0f1d54e-67b0-42dc-a5f1-a0ad6814e4a7/Sonobuoy_101B_SOO_Final.pdf",
+        "quote": "to sophisticated remote processors principally on Navy aircraft such as P-3C, P-8A, and MH-60R",
+        "note": "DoD DPA Title III AN/SSQ-101B SOO (March 2020). Its Attachment 1 is the Navy production sonobuoy specification for AN/SSQ-36B and AN/SSQ-53F, 62E, 77C and 101A. NAVAIR also lists AN/SSQ-53 for MH-60R and P-8A."
+       }
+      },
+      {
+       "variant": "SSQ-53G",
+       "from": 2017,
+       "status": "sourced",
+       "store": "usn_ssq-53g",
+       "nation_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+        "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2"
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-53G-DIFAR-Sonobuoy-Feb-2024.pdf",
+        "quote": "This is the recommended DIFAR sonobuoy for international customers flying P-8A and MA-60R aircraft.",
+        "note": "Ultra Maritime 53G datasheet (Feb 2024); 'MA-60R' is the datasheet's typo for MH-60R."
+       },
+       "note": "From = first US production year (FY17); the datasheet states compatibility, not a first-use date. The existing link uses 2022 (Spain FMS)."
+      },
+      {
+       "variant": "SSQ-53H",
+       "from": 2024,
+       "status": "sourced",
+       "store": "usn_ssq-53h",
+       "nation_basis": {
+        "source": "https://umaritime.com/ultra-maritime-receives-99-million-other-transaction-agreement-from-u-s-navy-for-q53h-sonobuoys",
+        "quote": "for the AN/SSQ-53H Sonobuoy Low Rate Initial Production (LRIP)"
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+        "quote": "This is the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft.",
+        "note": "Ultra Maritime 53H datasheet (2026). The Defense Post (Sept 2024) also says the 53H can 'deploy from systems such as the P-8A Poseidon ... and MH-60R Seahawk'."
+       },
+       "note": "2024 = LRIP award; first deliveries not found (production order June 2025)."
+      }
+     ],
+     "note": "The 1969 SSQ-53 had been superseded long before 2006, so the original is not offered (keep_original_until < service_from)."
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 2005,
+     "variants": [
+      {
+       "variant": "SSQ-62C",
+       "from": 2006,
+       "status": "sourced",
+       "store": "usn_ssq-62c",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=433",
+        "quote": "This version completed development in 1994 and entered service in 1995."
+       },
+       "airframe_basis": {
+        "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+        "quote": "AN/SSQ-62C Directional Command Activated Sonobuoy System (DICASS) – sonobuoy that operates under direct command from ASW fixed-wing aircraft or MH-60R helicopters",
+        "note": "Navy Gulf of Alaska training EIS, Appendix H (March 2011)."
+       }
+      },
+      {
+       "variant": "SSQ-62D",
+       "from": 2006,
+       "status": "lead",
+       "store": "usn_ssq-62d",
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "AN/SSQ-62D w/SLC 13,296 $938.69 NSWC CRANE 6/95 C/FFP SPARTON, FL 8/96 5/97"
+       },
+       "airframe_basis": {
+        "reasoning": "In Navy inventory (deliveries from 1997) when the MH-60R entered service; the AQS-22/ALFS acoustic system processes DICASS (GOA EIS names 62C with MH-60R). No source names 62D with the MH-60R."
+       }
+      },
+      {
+       "variant": "SSQ-62E",
+       "from": 2006,
+       "status": "sourced",
+       "store": "usn_ssq-62e",
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "AN/SSQ-62E w/SLC* 21,461 $918.06 NSWC CRANE 10/97 C/FFP RAYTHEON, IN 2/98 * 8/99"
+       },
+       "airframe_basis": {
+        "source": "https://files.simpler.grants.gov/opportunities/1974a485-622c-43c6-91bb-3413ac4a49e1/attachments/a0f1d54e-67b0-42dc-a5f1-a0ad6814e4a7/Sonobuoy_101B_SOO_Final.pdf",
+        "quote": "to sophisticated remote processors principally on Navy aircraft such as P-3C, P-8A, and MH-60R",
+        "note": "DoD DPA Title III AN/SSQ-101B SOO (March 2020). Its Attachment 1 is the Navy production sonobuoy specification for AN/SSQ-36B and AN/SSQ-53F, 62E, 77C and 101A."
+       }
+      },
+      {
+       "variant": "SSQ-62F",
+       "from": 2016,
+       "status": "sourced",
+       "store": "usn_ssq-62f",
+       "nation_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+        "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2"
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-62F-DICASS-Sonobuoy-Feb-2024.pdf",
+        "quote": "recommended DICASS sonobuoy for international customers flying P-8A and MH-60R aircraft",
+        "note": "Ultra Maritime 62F datasheet (Feb 2024)."
+       },
+       "note": "From = first US production order (Nov 2016)."
+      },
+      {
+       "variant": "SSQ-62G",
+       "from": 2024,
+       "status": "lead",
+       "store": "usn_ssq-62g",
+       "nation_basis": {
+        "source": "https://umaritime.com/next-generation-sonobuoys-ordered-by-us-navy",
+        "quote": "awarded a Sole Sourced Firm Fixed Priced contract in the amount of $49,000,000.00 for the AN/SSQ-62G Sonobuoy Low Rate Initial Production (LRIP)"
+       },
+       "airframe_basis": {
+        "reasoning": "Ultra's 62G datasheet and the 2024-25 contract releases name no platform; the MH-60R and P-8A are the only current USN DICASS users, and Ultra says its US-spec buoys are interoperable on P-8, MH-60R and MQ-9B (Jan 2025 release), which is generic."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 2005,
+     "variants": [
+      {
+       "variant": "SSQ-77C",
+       "from": 2006,
+       "status": "lead",
+       "store": "usn_ssq-77c",
+       "nation_basis": {
+        "source": "https://www.fbodaily.com/archive/2004/03-March/11-Mar-2004/FBO-00540479.htm",
+        "quote": "AWARD ... AN/SSQ-77C Sonobuoy | 11-Mar-04"
+       },
+       "airframe_basis": {
+        "reasoning": "Only VLAD in production after 2004. FI: 'The signal format of the SSQ-77 sonobuoy is identical to that for the SSQ-53', so a DIFAR processor can handle it. But NAVAIR's MH-60R/P-8A buoy list (SSQ-36/53/62/101/125) omits SSQ-77, and no source ties any VLAD to the MH-60R."
+       }
+      }
+     ],
+     "note": "No VLAD variant is sourced for the MH-60R."
+    },
+    {
+     "replaces": "usn_ssq-77 (stock store)",
+     "keep_original_until": 2005,
+     "variants": [
+      {
+       "variant": "SSQ-77C",
+       "from": 2006,
+       "status": "lead",
+       "store": "usn_ssq-77c",
+       "nation_basis": {
+        "source": "https://www.fbodaily.com/archive/2004/03-March/11-Mar-2004/FBO-00540479.htm",
+        "quote": "AWARD ... AN/SSQ-77C Sonobuoy | 11-Mar-04"
+       },
+       "airframe_basis": {
+        "reasoning": "Replace the variant-less stock VLAD with usn_ssq-77c only if VLAD is kept at all; see the AN/SSQ-77 proposal. No source puts any VLAD on the MH-60R."
+       }
+      }
+     ],
+     "note": "Consider replacing the stock VLAD with a sourced DIFAR store (usn_ssq-53f/53g) instead."
+    }
+   ],
+   "notes": "DIFAR/DICASS fully sourced: GOA EIS 2011 (53D/E, 62C with MH-60R), DPA SOO 2020 + production spec (53F, 62E; P-3C/P-8A/MH-60R), Ultra datasheets (53G, 53H, 62F for P-8A and MH-60R). 62D and 62G are leads. The stock usn_ssq-77 has no MH-60R source for any VLAD variant."
+  },
+  "usn_mh-60r_p2": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 2005,
+     "variants": [
+      {
+       "variant": "SSQ-53D",
+       "from": 2006,
+       "status": "sourced",
+       "store": "usn_ssq-53d",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "The Navy procured AN/SSQ-53D sonobuoy from Magnavox ... under each of three contracts: N00163-89-C-0012, N00163-90-C-0003 and N00163-91-C-0081"
+       },
+       "airframe_basis": {
+        "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+        "quote": "AN/SSQ-53D/E Directional Frequency Analysis and Recording (DIFAR) – a passive sonobuoy deployed by MPA aircraft and MH-60R helicopters",
+        "note": "Navy Gulf of Alaska training EIS, Appendix H (March 2011)."
+       }
+      },
+      {
+       "variant": "SSQ-53E",
+       "from": 2006,
+       "status": "sourced",
+       "store": null,
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "FY97 contracts were awarded to Hermes (17,843), Sparton (6,556) and Raytheon (3,717) for a total quantity of 28,116 AN/SSQ-53E's."
+       },
+       "airframe_basis": {
+        "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+        "quote": "AN/SSQ-53D/E Directional Frequency Analysis and Recording (DIFAR) – a passive sonobuoy deployed by MPA aircraft and MH-60R helicopters",
+        "note": "Navy Gulf of Alaska training EIS, Appendix H (March 2011)."
+       },
+       "note": "No game store for 53E."
+      },
+      {
+       "variant": "SSQ-53F",
+       "from": 2006,
+       "status": "sourced",
+       "store": "usn_ssq-53f",
+       "nation_basis": {
+        "source": "https://www.globalsecurity.org/military/library/budget/fy2002/navy/opnba3_fy02pb.pdf",
+        "quote": "A new configuration combining the functions of the AN/SSQ-53 and AN/SSQ-57 was procured (AN/SSQ-53F)."
+       },
+       "airframe_basis": {
+        "source": "https://files.simpler.grants.gov/opportunities/1974a485-622c-43c6-91bb-3413ac4a49e1/attachments/a0f1d54e-67b0-42dc-a5f1-a0ad6814e4a7/Sonobuoy_101B_SOO_Final.pdf",
+        "quote": "to sophisticated remote processors principally on Navy aircraft such as P-3C, P-8A, and MH-60R",
+        "note": "DoD DPA Title III AN/SSQ-101B SOO (March 2020). Its Attachment 1 is the Navy production sonobuoy specification for AN/SSQ-36B and AN/SSQ-53F, 62E, 77C and 101A. NAVAIR also lists AN/SSQ-53 for MH-60R and P-8A."
+       }
+      },
+      {
+       "variant": "SSQ-53G",
+       "from": 2017,
+       "status": "sourced",
+       "store": "usn_ssq-53g",
+       "nation_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+        "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2"
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-53G-DIFAR-Sonobuoy-Feb-2024.pdf",
+        "quote": "This is the recommended DIFAR sonobuoy for international customers flying P-8A and MA-60R aircraft.",
+        "note": "Ultra Maritime 53G datasheet (Feb 2024); 'MA-60R' is the datasheet's typo for MH-60R."
+       },
+       "note": "From = first US production year (FY17); the datasheet states compatibility, not a first-use date. The existing link uses 2022 (Spain FMS)."
+      },
+      {
+       "variant": "SSQ-53H",
+       "from": 2024,
+       "status": "sourced",
+       "store": "usn_ssq-53h",
+       "nation_basis": {
+        "source": "https://umaritime.com/ultra-maritime-receives-99-million-other-transaction-agreement-from-u-s-navy-for-q53h-sonobuoys",
+        "quote": "for the AN/SSQ-53H Sonobuoy Low Rate Initial Production (LRIP)"
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+        "quote": "This is the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft.",
+        "note": "Ultra Maritime 53H datasheet (2026). The Defense Post (Sept 2024) also says the 53H can 'deploy from systems such as the P-8A Poseidon ... and MH-60R Seahawk'."
+       },
+       "note": "2024 = LRIP award; first deliveries not found (production order June 2025)."
+      }
+     ],
+     "note": "The 1969 SSQ-53 had been superseded long before 2006, so the original is not offered (keep_original_until < service_from)."
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 2005,
+     "variants": [
+      {
+       "variant": "SSQ-62C",
+       "from": 2006,
+       "status": "sourced",
+       "store": "usn_ssq-62c",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=433",
+        "quote": "This version completed development in 1994 and entered service in 1995."
+       },
+       "airframe_basis": {
+        "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+        "quote": "AN/SSQ-62C Directional Command Activated Sonobuoy System (DICASS) – sonobuoy that operates under direct command from ASW fixed-wing aircraft or MH-60R helicopters",
+        "note": "Navy Gulf of Alaska training EIS, Appendix H (March 2011)."
+       }
+      },
+      {
+       "variant": "SSQ-62D",
+       "from": 2006,
+       "status": "lead",
+       "store": "usn_ssq-62d",
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "AN/SSQ-62D w/SLC 13,296 $938.69 NSWC CRANE 6/95 C/FFP SPARTON, FL 8/96 5/97"
+       },
+       "airframe_basis": {
+        "reasoning": "In Navy inventory (deliveries from 1997) when the MH-60R entered service; the AQS-22/ALFS acoustic system processes DICASS (GOA EIS names 62C with MH-60R). No source names 62D with the MH-60R."
+       }
+      },
+      {
+       "variant": "SSQ-62E",
+       "from": 2006,
+       "status": "sourced",
+       "store": "usn_ssq-62e",
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "AN/SSQ-62E w/SLC* 21,461 $918.06 NSWC CRANE 10/97 C/FFP RAYTHEON, IN 2/98 * 8/99"
+       },
+       "airframe_basis": {
+        "source": "https://files.simpler.grants.gov/opportunities/1974a485-622c-43c6-91bb-3413ac4a49e1/attachments/a0f1d54e-67b0-42dc-a5f1-a0ad6814e4a7/Sonobuoy_101B_SOO_Final.pdf",
+        "quote": "to sophisticated remote processors principally on Navy aircraft such as P-3C, P-8A, and MH-60R",
+        "note": "DoD DPA Title III AN/SSQ-101B SOO (March 2020). Its Attachment 1 is the Navy production sonobuoy specification for AN/SSQ-36B and AN/SSQ-53F, 62E, 77C and 101A."
+       }
+      },
+      {
+       "variant": "SSQ-62F",
+       "from": 2016,
+       "status": "sourced",
+       "store": "usn_ssq-62f",
+       "nation_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+        "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2"
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-62F-DICASS-Sonobuoy-Feb-2024.pdf",
+        "quote": "recommended DICASS sonobuoy for international customers flying P-8A and MH-60R aircraft",
+        "note": "Ultra Maritime 62F datasheet (Feb 2024)."
+       },
+       "note": "From = first US production order (Nov 2016)."
+      },
+      {
+       "variant": "SSQ-62G",
+       "from": 2024,
+       "status": "lead",
+       "store": "usn_ssq-62g",
+       "nation_basis": {
+        "source": "https://umaritime.com/next-generation-sonobuoys-ordered-by-us-navy",
+        "quote": "awarded a Sole Sourced Firm Fixed Priced contract in the amount of $49,000,000.00 for the AN/SSQ-62G Sonobuoy Low Rate Initial Production (LRIP)"
+       },
+       "airframe_basis": {
+        "reasoning": "Ultra's 62G datasheet and the 2024-25 contract releases name no platform; the MH-60R and P-8A are the only current USN DICASS users, and Ultra says its US-spec buoys are interoperable on P-8, MH-60R and MQ-9B (Jan 2025 release), which is generic."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 2005,
+     "variants": [
+      {
+       "variant": "SSQ-77C",
+       "from": 2006,
+       "status": "lead",
+       "store": "usn_ssq-77c",
+       "nation_basis": {
+        "source": "https://www.fbodaily.com/archive/2004/03-March/11-Mar-2004/FBO-00540479.htm",
+        "quote": "AWARD ... AN/SSQ-77C Sonobuoy | 11-Mar-04"
+       },
+       "airframe_basis": {
+        "reasoning": "Only VLAD in production after 2004. FI: 'The signal format of the SSQ-77 sonobuoy is identical to that for the SSQ-53', so a DIFAR processor can handle it. But NAVAIR's MH-60R/P-8A buoy list (SSQ-36/53/62/101/125) omits SSQ-77, and no source ties any VLAD to the MH-60R."
+       }
+      }
+     ],
+     "note": "No VLAD variant is sourced for the MH-60R."
+    }
+   ],
+   "notes": "Same evidence as usn_mh-60r (same airframe and acoustic system); no stock store to replace."
+  },
+  "usn_p-2h": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": 1970,
+     "variants": [
+      {
+       "variant": "SSQ-41A",
+       "from": 1971,
+       "status": "lead",
+       "store": "usn_ssq-41",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Military Specification Sonobuoy AN/SSQ-41A, MIL-S-22793C(AS), 1971."
+       },
+       "airframe_basis": {
+        "reasoning": "LOFAR processing handles the whole SSQ-41 family (same omni LOFAR signal); SSQ-41A was the production SSQ-41 model at that date. No source names SSQ-41A with this airframe. Year is the 41A spec date (existed by 1971)."
+       }
+      },
+      {
+       "variant": "SSQ-41B",
+       "from": 1975,
+       "status": "lead",
+       "store": "usn_ssq-41b",
+       "nation_basis": {
+        "source": "https://ru.wikipedia.org/wiki/AN/SSQ-41",
+        "quote": "Модификация SSQ-41B производилась в 1975—1982 годах."
+       },
+       "airframe_basis": {
+        "reasoning": "Holler: the SSQ-48 Jezebel buoy 'was replaced by the AN/SSQ-41B', so the 41B served Jezebel-equipped aircraft such as the SP-2H (AQA-4). No source names the SP-2H with the 41B, and its USN service end date was not checked."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": 1974,
+     "variants": [
+      {
+       "variant": "SSQ-47B",
+       "from": 1975,
+       "status": "lead",
+       "store": "usn_ssq-47",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Tech Manual Operating Instructions Sonobuoy AN/SSQ-47B, NAVAIR 16-30SSQ47-100, 1975."
+       },
+       "airframe_basis": {
+        "reasoning": "Weak: Military Periscope lists 47B compatibility with AQA-7, ASA-76 and OL-82/AYS, none of which the SP-2H carried, and the SP-2H's SSQ-47 link itself is an ai_lead (no source)."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "No SP-2H source names any lettered variant; all proposals are leads. 41A and 47B share the original stores (usn_ssq-41, usn_ssq-47), so only the 41B (usn_ssq-41b) changes the loadout."
+  },
+  "usn_p-3c": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": 1970,
+     "variants": [
+      {
+       "variant": "SSQ-41A",
+       "from": 1971,
+       "status": "lead",
+       "store": "usn_ssq-41",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Military Specification Sonobuoy AN/SSQ-41A, MIL-S-22793C(AS), 1971."
+       },
+       "airframe_basis": {
+        "reasoning": "LOFAR processing handles the whole SSQ-41 family (same omni LOFAR signal); SSQ-41A was the production SSQ-41 model at that date. No source names SSQ-41A with this airframe. The S-3 is the only aircraft found with the 41A named (FI)."
+       }
+      },
+      {
+       "variant": "SSQ-41B",
+       "from": 1975,
+       "status": "sourced",
+       "store": "usn_ssq-41b",
+       "nation_basis": {
+        "source": "https://ru.wikipedia.org/wiki/AN/SSQ-41",
+        "quote": "Модификация SSQ-41B производилась в 1975—1982 годах."
+       },
+       "airframe_basis": {
+        "source": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+        "quote": "后续 AN/SSQ-41B 成为 P-3C 标配",
+        "note": "Chinese review (Electronics Optics & Control, 2019): 'later the AN/SSQ-41B became standard equipment on the P-3C'."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "usn_ssq-41 (stock store)",
+     "keep_original_until": 1974,
+     "variants": [
+      {
+       "variant": "SSQ-41B",
+       "from": 1975,
+       "status": "sourced",
+       "store": "usn_ssq-41b",
+       "nation_basis": {
+        "source": "https://ru.wikipedia.org/wiki/AN/SSQ-41",
+        "quote": "Модификация SSQ-41B производилась в 1975—1982 годах."
+       },
+       "airframe_basis": {
+        "source": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+        "quote": "后续 AN/SSQ-41B 成为 P-3C 标配",
+        "note": "Chinese review (Electronics Optics & Control, 2019): 'later the AN/SSQ-41B became standard equipment on the P-3C'."
+       },
+       "note": "usn_ssq-41 stays the store for the original/41A; add usn_ssq-41b from 1975."
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": 1974,
+     "variants": [
+      {
+       "variant": "SSQ-47B",
+       "from": 1975,
+       "status": "sourced",
+       "store": "usn_ssq-47",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Tech Manual Operating Instructions Sonobuoy AN/SSQ-47B, NAVAIR 16-30SSQ47-100, 1975."
+       },
+       "airframe_basis": {
+        "source": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/anssq-47b/overview/",
+        "quote": "compatible with Sparton's D-1135/A processor and displays such as the AN/AQA-7(V), AN/ASA-76 or OL-82/AYS",
+        "note": "Military Periscope AN/SSQ-47B entry. AQA-7 = P-3C (FI) and S-2G (Wikipedia); OL-82/AYS = S-3A. FI: AQA-7(V) platform 'Orion P-3A/B/C'."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1973,
+     "variants": [
+      {
+       "variant": "SSQ-53A",
+       "from": 1974,
+       "status": "sourced",
+       "store": "usn_ssq-53",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "a specification and nomenclature change (from SSQ-53 to SSQ-53A) and the commencement of pilot production in FY74"
+       },
+       "airframe_basis": {
+        "source": "https://www.usni.org/magazines/proceedings/1981/september/us-navy-sonars-part-2",
+        "quote": "S-3A Viking, P-3 Orion, SH-2F LAMPS I ... all can launch and monitor sonobuoys ... the SSQ-53A operates at depths of 90 to 1,000 feet",
+        "note": "USNI Proceedings, Sept 1981 ('The US Navy: Sonars, Part 2'): lists the platforms and names the SSQ-53A as the current DIFAR example. The same paragraph adds the SH-3H. FI AQA-7: processes 'the SSQ-53'."
+       }
+      },
+      {
+       "variant": "SSQ-53B",
+       "from": 1981,
+       "status": "sourced",
+       "store": "usn_ssq-53b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-53B infringing sonobuoy delivery market was a one party (Hermes) market with the infringing period being from approximately August 1981"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1292",
+        "quote": "airborne acoustic sonobuoy signal processor used in conjunction with the SSQ-53B DIFAR sonobuoy, as well as the SSQ-62B DICASS and SSQ-77A VLAD sonobuoys",
+        "note": "Forecast International AQA-7(V) report (2002); platform: 'Orion P-3A/B/C'."
+       },
+       "note": "From = first 53B deliveries (about Aug 1981, court record); catalog says 1984."
+      },
+      {
+       "variant": "SSQ-53D",
+       "from": 1989,
+       "status": "sourced",
+       "store": "usn_ssq-53d",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "The Navy procured AN/SSQ-53D sonobuoy from Magnavox ... under each of three contracts: N00163-89-C-0012, N00163-90-C-0003 and N00163-91-C-0081"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       },
+       "note": "From = FY89 contract / first deliveries about Nov 1989; catalog says 1991."
+      },
+      {
+       "variant": "SSQ-53E",
+       "from": 1998,
+       "status": "sourced",
+       "store": null,
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "FY97 contracts were awarded to Hermes (17,843), Sparton (6,556) and Raytheon (3,717) for a total quantity of 28,116 AN/SSQ-53E's."
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       },
+       "note": "No game store for 53E."
+      },
+      {
+       "variant": "SSQ-53F",
+       "from": 2000,
+       "status": "sourced",
+       "store": "usn_ssq-53f",
+       "nation_basis": {
+        "source": "https://www.globalsecurity.org/military/library/budget/fy2002/navy/opnba3_fy02pb.pdf",
+        "quote": "A new configuration combining the functions of the AN/SSQ-53 and AN/SSQ-57 was procured (AN/SSQ-53F)."
+       },
+       "airframe_basis": {
+        "source": "https://www.militaryaerospace.com/uncrewed/article/16715282/navy-makes-order-of-submarine-hunting-sonobuoys-for-helicopters-and-patrol-aircraft",
+        "quote": "Today Navy aircraft such as the P-3 fixed-wing maritime patrol turboprop and the SH-60 Seahawk helicopter carry the AN/SSQ-53F sonobuoy",
+        "note": "Military & Aerospace Electronics, 6 Aug 2013. DPA SOO 2020 also names the P-3C."
+       },
+       "note": "Evidence is dated 2013; from = first US procurement (FY00). The P-3C was then the main Navy DIFAR user."
+      },
+      {
+       "variant": "SSQ-53G",
+       "from": 2017,
+       "status": "lead",
+       "store": "usn_ssq-53g",
+       "nation_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+        "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2"
+       },
+       "airframe_basis": {
+        "reasoning": "The P-3C was still in USN service when the 53G entered production (FY17), and the 53G is a DIFAR-compatible buoy, but Ultra names only the P-8A and MH-60R."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 1980,
+     "variants": [
+      {
+       "variant": "SSQ-62B",
+       "from": 1981,
+       "status": "sourced",
+       "store": "usn_ssq-62b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-62B infringing sonobuoy delivery market ... was essentially a one party (Raytheon) market with the infringing period being from approximately 1981-82"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1292",
+        "quote": "airborne acoustic sonobuoy signal processor used in conjunction with the SSQ-53B DIFAR sonobuoy, as well as the SSQ-62B DICASS and SSQ-77A VLAD sonobuoys",
+        "note": "Forecast International AQA-7(V) report (2002); platform: 'Orion P-3A/B/C'."
+       },
+       "note": "AQA-7 DICASS update ran 1979-83 (FI)."
+      },
+      {
+       "variant": "SSQ-62C",
+       "from": 1995,
+       "status": "sourced",
+       "store": "usn_ssq-62c",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=433",
+        "quote": "This version completed development in 1994 and entered service in 1995."
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      },
+      {
+       "variant": "SSQ-62D",
+       "from": 1997,
+       "status": "sourced",
+       "store": "usn_ssq-62d",
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "AN/SSQ-62D w/SLC 13,296 $938.69 NSWC CRANE 6/95 C/FFP SPARTON, FL 8/96 5/97"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      },
+      {
+       "variant": "SSQ-62E",
+       "from": 1999,
+       "status": "sourced",
+       "store": "usn_ssq-62e",
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "AN/SSQ-62E w/SLC* 21,461 $918.06 NSWC CRANE 10/97 C/FFP RAYTHEON, IN 2/98 * 8/99"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B. DPA SOO 2020 also names the P-3C."
+       }
+      },
+      {
+       "variant": "SSQ-62F",
+       "from": 2016,
+       "status": "lead",
+       "store": "usn_ssq-62f",
+       "nation_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+        "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2"
+       },
+       "airframe_basis": {
+        "reasoning": "P-3C still in service when the 62F entered production; Ultra names only the P-8A and MH-60R."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 1980,
+     "variants": [
+      {
+       "variant": "SSQ-77A",
+       "from": 1981,
+       "status": "sourced",
+       "store": "usn_ssq-77",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "VLAD was produced as the AN/SSQ-77A in 1981"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1292",
+        "quote": "airborne acoustic sonobuoy signal processor used in conjunction with the SSQ-53B DIFAR sonobuoy, as well as the SSQ-62B DICASS and SSQ-77A VLAD sonobuoys",
+        "note": "Forecast International AQA-7(V) report (2002); platform: 'Orion P-3A/B/C'. FI SSQ-77(V) also lists the P-3C."
+       }
+      },
+      {
+       "variant": "SSQ-77B",
+       "from": 1990,
+       "status": "sourced",
+       "store": "usn_ssq-77b",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "FY90 SSQ-77B entered production"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B. FY2002 Navy budget: the SSQ-110 EER source is used 'in conjunction with the AN/SSQ-77B'."
+       }
+      },
+      {
+       "variant": "SSQ-77C",
+       "from": 2004,
+       "status": "sourced",
+       "store": "usn_ssq-77c",
+       "nation_basis": {
+        "source": "https://www.fbodaily.com/archive/2004/03-March/11-Mar-2004/FBO-00540479.htm",
+        "quote": "AWARD ... AN/SSQ-77C Sonobuoy | 11-Mar-04"
+       },
+       "airframe_basis": {
+        "source": "https://www.militaryaerospace.com/computers/article/16719174/navy-orders-new-supplies-of-anti-submarine-sonobuoys-for-ocean-surveying-tracking-and-attack",
+        "quote": "is designed to work with the AN/SSQ-53F, AN/SSQ-77C, and AN/SSQ-101 (ADAR) sonobuoys",
+        "note": "Said of the AN/SSQ-125 MAC source. DOT&E FY2013: 'The Navy certified the MAC system ready for initial operational testing on P-3C aircraft in October 2012'. FY2002 Navy budget: the SSQ-77 'employs beamforming technology for use with the EER sensor system', and the 1998 NTSP says EER operates with the P-3C Update III."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "Best-documented aircraft. Not sourced: 41A (P-3C not named), 53G and 62F (Ultra names only P-8A/MH-60R). The stock usn_ssq-41 should be joined by usn_ssq-41b from 1975. Variants 41A, 47B, 53A and 77A share the original stores."
+  },
+  "usn_p-8a": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 2012,
+     "variants": [
+      {
+       "variant": "SSQ-53F",
+       "from": 2013,
+       "status": "sourced",
+       "store": "usn_ssq-53f",
+       "nation_basis": {
+        "source": "https://www.globalsecurity.org/military/library/budget/fy2002/navy/opnba3_fy02pb.pdf",
+        "quote": "A new configuration combining the functions of the AN/SSQ-53 and AN/SSQ-57 was procured (AN/SSQ-53F)."
+       },
+       "airframe_basis": {
+        "source": "https://www.navysbir.com/14_2/43.htm",
+        "quote": "will apply to the AN/SSQ-53F DIFAR, AN/SSQ-62E DICASS, AN/SSQ-125 MAC Source ... initially deployed and evaluated from VX-20 and VX-1 P-8A aircraft",
+        "note": "Navy SBIR FY2014.2 topic N142-096 award abstract (RDA Inc.). DPA SOO 2020 also names the P-8A."
+       }
+      },
+      {
+       "variant": "SSQ-53G",
+       "from": 2015,
+       "status": "sourced",
+       "store": "usn_ssq-53g",
+       "nation_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+        "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2"
+       },
+       "airframe_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+        "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2",
+        "note": "April 2015 delivery order (FPDS via GovTribe): buoys bought for P-8A Increment 2 IOC training/test. Ultra 53G datasheet: recommended for P-8A."
+       },
+       "note": "2015 = test/IOC training buys for P-8A Increment 2; first production order FY17."
+      },
+      {
+       "variant": "SSQ-53H",
+       "from": 2024,
+       "status": "sourced",
+       "store": "usn_ssq-53h",
+       "nation_basis": {
+        "source": "https://umaritime.com/ultra-maritime-receives-99-million-other-transaction-agreement-from-u-s-navy-for-q53h-sonobuoys",
+        "quote": "for the AN/SSQ-53H Sonobuoy Low Rate Initial Production (LRIP)"
+       },
+       "airframe_basis": {
+        "source": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+        "quote": "This is the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft.",
+        "note": "Ultra Maritime 53H datasheet (2026). The Defense Post (Sept 2024) also says the 53H can 'deploy from systems such as the P-8A Poseidon ... and MH-60R Seahawk'."
+       },
+       "note": "2024 = LRIP award; first deliveries not found."
+      }
+     ],
+     "note": "Original 1969 SSQ-53 not offered (keep_original_until < service_from)."
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 2012,
+     "variants": [
+      {
+       "variant": "SSQ-62E",
+       "from": 2013,
+       "status": "sourced",
+       "store": "usn_ssq-62e",
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "AN/SSQ-62E w/SLC* 21,461 $918.06 NSWC CRANE 10/97 C/FFP RAYTHEON, IN 2/98 * 8/99"
+       },
+       "airframe_basis": {
+        "source": "https://www.navysbir.com/14_2/43.htm",
+        "quote": "will apply to the AN/SSQ-53F DIFAR, AN/SSQ-62E DICASS, AN/SSQ-125 MAC Source ... initially deployed and evaluated from VX-20 and VX-1 P-8A aircraft",
+        "note": "Navy SBIR FY2014.2 topic N142-096 award abstract (RDA Inc.). DPA SOO 2020 also names the P-8A."
+       }
+      },
+      {
+       "variant": "SSQ-62F",
+       "from": 2015,
+       "status": "sourced",
+       "store": "usn_ssq-62f",
+       "nation_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+        "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2"
+       },
+       "airframe_basis": {
+        "source": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+        "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2",
+        "note": "April 2015 delivery order (FPDS via GovTribe): buoys bought for P-8A Increment 2 IOC training/test. Ultra 62F datasheet: recommended for P-8A."
+       }
+      },
+      {
+       "variant": "SSQ-62G",
+       "from": 2024,
+       "status": "lead",
+       "store": "usn_ssq-62g",
+       "nation_basis": {
+        "source": "https://umaritime.com/next-generation-sonobuoys-ordered-by-us-navy",
+        "quote": "awarded a Sole Sourced Firm Fixed Priced contract in the amount of $49,000,000.00 for the AN/SSQ-62G Sonobuoy Low Rate Initial Production (LRIP)"
+       },
+       "airframe_basis": {
+        "reasoning": "No source names a platform for the 62G; the P-8A and MH-60R are the only current USN DICASS users."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "All proposals sourced except 62G. Note the 53G/62F dates for P-8A (2015) are earlier than for other aircraft (2017/2016) because the first buys were made specifically for P-8A Increment 2."
+  },
+  "usn_s-2e": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": 1970,
+     "variants": [
+      {
+       "variant": "SSQ-41A",
+       "from": 1971,
+       "status": "lead",
+       "store": "usn_ssq-41",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Military Specification Sonobuoy AN/SSQ-41A, MIL-S-22793C(AS), 1971."
+       },
+       "airframe_basis": {
+        "reasoning": "LOFAR processing handles the whole SSQ-41 family (same omni LOFAR signal); SSQ-41A was the production SSQ-41 model at that date. No source names SSQ-41A with this airframe. Year is the 41A spec date (existed by 1971)."
+       }
+      },
+      {
+       "variant": "SSQ-41B",
+       "from": 1975,
+       "status": "lead",
+       "store": "usn_ssq-41b",
+       "nation_basis": {
+        "source": "https://ru.wikipedia.org/wiki/AN/SSQ-41",
+        "quote": "Модификация SSQ-41B производилась в 1975—1982 годах."
+       },
+       "airframe_basis": {
+        "reasoning": "Holler: the 41B replaced the SSQ-48 Jezebel buoy, so it served Jezebel-equipped aircraft such as the S-2E (AQA-4); no S-2 source names the 41B."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": 1974,
+     "variants": [
+      {
+       "variant": "SSQ-47B",
+       "from": 1975,
+       "status": "sourced",
+       "store": "usn_ssq-47",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Tech Manual Operating Instructions Sonobuoy AN/SSQ-47B, NAVAIR 16-30SSQ47-100, 1975."
+       },
+       "airframe_basis": {
+        "source": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/anssq-47b/overview/",
+        "quote": "compatible with Sparton's D-1135/A processor and displays such as the AN/AQA-7(V), AN/ASA-76 or OL-82/AYS",
+        "note": "Military Periscope AN/SSQ-47B entry. AQA-7 = P-3C (FI) and S-2G (Wikipedia); OL-82/AYS = S-3A. Wikipedia (S-2 Tracker): S-2G conversions had the AN/AQA-7 DIFAR processor."
+       },
+       "note": "Applies to the S-2G conversion (AQA-7)."
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1973,
+     "variants": [
+      {
+       "variant": "SSQ-53A",
+       "from": 1974,
+       "status": "lead",
+       "store": "usn_ssq-53",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "a specification and nomenclature change (from SSQ-53 to SSQ-53A) and the commencement of pilot production in FY74"
+       },
+       "airframe_basis": {
+        "reasoning": "S-2G conversion carried the AQA-7 DIFAR processor (Wikipedia), which processes the SSQ-53 family (FI); 53A pilot production began FY74. No S-2G source names the 53A. 1976 DSMC study (DTIC AD-A033812): 'each update of acoustic processor retains the capability of utilizing previously acquired sonobuoys'."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "Only the 47B is sourced (via its stated AQA-7 compatibility). 53B and later are not proposed: no source says they were certified or tested for the S-2G. 41A/47B/53A share the original stores."
+  },
+  "usn_s-3a": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": 1973,
+     "variants": [
+      {
+       "variant": "SSQ-41A",
+       "from": 1974,
+       "status": "sourced",
+       "store": "usn_ssq-41",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Military Specification Sonobuoy AN/SSQ-41A, MIL-S-22793C(AS), 1971."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1021",
+        "quote": "search stores: SSQ-41A (LOFAR), SSQ-53 (DIFAR), SSQ-50 (CASS), SSQ-62 (DICASS), SSQ-74B, and SSQ-36 (BT) sonobuoys",
+        "note": "Forecast International 'Lockheed S-3 Viking' (2003), for the S-3 in general (S-3A and S-3B)."
+       }
+      },
+      {
+       "variant": "SSQ-41B",
+       "from": 1975,
+       "status": "lead",
+       "store": "usn_ssq-41b",
+       "nation_basis": {
+        "source": "https://ru.wikipedia.org/wiki/AN/SSQ-41",
+        "quote": "Модификация SSQ-41B производилась в 1975—1982 годах."
+       },
+       "airframe_basis": {
+        "reasoning": "LOFAR processing handles the whole SSQ-41 family (same omni LOFAR signal); SSQ-41B was the production SSQ-41 model at that date. No source names SSQ-41B with this airframe. FI's S-3 list names only the 41A."
+       }
+      }
+     ],
+     "note": "FI names the 41A for the S-3, so the generic link is the 41A (same store usn_ssq-41)."
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": 1974,
+     "variants": [
+      {
+       "variant": "SSQ-47B",
+       "from": 1975,
+       "status": "sourced",
+       "store": "usn_ssq-47",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Tech Manual Operating Instructions Sonobuoy AN/SSQ-47B, NAVAIR 16-30SSQ47-100, 1975."
+       },
+       "airframe_basis": {
+        "source": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/anssq-47b/overview/",
+        "quote": "compatible with Sparton's D-1135/A processor and displays such as the AN/AQA-7(V), AN/ASA-76 or OL-82/AYS",
+        "note": "Military Periscope AN/SSQ-47B entry. AQA-7 = P-3C (FI) and S-2G (Wikipedia); OL-82/AYS = S-3A. The S-3A's acoustic data processor was the OL-82/AYS."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1973,
+     "variants": [
+      {
+       "variant": "SSQ-53A",
+       "from": 1974,
+       "status": "sourced",
+       "store": "usn_ssq-53",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "a specification and nomenclature change (from SSQ-53 to SSQ-53A) and the commencement of pilot production in FY74"
+       },
+       "airframe_basis": {
+        "source": "https://www.usni.org/magazines/proceedings/1981/september/us-navy-sonars-part-2",
+        "quote": "S-3A Viking, P-3 Orion, SH-2F LAMPS I ... all can launch and monitor sonobuoys ... the SSQ-53A operates at depths of 90 to 1,000 feet",
+        "note": "USNI Proceedings, Sept 1981 ('The US Navy: Sonars, Part 2'): lists the platforms and names the SSQ-53A as the current DIFAR example. The same paragraph adds the SH-3H. FI S-3: carries 'SSQ-53 (DIFAR)'."
+       },
+       "note": "Same store as the original (usn_ssq-53)."
+      },
+      {
+       "variant": "SSQ-53B",
+       "from": 1981,
+       "status": "lead",
+       "store": "usn_ssq-53b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-53B infringing sonobuoy delivery market was a one party (Hermes) market with the infringing period being from approximately August 1981"
+       },
+       "airframe_basis": {
+        "reasoning": "53B was the production DIFAR from 1981 and the S-3A processed 99-channel EFS-era VLADs (FI SSQ-77(V) lists the S-3A/B), but no source names the 53B with the S-3A. 1976 DSMC study (DTIC AD-A033812): 'each update of acoustic processor retains the capability of utilizing previously acquired sonobuoys'."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 1980,
+     "variants": [
+      {
+       "variant": "SSQ-62B",
+       "from": 1981,
+       "status": "lead",
+       "store": "usn_ssq-62b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-62B infringing sonobuoy delivery market ... was essentially a one party (Raytheon) market with the infringing period being from approximately 1981-82"
+       },
+       "airframe_basis": {
+        "reasoning": "FI lists 'SSQ-62 (DICASS)' for the S-3 without a variant; 62B was the production DICASS 1981-93."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 1980,
+     "variants": [
+      {
+       "variant": "SSQ-77A",
+       "from": 1981,
+       "status": "sourced",
+       "store": "usn_ssq-77",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "VLAD was produced as the AN/SSQ-77A in 1981"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters.",
+        "note": "Forecast International SSQ-77(V) report (Nov 1997), which covers the SSQ-77A and SSQ-77B."
+       }
+      },
+      {
+       "variant": "SSQ-77B",
+       "from": 1990,
+       "status": "sourced",
+       "store": "usn_ssq-77b",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "FY90 SSQ-77B entered production"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters.",
+        "note": "Forecast International SSQ-77(V) report (Nov 1997), which covers the SSQ-77A and SSQ-77B."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "Sourced: 41A, 47B, 53A, 77A, 77B. Leads: 41B, 53B, 62B. S-3A airframes were converted to S-3B by 1994 (FI), so later variants are proposed only under usn_s-3b."
+  },
+  "usn_s-3b": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": 1986,
+     "variants": [
+      {
+       "variant": "SSQ-41A",
+       "from": 1987,
+       "status": "sourced",
+       "store": "usn_ssq-41",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Military Specification Sonobuoy AN/SSQ-41A, MIL-S-22793C(AS), 1971."
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1021",
+        "quote": "search stores: SSQ-41A (LOFAR), SSQ-53 (DIFAR), SSQ-50 (CASS), SSQ-62 (DICASS), SSQ-74B, and SSQ-36 (BT) sonobuoys",
+        "note": "Forecast International 'Lockheed S-3 Viking' (2003), for the S-3 in general (S-3A and S-3B)."
+       },
+       "note": "Same store as the original (usn_ssq-41)."
+      },
+      {
+       "variant": "SSQ-41B",
+       "from": 1987,
+       "status": "lead",
+       "store": "usn_ssq-41b",
+       "nation_basis": {
+        "source": "https://ru.wikipedia.org/wiki/AN/SSQ-41",
+        "quote": "Модификация SSQ-41B производилась в 1975—1982 годах."
+       },
+       "airframe_basis": {
+        "reasoning": "LOFAR processing handles the whole SSQ-41 family (same omni LOFAR signal); SSQ-41B was the production SSQ-41 model at that date. No source names SSQ-41B with this airframe."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": 1986,
+     "variants": [
+      {
+       "variant": "SSQ-47B",
+       "from": 1987,
+       "status": "lead",
+       "store": "usn_ssq-47",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Tech Manual Operating Instructions Sonobuoy AN/SSQ-47B, NAVAIR 16-30SSQ47-100, 1975."
+       },
+       "airframe_basis": {
+        "reasoning": "Military Periscope lists 47B compatibility with the OL-82/AYS, which the S-3B replaced with the AN/UYS-1; NRL says CASS replaced the SSQ-47 in the early 1970s."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1986,
+     "variants": [
+      {
+       "variant": "SSQ-53A",
+       "from": 1987,
+       "status": "lead",
+       "store": "usn_ssq-53",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "a specification and nomenclature change (from SSQ-53 to SSQ-53A) and the commencement of pilot production in FY74"
+       },
+       "airframe_basis": {
+        "reasoning": "Inventory buoy (Magnavox deliveries to about Oct 1985) usable by the S-3B's UYS-1; FI's S-3 list gives only 'SSQ-53 (DIFAR)'. Same store as the original."
+       }
+      },
+      {
+       "variant": "SSQ-53B",
+       "from": 1987,
+       "status": "lead",
+       "store": "usn_ssq-53b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-53B infringing sonobuoy delivery market was a one party (Hermes) market with the infringing period being from approximately August 1981"
+       },
+       "airframe_basis": {
+        "reasoning": "FI ARR-78(V): the 99-channel ARR-78 receiver's only known platforms are the P-3C and S-3B (ARR-78(V)2), matching the 99-channel 53B, but no source names the 53B with the S-3B."
+       }
+      },
+      {
+       "variant": "SSQ-53D",
+       "from": 1989,
+       "status": "lead",
+       "store": "usn_ssq-53d",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "The Navy procured AN/SSQ-53D sonobuoy from Magnavox ... under each of three contracts: N00163-89-C-0012, N00163-90-C-0003 and N00163-91-C-0081"
+       },
+       "airframe_basis": {
+        "reasoning": "Production DIFAR from 1989; the 1998 NTSP's platform list (P-3C, SH-2G, SH-60B/F) omits the S-3B."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 1986,
+     "variants": [
+      {
+       "variant": "SSQ-62B",
+       "from": 1987,
+       "status": "lead",
+       "store": "usn_ssq-62b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-62B infringing sonobuoy delivery market ... was essentially a one party (Raytheon) market with the infringing period being from approximately 1981-82"
+       },
+       "airframe_basis": {
+        "reasoning": "FI's S-3 list gives 'SSQ-62 (DICASS)' without a variant."
+       }
+      },
+      {
+       "variant": "SSQ-62C",
+       "from": 1995,
+       "status": "lead",
+       "store": "usn_ssq-62c",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=433",
+        "quote": "This version completed development in 1994 and entered service in 1995."
+       },
+       "airframe_basis": {
+        "reasoning": "Production DICASS from 1995; no S-3B source; the 1998 NTSP platform list omits the S-3B."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 1986,
+     "variants": [
+      {
+       "variant": "SSQ-77A",
+       "from": 1987,
+       "status": "sourced",
+       "store": "usn_ssq-77",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "VLAD was produced as the AN/SSQ-77A in 1981"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters.",
+        "note": "Forecast International SSQ-77(V) report (Nov 1997), which covers the SSQ-77A and SSQ-77B."
+       },
+       "note": "Same store as the original (usn_ssq-77)."
+      },
+      {
+       "variant": "SSQ-77B",
+       "from": 1990,
+       "status": "sourced",
+       "store": "usn_ssq-77b",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "FY90 SSQ-77B entered production"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters.",
+        "note": "Forecast International SSQ-77(V) report (Nov 1997), which covers the SSQ-77A and SSQ-77B."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "keep_original_until = 1986 for every family: the S-3B (1987) never had a year before lettered variants existed. Sourced: 41A, 77A, 77B. Everything else is a lead (FI lists unlettered SSQ-53/62 for the S-3)."
+  },
+  "usn_sh-2f": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": 1972,
+     "variants": [
+      {
+       "variant": "SSQ-41A",
+       "from": 1973,
+       "status": "lead",
+       "store": "usn_ssq-41",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Military Specification Sonobuoy AN/SSQ-41A, MIL-S-22793C(AS), 1971."
+       },
+       "airframe_basis": {
+        "reasoning": "FI: the SH-2D (LAMPS I) carried '15 SSQ-47 active or SSQ-41 passive sonobuoys'; 41A was the SSQ-41 spec in force. Variant not named."
+       }
+      },
+      {
+       "variant": "SSQ-41B",
+       "from": 1975,
+       "status": "lead",
+       "store": "usn_ssq-41b",
+       "nation_basis": {
+        "source": "https://ru.wikipedia.org/wiki/AN/SSQ-41",
+        "quote": "Модификация SSQ-41B производилась в 1975—1982 годах."
+       },
+       "airframe_basis": {
+        "reasoning": "LOFAR processing handles the whole SSQ-41 family (same omni LOFAR signal); SSQ-41B was the production SSQ-41 model at that date. No source names SSQ-41B with this airframe."
+       }
+      }
+     ],
+     "note": "41A shares store usn_ssq-41 with the original, so dropping the original changes nothing in game until the 41B (lead). If leads are not applied, keep the original link."
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": 1974,
+     "variants": [
+      {
+       "variant": "SSQ-47B",
+       "from": 1975,
+       "status": "lead",
+       "store": "usn_ssq-47",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Tech Manual Operating Instructions Sonobuoy AN/SSQ-47B, NAVAIR 16-30SSQ47-100, 1975."
+       },
+       "airframe_basis": {
+        "reasoning": "FI: SH-2D carried SSQ-47s; LAMPS I relays buoy audio to the ship, so the buoy needs no helicopter processor. Variant not named."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1973,
+     "variants": [
+      {
+       "variant": "SSQ-53A",
+       "from": 1974,
+       "status": "sourced",
+       "store": "usn_ssq-53",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "a specification and nomenclature change (from SSQ-53 to SSQ-53A) and the commencement of pilot production in FY74"
+       },
+       "airframe_basis": {
+        "source": "https://www.usni.org/magazines/proceedings/1981/september/us-navy-sonars-part-2",
+        "quote": "S-3A Viking, P-3 Orion, SH-2F LAMPS I ... all can launch and monitor sonobuoys ... the SSQ-53A operates at depths of 90 to 1,000 feet",
+        "note": "USNI Proceedings, Sept 1981 ('The US Navy: Sonars, Part 2'): lists the platforms and names the SSQ-53A as the current DIFAR example. The same paragraph adds the SH-3H. FI: the SH-2F carried '15 DIFAR and DICASS sonobuoys'."
+       }
+      },
+      {
+       "variant": "SSQ-53B",
+       "from": 1981,
+       "status": "lead",
+       "store": "usn_ssq-53b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-53B infringing sonobuoy delivery market was a one party (Hermes) market with the infringing period being from approximately August 1981"
+       },
+       "airframe_basis": {
+        "reasoning": "Production DIFAR from 1981; LAMPS I relays buoy audio to the ship (AKT-22). No SH-2F source names the 53B."
+       }
+      },
+      {
+       "variant": "SSQ-53D",
+       "from": 1989,
+       "status": "lead",
+       "store": "usn_ssq-53d",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "The Navy procured AN/SSQ-53D sonobuoy from Magnavox ... under each of three contracts: N00163-89-C-0012, N00163-90-C-0003 and N00163-91-C-0081"
+       },
+       "airframe_basis": {
+        "reasoning": "Production DIFAR from 1989 while the SH-2F served (to 1993-94); no SH-2F source."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 1980,
+     "variants": [
+      {
+       "variant": "SSQ-62B",
+       "from": 1981,
+       "status": "lead",
+       "store": "usn_ssq-62b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-62B infringing sonobuoy delivery market ... was essentially a one party (Raytheon) market with the infringing period being from approximately 1981-82"
+       },
+       "airframe_basis": {
+        "reasoning": "FI: SH-2F carried DICASS; 62B was the production DICASS 1981-93. Variant not named."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 1980,
+     "variants": [
+      {
+       "variant": "SSQ-77A",
+       "from": 1981,
+       "status": "sourced",
+       "store": "usn_ssq-77",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "VLAD was produced as the AN/SSQ-77A in 1981"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters.",
+        "note": "Forecast International SSQ-77(V) report (Nov 1997), which covers the SSQ-77A and SSQ-77B."
+       }
+      },
+      {
+       "variant": "SSQ-77B",
+       "from": 1990,
+       "status": "sourced",
+       "store": "usn_ssq-77b",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "FY90 SSQ-77B entered production"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters.",
+        "note": "Forecast International SSQ-77(V) report (Nov 1997), which covers the SSQ-77A and SSQ-77B."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "LAMPS Mk I: buoy audio relayed to the ship by AKT-22, so the limit is the ship's receiver/processor. Sourced: 53A, 77A, 77B. The 1998 NTSP names the SH-2G, not the SH-2F."
+  },
+  "usn_sh-3h": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": 1972,
+     "variants": [
+      {
+       "variant": "SSQ-41A",
+       "from": 1973,
+       "status": "lead",
+       "store": "usn_ssq-41",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Military Specification Sonobuoy AN/SSQ-41A, MIL-S-22793C(AS), 1971."
+       },
+       "airframe_basis": {
+        "reasoning": "GAO B-185970 (1976): the Navy bought a Bendix processor giving the SH-3H 'on-board multi-sensor processing capability for both passive and active sonobuoys'. LOFAR processing handles the whole SSQ-41 family (same omni LOFAR signal); SSQ-41A was the production SSQ-41 model at that date. No source names SSQ-41A with this airframe."
+       }
+      },
+      {
+       "variant": "SSQ-41B",
+       "from": 1975,
+       "status": "lead",
+       "store": "usn_ssq-41b",
+       "nation_basis": {
+        "source": "https://ru.wikipedia.org/wiki/AN/SSQ-41",
+        "quote": "Модификация SSQ-41B производилась в 1975—1982 годах."
+       },
+       "airframe_basis": {
+        "reasoning": "GAO B-185970 (1976): the Navy bought a Bendix processor giving the SH-3H 'on-board multi-sensor processing capability for both passive and active sonobuoys'. LOFAR processing handles the whole SSQ-41 family (same omni LOFAR signal); SSQ-41B was the production SSQ-41 model at that date. No source names SSQ-41B with this airframe."
+       }
+      }
+     ],
+     "note": "41A shares store usn_ssq-41. If leads are not applied, keep the original link."
+    },
+    {
+     "replaces": "usn_ssq-41 (stock store)",
+     "keep_original_until": 1974,
+     "variants": [
+      {
+       "variant": "SSQ-41B",
+       "from": 1975,
+       "status": "lead",
+       "store": "usn_ssq-41b",
+       "nation_basis": {
+        "source": "https://ru.wikipedia.org/wiki/AN/SSQ-41",
+        "quote": "Модификация SSQ-41B производилась в 1975—1982 годах."
+       },
+       "airframe_basis": {
+        "reasoning": "GAO B-185970 (1976): the Navy bought a Bendix processor giving the SH-3H 'on-board multi-sensor processing capability for both passive and active sonobuoys'. LOFAR processing handles the whole SSQ-41 family (same omni LOFAR signal); SSQ-41B was the production SSQ-41 model at that date. No source names SSQ-41B with this airframe."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": 1974,
+     "variants": [
+      {
+       "variant": "SSQ-47B",
+       "from": 1975,
+       "status": "lead",
+       "store": "usn_ssq-47",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Tech Manual Operating Instructions Sonobuoy AN/SSQ-47B, NAVAIR 16-30SSQ47-100, 1975."
+       },
+       "airframe_basis": {
+        "reasoning": "GAO B-185970 (1976): the Navy bought a Bendix processor giving the SH-3H 'on-board multi-sensor processing capability for both passive and active sonobuoys'. Variant not named for the SH-3H."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1973,
+     "variants": [
+      {
+       "variant": "SSQ-53A",
+       "from": 1974,
+       "status": "lead",
+       "store": "usn_ssq-53",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "a specification and nomenclature change (from SSQ-53 to SSQ-53A) and the commencement of pilot production in FY74"
+       },
+       "airframe_basis": {
+        "reasoning": "GAO B-185970 (1976): the Navy bought a Bendix processor giving the SH-3H 'on-board multi-sensor processing capability for both passive and active sonobuoys'. USNI 1981 lists the SH-3H among sonobuoy platforms and names the 53A as the current DIFAR; FI SSQ-77(V) lists the 'SH-3 Sea King' (VLAD uses the DIFAR signal format). DIFAR processing before the 1976 processor is not documented."
+       }
+      },
+      {
+       "variant": "SSQ-53B",
+       "from": 1981,
+       "status": "lead",
+       "store": "usn_ssq-53b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-53B infringing sonobuoy delivery market was a one party (Hermes) market with the infringing period being from approximately August 1981"
+       },
+       "airframe_basis": {
+        "reasoning": "GAO B-185970 (1976): the Navy bought a Bendix processor giving the SH-3H 'on-board multi-sensor processing capability for both passive and active sonobuoys'. Production DIFAR from 1981; variant not named."
+       }
+      },
+      {
+       "variant": "SSQ-53D",
+       "from": 1989,
+       "status": "lead",
+       "store": "usn_ssq-53d",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "The Navy procured AN/SSQ-53D sonobuoy from Magnavox ... under each of three contracts: N00163-89-C-0012, N00163-90-C-0003 and N00163-91-C-0081"
+       },
+       "airframe_basis": {
+        "reasoning": "Production DIFAR from 1989; the SH-3H left active ASW service in 1995 (FAS). Variant not named."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "usn_ssq-53 (stock store)",
+     "keep_original_until": 1980,
+     "variants": [
+      {
+       "variant": "SSQ-53B",
+       "from": 1981,
+       "status": "lead",
+       "store": "usn_ssq-53b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-53B infringing sonobuoy delivery market was a one party (Hermes) market with the infringing period being from approximately August 1981"
+       },
+       "airframe_basis": {
+        "reasoning": "GAO B-185970 (1976): the Navy bought a Bendix processor giving the SH-3H 'on-board multi-sensor processing capability for both passive and active sonobuoys'. Production DIFAR from 1981."
+       }
+      },
+      {
+       "variant": "SSQ-53D",
+       "from": 1989,
+       "status": "lead",
+       "store": "usn_ssq-53d",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "The Navy procured AN/SSQ-53D sonobuoy from Magnavox ... under each of three contracts: N00163-89-C-0012, N00163-90-C-0003 and N00163-91-C-0081"
+       },
+       "airframe_basis": {
+        "reasoning": "Production DIFAR from 1989."
+       }
+      }
+     ],
+     "note": "usn_ssq-53 stays the store for the original/53A."
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 1980,
+     "variants": [
+      {
+       "variant": "SSQ-62B",
+       "from": 1981,
+       "status": "lead",
+       "store": "usn_ssq-62b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-62B infringing sonobuoy delivery market ... was essentially a one party (Raytheon) market with the infringing period being from approximately 1981-82"
+       },
+       "airframe_basis": {
+        "reasoning": "GAO B-185970 (1976): the Navy bought a Bendix processor giving the SH-3H 'on-board multi-sensor processing capability for both passive and active sonobuoys'. 62B was the production DICASS 1981-93."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "usn_ssq-62 (stock store)",
+     "keep_original_until": 1980,
+     "variants": [
+      {
+       "variant": "SSQ-62B",
+       "from": 1981,
+       "status": "lead",
+       "store": "usn_ssq-62b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-62B infringing sonobuoy delivery market ... was essentially a one party (Raytheon) market with the infringing period being from approximately 1981-82"
+       },
+       "airframe_basis": {
+        "reasoning": "GAO B-185970 (1976): the Navy bought a Bendix processor giving the SH-3H 'on-board multi-sensor processing capability for both passive and active sonobuoys'. 62B was the production DICASS 1981-93."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 1980,
+     "variants": [
+      {
+       "variant": "SSQ-77A",
+       "from": 1981,
+       "status": "sourced",
+       "store": "usn_ssq-77",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "VLAD was produced as the AN/SSQ-77A in 1981"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters.",
+        "note": "Forecast International SSQ-77(V) report (Nov 1997), which covers the SSQ-77A and SSQ-77B."
+       }
+      },
+      {
+       "variant": "SSQ-77B",
+       "from": 1990,
+       "status": "sourced",
+       "store": "usn_ssq-77b",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "FY90 SSQ-77B entered production"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters.",
+        "note": "Forecast International SSQ-77(V) report (Nov 1997), which covers the SSQ-77A and SSQ-77B."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "Only 77A/77B are sourced (FI lists the 'SH-3 Sea King'). The SH-3H's sonobuoy processing is documented only from the 1976 Bendix processor (GAO) and the AQS-13E (1981, FI); no source names its LOFAR, DIFAR or DICASS variants. All three stock stores get lead proposals only."
+  },
+  "usn_sh-60b": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1983,
+     "variants": [
+      {
+       "variant": "SSQ-53A",
+       "from": 1984,
+       "status": "lead",
+       "store": "usn_ssq-53",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "a specification and nomenclature change (from SSQ-53 to SSQ-53A) and the commencement of pilot production in FY74"
+       },
+       "airframe_basis": {
+        "reasoning": "53A deliveries continued to about Oct 1985, so it was in inventory when the SH-60B entered service; variant not named for the SH-60B. Same store as the original."
+       }
+      },
+      {
+       "variant": "SSQ-53B",
+       "from": 1984,
+       "status": "lead",
+       "store": "usn_ssq-53b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-53B infringing sonobuoy delivery market was a one party (Hermes) market with the infringing period being from approximately August 1981"
+       },
+       "airframe_basis": {
+        "reasoning": "Production DIFAR 1981-89. NavSource (LAMPS Mk III): 'The 99-channel capability let the ship and aircraft monitor multiple sonobuoy fields simultaneously' (99-channel EFS = 53B generation). No source names the 53B with the SH-60B."
+       }
+      },
+      {
+       "variant": "SSQ-53D",
+       "from": 1989,
+       "status": "sourced",
+       "store": "usn_ssq-53d",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "The Navy procured AN/SSQ-53D sonobuoy from Magnavox ... under each of three contracts: N00163-89-C-0012, N00163-90-C-0003 and N00163-91-C-0081"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      },
+      {
+       "variant": "SSQ-53E",
+       "from": 1998,
+       "status": "sourced",
+       "store": null,
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "FY97 contracts were awarded to Hermes (17,843), Sparton (6,556) and Raytheon (3,717) for a total quantity of 28,116 AN/SSQ-53E's."
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       },
+       "note": "No game store for 53E."
+      },
+      {
+       "variant": "SSQ-53F",
+       "from": 2000,
+       "status": "sourced",
+       "store": "usn_ssq-53f",
+       "nation_basis": {
+        "source": "https://www.globalsecurity.org/military/library/budget/fy2002/navy/opnba3_fy02pb.pdf",
+        "quote": "A new configuration combining the functions of the AN/SSQ-53 and AN/SSQ-57 was procured (AN/SSQ-53F)."
+       },
+       "airframe_basis": {
+        "source": "https://www.militaryaerospace.com/uncrewed/article/16715282/navy-makes-order-of-submarine-hunting-sonobuoys-for-helicopters-and-patrol-aircraft",
+        "quote": "Today Navy aircraft such as the P-3 fixed-wing maritime patrol turboprop and the SH-60 Seahawk helicopter carry the AN/SSQ-53F sonobuoy",
+        "note": "Military & Aerospace Electronics, 6 Aug 2013."
+       },
+       "note": "Evidence dated 2013 ('SH-60 Seahawk'); from = first US procurement (FY00)."
+      }
+     ],
+     "note": "SH-60B entered service after lettered DIFARs existed, so the 1969 original is not offered."
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 1983,
+     "variants": [
+      {
+       "variant": "SSQ-62B",
+       "from": 1984,
+       "status": "sourced",
+       "store": "usn_ssq-62b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-62B infringing sonobuoy delivery market ... was essentially a one party (Raytheon) market with the infringing period being from approximately 1981-82"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      },
+      {
+       "variant": "SSQ-62C",
+       "from": 1995,
+       "status": "sourced",
+       "store": "usn_ssq-62c",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=433",
+        "quote": "This version completed development in 1994 and entered service in 1995."
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      },
+      {
+       "variant": "SSQ-62D",
+       "from": 1997,
+       "status": "sourced",
+       "store": "usn_ssq-62d",
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "AN/SSQ-62D w/SLC 13,296 $938.69 NSWC CRANE 6/95 C/FFP SPARTON, FL 8/96 5/97"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      },
+      {
+       "variant": "SSQ-62E",
+       "from": 1999,
+       "status": "sourced",
+       "store": "usn_ssq-62e",
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "AN/SSQ-62E w/SLC* 21,461 $918.06 NSWC CRANE 10/97 C/FFP RAYTHEON, IN 2/98 * 8/99"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 1983,
+     "variants": [
+      {
+       "variant": "SSQ-77A",
+       "from": 1984,
+       "status": "sourced",
+       "store": "usn_ssq-77",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "VLAD was produced as the AN/SSQ-77A in 1981"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters.",
+        "note": "Forecast International SSQ-77(V) report (Nov 1997), which covers the SSQ-77A and SSQ-77B."
+       },
+       "note": "Same store as the original (usn_ssq-77)."
+      },
+      {
+       "variant": "SSQ-77B",
+       "from": 1990,
+       "status": "sourced",
+       "store": "usn_ssq-77b",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "FY90 SSQ-77B entered production"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B. FI SSQ-77(V) also lists the SH-60B."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "LAMPS Mk III: buoy data processed on the helicopter (UYS-1) and/or relayed to the ship's SQQ-28. Sourced via the 1998 NTSP (53D/E, 62B-E, 77B), FI SSQ-77(V) (77A) and a 2013 article (53F). Leads: 53A, 53B. 53G/62F not proposed: the SH-60B left service before they were produced (no source)."
+  },
+  "usn_sh-60b_late": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1983,
+     "variants": [
+      {
+       "variant": "SSQ-53A",
+       "from": 1984,
+       "status": "lead",
+       "store": "usn_ssq-53",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "a specification and nomenclature change (from SSQ-53 to SSQ-53A) and the commencement of pilot production in FY74"
+       },
+       "airframe_basis": {
+        "reasoning": "53A deliveries continued to about Oct 1985, so it was in inventory when the SH-60B entered service; variant not named for the SH-60B. Same store as the original."
+       }
+      },
+      {
+       "variant": "SSQ-53B",
+       "from": 1984,
+       "status": "lead",
+       "store": "usn_ssq-53b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-53B infringing sonobuoy delivery market was a one party (Hermes) market with the infringing period being from approximately August 1981"
+       },
+       "airframe_basis": {
+        "reasoning": "Production DIFAR 1981-89. NavSource (LAMPS Mk III): 'The 99-channel capability let the ship and aircraft monitor multiple sonobuoy fields simultaneously' (99-channel EFS = 53B generation). No source names the 53B with the SH-60B."
+       }
+      },
+      {
+       "variant": "SSQ-53D",
+       "from": 1989,
+       "status": "sourced",
+       "store": "usn_ssq-53d",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "The Navy procured AN/SSQ-53D sonobuoy from Magnavox ... under each of three contracts: N00163-89-C-0012, N00163-90-C-0003 and N00163-91-C-0081"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      },
+      {
+       "variant": "SSQ-53E",
+       "from": 1998,
+       "status": "sourced",
+       "store": null,
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "FY97 contracts were awarded to Hermes (17,843), Sparton (6,556) and Raytheon (3,717) for a total quantity of 28,116 AN/SSQ-53E's."
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       },
+       "note": "No game store for 53E."
+      },
+      {
+       "variant": "SSQ-53F",
+       "from": 2000,
+       "status": "sourced",
+       "store": "usn_ssq-53f",
+       "nation_basis": {
+        "source": "https://www.globalsecurity.org/military/library/budget/fy2002/navy/opnba3_fy02pb.pdf",
+        "quote": "A new configuration combining the functions of the AN/SSQ-53 and AN/SSQ-57 was procured (AN/SSQ-53F)."
+       },
+       "airframe_basis": {
+        "source": "https://www.militaryaerospace.com/uncrewed/article/16715282/navy-makes-order-of-submarine-hunting-sonobuoys-for-helicopters-and-patrol-aircraft",
+        "quote": "Today Navy aircraft such as the P-3 fixed-wing maritime patrol turboprop and the SH-60 Seahawk helicopter carry the AN/SSQ-53F sonobuoy",
+        "note": "Military & Aerospace Electronics, 6 Aug 2013."
+       },
+       "note": "Evidence dated 2013 ('SH-60 Seahawk'); from = first US procurement (FY00)."
+      }
+     ],
+     "note": "SH-60B entered service after lettered DIFARs existed, so the 1969 original is not offered."
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 1983,
+     "variants": [
+      {
+       "variant": "SSQ-62B",
+       "from": 1984,
+       "status": "sourced",
+       "store": "usn_ssq-62b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-62B infringing sonobuoy delivery market ... was essentially a one party (Raytheon) market with the infringing period being from approximately 1981-82"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      },
+      {
+       "variant": "SSQ-62C",
+       "from": 1995,
+       "status": "sourced",
+       "store": "usn_ssq-62c",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=433",
+        "quote": "This version completed development in 1994 and entered service in 1995."
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      },
+      {
+       "variant": "SSQ-62D",
+       "from": 1997,
+       "status": "sourced",
+       "store": "usn_ssq-62d",
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "AN/SSQ-62D w/SLC 13,296 $938.69 NSWC CRANE 6/95 C/FFP SPARTON, FL 8/96 5/97"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      },
+      {
+       "variant": "SSQ-62E",
+       "from": 1999,
+       "status": "sourced",
+       "store": "usn_ssq-62e",
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "AN/SSQ-62E w/SLC* 21,461 $918.06 NSWC CRANE 10/97 C/FFP RAYTHEON, IN 2/98 * 8/99"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 1983,
+     "variants": [
+      {
+       "variant": "SSQ-77A",
+       "from": 1984,
+       "status": "sourced",
+       "store": "usn_ssq-77",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "VLAD was produced as the AN/SSQ-77A in 1981"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters.",
+        "note": "Forecast International SSQ-77(V) report (Nov 1997), which covers the SSQ-77A and SSQ-77B."
+       },
+       "note": "Same store as the original (usn_ssq-77)."
+      },
+      {
+       "variant": "SSQ-77B",
+       "from": 1990,
+       "status": "sourced",
+       "store": "usn_ssq-77b",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "FY90 SSQ-77B entered production"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B. FI SSQ-77(V) also lists the SH-60B."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "Same airframe and acoustic chain as usn_sh-60b; same proposals. If this entry represents only the late (1990s-2000s) aircraft, the early leads (53A, 53B) matter less."
+  },
+  "usn_sh-60f": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": 1988,
+     "variants": [
+      {
+       "variant": "SSQ-41B",
+       "from": 1989,
+       "status": "lead",
+       "store": "usn_ssq-41b",
+       "nation_basis": {
+        "source": "https://ru.wikipedia.org/wiki/AN/SSQ-41",
+        "quote": "Модификация SSQ-41B производилась в 1975—1982 годах."
+       },
+       "airframe_basis": {
+        "reasoning": "FI: the AQS-13F 'can operate in conjunction with four SSQ-41s (LOFAR)'. The 41B was the only SSQ-41 model still bought in the late 1980s (new 41B NSNs created Oct 1987, Raytheon; nsndepot https://www.nsndepot.com/NSN/5845-01-266-5549). Variant not named for the SH-60F."
+       }
+      }
+     ],
+     "note": "SH-60F (1989) postdates the original SSQ-41 and 41A, so the original is not offered."
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": 1988,
+     "variants": [
+      {
+       "variant": "SSQ-47B",
+       "from": 1989,
+       "status": "lead",
+       "store": "usn_ssq-47",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "Tech Manual Operating Instructions Sonobuoy AN/SSQ-47B, NAVAIR 16-30SSQ47-100, 1975."
+       },
+       "airframe_basis": {
+        "reasoning": "FI: the AQS-13F works with 'four SSQ-47s (RO)'; 47B is the last SSQ-47 model found. Variant not named."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1988,
+     "variants": [
+      {
+       "variant": "SSQ-53B",
+       "from": 1989,
+       "status": "lead",
+       "store": "usn_ssq-53b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-53B infringing sonobuoy delivery market was a one party (Hermes) market with the infringing period being from approximately August 1981"
+       },
+       "airframe_basis": {
+        "reasoning": "FI: AQS-13F works with 'three SSQ-53s (DIFAR)'; 53B deliveries ran to Dec 1989, so it was in inventory. Variant not named."
+       }
+      },
+      {
+       "variant": "SSQ-53D",
+       "from": 1989,
+       "status": "sourced",
+       "store": "usn_ssq-53d",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "The Navy procured AN/SSQ-53D sonobuoy from Magnavox ... under each of three contracts: N00163-89-C-0012, N00163-90-C-0003 and N00163-91-C-0081"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      },
+      {
+       "variant": "SSQ-53E",
+       "from": 1998,
+       "status": "sourced",
+       "store": null,
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "FY97 contracts were awarded to Hermes (17,843), Sparton (6,556) and Raytheon (3,717) for a total quantity of 28,116 AN/SSQ-53E's."
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       },
+       "note": "No game store for 53E."
+      },
+      {
+       "variant": "SSQ-53F",
+       "from": 2000,
+       "status": "lead",
+       "store": "usn_ssq-53f",
+       "nation_basis": {
+        "source": "https://www.globalsecurity.org/military/library/budget/fy2002/navy/opnba3_fy02pb.pdf",
+        "quote": "A new configuration combining the functions of the AN/SSQ-53 and AN/SSQ-57 was procured (AN/SSQ-53F)."
+       },
+       "airframe_basis": {
+        "reasoning": "A 2013 article says 'SH-60 Seahawk' helicopters carry the 53F; the SH-60F (Ocean Hawk) is not named and the DPA SOO lists only P-3C/P-8A/MH-60R."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 1988,
+     "variants": [
+      {
+       "variant": "SSQ-62B",
+       "from": 1989,
+       "status": "sourced",
+       "store": "usn_ssq-62b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-62B infringing sonobuoy delivery market ... was essentially a one party (Raytheon) market with the infringing period being from approximately 1981-82"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      },
+      {
+       "variant": "SSQ-62C",
+       "from": 1995,
+       "status": "sourced",
+       "store": "usn_ssq-62c",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=433",
+        "quote": "This version completed development in 1994 and entered service in 1995."
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      },
+      {
+       "variant": "SSQ-62D",
+       "from": 1997,
+       "status": "sourced",
+       "store": "usn_ssq-62d",
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "AN/SSQ-62D w/SLC 13,296 $938.69 NSWC CRANE 6/95 C/FFP SPARTON, FL 8/96 5/97"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      },
+      {
+       "variant": "SSQ-62E",
+       "from": 1999,
+       "status": "sourced",
+       "store": "usn_ssq-62e",
+       "nation_basis": {
+        "source": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+        "quote": "AN/SSQ-62E w/SLC* 21,461 $918.06 NSWC CRANE 10/97 C/FFP RAYTHEON, IN 2/98 * 8/99"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 1988,
+     "variants": [
+      {
+       "variant": "SSQ-77A",
+       "from": 1989,
+       "status": "sourced",
+       "store": "usn_ssq-77",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "VLAD was produced as the AN/SSQ-77A in 1981"
+       },
+       "airframe_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "Platform. P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters.",
+        "note": "Forecast International SSQ-77(V) report (Nov 1997), which covers the SSQ-77A and SSQ-77B."
+       },
+       "note": "Same store as the original (usn_ssq-77)."
+      },
+      {
+       "variant": "SSQ-77B",
+       "from": 1990,
+       "status": "sourced",
+       "store": "usn_ssq-77b",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "FY90 SSQ-77B entered production"
+       },
+       "airframe_basis": {
+        "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+        "quote": "The BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys are used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft.",
+        "note": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998); its current/projected series are AN/SSQ-53D/E, 57B, 62B/C/D/E and 77B. FI SSQ-77(V) also lists the SH-60F."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "All five generic links start 1989, after lettered variants existed, so originals are not offered. Sourced: 53D/E, 62B-E (1998 NTSP), 77A/77B (FI). Leads: 41B, 47B, 53B, 53F."
+  },
+  "usn_v-19a": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": 1976,
+     "variants": [
+      {
+       "variant": "SSQ-53A",
+       "from": 1977,
+       "status": "lead",
+       "store": "usn_ssq-53",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "a specification and nomenclature change (from SSQ-53 to SSQ-53A) and the commencement of pilot production in FY74"
+       },
+       "airframe_basis": {
+        "reasoning": "Fictional V-19A = Grumman Design 698 / Navy 'Type A' V/STOL study meant to replace the S-3 (late 1970s); no acoustic system documented. Proposed by analogy with the S-3B-era Navy buoy set. 53A was the production DIFAR in 1977. Same store as the original."
+       }
+      },
+      {
+       "variant": "SSQ-53B",
+       "from": 1981,
+       "status": "lead",
+       "store": "usn_ssq-53b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-53B infringing sonobuoy delivery market was a one party (Hermes) market with the infringing period being from approximately August 1981"
+       },
+       "airframe_basis": {
+        "reasoning": "Fictional V-19A = Grumman Design 698 / Navy 'Type A' V/STOL study meant to replace the S-3 (late 1970s); no acoustic system documented. Proposed by analogy with the S-3B-era Navy buoy set."
+       }
+      },
+      {
+       "variant": "SSQ-53D",
+       "from": 1989,
+       "status": "lead",
+       "store": "usn_ssq-53d",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "The Navy procured AN/SSQ-53D sonobuoy from Magnavox ... under each of three contracts: N00163-89-C-0012, N00163-90-C-0003 and N00163-91-C-0081"
+       },
+       "airframe_basis": {
+        "reasoning": "Fictional V-19A = Grumman Design 698 / Navy 'Type A' V/STOL study meant to replace the S-3 (late 1970s); no acoustic system documented. Proposed by analogy with the S-3B-era Navy buoy set."
+       }
+      }
+     ],
+     "note": "Links start 1977, after the 53A existed, so the 1969 original is not offered."
+    },
+    {
+     "replaces": "usn_ssq-53 (stock store)",
+     "keep_original_until": 1980,
+     "variants": [
+      {
+       "variant": "SSQ-53B",
+       "from": 1981,
+       "status": "lead",
+       "store": "usn_ssq-53b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-53B infringing sonobuoy delivery market was a one party (Hermes) market with the infringing period being from approximately August 1981"
+       },
+       "airframe_basis": {
+        "reasoning": "Fictional V-19A = Grumman Design 698 / Navy 'Type A' V/STOL study meant to replace the S-3 (late 1970s); no acoustic system documented. Proposed by analogy with the S-3B-era Navy buoy set."
+       }
+      },
+      {
+       "variant": "SSQ-53D",
+       "from": 1989,
+       "status": "lead",
+       "store": "usn_ssq-53d",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+        "quote": "The Navy procured AN/SSQ-53D sonobuoy from Magnavox ... under each of three contracts: N00163-89-C-0012, N00163-90-C-0003 and N00163-91-C-0081"
+       },
+       "airframe_basis": {
+        "reasoning": "Fictional V-19A = Grumman Design 698 / Navy 'Type A' V/STOL study meant to replace the S-3 (late 1970s); no acoustic system documented. Proposed by analogy with the S-3B-era Navy buoy set."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": 1980,
+     "variants": [
+      {
+       "variant": "SSQ-62B",
+       "from": 1981,
+       "status": "lead",
+       "store": "usn_ssq-62b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-62B infringing sonobuoy delivery market ... was essentially a one party (Raytheon) market with the infringing period being from approximately 1981-82"
+       },
+       "airframe_basis": {
+        "reasoning": "Fictional V-19A = Grumman Design 698 / Navy 'Type A' V/STOL study meant to replace the S-3 (late 1970s); no acoustic system documented. Proposed by analogy with the S-3B-era Navy buoy set."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "usn_ssq-62 (stock store)",
+     "keep_original_until": 1980,
+     "variants": [
+      {
+       "variant": "SSQ-62B",
+       "from": 1981,
+       "status": "lead",
+       "store": "usn_ssq-62b",
+       "nation_basis": {
+        "source": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+        "quote": "the SSQ-62B infringing sonobuoy delivery market ... was essentially a one party (Raytheon) market with the infringing period being from approximately 1981-82"
+       },
+       "airframe_basis": {
+        "reasoning": "Fictional V-19A = Grumman Design 698 / Navy 'Type A' V/STOL study meant to replace the S-3 (late 1970s); no acoustic system documented. Proposed by analogy with the S-3B-era Navy buoy set."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": 1980,
+     "variants": [
+      {
+       "variant": "SSQ-77A",
+       "from": 1981,
+       "status": "lead",
+       "store": "usn_ssq-77",
+       "nation_basis": {
+        "source": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+        "quote": "VLAD was produced as the AN/SSQ-77A in 1981"
+       },
+       "airframe_basis": {
+        "reasoning": "Fictional V-19A = Grumman Design 698 / Navy 'Type A' V/STOL study meant to replace the S-3 (late 1970s); no acoustic system documented. Proposed by analogy with the S-3B-era Navy buoy set. Same store as the original."
+       }
+      },
+      {
+       "variant": "SSQ-77B",
+       "from": 1990,
+       "status": "lead",
+       "store": "usn_ssq-77b",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "FY90 SSQ-77B entered production"
+       },
+       "airframe_basis": {
+        "reasoning": "Fictional V-19A = Grumman Design 698 / Navy 'Type A' V/STOL study meant to replace the S-3 (late 1970s); no acoustic system documented. Proposed by analogy with the S-3B-era Navy buoy set."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "usn_ssq-77 (stock store)",
+     "keep_original_until": 1989,
+     "variants": [
+      {
+       "variant": "SSQ-77B",
+       "from": 1990,
+       "status": "lead",
+       "store": "usn_ssq-77b",
+       "nation_basis": {
+        "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+        "quote": "FY90 SSQ-77B entered production"
+       },
+       "airframe_basis": {
+        "reasoning": "Fictional V-19A = Grumman Design 698 / Navy 'Type A' V/STOL study meant to replace the S-3 (late 1970s); no acoustic system documented. Proposed by analogy with the S-3B-era Navy buoy set."
+       }
+      }
+     ],
+     "note": "usn_ssq-77 covers the original/77A until 1989."
+    }
+   ],
+   "notes": "All leads by design: no real acoustic system exists for this airframe. Variants mirror what the US bought in the years the proposal covers; later variants (53E/F, 62C-E) could be added the same way."
+  }
+ }
+}

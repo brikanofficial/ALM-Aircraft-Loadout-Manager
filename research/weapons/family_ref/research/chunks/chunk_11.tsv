@@ -1,0 +1,27 @@
+kind	category	family	designation	country	stores	workbook
+operators	Fuel tanks		1045 l. Droptank	Hungary	hun_tank_230	
+operators	Fuel tanks		450 gal tank	United Kingdom	tsr_tank_450	
+operators	Fuel tanks		450 l. Droptank	Soviet Union / Russia	wp_fueltank450_w	
+operators	Fuel tanks		455 l. Droptank	Hungary	hun_tank_100	
+operators	Fuel tanks		685 l. Cabin tank	Netherlands	rnn_tank_685	
+operators	Fuel tanks		685 l. Cabin tank	Netherlands	nl_tank_685	
+operators	Fuel tanks		750L Fuel Tank	China	plaaf_750l_fueltank	
+operators	Rockets	130-2 FFAR	130-2 FFAR	China	plaaf_130-ⅱ_rocket	04
+operators	Rockets	90-1 FFAR	90-1 FFAR	China	plaaf_90-ⅰ_rocket	04
+operators	Rockets	hpsrak m/49B	hpsrak m/49B	Sweden	swe_ls_rak180	04
+operators	Rockets	psrak m/49B	psrak m/49B	Sweden	swe_ls_rak145	04
+designer_dates	Torpedoes	MK 30	18-inch Mark 30 (project Dealer B)	United Kingdom	rcn_mk30_air	05
+designer_dates	Torpedoes	MK 43	Mk 43 Mod 3	United States	spa_mk43_mod3_air	05
+designer_dates	Torpedoes	MK 43	Mk 43 Mod 3 (Mod label in row says Mod 2)	United States	rcn_mk43_air	05
+operators	Torpedoes	A.244	A.244/S	Italy	mm_a244s_air, it_a-244s_air	05
+operators	Torpedoes	MK 43	Mk-43 M3	United States	spa_mk43_mod3_air	05
+operators	Torpedoes	MK 54	MK 54 M2	United States	usn_mk54_2_air	05
+operators	Torpedoes	Yu-12	Yu-12	China	plan_yu-12_air, plan_yu-12_ship	05
+operators	Torpedoes	Yu-7	Y-7C	China	plan_yu-7c_air	05
+operators	ASW missiles, rockets, charges	KSB-2	KSB-2	China	plan_ksb-2_dc	06
+operators	Countermeasures	Chaff (Generic)	Chaff	Generic	all_air_chaff_heavy	09
+operators	Countermeasures	Chaff (Generic)	Chaff	Generic	all_air_chaff_standard	09
+operators	Countermeasures	Chaff (Soviet Union / Russia)	Chaff	Soviet Union / Russia	wp_aircraft_chaff	09
+operators	Countermeasures	Chaff (United States)	Chaff	United States	usn_rr144_chaff	09
+operators	Other	MER (United States)	usn_mer	United States	usn_mer	10
+operators	Other	TER (United States)	usn_ter	United States	usn_ter	10

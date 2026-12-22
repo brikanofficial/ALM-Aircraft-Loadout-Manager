@@ -1,0 +1,30 @@
+file	designation	operator_code	mode	reason	ioc
+r4_01.tsv	AGM-45B	USA	drop	rewritten in applied_lines.tsv (ruling 1): an upper bound at the end of the early 1970s, 1973/1975	
+r4_01.tsv	AS.34 Kormoran 2	DEU	drop	rewritten in applied_lines.tsv (ruling 5): the designer is Germany; the basis notes the 1992 first deliveries	
+r4_01.tsv	CJ-20	CHN	drop	rewritten in applied_lines.tsv (ruling 2): Low, and the basis says the link to the CJ-20 is an inference	
+r4_01.tsv	GBU-75	USA	drop	rewritten in applied_lines.tsv (ruling 3): dated by its first test; the basis says it is not yet delivered	
+r4_01.tsv	JL-1	CHN	drop	ruling 4: the 2025/2027 line is dropped; the designer row takes 2024/2026 (applied_lines.tsv)	
+r4_02.tsv	YJ-1	CHN	drop	rewritten in applied_lines.tsv (ruling 8): never fielded; dated by its first flight, 24 Jun 1983	
+r4_02.tsv	YJ-98	CHN	drop	rewritten in applied_lines.tsv (ruling 8): the basis says the identification with the AKF-98A is speculative	
+r4_02.tsv	AS.34 Kormoran	ITA	drop	ruling 7: applied by corrections (the ITA row split from Italy's old designer data takes this line's values and keeps its old sources)	
+r4_03.tsv	AN/SSQ-2B	USA	drop	rewritten in applied_lines.tsv (ruling 10): the 1956 FOC stays; the basis notes the improved SSQ-2 (XN-8) of 1956 (and says catalog)	
+r4_04.tsv	AN/SSQ-75	USA	drop	ruling 12: the 1999 upper bound is later than the row's sourced FOC of 1995	
+r4_04.tsv	SSQ-904	GBR	drop	ruling 12: the 1987 upper bound is later than the row's sourced FOC of 1984 (and the digit was garbled in OCR)	
+r4_04.tsv	AN/SSQ-50A	USA	drop	ruling 12: 1969 is family-level evidence for the SSQ-50 CASS family, which does not bound the A variant (exact variants only)	
+r4_05.tsv	AIM-424	USA	drop	rewritten in applied_lines.tsv (ruling 15): not yet in service; dated by its first test	
+r4_05.tsv	ATASK	GBR	drop	rewritten in applied_lines.tsv (ruling 15): never fielded; dated by its first test	
+r4_05.tsv	Derby	ISR	drop	rewritten in applied_lines.tsv (ruling 16): the basis notes the Rafael 2001 conflict, with its source	
+r4_05.tsv	R-37	SUN	drop	rewritten in applied_lines.tsv (ruling 15): never fielded; dated by its first test	
+r4_05.tsv	90-1 FFAR	CHN	drop	rewritten in applied_lines.tsv (ruling 16): the basis says the bound is loose	
+r4_05.tsv	psrak m/49B	SWE	drop	ruling 14: the only basis is a forum comment tying the rockets to the Lansen's service entry (no weapon dates from airframes); the row stays undated	
+r4_05.tsv	hpsrak m/49B	SWE	drop	ruling 14: the only basis is a forum comment tying the rockets to the Lansen's service entry (no weapon dates from airframes); the row stays undated	
+r4_06.tsv	A.244/S	ITA	drop	rewritten in applied_lines.tsv (ruling 17): as researched, without the note to the controller	
+r4_07.tsv	AIM-9B	FRA	drop	ruling 19: applied by corrections (France's AIM-9B row takes 1965/1967 and keeps its sources)	
+r4_07.tsv	LS-6 500kg (ER)	SRB	drop	ruling 20: applied by corrections (Serbia's row; the ER designer row stays pending)	
+r4_07.tsv	AIM-9P-4	USA	drop	rewritten in applied_lines.tsv (ruling 21): the check line as the designer line; designer use not established, so the designer row keeps its USA code	
+r4_07.tsv	AIM-9S	USA	drop	rewritten in applied_lines.tsv (ruling 22): the check line as the designer line; export only, designer used: no	
+r4_07.tsv	Aspide Mk. 1A	ITA	drop	rewritten in applied_lines.tsv (ruling 23): the check line as the designer line	
+r4_07.tsv	JSM	NOR	drop	rewritten in applied_lines.tsv (ruling 24): the check line as the designer lines of JSM and JSM LAND (designer Norway)	
+r4_07.tsv	Kh-31M	RUS	drop	rewritten in applied_lines.tsv (ruling 25): the check line as the designer line (Kh-31M = Kh-31AD)	
+r4_08.tsv	STABO	DEU	drop	rewritten in applied_lines.tsv (ruling 26): the local designation Startbahnbombe	
+r4_08.tsv	Aspide Mk. 1A	ITA	drop	ruling 26: Aspide 1A is the same designation in another form	

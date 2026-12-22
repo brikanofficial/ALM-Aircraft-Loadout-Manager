@@ -1,0 +1,98 @@
+[
+[
+"General",
+"Type"
+],
+[
+"General",
+"TargetType"
+],
+[
+"General",
+"LifeTime"
+],
+[
+"General",
+"Mass"
+],
+[
+"General",
+"AmmoPoints"
+],
+[
+"General",
+"FOCDate"
+],
+[
+"General",
+"IOCDate"
+],
+[
+"Sensor data",
+"IRSignature"
+],
+[
+"Sensor data",
+"RCS"
+],
+[
+"Physics",
+"ParachuteSlowDown"
+],
+[
+"Physics",
+"ParachuteEndVelocity"
+],
+[
+"Physics",
+"TrimDepth"
+],
+[
+"Warhead",
+"WarheadType"
+],
+[
+"Guidance",
+"GuidanceType"
+],
+[
+"Guidance",
+"MidCourseCorrection"
+],
+[
+"Guidance",
+"InitialFlightPhaseDuration"
+],
+[
+"Flight profile",
+"EjectVelocity"
+],
+[
+"Flight profile",
+"MinLaunchRange"
+],
+[
+"Flight profile",
+"MaxLaunchRange"
+],
+[
+"Flight profile",
+"MinLaunchAltitude"
+],
+[
+"Flight profile",
+"MaxLaunchAltitude"
+],
+[
+"Flight profile",
+"MaxTurnRate"
+],
+[
+"Flight profile",
+"LaunchReliability"
+],
+[
+"Seeker",
+"CircularErrorRadius"
+]
+]

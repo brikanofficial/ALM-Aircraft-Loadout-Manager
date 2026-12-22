@@ -1,0 +1,734 @@
+{
+ "RGB-1": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "passive omni broadband",
+  "introduced": 1969,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-1",
+  "catalog": {
+   "designation": "RGB-1",
+   "nickname": "",
+   "first_test_year": 1963,
+   "service_year": 1969,
+   "game_store": "wp_rgb-1",
+   "status": "sourced",
+   "notes": "Passive non-directional, 5-hydrophone string, auto-start; 2.5-3 h life (ruslet). Il-38 search-strike load 144 RGB-1 + 10 RGB-2 (max 216 RGB-1). The improved RGB-1A was usable by the Tu-142M (Korshun-K); a 2025 find attributed to RGB-1A was about 120 cm and 15 kg. 1965 = Berkut system state-trial year. Game mass 45 kg vs 14.2 kg real. 'Snipe Egg' names come from ruslet only."
+  },
+  "master_notes": "Passive omnidirectional audio-band buoy; vertical string of five hydrophones lowered to 35 (70) m after splashdown; falls at 34 m/s (airwar Il-38). Three modes: receive-transmit, marker (continuous transmission, 45 min) and standby (3 h) with three auto-start thresholds; after battery activation it transmits for 3-5 min, then switches to the preset mode. Each buoy of a 24-buoy set has its own transmitter frequency and transponder (beacon-responder) code; the SPIU scans all RGB-1 in 1 s (fast) or 60 s (slow) and can dwell 2, 6 or 10 s (airwar). Veteran (otvaga forum): with threshold 2, about 2.2 km against a Sturgeon and 1.5 km against a Los Angeles at 6-8 kn in type-1 hydrology, about 1.2 km reliably; Pacific Fleet crews kept channels 18, 20 and 21 for marker buoys. ruslet gives 14.2 kg, 1.7-4 km detection, 40-60 km link and 2.5-3 h life. 1970 price 3,200 rubles. At checks 20-30% of buoys were defective, more from some plants (airwar). Corrections: first test year 1963 (RGB-1 gave trouble in cold weather during the Il-38 prototype's second factory-test stage, begun 10 Mar 1963; ruslet) instead of the known 1965 Berkut state-trial year; mass 14 kg (airwar Tu-142 page, ru.wikipedia) instead of ruslet's 14.2 kg. RGB-1A: improved version carried by Korshun-K Tu-142Ms; a battered 2025 find off Wales that an unnamed analyst attributed to RGB-1A measured about 120 cm and 15 kg (BBC) - not a Soviet specification, so length is left null. Game: mass 45 kg vs 14 kg real; life 2700 s equals marker mode only (standby is 3 h = 10800 s); sonar depth 100 m vs 35/70 m; transmitter range 30 nmi vs 40-50 km (22-27 nmi).",
+  "master_aka": "РГБ-1; Snipe Egg 1 (Western code name, per ruslet); RGB-1A / РГБ-1А (improved variant; usable by Korshun-K on the Tu-142M)",
+  "game_stores": {
+   "wp_rgb-1": {
+    "name": "RGB-1",
+    "nick": "Basic Search",
+    "source": "Sea Power (stock)",
+    "file_year": 0,
+    "mass_kg": 14.0,
+    "life_s": "2700",
+    "depth_ft": "100",
+    "sonar": "RGB-1_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "wp_rgb-1": [
+    "sov_be12 from start",
+    "wp_il-38 from 1969",
+    "wp_mi-14 from 1999",
+    "wp_tu-142m from 1980"
+   ]
+  }
+ },
+ "RGB-2": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "passive directional other",
+  "introduced": 1969,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-2",
+  "catalog": {
+   "designation": "RGB-2",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": 1969,
+   "game_store": "wp_rgb-2",
+   "status": "sourced",
+   "notes": "Rotating directional array (8 rpm), 40-45 min life, carried in sets of 10; airwar's Be-12N page gives 45 kg. Base game already has a store wp_rgb-2 (Type=Sonobuoy, 14 kg) that was not on the mapping list."
+  },
+  "master_notes": "Passive directional buoy: the submerged part (acoustic system, compass, rotation drive, battery) goes down to 20 m; the float carries the transmitter and transponder (airwar). Descends at 15 m/s under a parachute that separates at impact. Noise from the target is turned into 0.2-0.3 s 'target' pulses tied to the compass bearing; one receive-transmit mode only. Life 40-45 min (airwar; ruslet Il-38 page says 25-40 min); 1970 price 4,600 rubles; set of 10. Usually dropped two at a time to fix a contact for attack (ruslet). Kamchatka museum data plate: 47 kg, 'acoustic antenna height' 25 m, detection 2 km, link range 40 km, readiness <= 30 s, drop altitude 200-2000 m at up to 700 km/h, water entry 17 m/s, sea state up to 5. Conflicts: mass 40 kg (airwar Il-38 and Tu-142 pages; this task's verified value) vs 47 kg (museum plate) vs 45 kg (airwar Be-12N page, per prior research); depth 20 m (airwar) vs 25 m (plate). The known first_test_year 1965 was the Berkut system's state-trial year, not an RGB-2 date, so it is left null; RGB-2 parachute problems delayed Tu-142 trials, and two RGB-2 barriers were first laid automatically on 17 Oct 1970. RGB-25 later deepened the hydrophone from 20 to 150 m because of this buoy's shallow depth. Game: mass 14 kg vs 40 kg; life 2700 s (45 min) fits; it uses the omni 'RGB-1_Sonar' although the real buoy is directional; sonar depth 100 m vs 20 m; transmitter range 30 nmi vs 40 km (22 nmi).",
+  "master_aka": "РГБ-2; Snipe Egg 2 (Western code name, per ruslet); 'RGB-2 Berkut' (ruslet's naming on the Be-12N)",
+  "game_stores": {
+   "wp_rgb-2": {
+    "name": "RGB-2",
+    "nick": "Refined Search",
+    "source": "Sea Power (stock)",
+    "file_year": 0,
+    "mass_kg": 40.0,
+    "life_s": "2700",
+    "depth_ft": "100",
+    "sonar": "ALM_RGB-2_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "wp_rgb-2": [
+    "sov_be12 from 1976",
+    "sov_be12n from 1976",
+    "wp_il-38 from 1969",
+    "wp_tu-142m from 1980"
+   ]
+  }
+ },
+ "RGB-3": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "active directional DICASS",
+  "introduced": 1969,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-3",
+  "catalog": {
+   "designation": "RGB-3",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": 1969,
+   "game_store": "wp_rgb-3",
+   "status": "sourced",
+   "notes": "Self-contained passive/active drop sonar; 5 min active, 2 km active / 1.5 km passive. Few carried (ru.wikipedia: 3 on the Il-38). Removed from the export Il-38s for India. Game mass 18.5 kg looks like a decimal slip for 185 kg. Replaced in Korshun by the RGB-55A ranging buoy."
+  },
+  "master_notes": "Passive-active, essentially a self-contained droppable sonar: the submerged part holds the receiver, the transmitting projector and a pulse generator (airwar). It descends at 20 m/s, starts in passive noise-bearing mode and is switched to echo ranging by a special coded signal from the aircraft; the active mode is valuable when the submarine slows to quiet speed. Set of four buoys, each with its own control signal to avoid interference. Active mode lasts 5 min; detection 2 km active and 1-1.5 km passive (1.5 km on the Il-38 page). 1970 price 12,800 rubles. Veteran (otvaga): 30 min total life, 5 min active, up to 1 km with a new battery, used rarely because of cost and mostly early in Berkut service; ruslet: very expensive and unreliable. The export Il-38s for India had the RGB-3 programs deleted as 'not justified in practice' (airwar), and ruslet says RGB-3 was removed from the Il-38SD. Kind: command-activated directional active buoy (Soviet counterpart of DICASS, with a passive bearing mode). The known first_test_year 1965 was the Berkut state-trial year, not RGB-3-specific, so it is left null. Game: mass 185 kg matches; life 300 s matches the 5 min active mode; sonar depth 100 m and transmitter range 30 nmi are unsourced.",
+  "master_aka": "РГБ-3; Snipe Egg 3 (Western code name, per ruslet)",
+  "game_stores": {
+   "wp_rgb-3": {
+    "name": "RGB-3",
+    "nick": "Tracking",
+    "source": "Sea Power (stock)",
+    "file_year": 0,
+    "mass_kg": 185.0,
+    "life_s": "300",
+    "depth_ft": "100",
+    "sonar": "RGB-3_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "wp_rgb-3": [
+    "wp_il-38 from 1969",
+    "wp_mi-14 from start",
+    "wp_tu-142m from 1980"
+   ]
+  }
+ },
+ "RGB-15": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "passive omni broadband",
+  "introduced": 1980,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-15",
+  "catalog": {
+   "designation": "RGB-15",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": 1980,
+   "game_store": "wp_rgb-15_sonobuoy",
+   "status": "sourced",
+   "notes": "Broadband 2-5000 Hz, no auto-start threshold and no transponder, transmits continuously for 2 h; designed to be used with MGAB explosive sources for echo ranging (5-10 km). Sets of 16. RGB-15 and RGB-75 were to be replaced by RGB-16 after 1984 tests. Game calls it a 'basic search' omni buoy and gives 45 kg."
+  },
+  "master_notes": "Passive omnidirectional infrasonic-plus-audio buoy (2-5000 Hz) that also receives explosive-source (MGAB) blasts and their target echoes; it transmits continuously for 2 h after splashdown. No transponder: the information channel doubles as the ranging channel (a radar interrogation negatively modulates the carrier, giving a transponder-like radar mark). Hydrophone: an 80 mm x 1400 mm cylinder of six receivers, settable to 20, 150 or 400 m (metaljournal; the veteran writes '2,150,400 m', evidently 20/150/400). RF set of 16 buoys; 9.5 kg (airwar, metaljournal, ruslet agree). Typical search: an RGB-75 field at 10-15 km spacing, then a set of RGB-15, replaced after their 2 h. In 1983 Caribbean flights RGB-1 and RGB-15 were used for an 11 h 40 min track. VPK decision 574-87 (9 Dec 1987): active (explosive-source) search with RGB-15 did not detect submarines in the Barents Sea; replacement of RGB-75 and RGB-15 ordered; the unified RGB-16 replaced it (decided after 1984 tests). Game: mass 9.5 kg matches; life 2700 s vs 2 h (7200 s); sonar depth 100 m vs 20/150/400 m.",
+  "master_aka": "РГБ-15",
+  "game_stores": {
+   "wp_rgb-15_sonobuoy": {
+    "name": "RGB-15",
+    "nick": "Basic Search",
+    "source": "Sea Power (stock)",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "2700",
+    "depth_ft": "100",
+    "sonar": "RGB-15_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "wp_rgb-15_sonobuoy": [
+    "wp_p-42 from start",
+    "wp_tu-142m from 1980"
+   ]
+  }
+ },
+ "RGB-16": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "passive omni LOFAR",
+  "introduced": 1993,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-16",
+  "catalog": {
+   "designation": "RGB-16",
+   "nickname": "",
+   "first_test_year": 1984,
+   "service_year": 1993,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Unified replacement for RGB-75 and RGB-15 after 1984 tests; 64 radio channels (vs 24 in Korshun). Il-38 'Izumrud' upgrade (68-channel Volkhov receiver) used RGB-16 on about 12 aircraft; conversion dates not found. A Ukrspecexport catalogue quoted by CMSI gives 2-5 kHz. Service year 1993 is the formal Tu-142MZ adoption; first use was probably earlier (ai_lead). Not in the base game."
+  },
+  "master_notes": "Unified passive omni buoy replacing RGB-75 and RGB-15 (decision after 1984 tests); listens in the infrasonic and low audio band and also receives explosive-source echoes (tried on the Il-38 with little success). Frequency set raised from Korshun's 24 to 64 (airwar). Veteran (otvaga): hydrophone at 300 m, life up to 5 h, set of 64, usable to sea state 5 with range down by about a third, controlled from the Izumrud panel; Defense Express (2024) also gives up to 5 h. First Zarechye trial stage: search effectiveness against quiet submarines doubled with 1.3x fewer buoys than Korshun. TASS (2018) describes RGB-16 as a passive omnidirectional buoy that relays submarine noise and also receives and relays the carrier's radar signals. Band conflict: 2-5000 Hz (airwar Tu-142M3, printed 'Tc') vs 5-6000 Hz (airwar Il-38 page, garbled, and a Russian aviation site). first_test_year 1984 is the year flight-sea trials were COMPLETED (start not stated). Dimensions not found. Not in the base game.",
+  "master_aka": "РГБ-16; RGB-16-2 (РГБ-16-2, in airwar's Tu-142MZ armament line); RGB-16-1, RGB-16M, RGB-16MK (later variants listed by KIT-DN; RGB-16M and RGB-16MK were in a 2018 MoD tender)",
+  "game_stores": {},
+  "catalog_variants_already_known": {
+   "RGB-16MK": {
+    "service_year": 2016,
+    "status": "sourced",
+    "notes": "Out of the requested scope but tied to the Ka-27 modernization. Kind assumed from RGB-16 (ai_lead). 2017 is the Ka-27M delivery year, not a documented buoy service date."
+   }
+  },
+  "aircraft_that_get_each_store": {}
+ },
+ "RGB-25": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "passive directional other",
+  "introduced": 1980,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-25",
+  "catalog": {
+   "designation": "RGB-25",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": 1980,
+   "game_store": "wp_rgb-25_sonobuoy",
+   "status": "sourced",
+   "notes": "Variant RGB-25K. Sets of 10. Replaced by RGB-26 in Zarechye ('not very successful'). Game store mass 45 kg matches. Do not confuse with base-game wp_rgb-25 (Type=RBU, 84 kg): RGB there means rocket depth charge (RBU-2500); wp_rgb-10/12/60 are likewise RBU rounds."
+  },
+  "master_notes": "Passive directional audio-band buoy that measures the magnetic bearing of a noise source, like the Berkut RGB-2, but with the hydrophone depth raised from 20 to 150 m (airwar); metaljournal gives 20 or 150 m settings and the veteran 20 to 200 m. Antenna: a spatial folding array of five frames joined by hinges, 34 receivers, 7 kg, turned at 6-12 rpm; a ranging channel works with the aircraft's radar to fix the buoy's position (metaljournal). RF set of 10; 45 kg (ruslet, metaljournal; game value matches). Life: about 40 min (metaljournal, ruslet) or 45 min (veteran). Korshun's directional buoys had very strong side lobes (metaljournal). VPK decision 574-87 (Dec 1987): RGB-75 and RGB-25 were inoperable in sea states 3-5 and RGB-25 was to be modernized; in Zarechye the 'not very successful' RGB-25 was replaced by RGB-26, though airwar's Tu-142MZ armament line still lists RGB-25. Game: mass 45 kg matches; life 2700 s fits; sonar depth 100 m vs 20/150 m. Do not confuse with the base-game wp_rgb-25 (an RBU depth-charge rocket).",
+  "master_aka": "РГБ-25; RGB-25K (РГБ-25К) variant; RGB-25B (РГБ-25Б, listed by KIT-DN)",
+  "game_stores": {
+   "wp_rgb-25_sonobuoy": {
+    "name": "RGB-25",
+    "nick": "Refined Search",
+    "source": "Sea Power (stock)",
+    "file_year": 0,
+    "mass_kg": 45.0,
+    "life_s": "2700",
+    "depth_ft": "100",
+    "sonar": "RGB-25_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "wp_rgb-25_sonobuoy": [
+    "wp_p-42 from start",
+    "wp_tu-142m from 1980"
+   ]
+  }
+ },
+ "RGB-26": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "passive directional other",
+  "introduced": 1993,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-26",
+  "catalog": {
+   "designation": "RGB-26",
+   "nickname": "",
+   "first_test_year": 1985,
+   "service_year": 1993,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Kind conflict: airwar describes bearing-taking (directional), ruslet calls it non-directional. 1987 = start of the trial stage that included RGB-26."
+  },
+  "master_notes": "Passive 'low-audio' (низкозвуковой) buoy that replaced the 'not very successful' audio-band RGB-25 in Zarechye; used for passive tracking with bearings taken on discrete (tonal) noise components (airwar). In the Zarechye joint state trials begun April 1985 'the passive directional RGB-26 buoys stubbornly would not measure the bearing'; trials were split into a first stage without RGB-26 and a second stage with the full set (13 Nov 1987 - 30 Nov 1988). ruslet: only the RGB-26 drew significant criticism. Mass 13.9 kg (ruslet). Corrections: first_test_year 1985 (start of the trials in which it failed) instead of the known 1987; kind kept as passive directional because airwar describes bearing measurement, while ruslet calls it non-directional (conflict). Depth, band, life, channels and size not found. Not in the base game.",
+  "master_aka": "РГБ-26",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "RGB-36": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "active directional DICASS",
+  "introduced": 1993,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-36",
+  "catalog": {
+   "designation": "RGB-36",
+   "nickname": "",
+   "first_test_year": 1985,
+   "service_year": 1993,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Directional active (DICASS-like) buoy; ruslet calls it passive/active. Tu-142MZ only."
+  },
+  "master_notes": "Active directional buoy of the Zarechye system 'giving the submarine's radial speed, range and bearing simultaneously in active mode' (airwar); ruslet calls it a directional passive/active buoy of 58 kg. Whether pings are commanded from the aircraft (as with the Korshun RGB-55A) is not stated; DICASS is used as the closest kind. first_test_year 1985: the Zarechye joint state trials began in April 1985 with the full buoy set except RGB-26 (deferred to the 1987-88 second stage), so RGB-36 was in the first stage (inferred from airwar's account). Frequency, source level, depth, life and size not found. Not in the base game.",
+  "master_aka": "РГБ-36",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "RGB-41": {
+  "scheme": "RGB",
+  "nation": "Russia",
+  "kind": "other",
+  "introduced": 2006,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-41",
+  "catalog": {
+   "designation": "RGB-41",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": 2006,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Out of the requested scope (Novella generation). Kind conflict: ruslet calls RGB-41 passive, revistaejercitos (Ka-27 upgrade) calls it active. Years are Il-38N/Il-38SD dates, not buoy-specific."
+  },
+  "master_notes": "Passive buoy of the Novella/Sea Dragon generation. Kind conflict resolved: Butowski (Jane's IDR, 16 Nov 2000) describes the GB-58 noise generator as 'co-operating with passive sonobuoys (such as the RGB-48 and earlier RGB-41)', and ruslet's Il-38N/Il-38SD pages list RGB-41 among passive buoys; only revistaejercitos calls it active. Omni or directional is not stated, so kind is 'other'. Pairing with the GB-58 (up to 1 kW, 10 s signals, 50-1200 m depth) means it can serve as a receiver for an active source. A Bharat Rakshak forum poster recalled that Novella's acoustic processor has 128 channels vs 96 on Sea Dragon (unverified recollection). Service years are the Il-38SD (2006) and Il-38N dates, not buoy-specific. No size, mass, depth or band found. Not in the base game.",
+  "master_aka": "РГБ-41",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "RGB-48": {
+  "scheme": "RGB",
+  "nation": "Russia",
+  "kind": "other",
+  "introduced": 2006,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-48",
+  "catalog": {
+   "designation": "RGB-48",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": 2006,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Passive in both sources; omni or directional not stated. Same 2SD2 set also includes magnetic RMB-81, hydrological RTB-93 and active GB-58 buoys (ruslet)."
+  },
+  "master_notes": "Passive sonobuoy shown by Leninets at the Gelendzhik naval aviation exhibition in September 2000: 'similar size and construction to the RMB-81, but with an acoustic signal receiver and processor instead of the magnetometer'; it operates for 24 hours at depths from 50 m to 300 m (Butowski, Jane's IDR, 16 Nov 2000, quoted on Bharat Rakshak). Works with the GB-58 noise generator (up to 1 kW, 10 s, 50-1200 m). Omni or directional not stated, so kind is 'other'. Service years are Il-38SD/Il-38N dates, not buoy-specific; topwar (2021) questions whether it was ever bought for Russian service. Not in the base game.",
+  "master_aka": "РГБ-48; RGB-48M (РГБ-48М, listed by KIT-DN); 'RSL-48' (machine-translation artifact in topwar's English text)",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "RGB-75": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "passive omni LOFAR",
+  "introduced": 1980,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-75",
+  "catalog": {
+   "designation": "RGB-75",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": 1980,
+   "game_store": "wp_rgb-75_sonobuoy",
+   "status": "sourced",
+   "notes": "Infrasonic/low-frequency (2-60 Hz) search buoy, no transponder, transmits continuously up to 5 h, sets of 24; real ranges against quiet submarines fell to about 1 km. Tu-142M search-attack load per ruslet: 66 RGB-75, 44 RGB-15, 10 RGB-25, 10 RGB-55A. Game mass 50 kg vs 9.5 kg."
+  },
+  "master_notes": "Infrasonic / low-frequency (2-60 Hz) search buoy for opening up the picture over a large area; transmits continuously for up to 5 h after splashdown (veteran: depending on water temperature). No transponder: aircraft home on it only with the ARK-A81 radio compass. RF set of 24; two operators need up to 10 min to review a set; because all transmit continuously, laying more than one set caused mutual interference. 9.5 kg, 1214 mm long (metaljournal); fitted with two batteries (metaljournal). Designers expected at least 20 km and one set to cover 10-12 thousand km2, but quieter submarines cut ranges at low speed to about a kilometer or less (airwar). Service: kept secret and unused for two years; first used in the Barents Sea in 1981; on 1983 Caribbean flights fields of 12-16 buoys at 30-40 km covered up to 12,000 km2; tracking used on average four RGB-75 per hour. VPK decision 574-87 (Dec 1987): RGB-75 and RGB-25 inoperable in sea states 3-5; replacement ordered (became RGB-16). Game: mass 9.5 kg matches; life 18000 s (5 h) matches; sonar depth 100 m is unsourced (no depth found).",
+  "master_aka": "РГБ-75; Chick Egg (Western code name, per ruslet); 'РГ5-75' (misprint in metaljournal)",
+  "game_stores": {
+   "wp_rgb-75_sonobuoy": {
+    "name": "RGB-75",
+    "nick": "Long-Range Search",
+    "source": "Sea Power (stock)",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "18000",
+    "depth_ft": "100",
+    "sonar": "RGB-75_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "wp_rgb-75_sonobuoy": [
+    "wp_il-38 from 1980",
+    "wp_p-42 from start",
+    "wp_tu-142m from 1980"
+   ]
+  }
+ },
+ "SKF-1": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "passive omni broadband",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-1",
+  "catalog": {
+   "designation": "SKF-1",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-1",
+   "status": "ai_lead",
+   "notes": "Game designation; no publication uses 'SKF'. Game: FOCDate 1975, 14 kg. Real-world context: the Qing-6 (Chinese Be-6 conversion, late 1960s) carried 63 non-directional buoys (Sina 2019), designation unknown."
+  },
+  "master_notes": "NOT a real designation. Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Base-game text: 'a passive-only omnidirectional sonobuoy used by the PLAN since 1960s'. Real counterpart (fields above describe it): the unnamed first-generation Chinese passive omnidirectional sonobuoy. Sina Military (2015, translated): Chinese sonobuoy systems began in the 1960s when, for the Qing-6 ASW flying boat, 'the 705 Institute, 613 Institute and other units jointly developed the first-generation domestic sonobuoy, launch rack and acoustic processing system'; the Qing-6 carried about 60 buoys; 'only the simplest passive omnidirectional sonobuoys'; several buoys were needed to fix a target and the operator could only use lights or sound to judge buoy and target status (hence 'broadband' - interpretation; no LOFAR analysis is mentioned). Sina (2019): the Qing-6 conversion of the late 1960s added MAD and a non-directional buoy launcher holding 63 buoys. In the 1970s an improved version with longer working range and longer radio data-link range was developed for the SH-5 (no figures). No exact years, so first_test_year/service_year stay null. Game values (FOC 1975, 14 kg, life 3600 s, depth 100 m, transmitter range 30) have no published basis.",
+  "master_aka": "plan_skf-1 (Sea Power base-game store); real counterpart: China's first-generation passive omnidirectional sonobuoy (designation unpublished)",
+  "game_stores": {
+   "plan_skf-1": {
+    "name": "SKF-1",
+    "nick": "",
+    "source": "Sea Power (stock)",
+    "file_year": 1975,
+    "mass_kg": 14.0,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SKF-1_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "plan_skf-1": [
+    "plan_sh-5 from start"
+   ]
+  }
+ },
+ "SKF-2": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "passive directional other",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-2",
+  "catalog": {
+   "designation": "SKF-2",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-2",
+   "status": "ai_lead",
+   "notes": "Game designation; no publication found. Game: FOCDate 1980, 14 kg."
+  },
+  "master_notes": "NOT a real designation. Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Base-game text: 'a passive, directional sonobuoy used by the PLAN since mid-1970s' - it matches the real history. Real counterpart: China's first passive directional sonobuoy system. Sina Military (2015, translated): 'in the mid-1970s domestic airborne sonobuoys achieved their first major breakthrough: the passive directional buoy system was successfully developed and began sea trials'; besides hydrophone and radio it had a magnetic compass with an oscillator, and 'when the uniformly rotating hydrophone points toward the submarine the signal strengthens', giving the bearing. Designation, maker, exact test year and service entry are unpublished, so those fields stay null; service on the SH-5 (in service 1986, CMSI) is likely but not stated. The SH-5 had a buoy operator compartment, storage bay and launch bay (Sina 2015) and two launcher groups for different buoys (Sina 2019). Game values (FOC 1980, 14 kg, life 3600 s, depth 100 m, transmitter range 20) have no published basis.",
+  "master_aka": "plan_skf-2 (Sea Power base-game store); real counterpart: China's first passive directional sonobuoy (mid-1970s, designation unpublished)",
+  "game_stores": {
+   "plan_skf-2": {
+    "name": "SKF-2",
+    "nick": "",
+    "source": "Sea Power (stock)",
+    "file_year": 1980,
+    "mass_kg": 14.0,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SKF-2_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "plan_skf-2": [
+    "plan_sh-5 from start"
+   ]
+  }
+ },
+ "SKF-12": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "VLAD vertical line array",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-12",
+  "catalog": {
+   "designation": "SKF-12",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-12",
+   "status": "ai_lead",
+   "notes": "PLAN Pack mod designation; English text only 'Passive Sonobuoy'. Mod: IOC 1990, FOC 1995, 20 kg."
+  },
+  "master_notes": "NOT a real designation (PLAN Pack mod). Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Mod: English text only 'Passive Sonobuoy', Chinese text 'vertical line-array sonobuoy' (kind set from that; input had 'other'); IOC 1990 / FOC 1995, 20 kg, life 3600 s, depth 100 m, transmitter range 30; fitted to the Y-8FQ. Real counterpart: none with a published designation. Sina Military (2015) says China 'successively developed a vertical line-array sonobuoy system and a deployable/retractable-array sonobuoy system' (no dates, designations or specs) - the closest real match. The only named buoys for the KQ-200/Y-8Q are AVIC SQ-4 (type unpublished) and SQ-5 (bathythermograph) (CMSI 2024).",
+  "master_aka": "plan_skf-12 (PLAN Pack mod store); 垂直线列阵声呐浮标 (mod Chinese text: vertical line-array sonobuoy)",
+  "game_stores": {
+   "plan_skf-12": {
+    "name": "SKF-12",
+    "nick": "",
+    "source": "PLAN Pack",
+    "file_year": 1990,
+    "mass_kg": 20.0,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SKF-12",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "plan_skf-12": [
+    "plan_y-8fq from start"
+   ]
+  }
+ },
+ "SKF-14": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "passive directional DIFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-14",
+  "catalog": {
+   "designation": "SKF-14",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-14",
+   "status": "ai_lead",
+   "notes": "The mod itself says fictional. Mod: IOC 1995, FOC 2000, 30 kg (conflicts with its '2010-era' text)."
+  },
+  "master_notes": "NOT a real designation - the mod itself calls it fictional. Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Mod: '(fictional designation) DIFAR type sonobuoys, 2010-era.'; IOC 1995 / FOC 2000 (conflicts with '2010-era'), 30 kg, life 10800 s, transmitter range 1200; fitted to the Y-8FQ. Real counterpart: no Chinese DIFAR-type buoy designation has been published; the closest documented buoy for the KQ-200 is AVIC SQ-4 (acoustic type unpublished, CMSI 2024). History: China's first passive directional buoy (mid-1970s sea trials) used a rotating hydrophone and magnetic compass, i.e. not DIFAR-type (Sina 2015).",
+  "master_aka": "plan_skf-14 (PLAN Pack mod store)",
+  "game_stores": {
+   "plan_skf-14": {
+    "name": "SKF-14",
+    "nick": "",
+    "source": "PLAN Pack",
+    "file_year": 1995,
+    "mass_kg": 30.0,
+    "life_s": "10800",
+    "depth_ft": "100",
+    "sonar": "SKF-14",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "plan_skf-14": [
+    "plan_y-8fq from start"
+   ]
+  }
+ },
+ "SKF-15": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "active directional DICASS",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-15",
+  "catalog": {
+   "designation": "SKF-15",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-15",
+   "status": "ai_lead",
+   "notes": "The mod itself says fictional; its Chinese text says 2010s active omni instead of DICASS. Mod: IOC 1998, FOC 2003, 20 kg."
+  },
+  "master_notes": "NOT a real designation - the mod itself calls it fictional. Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Mod English text: '(fictional designation) DICASS type sonobuoys, 2010-era.' (kind set from this; the mod's Chinese text instead says 2010s active omnidirectional); IOC 1998 / FOC 2003, 20 kg, life 28800 s, transmitter range 1200; fitted to the Y-8FQ. Real counterparts: Sina (2015) says Chinese institutes developed active omnidirectional and active directional buoys after the mid-1970s (no dates or designations); the Type 605 set includes 4 active buoys (type unstated). No named Chinese active buoy was found.",
+  "master_aka": "plan_skf-15 (PLAN Pack mod store)",
+  "game_stores": {
+   "plan_skf-15": {
+    "name": "SKF-15",
+    "nick": "",
+    "source": "PLAN Pack",
+    "file_year": 1998,
+    "mass_kg": 20.0,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SKF-15",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "plan_skf-15": [
+    "plan_y-8fq from start"
+   ]
+  }
+ },
+ "SKF-16": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "passive directional other",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-16",
+  "catalog": {
+   "designation": "SKF-16",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-16",
+   "status": "ai_lead",
+   "notes": "PLAN Pack mod designation; no publication. Mod: IOC 2002, FOC 2008, 30 kg (conflicts with '2020s')."
+  },
+  "master_notes": "NOT a real designation (PLAN Pack mod). Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Mod: 'Passive directional sonobuoys in the 2020s.' (directional type not specified - 'other' here means unspecified, not proven non-DIFAR); IOC 2002 / FOC 2008 (conflicts with '2020s'), 30 kg, life 10800 s, transmitter range 1200; fitted to Y-9FQ, Z-18FA and Z-20F. Real counterparts, all unnamed: the Y-9 ASW aircraft shown at Airshow China 2026 is 'equipped with the latest four types of sonobuoys', and the Z-20F shows a sonobuoy launcher (The Paper, Dec 2026); for the Z-18F the only named buoys are SQ-4/SQ-5 (CMSI 2024).",
+  "master_aka": "plan_skf-16 (PLAN Pack mod store)",
+  "game_stores": {
+   "plan_skf-16": {
+    "name": "SKF-16",
+    "nick": "",
+    "source": "PLAN Pack",
+    "file_year": 2002,
+    "mass_kg": 30.0,
+    "life_s": "10800",
+    "depth_ft": "100",
+    "sonar": "SKF-16",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "plan_skf-16": [
+    "plan_y-9fq from start",
+    "plan_z-18fa from start",
+    "plan_z-20f from start"
+   ]
+  }
+ },
+ "SKF-18": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "VLAD vertical line array",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-18",
+  "catalog": {
+   "designation": "SKF-18",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-18",
+   "status": "ai_lead",
+   "notes": "PLAN Pack mod designation; no publication. Mod: IOC 2006, FOC 2012, 20 kg."
+  },
+  "master_notes": "NOT a real designation (PLAN Pack mod). Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Mod: English 'Passive Sonobuoy', Chinese 'vertical line-array sonobuoy' (kind set from that; input had 'other'); IOC 2006 / FOC 2012, 20 kg, life 3600 s, transmitter range 30; fitted to Y-9FQ and Z-20F. Real counterpart: none named. China has developed a vertical line-array sonobuoy system (Sina 2015, no date or designation); the Y-9's 'latest four types of sonobuoys' are unnamed (The Paper, Dec 2026).",
+  "master_aka": "plan_skf-18 (PLAN Pack mod store); 垂直线列阵声呐浮标 (mod Chinese text: vertical line-array sonobuoy)",
+  "game_stores": {
+   "plan_skf-18": {
+    "name": "SKF-18",
+    "nick": "",
+    "source": "PLAN Pack",
+    "file_year": 2006,
+    "mass_kg": 20.0,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SKF-18",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "plan_skf-18": [
+    "plan_y-9fq from start",
+    "plan_z-20f from start"
+   ]
+  }
+ },
+ "SKF-20": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "other",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-20",
+  "catalog": {
+   "designation": "SKF-20",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-20",
+   "status": "ai_lead",
+   "notes": "PLAN Pack mod designation; no publication. Mod: IOC 2010, FOC 2015, 20 kg."
+  },
+  "master_notes": "NOT a real designation (PLAN Pack mod). Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Mod: '2020 Active Omni Sonobuoy.' (active omnidirectional; free-running vs command-activated not stated, so kind 'other'); IOC 2010 / FOC 2015, 20 kg, life 28800 s, transmitter range 1200; fitted to Y-9FQ, Z-18FA and Z-20F. Real counterpart: none named. Chinese institutes developed active omnidirectional buoys after the mid-1970s (Sina 2015); the Y-9's 'latest four types of sonobuoys' are unnamed (The Paper, Dec 2026).",
+  "master_aka": "plan_skf-20 (PLAN Pack mod store)",
+  "game_stores": {
+   "plan_skf-20": {
+    "name": "SKF-20",
+    "nick": "",
+    "source": "PLAN Pack",
+    "file_year": 2010,
+    "mass_kg": 20.0,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SKF-20",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "plan_skf-20": [
+    "plan_y-9fq from start",
+    "plan_z-18fa from start",
+    "plan_z-20f from start"
+   ]
+  }
+ },
+ "SQ-4": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "other",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SQ-4",
+  "catalog": {
+   "designation": "SQ-4",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "AVIC (Luoyang Electro-optical Equipment Research Institute) buoy; acoustic type not published (SQ-5 is the bathythermograph, so SQ-4 is presumably the search buoy, ai_lead). The only publicly named PLAN sonobuoy designations found. service_year 2017 is the KQ-200's service entry (ai_lead for the buoy itself)."
+  },
+  "master_notes": "CMSI China Maritime Report 38 (2024): AVIC 'has reportedly developed at least two sonobuoys, the SQ-4 and SQ-5'; display photos (event unknown) show both with similar diameter, the SQ-5 slightly taller and labeled a bathythermograph buoy. They are the only buoys publicly reported on the KQ-200 (about 100 carried, launched from four rotary cabinets) and are reportedly also used on the Z-18F. The SQ-4's acoustic type is unpublished; calling it the search buoy is only an inference from SQ-5 being the BT, so kind stays 'other'. A PLAN Command College model cited by CMSI assumed sonobuoys with 2 km sonar range, 2 h life and 60 km radio range - modelling assumptions, not SQ-4 specs, so those fields stay null. Maker context: AVIC's Luoyang Institute of Electro-Optical Equipment (613 Institute) lists 'sonobuoy submarine search' as one of its four main fields and has filed sonobuoy patents (e.g. CN114084285A, filed 25 Feb 2022); a 2015 Sina photo caption shows domestic ASW sonobuoys 'produced by the Henan Luoyang Kaixin Optoelectronic R&D Center', to be carried by the GX-6 (possibly the same display, unconfirmed). CORRECTION: the known service_year 2017 is the KQ-200's service entry (CMSI), not the buoy's, and Sina reported the GX-6 'officially entered the force' already in July 2015; no buoy-specific date exists, so set to null. No Chinese-language source naming the SQ-4 was found.",
+  "master_aka": null,
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "SQ-5": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "bathythermograph",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SQ-5",
+  "catalog": {
+   "designation": "SQ-5",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Bathythermograph (environmental) buoy, not an acoustic search buoy. service_year 2017 is the KQ-200's service entry (ai_lead for the buoy itself)."
+  },
+  "master_notes": "Chinese source: Sina Military (June 2017) photo caption (translated): 'domestic SQ-5 temperature-depth sonobuoy, mainly used to measure the ocean background before laying active/passive airborne ASW sonobuoy patterns.' CMSI (2024): AVIC-developed, labeled a bathythermograph buoy, slightly taller than the SQ-4 with similar diameter; used on the KQ-200 and reportedly the Z-18F. The 2017 article illustrates its Type 605 discussion (a set with one temperature-depth buoy) with this SQ-5 photo but does not say the SQ-5 belongs to the 605 set. CORRECTION: the known service_year 2017 is the KQ-200's date, not the buoy's; the only buoy-specific date is the June 2017 photo, so set to null. No depth, size, life or radio figures are published.",
+  "master_aka": "SQ-5型温度深度声呐浮标 (SQ-5 temperature-depth sonobuoy); bathythermograph buoy",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "_also_check_stock_lettered_stores": {
+  "wp_rgb-55_sonobuoy": {
+   "name": "RGB-55",
+   "source": "Sea Power (stock)",
+   "file_year": 0,
+   "aircraft": [
+    "wp_p-42",
+    "wp_tu-142m"
+   ]
+  },
+  "wp_rgb-nm1": {
+   "name": "RGB-NM-1",
+   "source": "Sea Power (stock)",
+   "file_year": 0,
+   "aircraft": [
+    "plan_ka-28",
+    "sov_be12",
+    "sov_be12n",
+    "wp_ka-27",
+    "wp_mi-14"
+   ]
+  }
+ }
+}

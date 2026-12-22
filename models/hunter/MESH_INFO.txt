@@ -1,0 +1,13 @@
+alm_pyl_hun74s_root: origin = top attach point; LOD0/1/2 = 276/276/276 tris; textures 2048 PNG (diff, spec with gloss in alpha, nrm)
+  AttachmentPosition1=0,-0.004985,0   AttachmentRotation1=0,0,0   (1, store aim9)
+
+alm_ter_hun74s_centre: origin = top attach point; LOD0/1/2 = 1132/652/600 tris; textures 2048 PNG (diff, spec with gloss in alpha, nrm)
+  AttachmentPosition1=0,-0.0076,0.0004   AttachmentRotation1=0,0,0   (1, store mk82)
+  AttachmentPosition2=0.0045,-0.0036,0.0004   AttachmentRotation2=0,0,45   (2, store mk82)
+  AttachmentPosition3=-0.0045,-0.0036,0.0004   AttachmentRotation3=0,0,-45   (3, store mk82)
+
+Placeholders only for clearance; the attachments of alm_ter_hun74s_centre equal base-game usn_ter. Paint: RSAF light gray. mat.ini texture paths use assets/alm_racks/ (draft prefix).
+
+alm_pyl_hun74s_outb: origin = top attach point; LOD0/1/2 = 390/360/360 tris; textures 2048 PNG (diff, spec with gloss in alpha, nrm)
+  AttachmentPosition1=0,-0.003646,0   AttachmentRotation1=0,0,0   (1, store aim9)
+  (H3 hangs under the stock outboard pylon on 14 in lugs; origin = adapter top surface, lug eyes stand 32 mm above it; the name is a suggestion)

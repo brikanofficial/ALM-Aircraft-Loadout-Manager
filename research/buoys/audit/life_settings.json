@@ -1,0 +1,736 @@
+{
+ "variants": [
+  {
+   "variant": "AN/SSQ-41A",
+   "settings_h": [
+    3
+   ],
+   "selectable": null,
+   "modes": null,
+   "url": "https://pubs.usgs.gov/of/1979/0854/report.pdf",
+   "quote": "The salt water battery that comes with the sonobuoy only lasts about three hours.",
+   "language": "en",
+   "translation": null,
+   "notes": "USGS Open-File Report 79-854 (1979), on the standard Navy SSQ41A modified for seismic work: endurance of the stock seawater battery, not a published life setting. No 41A setting list found; Holler footnotes his SSQ-41 description to the SSQ-41A spec MIL-S-22793C(AS) (1971), which is not online."
+  },
+  {
+   "variant": "AN/SSQ-41B",
+   "settings_h": [
+    1,
+    3,
+    8
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-41.htm",
+   "quote": "for periods of 1, 3, or 8 hours",
+   "language": "en",
+   "translation": null,
+   "notes": "FAS (citing Sparton). Earlier ALM research quoted the same 1/3/8 h from the 1998 Sparton page. NTSP 1998 generic LOFAR text also gives \"a selectable operating life of one, three, or eight hours\". Shortest 1 h."
+  },
+  {
+   "variant": "AN/SSQ-41N",
+   "settings_h": [
+    1,
+    3,
+    8
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-41.htm",
+   "quote": "for periods of 1, 3, or 8 hours",
+   "language": "en",
+   "translation": null,
+   "notes": "Figure is for the SSQ-41B (same FAS page). FAS says only \"The AN/SSQ-41N used a calibrated hydrophone designed to operate from 5 Hz to 2.4 kHz\"; its life is not stated separately."
+  },
+  {
+   "variant": "AN/SSQ-53A",
+   "settings_h": [
+    1,
+    8
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://prc68.com/I/Sonobuoy.shtml",
+   "quote": "90 or 1000' depth 1 or 8 hours",
+   "language": "en",
+   "translation": null,
+   "notes": "Hobbyist table row for the SSQ-53A (prc68 links a FixitFrank SSQ-53A teardown video). No official figure found; the 53A manual NAVAIR 16-30SSQ53A-100 (1975, cited by Holler) is not online. Shortest 1 h."
+  },
+  {
+   "variant": "AN/SSQ-53B",
+   "settings_h": [
+    1,
+    3,
+    8
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-53.htm",
+   "quote": "three operating time selections of 1, 3 or 8 hours",
+   "language": "en",
+   "translation": null,
+   "notes": "prc68 photo of a 53B EFS panel: \"Duration (1, 3 or 8 hrs)\". Shortest 1 h."
+  },
+  {
+   "variant": "AN/SSQ-53D",
+   "settings_h": [
+    0.5,
+    1,
+    2,
+    4,
+    8
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+   "quote": "sonobuoy life of one-half, one, two, four, or eight hours",
+   "language": "en",
+   "translation": null,
+   "notes": "Navy Training System Plan N88-NTSP-A-50-8910B/A (Sept 1998). Ultra 53D datasheet and the 2021 Ultra card (53D(3)/53D(4)) give the same 0.5/1/2/4/8 h. Shortest 0.5 h."
+  },
+  {
+   "variant": "AN/SSQ-53F",
+   "settings_h": [
+    0.5,
+    1,
+    2,
+    4,
+    8
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://umaritime.com/wp-content/uploads/2026/03/53F-US.pdf",
+   "quote": "Operating Life 0.5, 1.0, 2.0, 4.0, or 8.0 hours",
+   "language": "en",
+   "translation": null,
+   "notes": "Ultra datasheet; the 2021 Ultra card gives the same. A Navy key-performance-parameters file quoted by earlier ALM research gives \"a maximum RF transmitting life of 8 hours and 24 minutes\". Shortest 0.5 h."
+  },
+  {
+   "variant": "AN/SSQ-53G",
+   "settings_h": [
+    0.5,
+    1,
+    2,
+    4,
+    8
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://umaritime.com/wp-content/uploads/2026/03/53G-US.pdf",
+   "quote": "Operating Life 0.5, 1.0, 2.0, 4.0, or 8.0 hours",
+   "language": "en",
+   "translation": null,
+   "notes": "Ultra datasheet (also the Feb 2024 issue and the 2021 card). Shortest 0.5 h."
+  },
+  {
+   "variant": "AN/SSQ-53H",
+   "settings_h": [
+    0.5,
+    1,
+    2,
+    4,
+    8
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+   "quote": "Operating Life 0.5, 1.0, 2.0, 4.0, or 8.0 hours",
+   "language": "en",
+   "translation": null,
+   "notes": "Ultra datasheet (also the Feb 2024 issue). Shortest 0.5 h."
+  },
+  {
+   "variant": "AN/SSQ-75",
+   "settings_h": [
+    3
+   ],
+   "selectable": false,
+   "modes": null,
+   "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1388",
+   "quote": "The unit uses two- or five-second pulses and has a three-hour life-cycle.",
+   "language": "en",
+   "translation": null,
+   "notes": "ERAPS (Forecast International report, archived Nov 2002). One fixed figure."
+  },
+  {
+   "variant": "AN/SSQ-77A",
+   "settings_h": [
+    4,
+    8
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm",
+   "quote": "4 or 8 hour operating life",
+   "language": "en",
+   "translation": null,
+   "notes": "Quote taken from earlier ALM research (2026-12-11); not re-read in this pass. Maker page (Sparton, 1998), now blocked here. FAS backs two settings: it calls the 77B \"an improved version of the AN/SSQ-77A, with three 3 different operating life selections\". FAS also puts NTSP's generic VLAD text (1, 4 or 8 h) in its 77A paragraph, which conflicts. Shortest 4 h."
+  },
+  {
+   "variant": "AN/SSQ-77B",
+   "settings_h": [
+    1,
+    4,
+    8
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-77.htm",
+   "quote": "with three 3 different operating life selections (1, 4 or 8 hours)",
+   "language": "en",
+   "translation": null,
+   "notes": "NTSP 1998 VLAD text: \"selectable life settings of one, four, or eight hours\"; Forecast International ARC_ID=888: \"Operating Life: Selectable 1, 4, or 8 Hours\". Shortest 1 h."
+  },
+  {
+   "variant": "AN/SSQ-101",
+   "settings_h": [
+    6
+   ],
+   "selectable": false,
+   "modes": null,
+   "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+   "quote": "completion of its six- hour life",
+   "language": "en",
+   "translation": null,
+   "notes": "ADAR as described in the 1998 NTSP (\"scuttle automatically upon detection of a low voltage state or completion of its six- hour life\"); FAS SSQ-101 page repeats it. One fixed figure."
+  },
+  {
+   "variant": "AN/SSQ-101B",
+   "settings_h": [
+    4.5,
+    6
+   ],
+   "selectable": null,
+   "modes": null,
+   "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+   "quote": "AN/SSQ 101B ... 47/94 4.5 - 6 5W USA",
+   "language": "en",
+   "translation": null,
+   "notes": "2021 Ultra card, \"Life(hrs)\" column reads \"4.5 - 6\" (table row, middle columns elided). Whether this is a selectable range or a minimum-maximum endurance is not stated. Same row: \"Replaces SSQ-101A\". Shortest 4.5 h."
+  },
+  {
+   "variant": "AN/SSQ-125B",
+   "settings_h": [
+    8
+   ],
+   "selectable": null,
+   "modes": null,
+   "url": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-125B.pdf",
+   "quote": "Operating Life 8 hours",
+   "language": "en",
+   "translation": null,
+   "notes": "Ultra datasheet; also \"Ping-seconds 200\". Its EFS list is \"RF, Life, Depth\" and CFS includes Life, so a life setting exists, but only 8 h is given. The 2021 card lists the SSQ-125 (A) as \"8hr/140 pingsec\"."
+  },
+  {
+   "variant": "AN/SSQ-530",
+   "settings_h": [
+    1,
+    4
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/anssq-530/overview/",
+   "quote": "Operational life 1 or 4 hrs (selectable)",
+   "language": "en",
+   "translation": null,
+   "notes": "Military Periscope public characteristics block. Earlier ALM research also quoted jproc.ca (CP-140 page): \"Battery life is 1 to 4 hours.\" Shortest 1 h."
+  },
+  {
+   "variant": "AN/SSQ-565",
+   "settings_h": [
+    8
+   ],
+   "selectable": false,
+   "modes": null,
+   "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+   "quote": "A-CASS AN/SSQ 565 ... 8hr/200 pingsec",
+   "language": "en",
+   "translation": null,
+   "notes": "2021 Ultra card (table row, middle columns elided). Earlier ALM research quoted the Ultra 565 datasheet: \"8 hours fixed\", \"Scuttles after 8 hours or after scuttle command\". Ping budget 200 ping-seconds."
+  },
+  {
+   "variant": "AN/SSQ-573",
+   "settings_h": [
+    0.5,
+    1,
+    2,
+    4,
+    8
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+   "quote": "Multi-Mode AN/SSQ 573 ... 0.5, 1, 2, 4, 8",
+   "language": "en",
+   "translation": null,
+   "notes": "2021 Ultra card. Earlier ALM research quoted the Ultra 573 datasheet: \"EFS programmable 0.5, 1, 2, 4, or 8 hours\". Shortest 0.5 h."
+  },
+  {
+   "variant": "SSQ-801B",
+   "settings_h": [
+    0.5,
+    1,
+    2,
+    4
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+   "quote": "for one-half, one, two, or four hours",
+   "language": "en",
+   "translation": null,
+   "notes": "Forecast International (Oct 2011): \"The operating life in water can be selected before the launch, for one-half, one, two, or four hours\"; table \"Operating life 0.5, 1, 2, 4 h\". After the life ends the RF transmitter turns off and \"Eight hours later, the unit automatically scuttles.\" Shortest 0.5 h."
+  },
+  {
+   "variant": "SSQ-981A",
+   "settings_h": [
+    1,
+    4
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+   "quote": "Operating Life From 1 to 4 hr",
+   "language": "en",
+   "translation": null,
+   "notes": "Figure is the SSQ-981(V) family table, which describes the SSQ-981E as the latest variant; only the end points are given, not the steps. FI says the 801B differs from the 981A \"in the operating life and depth\", so the 981A steps may not be the 801B 0.5/1/2/4. Shortest 1 h if the range holds."
+  },
+  {
+   "variant": "SSQ-981E",
+   "settings_h": [
+    1,
+    4
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+   "quote": "Operating Life From 1 to 4 hr",
+   "language": "en",
+   "translation": null,
+   "notes": "Same FI table; FI adds that the 981E's AFS \"presents any one of 50 RF channels and its operating depth and life settings\". Steps between 1 and 4 h not given. Shortest 1 h."
+  },
+  {
+   "variant": "SSQ-926",
+   "settings_h": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-926-Active-Multi-static-Source-Sonobuoy-ALFEA-Feb-2024.pdf",
+   "quote": "AFS programmable 1, 2, 3, 4, 5 and 6 hours.",
+   "language": "en",
+   "translation": null,
+   "notes": "Quote taken from earlier ALM research (2026-12-11); not re-read in this pass. Ultra ALFEA datasheet (Feb 2024). The 2021 Ultra card (re-read here) lists only \"6hr/200 pingsec\". Shortest 1 h; ping budget 200 ping-seconds."
+  },
+  {
+   "variant": "SSQ-955A",
+   "settings_h": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+   "quote": "AN/SSQ 955A ... 1, 2, 3, 4, 5, 6 1W GBR Calibrated Omni",
+   "language": "en",
+   "translation": null,
+   "notes": "2021 Ultra card (table row, middle columns elided). Shortest 1 h."
+  },
+  {
+   "variant": "SSQ-955B",
+   "settings_h": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+   "quote": "AN/SSQ 955B ... 1, 2, 3, 4, 5, 6 1W GBR GPS capable",
+   "language": "en",
+   "translation": null,
+   "notes": "2021 Ultra card (table row, middle columns elided). Shortest 1 h."
+  },
+  {
+   "variant": "SSQ-963D",
+   "settings_h": [
+    1,
+    4
+   ],
+   "selectable": true,
+   "modes": null,
+   "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+   "quote": "CAMBS AN/SSQ 963D A 13.2kg (29 lb) 4 depths 99 1 or 4",
+   "language": "en",
+   "translation": null,
+   "notes": "2021 Ultra card. Earlier ALM research quoted the Ultra 963D datasheet: \"Full Power: 1 hour automatic or command scuttle\" and \"Low Power: 4 hours automatic or command scuttle\", so the choice is a power mode. Shortest 1 h."
+  },
+  {
+   "variant": "HQS-7",
+   "settings_h": [
+    8
+   ],
+   "selectable": null,
+   "modes": null,
+   "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+   "quote": "作動時間８時間以上",
+   "language": "ja",
+   "translation": "operating time 8 hours or more",
+   "notes": "aobamil citing The March No. 39 (1987). A minimum endurance, not a setting."
+  },
+  {
+   "variant": "HQS-8",
+   "settings_h": [
+    24
+   ],
+   "selectable": null,
+   "modes": null,
+   "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+   "quote": "作動時間24時間以上",
+   "language": "ja",
+   "translation": "operating time 24 hours or more",
+   "notes": "aobamil citing The March No. 39 (1987). A minimum endurance, not a setting."
+  },
+  {
+   "variant": "HQS-9",
+   "settings_h": [
+    60
+   ],
+   "selectable": null,
+   "modes": null,
+   "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+   "quote": "作動時間60時間以上",
+   "language": "ja",
+   "translation": "operating time 60 hours or more",
+   "notes": "aobamil citing The March No. 39 (1987). A minimum endurance, not a setting; unusually long, worth a second source."
+  },
+  {
+   "variant": "HQS-32",
+   "settings_h": [
+    0.5,
+    1
+   ],
+   "selectable": null,
+   "modes": null,
+   "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+   "quote": "作動時間30分または60分",
+   "language": "ja",
+   "translation": "operating time 30 or 60 minutes",
+   "notes": "aobamil citing The March No. 39 and Sekai no Kansen 7/2023 (CASS, SSQ-50 equivalent). kc45 blog: \"作動時間は30-60min\" (operating time 30-60 min). Not stated whether 30/60 min is a crew setting or two versions (compare SSQ-50A 1 h, SSQ-50B 30 min). Shortest 0.5 h."
+  },
+  {
+   "variant": "HQS-33",
+   "settings_h": [
+    0.5
+   ],
+   "selectable": null,
+   "modes": null,
+   "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+   "quote": "作動時間30分",
+   "language": "ja",
+   "translation": "operating time 30 minutes",
+   "notes": "aobamil entry for the plain HQS-33 (DICASS equivalent), citing The March No. 39 (1987). No figures found for the HQS-33B/C/D."
+  },
+  {
+   "variant": "RGB-1",
+   "settings_h": [
+    0.75,
+    3
+   ],
+   "selectable": false,
+   "modes": {
+    "standby_h": 3,
+    "continuous_transmit_h": 0.75
+   },
+   "url": "http://www.airwar.ru/enc/sea/tu142.html",
+   "quote": "В дежурном режиме буй сохраняет работоспособность в течение трех часов, в \"маркерном\" - 45 мин.",
+   "language": "ru",
+   "translation": "In standby mode the buoy stays operational for three hours, in \"marker\" mode 45 min.",
+   "notes": "\"Marker\" mode = transmitting continuously from splashdown (airwar Be-12 page defines it). Earlier ALM research: military.wikireading \"standby up to 2.5-3 h\"; airwar Il-38 page says the buoy transmits for 3-5 min after its batteries activate. No scuttle time found for the plain RGB-1."
+  },
+  {
+   "variant": "RGB-2",
+   "settings_h": [
+    0.67,
+    0.75
+   ],
+   "selectable": false,
+   "modes": {
+    "operating_h_min": 0.67,
+    "operating_h_max": 0.75
+   },
+   "url": "http://www.airwar.ru/enc/sea/tu142.html",
+   "quote": "продолжительность работы 40-45 мин.",
+   "language": "ru",
+   "translation": "operating time 40-45 min",
+   "notes": "Directional passive buoy, no standby mode described. 2012 museum placard (bulat-dragon; read via the WebFetch tool): \"время работы = более 40 мин.\" (operating time more than 40 min)."
+  },
+  {
+   "variant": "RGB-3",
+   "settings_h": [
+    0.083,
+    0.5
+   ],
+   "selectable": false,
+   "modes": {
+    "operating_h": 0.5,
+    "active_h": 0.083
+   },
+   "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247&p=2",
+   "quote": "Время работы-30 мин.,в активном режиме-5 мин.",
+   "language": "ru",
+   "translation": "Operating time 30 min, in active mode 5 min.",
+   "notes": "Read through the WebFetch tool (its extraction, not raw text); check the wording in a browser. Veteran forum post. airwar Tu-142 page (raw text checked) confirms the active figure: \"Продолжительность работы в активном режиме - 5 мин.\" (active-mode operating time 5 min)."
+  },
+  {
+   "variant": "RGB-15",
+   "settings_h": [
+    2
+   ],
+   "selectable": false,
+   "modes": {
+    "continuous_transmit_h": 2
+   },
+   "url": "http://www.airwar.ru/enc/sea/tu142m.html",
+   "quote": "после приводнения, в течение 2 ч работают в режиме непрерывного излучения",
+   "language": "ru",
+   "translation": "after splashdown they work for 2 h in continuous transmission mode",
+   "notes": "No auto-start threshold, so it transmits continuously. metaljournal: \"Продолжительность работы буя до 2 ч\" (life up to 2 h); otvaga veteran: \"Время работы до 2 часов.\""
+  },
+  {
+   "variant": "RGB-25",
+   "settings_h": [
+    0.5,
+    0.67,
+    0.75
+   ],
+   "selectable": false,
+   "modes": {
+    "operating_h_metaljournal": 0.67,
+    "operating_h_otvaga": 0.75,
+    "operating_h_placard": 0.5,
+    "transmitting_h_placard": 0.75,
+    "scuttle_h_placard": 3
+   },
+   "url": "https://www.metaljournal.com.ua/tu-142-avia",
+   "quote": "продолжительность работы буя — порядка 40 мин",
+   "language": "ru",
+   "translation": "buoy operating time about 40 min",
+   "notes": "Sources disagree. 2012 placard (bulat-dragon, read only via the WebFetch tool): \"время работы = 30 мин.\", \"время работы на излучение = 45 мин.\", \"время самоликвидации = 3 ч\" (work 30 min, transmitting 45 min, self-scuttle 3 h); the 30/45 pairing looks odd, so check the placard in a browser. otvaga veteran: \"Время работы 45 мин.\" Earlier ALM research: ruslet (Czech) \"dobou chodu 40 min\"."
+  },
+  {
+   "variant": "RGB-48",
+   "settings_h": [
+    24
+   ],
+   "selectable": null,
+   "modes": {
+    "operating_h": 24
+   },
+   "url": "https://thaimilitaryandasianregion.wordpress.com/2016/01/15/ilyushin-il-38n-maritime-patrol-aircraft",
+   "quote": "The buoy can operate for 24 hours, at depths from 50m to 300m",
+   "language": "en",
+   "translation": null,
+   "notes": "Quote taken from earlier ALM research (2026-12-11); not re-read in this pass. Repost of Butowski (Jane's International Defence Review, 2000) on the Gelendzhik display; also on bharat-rakshak forum."
+  },
+  {
+   "variant": "RGB-55A",
+   "settings_h": [
+    0.17,
+    0.83,
+    1
+   ],
+   "selectable": false,
+   "modes": {
+    "operating_h_max": 1,
+    "passive_h": 0.83,
+    "active_h": 0.17
+   },
+   "url": "http://www.airwar.ru/enc/sea/tu142m.html",
+   "quote": "Продолжительность работы буя - до часа",
+   "language": "ru",
+   "translation": "Buoy operating time: up to an hour",
+   "notes": "metaljournal repeats \"до часа\". otvaga veteran (read via the WebFetch tool; says \"РГБ-55\"): \"Время работы 50 мин. в пассивном режиме. В активном 10 мин.\" (50 min passive, 10 min active). The 2012 placard gives only a 30 s readiness time."
+  },
+  {
+   "variant": "RGB-75",
+   "settings_h": [
+    5
+   ],
+   "selectable": false,
+   "modes": {
+    "continuous_transmit_h": 5
+   },
+   "url": "http://www.airwar.ru/enc/sea/tu142m.html",
+   "quote": "Передатчики буев после приводнения работают непрерывно до 5 ч.",
+   "language": "ru",
+   "translation": "The buoys' transmitters work continuously after splashdown for up to 5 h.",
+   "notes": "otvaga veteran (via the WebFetch tool): \"Время работы до 5 часов,в зависимости от температуры воды.\" (up to 5 h depending on water temperature)."
+  },
+  {
+   "variant": "RGB-N",
+   "settings_h": [
+    8,
+    24
+   ],
+   "selectable": true,
+   "modes": {
+    "standby_h": 24,
+    "continuous_transmit_h": 8,
+    "scuttle_setting_h_min": 0.5,
+    "scuttle_setting_h_max": 24
+   },
+   "url": "http://www.airwar.ru/enc/sea/be12.html",
+   "quote": "в дежурном режиме - до 24 ч, в режиме непрерывного излучения - до 8 ч.",
+   "language": "ru",
+   "translation": "in standby mode up to 24 h, in continuous transmission mode up to 8 h",
+   "notes": "Scuttle setting from earlier ALM research (otvaga page 1, not re-read): \"Он обеспечивал возможность установки времени затопления от 0,5 до 24 ч.\" (scuttle time could be set from 0.5 to 24 h). The Be-12 page also tells of crews laying RGB-N fields in standby \"ограничив их работоспособность шестью часами\" (limiting their operating life to six hours), so the life was set before the drop."
+  },
+  {
+   "variant": "RGB-NM",
+   "settings_h": [
+    1,
+    6
+   ],
+   "selectable": false,
+   "modes": {
+    "standby_h": 6,
+    "continuous_transmit_h": 1
+   },
+   "url": "http://www.airwar.ru/enc/sea/be12.html",
+   "quote": "в дежурном режиме - до 6 ч, в режиме непрерывного излучения - до 1 ч.",
+   "language": "ru",
+   "translation": "in standby mode up to 6 h, in continuous transmission mode up to 1 h",
+   "notes": "\"Chinara\" (in service 1961), PMKh-S water-activated battery; ready 1-2 min after splashdown. No scuttle time found."
+  }
+ ],
+ "blocked": [
+  {
+   "url": "http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm",
+   "why": "web.archive.org is blocked by this session's egress policy (curl: 403 \"Blocked by egress policy\"; WebFetch: SITE_BLOCKED). Earlier ALM research quoted it for SSQ-41B, SSQ-77A and SSQ-77B."
+  },
+  {
+   "url": "https://archive.org/stream/DTIC_ADA597432/DTIC_ADA597432_djvu.txt",
+   "why": "Not re-fetched (Internet Archive); the copy cached by earlier ALM research was used. It has no life figures beyond SSQ-1 (1 h) and SSQ-2 XN-8 (3 h)."
+  },
+  {
+   "url": "https://apps.dtic.mil/sti/pdfs/ADA091009.pdf",
+   "why": "apps.dtic.mil answered with an \"Under Maintenance\" page on 2026-12-11."
+  },
+  {
+   "url": "https://bulat-dragon.livejournal.com/75551.html",
+   "why": "curl got a TLS connection reset twice; read only through the WebFetch tool, which refused long verbatim quotes. Please open in your browser to check the RGB-25 and RGB-2 placard lines."
+  },
+  {
+   "url": "https://www.militaryperiscope.com/weapons/sensorselectronics/sonobuoys/anssq-62b-dicass/overview/",
+   "why": "Login wall: only two sentences public, no life figure. Other Military Periscope buoy pages (SSQ-41B Jezebel, SSQ-801 Barra, SSQ-955 HIDAR) were not opened."
+  },
+  {
+   "url": "https://darchive.mblwhoilibrary.org/server/api/core/bitstreams/dd92daa4-0169-5e78-8d9f-0ccdf6d42831/content",
+   "why": "CAPTCHA security check (WHOI library); search hits suggest it mentions SSQ-23/28/41/48."
+  },
+  {
+   "url": "http://jproc.ca/rrp/rrp3/cp140_electronics.html",
+   "why": "jproc.ca serves a bot-verification page (seen in earlier ALM downloads); not retried. Earlier research quoted it for the SSQ-530."
+  }
+ ],
+ "not_found": [
+  "AN/SSQ-41 (original)",
+  "AN/SSQ-47 (original)",
+  "AN/SSQ-47A",
+  "AN/SSQ-53 (original)",
+  "AN/SSQ-53E",
+  "AN/SSQ-62 (original)",
+  "AN/SSQ-62A",
+  "AN/SSQ-62B",
+  "AN/SSQ-62C",
+  "AN/SSQ-62D",
+  "AN/SSQ-77 (original)",
+  "AN/SSQ-77C",
+  "AN/SSQ-101A",
+  "AN/SSQ-23",
+  "AN/SSQ-23A",
+  "AN/SSQ-23B",
+  "AN/SSQ-28",
+  "AN/SSQ-48",
+  "SSQ-801A",
+  "HQS-12",
+  "HQS-13B",
+  "HQS-13D",
+  "HQS-13F",
+  "HQS-13G-1",
+  "HQS-13H",
+  "HQS-33B",
+  "HQS-33C",
+  "HQS-33D",
+  "KAN/SSQ-53D",
+  "RGB-26",
+  "RGB-36",
+  "RGB-41",
+  "RGB-16MK",
+  "SKF-1 (first Chinese passive omni buoy)",
+  "SKF-2 (first Chinese passive directional buoy)"
+ ],
+ "leads": [
+  {
+   "variant": "AN/SSQ-47 / 47A",
+   "lead": "Japanese HQS-31 pinger with the SSQ-47 pattern (6 channels, 13-21 kHz, ping every 10 s) has a 30-min life; FAS gives 30 min for the SSQ-47B.",
+   "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+   "quote": "周波数帯域は13-21kHzの6chで、発振間隔10秒。使用深度18-244m、作動時間30分。",
+   "language": "ja",
+   "translation": "13-21 kHz, 6 channels, 10 s ping interval; depth 18-244 m; operating time 30 min."
+  },
+  {
+   "variant": "AN/SSQ-53E",
+   "lead": "NTSP 1998 describes the 53E as the 53D plus CFS and a 200 ft depth, without restating life; the 53D before it and the 53F/G/H after it all have 0.5/1/2/4/8 h.",
+   "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf"
+  },
+  {
+   "variant": "AN/SSQ-62 (original) to 62D",
+   "lead": "No US figure found. Japanese HQS-33 (DICASS equivalent, 1987 data) has 30 min; prc68's SSQ-62 row says \"a 4-hour life and 50 seconds of ping time\" without a traceable source; the 2021 Ultra card gives the 62E \"1 hr/50 pingsec\".",
+   "url": "https://prc68.com/I/Sonobuoy.shtml"
+  },
+  {
+   "variant": "AN/SSQ-77C",
+   "lead": "prc68 says the 77C only \"adds RF command function selection\" to the 77B (1/4/8 h).",
+   "url": "https://prc68.com/I/Sonobuoy.shtml"
+  },
+  {
+   "variant": "AN/SSQ-101A",
+   "lead": "Between the SSQ-101 (6 h, NTSP 1998) and the SSQ-101B (4.5-6 h, 2021 card, \"Replaces SSQ-101A\").",
+   "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf"
+  },
+  {
+   "variant": "HQS-13 series",
+   "lead": "kc45 blog: HQS-13 series is the JMSDF equivalent of the SSQ-53 series; no Japanese life figures published, so letter matching to SSQ-53 variants is the only basis.",
+   "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+   "quote": "DIFARソノブイで米軍のSSQ-53シリーズの同格品。",
+   "language": "ja",
+   "translation": "DIFAR sonobuoy, equivalent of the US SSQ-53 series."
+  },
+  {
+   "variant": "KAN/SSQ-53D",
+   "lead": "Korean license-built SSQ-53D; no Korean life figure found, the US 53D has 0.5/1/2/4/8 h.",
+   "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf"
+  },
+  {
+   "variant": "RGB-16MK",
+   "lead": "RGB-16 family: otvaga veteran \"Время работы до 5 часов.\" (up to 5 h); the RGB-16-1 placard 5 h continuous is already known.",
+   "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247&p=2"
+  }
+ ],
+ "summary": "Found life figures for 40 of the requested variants (already-known ones excluded); 35 are listed as not found, and 8 lead notes (key \"leads\") cover 17 of those. Current Western buoys are well documented (Ultra datasheets, the 2021 Ultra card, the 1998 Navy NTSP, Forecast International), and the shortest settings are 0.5 h for the SSQ-53D/F/G/H, SSQ-573 and SSQ-801B, and 1 h for the SSQ-41B, 53B, 77B, 955A/B, 926 and 963D. Older US buoys (SSQ-23/28/48, the original SSQ-41/47/53/62/77 and SSQ-62A-D) have no open life figure; the SSQ-41A only has a USGS note that its battery lasts about 3 h. Soviet entries give each mode separately in \"modes\"; the RGB-25 sources disagree (30, 40 or 45 min) and the RGB-25 placard should be checked in a browser. Nothing was found on the life of the first Chinese buoys behind SKF-1/SKF-2, nor on the HQS-12, HQS-13 letters, KAN/SSQ-53D or RGB-26/36/41/16MK."
+}

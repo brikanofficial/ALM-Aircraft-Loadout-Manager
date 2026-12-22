@@ -1,0 +1,557 @@
+{
+ "SSQ-904": {
+  "scheme": "SSQ",
+  "nation": "UK",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-904",
+  "catalog": {
+   "designation": "SSQ-904",
+   "nickname": "Mini-Jezebel (unconfirmed)",
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "rn_ssq-904",
+   "status": "ai_lead",
+   "notes": "No source found that names SSQ-904 or gives its type or size; the link to Ultra's 'Mini-Jezebel' line (from 1961) is unconfirmed."
+  },
+  "master_notes": "Military Periscope (free summary): SSQ-904 and SSQ-905 'LOFAR' buoys are F-size, with the original Jezebel's operating characteristics but one-third the length (12 in / 305 mm) and half the weight, same diameter as Jezebel. Diameter 124 mm assumes Jezebel used the NATO-standard 4 7/8 in diameter (RAF HS Journal: Jezebel buoys had 'NATO standard' diameter). Mass not stated in kg; the RAF HS Journal's 'around 5 lb' for Nimrod MR1 Jezebel buoys would imply ~1.1 kg but that Jezebel figure is unverified, so mass is left null. 'Mini-Jezebel' link NOT confirmed: Ultra's history says it began making 'Jezebel' and 'Mini-Jezebel' lines in 1961, and an F-size one-third-length Jezebel fits, but no source names the SSQ-904 as Mini-Jezebel. Maker, users and years not found. Context: the RN Sea King HAS5 (1981) carried 'JEZEBEL passive sonobuoys' with LAPADS (AQS-902), but the buoy designation is not given. Game: mass 2.5 kg and foc 1982 are unsourced.",
+  "master_aka": "SSQ-905 (companion F-size LOFAR)",
+  "game_stores": {
+   "rn_ssq-904": {
+    "name": "SSQ-904",
+    "nick": "",
+    "source": "Euromod - Main Pack",
+    "file_year": 1982,
+    "mass_kg": 2.5,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SSQ-41B_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "rn_ssq-904": [
+    "rn_sea_king_has5 from 1982",
+    "rn_sea_king_has6 from 1990",
+    "rn_sea_lynx_has3 from start",
+    "rn_sea_lynx_mk8 from start"
+   ]
+  }
+ },
+ "SSQ-906": {
+  "scheme": "SSQ",
+  "nation": "UK",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [
+   "SSQ-906G"
+  ],
+  "catalog_key": "SSQ-906",
+  "catalog": {
+   "designation": "SSQ-906",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": "SSQ-906G",
+   "game_store": "rn_ssq-906",
+   "status": "ai_lead",
+   "notes": "LOFAR omni buoy per a hobbyist list; the late-1990s Thomson Marconi Sonar brochure confirms UK-made LOFAR, DIFAR and BT buoys for the RAF and RN but not this designation. Year and size not found."
+  },
+  "master_notes": "Base SSQ-906 (pre-G) is poorly documented. Sources: hobbyist list 'SSQ-906 LOFAR Omni'; a 2019 Chinese review (Electronics Optics & Control) lists Ultra Electronics' LOFAR buoy SSQ-906 among NATO-standard digital buoys (translated: 'after the 1990s [the UK] produced NATO-standard digital-communication buoys, e.g. Ultra Electronics' LOFAR buoy SSQ-906, HIDAR SSQ-955, CAMBS SSQ-963, ALFEA SSQ-926 and BARRA SSQ-981E'). The current SSQ-906G/H are G-size (see SSQ-906G). Size, settings and years of the base model not found; RAF Nimrod/AQS-901 use not confirmed. Game: mass 2.5 kg and foc 1989 are unsourced.",
+  "master_aka": "",
+  "game_stores": {
+   "rn_ssq-906": {
+    "name": "SSQ-906",
+    "nick": "",
+    "source": "Euromod - Main Pack",
+    "file_year": 1989,
+    "mass_kg": 2.5,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SSQ-53B_Sonar",
+    "file_built_on": null
+   },
+   "rn_ssq-906g": {
+    "name": "SSQ-906G",
+    "nick": "",
+    "source": "Euromod - Main Pack",
+    "file_year": 2010,
+    "mass_kg": 5.6,
+    "life_s": "25200",
+    "depth_ft": "100",
+    "sonar": "SSQ-906G_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {
+   "SSQ-906G": {
+    "status": "sourced",
+    "game_store": "rn_ssq-906g",
+    "notes": "Digital-electronics G-size wideband LOFAR (10 Hz-20 kHz); SSQ-906H is the shallow, low-salinity variant. Year not found."
+   }
+  },
+  "aircraft_that_get_each_store": {
+   "rn_ssq-906": [
+    "rn_merlin_hm1 from 2019",
+    "rn_merlin_hm2 from 2019",
+    "rn_sea_king_has6 from 1989",
+    "rn_sea_lynx_has3 from 1989",
+    "rn_sea_lynx_mk8 from start"
+   ],
+   "rn_ssq-906g": [
+    "rn_merlin_hm1 from 2010",
+    "rn_merlin_hm2 from start",
+    "rn_sea_lynx_has3 from 2010",
+    "rn_sea_lynx_mk8 from 2010"
+   ]
+  }
+ },
+ "SSQ-908": {
+  "scheme": "SSQ",
+  "nation": "UK",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-908",
+  "catalog": {
+   "designation": "SSQ-908",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Other UK type found: 2/3 A-size anchored wideband LOFAR (25-120 m water). Year not found."
+  },
+  "master_notes": "Only source is Ultra's 2021 sonobuoy reference card: wideband anchored LOFAR, 2/3 A-size, 8.1 kg, depths 15/30/60 m, anchors in 25-120 m of water, low-salinity capable, life 1/4/12 h or max, 99 channels, 1 W. Band, dimensions, users and years not found. Not in the game.",
+  "master_aka": "",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "SSQ-926": {
+  "scheme": "SSQ",
+  "nation": "UK",
+  "kind": "active multistatic source",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-926",
+  "catalog": {
+   "designation": "SSQ-926",
+   "nickname": "ALFEA",
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "rn_ssq-926",
+   "status": "sourced",
+   "notes": "Active Low Frequency Electro-Acoustic source (1.6-2 kHz) for multistatic fields with HIDAR receivers. Year and first user not found."
+  },
+  "master_notes": "Coherent LF electro-acoustic source for multistatic fields with HIDAR (SSQ-955) receivers; commanded over UHF; programmable ping library; GPS. FW-MAG: built on Ultra sonar-countermeasure technology, 'reportedly several hundred' pings, 'originally targeted at the NIMROD MRA4' (the MRA4's Active Search Sonobuoy System was to enter service by March 2005 per Hansard 2000; ALFEA is not named there). A G-size 'G-ALFEA' is in development (Dstl task 2022). Source level and detection range not published ('high power'). First service year not found (earliest dated UK use: 2019 support contract). Game: mass 14.5 kg should be 15.9 kg; 21,600 s (6 h) life matches; foc 2002 unsourced.",
+  "master_aka": "ALFEA; Active Low Frequency Electro-Acoustic",
+  "game_stores": {
+   "rn_ssq-926": {
+    "name": "SSQ-926",
+    "nick": "ALFEA",
+    "source": "Euromod - Main Pack",
+    "file_year": 2002,
+    "mass_kg": 15.9,
+    "life_s": "21600",
+    "depth_ft": "100",
+    "sonar": "SSQ-101A_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "rn_ssq-926": [
+    "rn_merlin_hm1 from 2019",
+    "rn_merlin_hm2 from 2019"
+   ]
+  }
+ },
+ "SSQ-937": {
+  "scheme": "SSQ",
+  "nation": "UK",
+  "kind": "bathythermograph",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-937",
+  "catalog": {
+   "designation": "SSQ-937",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Other UK type found: UK-specification G-size BT buoy (937D) made in Canada. Year not found."
+  },
+  "master_notes": "SSQ-937D: designed, built and qualified for the UK MoD; based on the Canadian SSQ-536G design from 2007; profiles 800 m within 10 min; scuttles within 30 h. Mass disagrees: datasheet 4.0 kg vs ref card 3.9 kg (datasheet used). An SSQ-937C appears in a hobbyist list, so earlier 937 variants existed; their details and the service year were not found.",
+  "master_aka": "SSQ-937D; SSQ-937C (earlier variant, hobbyist list)",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "SSQ-954": {
+  "scheme": "SSQ",
+  "nation": "UK",
+  "kind": "passive directional DIFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-954",
+  "catalog": {
+   "designation": "SSQ-954",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "rn_ssq-954",
+   "status": "ai_lead",
+   "notes": "Only a hobbyist list names it (as a DIFAR). Maker, size and years not found."
+  },
+  "master_notes": "Military Periscope (free summary): G-size miniature passive DIFAR; the SSQ-954D 'has the capabilities of the SSQ-904 passive sonobuoy plus passive echo ranging to pinpoint the bearing'; depth, life and RF channel selectable remotely. Dimensions are the G-size standard, not a stated figure. Maker, weight, settings, users and years not found; no source ties it to the Nimrod (AQS-901), Sea King (AQS-902) or Merlin (AQS-903). Game: mass 5.0 kg, foc 1986 and the SSQ-41B stand-in sonar are unsourced.",
+  "master_aka": "SSQ-954D",
+  "game_stores": {
+   "rn_ssq-954": {
+    "name": "SSQ-954",
+    "nick": "",
+    "source": "Euromod - Main Pack",
+    "file_year": 1986,
+    "mass_kg": 5.0,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SSQ-41B_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "rn_ssq-954": []
+  }
+ },
+ "HQS-6": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-6",
+  "catalog": {
+   "nickname": null,
+   "first_test_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "designation": "HQS-6",
+   "service_year": null,
+   "game_store": "alm_hqs-6",
+   "aka": "JMSDF buoy for the AN/APR-58 Julie / AN/AQA-3 Jezebel gear",
+   "status": "sourced",
+   "notes": "Depths 18-305 m and life 1/3/8 h match the SSQ-41B; year not found (listed in The March No.39, 1987). Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes."
+  },
+  "master_notes": "Depths 18-305 m and life 1/3/8 h match the SSQ-41B; year not found (listed in The March No.39, 1987). Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes.",
+  "master_aka": null,
+  "game_stores": {
+   "alm_hqs-6": {
+    "name": "HQS-6",
+    "nick": "LOFAR",
+    "source": "ALM",
+    "file_year": 1975,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-41B_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41b"
+    ]
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "alm_hqs-6": [
+    "jmsdf_ps-1 from 1975"
+   ]
+  }
+ },
+ "HQS-7": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-7",
+  "catalog": {
+   "nickname": null,
+   "first_test_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "designation": "HQS-7",
+   "service_year": null,
+   "game_store": "alm_hqs-7",
+   "aka": "long-life Jezebel (LOFAR) buoy",
+   "status": "sourced",
+   "notes": "Long-life LOFAR (7.8 kg, 8 h or more), on the SSQ-41 game file with its own mass and life; Oki-made (Kanoya museum). Year not found. Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes."
+  },
+  "master_notes": "Long-life LOFAR (7.8 kg, 8 h or more), on the SSQ-41 game file with its own mass and life; Oki-made (Kanoya museum). Year not found. Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes.",
+  "master_aka": null,
+  "game_stores": {
+   "alm_hqs-7": {
+    "name": "HQS-7",
+    "nick": "Long-life LOFAR",
+    "source": "ALM",
+    "file_year": 1971,
+    "mass_kg": 7.8,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-41_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41"
+    ]
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "alm_hqs-7": [
+    "jmsdf_ps-1 from 1971"
+   ]
+  }
+ },
+ "HQS-8": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-8",
+  "catalog": {
+   "nickname": null,
+   "first_test_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "designation": "HQS-8",
+   "service_year": null,
+   "game_store": "alm_hqs-8",
+   "aka": "long-life Jezebel (LOFAR) buoy",
+   "status": "sourced",
+   "notes": "Long-life LOFAR (8 kg, 24 h or more), on the SSQ-41 game file with its own mass and life; Oki-made (Kanoya museum). Year not found. Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes."
+  },
+  "master_notes": "Long-life LOFAR (8 kg, 24 h or more), on the SSQ-41 game file with its own mass and life; Oki-made (Kanoya museum). Year not found. Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes.",
+  "master_aka": null,
+  "game_stores": {
+   "alm_hqs-8": {
+    "name": "HQS-8",
+    "nick": "Long-life LOFAR",
+    "source": "ALM",
+    "file_year": 1971,
+    "mass_kg": 8.0,
+    "life_s": "86400",
+    "depth_ft": "100",
+    "sonar": "SSQ-41_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41"
+    ]
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "alm_hqs-8": [
+    "jmsdf_ps-1 from 1971"
+   ]
+  }
+ },
+ "HQS-9": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-9",
+  "catalog": {
+   "nickname": null,
+   "first_test_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "designation": "HQS-9",
+   "service_year": null,
+   "game_store": "alm_hqs-9",
+   "aka": "long-life Jezebel (LOFAR) buoy",
+   "status": "sourced",
+   "notes": "Long-life LOFAR (9 kg, 60 h or more), on the SSQ-41 game file with its own mass and life; Oki-made (Kanoya museum). Year not found. Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes."
+  },
+  "master_notes": "Long-life LOFAR (9 kg, 60 h or more), on the SSQ-41 game file with its own mass and life; Oki-made (Kanoya museum). Year not found. Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes.",
+  "master_aka": null,
+  "game_stores": {
+   "alm_hqs-9": {
+    "name": "HQS-9",
+    "nick": "Long-life LOFAR",
+    "source": "ALM",
+    "file_year": 1971,
+    "mass_kg": 9.0,
+    "life_s": "216000",
+    "depth_ft": "100",
+    "sonar": "SSQ-41_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41"
+    ]
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "alm_hqs-9": [
+    "jmsdf_ps-1 from 1971"
+   ]
+  }
+ },
+ "HQS-12": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "other",
+  "introduced": 1982,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-12",
+  "catalog": {
+   "designation": "HQS-12",
+   "nickname": null,
+   "first_test_year": 1981,
+   "service_year": 1982,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "ai_lead",
+   "notes": "Domestic passive buoy (Oki) adopted for the P-3C; Showa 56-57 = FY1981-82. Personal blog summarizing official procurement histories; not independently confirmed."
+  },
+  "master_notes": "Domestic JMSDF passive sonobuoy. Kanoya Air Base Museum caption (translated): 'HQS-12, passive-type sonobuoy; the transmitter that sends to the patrol aircraft was moved from inside the buoy to a surface-floating float.' Blog kc45-jp (summarizing the Japan Ordnance Association (日本兵器工業会) 30-year history, the TRDI 50-year history and the Defense Agency central procurement history; translated): 'Made by Oki. FY1980 prototype, FY1981 tests, FY1982 start of mass production; adopted to match the P-3C fielded in 1983'; 'diameter 124 mm, length 914 mm, weight about 10 kg' (= A-size; mass is approximate); alias 'Type 83 sonobuoy - Passive Type II'. Known years agree (test 1981; 1982 = start of mass production, not a confirmed squadron service date). Kind kept 'other': no source says whether it is LOFAR (omni) or DIFAR. The same blog notes an 'HQS-11, DIFAR, SSQ-53A/B equivalent' in a 1987 magazine and wonders if that is a typo for HQS-12, while HQS-13 (from FY1986) is the documented DIFAR. Context: the first JMSDF P-3Cs were handed over in April 1981 (ANU Press). Main source is a personal blog citing official histories; not independently confirmed.",
+  "master_aka": "83式ソノブイ パッシブII型 (Type 83 sonobuoy, Passive Type II)",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "HQS-15": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "multistatic receiver",
+  "introduced": 2011,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-15",
+  "catalog": {
+   "designation": "HQS-15",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": 2011,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "ai_lead",
+   "notes": "Horizontal-array receiver buoy (SSQ-101 equivalent) developed with the P-1. Oki confirms a horizontal-array buoy but not the designation."
+  },
+  "master_notes": "Procurement name 'horizontal-type sonobuoy' (水平型ソノブイ); Japanese Wikipedia classes it as ADAR. ATLA FY2024 plan lists 'horizontal-type sonobuoy HQS-15' plus an initial-cost lot (delivery by Feb 2026), so it is current. OSINFO blog (translated): earliest procurement found is Oct 2011, latest Nov 2024, all won by Oki Electric; probably a horizontal one-dimensional array (inferred from Oki patents - speculation). Blog kc45-jp: 'horizontal-type sonobuoy, equivalent of AN/SSQ-101; developed together with the P-1 (Sekai no Kansen, Oct 2019); notices start in 2011'; it is the receiver paired with the HQS-34 electric sound-source buoy in multistatic use. Oki IR (2026, translated): 'the horizontal sonobuoy is an acoustic sensor whose performance is improved by using multiple hydrophones' (diagram: floats and a hydrophone array). Background: TRDI's 'Future sonobuoy system' research on bistatic sonobuoy technology built receiver prototypes of horizontal, planar and 3-D types and sound sources of water-column-resonance and bending types (schedule FY1999-FY2005; external review 15 June 2005) - not stated to be the HQS-15 itself, so first_test_year is left null. service_year 2011 = first procurement. FY2016 buys included HQS-15 (HARUKAZE).",
+  "master_aka": "水平型ソノブイ (horizontal-type sonobuoy); ADAR; US equivalent: AN/SSQ-101 (ADAR)",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "HQS-31": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "other",
+  "introduced": 1973,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-31",
+  "catalog": {
+   "designation": "HQS-31",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": 1973,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "ai_lead",
+   "notes": "Early domestic active buoy; produced FY1973-77 (about 3,600). HQS-31B FY1978-81, HQS-31C FY1980-91 (blog). Active type not specified."
+  },
+  "master_notes": "Early domestic ACTIVE (pinging) sonobuoy. Kanoya Air Base Museum caption (translated): 'HQS-31CB, active-type sonobuoy: an active sonar that emits its own pings.' Blog kc45-jp citing the Defense Agency central procurement history (translated): HQS-31 produced FY1973-FY1977, about 3,600 built; HQS-31B FY1978-FY1981, about 4,200; HQS-31C FY1980-FY1990 (Heisei 2; the blog writes '1991'), about 10,000. The blogger guesses it was P-2J-only (P-2J retired 1994; 3-year buoy storage life) - speculation, so no dispenser or retirement year is entered. The active sub-type (free-running range-only vs. command-activated) is stated nowhere: it predates the HQS-32 CASS (SSQ-50 equivalent, FY1982-86) and the HQS-33 DICASS, so an SSQ-47-like range-only buoy is plausible but unsourced; kind left 'other'. Maker not found. JMSDF buoy specs set a 3-year storage life (Board of Audit, 2006).",
+  "master_aka": "HQS-31B; HQS-31C; HQS-31CB",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "HQS-32": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "active command-activated CASS",
+  "introduced": 1983,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-32",
+  "catalog": {
+   "nickname": null,
+   "first_test_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "designation": "HQS-32",
+   "service_year": 1983,
+   "game_store": "alm_hqs-32",
+   "aka": "Type 83 high-performance sonobuoy (CASS)",
+   "status": "sourced",
+   "notes": "Procured FY1982-86 (about 3,500, blog). Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes."
+  },
+  "master_notes": "Procured FY1982-86 (about 3,500, blog). Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes.",
+  "master_aka": null,
+  "game_stores": {
+   "alm_hqs-32": {
+    "name": "HQS-32",
+    "nick": "CASS",
+    "source": "ALM",
+    "file_year": 1983,
+    "mass_kg": 17.2,
+    "life_s": "3600",
+    "depth_ft": "60",
+    "sonar": "ALM_SSQ-50_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-47"
+    ]
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "alm_hqs-32": [
+    "jmsdf_hss-2 from 1983"
+   ]
+  }
+ },
+ "HQS-33": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "active directional DICASS",
+  "introduced": 1985,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-33",
+  "catalog": {
+   "designation": "HQS-33",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": 1985,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "ai_lead",
+   "notes": "Domestic DICASS equivalent; variants 33B/C/D."
+  },
+  "master_notes": "Japanese Wikipedia lists HQS-33 as DICASS; a Jan 2009 notice is titled 'Sonobuoy (HQS-33D, for DICASS)'; ATLA's FY2024 plan lists 'DICASS buoy HQS-33D' (two lots), so it is current. Kanoya Air Base Museum caption for HQS-33B (translated): 'active-type sonobuoy with a special transceiver and magnetic compass; its mode can be switched by control from the patrol aircraft.' Blog kc45-jp citing the central procurement history: DICASS, procured from FY1985; 33B in the 1999 equipment yearbook, 33C by 2003, 33D from 2009. NEW: the maker of HQS-33C is NEC (日本電気), not Oki - sole-source contracts dated 26 Feb 2007 and 1 Mar 2007 in the FY2006 MoD contract list compiled by the DPJ; Oki's IR material mentions only passive buoys. A hobby blog lists 'active sonobuoy HQS-33C' and the HAS-107 sonobuoy control transmitter in the P-1 fit. Related: HQS-32 CASS (SSQ-50 equivalent, FY1982-86, 30-60 min life), HQS-35 low-frequency DICASS with GPS (P-1 era, from 2011).",
+  "master_aka": "HQS-33B; HQS-33C; HQS-33D; ダイキャスブイ (DICASS buoy); US equivalent: AN/SSQ-62 family (DICASS)",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ }
+}

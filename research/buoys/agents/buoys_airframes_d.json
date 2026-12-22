@@ -1,0 +1,407 @@
+{
+  "airframes": {
+    "mm_s-2f_tracker": {
+      "airframe": "Grumman S2F-1 (S-2A) Tracker (game sheet: S-2F)",
+      "operator": "Italian Air Force (Aeronautica Militare), Aviazione Antisom (86, 87, 88 Gruppo)",
+      "service_from": 1957,
+      "acoustic_system": "S2F-1 baseline passive sonobuoy receiver/indicator (exact AN/ARR and AN/AQA fit of Italian aircraft not found). Julie/Jezebel (AN/AQA-3 Jezebel plus Julie explosive echo ranging) came only with the S2F-1S/S2F-1S1 (S-2B/S-2F) conversions; no record found that Italian aircraft were converted, although an Italian Air Force photo caption calls the type S-2F.",
+      "launcher": "Rear engine-nacelle bays, 8 sonobuoys per nacelle (16 total).",
+      "buoys": [
+        {"designation": "AN/SSQ-2", "basis": "certified", "from": 1957, "program": "S2F-1 baseline (MDAP transfer)", "source": "https://www.grummantracker.com/TrackerHistory.htm", "quote": "(16) SSQ-2 sonabuoys carried in the rear engine nacelles", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-41", "basis": "certified", "from": 1965, "program": "Fleet-standard LOFAR buoy that replaced SSQ-23/SSQ-28", "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf", "quote": "In 1965, the A-size AN/SSQ-41 ... to become the primary passive sonobuoy in the Fleet", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-23", "basis": "modernization", "from": 1962, "program": "Julie; only if the Italian aircraft had the S2F-1S1 (S-2F) fit", "source": "https://www.1000aircraftphotos.com/Contributions/deMoorJaap/9950.htm", "quote": "the Julie/Jezebel installation resulted in the S2F-1S1 (later S-2F)", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-28", "basis": "modernization", "from": 1962, "program": "Jezebel; only if the Italian aircraft had the S2F-1S1 (S-2F) fit", "source": "https://theaviationist.com/2017/11/24/the-italian-br-1150-atlantic-has-completed-its-last-flight-ending-an-impressive-45-year-career", "quote": "The Atlantic flies in formation with the Grumman S-2F Tracker, the aircraft it replaced", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "English Wikipedia: Italy operated 45 S2F-1 delivered 1957, retired 1978; Italian Air Force page: 'L'Aeronautica acquisì questo velivolo a partire dal 1957' (the Air Force acquired the aircraft from 1957). Italian documents call the type 'S2F', which may explain the game's 'S-2F'. SSQ-23/28 hold only if the Julie/Jezebel (S-2F) fit is confirmed; the 1962 date is the S-2F redesignation year, not an Italian conversion date. The game's AN/SSQ-47 (active range-only) has no Tracker-specific evidence for Italy: not supported."
+    },
+    "mm_br1150": {
+      "airframe": "Breguet Br.1150 Atlantic (P-1150A)",
+      "operator": "Italian Air Force (41 and 30 Stormo), mixed Air Force/Navy crews",
+      "service_from": 1972,
+      "acoustic_system": "Atlantic 1 fit (French Wikipedia, generic ATL1): 2x AN/ARR-52 then AN/ARR-52A receivers, AN/AQA-1, AN/ASA-20 (Jezebel recorder), 1 then 2x AN/AQA-5 (LOFAR). Italian ALCO update (1987-1997) added Iguane radar, Litton navigation and an On Top Position Indicator; a mid-1990s update replaced ECM, IFF and added GPS. No DIFAR/DICASS processor (such as AN/AQA-7) found for Italian Atlantics, and Forecast International's AQA-7 user list does not include Italy.",
+      "launcher": "Internal fuselage sonobuoy stowage and launch (capacity of the Italian ATL1 not found).",
+      "buoys": [
+        {"designation": "AN/SSQ-41", "basis": "certified", "from": 1972, "program": "ATL1 LOFAR/Jezebel processing (AN/AQA-5)", "source": "https://fr.wikipedia.org/wiki/Breguet_Atlantic", "quote": "traitement des bouées acoustiques 2xAN/ARR-52 puis 2xAN/ARR-52A, AN/AQA-1, AN/ASA-20, 1 puis 2xAN/AQA-5", "translation": "sonobuoy processing: 2x AN/ARR-52 then 2x AN/ARR-52A, AN/AQA-1, AN/ASA-20, 1 then 2x AN/AQA-5", "status": "ai_lead"},
+        {"designation": "AN/SSQ-47", "basis": "certified", "from": 1972, "program": "Active buoy of the LOFAR/Julie era", "source": "https://www.marina.difesa.it/media-cultura/editoria/notiziario/Documents/2017/settembre/34.pdf", "quote": "radio-boe acustiche attive e passive per la scoperta e tracciamento dei sommergibili", "translation": "active and passive acoustic radio-buoys for detecting and tracking submarines", "status": "ai_lead"}
+      ],
+      "notes": "Notiziario della Marina (2017) confirms active and passive buoys on the Italian Atlantic but names no types. The game's AN/SSQ-53/53B/53D/53F and AN/SSQ-62/62B/62C/62E need a DIFAR/DICASS processor that no source shows on Italian Atlantics: not supported by any evidence found (remove, or keep only as unverified). ALCO per Aviation Report: 'ALCO covering the Iguane Radar, Litton Navigation Systems, On Top Position Indicator (OTPI)'. The ATL1 equipment list is from French Wikipedia (not Italy-specific), hence ai_lead."
+    },
+    "mm_sh-3": {
+      "airframe": "Agusta-Sikorsky ASH-3D (SH-3D) Sea King",
+      "operator": "Italian Navy (Marina Militare)",
+      "service_from": 1969,
+      "acoustic_system": "AN/AQS-13-family dipping sonar at delivery (AN/AQS-18A was later developed for the Italian Navy). No sonobuoy processor documented; Forecast International says the AQS-13 family gained a sonobuoy interface only with the AQS-13C.",
+      "launcher": "No fixed launcher; US Navy Sea King practice was to throw sonobuoys out of the cabin door (the SH-3H later added floor dispensers).",
+      "buoys": [
+        {"designation": "AN/SSQ-41", "basis": "certified", "from": 1969, "program": "", "source": "https://tailhooktopics.blogspot.com/2013/02/us-navy-asw-sh-3-sea-king-variations.html", "quote": "Sonobuoys and smoke/light markers had originally been deployed by throwing them out the cabin door", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-47", "basis": "certified", "from": 1969, "program": "", "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631", "quote": "four SSQ-41s (LOFAR), four SSQ-47s (RO), four SSQ-50s (CASS)", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "Low confidence: the quotes describe US Sea King practice and the later AQS-13F, not the 1969 Italian ASH-3D. Milavia: first Agusta SH-3D delivered December 1968. Six SH-3D were later converted to the NLA-Eliassalto assault version with ASW equipment and radar removed: no buoys on those."
+    },
+    "mm_sh-3_91": {
+      "airframe": "Agusta-Sikorsky ASH-3D/H (SH-3H standard; 12 Agusta-built SH-3H)",
+      "operator": "Italian Navy (Marina Militare)",
+      "service_from": 1991,
+      "acoustic_system": "AN/AQS-18A dipping sonar (developed for the Italian Navy; export branch of the AQS-13F) plus SH-3H-standard sonobuoy reception (US SH-3H: AN/ARR-75 receiver). Italian sonobuoy processor not confirmed.",
+      "launcher": "SH-3H-standard sonobuoy dispensers in the aft fuselage floor (US SH-3H).",
+      "buoys": [
+        {"designation": "AN/SSQ-41", "basis": "certified", "from": 1991, "program": "SH-3H standard / AQS-18A", "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631", "quote": "four SSQ-41s (LOFAR), four SSQ-47s (RO), four SSQ-50s (CASS)", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-47", "basis": "certified", "from": 1991, "program": "SH-3H standard / AQS-18A", "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631", "quote": "four SSQ-41s (LOFAR), four SSQ-47s (RO), four SSQ-50s (CASS)", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-50", "basis": "certified", "from": 1991, "program": "SH-3H standard / AQS-18A", "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631", "quote": "four SSQ-41s (LOFAR), four SSQ-47s (RO), four SSQ-50s (CASS)", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-53", "basis": "certified", "from": 1991, "program": "SH-3H standard / AQS-18A", "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631", "quote": "three SSQ-53s (DIFAR), two SSQ-62s (DICASS), or three SSQ-77s (VLAD)", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-62", "basis": "certified", "from": 1991, "program": "SH-3H standard / AQS-18A", "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631", "quote": "three SSQ-53s (DIFAR), two SSQ-62s (DICASS), or three SSQ-77s (VLAD)", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-77", "basis": "certified", "from": 1991, "program": "SH-3H standard", "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888", "quote": "SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "The service year 1991 is taken from the sheet name; Agusta SH-3H delivery dates were not found. Milavia: 'Twelve SH-3H ASW helicopters were delivered in two batches to the Italian Navy'. Tailhook Topics (US SH-3H): 'now sonobuoy dispensers were built into the floor of the aft fuselage'. Forecast: the AQS-18 is the export AQS-13F, 'virtually the same system, but the dry-end processing is limited', so the AQS-13F buoy list is only a lead for Italian aircraft. Wikipedia: 'The AQS-18A was developed in support of the Italian Navy'. The game's B/C/D/E/F sub-variants are era-plausible but undocumented for Italy."
+    },
+    "ita_sh90": {
+      "airframe": "NH90 NFH (SH-90A)",
+      "operator": "Italian Navy (Marina Militare), 5 Gruppo Elicotteri",
+      "service_from": 2011,
+      "acoustic_system": "L3 HELRAS dipping sonar plus NFH mission-system sonobuoy processing (Leonardo-integrated NFH mission system). Italian procurement documents require buoys qualified to interface with the onboard sonar and the launch device.",
+      "launcher": "Cabin sonobuoy launcher, up to 10 active, passive or environmental buoys.",
+      "buoys": [
+        {"designation": "AN/SSQ-62E", "basis": "certified", "from": 2011, "program": "NAVARM sonobuoy buys 2020-2023 (qualified for SH-90)", "source": "https://www.difesa.it/assets/allegati/52769/20210906_26_boe_sonore.2024.06.18.12.35.09.766.pdf", "quote": "boe sonore che fanno parte del sistema antisom in dotazione agli elicotteri ASW SH90", "translation": "sonobuoys that are part of the ASW system fitted to the SH90 ASW helicopters", "status": "sourced"},
+        {"designation": "AN/SSQ-53F", "basis": "certified", "from": 2011, "program": "NAVARM sonobuoy buys 2021-2023 (qualified for Italian Navy NH-90 ASW)", "source": "https://www.difesa.it/SGD-DNA/Staff/DT/NAVARM/Documents/CONSULTAZIONI%20PREELIMINARI%20E%20AVVISI%202023/Tx_Avviso_Esplorativo.pdf", "quote": "Boe sonore passive tipo AN/SSQ-53F", "translation": "Passive sonobuoys type AN/SSQ-53F", "status": "sourced"}
+      ],
+      "notes": "The 2021 document (SSQ-62E source) lists AN/SSQ-62E, AN/SSQ-53F and AN/SSQ-36B (bathythermograph, not in the game list). 2020 notice: 'Le Boe dovranno essere qualificate per impiego in volo, a bordo di velivoli SH-90' (the buoys must be qualified for flight use aboard SH-90). 2023 notice: buoys qualified for flight on Italian Navy NH-90 ASW helicopters, interfacing with the onboard sonar and launch device. Earliest dated evidence is 2020; 2011 assumes the capability existed at service entry (first SH-90A 15 June 2011). The game's AN/SSQ-53H and AN/SSQ-62G exist as current US-spec buoys (Ultra Maritime datasheets) but no Italian link was found. In a 2020 Leonardo ULISSES trial an Italian Navy NH-90 dispensed sonobuoys for a ship-based multistatic demonstration."
+    },
+    "ita_sh-101a": {
+      "airframe": "AgustaWestland EH101 Mk 110 (SH-101A) ASW/ASuW",
+      "operator": "Italian Navy (Marina Militare), 1 Gruppo Elicotteri",
+      "service_from": 2002,
+      "acoustic_system": "L3 HELRAS dipping sonar and Eliradar APS-784 radar; sonobuoy processor of the Italian variant not identified (Royal Navy Merlins use the AQS-903, not documented on Italian aircraft).",
+      "launcher": "Naval-series (Series 100) sonobuoy dispensers.",
+      "buoys": [
+        {"designation": "AN/SSQ-53F", "basis": "certified", "from": 2002, "program": "Italian Navy buoy buys for 'elicotteri ASW' (2022)", "source": "https://www.difesa.it/assets/allegati/52769/20220705_30_boe_sonore.2024.06.18.10.40.28.303.pdf", "quote": "Acquisizione Boe Sonore e segnalatori acustici per elicotteri ASW", "translation": "Acquisition of sonobuoys and acoustic signals for ASW helicopters", "status": "ai_lead"},
+        {"designation": "AN/SSQ-62E", "basis": "certified", "from": 2002, "program": "Italian Navy buoy buys for 'elicotteri ASW' (2022)", "source": "http://www.aeroflight.co.uk/tag/aw101", "quote": "Generic designation for Naval variant. Underfuselage radar, ESM, retractable rescue hoist, sonobouy dispensers", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "Key.aero (2018): six SH-101A in ASW/ASuW configuration with APS-784 radar and HELRAS. The 2022 document covers 'ASW helicopters' generally, but the 2021 document ties the SSQ-62E/53F/36B buys to the SH90 specifically, so EH-101 use is inferred. The game's AN/SSQ-101 (ADAR) and AN/SSQ-77C (VLAD) were not found for the Italian EH-101. SSQ-53F entered production around 2000 (Chinese sonobuoy history), so 2002 is the earliest plausible date."
+    },
+    "de_nh90": {
+      "airframe": "NH90 NFH 'Sea Tiger' (MRFH); the NH90 NTH 'Sea Lion' has no ASW suite",
+      "operator": "German Navy (Marineflieger, MFG 5)",
+      "service_from": 2025,
+      "acoustic_system": "Thales FLASH SONICS: FLASH dipping sonar with active/passive sonobuoy processing (BlueTracker); first helicopter able to process the Thales SonoFlash buoy.",
+      "launcher": "Sonobuoy launcher (Sonarbojenwerfer); capacity not published.",
+      "buoys": [
+        {"designation": "SonoFlash (Thales active sonobuoy)", "basis": "designed", "from": 2025, "program": "NH90 MRFH FLASH SONICS (Thales contract Feb 2022)", "source": "https://www.helis.com/database/news/thales-sonic-sonar-nh90-mrfh/", "quote": "first helicopter in the world to have the capability to process Thales new sonobuoy SonoFlash", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-53", "basis": "certified", "from": 2025, "program": "", "source": "https://www.forecastinternational.com/fistore/pdf_sample.cfm?FISSYS_RECNO=104&title=Naval-Warfare-Systems-Forecast", "quote": "FLASH is compatible with all NATO-standard sonobuoys and the Thales SonoFlash.", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-62", "basis": "certified", "from": 2025, "program": "", "source": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/bordhubschrauber-nh-90-sea-tiger", "quote": "ein Tauchsonar der neuesten Generation sowie einen Sonarbojenwerfer", "translation": "a latest-generation dipping sonar and a sonobuoy launcher", "status": "ai_lead"}
+      ],
+      "notes": "First Sea Tiger handed over 16 Dec 2025 (Airbus); 31 due by 2030. Marineflieger.de: 'Zusätzlich kann der Hubschrauber aktive und passive Sonarbojen ausbringen' (in addition the helicopter can deploy active and passive sonobuoys). If this sheet is the NH90 NTH Sea Lion (18 delivered 2019-2023, SAR/transport), it has no dipping sonar or sonobuoy system: give it no buoys. Specific US buoy variants for the Sea Tiger were not found; SSQ-53/62 are the NATO-standard inference."
+    },
+    "ger_nh90": {
+      "airframe": "NH90 NFH 'Sea Tiger' (MRFH); the NH90 NTH 'Sea Lion' has no ASW suite",
+      "operator": "German Navy (Marineflieger, MFG 5)",
+      "service_from": 2025,
+      "acoustic_system": "Thales FLASH SONICS: FLASH dipping sonar with active/passive sonobuoy processing (BlueTracker); first helicopter able to process the Thales SonoFlash buoy.",
+      "launcher": "Sonobuoy launcher (Sonarbojenwerfer); capacity not published.",
+      "buoys": [
+        {"designation": "SonoFlash (Thales active sonobuoy)", "basis": "designed", "from": 2025, "program": "NH90 MRFH FLASH SONICS (Thales contract Feb 2022)", "source": "https://www.helis.com/database/news/thales-sonic-sonar-nh90-mrfh/", "quote": "first helicopter in the world to have the capability to process Thales new sonobuoy SonoFlash", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-53", "basis": "certified", "from": 2025, "program": "", "source": "https://www.forecastinternational.com/fistore/pdf_sample.cfm?FISSYS_RECNO=104&title=Naval-Warfare-Systems-Forecast", "quote": "FLASH is compatible with all NATO-standard sonobuoys and the Thales SonoFlash.", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-62", "basis": "certified", "from": 2025, "program": "", "source": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/bordhubschrauber-nh-90-sea-tiger", "quote": "ein Tauchsonar der neuesten Generation sowie einen Sonarbojenwerfer", "translation": "a latest-generation dipping sonar and a sonobuoy launcher", "status": "ai_lead"}
+      ],
+      "notes": "Same evidence as de_nh90. Marineflieger.de on the Sea Lion: 'Der Sea Lion ist vor allem für Seenotrettung, Transport, Aufklärung und Unterstützungsmissionen vorgesehen' (the Sea Lion is intended mainly for SAR, transport, reconnaissance and support missions). If this sheet is the Sea Lion: no buoys."
+    },
+    "nl_nh90": {
+      "airframe": "NH90 NFH (Dutch configuration, NFH role kit)",
+      "operator": "Royal Netherlands Navy / Defence Helicopter Command (860 Squadron)",
+      "service_from": 2010,
+      "acoustic_system": "L3 HELRAS dipping sonar plus NFH mission-system sonobuoy processing; the MLU (agreed 2023 with Belgium, Germany and Italy) adds an improved sonar system and the Mk 54 torpedo.",
+      "launcher": "NFH cabin sonobuoy launcher.",
+      "buoys": [
+        {"designation": "AN/SSQ-53", "basis": "certified", "from": 2010, "program": "", "source": "https://www.naviation.nl/portfolio_item/75-years-of-860-sqn", "quote": "the helicopter then drops a pattern of sonobuoys which are passively listening", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-62", "basis": "certified", "from": 2010, "program": "", "source": "https://www.defensie.nl/onderwerpen/materieel/vliegtuigen-en-helikopters/nh90", "quote": "FLIR ( Forward Looking Infra-Red ), sonarboeien, ESM ( Electronic Support Measure )", "translation": "FLIR (Forward Looking Infra-Red), sonobuoys, ESM (Electronic Support Measure)", "status": "ai_lead"}
+      ],
+      "notes": "Dutch Defence lists sonobuoys among NH90 sensors, but no buoy types were found (no DSCA or Dutch procurement notice located); SSQ-53/62 are the NATO-standard inference. Service year is approximate (Dutch NFH deliveries began about 2010; not verified in this pass). MLU source: 1848.nl parliamentary project sheet (2023): 'een verbeterd sonarsysteem, de integratie van een nieuwe torpedo (Mk54' (an improved sonar system, integration of a new torpedo (Mk 54))."
+    },
+    "nl_nh90_tth": {
+      "airframe": "NH90 TNFH (Tactical NFH: Dutch transport-role NFH; the Netherlands has no TTH)",
+      "operator": "Royal Netherlands Navy / Defence Helicopter Command",
+      "service_from": 2010,
+      "acoustic_system": "None in TNFH configuration: sonar and sensor-operator station removed.",
+      "launcher": "None in TNFH configuration.",
+      "buoys": [],
+      "notes": "Naviation.nl: the TNFH is 'roughly the same as the NFH but lacks the ASW-station and dipping sonar'. Defensie.nl: for the transport task it is possible to remove 'de sonar en het control station van de sensor operator' (the sonar and the sensor operator's control station). The Dutch NH90 fleet is NFH-based and can be re-roled; a TNFH-configuration sheet should carry no buoys."
+    },
+    "be_nh90": {
+      "airframe": "NH90 NFH",
+      "operator": "Belgian Navy (Naval Component), flown by 40 Squadron, Belgian Air Component",
+      "service_from": 2013,
+      "acoustic_system": "Delivered without dipping sonar (listed mission systems: radar, Link 11, ESM, FLIR). ASW upgrade under the STAR plan from about 2025; purchase of two sonobuoy VHF receivers via NSPA approved April 2026. Processor not identified.",
+      "launcher": "Not documented (upgrade pending).",
+      "buoys": [
+        {"designation": "AN/SSQ-53", "basis": "modernization", "from": 2026, "program": "STAR plan NFH ASW upgrade; sonobuoy VHF receivers via NSPA", "source": "https://news.belgium.be/fr/marche-public-pour-la-defense-45", "quote": "l’acquisition de deux Sonobuoys Very High Frequency (VHF) Receivers pour la menace sous-marine", "translation": "the acquisition of two sonobuoy VHF receivers for the underwater threat", "status": "ai_lead"},
+        {"designation": "AN/SSQ-62", "basis": "modernization", "from": 2026, "program": "STAR plan NFH ASW upgrade", "source": "https://www.navalnews.com/naval-news/2022/09/the-star-plan-new-capabilities-in-sight-for-the-belgian-navy", "quote": "allow the NH90 naval helicopter to perform anti-submarine warfare (ASW) missions from 2025", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "Belgian Council of Ministers (3 Apr 2026) approved receivers 'pour la triangulation des bouées acoustiques et la communication avec celles-ci' (for triangulating and communicating with sonobuoys). Buoy types not stated; SSQ-53/62 inferred (Belgian NFH crews train with the Dutch NFH community). From 2013 until the upgrade the Belgian NFH had no buoys (40squadron.be mission-systems list has no sonar). First Belgian NFH delivered August 2013 (Defense Industry Daily)."
+    },
+    "dk_mh-60r": {
+      "airframe": "Sikorsky MH-60R Seahawk",
+      "operator": "Royal Danish Navy (723 Squadron)",
+      "service_from": 2016,
+      "acoustic_system": "Delivered without ALFS; a USN Software Defined Sonobuoy Receiver (SDSR) and USN Tech Insert acoustic processor were ordered for all nine aircraft (2016-2018 AIS integration). AN/AQS-22 ALFS dipping sonar (shared acoustic processing for sonar and sonobuoys) added under the ASW FMS case, deliveries 2023-2026.",
+      "launcher": "MH-60R sonobuoy launcher (Danish FMI shows a US Navy MH-60R launcher being loaded); tube count not stated in Danish sources.",
+      "buoys": [
+        {"designation": "AN/SSQ-53", "basis": "modernization", "from": 2023, "program": "DSCA 19-44 ASW FMS case (contract Feb 2020)", "source": "https://www.federalregister.gov/documents/2019/12/20/2019-27491/arms-sales-notification", "quote": "Also included are six hundred (600) AN/SSQ-36/53/62 Sonobuoys", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-62", "basis": "modernization", "from": 2023, "program": "DSCA 19-44 ASW FMS case (contract Feb 2020)", "source": "https://www.federalregister.gov/documents/2019/12/20/2019-27491/arms-sales-notification", "quote": "Also included are six hundred (600) AN/SSQ-36/53/62 Sonobuoys", "translation": "", "status": "sourced"}
+      ],
+      "notes": "Danish FMI (2020): 'Anskaffelsen indeholder blandt andet sonarer, sonarbøjer og torpedoer' (the acquisition includes sonars, sonobuoys and torpedoes); Naval News: ASW equipment and torpedoes expected 2023-2026. AN/SSQ-36 (bathythermograph) also in the notice but not in the game list. First three Danish MH-60R delivered June 2016 (Naval Technology). SDSR/acoustic processor: SAM.gov notice N00019-14-G-0019. AN/SSQ-101 and AN/SSQ-125 (US Navy multistatic buoys) are not in the Danish notice."
+    },
+    "hn_mh-60r": {
+      "airframe": "Sikorsky MH-60R Seahawk",
+      "operator": "Hellenic Navy",
+      "service_from": 2024,
+      "acoustic_system": "AN/AQS-22 ALFS dipping sonar with integrated sonobuoy processing (MH-60R standard), bought with the aircraft.",
+      "launcher": "MH-60R standard sonobuoy launcher.",
+      "buoys": [
+        {"designation": "AN/SSQ-53", "basis": "certified", "from": 2024, "program": "DSCA 19-39 (LOA July 2020, option April 2021)", "source": "https://www.federalregister.gov/documents/full_text/html/2019/09/25/2019-20838.html", "quote": "One-thousand (1,000) AN/SSQ-36/53/62 Sonobuoys", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-62", "basis": "certified", "from": 2024, "program": "DSCA 19-39 (LOA July 2020, option April 2021)", "source": "https://www.federalregister.gov/documents/full_text/html/2019/09/25/2019-20838.html", "quote": "One-thousand (1,000) AN/SSQ-36/53/62 Sonobuoys", "translation": "", "status": "sourced"}
+      ],
+      "notes": "First three inducted 20 March 2024 (Lockheed Martin Greece: 'The Hellenic Navy today welcomed three MH-60R SEAHAWK helicopters into the fleet'); the last two of seven were due in Greece 29 Nov 2026 (defence-point.gr). AN/SSQ-36 also in the notice (not in the game list)."
+    },
+    "gre_hu_16b": {
+      "airframe": "Grumman HU-16B (ASW) Albatross (HU-16B/ASW conversion, ex-Norwegian)",
+      "operator": "Hellenic Air Force, 353 Naval Cooperation Squadron (mixed Air Force/Navy crews)",
+      "service_from": 1969,
+      "acoustic_system": "HU-16B/ASW conversion (first tested 1961): APS-88 radar, MAD, Julie sonobuoy recorder group (AN/ASA-26 is listed for the HU-16B). No DIFAR processor found.",
+      "launcher": "Not documented.",
+      "buoys": [
+        {"designation": "AN/SSQ-41", "basis": "certified", "from": 1969, "program": "", "source": "http://www.designation-systems.net/usmilav/jetds/an-asa2ask.html", "quote": "Sonobuoy Recorder Group (\"Julie\"); manufactured by Western Electric; used in P-3A, S-2, SH-2F, HU-16B", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "HAF: in service 1969-1997, 12 aircraft (+1 HU-16C). Naval Analyses: Navy crew members included 'the operator of anti-submarine devices'. FACh (Chile) documents the same HU-16B/ASW standard carrying sonobuoys. SSQ-41 replaced the SSQ-23 Julie and SSQ-28 Jezebel buoys in 1965 (Holler, NAVAIR history), so it is the likely buoy by 1969. The game's AN/SSQ-53 needs a DIFAR processor that no source shows on the HU-16B: not supported."
+    },
+    "ch_shu_16b_albatros": {
+      "airframe": "Grumman HU-16B/ASW (SHU-16B) Albatross",
+      "operator": "Chilean Air Force (FACh), Grupo de Aviación N° 2, Quintero",
+      "service_from": 1963,
+      "acoustic_system": "HU-16B/ASW standard: APS-88 radar, MAD, sonobuoys, Julie echo ranging (AN/ASA-26 listed for the HU-16B).",
+      "launcher": "Not documented.",
+      "buoys": [
+        {"designation": "AN/SSQ-23", "basis": "certified", "from": 1963, "program": "HU-16B/ASW conversion (Grumman, 1962-1963)", "source": "https://fach.mil.cl/fach/documentos/biblioteca-del-aviador/rojo.pdf", "quote": "detector de anomalías magnéticas MAD, lanzadores de humo de señalización, sonoboyas, bombas de profundidad", "translation": "magnetic anomaly detector MAD, signal smoke launchers, sonobuoys, depth bombs", "status": "ai_lead"},
+        {"designation": "AN/SSQ-41", "basis": "certified", "from": 1965, "program": "", "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf", "quote": "replaced both the AN/SSQ-23 Julie sonobuoy and the AN/SSQ-28 Jezebel sonobuoy", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "FACh history (official) says the 1963 HU-16B/ASW carried sonobuoys (the link itself is sourced; the designations are era inference). Six ASW aircraft, withdrawn 1979 (hu16b.blogspot.com). The operator was the Air Force; the Chilean Navy had one plain HU-16B (Naval 251) from 1971. The game's AN/SSQ-53 is not supported (no DIFAR processor found)."
+    },
+    "fr_as_332f": {
+      "airframe": "Aerospatiale AS 332F/F1 naval Super Puma",
+      "operator": "Export naval operators (e.g., Chilean Navy 'AS332F1' SH-32, delivered 1991-1994)",
+      "service_from": 1991,
+      "acoustic_system": "ASW fit = dipping sonar + torpedoes (Chile: L3Harris HELRAS DS-100 dipping sonar, Mk 46). No sonobuoy processing found.",
+      "launcher": "None found.",
+      "buoys": [],
+      "notes": "No operator was found that dropped sonobuoys from an AS 332F. Chilean Navy Cougars (SH-32, HA-1 squadron; called AS332F1 and AS532F1/SC in Chilean sources): crew includes 'dos operadores para las consolas de radar y sonar' (two operators for the radar and sonar consoles); sensors Varan radar, HELRAS DS-100, ESM, MX-15 (Infodefensa 2023). The game's AN/SSQ-41 is unsupported. Service year uses the Chilean delivery date."
+    },
+    "fr_as_532sc": {
+      "airframe": "Eurocopter AS 532SC Cougar (naval)",
+      "operator": "Export naval operators (Chilean Navy SH-32; UAE/Abu Dhabi Navy with FLASH dipping sonar)",
+      "service_from": 1990,
+      "acoustic_system": "Eurocopter ASW package = low-frequency dipping sonar + two torpedoes; UAE Cougars use Thales FLASH dipping sonar. No sonobuoy processing found.",
+      "launcher": "None found.",
+      "buoys": [],
+      "notes": "Eurocopter (FIDAE 1998): 'Once the submarine has been detected by its dipping sonar, it will be destroyed' (no buoys in the ASW package). Forecast International: 'United Arab Emirates FLASH on AS 532C Cougar helicopters (5)'. FAS: AS 532SC ASW = 'variable-depth sonar and torpedoes'. No AS 532SC sonobuoy operator found; the game's AN/SSQ-41 is unsupported. 1990 = year the military Super Puma line was renamed AS 532 (FAS)."
+    },
+    "fr_ec_725": {
+      "airframe": "Eurocopter EC725 / Airbus H225M Caracal (naval mission system offer)",
+      "operator": "No fielded ASW operator; proposed by Eurocopter and in Poland's 2015 selection (8 ASW Caracals, never contracted)",
+      "service_from": 2013,
+      "acoustic_system": "Proposed naval suite with dipping sonar and sonobuoy dispenser; processor not specified.",
+      "launcher": "Proposed cabin sonobuoy dispenser.",
+      "buoys": [
+        {"designation": "AN/SSQ-53", "basis": "proposed", "from": 2013, "program": "Eurocopter EC725 naval mission system", "source": "https://www.aviatorsdatabase.com/wp-content/uploads/2013/07/The-Tiger-HAP-is-an-air.pdf", "quote": "including 2 multifunction workstations, a sonar, a sonobuoy dispenser", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-62", "basis": "proposed", "from": 2015, "program": "Poland ASW Caracal requirement (selected 2015, not contracted)", "source": "https://aviationweek.com/defense/airbus-boosted-kuwait-caracal-order", "quote": "eight for antisubmarine warfare (ASW)", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "Brochure date uncertain (file dated 2013); buoy types are inferred NATO standard for that period. Brazilian Navy AH-15B and Kuwaiti naval H225M are anti-surface (Exocet), not ASW. The game's AN/SSQ-41 (a 1965-era buoy) has no link to the EC725: unsupported."
+    },
+    "spa_p-3a": {
+      "airframe": "Lockheed P-3A/P-3B Orion and P-3M (FITS) upgrade",
+      "operator": "Spanish Air Force (Ejército del Aire), Grupo 22 / Ala 11",
+      "service_from": 1973,
+      "acoustic_system": "P-3A (1973; 1979 batch with Deltic): LOFAR-era processing. Later: AN/AQA-7 DIFAR processor (Forecast lists Spain among AQA-7 P-3 users; AQA-7 works with SSQ-53B, SSQ-62B, SSQ-77A). P-3M (FITS modernization begun 2001, SPAS first operational 2006): SAES SPAS-16, 16 passive/active buoys processed, 32 recorded.",
+      "launcher": "P-3A/B: sonobuoys launched from inside the cabin.",
+      "buoys": [
+        {"designation": "AN/SSQ-41", "basis": "certified", "from": 1973, "program": "P-3A Deltic", "source": "https://www.prc68.com/I/SSQ53ASonobuoy.html", "quote": "four more were purchased in 1979, equipped with the Deltic system", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-47B", "basis": "certified", "from": 1997, "program": "Air Force replenishment buy (Sparton)", "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-1997-15716", "quote": "Reposición de sonoboyas AN/SSQ-53D y AN/SSQ-47B.", "translation": "Replenishment of AN/SSQ-53D and AN/SSQ-47B sonobuoys.", "status": "sourced"},
+        {"designation": "AN/SSQ-53B", "basis": "certified", "from": 1988, "program": "AN/AQA-7 DIFAR fit", "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=87", "quote": "used in conjunction with the SSQ-53B DIFAR sonobuoy", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-53D", "basis": "certified", "from": 1997, "program": "Air Force replenishment buy (Sparton)", "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-1997-15716", "quote": "Reposición de sonoboyas AN/SSQ-53D y AN/SSQ-47B.", "translation": "Replenishment of AN/SSQ-53D and AN/SSQ-47B sonobuoys.", "status": "sourced"},
+        {"designation": "AN/SSQ-53F", "basis": "certified", "from": 2003, "program": "Air Force buy (Sparton), P-3M era", "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2003-265014", "quote": "Adquisición sonoboyas tipo SSQ-53F.", "translation": "Acquisition of SSQ-53F type sonobuoys.", "status": "sourced"},
+        {"designation": "AN/SSQ-62B", "basis": "certified", "from": 1988, "program": "AN/AQA-7 DIFAR fit (DICASS update 1983)", "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=87", "quote": "as well as the SSQ-62B DICASS and SSQ-77A VLAD sonobuoys", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-77A", "basis": "certified", "from": 1988, "program": "AN/AQA-7 DIFAR fit", "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=87", "quote": "as well as the SSQ-62B DICASS and SSQ-77A VLAD sonobuoys", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-62", "basis": "modernization", "from": 2006, "program": "P-3M FITS / SAES SPAS-16 (later DICASS variants)", "source": "https://electronica-submarina.com/en/saes-bid-farewell-to-the-last-p-3-orion-maritime-patrol-aircraft", "quote": "This system has been able to concurrently process 16 passive and active sonobuoys", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "Forecast (AQA-7, 2002) lists Spain among 'Lockheed P-3 ASW aircraft operated by the US Navy, the Netherlands, Norway, Spain'. The 1988 start for AQA-7 buoys is inferred: AQA-7 most likely came with the ex-Norwegian P-3Bs bought in 1988-89 (background, not sourced here; Norway is also an AQA-7 user); the earliest Spanish DIFAR purchase found is 1997. Spanish Air Force buys: 1997 SSQ-53D + SSQ-47B, 2001 and 2006 'diversos tipos' (Ultra Electronics), 2003 SSQ-53F. Jane's (via janes.migavia.com): 'sonobuoys and sound signals, are launched from inside cabin area in the P-3A/B'. The P-3 was retired 16 Dec 2022 (SAES). Game's SSQ-41/53/62/77 are all supported; add SSQ-47 (documented)."
+    },
+    "spa_sh-60b": {
+      "airframe": "Sikorsky SH-60B Seahawk (LAMPS Mk III, Block 0)",
+      "operator": "Spanish Navy (Armada), 10a Escuadrilla",
+      "service_from": 1988,
+      "acoustic_system": "LAMPS Mk III: AN/UYS-1 Proteus acoustic processor; sonobuoy data can also be relayed to the ship by data link.",
+      "launcher": "25-tube pneumatic sonobuoy launcher (port side).",
+      "buoys": [
+        {"designation": "AN/SSQ-41B", "basis": "certified", "from": 1988, "program": "LAMPS Mk III (LOFAR)", "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf", "quote": "BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys ... P-3C, SH-2G, and SH-60B/F aircraft", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-53", "basis": "certified", "from": 1988, "program": "LAMPS Mk III (DIFAR)", "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf", "quote": "BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys ... P-3C, SH-2G, and SH-60B/F aircraft", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-62", "basis": "certified", "from": 1988, "program": "LAMPS Mk III (DICASS)", "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf", "quote": "BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys ... P-3C, SH-2G, and SH-60B/F aircraft", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-77", "basis": "certified", "from": 1988, "program": "LAMPS Mk III (VLAD)", "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888", "quote": "SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters", "translation": "", "status": "sourced"}
+      ],
+      "notes": "Type-level US sources (Navy Training System Plan 1998; Forecast SSQ-77) list DIFAR, LOFAR, DICASS and VLAD buoys for the SH-60B; no Spain-specific buoy list was found. The game uses Spanish copies (spa_ssq-53, spa_ssq-62); SSQ-77 (VLAD) is also supported. USNI (1994): 'an impressive acoustic suite, built around the UYS-1 Proteus computer'. El Confidencial: 'En España se adquieren los 6 primeros SH-60B (del Bloque 0) en 1988' (Spain acquired the first six SH-60B, Block 0, in 1988); NAVAIR gives 1990 as the purchase year. LOFAR is listed without a designation (SSQ-41B assumed). SSQ-101/SSQ-110 were only potential for the US 'SH-60B Upgrade' (Block II, which became the MH-60R), not Spanish aircraft."
+    },
+    "spa_sh-60b_block1": {
+      "airframe": "Sikorsky SH-60B Seahawk Block I (incl. 'Block 1 Core B' standard)",
+      "operator": "Spanish Navy (Armada), 10a Escuadrilla",
+      "service_from": 2002,
+      "acoustic_system": "LAMPS Mk III Block I: improved sonobuoy receiver (US Block I from 1989); the sixth new Spanish aircraft was kept back to test a new acoustic processor (NAVAIR 2003).",
+      "launcher": "25-tube pneumatic sonobuoy launcher (port side).",
+      "buoys": [
+        {"designation": "AN/SSQ-41B", "basis": "certified", "from": 2002, "program": "LAMPS Mk III Block I (LOFAR)", "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf", "quote": "BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys ... P-3C, SH-2G, and SH-60B/F aircraft", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-53", "basis": "modernization", "from": 2002, "program": "LAMPS Mk III Block I", "source": "https://man.fas.org/dod-101/sys/ac/sh-60.htm", "quote": "In 1989, a Block I improvement program resulted in ... an improved sonobuoy receiver", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-62", "basis": "modernization", "from": 2002, "program": "LAMPS Mk III Block I; new acoustic processor tested on Spanish aircraft", "source": "https://www.navair.navy.mil/node/4021", "quote": "The sixth aircraft remained to test a new acoustic processor in the aircraft.", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-77", "basis": "certified", "from": 2002, "program": "LAMPS Mk III (VLAD)", "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888", "quote": "SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters", "translation": "", "status": "sourced"}
+      ],
+      "notes": "El Confidencial: the six aircraft received in 2002 'Eran SH-60 B Bloque 1, con varias mejoras' (were SH-60B Block 1, with several improvements); the first six were then upgraded to Block 1 (NAVAIR: upgrade effort January 2003 to 2004), and the fleet evolved to 'SH-60B Bloque 1 Core B' with Hellfire and Penguin. The SSQ-53/62 links rest on the NTSP 1998 SH-60B buoy list; the Block I quotes document the receiver/processor changes. Later sub-variants (SSQ-53D/E/F, SSQ-62C/D/E) are era-plausible but no Spanish Navy buy naming them was found (Navy BOE entries found only cover sonobuoy refurbishment by Parafly, 2001-2006)."
+    },
+    "spa_sh-60bv1": {
+      "airframe": "Sikorsky SH-60B Seahawk (sheet variant; meaning of 'v1' unclear)",
+      "operator": "Spanish Navy (Armada), 10a Escuadrilla",
+      "service_from": 1988,
+      "acoustic_system": "LAMPS Mk III: AN/UYS-1 Proteus acoustic processor.",
+      "launcher": "25-tube pneumatic sonobuoy launcher (port side).",
+      "buoys": [
+        {"designation": "AN/SSQ-53", "basis": "certified", "from": 1988, "program": "LAMPS Mk III (DIFAR)", "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf", "quote": "BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys ... P-3C, SH-2G, and SH-60B/F aircraft", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-62", "basis": "certified", "from": 1988, "program": "LAMPS Mk III (DICASS)", "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf", "quote": "BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys ... P-3C, SH-2G, and SH-60B/F aircraft", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-77", "basis": "certified", "from": 1988, "program": "LAMPS Mk III (VLAD)", "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888", "quote": "SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-41B", "basis": "certified", "from": 1988, "program": "LAMPS Mk III (LOFAR)", "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf", "quote": "BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys ... P-3C, SH-2G, and SH-60B/F aircraft", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "Treated as identical to spa_sh-60b; if 'v1' means the 2002 batch, use the spa_sh-60b_block1 entry and dates."
+    },
+    "spa_sh-60bv1_block1": {
+      "airframe": "Sikorsky SH-60B Seahawk Block I (sheet variant; meaning of 'v1' unclear)",
+      "operator": "Spanish Navy (Armada), 10a Escuadrilla",
+      "service_from": 2002,
+      "acoustic_system": "LAMPS Mk III Block I: improved sonobuoy receiver; new acoustic processor tested on the Spanish batch (NAVAIR 2003).",
+      "launcher": "25-tube pneumatic sonobuoy launcher (port side).",
+      "buoys": [
+        {"designation": "AN/SSQ-53", "basis": "modernization", "from": 2002, "program": "LAMPS Mk III Block I", "source": "https://man.fas.org/dod-101/sys/ac/sh-60.htm", "quote": "In 1989, a Block I improvement program resulted in ... an improved sonobuoy receiver", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-62", "basis": "modernization", "from": 2002, "program": "LAMPS Mk III Block I", "source": "https://www.navair.navy.mil/node/4021", "quote": "The sixth aircraft remained to test a new acoustic processor in the aircraft.", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-77", "basis": "certified", "from": 2002, "program": "LAMPS Mk III (VLAD)", "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888", "quote": "SH-3 Sea King, SH-60B Seahawk LAMPS III, SH-60F ASW helicopters", "translation": "", "status": "sourced"},
+        {"designation": "AN/SSQ-41B", "basis": "certified", "from": 2002, "program": "LAMPS Mk III (LOFAR)", "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf", "quote": "BT, DIFAR, LOFAR, DICASS, VLAD, and DLC sonobuoys ... P-3C, SH-2G, and SH-60B/F aircraft", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "Treated as identical to spa_sh-60b_block1."
+    },
+    "ch_p-3a": {
+      "airframe": "Lockheed P-3A / UP-3A Orion (as delivered)",
+      "operator": "Chilean Navy (Armada de Chile), VP-1",
+      "service_from": 1993,
+      "acoustic_system": "Delivered as eight UP-3A (utility-configured P-3A); status of the original P-3A acoustic suite unknown.",
+      "launcher": "Internal: sonobuoys loaded and launched from inside the aircraft (Armada de Chile, P-3ACH).",
+      "buoys": [
+        {"designation": "AN/SSQ-41", "basis": "certified", "from": 1993, "program": "", "source": "https://www.armada.cl/unidades-navales/aviacion-naval/aviones/p-3-ach-orion", "quote": "puede lanzar sonoboyas cargadas desde dentro del avión para la guerra antisubmarina", "translation": "can launch sonobuoys loaded from inside the aircraft for anti-submarine warfare", "status": "ai_lead"}
+      ],
+      "notes": "P-3 status report (1995): 'Since delivery of eight UP-3A Orions to Chile'. Armada de Chile: 'La Armada de Chile recibió, a partir de marzo de 1993, ocho Orión' (received eight Orions from March 1993). No processor or buoy types found; SSQ-41 is a P-3A-era inference. The game's SSQ-53/62 are not supported for the as-delivered aircraft."
+    },
+    "ch_p-3ach": {
+      "airframe": "Lockheed P-3ACH Orion",
+      "operator": "Chilean Navy (Armada de Chile), VP-1",
+      "service_from": 1993,
+      "acoustic_system": "Legacy acoustic fit unknown; 'Albatros IV' life extension (new wings, Collins avionics, IMP Aerospace); a new sonobuoy processing system reported in progress in 2025.",
+      "launcher": "Internal: sonobuoys loaded and launched from inside the aircraft.",
+      "buoys": [
+        {"designation": "AN/SSQ-41", "basis": "certified", "from": 1993, "program": "", "source": "https://www.armada.cl/unidades-navales/aviacion-naval/aviones/p-3-ach-orion", "quote": "puede lanzar sonoboyas cargadas desde dentro del avión para la guerra antisubmarina", "translation": "can launch sonobuoys loaded from inside the aircraft for anti-submarine warfare", "status": "ai_lead"},
+        {"designation": "AN/SSQ-53", "basis": "modernization", "from": 2025, "program": "New sonobuoy processing system (reported 2025)", "source": "https://www.defensa.com/chile/armada-chile-ante-desafio-proxima-decada", "quote": "Ambos deberían estar en proceso de recibir un nuevo sistema de procesamiento de sonoboyas", "translation": "Both should be in the process of receiving a new sonobuoy processing system", "status": "ai_lead"},
+        {"designation": "AN/SSQ-62", "basis": "modernization", "from": 2025, "program": "New sonobuoy processing system (reported 2025)", "source": "https://www.defensa.com/chile/armada-chile-ante-desafio-proxima-decada", "quote": "Ambos deberían estar en proceso de recibir un nuevo sistema de procesamiento de sonoboyas", "translation": "Both should be in the process of receiving a new sonobuoy processing system", "status": "ai_lead"}
+      ],
+      "notes": "Two P-3ACH remain (Defensa.com 2025). Buoy types for the new processor are not stated; SSQ-53/62 are the NATO-standard inference. Chile's C295 Persuaders use a 16-channel SAES SPAS processor, which is not documented on the P-3."
+    },
+    "ara_p-3b": {
+      "airframe": "Lockheed P-3B Orion (TACNAVMOD, ex-US Navy)",
+      "operator": "Argentine Navy (Comando de Aviación Naval)",
+      "service_from": 1997,
+      "acoustic_system": "TACNAVMOD P-3B standard, which on comparable transfers (Greece) carried the AN/AQA-7 DIFAR processor; no Argentina-specific processor source found.",
+      "launcher": "P-3B: internal launch from the cabin.",
+      "buoys": [
+        {"designation": "AN/SSQ-41", "basis": "certified", "from": 1997, "program": "TACNAVMOD P-3B (inferred AQA-7)", "source": "https://p-3publications.com/PDF/VPIMPAP-3StatusReport-1995.pdf", "quote": "Argentina has made an official request for six TACNAVMOD P-3 Bravos", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-53", "basis": "certified", "from": 1997, "program": "TACNAVMOD P-3B (inferred AQA-7)", "source": "https://www.navalanalyses.com/2018/05/greek-maritime-patrol-aircraft-past.html", "quote": "AN/AQA-7 audio processor for the processing of various types of sonobuoys", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-62", "basis": "certified", "from": 1997, "program": "TACNAVMOD P-3B (inferred AQA-7)", "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=87", "quote": "as well as the SSQ-62B DICASS and SSQ-77A VLAD sonobuoys", "translation": "", "status": "ai_lead"},
+        {"designation": "AN/SSQ-77", "basis": "certified", "from": 1997, "program": "TACNAVMOD P-3B (inferred AQA-7)", "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=87", "quote": "as well as the SSQ-62B DICASS and SSQ-77A VLAD sonobuoys", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "Defensa.com (2022): '2 Lockheed P-3B Orion, de 6 adquiridos en 1997, no operativos' (2 P-3B of 6 acquired in 1997, not operational). The Greek P-3B TACNAVMOD (Naval Analyses) had the AN/AQA-7; applying it to Argentina is an inference. Game's SSQ-53/62 plausible; SSQ-41/77 added as leads."
+    },
+    "ara_s-61d": {
+      "airframe": "Sikorsky S-61D-4 (SH-3D export) Sea King",
+      "operator": "Argentine Navy (2a Escuadrilla Aeronaval de Helicópteros)",
+      "service_from": 1972,
+      "acoustic_system": "Bendix AN/AQS-13B dipping sonar; no sonobuoy processor documented (Forecast: AQS-13 sonobuoy interface came with the AQS-13C).",
+      "launcher": "None documented (US SH-3 practice: buoys thrown out of the cabin door).",
+      "buoys": [
+        {"designation": "AN/SSQ-41", "basis": "certified", "from": 1972, "program": "", "source": "https://www.amilarg.com.ar/sea-king-ara.html", "quote": "Estos ejemplares arriban equipados con sonar de profundidad Bendix AN/AQS-13B.", "translation": "These examples arrived equipped with the Bendix AN/AQS-13B dipping sonar.", "status": "ai_lead"},
+        {"designation": "AN/SSQ-47", "basis": "certified", "from": 1972, "program": "", "source": "https://tailhooktopics.blogspot.com/2013/02/us-navy-asw-sh-3-sea-king-variations.html", "quote": "Sonobuoys and smoke/light markers had originally been deployed by throwing them out the cabin door", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "Low confidence: no Argentine source mentions sonobuoys on the S-61D-4. Four delivered 1972, a fifth 1976; three ASH-3D and one ASH-3H added January 1987; later UH-3H were transports without ASW gear (amilarg.com.ar)."
+    },
+    "ara_s-61d-4": {
+      "airframe": "Sikorsky S-61D-4 / Agusta ASH-3D/ASH-3H Sea King (later standard)",
+      "operator": "Argentine Navy (2a Escuadrilla Aeronaval de Helicópteros)",
+      "service_from": 1987,
+      "acoustic_system": "AN/AQS-13B dipping sonar; the single Agusta ASH-3H (1987) follows the SH-3H standard (US SH-3H: AN/ARR-75 sonobuoy receiver, floor dispensers). Argentine processor not documented.",
+      "launcher": "SH-3H-standard floor sonobuoy dispensers (ASH-3H only; inferred).",
+      "buoys": [
+        {"designation": "AN/SSQ-53", "basis": "certified", "from": 1987, "program": "ASH-3H (SH-3H standard)", "source": "https://www.amilarg.com.ar/sea-king-ara.html", "quote": "(Agusta-Sikorsky ASH-3H) (nº/construcción 6062), entregado a la Armada Argentina", "translation": "(Agusta-Sikorsky ASH-3H) (c/n 6062), delivered to the Argentine Navy", "status": "ai_lead"},
+        {"designation": "AN/SSQ-62", "basis": "certified", "from": 1987, "program": "ASH-3H (SH-3H standard)", "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631", "quote": "three SSQ-53s (DIFAR), two SSQ-62s (DICASS), or three SSQ-77s (VLAD)", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "Low confidence. The AQS-13F buoy list (Forecast) describes the later US system, not Argentine aircraft. If this sheet represents the 1972 S-61D-4, use the ara_s-61d entry instead (SSQ-53/62 unsupported)."
+    },
+    "mgp_ash-3d": {
+      "airframe": "Agusta-Sikorsky ASH-3D Sea King",
+      "operator": "Peruvian Navy (Aviación Naval, Escuadrón Aeronaval 22)",
+      "service_from": 1978,
+      "acoustic_system": "AN/AQS-13-family dipping sonar (Forecast lists Peru's Sea Kings as AQS-13 family users); AM39 Exocet anti-ship fit. No sonobuoy processor documented.",
+      "launcher": "None documented.",
+      "buoys": [
+        {"designation": "AN/SSQ-41", "basis": "certified", "from": 1978, "program": "", "source": "https://www.pucara.org/post/los-nuevos-sh-3h-sea-king-de-la-marina-de-guerra-del-per%C3%BA", "quote": "cuatro ejemplares del Agusta Sikorsky ASH-3D fabricado en Italia bajo licencia", "translation": "four examples of the Agusta Sikorsky ASH-3D built in Italy under license", "status": "ai_lead"}
+      ],
+      "notes": "Low confidence. The game gives this sheet the Italian Atlantic's long SSQ-53/62 list, which is unsupported. The Peruvian Navy bought AN/SSQ-36B, AN/SSQ-53F and AN/SSQ-62F in 2019 (Defensa.com yearbook), but no platform is named and Peru's new SH-2G (sonobuoy-capable) were arriving then, so under the airframe rule these do not transfer to the ASH-3D. Pucara: Escuadrón 22 formed 24 March 1978."
+    },
+    "irina_sh-3d": {
+      "airframe": "Agusta-Sikorsky ASH-3D (SH-3D) Sea King",
+      "operator": "Islamic Republic of Iran Navy Aviation (IRINA), Bandar Abbas",
+      "service_from": 1974,
+      "acoustic_system": "SH-3D-type ASW mission system with dipping sonar; post-2014 overhauls reportedly add new sonars and torpedo launch capability. No sonobuoy processor documented.",
+      "launcher": "None documented.",
+      "buoys": [
+        {"designation": "AN/SSQ-41", "basis": "certified", "from": 1974, "program": "", "source": "https://www.oni.navy.mil/Portals/12/Intel%20agencies/iran/Iran%20022217SP.pdf", "quote": "reportedly equipping them with new sonars and the ability to launch torpedoes", "translation": "", "status": "ai_lead"}
+      ],
+      "notes": "Very low confidence; no source mentions sonobuoys for Iranian Sea Kings. Service year: XAIRFORCES lists ASH-3D from 1974 (20 ordered); Helis lists 1978; a Persian blog says 11 ASW plus 2 transport delivered by 1352 (1973-74). ONI (2017): the IRIN 'claims to be reconstituting the antisubmarine capability on its SH-3D helicopters'."
+    }
+  },
+  "searched": [
+    "DSCA/Federal Register: Denmark MH-60R ASW (19-44), Greece MH-60R (19-39); FMI Denmark; SAM.gov Danish SDSR/acoustic processor",
+    "Spanish BOE sonobuoy contracts (Ejército del Aire and Armada), SH-60B Block I (NAVAIR, FAS, El Confidencial), SAES SPAS (P-3M)",
+    "Forecast International archives: AQA-7, SSQ-77, AQS-13/AQS-18, FLASH dipping sonar",
+    "US Navy Training System Plan for consolidated sonobuoys (1998), Holler sonobuoy history (NAVAIR), designation-systems.net AN/ASA and AN/AQA lists",
+    "Italian NAVARM sonobuoy procurement notices 2020-2023 (SH-90/NH-90, 'elicotteri ASW'); Italian Navy and Air Force pages on Atlantic, Tracker, EH-101, Sea King (Italian)",
+    "German Sea Tiger/Sea Lion (Bundeswehr, Marineflieger.de, Airbus, Thales FLASH SONICS/SonoFlash) (German)",
+    "Dutch NH90 NFH/TNFH (Defensie.nl, naviation.nl, MLU project sheet) (Dutch); Belgian NH90 NFH (news.belgium.be, 40squadron.be, Naval News) (French/Dutch)",
+    "Hellenic HU-16B ASW (HAF, Naval Analyses, Norwegian flyblader.com) and Chilean HU-16B/ASW (FACh history, blog) (Greek/Norwegian/Spanish)",
+    "Super Puma AS 332F / Cougar AS 532SC / EC725 naval ASW (Eurocopter, Infodefensa, Forecast, Aviation Week)",
+    "Chilean P-3ACH (Armada de Chile, Defensa.com), Argentine P-3B and Sea Kings (amilarg, P-3 status report 1995, Defensa.com) (Spanish)",
+    "Peruvian ASH-3D (Pucara, Defensa.com), Iranian SH-3D (ONI, XAIRFORCES, Persian blog) (Spanish/Persian)",
+    "Hellenic MH-60R delivery dates (Lockheed Martin, defence-point.gr)"
+  ],
+  "not_found": [
+    "mm_br1150: any DIFAR/DICASS processor or SSQ-53/SSQ-62 use on Italian Atlantics (game's 53/53B/D/F and 62/62B/C/E unsupported)",
+    "mm_s-2f_tracker: confirmation that Italian Trackers received the S-2F Julie/Jezebel fit; any SSQ-47 use",
+    "mm_sh-3 / mm_sh-3_91: Italian sonobuoy processor and Agusta SH-3H delivery years",
+    "ita_sh90: any Italian link to AN/SSQ-53H or AN/SSQ-62G (game values)",
+    "ita_sh-101a: Italian EH-101 sonobuoy processor; any AN/SSQ-101 or AN/SSQ-77C link (game values)",
+    "de_nh90/ger_nh90: specific US buoy variants for the Sea Tiger",
+    "nl_nh90: Dutch buoy types (no DSCA or Dutch procurement notice found)",
+    "be_nh90: buoy types for the 2026 sonobuoy-receiver upgrade",
+    "gre_hu_16b and ch_shu_16b_albatros: any DIFAR processor (game's SSQ-53 unsupported); exact buoy designations",
+    "fr_as_332f / fr_as_532sc: any operator that dropped sonobuoys (game's SSQ-41 unsupported)",
+    "fr_ec_725: any fielded ASW operator or named buoy types",
+    "spa_sh-60b*: Spain-specific buoy purchase naming types; identity of the new acoustic processor tested in 2002-2003",
+    "ch_p-3a / ch_p-3ach: acoustic processor and buoy types",
+    "ara_p-3b: Argentina-specific processor confirmation (AQA-7 inferred)",
+    "ara_s-61d / ara_s-61d-4, mgp_ash-3d, irina_sh-3d: any source tying sonobuoys to these Sea Kings"
+  ]
+}

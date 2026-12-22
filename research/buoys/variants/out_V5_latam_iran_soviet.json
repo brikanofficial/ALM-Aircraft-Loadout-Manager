@@ -1,0 +1,410 @@
+{
+ "nation_procurement": {
+  "Soviet Union": {
+   "RGB-N": {
+    "first_year": 1955,
+    "how": "domestic",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+    "quote": "РГБ \"Ива\". Система \"Баку\".1955 г. ... СПАРУ-55 и комплект из 18 ненаправленных пассивных буев РГБ-H («Ива»)"
+   },
+   "RGB-NM": {
+    "first_year": 1961,
+    "how": "domestic",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+    "quote": "РГБ-НМ \"Чинара\" 1961 г."
+   },
+   "RGB-NM-1": {
+    "first_year": 1973,
+    "how": "domestic",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+    "quote": "РГБ-НМ-1 («Жетон»)1973 г. Сдвинули частоты в НЧ диапазон,возросла дальность."
+   }
+  },
+  "Argentina": {
+   "AN/SSQ-41": {
+    "first_year": null,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.gacetaeronautica.com/gaceta/wp-101/grumman-s-2t-0702-2-as-23-el-ultimo-buho-plego-sus-alas",
+    "quote": "Armamento (S-2T): ... Torpedo Whitehead A.244S. Sonoboyas SSQ-41/47B."
+   },
+   "AN/SSQ-47B": {
+    "first_year": null,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.gacetaeronautica.com/gaceta/wp-101/grumman-s-2t-0702-2-as-23-el-ultimo-buho-plego-sus-alas",
+    "quote": "Armamento (S-2T): ... Torpedo Whitehead A.244S. Sonoboyas SSQ-41/47B."
+   }
+  },
+  "Peru": {
+   "AN/SSQ-53F": {
+    "first_year": 2019,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.defensa.com/download-file.php?idf=22359.pdf",
+    "quote": "Principales adquisiciones de material en 2019 ... Sonoboyas AN/SSQ-36B, AN/SSQ-53F y AN/SSQ-62F 90 181.262 Sonobuoy Tech Systems Marina de Guerra"
+   },
+   "AN/SSQ-62F": {
+    "first_year": 2019,
+    "how": "bought",
+    "licence_date": null,
+    "licence_production_from": null,
+    "source": "https://www.defensa.com/download-file.php?idf=22359.pdf",
+    "quote": "Principales adquisiciones de material en 2019 ... Sonoboyas AN/SSQ-36B, AN/SSQ-53F y AN/SSQ-62F 90 181.262 Sonobuoy Tech Systems Marina de Guerra"
+   }
+  },
+  "Chile": {},
+  "Iran": {}
+ },
+ "aircraft": {
+  "ara_p-3b": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41B",
+       "from": 1997,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.gacetaeronautica.com/gaceta/wp-101/grumman-s-2t-0702-2-as-23-el-ultimo-buho-plego-sus-alas",
+        "quote": "Armamento (S-2T): ... Torpedo Whitehead A.244S. Sonoboyas SSQ-41/47B."
+       },
+       "airframe_basis": {
+        "reasoning": "Argentine P-3B processor undocumented. If it kept the TACNAVMOD AN/AQA-7 (as Greek TACNAVMOD P-3Bs did), AQA-7 works mainly with LOFAR buoys (p3orion.nl); SSQ-41B was the LOFAR model then. Unclear whether the Gaceta's '41/47B' means 41B."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-53 (also stock usn_ssq-53)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53B",
+       "from": 1997,
+       "status": "lead",
+       "nation_basis": {
+        "source": null,
+        "quote": "not found"
+       },
+       "airframe_basis": {
+        "reasoning": "AN/AQA-7 is inferred for this airframe from Greek TACNAVMOD P-3Bs (navalanalyses.com). Forecast International (ARC_ID=1292) says AQA-7 is 'used in conjunction with the SSQ-53B DIFAR sonobuoy'. No Argentine source names the processor."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-62 (also stock usn_ssq-62)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62B",
+       "from": 1997,
+       "status": "lead",
+       "nation_basis": {
+        "source": null,
+        "quote": "not found"
+       },
+       "airframe_basis": {
+        "reasoning": "Same inferred AN/AQA-7 chain: Forecast International lists 'the SSQ-62B DICASS' among AQA-7 buoys. AQA-7 is not confirmed for the Argentine P-3B."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "AN/SSQ-77",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-77A",
+       "from": 1997,
+       "status": "lead",
+       "nation_basis": {
+        "source": null,
+        "quote": "not found"
+       },
+       "airframe_basis": {
+        "reasoning": "Same inferred AN/AQA-7 chain: Forecast International lists 'SSQ-77A VLAD' among AQA-7 buoys. AQA-7 is not confirmed for the Argentine P-3B."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "keep_original_until null = the original link stays, because there is no sourced replacement. Nation step: the only Argentine buoys named anywhere are 'Sonoboyas SSQ-41/47B' on the S-2T (Gaceta Aeronáutica 2025). No Argentine SSQ-53/62/77 buy was found. DSCA 19-58 (Dec 2019, support for EDA P-3Cs) lists comms, radar, EO/IR, spares and training but no sonobuoys. The Oct 2023 Norway P-3C/N contract names none either, and Boletín Oficial/COMPR.AR searches found no buoy tender. Context: in mid-1986 Argentina asked to replace the S-2E's AN/AQA-4 with an AN/AQA-7(V) (Gaceta). That was a planned DIFAR processor, not a buoy purchase. Airframe step: Zona Militar calls the fleet 'P-3B TACNAVMOD Super Bees', but no source gives its acoustic fit. A 2020 aviacionargentina.net forum post claims the acoustic gear arrived disabled. If DIFAR buoys had been bought around 1997, US production then was SSQ-53D/E; there is no evidence. All entries are leads and should stay notes until an Argentine buy is found. The P-3Bs were grounded by 2019."
+  },
+  "ara_s-61d": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": []
+    },
+    {
+     "replaces": "AN/SSQ-47",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-47B",
+       "from": null,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.gacetaeronautica.com/gaceta/wp-101/grumman-s-2t-0702-2-as-23-el-ultimo-buho-plego-sus-alas",
+        "quote": "Armamento (S-2T): ... Torpedo Whitehead A.244S. Sonoboyas SSQ-41/47B."
+       },
+       "airframe_basis": {
+        "reasoning": "No sonobuoy receiver or processor is documented for the S-61D-4. It arrived with the AN/AQS-13B dipping sonar (amilarg), and AQS-13B could not process sonobuoys: Wikipedia (AN/AQS-13) says that came with AQS-13E, and FI says 'AQS-13C. This version features a sonobuoy interface.'"
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "keep_original_until null = the original link stays. Nation: Argentina held SSQ-41 (variant not stated; '41/47B' may mean 41B) and SSQ-47B, both from the S-2T fit (Gaceta). In 1982 its S-2E Trackers dropped 'Jezebel sonobuoys ... to the operators of the S-2E's AQA-4A system' (National Interest, citing Sciaroni). In the same account the Sea Kings used dipping sonar while the Trackers laid buoys. Argentine adoption year of SSQ-47B: not found. The variant existed by 1975 (NAVAIR manual cited by Holler), and the only dated Argentine tie is the S-2T conversion (from 1991, Pucará). SSQ-41 variant cannot be resolved, so no change is proposed. The airframe step is unsupported for every buoy, so any accepted variant stays a lead."
+  },
+  "ara_s-61d-4": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-53 (also stock usn_ssq-53)",
+     "keep_original_until": null,
+     "variants": []
+    },
+    {
+     "replaces": "AN/SSQ-62 (also stock usn_ssq-62)",
+     "keep_original_until": null,
+     "variants": []
+    }
+   ],
+   "notes": "Neither step was found. No Argentine SSQ-53/62 purchase exists in any source (see ara_p-3b notes). Gaceta Aeronáutica classes the 1987 Agusta pair 0796/0797 (incl. the single ASH-3H) as PH-3 exploration helicopters with the APS-705 radar. It names no sonobuoy receiver or processor, so the SH-3H-standard (ARR-75) assumption is still unsupported. No variant proposed; the originals stay unverified."
+  },
+  "ch_p-3a": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": []
+    }
+   ],
+   "notes": "No Chilean buoy model found anywhere: armada.cl, Infodefensa, Zona Militar, Defensa.com yearbooks (Anuario) and US contract records. As delivered, Infodefensa says two were ASW P-3As and six UP-3As, while p3orion.nl says all weapons systems were removed. No variant can be proposed."
+  },
+  "ch_p-3ach": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": []
+    },
+    {
+     "replaces": "AN/SSQ-53",
+     "keep_original_until": null,
+     "variants": []
+    },
+    {
+     "replaces": "AN/SSQ-62",
+     "keep_original_until": null,
+     "variants": []
+    }
+   ],
+   "notes": "Chile has buoy processors, but no source names its buoys. (1) SISDEF 'Vigía' sonobuoy set on the modernized P-3ACH (Zona Militar 2019; buoy types unpublished). (2) SAES SPAS-16 (16 channels) on the C295 Persuader since 2010 (SAES 2022; Defensa.com Anuario 2022/2026). (3) An unnamed new P-3 sonobuoy processor reported in 2025 (Defensa.com). Ultra Maritime's distributor Blue Aerospace briefed the Navy in Aug 2026 after a May 2026 Chilean visit to Ultra (Defensa.com, 6 Sep 2026). That was an offer, not a purchase. No DSCA notice or FMS contract line for Chilean sonobuoys found. No variant proposed."
+  },
+  "ch_shu_16b_albatros": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-41A",
+       "from": 1971,
+       "status": "lead",
+       "nation_basis": {
+        "source": null,
+        "quote": "not found"
+       },
+       "airframe_basis": {
+        "reasoning": "AN/ASA-26 Julie recorder is listed for the HU-16B (designation-systems.info), and SSQ-41-family buoys served Julie (Holler, NRL/JUA 2014). SSQ-41A existed by 1971 (MIL-S-22793C(AS), 1971, cited by Holler), inside FACh's ASW period."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "Keep the unlettered SSQ-41 from 1965 (keep_original_until null). No Chilean purchase of any SSQ-41 variant found. SSQ-41A is offered only as a lead for the 1970s. SSQ-41B also existed (it replaced SSQ-48 per Holler), but its year was not found, so it is not proposed."
+  },
+  "irina_sh-3d": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": []
+    }
+   ],
+   "notes": "No Iranian buoy model found, in this pass or in earlier English and Persian passes. Before 1979 Iran flew six P-3F Orions (simplified P-3C export, first handed over July 1974, p3orion.nl), so it surely held US buoys, but no source names a variant. Airframe: SH-3D-type with dipping sonar. The SH-3D's AQS-13 had no sonobuoy processing (added with AQS-13C/E). ONI 2017 mentions only new sonars and torpedoes after the overhauls. No variant proposed."
+  },
+  "mgp_ash-3d": {
+   "proposals": [
+    {
+     "replaces": "AN/SSQ-41",
+     "keep_original_until": null,
+     "variants": []
+    },
+    {
+     "replaces": "usn_ssq-53 (stock store)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-53F",
+       "from": 2019,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.defensa.com/download-file.php?idf=22359.pdf",
+        "quote": "Principales adquisiciones de material en 2019 ... Sonoboyas AN/SSQ-36B, AN/SSQ-53F y AN/SSQ-62F 90 181.262 Sonobuoy Tech Systems Marina de Guerra"
+       },
+       "airframe_basis": {
+        "reasoning": "No sonobuoy receiver or processor documented on Peru's ASH-3D (AQS-13-family dipping sonar; later examples 'virtually identical' to Italian ASH-3Hs, Wikipedia). The 2019 buy names no platform."
+       }
+      }
+     ]
+    },
+    {
+     "replaces": "usn_ssq-62 (stock store)",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "AN/SSQ-62F",
+       "from": 2019,
+       "status": "lead",
+       "nation_basis": {
+        "source": "https://www.defensa.com/download-file.php?idf=22359.pdf",
+        "quote": "Principales adquisiciones de material en 2019 ... Sonoboyas AN/SSQ-36B, AN/SSQ-53F y AN/SSQ-62F 90 181.262 Sonobuoy Tech Systems Marina de Guerra"
+       },
+       "airframe_basis": {
+        "reasoning": "As for SSQ-53F: no buoy processor documented on the ASH-3D, and DICASS also needs a command transmitter; none is reported."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "Nation step sourced: Peru bought AN/SSQ-36B, AN/SSQ-53F and AN/SSQ-62F in 2019 (90 units, USD 181,262, Sonobuoy Tech Systems; Defensa.com Anuario Latinoamericano 2020). The buying platform is not named. Likely users are the Fokker 60 MPA (sonobuoy launch tubes, Defensa.com 2022) or the SH-2G(P) Seasprites delivered from 2021-22, not the ASH-3D. Airframe step not sourced, so both are leads. The stock stores stay (keep_original_until null). SSQ-41 variant: Peru's 1970s buys (9 S-2E + 3 S-2G Trackers, 1974-75) are not documented by model."
+  },
+  "sov_be12": {
+   "proposals": [
+    {
+     "replaces": "RGB-N",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "RGB-NM",
+       "from": 1965,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+        "quote": "РГБ-НМ \"Чинара\" 1961 г."
+       },
+       "airframe_basis": {
+        "source": "http://www.airwar.ru/enc/sea/be12.html",
+        "quote": "пассивные ненаправленные буи трех типов: РГБ-Н (\"Ива\"); РГБ-НМ (\"Чинара\"); РГБ-НМ-1 (\"Жетон\")."
+       }
+      },
+      {
+       "variant": "RGB-NM-1",
+       "from": 1973,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+        "quote": "РГБ-НМ-1 («Жетон»)1973 г. Сдвинули частоты в НЧ диапазон,возросла дальность."
+       },
+       "airframe_basis": {
+        "source": "http://www.airwar.ru/enc/sea/be12.html",
+        "quote": "пассивные ненаправленные буи трех типов: РГБ-Н (\"Ива\"); РГБ-НМ (\"Чинара\"); РГБ-НМ-1 (\"Жетон\")."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "The RGB-N link is the real RGB-N 'Iva' (Baku system, 1955): keep it with no end year. The Be-12 (PPS-12, SPARU-55 receiver) really carried all three: RGB-N, RGB-NM 'Chinara' and RGB-NM-1 'Zheton' (airwar.ru; ruslet code table: Crow Egg = RGB-N on Be-12, Rook Egg = RGB-NM on Be-12/Be-12N). The Be-12N (approved April 1976, 27 converted) replaced SPARU-55 with the 10-channel 'Nara' receiver. It used RGB-NM/RGB-NM-1 plus 10 RGB-2 'Berkut' directional buoys (ruslet Be-12N). RGB-2 is an addition (existing other link); RGB-N is not listed for the Be-12N. Later buoys do not replace the RGB-N link. RGB-15/16/25/26/36/55A/75 belong to the Tu-142M 'Korshun'/'Zarechye' systems (airwar.ru Tu-142M3; ruwiki Tu-142), and RGB-16 also went to about 12 Il-38s via 'Izumrud' (hydrodevices.kiev.ua). None was fitted to the Be-12. The 1955/1961/1973 years come from a veteran's post on otvaga2004 and match the catalog."
+  },
+  "wp_ka-27": {
+   "proposals": [
+    {
+     "replaces": "RGB-N",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "RGB-NM",
+       "from": 1981,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+        "quote": "РГБ-НМ \"Чинара\" 1961 г."
+       },
+       "airframe_basis": {
+        "source": "https://www.airwar.ru/enc/sh/ka27.html",
+        "quote": "В поисковом варианте на вертолет подвешивается 36 радиогидроакустических буев РГБ-НМ или РГБ-НМ-1."
+       }
+      },
+      {
+       "variant": "RGB-NM-1",
+       "from": 1981,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+        "quote": "РГБ-НМ-1 («Жетон»)1973 г. Сдвинули частоты в НЧ диапазон,возросла дальность."
+       },
+       "airframe_basis": {
+        "source": "https://www.airwar.ru/enc/sh/ka27.html",
+        "quote": "В поисковом варианте на вертолет подвешивается 36 радиогидроакустических буев РГБ-НМ или РГБ-НМ-1."
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "The Ka-27PL really carried 36 RGB-NM or RGB-NM-1 (airwar.ru, helicopter.su); it was adopted 14 April 1981. The A-100 'Pakhra' receiver 'обеспечивает панорамный автоматический обзор выставленных буёв РГБ-Н и РГБ-НМ-1' (ru.wikipedia Ka-27; same in helicopter.su). So RGB-N stays valid by receiver design (keep_original_until null). But no primary load list names the 45-kg 'Iva' for the Ka-27; only aviaros.narod.ru writes 'РГБ-Н и РГБ-НМ (РГБ-НМ1)', and 'РГБ-Н' there may be class shorthand. Recommendation: RGB-NM and RGB-NM-1 are the Ka-27's buoys; drop RGB-N if only carried buoys are wanted. Later buoys: the Ka-27M (first 8 delivered Dec 2016; state-test report signed summer 2017, ruslet) adds the 'Kema' system that 'spolupracuje s akustickými bójemi typu RGB-16MK' (ruslet; Navy Recognition 2018). NVO 2018 calls them RGB-16K. That is an addition (existing other link), not a replacement; the input's source still gives the Ka-27M 36 RGB-NM-1. RGB-15/25/26 are Tu-142M buoys and were never Ka-27 stores."
+  },
+  "wp_mi-14": {
+   "proposals": [
+    {
+     "replaces": "RGB-N",
+     "keep_original_until": null,
+     "variants": [
+      {
+       "variant": "RGB-NM",
+       "from": 1976,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+        "quote": "РГБ-НМ \"Чинара\" 1961 г."
+       },
+       "airframe_basis": {
+        "source": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/m-l-mil/mi-14pl-haze-a/",
+        "quote": "dvě kazety s celkem 16-ti ... bójemi typu RGB-N Iva ... nebo dvě kazety s celkem 36-ti ... RGB-NM Činara ... či RGB-NM-1 Žeton"
+       }
+      },
+      {
+       "variant": "RGB-NM-1",
+       "from": 1976,
+       "status": "sourced",
+       "nation_basis": {
+        "source": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+        "quote": "РГБ-НМ-1 («Жетон»)1973 г. Сдвинули частоты в НЧ диапазон,возросла дальность."
+       },
+       "airframe_basis": {
+        "source": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/m-l-mil/mi-14pl-haze-a/",
+        "quote": "dvě kazety s celkem 16-ti ... bójemi typu RGB-N Iva ... nebo dvě kazety s celkem 36-ti ... RGB-NM Činara ... či RGB-NM-1 Žeton"
+       }
+      }
+     ]
+    }
+   ],
+   "notes": "The Mi-14PL ('Kalmar', Baku/SPARU-55) really carried 16 RGB-N 'Iva', or 36 RGB-NM 'Chinara' or RGB-NM-1 'Zheton' (ruslet). helicopter.su names 'Чинара' or 'РГБ-Н «Ива»'. Keep RGB-N with no end year (keep_original_until null). Adopted by decree of 11 May 1976 (helicopter.su). The Mi-14PLM (Osminog; tested 1975-79, not series-built) carried 36 RGB-NM or RGB-NM-1 (ruslet). Later buoys: RGB-15/16/26 were never Mi-14 stores. The existing 'RGB-1 (1999)' other link matches only a post-Soviet export upgrade (ruslet 'Mi-14E modernized', KRAB subsystem with Polish MAD and radio). That was not a Soviet/Russian buy, so under the nation rule it should not sit on the Soviet Mi-14. The two RGB-NM-1 other links (1975/1976) can merge at 1976."
+  }
+ }
+}

@@ -1,0 +1,125 @@
+{
+  "findings": [
+    {
+      "variant": "AN/SSQ-47B",
+      "weight_value": 22,
+      "unit": "lb",
+      "kg": 10.0,
+      "url": "https://www.yumpu.com/en/document/view/25976998/an-ssq-47b/2",
+      "quote": "22 lbs (10 kg)",
+      "language": "en",
+      "translation": null,
+      "source_type": "manufacturer data sheet (Sonobuoy Tech Systems), copy hosted on Yumpu",
+      "notes": "Value on the 'Weight' line under 'SPECIFICATIONS PHYSICAL DESCRIPTION'; buoy alone, no launch container mentioned (22 lb = 9.98 kg). The page footer says Sonobuoy Tech Systems is 'a joint venture between Undersea Sensor Systems Incorporated and Sparton Electronics Florida'. Same sheet: 36.00 x 4.875 in A-size, seawater battery, 30 min life, 12 fixed RF channels, 0.25 W minimum, 60 or 800 ft, 10 s ping rate, 'Exceeds requirements of Mil-S-81349B(AS)'. The sheet is undated and was uploaded to Yumpu on 09.01.2014 by 'traktoria.org'. It describes later export production (2000s-2010s), so it may not match 1970s-80s buoys. Page 1: https://www.yumpu.com/en/document/view/25976998/an-ssq-47b. Checked with no weight found: the FAS page (full text), Sparton's 1998 page (gives only 'A' size, 4 in. X 36 in.), Holler 2014 (only 'the lighter A-size AN/SSQ-47 range-only active sonobuoy', read from the archive.org full-text copy), the NSN records for the 47B, and the UK contract annex (contractsfinder) that the search returned."
+    },
+    {
+      "variant": "AN/SSQ-47B",
+      "weight_value": 9.5,
+      "unit": "kg",
+      "kg": 9.5,
+      "url": "https://www.armsnet.app/equipment/06dbbf50-0387-496e-ed86-08de6e3c1543",
+      "quote": "Weight, Combat 9.5 kg",
+      "language": "en",
+      "translation": null,
+      "source_type": "secondary database (US Army ODIN WEG mirrored by ARMSNET); already known, listed again for comparison",
+      "notes": "New point: this entry's spec lines match the Sonobuoy Tech Systems sheet word for word ('Activation Time < 30 seconds', 'Scuttling Time 1-10 hours after water entry', '12 fixed', '0.25 watts minimum', 'Sonar Pulse Repetition Rate 10 seconds', 'Selectable (60 or 800 feet)'). So it was probably built from that sheet and is not an independent second source. Its 9.5 kg (20.9 lb) is 0.5 kg below the sheet's 22 lb (10 kg); the cause is unknown (a different sheet revision, rounding or a typo). The same entry gives an implausible 1965 introduction date."
+    },
+    {
+      "variant": "AN/SSQ-47 (as labeled in the source; its 18-244 m depths and 30 min life match the 47B)",
+      "weight_value": 14.8,
+      "unit": "kg",
+      "kg": 14.8,
+      "url": "https://aobamil.sakura.ne.jp/mil-dic/A.html",
+      "quote": "＜ＡＮ／ＳＳＱ－４７＞：アメリカ海軍のピンガー・ソノブイ（無指向性ソノブイ）。重量14.8kg。",
+      "language": "ja",
+      "translation": "<AN/SSQ-47>: US Navy pinger sonobuoy (omnidirectional sonobuoy). Weight 14.8 kg.",
+      "source_type": "Japanese military encyclopedia website (軍事大事典, hobbyist), citing print magazines",
+      "notes": "The entry goes on: '使用深度18-244m、作動時間30分。参考：ザ・マーチ39号、日本の防衛戦力Part7' (operating depth 18-244 m, life 30 min; refs: The March No. 39 and 'Japan's Defense Forces Part 7'). The March No. 39 is from 1987, per https://ameblo.jp/kc45-jp/entry-12754533368.html ('マーチ 39号(1987年）に記載あり' = 'mentioned in The March No. 39 (1987)'). The entry also gives 13-21 kHz on 6 channels and a 10 s ping interval; Sparton says 13.0-19.0 kHz. 14.8 kg = 32.6 lb, about 4.8 kg heavier than the later sheet, so 1970s-80s production may have been heavier. The same list cross-checks well: SSQ-50 is 17.7 kg there, against Holler's '38-pound CASS' (17.2 kg). The same list gives the SSQ-62A/62B DICASS as 16.3 kg. That equals the stock Sea Power usn_ssq-47 mass and the SSQ-125's 16.3 kg on Ultra's sonobuoy card, so the stock value may be a DICASS-class figure (inference). ALM's existing HQS-31 rows already use 14.8 kg, apparently from this same Japanese data. The page is Shift-JIS: the fetch tool garbled it, so it was downloaded and decoded directly."
+    }
+  ],
+  "intro_year_findings": [
+    {
+      "variant": "AN/SSQ-47 (family/original)",
+      "weight_value": "1960s",
+      "unit": "year (entered service)",
+      "kg": null,
+      "url": "https://www.airzoo.org/news/posts/artifact-of-the-month-june",
+      "quote": "likely an AN/SSQ-47, which entered service in the 1960s",
+      "language": "en",
+      "translation": null,
+      "source_type": "museum blog (Air Zoo, 2025), secondary",
+      "notes": "Family-level only. It agrees with Holler's 'late 1960s' for the SSQ-47 and says nothing about the 47A or 47B. No introduction year for the 47B was found beyond its 1975 operating manual."
+    },
+    {
+      "variant": "AN/SSQ-47B",
+      "weight_value": "1987",
+      "unit": "year (NSN assigned; not an introduction date)",
+      "kg": null,
+      "url": "https://www.iso-group.com/NSN/5845-01-266-5567",
+      "quote": "was assigned October 27, 1987 in the Federal Logistics Information System",
+      "language": "en",
+      "translation": null,
+      "source_type": "NSN/FLIS record mirror",
+      "notes": "There are 12 stock numbers, one per channel, 5845-01-266-5560 to -5571 (162.25-170.50 MHz), listed at https://aerobasegroup.com/communication-equipment/underwater+sound+equipment/sonobuoy/page/6. The parts are AN/SSQ-47B-xxx.xxxMHZ and 207028-1/xxx.xxxMHZ, and wbparts names the 207028-1 source as 'SPARTON ELECTRONICS FLORIDA, INC. DIV SPARTON ELECTRONICS' (CAGE 7A529). This shows the 47B was being stocked from Sparton's Florida plant in late 1987; it is not when the buoy entered service. These records give no weight and no specification number."
+    }
+  ],
+  "blocked": [
+    {
+      "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+      "why": "DTIC answered the automated download with 'The request is blocked.' The same Holler paper was read from the public archive.org full-text copy (https://archive.org/stream/DTIC_ADA597432/DTIC_ADA597432_djvu.txt), which has no SSQ-47 weight."
+    },
+    {
+      "url": "https://www.nsncenter.com/NSN/5845-01-266-5567",
+      "why": "Returned only a 'Redirecting... Loading' page, probably a bot check. NSN Center sometimes shows packaging weight."
+    },
+    {
+      "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/anssq-47b/overview/",
+      "why": "Subscription login wall; only the first paragraph is free. The full entry may list weight and dates."
+    },
+    {
+      "url": "https://archive.org/details/navalinstitutegu000Ofrie_x8z6",
+      "why": "Not tried: an Internet Archive lending copy of Friedman's Naval Institute Guide to World Naval Weapons Systems 1991/92, which needs a login to borrow. Its US sonobuoy section (p. 675 on) may give SSQ-47B weight. The item ID is copied from OCR text and may read 0000frie."
+    }
+  ],
+  "searched": [
+    "fetch: https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-47.htm (full page)",
+    "fetch: http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm (full page)",
+    "fetch (blocked): https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "AN/SSQ-47B sonobuoy weight",
+    "SSQ-47B sonobuoy lbs",
+    "SSQ-47 ranger sonobuoy weight pounds",
+    "AN/SSQ-47B NSN 5845",
+    "fetch: https://www.yumpu.com/en/document/view/25976998/an-ssq-47b (pages 1 and 2)",
+    "AN/SSQ-47 радиогидроакустический буй масса",
+    "РГБ AN/SSQ-47B масса кг",
+    "активный радиогидроакустический буй SSQ-47 вес",
+    "радиогидроакустические буи ВМС США SSQ-47 зарубежное военное обозрение",
+    "fetch: https://archive.org/stream/DTIC_ADA597432/DTIC_ADA597432_djvu.txt (full text searched for SSQ-47 and weights)",
+    "AN/SSQ-47B 声呐浮标 重量",
+    "SSQ-47 主动声呐浮标 公斤",
+    "AN/SSQ-47B 主动全向声纳浮标",
+    "SSQ-47B 声纳浮标 kg",
+    "MIL-S-81349 sonobuoy",
+    "MIL-S-81349B AN/SSQ-47B",
+    "sonobuoy AN/SSQ-47B NSN",
+    "SSQ-47A sonobuoy NSN 5845",
+    "fetch: NSN 5845-01-266-5567 on wbparts.com, nsncenter.com, aerobasegroup.com, iso-group.com",
+    "\"SSQ-47B\" sonobuoy weight kg OR lb Jane's",
+    "fetch: https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+    "AN/SSQ-47 ソノブイ 重量",
+    "SSQ-47B ソノブイ",
+    "HQS-31 ソノブイ 重量 kg",
+    "アクティブソノブイ SSQ-47 海上自衛隊",
+    "fetch: https://aobamil.sakura.ne.jp/mil-dic/A.html (Shift-JIS, downloaded and decoded locally)",
+    "SSQ-47 range-only sonobuoy lb Friedman",
+    "SSQ-47B Jane's Weapon Systems sonobuoy",
+    "SSQ-47B introduced sonobuoy 1970s",
+    "SSQ-47A sonobuoy pounds",
+    "boa sonar AN/SSQ-47B peso kg",
+    "sonoboya AN/SSQ-47B peso",
+    "SSQ-47B 소노부이 무게",
+    "bouée acoustique SSQ-47B poids",
+    "Sonarboje SSQ-47B Gewicht"
+  ],
+  "summary": "The best-supported AN/SSQ-47B weight is 22 lb (10 kg), from a data sheet by Sonobuoy Tech Systems, a joint venture of USSI and Sparton (the 47B's long-time maker); the copy read was uploaded to Yumpu in 2014. ODIN's 9.5 kg copies that sheet's spec lines word for word, so it is probably not a second independent source. A Japanese reference site citing a 1987 magazine gives 14.8 kg (32.6 lb) for 'AN/SSQ-47' with the 47B's 18-244 m depths and 30-minute life, so 1970s-80s buoys may have been heavier than the later export version. The evidence is moderate (one manufacturer sheet, one dependent database, one conflicting secondary source), and no weight was found for the unlettered SSQ-47 or the 47A, nor any 47B introduction year beyond the 1975 manual."
+}

@@ -1,0 +1,5932 @@
+{
+"_doc": "aircraft -> store -> game nation -> first year that nation had the store, only where later than the store's own year (reference Sheets operator rows).",
+"years": {
+"adf_ah-64e": {
+"usa_agm-114r2_hob": {
+"Australia": 2021
+},
+"usn_hydra": {
+"Australia": 2018
+}
+},
+"am_f104g": {
+"am_as34": {
+"Italy": 1982
+},
+"usn_aim-9b": {
+"Italy": 1958
+},
+"usn_hydra": {
+"Italy": 2002
+},
+"usn_mk-82": {
+"Italy": 1962
+},
+"usn_mk-83": {
+"Italy": 1962
+}
+},
+"am_f104s": {
+"am_as34": {
+"Italy": 1982
+},
+"usn_aim-9b": {
+"Italy": 1958
+},
+"usn_hydra": {
+"Italy": 2002
+},
+"usn_mk-82": {
+"Italy": 1962
+},
+"usn_mk-83": {
+"Italy": 1962
+}
+},
+"am_f104sasa": {
+"am_aspide_1_air": {
+"Italy": 1988
+},
+"usn_aim-9l": {
+"Italy": 1986
+},
+"usn_hydra": {
+"Italy": 2002
+},
+"usn_mk-82": {
+"Italy": 1962
+},
+"usn_mk-83": {
+"Italy": 1962
+}
+},
+"am_tornado_adv": {
+"am_slyflash": {
+"Italy": 1995
+},
+"usn_aim-9l": {
+"Italy": 1986
+}
+},
+"am_tornado_ecr": {
+"usn_agm-88e": {
+"Italy": 2017
+},
+"usn_aim-9l": {
+"Italy": 1986
+}
+},
+"am_tornado_ids": {
+"am_as34": {
+"Italy": 1982
+},
+"am_stabo": {
+"Italy": 1989
+},
+"usn_aim-9l": {
+"Italy": 1986
+},
+"usn_mk-83": {
+"Italy": 1962
+}
+},
+"am_tornado_ids_95": {
+"am_stabo": {
+"Italy": 1989
+},
+"usn_aim-9l": {
+"Italy": 1986
+},
+"usn_gbu-16": {
+"Italy": 1981
+},
+"usn_mk-82_snakeye": {
+"Italy": 1981
+},
+"usn_mk-83": {
+"Italy": 1962
+}
+},
+"ara_a-4p": {
+"usn_mk-82_snakeye": {
+"Argentina": 1966
+},
+"usn_tank_300_a-6": {
+"Argentina": 1966
+},
+"usn_tank_300_a-6_c": {
+"Argentina": 1966
+}
+},
+"ara_a-4q": {
+"usn_aim-9b": {
+"Argentina": 1966
+},
+"usn_mk-82_snakeye": {
+"Argentina": 1966
+},
+"usn_tank_300_a-6": {
+"Argentina": 1966
+},
+"usn_tank_300_a-6_c": {
+"Argentina": 1966
+}
+},
+"ara_dagger": {
+"usn_mk-82_snakeye": {
+"Argentina": 1966
+},
+"usn_tank_300_a-6": {
+"Argentina": 1966
+}
+},
+"ara_p-3b": {
+"usn_aim-9l": {
+"Argentina": 2002
+},
+"usn_mk-83": {
+"Argentina": 1966
+},
+"usn_rockeye": {
+"Argentina": 1997
+},
+"usn_zuni": {
+"Argentina": 1972
+}
+},
+"ara_pucara": {
+"usn_mk-82_snakeye": {
+"Argentina": 1966
+},
+"usn_mk13": {
+"Argentina": 1949
+}
+},
+"ara_s-61d": {
+"it_a-244s_air": {
+"Argentina": 1985
+},
+"usn_mk44_air": {
+"Argentina": 1971
+},
+"usn_ssq-41": {
+"Argentina": 1972
+},
+"usn_ssq-47": {
+"Argentina": 1972
+}
+},
+"ara_s-61d-4": {
+"it_a-244s_air": {
+"Argentina": 1985
+}
+},
+"ara_uh1": {
+"gre_as11": {
+"Argentina": 1970
+}
+},
+"arg_a-4p_new": {
+"usn_mk-82_snakeye": {
+"Argentina": 1966
+},
+"usn_mk-83": {
+"Argentina": 1966
+},
+"usn_tank_aero1d": {
+"Argentina": 1966
+},
+"usn_zuni": {
+"Argentina": 1972
+}
+},
+"arg_a-4q_new": {
+"usn_aim-9b": {
+"Argentina": 1966
+},
+"usn_mk-82_snakeye": {
+"Argentina": 1966
+},
+"usn_mk-83": {
+"Argentina": 1966
+},
+"usn_tank_aero1d": {
+"Argentina": 1966
+},
+"usn_zuni": {
+"Argentina": 1972
+}
+},
+"be_nh90": {
+"usn_mk46_5_air": {
+"Belgium": 1989
+},
+"usn_ssq-53f": {
+"Belgium": 2013
+},
+"usn_ssq-62e": {
+"Belgium": 2013
+}
+},
+"bre_m2kb": {
+"fr_r550_magic_2": {
+"Brazil": 2006
+},
+"usn_mk-82": {
+"Brazil": 1975
+}
+},
+"bre_m2kc_rdi": {
+"fr_r550_magic_2": {
+"Brazil": 2006
+},
+"usn_mk-82": {
+"Brazil": 1975
+}
+},
+"ch_f-16": {
+"usn_aim-120c7": {
+"Chile": 2013
+},
+"usn_gbu-31v1": {
+"Chile": 2006
+}
+},
+"ch_f-16_mlu": {
+"usn_aim-120c7": {
+"Chile": 2013
+}
+},
+"ch_f-5e": {
+"is_derby": {
+"Chile": 2002
+},
+"is_python4": {
+"Chile": 2001
+},
+"usaf_m117": {
+"Chile": 1976
+},
+"usaf_tank_150_f-5": {
+"Chile": 1976
+},
+"usaf_tank_370_f-5": {
+"Chile": 1976
+},
+"usn_mk-82_snakeye": {
+"Chile": 1976
+}
+},
+"ch_mirage_v_pantera": {
+"fr_samp_t21": {
+"Chile": 1980
+},
+"fr_sneb": {
+"Chile": 1967
+},
+"fr_tank_1170_f1": {
+"Chile": 1980
+},
+"is_python3": {
+"Chile": 1992
+},
+"usn_mk-82": {
+"Chile": 1976
+},
+"usn_mk-82_snakeye": {
+"Chile": 1976
+},
+"usn_mk-83": {
+"Chile": 1980
+},
+"usn_rockeye": {
+"Chile": 1980
+}
+},
+"ch_mirage_vc": {
+"fr_sneb": {
+"Chile": 1967
+},
+"fr_tank_1170_f1": {
+"Chile": 1980
+},
+"isaf_shafrir_2": {
+"Chile": 1977
+},
+"usn_mk-82": {
+"Chile": 1976
+},
+"usn_mk-82_snakeye": {
+"Chile": 1976
+},
+"usn_rockeye": {
+"Chile": 1980
+}
+},
+"ch_mirage_vfc": {
+"fr_samp_t21": {
+"Chile": 1980
+},
+"fr_sneb": {
+"Chile": 1967
+},
+"fr_tank_1170_f1": {
+"Chile": 1980
+},
+"isaf_shafrir_2": {
+"Chile": 1977
+},
+"usn_mk-82": {
+"Chile": 1976
+},
+"usn_rockeye": {
+"Chile": 1980
+}
+},
+"ch_p-3a": {
+"usn_mk-82": {
+"Chile": 1976
+},
+"usn_mk-83": {
+"Chile": 1980
+},
+"usn_mk46_air": {
+"Chile": 1991
+},
+"usn_rockeye": {
+"Chile": 1980
+},
+"usn_ssq-62": {
+"Chile": 1993
+}
+},
+"ch_p-3ach": {
+"usn_mk-82": {
+"Chile": 1976
+},
+"usn_mk-83": {
+"Chile": 1980
+},
+"usn_mk46_mod5_air": {
+"Chile": 2005
+},
+"usn_rockeye": {
+"Chile": 1980
+},
+"usn_ssq-62": {
+"Chile": 1993
+}
+},
+"ch_sa-319": {
+"usn_mk44_air": {
+"Chile": 1970,
+"France": 1963
+}
+},
+"ch_shu_16b_albatros": {
+"usn_mk44_air": {
+"Chile": 1970
+}
+},
+"chi_hunter_fga71": {
+"fr_sneb": {
+"Chile": 1967
+},
+"hun_tank_100": {
+"Chile": 1967
+},
+"hun_tank_230": {
+"Chile": 1967
+}
+},
+"chi_hunter_t72": {
+"fr_sneb": {
+"Chile": 1967
+},
+"hun_tank_100": {
+"Chile": 1967
+},
+"hun_tank_230": {
+"Chile": 1967
+}
+},
+"de_nh90": {
+"usn_ssq-53h": {
+"Germany": 2025
+},
+"usn_ssq-62g": {
+"Germany": 2025
+}
+},
+"dk_mh-60r": {
+"usn_ssq-77": {
+"Denmark": 2016
+}
+},
+"eaf_m2kbm": {
+"fr_samp_t21": {
+"Egypt": 1986
+},
+"fr_samp_t25": {
+"Egypt": 1986
+}
+},
+"eaf_m2kem": {
+"fr_samp_t21": {
+"Egypt": 1986
+},
+"fr_samp_t25": {
+"Egypt": 1986
+}
+},
+"exp_rafale_b": {
+"fr_samp_t25": {
+"Croatia": 2023,
+"Egypt": 1986,
+"Greece": 1975,
+"India": 2019,
+"Indonesia": 2026,
+"Qatar": 1983,
+"Serbia": 2028,
+"UAE": 2026
+}
+},
+"exp_rafale_b_l": {
+"fr_meteor": {
+"Greece": 2023
+},
+"fr_samp_t25": {
+"Croatia": 2023,
+"Egypt": 1986,
+"Greece": 1975,
+"India": 2019,
+"Indonesia": 2026,
+"Qatar": 1983,
+"Serbia": 2028,
+"UAE": 2026
+},
+"usn_gbu-24": {
+"Croatia": 2023,
+"Egypt": 2015,
+"Greece": 1988,
+"India": 1985,
+"Indonesia": 2026,
+"Qatar": 2019,
+"Serbia": 2028,
+"UAE": 2026
+}
+},
+"exp_rafale_c": {
+"fr_samp_t25": {
+"Croatia": 2023,
+"Egypt": 1986,
+"Greece": 1975,
+"India": 2019,
+"Indonesia": 2026,
+"Qatar": 1983,
+"Serbia": 2028,
+"UAE": 2026
+}
+},
+"exp_rafale_c_l": {
+"fr_meteor": {
+"Greece": 2023
+},
+"fr_samp_t25": {
+"Croatia": 2023,
+"Egypt": 1986,
+"Greece": 1975,
+"India": 2019,
+"Indonesia": 2026,
+"Qatar": 1983,
+"Serbia": 2028,
+"UAE": 2026
+},
+"usn_gbu-24": {
+"Croatia": 2023,
+"Egypt": 2015,
+"Greece": 1988,
+"India": 1985,
+"Indonesia": 2026,
+"Qatar": 2019,
+"Serbia": 2028,
+"UAE": 2026
+}
+},
+"exp_rafale_m": {
+"fr_samp_t25": {
+"India": 2019
+}
+},
+"exp_rafale_m_l": {
+"fr_samp_t25": {
+"India": 2019
+},
+"usn_gbu-24": {
+"India": 1985
+}
+},
+"fab_c-95": {
+"usn_mk-81": {
+"Brazil": 1973
+}
+},
+"fap_m2kdp": {
+"fr_r550_magic_2": {
+"Peru": 1993
+},
+"fr_samp_t21": {
+"Peru": 1985
+},
+"fr_samp_t25": {
+"Peru": 1985
+}
+},
+"fap_m2kp": {
+"fr_r550_magic_2": {
+"Peru": 1993
+},
+"fr_samp_t21": {
+"Peru": 1985
+},
+"fr_samp_t25": {
+"Peru": 1985
+}
+},
+"fi_mig-21bis": {
+"wp_aa-2a": {
+"Finland": 1963
+},
+"wp_fueltank450_w": {
+"Finland": 1963
+},
+"wp_s-5": {
+"Finland": 1963
+}
+},
+"fi_mig-21f": {
+"wp_aa-2a": {
+"Finland": 1963
+},
+"wp_fueltank450_w": {
+"Finland": 1963
+},
+"wp_s-5": {
+"Finland": 1963
+}
+},
+"fin_j35fs": {
+"swe_rb27": {
+"Finland": 1974
+},
+"swe_rb28": {
+"Finland": 1974
+}
+},
+"fr_alouette_ii": {
+"gre_as11": {
+"Spain": 1965,
+"Turkey": 1972
+},
+"gre_as12": {
+"Spain": 1965,
+"Turkey": 1972
+},
+"wp_fueltank400_w": {
+"Belgium": 1959,
+"Brazil": 1966,
+"France": 1956,
+"Germany": 1959,
+"Philippines": 1971,
+"Portugal": 1958,
+"Spain": 1979,
+"Sweden": 1959,
+"Switzerland": 1958,
+"Turkey": 1982
+}
+},
+"fr_alouette_iii": {
+"gre_as11": {
+"Argentina": 1970,
+"Spain": 1965
+},
+"gre_as12": {
+"Argentina": 1970,
+"Spain": 1965
+},
+"usn_hydra": {
+"Spain": 2026
+},
+"usn_mk44_air": {
+"Argentina": 1971,
+"France": 1963,
+"Portugal": 1967,
+"Spain": 1965
+}
+},
+"fr_as_332f": {
+"usn_mk46_air": {
+"Chile": 1991
+},
+"usn_ssq-41": {
+"Brazil": 1987
+}
+},
+"fr_as_532l2": {
+"usn_hydra": {
+"Netherlands": 1996
+}
+},
+"fr_as_532sc": {
+"usn_mk46_air": {
+"Chile": 1991
+}
+},
+"fr_ec_725": {
+"usn_hydra": {
+"Netherlands": 1996
+},
+"usn_mk46_air": {
+"Netherlands": 1973
+},
+"usn_ssq-41": {
+"Brazil": 1987
+}
+},
+"fr_f-8efn": {
+"fr_r550": {
+"France": 1975
+},
+"usn_aim-9b": {
+"France": 1965
+}
+},
+"fr_f-8efn_early": {
+"usn_aim-9b": {
+"France": 1965
+}
+},
+"fr_f1a": {
+"fr_r550": {
+"France": 1975,
+"Libya": 1978,
+"South_Africa": 1975
+},
+"fr_samp_t21": {
+"Libya": 1978,
+"South_Africa": 1975
+},
+"fr_samp_t25": {
+"Libya": 1978,
+"South_Africa": 1975
+},
+"fr_tank_1170_f1": {
+"France": 1973,
+"Libya": 1978,
+"South_Africa": 1975
+}
+},
+"fr_f1c": {
+"fr_r550": {
+"France": 1975,
+"Greece": 1975,
+"Jordan": 1981,
+"Kuwait": 1976,
+"South_Africa": 1975
+},
+"fr_samp_t21": {
+"Greece": 1975,
+"Jordan": 1981,
+"Kuwait": 1976,
+"South_Africa": 1975,
+"Spain": 1975
+},
+"fr_samp_t25": {
+"Greece": 1975,
+"Jordan": 1981,
+"Kuwait": 1976,
+"South_Africa": 1975,
+"Spain": 1975
+},
+"fr_super-530f": {
+"France": 1979,
+"Jordan": 1982,
+"Kuwait": 1980,
+"Spain": 1994
+},
+"fr_tank_1170_f1": {
+"France": 1973,
+"Greece": 1975,
+"Jordan": 1981,
+"Kuwait": 1976,
+"South_Africa": 1975,
+"Spain": 1975
+}
+},
+"fr_f1e": {
+"fr_r550": {
+"Ecuador": 1977,
+"France": 1975,
+"Iraq": 1980,
+"Jordan": 1981,
+"Libya": 1978
+},
+"fr_samp_t21": {
+"Ecuador": 1979,
+"Iraq": 1981,
+"Jordan": 1981,
+"Libya": 1978,
+"Qatar": 1983,
+"Spain": 1975
+},
+"fr_samp_t25": {
+"Ecuador": 1979,
+"Iraq": 1981,
+"Jordan": 1981,
+"Libya": 1978,
+"Qatar": 1983,
+"Spain": 1975
+},
+"fr_super-530f": {
+"Ecuador": 1980,
+"France": 1979,
+"Iraq": 1981,
+"Jordan": 1982,
+"Qatar": 1983,
+"Spain": 1994
+},
+"fr_tank_1170_f1": {
+"Ecuador": 1979,
+"France": 1973,
+"Iraq": 1981,
+"Jordan": 1981,
+"Libya": 1978,
+"Qatar": 1983,
+"Spain": 1975
+}
+},
+"fr_m2kc_rdi": {
+"fr_super-530f": {
+"France": 1979
+}
+},
+"fr_m2kc_rdm": {
+"fr_super-530f": {
+"France": 1979
+}
+},
+"fr_m2kd": {
+"usn_gbu-12": {
+"France": 1995
+},
+"usn_gbu-24": {
+"France": 1999
+}
+},
+"fr_m2kd_rmv": {
+"usn_gbu-12": {
+"France": 1995
+},
+"usn_gbu-24": {
+"France": 1999
+}
+},
+"fr_mirage_iii": {
+"fr_r530em": {
+"Argentina": 1972,
+"Australia": 1964,
+"France": 1964
+},
+"fr_r550": {
+"Argentina": 1981,
+"Australia": 1982,
+"France": 1975
+},
+"fr_tank_1170_f1": {
+"Argentina": 1972,
+"France": 1973,
+"Switzerland": 1965
+},
+"usn_mk-82": {
+"Switzerland": 1962
+}
+},
+"fr_rafale_b_l": {
+"usn_gbu-12": {
+"France": 1995
+},
+"usn_gbu-24": {
+"France": 1999
+}
+},
+"fr_rafale_c_l": {
+"usn_gbu-12": {
+"France": 1995
+},
+"usn_gbu-24": {
+"France": 1999
+}
+},
+"fr_rafale_m_l": {
+"usn_gbu-12": {
+"France": 1995
+},
+"usn_gbu-24": {
+"France": 1999
+}
+},
+"fr_sa-319": {
+"gre_as11": {
+"Argentina": 1970,
+"Grecee": 1979,
+"Greece": 1979
+},
+"usn_mk46_air": {
+"Grecee": 1981,
+"Greece": 1981
+}
+},
+"fr_super_etendard": {
+"fr_r550": {
+"Argentina": 1981,
+"France": 1975
+},
+"fr_samp_t25": {
+"Argentina": 1981
+},
+"fr_type155_sneb": {
+"France": 1966
+},
+"usn_fa-18_tank_330": {
+"Argentina": 1981
+}
+},
+"ger_nh90": {
+"usn_ssq-53h": {
+"Germany": 2025
+},
+"usn_ssq-62g": {
+"Germany": 2025
+}
+},
+"gre_ab212": {
+"gre_as12": {
+"Greece": 1975
+},
+"usn_mk44_air": {
+"Greece": 1965
+},
+"usn_mk46_air": {
+"Greece": 1981
+}
+},
+"gre_f-4e": {
+"usaf_aim-9j": {
+"Greece": 1978
+},
+"usaf_tank_370_f-4e": {
+"Greece": 1974
+},
+"usaf_tank_600_f-4e": {
+"Greece": 1974
+},
+"usn_aim-7e": {
+"Greece": 1974
+}
+},
+"gre_hu_16b": {
+"usn_mk44_air": {
+"Greece": 1965
+}
+},
+"gre_m2k-5_bg": {
+"fr_samp_t21": {
+"Greece": 1975
+},
+"usn_gbu-12": {
+"Greece": 1988
+},
+"usn_gbu-24": {
+"Greece": 1988
+}
+},
+"gre_m2k-5_mk2": {
+"fr_r550_magic_2": {
+"Greece": 1988
+},
+"fr_samp_t21": {
+"Greece": 1975
+},
+"usn_gbu-12": {
+"Greece": 1988
+},
+"usn_gbu-24": {
+"Greece": 1988
+}
+},
+"gre_m2k-5_mk2_late": {
+"fr_samp_t21": {
+"Greece": 1975
+},
+"usn_gbu-12": {
+"Greece": 1988
+},
+"usn_gbu-24": {
+"Greece": 1988
+}
+},
+"gre_m2kbg": {
+"fr_r550_magic_2": {
+"Greece": 1988
+}
+},
+"gre_m2keg": {
+"fr_r550_magic_2": {
+"Greece": 1988
+}
+},
+"hn_mh-60r": {
+"usn_mk46_mod5_air": {
+"Greece": 1992
+},
+"usn_ssq-53f": {
+"Greece": 2024
+}
+},
+"iaf_f-4e_kurnass": {
+"is_gabriel_3as": {
+"Israel": 1982
+},
+"usn_agm-45": {
+"Israel": 1970
+},
+"usn_aim-7e": {
+"Israel": 1976
+},
+"usn_aim-7f": {
+"Israel": 1979
+},
+"usn_aim-9d": {
+"Israel": 1970
+},
+"usn_aim-9l": {
+"Israel": 1980
+},
+"usn_mk-82": {
+"Israel": 1967
+}
+},
+"iaf_m2kh": {
+"usn_gbu-12": {
+"India": 1985
+},
+"usn_mk-84": {
+"India": 1985
+}
+},
+"iaf_m2ki": {
+"usn_gbu-12": {
+"India": 1985
+},
+"usn_gbu-24": {
+"India": 1985
+}
+},
+"iaf_m2kth": {
+"usn_gbu-12": {
+"India": 1985
+},
+"usn_mk-84": {
+"India": 1985
+}
+},
+"iaf_m2kti": {
+"usn_gbu-12": {
+"India": 1985
+},
+"usn_gbu-24": {
+"India": 1985
+}
+},
+"iaf_md500": {
+"usa_bgm-71a": {
+"Israel": 1979
+}
+},
+"idf_a-4h": {
+"usn_agm-45": {
+"Israel": 1970
+},
+"usn_aim-9d": {
+"Israel": 1970
+},
+"usn_mk-82": {
+"Israel": 1967
+},
+"usn_mk-82_snakeye": {
+"Israel": 1967
+},
+"usn_mk-83": {
+"Israel": 1967
+},
+"usn_tank_aero1d": {
+"Israel": 1967
+},
+"usn_zuni": {
+"Israel": 1970
+}
+},
+"idn_a-4e": {
+"usn_mk-82": {
+"Indonesia": 1980
+},
+"usn_mk-82_snakeye": {
+"Indonesia": 1980
+},
+"usn_mk-83": {
+"Indonesia": 1980
+},
+"usn_tank_aero1d": {
+"Indonesia": 1980
+}
+},
+"iiaf_tsr2_gr50": {
+"usaf_aim-9j": {
+"Iran": 1973
+},
+"usn_agm-45": {
+"Iran": 1979
+}
+},
+"ind_hunter_f56": {
+"fr_sneb": {
+"India": 1957
+},
+"fr_type155_sneb": {
+"India": 1966
+},
+"hun_tank_100": {
+"India": 1957
+},
+"hun_tank_230": {
+"India": 1966
+}
+},
+"ind_hunter_t66": {
+"fr_sneb": {
+"India": 1957
+},
+"fr_type155_sneb": {
+"India": 1966
+},
+"hun_tank_100": {
+"India": 1957
+},
+"hun_tank_230": {
+"India": 1966
+}
+},
+"iqaf_md500": {
+"usn_hydra": {
+"Iraq": 2012,
+"US": 1986
+}
+},
+"iriaf_ah-1j": {
+"usa_bgm-71a": {
+"Iran": 1978
+}
+},
+"iriaf_f-14a": {
+"usaf_aim-9j": {
+"Iran": 1973
+},
+"usn_aim-54a": {
+"Iran": 1977
+},
+"usn_aim-7e4": {
+"Iran": 1976
+}
+},
+"iriaf_f-4d": {
+"usaf_aim-9e": {
+"Iran": 1968
+},
+"usaf_m117": {
+"Iran": 1965
+},
+"usaf_tank_370_f-4e": {
+"Iran": 1968
+},
+"usaf_tank_600_f-4e": {
+"Iran": 1968
+},
+"usn_agm-45": {
+"Iran": 1979
+},
+"usn_aim-7e": {
+"Iran": 1971
+}
+},
+"iriaf_f-4e": {
+"usaf_aim-9j": {
+"Iran": 1973
+},
+"usaf_tank_370_f-4e": {
+"Iran": 1968
+},
+"usn_agm-45": {
+"Iran": 1979
+},
+"usn_aim-7e": {
+"Iran": 1971
+},
+"usn_mk-82": {
+"Iran": 1965
+}
+},
+"iriaf_tsr2_gr50": {
+"usaf_aim-9j": {
+"Iran": 1973
+},
+"usn_agm-45": {
+"Iran": 1979
+}
+},
+"irina_sh-3d": {
+"usn_mk44_air": {
+"Iran": 1967
+},
+"usn_ssq-41": {
+"Iran": 1976
+}
+},
+"irq_hunter_fga59": {
+"fr_sneb": {
+"Iraq": 1981
+},
+"hun_tank_100": {
+"Iraq": 1957
+},
+"hun_tank_230": {
+"Iraq": 1964
+}
+},
+"irq_hunter_t69": {
+"fr_sneb": {
+"Iraq": 1981
+},
+"hun_tank_100": {
+"Iraq": 1957
+},
+"hun_tank_230": {
+"Iraq": 1964
+}
+},
+"ita_sh-101a": {
+"mm_mu_90": {
+"Italy": 2007
+},
+"usn_ssq-101": {
+"Italy": 2010
+},
+"usn_ssq-53f": {
+"Italy": 2001
+},
+"usn_ssq-62e": {
+"Italy": 2001
+}
+},
+"ita_sh90": {
+"mm_mu_90": {
+"Italy": 2007
+}
+},
+"jasdf_f-1": {
+"usaf_aim-9j": {
+"Japan": 1979
+},
+"usaf_cbu-24": {
+"Japan": 1975
+},
+"usaf_m117": {
+"Japan": 1977
+},
+"usn_aim-9l": {
+"Japan": 1983
+}
+},
+"jasdf_f-35b": {
+"usn_agm-158b-2": {
+"Japan": 2028
+},
+"usn_aim-9x": {
+"Japan": 2016
+},
+"usn_gbu-12d": {
+"Japan": 2025
+},
+"usn_gbu-32v2": {
+"Japan": 2025
+},
+"usn_gbu-53": {
+"Japan": 2025
+}
+},
+"jasdf_f-4ej": {
+"usaf_aim-9e": {
+"Japan": 1968
+},
+"usaf_aim-9j": {
+"Japan": 1979
+},
+"usn_aim-7e": {
+"Japan": 1975
+},
+"usn_aim-7f": {
+"Japan": 1982
+},
+"usn_aim-7m": {
+"Japan": 1990
+},
+"usn_aim-9l": {
+"Japan": 1983
+},
+"usn_tank_370_f-4j": {
+"Japan": 1971
+},
+"usn_tank_600_f-4j": {
+"Japan": 1971
+}
+},
+"jasdf_t-2": {
+"usaf_aim-9j": {
+"Japan": 1979
+},
+"usn_aim-9l": {
+"Japan": 1983
+}
+},
+"jmsdf_hss-2": {
+"usn_mk44_air": {
+"Japan": 1963
+},
+"usn_mk46_air": {
+"Japan": 1984
+}
+},
+"jmsdf_ps-1": {
+"usn_mk46_air": {
+"Japan": 1984
+},
+"usn_zuni": {
+"Japan": 1970
+}
+},
+"jmsdf_sh-60j": {
+"usn_mk46_mod5_air": {
+"Japan": 1982
+},
+"usn_sh60_tank": {
+"Japan": 1991
+},
+"usn_ssq-77b": {
+"Japan": 1990
+}
+},
+"jmsdf_sh-60k": {
+"usn_mk46_mod5_air": {
+"Japan": 1982
+},
+"usn_sh60_tank": {
+"Japan": 1991
+}
+},
+"jor_hunter_fga73": {
+"hun_tank_100": {
+"Jordan": 1958
+},
+"hun_tank_230": {
+"Jordan": 1962
+}
+},
+"jor_hunter_t66b": {
+"hun_tank_100": {
+"Jordan": 1958
+},
+"hun_tank_230": {
+"Jordan": 1962
+}
+},
+"kaf_lightning_f53k": {
+"lgt_firestreak": {
+"Kuwait": 1968
+},
+"lgt_red_top": {
+"Kuwait": 1973
+},
+"lgt_rocket_pack": {
+"Kuwait": 1968
+},
+"lgt_tank_260": {
+"Kuwait": 1968
+}
+},
+"kaloija_yak-38m1": {
+"wp_aa-10d": {
+"Soviet": 1990
+},
+"wp_aa-11": {
+"Soviet": 1984
+}
+},
+"kuw_hunter_fga57": {
+"hun_tank_100": {
+"Kuwait": 1965
+},
+"hun_tank_230": {
+"Kuwait": 1965
+}
+},
+"kuw_hunter_t67": {
+"hun_tank_100": {
+"Kuwait": 1965
+},
+"hun_tank_230": {
+"Kuwait": 1965
+}
+},
+"mgp_ab212": {
+"mm_a244_air": {
+"Peru": 1976
+}
+},
+"mgp_ash-3d": {
+"mm_a244_air": {
+"Peru": 1976
+},
+"usn_ssq-41": {
+"Peru": 1978
+},
+"usn_ssq-47": {
+"Peru": 1978
+},
+"usn_ssq-53": {
+"Peru": 1980
+},
+"usn_ssq-53b": {
+"Peru": 1985
+},
+"usn_ssq-53d": {
+"Peru": 1992
+},
+"usn_ssq-53f": {
+"Peru": 2002
+},
+"usn_ssq-62": {
+"Peru": 1982
+},
+"usn_ssq-62c": {
+"Peru": 1997
+},
+"usn_ssq-62e": {
+"Peru": 2004
+}
+},
+"mgp_mirage_5p": {
+"fr_sneb": {
+"Peru": 1968
+},
+"fr_tank_1170_f1": {
+"Peru": 1968
+},
+"usn_mk-82": {
+"Peru": 1968
+},
+"usn_mk-82_snakeye": {
+"Peru": 1968
+},
+"usn_tank_300_a-6": {
+"Peru": 1968
+},
+"wp_aa-2d": {
+"Peru": 1977
+}
+},
+"mgp_mirage_5p4": {
+"fr_r550_magic_2": {
+"Peru": 1993
+},
+"fr_sneb": {
+"Peru": 1968
+},
+"fr_tank_1170_f1": {
+"Peru": 1968
+},
+"usn_mk-82": {
+"Peru": 1968
+},
+"usn_mk-82_snakeye": {
+"Peru": 1968
+},
+"usn_tank_300_a-6": {
+"Peru": 1968
+}
+},
+"mm_ab212": {
+"gre_as12": {
+"Italy": 1968
+}
+},
+"mm_ab47j": {
+"usn_mk44_air": {
+"Italy": 1962
+}
+},
+"mm_av-8b_plus": {
+"usaf_aim-120a": {
+"Italy": 1996
+},
+"usmc_alq-164": {
+"Italy": 1994
+},
+"usmc_tank_230_av-8b": {
+"Italy": 1994
+},
+"usn_aim-9l": {
+"Italy": 1986
+},
+"usn_gbu-16": {
+"Italy": 1981
+}
+},
+"mm_br1150": {
+"usn_mk44_air": {
+"Italy": 1962
+},
+"usn_ssq-53": {
+"Italy": 1980
+},
+"usn_ssq-53d": {
+"Italy": 1992
+},
+"usn_ssq-53f": {
+"Italy": 2001
+},
+"usn_ssq-62": {
+"Italy": 1982
+},
+"usn_ssq-62c": {
+"Italy": 1997
+},
+"usn_ssq-62e": {
+"Italy": 2001
+}
+},
+"mm_s-2f_tracker": {
+"usn_mk44_air": {
+"Italy": 1962
+},
+"usn_mk54_dc": {
+"US": 1944
+},
+"usn_zuni": {
+"Italy": 1994,
+"US": 1958
+}
+},
+"mm_sh-3": {
+"usn_mk44_air": {
+"Italy": 1962
+},
+"usn_ssq-53": {
+"Italy": 1980
+},
+"usn_ssq-62": {
+"Italy": 1982
+}
+},
+"mm_sh-3_91": {
+"usn_ssq-53d": {
+"Italy": 1992
+},
+"usn_ssq-53f": {
+"Italy": 2001
+},
+"usn_ssq-62c": {
+"Italy": 1997
+},
+"usn_ssq-62e": {
+"Italy": 2001
+}
+},
+"mr_gripen_jas39c": {
+"mr_gripen_gbu39_bru61": {
+"Sweden": 2016
+},
+"mr_gripen_kepd350": {
+"Sweden": 2026
+},
+"usn_gbu-12": {
+"Sweden": 2002
+}
+},
+"mr_gripen_jas39e": {
+"mr_gripen_e_gbu39_bru61s": {
+"Sweden": 2016
+},
+"mr_gripen_gbu39_bru61": {
+"Sweden": 2016
+},
+"mr_gripen_kepd350": {
+"Sweden": 2026
+},
+"usn_gbu-12": {
+"Sweden": 2002
+}
+},
+"mr_viggen_aj37": {
+"mr_viggen_m70": {
+"Sweden": 1973
+},
+"mr_viggen_m70_pod": {
+"Sweden": 1970
+},
+"mr_viggen_m71": {
+"Sweden": 1971
+},
+"mr_viggen_m71_rack4": {
+"Sweden": 1971
+}
+},
+"mr_viggen_ajs37": {
+"mr_viggen_m70": {
+"Sweden": 1973
+},
+"mr_viggen_m70_pod": {
+"Sweden": 1970
+},
+"mr_viggen_m71": {
+"Sweden": 1971
+},
+"mr_viggen_m71_rack4": {
+"Sweden": 1971
+}
+},
+"mr_viggen_ja37": {
+"mr_viggen_m70": {
+"Sweden": 1973
+},
+"mr_viggen_m70_pod": {
+"Sweden": 1970
+}
+},
+"ms_p1154": {
+"usn_agm-84a": {
+"UK": 1982
+},
+"usn_aim-9l": {
+"UK": 1982
+}
+},
+"ph_f-8h": {
+"usn_aim-9b": {
+"Philippines": 1963
+}
+},
+"pla_f-5": {
+"pla_type-2": {
+"Pakistan": 1983
+},
+"wp_fueltank400_w": {
+"China": 1954,
+"North_Korea": 1956,
+"Pakistan": 1975
+},
+"wp_s-5": {
+"China": 1958,
+"North_Korea": 1962,
+"Pakistan": 1965
+}
+},
+"pla_h-6d": {
+"pla_yj-6": {
+"China": 1987
+}
+},
+"pla_j-5": {
+"pla_pl-2b": {
+"China": 1981
+},
+"wp_fueltank400_w": {
+"China": 1954
+},
+"wp_s-5": {
+"China": 1958
+}
+},
+"pla_j-7c": {
+"pla_pl-2b": {
+"China": 1981
+},
+"pla_pl-5b": {
+"China": 1986
+},
+"pla_pl-5c": {
+"China": 1992
+},
+"wp_fueltank450_w": {
+"China": 1962,
+"North_Korea": 1963
+},
+"wp_s-5": {
+"China": 1958,
+"North_Korea": 1962
+}
+},
+"pla_q-5": {
+"pla_fueltank760": {
+"China": 1964,
+"Cuba": 1961,
+"Pakistan": 1965
+},
+"pla_type-2": {
+"Pakistan": 1983
+},
+"wp_s-5": {
+"China": 1958,
+"Cuba": 1962,
+"Pakistan": 1965
+}
+},
+"pla_q-5a": {
+"pla_fueltank760": {
+"China": 1964
+},
+"pla_pl-5b": {
+"China": 1986
+},
+"wp_s-5": {
+"China": 1958
+}
+},
+"pla_z-8": {
+"it_a-244s_air": {
+"China": 1986
+},
+"wp_s-8": {
+"China": 1992,
+"North_Korea": 1987
+}
+},
+"plaaf_h-6j": {
+"plaaf_kd-63c": {
+"China": 2024
+},
+"plaaf_kd-88a": {
+"China": 2017
+},
+"plaaf_ls-6_250": {
+"China": 2019
+},
+"plaaf_mer_ls-6_250_6": {
+"China": 2011
+},
+"plaaf_mer_ls-6_500_4l": {
+"China": 2011
+},
+"plaaf_mer_ls-6_500_4r": {
+"China": 2011
+},
+"plaaf_mer_type-3-250_6": {
+"China": 1996
+},
+"wp_fab-3000_m54": {
+"China": 2009
+}
+},
+"plaaf_h-6k_early": {
+"plaaf_mer_type-3-250_6": {
+"China": 1996
+},
+"wp_fab-3000_m54": {
+"China": 2009
+}
+},
+"plaaf_h-6k_late": {
+"plaaf_kd-63c": {
+"China": 2024
+},
+"plaaf_kd-88a": {
+"China": 2017
+},
+"plaaf_ls-6_250": {
+"China": 2019
+},
+"plaaf_mer_ls-6_250_6": {
+"China": 2011
+},
+"plaaf_mer_ls-6_500_4l": {
+"China": 2011
+},
+"plaaf_mer_ls-6_500_4r": {
+"China": 2011
+},
+"plaaf_mer_type-3-250_6": {
+"China": 1996
+},
+"wp_fab-3000_m54": {
+"China": 2009
+}
+},
+"plaaf_h-6n": {
+"plaaf_kd-63c": {
+"China": 2024
+},
+"plaaf_kd-88a": {
+"China": 2017
+},
+"plaaf_ls-6_250": {
+"China": 2019
+},
+"plaaf_mer_ls-6_250_6": {
+"China": 2011
+},
+"plaaf_mer_ls-6_500_4l": {
+"China": 2011
+},
+"plaaf_mer_ls-6_500_4r": {
+"China": 2011
+},
+"plaaf_mer_type-3-250_6": {
+"China": 1996
+}
+},
+"plaaf_j-10a": {
+"plaaf_j-10_bombx2_pyl": {
+"China": 2004
+},
+"plaaf_ls-6_250": {
+"China": 2019
+}
+},
+"plaaf_j-10c": {
+"plaaf_j-10_bombx2_pyl": {
+"China": 2004
+},
+"plaaf_j-10c_gb-3_3": {
+"China": 2018
+},
+"plaaf_kd-88a": {
+"China": 2017
+},
+"plaaf_ls-6_250": {
+"China": 2019
+}
+},
+"plaaf_j-11": {
+"wp_aa-10c": {
+"China": 1992
+},
+"wp_aa-11": {
+"China": 1992
+},
+"wp_fab-100": {
+"China": 1999
+},
+"wp_fab-500": {
+"China": 1999
+},
+"wp_s-8": {
+"China": 1992
+}
+},
+"plaaf_j-11a": {
+"wp_aa-10c": {
+"China": 1992
+},
+"wp_aa-10d": {
+"China": 2000
+},
+"wp_aa-11": {
+"China": 1992
+},
+"wp_aa-12": {
+"China": 2002
+},
+"wp_fab-100": {
+"China": 1999
+},
+"wp_fab-500": {
+"China": 1999
+},
+"wp_s-8": {
+"China": 1992
+}
+},
+"plaaf_j-11b": {
+"wp_s-8": {
+"China": 1992
+}
+},
+"plaaf_j-11bg": {
+"plaaf_pl-12a": {
+"China": 2016
+},
+"wp_s-8": {
+"China": 1992
+}
+},
+"plaaf_j-11bgh": {
+"plaaf_pl-12a": {
+"China": 2016
+},
+"wp_s-8": {
+"China": 1992
+}
+},
+"plaaf_j-11bh": {
+"wp_s-8": {
+"China": 1992
+}
+},
+"plaaf_j-16": {
+"plaaf_kab-1500kr": {
+"China": 2002
+},
+"plaaf_kd-88a": {
+"China": 2017
+},
+"plaaf_kh-29te": {
+"China": 2001
+},
+"plaaf_mer_type-3-250_6": {
+"China": 1996
+},
+"plaaf_pl-12a": {
+"China": 2016
+},
+"plaaf_ter_gb-250_3": {
+"China": 2017
+},
+"plaaf_ter_gb-3_3": {
+"China": 2017
+},
+"plan_yj-83kh": {
+"China": 2017
+}
+},
+"plaaf_j-7e": {
+"wp_fueltank450_w": {
+"China": 1962
+}
+},
+"plaaf_j-7ii": {
+"wp_s-5": {
+"China": 1958
+}
+},
+"plaaf_j-7iiia": {
+"wp_fueltank450_w": {
+"China": 1962
+}
+},
+"plaaf_j-8b": {
+"plaaf_mer_type-3-250_6": {
+"China": 1996
+},
+"plaaf_pl-5c": {
+"China": 1992
+}
+},
+"plaaf_j-8e": {
+"plaaf_mer_type-3-250_6": {
+"China": 1996
+},
+"plaaf_pl-5c": {
+"China": 1992
+}
+},
+"plaaf_j-8f": {
+"plaaf_mer_type-3-250_6": {
+"China": 1996
+}
+},
+"plan_j-15dt": {
+"plaaf_pl-12a": {
+"China": 2016
+}
+},
+"plan_j-15t": {
+"plaaf_kd-88a": {
+"China": 2017
+},
+"plaaf_mer_type-3-250_6": {
+"China": 1996
+},
+"plaaf_pl-12a": {
+"China": 2016
+},
+"plaaf_ter_gb-250_3": {
+"China": 2017
+},
+"plaaf_ter_gb-3_3": {
+"China": 2017
+},
+"plan_yj-83kh": {
+"China": 2017
+}
+},
+"plan_j-35": {
+"plaaf_ls-6_250": {
+"China": 2019
+}
+},
+"plan_ka-28": {
+"wp_plab-100": {
+"China": 1999
+},
+"wp_rbk-250": {
+"China": 1999
+},
+"wp_rgb-nm1": {
+"China": 1999
+},
+"wp_s-5": {
+"China": 1958
+}
+},
+"plan_sh-5": {
+"it_a-244s_air": {
+"China": 1986
+},
+"plan_skf-1": {
+"China": 1986
+},
+"plan_skf-2": {
+"China": 1986
+}
+},
+"plan_y-8fq": {
+"plan_ksb-2_dc": {
+"China": 2020
+},
+"plan_skf-12": {
+"China": 2015
+},
+"plan_skf-14": {
+"China": 2015
+},
+"plan_skf-15": {
+"China": 2015
+}
+},
+"plan_y-9fq": {
+"plan_ksb-2_dc": {
+"China": 2020
+},
+"plan_skf-16": {
+"China": 2018
+},
+"plan_skf-18": {
+"China": 2022
+},
+"plan_skf-20": {
+"China": 2018
+},
+"plan_yu-12_air": {
+"China": 2025
+}
+},
+"plan_z-18fa": {
+"plan_skf-16": {
+"China": 2018
+},
+"plan_skf-20": {
+"China": 2018
+},
+"plan_yu-12_air": {
+"China": 2025
+}
+},
+"plan_z-20f": {
+"plan_skf-16": {
+"China": 2018
+},
+"plan_skf-18": {
+"China": 2022
+},
+"plan_skf-20": {
+"China": 2018
+},
+"plan_yj-9": {
+"China": 2016
+},
+"plan_yu-12_air": {
+"China": 2025
+}
+},
+"plan_z-9c": {
+"plan_yu-7_air": {
+"China": 1994
+}
+},
+"plan_z-9d": {
+"plan_yj-9": {
+"China": 2016
+}
+},
+"plan_z-9f": {
+"plan_yj-9": {
+"China": 2016
+}
+},
+"plan_z-9f_(2020)": {
+"plan_yj-9": {
+"China": 2016
+},
+"plan_yu-12_air": {
+"China": 2025
+}
+},
+"pol_mi2urn": {
+"wp_s-5": {
+"Poland": 1961
+}
+},
+"pol_mi4me": {
+"wp_plab-100": {
+"DDR": 1965,
+"Egypt": 1964,
+"Poland": 1965
+}
+},
+"qeaf_m2k-5dda": {
+"fr_r550_magic_2": {
+"Qatar": 1988
+},
+"fr_samp_t21": {
+"Qatar": 1983
+},
+"fr_samp_t25": {
+"Qatar": 1983
+},
+"usn_mk-82": {
+"Qatar": 1997
+}
+},
+"qeaf_m2k-5dda_late": {
+"fr_samp_t21": {
+"Qatar": 1983
+},
+"fr_samp_t25": {
+"Qatar": 1983
+},
+"usn_mk-82": {
+"Qatar": 1997
+}
+},
+"qeaf_m2k-5eda": {
+"fr_r550_magic_2": {
+"Qatar": 1988
+},
+"fr_samp_t21": {
+"Qatar": 1983
+},
+"fr_samp_t25": {
+"Qatar": 1983
+},
+"usn_mk-82": {
+"Qatar": 1997
+}
+},
+"qeaf_m2k-5eda_late": {
+"fr_samp_t21": {
+"Qatar": 1983
+},
+"fr_samp_t25": {
+"Qatar": 1983
+},
+"usn_mk-82": {
+"Qatar": 1997
+}
+},
+"raac_ah_mk_1": {
+"rn_starstreak_air": {
+"UK": 2005
+},
+"usn_hydra": {
+"UK": 2020
+}
+},
+"raac_lynx_ah7": {
+"usn_hydra": {
+"UK": 2020
+}
+},
+"raaf_ap-3c": {
+"usn_mk-83": {
+"Australia": 1967
+},
+"usn_mk46_mod5_air": {
+"Australia": 1995
+}
+},
+"raaf_ea-18g": {
+"usn_agm-88e": {
+"Australia": 2016
+},
+"usn_aim-120c7": {
+"Australia": 2015
+},
+"usn_tank_610_f-18": {
+"Australia": 2009
+}
+},
+"raaf_ea-18g_2026": {
+"usn_tank_610_f-18": {
+"Australia": 2009
+}
+},
+"raaf_f-111c": {
+"usn_aim-9l": {
+"Australia": 1983
+}
+},
+"raaf_f-111c_aup": {
+"idaf_radio_guide_pod": {
+"Australia": 2006
+},
+"raaf_agm-142e": {
+"Australia": 2006
+}
+},
+"raaf_f-35a": {
+"usn_aim-120c7": {
+"Australia": 2015
+},
+"usn_aim-120d": {
+"Australia": 2019
+},
+"usn_aim-9x": {
+"Australia": 2009
+},
+"usn_gbu-12d": {
+"Australia": 2014
+},
+"usn_gbu-31v1": {
+"Australia": 2007
+},
+"usn_gbu-31v4": {
+"Australia": 2007
+},
+"usn_gbu-39": {
+"Australia": 2019
+}
+},
+"raaf_f-35a_blk4": {
+"usn_aim-9x": {
+"Australia": 2009
+},
+"usn_gbu-12d": {
+"Australia": 2014
+},
+"usn_gbu-31v4": {
+"Australia": 2007
+},
+"usn_gbu-39": {
+"Australia": 2019
+},
+"usn_jsm": {
+"Australia": 2027
+}
+},
+"raaf_fa-18a": {
+"raaf_aas-38": {
+"Australia": 1991
+},
+"raf_aim-132": {
+"Australia": 2004
+},
+"usn_aim-120c5": {
+"Australia": 2004
+},
+"usn_fa-18_tank_330": {
+"Australia": 1984
+},
+"usn_mk-82_snakeye": {
+"Australia": 1967
+},
+"usn_mk-83": {
+"Australia": 1967
+},
+"usn_zuni": {
+"Australia": 1967
+}
+},
+"raaf_fa-18a_2011": {
+"raaf_agm-158a": {
+"Australia": 2009
+},
+"raf_aim-132": {
+"Australia": 2004
+},
+"usn_aim-120c5": {
+"Australia": 2004
+},
+"usn_fa-18_tank_330": {
+"Australia": 1984
+},
+"usn_gbu-31v1": {
+"Australia": 2007
+},
+"usn_gbu-32v2": {
+"Australia": 2007
+},
+"usn_mk-82_snakeye": {
+"Australia": 1967
+},
+"usn_mk-83": {
+"Australia": 1967
+},
+"usn_zuni": {
+"Australia": 1967
+}
+},
+"raaf_fa-18f": {
+"raaf_agm-154c-1": {
+"Australia": 2017
+},
+"usn_aim-120c5": {
+"Australia": 2004
+},
+"usn_aim-120c7": {
+"Australia": 2015
+},
+"usn_aim-120d": {
+"Australia": 2019
+},
+"usn_aim-9x": {
+"Australia": 2009
+},
+"usn_gbu-31v1": {
+"Australia": 2007
+},
+"usn_gbu-31v4": {
+"Australia": 2007
+},
+"usn_tank_1200_f-18": {
+"Australia": 2009
+},
+"usn_tank_610_f-18": {
+"Australia": 2009
+}
+},
+"raaf_n22": {
+"usn_hydra": {
+"Australia": 2018,
+"Philippines": 2017,
+"Thailand": 1990,
+"US": 1986
+},
+"usn_mk-81": {
+"Australia": 1975,
+"Indonesia": 1975,
+"Philippines": 1975,
+"Thailand": 1982
+}
+},
+"raaf_p8": {
+"usn_haawc_p8": {
+"Australia": 2026
+},
+"usn_mk54_air": {
+"Australia": 2013
+},
+"usn_ssq-101": {
+"Australia": 2010
+}
+},
+"raaf_searchmaster_b": {
+"rn_dc_mk11": {
+"Australia": 1942
+},
+"usn_hydra": {
+"Australia": 2018,
+"US": 1986
+},
+"usn_mk-81": {
+"Australia": 1975,
+"Indonesia": 1975
+}
+},
+"raaf_searchmaster_l": {
+"rn_dc_mk11": {
+"Australia": 1942
+},
+"usn_hydra": {
+"Australia": 2018,
+"US": 1986
+},
+"usn_mk-81": {
+"Australia": 1975,
+"Indonesia": 1975
+}
+},
+"raaf_tsr2_gr52": {
+"usn_agm-84a": {
+"Australia": 1984
+}
+},
+"raf_gr1": {
+"usn_mk-82_snakeye": {
+"UK": 1969
+}
+},
+"raf_gr3": {
+"fr_sneb": {
+"UK": 1967
+},
+"fr_type155_sneb": {
+"UK": 1967
+},
+"usn_aim-9l": {
+"UK": 1982
+},
+"usn_mk-82_snakeye": {
+"UK": 1969
+}
+},
+"raf_hunter_fga9": {
+"fr_sneb": {
+"UK": 1967
+},
+"fr_type155_sneb": {
+"UK": 1967
+}
+},
+"raf_hunter_t7": {
+"fr_sneb": {
+"UK": 1967
+},
+"fr_type155_sneb": {
+"UK": 1967
+}
+},
+"raf_scout_ah1": {
+"gre_as11": {
+"UK": 1971
+},
+"gre_as12": {
+"UK": 1968
+}
+},
+"raf_tsr2_gr1": {
+"fr_sneb": {
+"UK": 1967
+},
+"fr_type155_sneb": {
+"UK": 1967
+},
+"tsr_martel_as37": {
+"UK": 1974
+},
+"tsr_we177a": {
+"UK": 1969
+},
+"tsr_we177c": {
+"UK": 1973
+}
+},
+"raf_tsr2_gr2": {
+"fr_sneb": {
+"UK": 1967
+},
+"fr_type155_sneb": {
+"UK": 1967
+},
+"tsr_martel_as37": {
+"UK": 1974
+},
+"tsr_we177c": {
+"UK": 1973
+},
+"usn_aim-9l": {
+"UK": 1982
+}
+},
+"raf_vulcan": {
+"usn_agm-45": {
+"UK": 1982
+}
+},
+"ran_a-4au_new": {
+"usn_aim-7m": {
+"Australia": 1988
+},
+"usn_aim-9l": {
+"Australia": 1983
+},
+"usn_mk-82_snakeye": {
+"Australia": 1967
+},
+"usn_tank_aero1d": {
+"Australia": 1967
+},
+"usn_zuni": {
+"Australia": 1967
+}
+},
+"ran_a-4g": {
+"usn_aim-9b": {
+"Australia": 1960,
+"US": 1956
+},
+"usn_mer_mk82_6": {
+"US": 1964
+},
+"usn_mer_mk82_snakeye_6": {
+"US": 1964
+},
+"usn_mk-82": {
+"NewZealand": 1966
+},
+"usn_mk-82_snakeye": {
+"Australia": 1967,
+"NewZealand": 1970,
+"US": 1964
+},
+"usn_mk-83": {
+"Australia": 1967,
+"NewZealand": 1966
+},
+"usn_tank_300_a-6": {
+"Australia": 1967,
+"NewZealand": 1970
+},
+"usn_tank_300_a-6_c": {
+"Australia": 1967,
+"NewZealand": 1970
+},
+"usn_ter_mk82_3": {
+"US": 1965
+},
+"usn_zuni": {
+"Australia": 1967,
+"NewZealand": 1970,
+"US": 1958
+}
+},
+"ran_a-4g_new": {
+"rnzaf_crv7": {
+"NewZealand": 1983
+},
+"rnzaf_lau-5003": {
+"NewZealand": 1985
+},
+"usn_aim-9b": {
+"Australia": 1960
+},
+"usn_mk-82": {
+"NewZealand": 1966
+},
+"usn_mk-82_snakeye": {
+"Australia": 1967,
+"NewZealand": 1970
+},
+"usn_mk-83": {
+"Australia": 1967,
+"NewZealand": 1966
+},
+"usn_tank_aero1d": {
+"Australia": 1967,
+"NewZealand": 1970
+},
+"usn_zuni": {
+"Australia": 1967,
+"NewZealand": 1970
+}
+},
+"ran_f-35b": {
+"raaf_agm-158a": {
+"Australia": 2009
+},
+"usn_aim-120d": {
+"Australia": 2019
+},
+"usn_aim-9x": {
+"Australia": 2009
+},
+"usn_gbu-12d": {
+"Australia": 2014
+},
+"usn_gbu-32v2": {
+"Australia": 2007
+}
+},
+"ran_f-35b_late": {
+"usn_aim-9x": {
+"Australia": 2009
+},
+"usn_gbu-12d": {
+"Australia": 2014
+},
+"usn_gbu-32v2": {
+"Australia": 2007
+},
+"usn_gbu-53": {
+"Australia": 2026
+},
+"usn_jsm": {
+"Australia": 2027
+}
+},
+"ran_mh-60r": {
+"usn_mk54_air": {
+"Australia": 2013
+},
+"usn_sh60_tank": {
+"Australia": 1988
+}
+},
+"ran_s-70b-2_seahawk": {
+"spa_agm-119b": {
+"Australia": 2001
+},
+"usn_mk46_mod5_air": {
+"Australia": 1995
+},
+"usn_sh60_tank": {
+"Australia": 1988
+}
+},
+"ran_sea_lynx_3": {
+"usn_mk46_mod5_air": {
+"Australia": 1995
+},
+"usn_tank_60gal_sh-2": {
+"Australia": 1995
+}
+},
+"ran_uh-60m": {
+"usn_sh60_tank": {
+"Australia": 1988
+}
+},
+"rcaf_cf-18": {
+"rcn_crv7_ap": {
+"Canada": 1979
+},
+"rcn_crv7_he": {
+"Canada": 1979
+},
+"rcn_pod_crv7_ap": {
+"Canada": 1978
+},
+"rcn_pod_crv7_he": {
+"Canada": 1978
+},
+"rn_mk13_1000lb": {
+"Canada": 1980
+},
+"usn_aim-7f": {
+"Canada": 1982
+},
+"usn_aim-7m": {
+"Canada": 1986
+},
+"usn_aim-9l": {
+"Canada": 1982
+},
+"usn_aim-9m": {
+"Canada": 1985
+},
+"usn_gbu-12": {
+"Canada": 1982
+},
+"usn_gbu-16": {
+"Canada": 1980
+},
+"usn_mk-82_snakeye": {
+"Canada": 1982
+},
+"usn_mk-83": {
+"Canada": 1980
+}
+},
+"rcaf_ch-124": {
+"rcn_mk43_air": {
+"Canada": 1958
+},
+"usn_mk44_air": {
+"Canada": 1963
+},
+"usn_mk46_air": {
+"Canada": 1975
+},
+"usn_mk46_mod5_air": {
+"Canada": 1995
+},
+"usn_ssq-53": {
+"Canada": 1978
+}
+},
+"rcaf_ch-124a": {
+"rcn_mk43_air": {
+"Canada": 1958
+},
+"usn_mk44_air": {
+"Canada": 1963
+},
+"usn_mk46_air": {
+"Canada": 1975
+},
+"usn_mk46_mod5_air": {
+"Canada": 1995
+},
+"usn_ssq-53": {
+"Canada": 1978
+}
+},
+"rcaf_cp-107_mk1": {
+"rcn_crv7_ap": {
+"Canada": 1979
+},
+"rcn_crv7_he": {
+"Canada": 1979
+},
+"rcn_mk30_air": {
+"Canada": 1958
+},
+"rcn_mk43_air": {
+"Canada": 1958
+},
+"rcn_pod_crv7_ap": {
+"Canada": 1978
+},
+"rcn_pod_crv7_he": {
+"Canada": 1978
+},
+"rn_mk13_1000lb": {
+"Canada": 1980
+},
+"usaf_m117": {
+"Canada": 1957
+},
+"usn_mk-83": {
+"Canada": 1980
+},
+"usn_mk44_air": {
+"Canada": 1963
+},
+"usn_mk46_air": {
+"Canada": 1975
+},
+"usn_mk46_mod5_air": {
+"Canada": 1995
+},
+"usn_ssq-53": {
+"Canada": 1978
+}
+},
+"rcaf_cp-107_mk1_early": {
+"rcn_crv7_ap": {
+"Canada": 1979
+},
+"rcn_crv7_he": {
+"Canada": 1979
+},
+"rcn_mk30_air": {
+"Canada": 1958
+},
+"rcn_mk43_air": {
+"Canada": 1958
+},
+"rcn_pod_crv7_ap": {
+"Canada": 1978
+},
+"rcn_pod_crv7_he": {
+"Canada": 1978
+},
+"rn_mk13_1000lb": {
+"Canada": 1980
+},
+"usaf_m117": {
+"Canada": 1957
+},
+"usn_mk-83": {
+"Canada": 1980
+},
+"usn_mk44_air": {
+"Canada": 1963
+},
+"usn_mk46_air": {
+"Canada": 1975
+},
+"usn_mk46_mod5_air": {
+"Canada": 1995
+},
+"usn_ssq-53": {
+"Canada": 1978
+}
+},
+"rcaf_cp-107_mk1_late": {
+"rcn_crv7_ap": {
+"Canada": 1979
+},
+"rcn_crv7_he": {
+"Canada": 1979
+},
+"rcn_mk30_air": {
+"Canada": 1958
+},
+"rcn_mk43_air": {
+"Canada": 1958
+},
+"rcn_pod_crv7_ap": {
+"Canada": 1978
+},
+"rcn_pod_crv7_he": {
+"Canada": 1978
+},
+"rn_mk13_1000lb": {
+"Canada": 1980
+},
+"usaf_m117": {
+"Canada": 1957
+},
+"usn_mk-83": {
+"Canada": 1980
+},
+"usn_mk44_air": {
+"Canada": 1963
+},
+"usn_mk46_air": {
+"Canada": 1975
+},
+"usn_mk46_mod5_air": {
+"Canada": 1995
+},
+"usn_ssq-53": {
+"Canada": 1978
+}
+},
+"rcaf_cp-107_mk2": {
+"rcn_crv7_ap": {
+"Canada": 1979
+},
+"rcn_crv7_he": {
+"Canada": 1979
+},
+"rcn_mk30_air": {
+"Canada": 1958
+},
+"rcn_mk43_air": {
+"Canada": 1958
+},
+"rcn_pod_crv7_ap": {
+"Canada": 1978
+},
+"rcn_pod_crv7_he": {
+"Canada": 1978
+},
+"rn_mk13_1000lb": {
+"Canada": 1980
+},
+"usaf_m117": {
+"Canada": 1957
+},
+"usn_mk-83": {
+"Canada": 1980
+},
+"usn_mk44_air": {
+"Canada": 1963
+},
+"usn_mk46_air": {
+"Canada": 1975
+},
+"usn_mk46_mod5_air": {
+"Canada": 1995
+},
+"usn_ssq-53": {
+"Canada": 1978
+}
+},
+"rcaf_cp-107_mk2_early": {
+"rcn_crv7_ap": {
+"Canada": 1979
+},
+"rcn_crv7_he": {
+"Canada": 1979
+},
+"rcn_mk30_air": {
+"Canada": 1958
+},
+"rcn_mk43_air": {
+"Canada": 1958
+},
+"rcn_pod_crv7_ap": {
+"Canada": 1978
+},
+"rcn_pod_crv7_he": {
+"Canada": 1978
+},
+"rn_mk13_1000lb": {
+"Canada": 1980
+},
+"usaf_m117": {
+"Canada": 1957
+},
+"usn_mk-83": {
+"Canada": 1980
+},
+"usn_mk44_air": {
+"Canada": 1963
+},
+"usn_mk46_air": {
+"Canada": 1975
+},
+"usn_mk46_mod5_air": {
+"Canada": 1995
+},
+"usn_ssq-53": {
+"Canada": 1978
+}
+},
+"rcaf_cp-107_mk2_late": {
+"rcn_crv7_ap": {
+"Canada": 1979
+},
+"rcn_crv7_he": {
+"Canada": 1979
+},
+"rcn_mk30_air": {
+"Canada": 1958
+},
+"rcn_mk43_air": {
+"Canada": 1958
+},
+"rcn_pod_crv7_ap": {
+"Canada": 1978
+},
+"rcn_pod_crv7_he": {
+"Canada": 1978
+},
+"rn_mk13_1000lb": {
+"Canada": 1980
+},
+"usaf_m117": {
+"Canada": 1957
+},
+"usn_mk-83": {
+"Canada": 1980
+},
+"usn_mk44_air": {
+"Canada": 1963
+},
+"usn_mk46_air": {
+"Canada": 1975
+},
+"usn_mk46_mod5_air": {
+"Canada": 1995
+},
+"usn_ssq-53": {
+"Canada": 1978
+}
+},
+"rcaf_cp-140_early": {
+"rcn_crv7_ap": {
+"Canada": 1979
+},
+"rcn_crv7_he": {
+"Canada": 1979
+},
+"rcn_pod_crv7_ap": {
+"Canada": 1978
+},
+"rcn_pod_crv7_he": {
+"Canada": 1978
+},
+"rn_mk13_1000lb": {
+"Canada": 1980
+},
+"usaf_m117": {
+"Canada": 1957
+},
+"usn_mk-83": {
+"Canada": 1980
+},
+"usn_mk44_air": {
+"Canada": 1963
+},
+"usn_mk46_air": {
+"Canada": 1975
+},
+"usn_mk46_mod5_air": {
+"Canada": 1995
+},
+"usn_ssq-53": {
+"Canada": 1978
+}
+},
+"rcaf_cp-140_late": {
+"rcn_crv7_ap": {
+"Canada": 1979
+},
+"rcn_crv7_he": {
+"Canada": 1979
+},
+"rcn_pod_crv7_ap": {
+"Canada": 1978
+},
+"rcn_pod_crv7_he": {
+"Canada": 1978
+},
+"rn_mk13_1000lb": {
+"Canada": 1980
+},
+"usaf_m117": {
+"Canada": 1957
+},
+"usn_gbu-12": {
+"Canada": 1982
+},
+"usn_gbu-16": {
+"Canada": 1980
+},
+"usn_mk-83": {
+"Canada": 1980
+},
+"usn_mk44_air": {
+"Canada": 1963
+},
+"usn_mk46_air": {
+"Canada": 1975
+},
+"usn_mk46_mod5_air": {
+"Canada": 1995
+},
+"usn_ssq-53": {
+"Canada": 1978
+}
+},
+"rcaf_cp-140a": {
+"rcn_crv7_ap": {
+"Canada": 1979
+},
+"rcn_crv7_he": {
+"Canada": 1979
+},
+"rcn_pod_crv7_ap": {
+"Canada": 1978
+},
+"rcn_pod_crv7_he": {
+"Canada": 1978
+}
+},
+"rcaf_ef-188b": {
+"rcn_crv7_ap": {
+"Canada": 1979
+},
+"rcn_crv7_he": {
+"Canada": 1979
+},
+"rcn_pod_crv7_ap": {
+"Canada": 1978
+},
+"rcn_pod_crv7_he": {
+"Canada": 1978
+},
+"usn_aim-9l": {
+"Canada": 1982
+},
+"usn_aim-9m": {
+"Canada": 1985
+}
+},
+"rcaf_ep-140b": {
+"rcn_crv7_ap": {
+"Canada": 1979
+},
+"rcn_crv7_he": {
+"Canada": 1979
+},
+"rcn_pod_crv7_ap": {
+"Canada": 1978
+},
+"rcn_pod_crv7_he": {
+"Canada": 1978
+}
+},
+"rn_frs1": {
+"usn_aim-9l": {
+"UK": 1982
+},
+"usn_mk-82_snakeye": {
+"UK": 1969
+}
+},
+"rn_hunter_ga11": {
+"fr_sneb": {
+"UK": 1967
+},
+"fr_type155_sneb": {
+"UK": 1967
+}
+},
+"rn_hunter_t8": {
+"fr_sneb": {
+"UK": 1967
+},
+"fr_type155_sneb": {
+"UK": 1967
+}
+},
+"rn_lynx_has2": {
+"gre_as12": {
+"Argentina": 1970,
+"Netherlands": 1966,
+"UK": 1968
+},
+"it_a-244s_air": {
+"Argentina": 1985
+},
+"rn_dc_mk11": {
+"UK": 1942
+},
+"rn_sea_skua": {
+"UK": 1982
+},
+"usn_mk44_air": {
+"Argentina": 1971,
+"France": 1963,
+"Netherlands": 1964,
+"UK": 1963
+},
+"usn_mk46_air": {
+"Netherlands": 1973,
+"UK": 1972
+},
+"wp_fueltank400_w": {
+"Argentina": 1978,
+"Denmark": 1980,
+"France": 1956,
+"Netherlands": 1966,
+"UK": 1963
+}
+},
+"rn_merlin_hm1": {
+"rn_ssq-926": {
+"UK": 2019
+}
+},
+"rn_merlin_hm2": {
+"rn_ssq-926": {
+"UK": 2019
+}
+},
+"rn_nimrod_mr1": {
+"rn_dc_mk11": {
+"UK": 1942
+},
+"usn_mk46_air": {
+"UK": 1972
+},
+"usn_ssq-41": {
+"UK": 1969
+}
+},
+"rn_nimrod_mr2": {
+"rn_dc_mk11": {
+"UK": 1942
+},
+"usn_mk46_air": {
+"UK": 1972
+},
+"usn_ssq-41": {
+"UK": 1969
+}
+},
+"rn_sea_king_has5": {
+"rn_dc_mk11": {
+"UK": 1942
+},
+"usn_mk44_air": {
+"UK": 1963
+},
+"usn_mk46_air": {
+"UK": 1972
+},
+"usn_ssq-41": {
+"UK": 1969
+}
+},
+"rn_sea_lynx_has3": {
+"rn_sea_skua": {
+"UK": 1982
+},
+"rn_ssq-963a": {
+"UK": 1982
+}
+},
+"rn_sea_lynx_mk8": {
+"rn_sea_skua": {
+"UK": 1982
+}
+},
+"rn_tsr2_s1": {
+"fr_sneb": {
+"UK": 1967
+},
+"fr_type155_sneb": {
+"UK": 1967
+},
+"tsr_martel_as37": {
+"UK": 1974
+}
+},
+"rn_wasp_has1": {
+"gre_as11": {
+"UK": 1971
+},
+"gre_as12": {
+"Netherlands": 1966,
+"NewZealand": 1973,
+"UK": 1968
+},
+"usn_mk44_air": {
+"Brazil": 1967,
+"Indonesia": 1971,
+"Netherlands": 1964,
+"NewZealand": 1966,
+"Philippines": 1965,
+"South_Africa": 1963,
+"UK": 1963
+},
+"wp_fueltank400_w": {
+"Brazil": 1966,
+"Indonesia": 1959,
+"Malaysia": 1988,
+"Netherlands": 1966,
+"NewZealand": 1966,
+"Philippines": 1971,
+"South_Africa": 1963,
+"UK": 1963
+}
+},
+"rn_wessex_has3": {
+"rn_dc_mk11": {
+"UK": 1942
+},
+"usn_mk44_air": {
+"UK": 1963
+},
+"usn_mk46_air": {
+"UK": 1972
+}
+},
+"rn_wessex_hu5": {
+"gre_as11": {
+"UK": 1971
+},
+"usn_hydra": {
+"UK": 2020
+}
+},
+"rnn_ah-12a": {
+"usn_mk44_air": {
+"Netherlands": 1964
+},
+"usn_mk46_air": {
+"Netherlands": 1973
+}
+},
+"rnn_sh-14b": {
+"usn_mk44_air": {
+"Netherlands": 1964
+},
+"usn_mk46_air": {
+"Netherlands": 1973
+},
+"usn_mk46_mod5_air": {
+"Netherlands": 1982
+}
+},
+"rnn_sh-14c": {
+"usn_mk44_air": {
+"Netherlands": 1964
+},
+"usn_mk46_air": {
+"Netherlands": 1973
+},
+"usn_mk46_mod5_air": {
+"Netherlands": 1982
+}
+},
+"rnzaf_a-4_kahu": {
+"rnzaf_crv7": {
+"NewZealand": 1983
+},
+"rnzaf_lau-5003": {
+"NewZealand": 1985
+},
+"usn_mk-82": {
+"NewZealand": 1966
+},
+"usn_mk-82_snakeye": {
+"NewZealand": 1970
+},
+"usn_mk-83": {
+"NewZealand": 1966
+},
+"usn_tank_aero1d": {
+"NewZealand": 1970
+}
+},
+"rnzaf_a-4gk": {
+"rnzaf_crv7": {
+"NewZealand": 1983
+},
+"rnzaf_lau-5003": {
+"NewZealand": 1985
+},
+"usn_mk-82": {
+"NewZealand": 1966
+},
+"usn_mk-82_snakeye": {
+"NewZealand": 1970
+},
+"usn_mk-83": {
+"NewZealand": 1966
+},
+"usn_tank_aero1d": {
+"NewZealand": 1970
+}
+},
+"rnzaf_a-4k": {
+"usn_mk-82": {
+"NewZealand": 1966
+},
+"usn_mk-82_snakeye": {
+"NewZealand": 1970
+},
+"usn_mk-83": {
+"NewZealand": 1966
+},
+"usn_tank_aero1d": {
+"NewZealand": 1970
+}
+},
+"rnzaf_p8": {
+"usn_mk54_air": {
+"NewZealand": 2022
+},
+"usn_ssq-101": {
+"NewZealand": 2010
+}
+},
+"rok_f15k": {
+"usaf_tank_610_f-15": {
+"South_Korea": 2005
+},
+"usn_aim-9x": {
+"South_Korea": 2006
+},
+"usn_gbu-12d": {
+"South_Korea": 2005
+}
+},
+"rok_f35a": {
+"usn_aim-9x": {
+"South_Korea": 2006
+},
+"usn_gbu-31v1": {
+"South_Korea": 2007
+},
+"usn_gbu-53": {
+"South_Korea": 2027
+}
+},
+"rok_f4e": {
+"usaf_aim-9j": {
+"South_Korea": 1974
+},
+"usaf_m118": {
+"South_Korea": 1969
+},
+"usaf_tank_370_f-4e": {
+"South_Korea": 1969
+},
+"usaf_tank_600_f-4e": {
+"South_Korea": 1969
+},
+"usn_aim-7e": {
+"South_Korea": 1979
+},
+"usn_aim-7f": {
+"South_Korea": 1989
+},
+"usn_aim-9b": {
+"South_Korea": 1958
+},
+"usn_aim-9m": {
+"South_Korea": 1998
+},
+"usn_mk-82": {
+"South_Korea": 1965
+},
+"usn_mk-82_snakeye": {
+"South_Korea": 1969
+}
+},
+"rok_f5e": {
+"usaf_m117": {
+"South_Korea": 1965
+},
+"usaf_tank_150_f-5": {
+"South_Korea": 1965
+},
+"usaf_tank_370_f-5": {
+"South_Korea": 1969
+},
+"usn_mk-82": {
+"South_Korea": 1965
+}
+},
+"rok_fa50": {
+"usn_aim-9m": {
+"South_Korea": 1998
+}
+},
+"rok_kf16": {
+"usn_aim-9x": {
+"South_Korea": 2006
+}
+},
+"rok_mh60": {
+"usn_mk54_air": {
+"South_Korea": 2022
+},
+"usn_sh60_tank": {
+"South_Korea": 2024
+},
+"usn_ssq-53f": {
+"South_Korea": 2024
+},
+"usn_ssq-62e": {
+"South_Korea": 2024
+},
+"usn_ssq-77": {
+"South_Korea": 1995
+}
+},
+"rok_mk99": {
+"usn_mk44_air": {
+"South_Korea": 1965
+},
+"usn_mk46_air": {
+"South_Korea": 1975
+},
+"usn_mk46_mod5_air": {
+"South_Korea": 1998
+}
+},
+"rok_mk99_a": {
+"usn_mk44_air": {
+"South_Korea": 1965
+},
+"usn_mk46_air": {
+"South_Korea": 1975
+},
+"usn_mk46_mod5_air": {
+"South_Korea": 1998
+}
+},
+"rok_p-3c": {
+"usn_mk-82": {
+"South_Korea": 1965
+},
+"usn_mk-83": {
+"South_Korea": 1995
+},
+"usn_mk44_air": {
+"South_Korea": 1965
+},
+"usn_mk46_air": {
+"South_Korea": 1975
+},
+"usn_mk46_mod5_air": {
+"South_Korea": 1998
+},
+"usn_rockeye": {
+"South_Korea": 1995
+},
+"usn_ssq-41": {
+"South_Korea": 1995
+},
+"usn_ssq-53": {
+"South_Korea": 1995
+},
+"usn_ssq-62": {
+"South_Korea": 1995
+}
+},
+"rsaf_lightning_f53": {
+"fr_sneb": {
+"Saudi": 1969
+},
+"lgt_2in_rocket": {
+"Saudi": 1969
+},
+"lgt_firestreak": {
+"Saudi": 1966
+},
+"lgt_red_top": {
+"Saudi": 1968
+},
+"lgt_rocket_pack": {
+"Saudi": 1968
+},
+"lgt_tank_260": {
+"Saudi": 1967
+}
+},
+"rsaf_tsr2_gr51": {
+"fr_sneb": {
+"Saudi": 1969
+},
+"usn_aim-9l": {
+"Saudi": 1982
+}
+},
+"sin_hunter_fga74": {
+"fr_sneb": {
+"Singapore": 1970
+},
+"hun_tank_100": {
+"Singapore": 1970
+},
+"hun_tank_230": {
+"Singapore": 1970
+}
+},
+"sin_hunter_t75": {
+"fr_sneb": {
+"Singapore": 1970
+},
+"hun_tank_100": {
+"Singapore": 1970
+},
+"hun_tank_230": {
+"Singapore": 1970
+}
+},
+"sov_be12": {
+"wp_at-1": {
+"Vietnam": 1981
+},
+"wp_plab-100": {
+"Vietnam": 1981
+},
+"wp_rgb-1": {
+"Vietnam": 1981
+}
+},
+"sov_il102": {
+"wp_b8m-1": {
+"Soviet": 1982
+}
+},
+"sov_il28": {
+"wp_fab-1500_m54": {
+"Algeria": 1964,
+"Czech": 1955,
+"DDR": 1959,
+"Egypt": 1955,
+"Vietnam": 1965
+},
+"wp_fab-250": {
+"Algeria": 1964,
+"Vietnam": 1964
+},
+"wp_fab-500_m54": {
+"Algeria": 1964,
+"Czech": 1955,
+"DDR": 1959,
+"Egypt": 1955,
+"Vietnam": 1965
+}
+},
+"sov_il28t": {
+"sov_il28_45-36nu": {
+"Indonesia": 1964,
+"Soviet": 1949
+}
+},
+"sov_m4": {
+"sov_m4_45-36nu": {
+"Soviet": 1949
+}
+},
+"sov_mi24d": {
+"sov_mi24d_9m17_twin": {
+"Soviet": 1973
+}
+},
+"sov_mi8tv": {
+"sov_mi8tv_9m17_twin": {
+"Soviet": 1973
+}
+},
+"sov_mig19s": {
+"pla_fueltank760": {
+"Bulgaria": 1957,
+"China": 1964,
+"Cuba": 1961,
+"Czech": 1958,
+"DDR": 1959,
+"Egypt": 1961,
+"Hungary": 1960,
+"Indonesia": 1961,
+"Iran": 1982,
+"Iraq": 1960,
+"North_Korea": 1962,
+"Pakistan": 1965,
+"Poland": 1957,
+"Romania": 1958,
+"Sudan": 1980,
+"Syria": 1958,
+"Vietnam": 1969
+},
+"wp_aa-2a": {
+"Bulgaria": 1963,
+"Iraq": 1964,
+"North_Korea": 1965,
+"Sudan": 1970,
+"Syria": 1967,
+"Vietnam": 1966
+},
+"wp_fab-250": {
+"Iran": 1982,
+"Pakistan": 1965,
+"Sudan": 1980,
+"Vietnam": 1964
+},
+"wp_s-5": {
+"Bulgaria": 1957,
+"China": 1958,
+"Cuba": 1962,
+"Czech": 1958,
+"DDR": 1959,
+"Egypt": 1966,
+"Hungary": 1964,
+"Indonesia": 1962,
+"Iran": 2001,
+"Iraq": 1980,
+"North_Korea": 1962,
+"Pakistan": 1965,
+"Poland": 1961,
+"Romania": 1962,
+"Sudan": 2008,
+"Syria": 1973,
+"Vietnam": 1965
+}
+},
+"sov_su25": {
+"wp_b8m-1": {
+"Soviet": 1982
+},
+"wp_fab-500": {
+"Czech": 1964
+},
+"wp_s-24": {
+"Czech": 1964
+},
+"wp_s-25": {
+"Czech": 1984
+}
+},
+"sov_su7bm": {
+"wp_fab-500": {
+"Czech": 1964
+},
+"wp_fueltank600_f": {
+"Czech": 1964,
+"Poland": 1964
+},
+"wp_rbk-250": {
+"Czech": 1964,
+"Poland": 1964
+},
+"wp_s-24": {
+"Czech": 1964,
+"Poland": 1964
+},
+"wp_s-5": {
+"Czech": 1958,
+"Poland": 1961
+}
+},
+"sov_su7bmk": {
+"wp_fab-250": {
+"Algeria": 1964,
+"India": 1968
+},
+"wp_fab-500": {
+"Algeria": 1971,
+"India": 1968,
+"Iraq": 1967,
+"North_Korea": 1963,
+"Syria": 1963
+},
+"wp_fueltank600_f": {
+"Algeria": 1971,
+"Egypt": 1966,
+"India": 1968,
+"Iraq": 1967,
+"North_Korea": 1971,
+"Syria": 1967
+},
+"wp_rbk-250": {
+"Algeria": 1971,
+"Egypt": 1966,
+"India": 1968,
+"Iraq": 1967,
+"North_Korea": 1971,
+"Syria": 1967
+},
+"wp_s-24": {
+"Algeria": 1968,
+"India": 1971,
+"Iraq": 1968,
+"North_Korea": 1968,
+"Syria": 1973
+},
+"wp_s-5": {
+"Egypt": 1966,
+"India": 1968,
+"Iraq": 1980,
+"North_Korea": 1962,
+"Syria": 1973
+}
+},
+"sov_su7um": {
+"wp_fab-500": {
+"Czech": 1964
+},
+"wp_fueltank600_f": {
+"Czech": 1964,
+"Poland": 1964
+},
+"wp_rbk-250": {
+"Czech": 1964,
+"Poland": 1964
+},
+"wp_s-24": {
+"Czech": 1964,
+"Poland": 1964
+},
+"wp_s-5": {
+"Czech": 1958,
+"Poland": 1961
+}
+},
+"sov_tu22b": {
+"wp_fab-1500_m54": {
+"Iraq": 1973,
+"Libya": 1977
+},
+"wp_fab-250": {
+"Libya": 1977
+},
+"wp_fab-500_m54": {
+"Iraq": 1962,
+"Libya": 1977
+},
+"wp_fab-9000_m54": {
+"Iraq": 1962,
+"Libya": 1977
+}
+},
+"sov_yak28p": {
+"wp_aa-3e": {
+"Soviet": 1975
+},
+"wp_aa-3f": {
+"Soviet": 1975
+}
+},
+"sp_ec_665_had-e": {
+"fr_sneb": {
+"Spain": 1975
+},
+"usn_hydra": {
+"Spain": 2026
+}
+},
+"spa_ab212": {
+"gre_as12": {
+"Spain": 1965
+},
+"usn_mk44_air": {
+"Spain": 1965
+},
+"usn_mk46_air": {
+"Spain": 1973
+}
+},
+"spa_ab212v1": {
+"gre_as12": {
+"Spain": 1965
+},
+"usn_mk44_air": {
+"Spain": 1965
+},
+"usn_mk46_air": {
+"Spain": 1973
+}
+},
+"spa_ah-1g": {
+"usn_hydra": {
+"Spain": 2026
+},
+"usn_zuni": {
+"Spain": 1976
+}
+},
+"spa_av-8a": {
+"usn_mk-82": {
+"Spain": 1965
+},
+"usn_mk-82_snakeye": {
+"Spain": 1976
+},
+"usn_mk-83": {
+"Spain": 1965
+},
+"usn_rockeye": {
+"Spain": 1970
+},
+"usn_zuni": {
+"Spain": 1976
+}
+},
+"spa_av-8b": {
+"spa_agm-65f": {
+"Spain": 1996
+},
+"spa_av-8b_gau12": {
+"Spain": 1987
+},
+"usn_gbu-12": {
+"Spain": 1987
+},
+"usn_mk-82_snakeye": {
+"Spain": 1976
+},
+"usn_mk-83": {
+"Spain": 1965
+},
+"usn_rockeye": {
+"Spain": 1970
+},
+"usn_zuni": {
+"Spain": 1976
+}
+},
+"spa_av-8b_plus": {
+"spa_agm-65f": {
+"Spain": 1996
+},
+"spa_av-8b_gau12": {
+"Spain": 1987
+},
+"usn_gbu-12": {
+"Spain": 1987
+},
+"usn_mk-82": {
+"Spain": 1965
+},
+"usn_mk-82_snakeye": {
+"Spain": 1976
+},
+"usn_mk-83": {
+"Spain": 1965
+},
+"usn_rockeye": {
+"Spain": 1970
+}
+},
+"spa_ef2000": {
+"spa_iris-t": {
+"Spain": 2007
+}
+},
+"spa_f-18a": {
+"spa_agm-65f": {
+"Spain": 1996
+},
+"spa_aim-9juli": {
+"Spain": 1996
+},
+"spa_bme-330": {
+"Spain": 1990
+},
+"spa_bmep-330": {
+"Spain": 1990
+},
+"usn_aim-7f": {
+"Spain": 1980
+},
+"usn_gbu-16": {
+"Spain": 1986
+},
+"usn_mk-84": {
+"Spain": 1986
+},
+"usn_rockeye": {
+"Spain": 1970
+}
+},
+"spa_f-18m": {
+"spa_agm-65f": {
+"Spain": 1996
+},
+"spa_aim-9juli": {
+"Spain": 1996
+},
+"spa_bme-330": {
+"Spain": 1990
+},
+"spa_bmep-330": {
+"Spain": 1990
+},
+"spa_iris-t": {
+"Spain": 2007
+},
+"usn_gbu-16": {
+"Spain": 1986
+},
+"usn_mk-84": {
+"Spain": 1986
+},
+"usn_rockeye": {
+"Spain": 1970
+}
+},
+"spa_f-4c": {
+"spa_bme-330": {
+"Spain": 1990
+},
+"spa_bmep-330": {
+"Spain": 1990
+},
+"usaf_aim-9j": {
+"Spain": 1980
+},
+"usaf_tank_370_f-4e": {
+"Spain": 1971
+},
+"usaf_tank_600_f-4e": {
+"Spain": 1971
+},
+"usn_aim-7e": {
+"Spain": 1972
+},
+"usn_hydra": {
+"Spain": 2026
+},
+"usn_rockeye": {
+"Spain": 1970
+}
+},
+"spa_f104g": {
+"usn_hydra": {
+"Spain": 2026
+},
+"usn_mk-82": {
+"Spain": 1965
+},
+"usn_mk-83": {
+"Spain": 1965
+}
+},
+"spa_f1c": {
+"fr_tank_1170_f1": {
+"Spain": 1975
+},
+"spa_aim-9juli": {
+"Spain": 1996
+},
+"spa_bme-330": {
+"Spain": 1990
+},
+"spa_bmep-330": {
+"Spain": 1990
+},
+"usaf_aim-9j": {
+"Spain": 1980
+},
+"usn_rockeye": {
+"Spain": 1970
+}
+},
+"spa_f1e": {
+"fr_super-530f": {
+"Spain": 1994
+},
+"fr_tank_1170_f1": {
+"Spain": 1975
+},
+"spa_aim-9juli": {
+"Spain": 1996
+},
+"spa_bme-330": {
+"Spain": 1990
+},
+"spa_bmep-330": {
+"Spain": 1990
+},
+"usn_rockeye": {
+"Spain": 1970
+}
+},
+"spa_md500": {
+"gre_as11": {
+"Spain": 1965
+},
+"usn_mk44_air": {
+"Spain": 1965
+},
+"usn_mk46_air": {
+"Spain": 1973
+}
+},
+"spa_mirage_iii": {
+"fr_r550": {
+"Argentina": 1981
+},
+"fr_tank_1170_f1": {
+"Argentina": 1972
+},
+"spa_bme-330": {
+"Spain": 1990
+},
+"usaf_aim-9j": {
+"Spain": 1980
+},
+"usn_hydra": {
+"Spain": 2026
+},
+"usn_rockeye": {
+"Spain": 1970
+}
+},
+"spa_p-3a": {
+"spa_bme-330": {
+"Spain": 1990
+},
+"spa_bmep-330": {
+"Spain": 1990
+},
+"usn_agm-84a": {
+"US": 1979
+},
+"usn_mk-82": {
+"Spain": 1965
+},
+"usn_mk-83": {
+"Spain": 1965
+},
+"usn_mk44_air": {
+"Spain": 1965
+},
+"usn_mk46_air": {
+"Spain": 1973
+},
+"usn_mk46_mod5_air": {
+"Japan": 1982
+},
+"usn_rockeye": {
+"Spain": 1970
+},
+"usn_ssq-41": {
+"Spain": 1973
+},
+"usn_ssq-53": {
+"Spain": 1973
+},
+"usn_zuni": {
+"Spain": 1976
+}
+},
+"spa_s-55": {
+"spa_mk43_mod3_air": {
+"Spain": 1957
+}
+},
+"spa_sh-3d": {
+"usn_mk44_air": {
+"Spain": 1965
+},
+"usn_mk46_air": {
+"Spain": 1973
+}
+},
+"spa_sh-3dv1": {
+"usn_mk44_air": {
+"Spain": 1965
+},
+"usn_mk46_air": {
+"Spain": 1973
+}
+},
+"spa_sh-60b": {
+"spa_ssq-53": {
+"Spain": 1973
+},
+"usn_mk46_air": {
+"Spain": 1973
+},
+"usn_mk46_mod5_air": {
+"Spain": 1991
+}
+},
+"spa_sh-60b_block1": {
+"spa_agm-114m": {
+"Spain": 2015
+},
+"spa_agm-119b": {
+"Spain": 2004
+},
+"spa_ssq-53": {
+"Spain": 1973
+},
+"usn_mk46_air": {
+"Spain": 1973
+},
+"usn_mk46_mod5_air": {
+"Spain": 1991
+}
+},
+"spa_sh-60bv1": {
+"spa_ssq-53": {
+"Spain": 1973
+},
+"usn_mk46_air": {
+"Spain": 1973
+},
+"usn_mk46_mod5_air": {
+"Spain": 1991
+}
+},
+"spa_sh-60bv1_block1": {
+"spa_agm-114m": {
+"Spain": 2015
+},
+"spa_agm-119b": {
+"Spain": 2004
+},
+"spa_ssq-53": {
+"Spain": 1973
+},
+"usn_mk46_air": {
+"Spain": 1973
+},
+"usn_mk46_mod5_air": {
+"Spain": 1991
+}
+},
+"sui_hunter_f58": {
+"hun_tank_100": {
+"Switzerland": 1958
+},
+"hun_tank_230": {
+"Switzerland": 1972
+},
+"usn_aim-9b": {
+"Switzerland": 1963
+}
+},
+"sui_hunter_t68": {
+"hun_tank_100": {
+"Switzerland": 1958
+},
+"hun_tank_230": {
+"Switzerland": 1972
+}
+},
+"swe_a32a": {
+"swe_lp_a_strikelight100_1": {
+"Sweden": 1956
+},
+"swe_lp_a_strikelight100_3": {
+"Sweden": 1956
+},
+"swe_lp_a_strikelightearly_1": {
+"Sweden": 1950
+},
+"swe_lp_a_strikelightearly_2": {
+"Sweden": 1950
+},
+"swe_lp_a_strikelightearly_3": {
+"Sweden": 1950
+},
+"swe_lp_a_strikelightearly_4": {
+"Sweden": 1950
+},
+"swe_lp_a_strikelightearly_5": {
+"Sweden": 1950
+},
+"swe_lp_a_strikelightearly_6": {
+"Sweden": 1950
+},
+"swe_lp_a_strikelightearly_7": {
+"Sweden": 1950
+},
+"swe_lp_a_strikelightearly_8": {
+"Sweden": 1950
+},
+"swe_lp_rb04c": {
+"Sweden": 1961
+},
+"swe_lp_rb04d": {
+"Sweden": 1969
+},
+"swe_rb04c": {
+"Sweden": 1961
+},
+"swe_rb04d": {
+"Sweden": 1969
+}
+},
+"swe_j29f": {
+"usn_aim-9b": {
+"Sweden": 1960
+}
+},
+"swe_j32b": {
+"swe_lp_rb24": {
+"Sweden": 1960
+},
+"usn_aim-9b": {
+"Sweden": 1960
+}
+},
+"swe_j35f": {
+"usaf_aim-9j": {
+"Sweden": 1977
+},
+"usn_aim-9b": {
+"Sweden": 1960
+}
+},
+"uae_m2k-9": {
+"usn_gbu-12": {
+"UAE": 1989
+},
+"usn_mk-82": {
+"UAE": 1989
+}
+},
+"uae_m2k-9_dad": {
+"usn_gbu-12": {
+"UAE": 1989
+},
+"usn_mk-82": {
+"UAE": 1989
+}
+},
+"uae_m2k_dad": {
+"fr_r550_magic_2": {
+"UAE": 1989
+},
+"usn_mk-82": {
+"UAE": 1989
+},
+"usn_mk-83": {
+"UAE": 1989
+},
+"usn_mk-84": {
+"UAE": 1989
+}
+},
+"uae_m2k_ead": {
+"fr_r550_magic_2": {
+"UAE": 1989
+},
+"usn_mk-82": {
+"UAE": 1989
+},
+"usn_mk-83": {
+"UAE": 1989
+},
+"usn_mk-84": {
+"UAE": 1989
+}
+},
+"uae_m2k_rad": {
+"fr_r550_magic_2": {
+"UAE": 1989
+}
+},
+"usaf_b-52d": {
+"usaf_m117": {
+"US": 1955
+}
+},
+"usaf_b-52g": {
+"usaf_m117": {
+"US": 1955
+},
+"usn_agm-84a": {
+"US": 1979
+}
+},
+"usaf_b29a": {
+"usaf_m117": {
+"US": 1955
+}
+},
+"usaf_c-130": {
+"usn_mer_mk82_6": {
+"US": 1964
+},
+"usn_mk-82": {
+"Iran": 1965,
+"UK": 1966
+}
+},
+"usaf_f-15a": {
+"usn_aim-7e4": {
+"US": 1975
+},
+"usn_aim-9m": {
+"US": 1983
+}
+},
+"usaf_f-15c": {
+"usn_aim-9m": {
+"US": 1983
+}
+},
+"usaf_f-4d": {
+"usaf_cbu-24": {
+"US": 1966
+},
+"usaf_m117": {
+"US": 1955
+},
+"usn_aim-7e4": {
+"US": 1975
+},
+"usn_aim-9b": {
+"US": 1956
+},
+"usn_aim-9m": {
+"US": 1983
+}
+},
+"usaf_f-4e": {
+"usaf_m118": {
+"US": 1955
+},
+"usn_aim-9b": {
+"US": 1956
+},
+"usn_aim-9m": {
+"US": 1983
+},
+"usn_mk-82_snakeye": {
+"US": 1964
+}
+},
+"usaf_f-5a": {
+"usaf_tank_150_f-5": {
+"Greece": 1965,
+"Netherlands": 1969,
+"Norway": 1966,
+"Philippines": 1965,
+"South_Vietnam": 1967,
+"Spain": 1970,
+"Turkey": 1965
+},
+"usaf_tank_150_f-5a": {
+"Greece": 1965,
+"Netherlands": 1969,
+"Norway": 1966,
+"Philippines": 1965,
+"South_Vietnam": 1967,
+"Spain": 1970,
+"Turkey": 1965
+},
+"usn_hydra": {
+"Greece": 1995,
+"Netherlands": 1996,
+"Philippines": 2017,
+"Spain": 2026,
+"Turkey": 1990,
+"US": 1986
+},
+"usn_mk-82": {
+"Norway": 1966,
+"Philippines": 1965,
+"Spain": 1965,
+"Turkey": 1965
+}
+},
+"usaf_f-5e": {
+"usaf_m117": {
+"Brazil": 1975,
+"Chile": 1976,
+"Indonesia": 1980,
+"Iran": 1965,
+"Jordan": 1974,
+"Malaysia": 1975,
+"Mexico": 1982,
+"Morocco": 1966,
+"RoC": 1958,
+"Saudi": 1972,
+"South_Korea": 1965,
+"Sudan": 1982,
+"Switzerland": 1978,
+"Thailand": 1966,
+"Tunisia": 1984,
+"US": 1955,
+"Vietnam": 1975
+},
+"usaf_tank_150_f-5": {
+"Brazil": 1975,
+"Chile": 1976,
+"Indonesia": 1980,
+"Iran": 1965,
+"Jordan": 1974,
+"Malaysia": 1975,
+"Mexico": 1982,
+"Morocco": 1966,
+"RoC": 1965,
+"Saudi": 1972,
+"South_Korea": 1965,
+"Sudan": 1982,
+"Switzerland": 1978,
+"Thailand": 1966,
+"Tunisia": 1984,
+"Vietnam": 1975
+},
+"usaf_tank_370_f-5": {
+"Brazil": 1975,
+"Chile": 1976,
+"Indonesia": 1980,
+"Iran": 1968,
+"Jordan": 1975,
+"Malaysia": 1975,
+"Mexico": 1982,
+"Morocco": 1981,
+"RoC": 1974,
+"Saudi": 1974,
+"South_Korea": 1969,
+"Sudan": 1982,
+"Switzerland": 1978,
+"Thailand": 1978,
+"Tunisia": 1984,
+"Vietnam": 1975
+},
+"usn_mk-82": {
+"Brazil": 1975,
+"Chile": 1976,
+"Indonesia": 1980,
+"Iran": 1965,
+"Jordan": 1974,
+"Malaysia": 1975,
+"Mexico": 1982,
+"Morocco": 1966,
+"RoC": 1965,
+"Saudi": 1972,
+"South_Korea": 1965,
+"Sudan": 1982,
+"Switzerland": 1962,
+"Thailand": 1966,
+"Tunisia": 1984,
+"Vietnam": 1975
+}
+},
+"usaf_f100d": {
+"usaf_cbu-24": {
+"US": 1966
+},
+"usaf_m117": {
+"US": 1955
+},
+"usn_aim-9b": {
+"US": 1956
+},
+"usn_hydra": {
+"US": 1986
+}
+},
+"usmc_ah-1t": {
+"usn_hydra": {
+"US": 1986
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usmc_ah-1w": {
+"usn_hydra": {
+"US": 1986
+}
+},
+"usmc_ah-1w_late": {
+"usn_hydra": {
+"US": 1986
+}
+},
+"usmc_ah-1z": {
+"usn_aim-9m": {
+"US": 1983
+},
+"usn_hydra": {
+"US": 1986
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usmc_av-8a": {
+"usaf_tank_230_av-8a": {
+"US": 1971
+},
+"usn_aim-9g": {
+"US": 1970
+},
+"usn_aim-9m": {
+"US": 1983
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usmc_av-8b+": {
+"usn_aim-9m": {
+"US": 1983
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usmc_f-35b": {
+"usn_agm-158b-2": {
+"US": 2024
+}
+},
+"usmc_f-35b_blk4": {
+"usn_agm-158b-2": {
+"US": 2024
+}
+},
+"usmc_uh-1y": {
+"usn_hydra": {
+"US": 1986
+}
+},
+"usn_a-4e": {
+"usn_aim-9b": {
+"US": 1956
+},
+"usn_mk-82_snakeye": {
+"US": 1964
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_a-4f": {
+"usn_aim-9b": {
+"US": 1956
+},
+"usn_mk-82_snakeye": {
+"US": 1964
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_a-6e": {
+"usn_agm-84a": {
+"US": 1979
+}
+},
+"usn_a-7e": {
+"usn_aim-9g": {
+"US": 1970
+},
+"usn_aim-9m": {
+"US": 1983
+},
+"usn_pod_aww-9": {
+"US": 1975
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_ad-5": {
+"usn_hydra": {
+"US": 1986
+},
+"usn_mk13": {
+"US": 1938
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_ad-5n": {
+"usn_hydra": {
+"US": 1986
+},
+"usn_mk13": {
+"US": 1938
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_ad-6": {
+"usn_hydra": {
+"US": 1986
+},
+"usn_mk13": {
+"US": 1938
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_ad-7": {
+"usn_hydra": {
+"US": 1986
+},
+"usn_mk13": {
+"US": 1938
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_f-14a": {
+"usn_aim-7e4": {
+"US": 1975
+},
+"usn_aim-9m": {
+"US": 1983
+}
+},
+"usn_f-14b": {
+"usn_aim-9m": {
+"US": 1983
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_f-35c_blk4": {
+"usn_agm-158b-2": {
+"US": 2024
+}
+},
+"usn_f-4j": {
+"usn_aim-7e4": {
+"US": 1975
+},
+"usn_aim-9g": {
+"US": 1970
+},
+"usn_aim-9m": {
+"US": 1983
+}
+},
+"usn_f-8a": {
+"usn_aim-9b": {
+"US": 1956
+}
+},
+"usn_f-8b": {
+"usn_aim-9b": {
+"US": 1956
+}
+},
+"usn_f-8c": {
+"usn_aim-9b": {
+"US": 1956
+}
+},
+"usn_f-8d": {
+"usn_aim-9b": {
+"US": 1956
+}
+},
+"usn_f-8e": {
+"usn_lau-33": {
+"US": 1964
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_f-8h": {
+"usn_lau-33": {
+"US": 1964
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_f-8j": {
+"usn_aim-9g": {
+"US": 1970
+},
+"usn_lau-33": {
+"US": 1964
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_f-8k": {
+"usn_aim-9g": {
+"US": 1970
+},
+"usn_lau-33": {
+"US": 1964
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_f-8l": {
+"usn_lau-33": {
+"US": 1964
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_f11f-1": {
+"usn_aim-9b": {
+"US": 1956
+},
+"usn_hydra": {
+"US": 1986
+}
+},
+"usn_f2h-2": {
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_f2h-3": {
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_f2h-4": {
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_f3h-2": {
+"usn_aim-9b": {
+"US": 1956
+},
+"usn_hydra": {
+"US": 1986
+}
+},
+"usn_f4d-1": {
+"f4d_aero6a": {
+"US": 1954
+},
+"f4d_aero7a": {
+"US": 1956
+},
+"usn_aim-9b": {
+"US": 1956
+}
+},
+"usn_f9f-2": {
+"usn_mk-81": {
+"Argentina": 1978
+},
+"usn_mk-83": {
+"Argentina": 1966
+},
+"usn_zuni": {
+"Argentina": 1972,
+"US": 1958
+}
+},
+"usn_f9f-5": {
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_f9f-6": {
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_f9f-8": {
+"usn_aim-9b": {
+"US": 1956
+},
+"usn_hydra": {
+"US": 1986
+}
+},
+"usn_f9f-8b": {
+"usn_aim-9b": {
+"US": 1956
+},
+"usn_hydra": {
+"US": 1986
+}
+},
+"usn_f9f-8t": {
+"usn_aim-9b": {
+"Argentina": 1966,
+"US": 1956
+},
+"usn_hydra": {
+"US": 1986
+},
+"usn_mk-83": {
+"Argentina": 1966
+}
+},
+"usn_fa-18a": {
+"usn_agm-84a": {
+"Australia": 1984,
+"Spain": 1990,
+"US": 1979
+},
+"usn_aim-7f": {
+"Canada": 1982,
+"Spain": 1980
+},
+"usn_aim-7m": {
+"Australia": 1988,
+"Canada": 1986
+},
+"usn_aim-9l": {
+"Australia": 1983,
+"Canada": 1982
+},
+"usn_aim-9m": {
+"Canada": 1985,
+"US": 1983
+},
+"usn_fa-18_tank_330": {
+"Australia": 1984,
+"Canada": 1982,
+"Spain": 1986
+},
+"usn_mk-82_snakeye": {
+"Australia": 1967,
+"Canada": 1982,
+"Spain": 1976,
+"US": 1964
+},
+"usn_mk-83": {
+"Australia": 1967,
+"Canada": 1980,
+"Spain": 1965
+},
+"usn_mk-84": {
+"Spain": 1986
+},
+"usn_pod_aww-9": {
+"US": 1975
+},
+"usn_rockeye": {
+"Canada": 1982,
+"Spain": 1970
+},
+"usn_walleye2": {
+"Australia": 1984,
+"Canada": 1982,
+"Spain": 1986
+},
+"usn_zuni": {
+"Australia": 1967,
+"Spain": 1976,
+"US": 1958
+}
+},
+"usn_fa-18a+": {
+"usn_pod_aww-9": {
+"US": 1975
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_fa-18c(n)": {
+"usn_aim-9m": {
+"US": 1983
+}
+},
+"usn_fa-18d": {
+"usn_aim-9m": {
+"US": 1983
+}
+},
+"usn_fa-18e": {
+"usn_agm-158b-2": {
+"US": 2024
+},
+"usn_agm-84a": {
+"US": 1979
+}
+},
+"usn_fa-18e_blk3": {
+"usn_agm-158b-2": {
+"US": 2024
+}
+},
+"usn_fa-18f": {
+"usn_agm-158b-2": {
+"US": 2024
+},
+"usn_agm-84a": {
+"US": 1979
+}
+},
+"usn_fa-18f_blk3": {
+"usn_agm-158b-2": {
+"US": 2024
+}
+},
+"usn_fa-18f_blk3c": {
+"usn_agm-158b-2": {
+"US": 2024
+}
+},
+"usn_mh-60r": {
+"usn_mk54_2_air": {
+"US": 2031
+}
+},
+"usn_mh-60r_p2": {
+"usn_mk54_2_air": {
+"US": 2031
+}
+},
+"usn_mh-60s": {
+"usn_hydra": {
+"US": 1986
+}
+},
+"usn_p-2h": {
+"it_a-244s_air": {
+"Argentina": 1985
+},
+"usn_mk44_air": {
+"Argentina": 1971,
+"Australia": 1965,
+"Canada": 1963,
+"France": 1963,
+"Japan": 1963,
+"Netherlands": 1964,
+"Portugal": 1967
+},
+"usn_ssq-41": {
+"Argentina": 1972
+},
+"usn_ssq-47": {
+"Argentina": 1972
+}
+},
+"usn_p-3c": {
+"usn_agm-84a": {
+"Australia": 1984,
+"US": 1979
+},
+"usn_agm-84d": {
+"Japan": 1990
+},
+"usn_mk-82": {
+"NewZealand": 1966,
+"Norway": 1966
+},
+"usn_mk-83": {
+"Australia": 1967,
+"Japan": 1981,
+"NewZealand": 1966,
+"Norway": 1969
+},
+"usn_mk44_air": {
+"Australia": 1965,
+"Japan": 1963,
+"NewZealand": 1966,
+"Norway": 1964
+},
+"usn_mk46_air": {
+"Japan": 1984,
+"NewZealand": 1972,
+"US": 1972
+},
+"usn_mk46_mod5_air": {
+"Australia": 1995,
+"Japan": 1982,
+"NewZealand": 1981,
+"Norway": 1981
+},
+"usn_mk54_dc": {
+"US": 1944
+},
+"usn_rockeye": {
+"Japan": 1981,
+"Norway": 1969
+},
+"usn_ssq-41": {
+"NewZealand": 1966,
+"Norway": 1989
+},
+"usn_ssq-53": {
+"Australia": 1978,
+"Norway": 1989
+},
+"usn_ssq-62": {
+"Norway": 1989
+}
+},
+"usn_p-8a": {
+"usn_ssq-101": {
+"US": 2010
+}
+},
+"usn_qh-50c": {
+"usn_mk46_air": {
+"US": 1972
+}
+},
+"usn_qh-50d": {
+"usn_mk44_air": {
+"Japan": 1963
+},
+"usn_mk46_air": {
+"Japan": 1984,
+"US": 1972
+}
+},
+"usn_s-2e": {
+"it_a-244s_air": {
+"Argentina": 1985
+},
+"usn_mk-81": {
+"Argentina": 1978
+},
+"usn_mk44_air": {
+"Argentina": 1971
+},
+"usn_mk54_dc": {
+"US": 1944
+},
+"usn_ssq-41": {
+"Argentina": 1972
+},
+"usn_ssq-47": {
+"Argentina": 1972
+},
+"usn_zuni": {
+"Argentina": 1972,
+"US": 1958
+}
+},
+"usn_s-3a": {
+"usn_mk46_air": {
+"US": 1972
+},
+"usn_mk54_dc": {
+"US": 1944
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_s-3b": {
+"usn_mk46_air": {
+"US": 1972
+},
+"usn_mk54_dc": {
+"US": 1944
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"usn_sh-2f": {
+"usn_mk46_air": {
+"US": 1972
+},
+"usn_mk54_dc": {
+"US": 1944
+}
+},
+"usn_sh-3h": {
+"usn_mk44_air": {
+"Iran": 1967
+},
+"usn_mk46_air": {
+"Iran": 1975,
+"US": 1972
+},
+"usn_mk54_dc": {
+"US": 1944
+},
+"usn_ssq-41": {
+"Iran": 1976
+},
+"usn_ssq-47": {
+"Iran": 1976
+},
+"usn_ssq-53": {
+"Iran": 1976
+}
+},
+"usn_sh-60b": {
+"usn_mk46_air": {
+"US": 1972
+},
+"usn_mk50_air": {
+"US": 1992
+}
+},
+"usn_sh-60b_late": {
+"usn_mk50_air": {
+"US": 1992
+},
+"usn_mk54_2_air": {
+"US": 2031
+}
+},
+"usn_sh-60f": {
+"usn_mk46_air": {
+"US": 1972
+},
+"usn_mk50_air": {
+"US": 1992
+}
+},
+"usn_v-19a": {
+"usn_mk54_dc": {
+"US": 1944
+},
+"usn_zuni": {
+"US": 1958
+}
+},
+"wp_ka-27": {
+"wp_as-20": {
+"Soviet": 2015
+}
+},
+"wp_lim-6": {
+"wp_fueltank400_w": {
+"DDR": 1957,
+"Poland": 1955
+},
+"wp_s-5": {
+"DDR": 1959,
+"Poland": 1961
+}
+},
+"wp_mi-14": {
+"wp_plab-100": {
+"DDR": 1965,
+"Poland": 1965
+},
+"wp_rbk-250": {
+"DDR": 1979,
+"Poland": 1964
+},
+"wp_rgb-1": {
+"DDR": 1979,
+"Poland": 1981
+},
+"wp_rgb-3": {
+"DDR": 1979,
+"Poland": 1981
+},
+"wp_s-5": {
+"DDR": 1959,
+"Poland": 1961
+}
+},
+"wp_mig-17": {
+"wp_fab-100": {
+"Algeria": 1964,
+"Cuba": 1963,
+"Vietnam": 1964
+},
+"wp_fab-250": {
+"Algeria": 1964,
+"Vietnam": 1964
+},
+"wp_fueltank400_w": {
+"Algeria": 1964,
+"Cuba": 1964,
+"Egypt": 1956,
+"Syria": 1957,
+"Vietnam": 1964
+},
+"wp_s-5": {
+"Cuba": 1962,
+"Egypt": 1966,
+"Syria": 1973,
+"Vietnam": 1965
+}
+},
+"wp_mig-17as": {
+"wp_fab-100": {
+"Cuba": 1963
+},
+"wp_fueltank400_w": {
+"Cuba": 1964
+},
+"wp_s-5": {
+"Cuba": 1962
+}
+},
+"wp_mig-17f": {
+"wp_fab-100": {
+"Algeria": 1964,
+"Cuba": 1963,
+"Vietnam": 1964
+},
+"wp_fab-250": {
+"Algeria": 1964,
+"Vietnam": 1964
+},
+"wp_fueltank400_w": {
+"Algeria": 1964,
+"Cuba": 1964,
+"Egypt": 1956,
+"Syria": 1957,
+"Vietnam": 1964
+},
+"wp_s-5": {
+"Cuba": 1962,
+"Egypt": 1966,
+"Syria": 1973,
+"Vietnam": 1965
+}
+},
+"wp_mig-21": {
+"wp_aa-2a": {
+"South_Yemen": 1972,
+"Syria": 1967,
+"Vietnam": 1966
+},
+"wp_aa-2c": {
+"Poland": 1980,
+"Vietnam": 1979
+},
+"wp_fab-100": {
+"Cuba": 1963,
+"South_Yemen": 1973,
+"Vietnam": 1964
+},
+"wp_fab-500": {
+"Cuba": 1963,
+"South_Yemen": 1973,
+"Syria": 1963,
+"Vietnam": 1965
+},
+"wp_fueltank450_w": {
+"Cuba": 1963,
+"DDR": 1962,
+"Egypt": 1962,
+"Poland": 1961,
+"South_Yemen": 1973,
+"Syria": 1963,
+"Vietnam": 1965
+},
+"wp_s-24": {
+"Cuba": 1976,
+"DDR": 1979,
+"Poland": 1964,
+"Syria": 1973,
+"Vietnam": 1979
+},
+"wp_s-5": {
+"Cuba": 1962,
+"DDR": 1959,
+"Egypt": 1966,
+"Poland": 1961,
+"Syria": 1973,
+"Vietnam": 1965
+}
+},
+"wp_mig-21bis": {
+"wp_aa-2a": {
+"North_Korea": 1965,
+"South_Yemen": 1972,
+"Syria": 1967,
+"Vietnam": 1966
+},
+"wp_aa-2c": {
+"Poland": 1980,
+"Vietnam": 1979
+},
+"wp_aa-2d": {
+"Cuba": 1976,
+"North_Korea": 1984,
+"Poland": 1979,
+"South_Yemen": 1980,
+"Syria": 1978,
+"Vietnam": 1979
+},
+"wp_fab-100": {
+"Cuba": 1963,
+"North_Korea": 1963,
+"South_Yemen": 1973,
+"Vietnam": 1964
+},
+"wp_fab-500": {
+"Cuba": 1963,
+"North_Korea": 1963,
+"South_Yemen": 1973,
+"Syria": 1963,
+"Vietnam": 1965
+},
+"wp_fueltank450_w": {
+"Cuba": 1963,
+"North_Korea": 1963,
+"Poland": 1961,
+"South_Yemen": 1973,
+"Syria": 1963,
+"Vietnam": 1965
+},
+"wp_s-24": {
+"Cuba": 1976,
+"North_Korea": 1968,
+"Poland": 1964,
+"Syria": 1973,
+"Vietnam": 1979
+},
+"wp_s-5": {
+"Cuba": 1962,
+"North_Korea": 1962,
+"Poland": 1961,
+"Syria": 1973,
+"Vietnam": 1965
+}
+},
+"wp_mig-21bis_lazur-m": {
+"wp_aa-2d": {
+"DDR": 1975
+},
+"wp_fueltank450_w": {
+"DDR": 1962
+},
+"wp_s-24": {
+"DDR": 1979
+},
+"wp_s-5": {
+"DDR": 1959
+}
+},
+"wp_mig-21bis_lazur-m_82": {
+"wp_fueltank450_w": {
+"DDR": 1962
+},
+"wp_s-24": {
+"DDR": 1979
+},
+"wp_s-5": {
+"DDR": 1959
+}
+},
+"wp_mig-21mf": {
+"wp_aa-2a": {
+"North_Korea": 1965,
+"South_Yemen": 1972,
+"Syria": 1967,
+"Vietnam": 1966
+},
+"wp_aa-2d": {
+"Cuba": 1976,
+"DDR": 1975,
+"Egypt": 1975,
+"North_Korea": 1984,
+"Poland": 1979,
+"South_Yemen": 1980,
+"Syria": 1978,
+"Vietnam": 1979
+},
+"wp_fab-100": {
+"Cuba": 1963,
+"North_Korea": 1963,
+"South_Yemen": 1973,
+"Vietnam": 1964
+},
+"wp_fab-500": {
+"Cuba": 1963,
+"North_Korea": 1963,
+"South_Yemen": 1973,
+"Syria": 1963,
+"Vietnam": 1965
+},
+"wp_fueltank450_w": {
+"Cuba": 1963,
+"DDR": 1962,
+"Egypt": 1962,
+"North_Korea": 1963,
+"Poland": 1961,
+"South_Yemen": 1973,
+"Syria": 1963,
+"Vietnam": 1965
+},
+"wp_s-24": {
+"Cuba": 1976,
+"DDR": 1979,
+"North_Korea": 1968,
+"Poland": 1964,
+"Syria": 1973,
+"Vietnam": 1979
+},
+"wp_s-5": {
+"Cuba": 1962,
+"DDR": 1959,
+"Egypt": 1966,
+"North_Korea": 1962,
+"Poland": 1961,
+"Syria": 1973,
+"Vietnam": 1965
+}
+},
+"wp_mig-21pfm": {
+"wp_aa-2a": {
+"North_Korea": 1965,
+"Syria": 1967,
+"Vietnam": 1966
+},
+"wp_aa-2d": {
+"Cuba": 1976,
+"DDR": 1975,
+"Egypt": 1975,
+"North_Korea": 1984,
+"Poland": 1979,
+"Syria": 1978,
+"Vietnam": 1979
+},
+"wp_fab-100": {
+"Cuba": 1963,
+"North_Korea": 1963,
+"Vietnam": 1964
+},
+"wp_fab-500": {
+"Cuba": 1963,
+"North_Korea": 1963,
+"Syria": 1963,
+"Vietnam": 1965
+},
+"wp_fueltank450_w": {
+"Cuba": 1963,
+"DDR": 1962,
+"Egypt": 1962,
+"North_Korea": 1963,
+"Poland": 1961,
+"Syria": 1963,
+"Vietnam": 1965
+},
+"wp_s-24": {
+"Cuba": 1976,
+"DDR": 1979,
+"North_Korea": 1968,
+"Poland": 1964,
+"Syria": 1973,
+"Vietnam": 1979
+},
+"wp_s-5": {
+"Cuba": 1962,
+"DDR": 1959,
+"Egypt": 1966,
+"North_Korea": 1962,
+"Poland": 1961,
+"Syria": 1973,
+"Vietnam": 1965
+}
+},
+"wp_mig-23a": {
+"wp_aa-11": {
+"Soviet": 1984
+},
+"wp_aa-7c": {
+"Soviet": 1981
+},
+"wp_aa-7d": {
+"Soviet": 1981
+},
+"wp_b8m-1": {
+"Soviet": 1982
+}
+},
+"wp_mig-23m": {
+"wp_aa-7c": {
+"Soviet": 1981
+},
+"wp_aa-7d": {
+"Soviet": 1981
+},
+"wp_b8m-1": {
+"Soviet": 1982
+}
+},
+"wp_mig-23mf": {
+"wp_aa-2d": {
+"Cuba": 1976,
+"DDR": 1975,
+"Libya": 1975,
+"Syria": 1978
+},
+"wp_aa-7a": {
+"Cuba": 1982,
+"DDR": 1978,
+"Iraq": 1981,
+"Libya": 1984,
+"Syria": 1978
+},
+"wp_aa-7b": {
+"Cuba": 1982,
+"DDR": 1978
+},
+"wp_aa-7c": {
+"Cuba": 1984,
+"Soviet": 1981
+},
+"wp_aa-7d": {
+"Cuba": 1984,
+"Soviet": 1981
+},
+"wp_b8m-1": {
+"Soviet": 1982
+},
+"wp_fab-500": {
+"Cuba": 1963,
+"Iraq": 1967,
+"Libya": 1975,
+"Syria": 1963
+},
+"wp_fueltank800_f": {
+"Cuba": 1972,
+"Iraq": 1973,
+"Libya": 1974,
+"Syria": 1971
+},
+"wp_fueltank800_w": {
+"Cuba": 1972,
+"Iraq": 1973,
+"Libya": 1974,
+"Syria": 1971
+},
+"wp_s-24": {
+"Cuba": 1976,
+"DDR": 1979,
+"Iraq": 1968,
+"Libya": 1977,
+"Syria": 1973
+},
+"wp_s-8": {
+"Cuba": 1989,
+"Iraq": 2014,
+"Libya": 2016,
+"Syria": 2013
+}
+},
+"wp_mig-23ml": {
+"wp_aa-7a": {
+"Cuba": 1982,
+"DDR": 1978,
+"Iraq": 1981,
+"Syria": 1978
+},
+"wp_aa-7b": {
+"Cuba": 1982,
+"DDR": 1978
+},
+"wp_aa-7c": {
+"Cuba": 1984,
+"Soviet": 1981
+},
+"wp_aa-7d": {
+"Cuba": 1984,
+"Soviet": 1981
+},
+"wp_aa-8": {
+"Syria": 1987
+},
+"wp_aa-8a": {
+"DDR": 1978,
+"Iraq": 1979,
+"Syria": 1982
+},
+"wp_b8m-1": {
+"Soviet": 1982
+},
+"wp_fab-500": {
+"Cuba": 1963,
+"Iraq": 1967,
+"Syria": 1963
+},
+"wp_fueltank800_f": {
+"Cuba": 1972,
+"Iraq": 1973,
+"Syria": 1971
+},
+"wp_fueltank800_w": {
+"Cuba": 1972,
+"Iraq": 1973,
+"Syria": 1971
+},
+"wp_s-24": {
+"Cuba": 1976,
+"DDR": 1979,
+"Iraq": 1968,
+"Syria": 1973
+},
+"wp_s-8": {
+"Cuba": 1989,
+"Iraq": 2014,
+"Syria": 2013
+}
+},
+"wp_mig-23mla": {
+"wp_aa-7a": {
+"DDR": 1978,
+"Libya": 1984
+},
+"wp_aa-7b": {
+"DDR": 1978
+},
+"wp_aa-7c": {
+"Soviet": 1981
+},
+"wp_aa-7d": {
+"Soviet": 1981
+},
+"wp_b8m-1": {
+"Soviet": 1982
+},
+"wp_fab-500": {
+"Libya": 1975
+},
+"wp_fueltank800_f": {
+"Libya": 1974
+},
+"wp_fueltank800_w": {
+"Libya": 1974
+},
+"wp_s-24": {
+"DDR": 1979,
+"Libya": 1977
+},
+"wp_s-8": {
+"Libya": 2016
+}
+},
+"wp_mig-23mld": {
+"wp_aa-11": {
+"Cuba": 1989,
+"DDR": 1988,
+"Soviet": 1984
+},
+"wp_aa-7c": {
+"Cuba": 1984,
+"Soviet": 1981
+},
+"wp_aa-7d": {
+"Cuba": 1984,
+"Soviet": 1981
+},
+"wp_b8m-1": {
+"Soviet": 1982
+},
+"wp_fab-500": {
+"Cuba": 1963
+},
+"wp_fueltank800_f": {
+"Cuba": 1972
+},
+"wp_fueltank800_w": {
+"Cuba": 1972
+},
+"wp_s-24": {
+"Cuba": 1976,
+"DDR": 1979
+},
+"wp_s-8": {
+"Cuba": 1989
+}
+},
+"wp_mig-23ms": {
+"wp_aa-2a": {
+"Iraq": 1964,
+"Syria": 1967
+},
+"wp_aa-2d": {
+"Libya": 1975,
+"Syria": 1978
+},
+"wp_b8m-1": {
+"Soviet": 1982
+},
+"wp_fab-500": {
+"Cuba": 1963,
+"Iraq": 1967,
+"Libya": 1975,
+"Syria": 1963
+},
+"wp_fueltank800_f": {
+"Cuba": 1972,
+"Iraq": 1973,
+"Libya": 1974,
+"Syria": 1971
+},
+"wp_fueltank800_w": {
+"Cuba": 1972,
+"Iraq": 1973,
+"Libya": 1974,
+"Syria": 1971
+},
+"wp_s-24": {
+"Cuba": 1976,
+"Iraq": 1968,
+"Libya": 1977,
+"Syria": 1973
+},
+"wp_s-8": {
+"Cuba": 1989,
+"Iraq": 2014,
+"Libya": 2016,
+"Syria": 2013
+}
+},
+"wp_mig-25p": {
+"wp_aa-6a": {
+"Iraq": 1980,
+"Libya": 1979
+},
+"wp_aa-6b": {
+"Iraq": 1980,
+"Libya": 1979
+}
+},
+"wp_mig-25pd": {
+"wp_aa-6c": {
+"Soviet": 1979
+},
+"wp_aa-6d": {
+"Soviet": 1979
+}
+},
+"wp_mig-25rb": {
+"wp_fab-500": {
+"Iraq": 1967,
+"Libya": 1975
+},
+"wp_tank_5280_mig-25": {
+"Iraq": 1980,
+"Libya": 1978
+}
+},
+"wp_mig-27": {
+"wp_b8m-1": {
+"Soviet": 1982
+}
+},
+"wp_mig-28": {
+"usaf_tank_150_f-5": {
+"Cuba": 1986,
+"Soviet": 1986
+},
+"usaf_tank_370_f-5": {
+"Cuba": 1986,
+"Soviet": 1986
+},
+"wp_aa-11": {
+"Cuba": 1989,
+"Soviet": 1984
+},
+"wp_fab-100": {
+"Cuba": 1963
+},
+"wp_fab-500": {
+"Cuba": 1963
+},
+"wp_rbk-250": {
+"Cuba": 1978
+}
+},
+"wp_su-15": {
+"wp_aa-3e": {
+"Soviet": 1975
+},
+"wp_aa-3f": {
+"Soviet": 1975
+}
+},
+"wp_su-24a": {
+"wp_b8m-1": {
+"Soviet": 1982
+}
+},
+"wp_su-24km": {
+"wp_b8m-1": {
+"Soviet": 1982
+}
+},
+"wp_su-24m": {
+"wp_b8m-1": {
+"Soviet": 1982
+}
+},
+"wp_su-27": {
+"wp_aa-11": {
+"Soviet": 1984
+}
+},
+"wp_su-27k": {
+"wp_aa-10d": {
+"Soviet": 1990
+},
+"wp_aa-11": {
+"Soviet": 1984
+},
+"wp_b8m-1": {
+"Soviet": 1982
+}
+},
+"wp_su-27km": {
+"wp_aa-11": {
+"Soviet": 1984
+},
+"wp_as-20": {
+"Soviet": 2015
+}
+},
+"wp_su-27ku": {
+"wp_aa-10d": {
+"Soviet": 1990
+},
+"wp_aa-11": {
+"Soviet": 1984
+},
+"wp_b8m-1": {
+"Soviet": 1982
+}
+},
+"wp_su-27kub": {
+"wp_aa-10d": {
+"Soviet": 1990
+},
+"wp_aa-11": {
+"Soviet": 1984
+}
+},
+"wp_su-27sm": {
+"su_kab-1500kr": {
+"Soviet": 1996
+},
+"wp_aa-10d": {
+"Soviet": 1990
+},
+"wp_aa-11": {
+"Soviet": 1984
+}
+},
+"wp_su-30m": {
+"wp_aa-10d": {
+"Soviet": 1990
+},
+"wp_aa-11": {
+"Soviet": 1984
+}
+},
+"wp_su-30mkk": {
+"su_aa-12": {
+"China": 2002
+},
+"wp_aa-10c": {
+"China": 1992
+},
+"wp_aa-10d": {
+"China": 2000,
+"Soviet": 1990
+},
+"wp_aa-11": {
+"China": 1992,
+"Soviet": 1984
+}
+},
+"wp_su-30sm": {
+"su_aa-12_1": {
+"Soviet": 2011
+},
+"su_aa-12_m": {
+"Soviet": 2025
+},
+"su_as-20": {
+"Soviet": 2015
+},
+"wp_aa-10d": {
+"Soviet": 1990
+},
+"wp_aa-11": {
+"Soviet": 1984
+}
+},
+"wp_su-33": {
+"wp_aa-10d": {
+"Soviet": 1990
+},
+"wp_aa-11": {
+"Soviet": 1984
+},
+"wp_b8m-1": {
+"Soviet": 1982
+}
+},
+"wp_su-35s": {
+"su_aa-12_1": {
+"Soviet": 2011
+},
+"su_aa-12_m": {
+"Soviet": 2025
+},
+"su_as-20": {
+"Soviet": 2015
+},
+"su_kh-35": {
+"Soviet": 2015
+},
+"su_kh-38": {
+"Soviet": 2015
+},
+"wp_aa-10c": {
+"China": 1992
+},
+"wp_aa-11": {
+"China": 1992,
+"Soviet": 1984
+}
+},
+"wp_su-47k": {
+"su_aa-12_m": {
+"Soviet": 2025
+},
+"su_as-20": {
+"Soviet": 2015
+},
+"su_kh-38": {
+"Soviet": 2015
+}
+},
+"wp_taifun": {
+"wp_aa-11": {
+"Soviet": 1984
+},
+"wp_b8m-1": {
+"Soviet": 1982
+}
+},
+"wp_taifun_ew": {
+"wp_aa-11": {
+"Soviet": 1984
+}
+},
+"wp_tu-16": {
+"wp_fab-500_m54": {
+"Egypt": 1955,
+"Iraq": 1962
+},
+"wp_fab-9000_m54": {
+"Egypt": 1962,
+"Iraq": 1962
+}
+},
+"wp_tu-16k": {
+"wp_as-2b": {
+"Soviet": 1979
+}
+},
+"wp_tu-22m2": {
+"wp_as-4c": {
+"Soviet": 1976
+}
+}
+}
+}

@@ -1,0 +1,7 @@
+file	designation	operator_code	mode	reason
+r2_01.tsv	Kh-31A1	RUS	drop	PHASE-B: hold (Kh-31A1 is a SIPRI label only)
+r2_02.tsv	Kh-58A	SUN	drop	PHASE-B: hold (SIPRI label, likely the base Kh-58)
+r2_02.tsv	Litening	ISR	drop	PHASE-B: superseded by r2_05's Litening ISR 1994 (decision 8)
+r2_04.tsv	Penguin Mk 2 Mod 7 (US designation AGM-119B)		compare	compare only: decision 14 sets the dates (1991/1993, not this line's 1994/1996)
+r2_04.tsv	AGM-65A Maverick with Maverick Alternate Warhead (Swedish conversion)	SWE	compare	compare only: decision 15 applies its confidence, basis and sources by corrections
+r2_04.tsv	Kh-29TE		compare	compare only: decision 15 applies its confidence, basis and sources by corrections

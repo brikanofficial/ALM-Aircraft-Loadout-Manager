@@ -1,0 +1,38 @@
+== kaf_lightning_f53k (English Electric Lightning pack; sheet layer workshop:3851695146)
+  W5S1 Left 4 kind=pylon pair=W5S2 bay=False | stock: fr_type155_sneb rn_mk13_1000lb | families(counts/rack): fr_type155_sneb[1] mk-13:bomb[1]
+  W2S1 Left 3 kind=tank pair=W2S2 bay=False | stock: lgt_tank_260 | families(counts/rack): lgt_tank_260[1]
+  W1S1 Left 2 kind=pylon pair=W1S2 bay=False | stock: DateBased_AAM lgt_firestreak lgt_red_top | families(counts/rack): lgt_firestreak[1]
+  W6S1 Left 1 kind=pylon pair=W6S2 bay=False | stock: lgt_rocket_pack | families(counts/rack): lgt_rocket_pack[1]
+  W6S2 Right 1 kind=pylon pair=W6S1 bay=False | stock: lgt_rocket_pack | families(counts/rack): lgt_rocket_pack[1]
+  W1S2 Right 2 kind=pylon pair=W1S1 bay=False | stock: DateBased_AAM lgt_firestreak lgt_red_top | families(counts/rack): lgt_firestreak[1]
+  W2S2 Right 3 kind=tank pair=W2S1 bay=False | stock: lgt_tank_260 | families(counts/rack): lgt_tank_260[1]
+  W5S2 Right 4 kind=pylon pair=W5S1 bay=False | stock: fr_type155_sneb rn_mk13_1000lb | families(counts/rack): fr_type155_sneb[1] mk-13:bomb[1]
+== raf_lightning_f2a (English Electric Lightning pack; sheet layer workshop:3851695146)
+  W1S1 Left 1 kind=pylon pair=W1S2 bay=False | stock: lgt_firestreak | families(counts/rack): lgt_firestreak[1]
+  W1S2 Right 1 kind=pylon pair=W1S1 bay=False | stock: lgt_firestreak | families(counts/rack): lgt_firestreak[1]
+== raf_lightning_f6 (English Electric Lightning pack; sheet layer workshop:3851695146)
+  W2S1 Left 2 kind=tank pair=W2S2 bay=False | stock: lgt_tank_260 | families(counts/rack): lgt_tank_260[1]
+  W1S1 Left 1 kind=pylon pair=W1S2 bay=False | stock: DateBased_AAM lgt_firestreak lgt_red_top | families(counts/rack): lgt_firestreak[1]
+  W1S2 Right 1 kind=pylon pair=W1S1 bay=False | stock: DateBased_AAM lgt_firestreak lgt_red_top | families(counts/rack): lgt_firestreak[1]
+  W2S2 Right 2 kind=tank pair=W2S1 bay=False | stock: lgt_tank_260 | families(counts/rack): lgt_tank_260[1]
+== raf_lightning_f6_dg (English Electric Lightning pack; sheet layer workshop:3851695146)
+  W2S1 Left 2 kind=tank pair=W2S2 bay=False | stock: lgt_tank_260 | families(counts/rack): lgt_tank_260[1]
+  W1S1 Left 1 kind=pylon pair=W1S2 bay=False | stock: DateBased_AAM lgt_firestreak lgt_red_top | families(counts/rack): lgt_firestreak[1]
+  W1S2 Right 1 kind=pylon pair=W1S1 bay=False | stock: DateBased_AAM lgt_firestreak lgt_red_top | families(counts/rack): lgt_firestreak[1]
+  W2S2 Right 2 kind=tank pair=W2S1 bay=False | stock: lgt_tank_260 | families(counts/rack): lgt_tank_260[1]
+== rsaf_lightning_f53 (English Electric Lightning pack; sheet layer workshop:3851695146)
+  W5S1 Left 4 kind=pylon pair=W5S2 bay=False | stock: fr_type155_sneb rn_mk13_1000lb | families(counts/rack): fr_type155_sneb[1] mk-13:bomb[1]
+  W2S1 Left 3 kind=tank pair=W2S2 bay=False | stock: lgt_tank_260 | families(counts/rack): lgt_tank_260[1]
+  W1S1 Left 2 kind=pylon pair=W1S2 bay=False | stock: DateBased_AAM lgt_firestreak lgt_red_top | families(counts/rack): lgt_firestreak[1]
+  W6S1 Left 1 kind=pylon pair=W6S2 bay=False | stock: lgt_rocket_pack | families(counts/rack): lgt_rocket_pack[1]
+  W6S2 Right 1 kind=pylon pair=W6S1 bay=False | stock: lgt_rocket_pack | families(counts/rack): lgt_rocket_pack[1]
+  W1S2 Right 2 kind=pylon pair=W1S1 bay=False | stock: DateBased_AAM lgt_firestreak lgt_red_top | families(counts/rack): lgt_firestreak[1]
+  W2S2 Right 3 kind=tank pair=W2S1 bay=False | stock: lgt_tank_260 | families(counts/rack): lgt_tank_260[1]
+  W5S2 Right 4 kind=pylon pair=W5S1 bay=False | stock: fr_type155_sneb rn_mk13_1000lb | families(counts/rack): fr_type155_sneb[1] mk-13:bomb[1]
+== usn_f4d-1 (Douglas F4D Skyray; sheet layer workshop:3854131005)
+  W1S4 Left 3 kind=pylon pair=W1S7 bay=False | stock: usn_aim-9b usn_lau-3a | families(counts/rack): usn_lau-3a[1] aim-9[1]
+  W1S3 Left 2 kind=pylon pair=W1S6 bay=False | stock: usn_aim-9b usn_lau-3a | families(counts/rack): usn_lau-3a[1] aim-9[1]
+  W1S2 Left 1 kind=pylon pair=W1S5 bay=False | stock: usn_lau-3a usn_tank_300_a-6 | families(counts/rack): usn_lau-3a[1] usn_tank_300_a-6[1]
+  W1S5 Right 1 kind=pylon pair=W1S2 bay=False | stock: usn_lau-3a usn_tank_300_a-6 | families(counts/rack): usn_lau-3a[1] usn_tank_300_a-6[1]
+  W1S6 Right 2 kind=pylon pair=W1S3 bay=False | stock: usn_aim-9b usn_lau-3a | families(counts/rack): usn_lau-3a[1] aim-9[1]
+  W1S7 Right 3 kind=pylon pair=W1S4 bay=False | stock: usn_aim-9b usn_lau-3a | families(counts/rack): usn_lau-3a[1] aim-9[1]

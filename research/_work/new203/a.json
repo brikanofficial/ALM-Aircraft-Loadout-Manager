@@ -1,0 +1,1087 @@
+{
+ "charts": {
+  "kaf_lightning_f53k": {
+   "airframe": "BAC Lightning F.53K",
+   "operator": "Kuwait Air Force",
+   "same_as": "",
+   "station_map": {},
+   "stations": {
+    "W5S1": {
+     "cleared": [
+      {
+       "store": "1,000 lb MC bomb Mk 10 (Type 114 ballistic tail)",
+       "family": "mk-13:bomb",
+       "kind": "bomb",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 472,
+       "rack_mass_kg": null,
+       "operator_scope": "KAF",
+       "status": "sourced",
+       "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53k/6/bac53k6-p2.pdf",
+       "language": "en",
+       "quote": "The 1000 lb bombs to which clearance relates are Mk.10's with Type 114 tail.",
+       "translation": "",
+       "note": "F.53K Pilot's Notes (A.L.5, Mar 1975): 2 bombs total, one per underwing pylon. KAF clears Mk 10 only; stock Mk 13 is the same 1,000 lb MC series. Mass is the per-bomb weight increment in the F.53 ODM."
+      },
+      {
+       "store": "540 lb retarded bomb",
+       "family": "",
+       "kind": "bomb",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 245,
+       "rack_mass_kg": null,
+       "operator_scope": "KAF",
+       "status": "sourced",
+       "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53k/6/bac53k6-p2.pdf",
+       "language": "en",
+       "quote": "Aircraft with two-inch rocket pack, 2 x 1000 lb ballistic bombs/540 lb retarded bombs.",
+       "translation": "",
+       "note": "Alternative to the 1,000 lb bomb in the same cleared configuration; the underwing-pylon speed limit names both bombs. Not offered by the mod; KAF only (not in RSAF notes). Nominal mass."
+      },
+      {
+       "store": "Matra 155 SNEB launcher (18 x 68 mm)",
+       "family": "fr_type155_sneb",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 182,
+       "rack_mass_kg": null,
+       "operator_scope": "KAF",
+       "status": "sourced",
+       "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53k/6/bac53k6-p2.pdf",
+       "language": "en",
+       "quote": "Matra launchers can mean full or empty.",
+       "translation": "",
+       "note": "Configs (j)/(k): two Matra launchers total, one per underwing pylon; SNEB HE/HC/practice limits given. Type 155 per Flight 1968. Mass = ODM increment (803 lb for two loaded launchers)."
+      },
+      {
+       "store": "Matra 155 SNEB launcher (18 x 68 mm)",
+       "family": "fr_type155_sneb",
+       "kind": "rocket",
+       "count": 2,
+       "rack": "twin side-by-side adapter (BAC proposal)",
+       "mass_each_kg": 182,
+       "rack_mass_kg": null,
+       "operator_scope": "BAC proposal for the developed F.53; KAF adoption unverified",
+       "status": "ai_lead",
+       "source": "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf",
+       "language": "en",
+       "quote": "On each underwing pylon can be carried two Matra launchers",
+       "translation": "",
+       "note": "Flight, 5 Sep 1968. Not in the KAF Pilot's Notes cleared configurations, which give 2 launchers total."
+      },
+      {
+       "store": "1,000 lb MC bomb",
+       "family": "mk-13:bomb",
+       "kind": "bomb",
+       "count": 2,
+       "rack": "side-by-side adapter (BAC proposal)",
+       "mass_each_kg": 472,
+       "rack_mass_kg": null,
+       "operator_scope": "BAC proposal; KAF adoption unverified",
+       "status": "ai_lead",
+       "source": "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf",
+       "language": "en",
+       "quote": "or six 1,000lb bombs",
+       "translation": "",
+       "note": "Six bombs imply two per underwing pylon plus one per overwing pylon. Not in the KAF Pilot's Notes."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 472,
+      "what": "one 1,000 lb bomb with Type 114 tail (ODM increment: rockets + two bombs 30,839 lb vs rockets + pylons only 28,760 lb)",
+      "status": "sourced",
+      "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53-55sa/11/bac53-55sa11-p0.pdf"
+     },
+     "limits": "No numeric pylon rating found. Pilot's Notes: one 1,000 lb (Mk 10) or 540 lb retarded bomb, or one Matra launcher, per underwing pylon. With underwing pylons max 0.9M. Bombs: 520 kt/0.9M, +0.5 to +3 g. Jettison: bombs 500 kt, Matra 300 kt. Asymmetric loads only in extreme necessity."
+    },
+    "W2S1": {
+     "cleared": [
+      {
+       "store": "260 imp gal overwing ferry tank",
+       "family": "lgt_tank_260",
+       "kind": "tank",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "F.53 (BAC ferry fit)",
+       "status": "sourced",
+       "source": "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf",
+       "language": "en",
+       "quote": "additional fuel for ferrying in two 260 gallon jettison-tanks mounted on overwing pylons",
+       "translation": "",
+       "note": "Ferry fit. Not among the KAF Pilot's Notes cleared take-off configurations. Fuel 2,080 lb (943 kg) per RAF AP; empty tank mass not found."
+      },
+      {
+       "store": "1,000 lb MC bomb (overwing, cartridge-ejected)",
+       "family": "mk-13:bomb",
+       "kind": "bomb",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 472,
+       "rack_mass_kg": null,
+       "operator_scope": "BAC proposal; KAF adoption unverified",
+       "status": "ai_lead",
+       "source": "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf",
+       "language": "en",
+       "quote": "the overwing pylons for the ferry tanks can also be used for weapons",
+       "translation": "",
+       "note": "BAC 1968: overwing bombs 'blown off' by cartridge links. Not in the KAF Pilot's Notes; not offered by the mod on this station."
+      },
+      {
+       "store": "Matra JL-100 SNEB rocket/fuel pod (18 x 68 mm + 50 imp gal)",
+       "family": "",
+       "kind": "rocket",
+       "count": 2,
+       "rack": "twin adapter (BAC proposal)",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "BAC proposal; KAF adoption unverified",
+       "status": "ai_lead",
+       "source": "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf",
+       "language": "en",
+       "quote": "the overwing pylons for the ferry tanks can also be used for weapons",
+       "translation": "",
+       "note": "Flight: two Matra launchers per overwing pylon, each also carrying 50 gal fuel (JL-100). Proposal only; not offered by the mod."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 943,
+      "what": "one 260 gal overwing tank, fuel only (2,080 lb AVTUR at 8.0 lb/gal); empty tank mass not found",
+      "status": "sourced",
+      "source": "https://scottbouch.com/mcfs/lightningt5t55/docs/ap101b-1003-5-6-15a-part1-chap-2-al2-nov84-fuel-system.pdf"
+     },
+     "limits": "No overwing stores in the KAF Pilot's Notes cleared configurations. RAF F.6 AP with overwing tanks: 525 kt/0.98M; with fuel 3.5 g below 475 kt, 3 g above."
+    },
+    "W1S1": {
+     "cleared": [
+      {
+       "store": "Firestreak",
+       "family": "lgt_firestreak",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 136,
+       "rack_mass_kg": null,
+       "operator_scope": "KAF",
+       "status": "sourced",
+       "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53k/6/bac53k6-p2.pdf",
+       "language": "en",
+       "quote": "In the event of a misfire with Firestreak missiles the missile fins may still operate.",
+       "translation": "",
+       "note": "KAF Pilot's Notes give Firestreak carriage, firing and jettison limits. Wikipedia lists Kuwait as an operator. Mass from Wikipedia."
+      },
+      {
+       "store": "Red Top",
+       "family": "lgt_firestreak",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 154,
+       "rack_mass_kg": null,
+       "operator_scope": "KAF",
+       "status": "sourced",
+       "source": "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf",
+       "language": "en",
+       "quote": "fit a twin Red Top pack as an alternative to Firestreak",
+       "translation": "",
+       "note": "KAF Pilot's Notes give Red Top firing limits (+0.5 to +4 g). Family assumed shared with stock lgt_red_top."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 154,
+      "what": "one Red Top (340 lb); pack structure not included",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Red_Top_(missile)"
+     },
+     "limits": "Missile firing: lesser of 650 kt/1.8M. Jettison 300 kt/0.7M (250 kt gear down). Single missile limited to 4 g."
+    },
+    "W6S1": {
+     "cleared": [
+      {
+       "store": "2-in rocket pack (twin retractable launchers, 44 x 2 in rockets)",
+       "family": "lgt_rocket_pack",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "KAF",
+       "status": "sourced",
+       "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53k/6/bac53k6-p2.pdf",
+       "language": "en",
+       "quote": "Aircraft with two-inch rocket pack",
+       "translation": "",
+       "note": "Rocket pack is in every KAF ground-attack configuration. 44 rockets per Flight 1968. It replaces the missile pack in the same bay."
+      }
+     ],
+     "heaviest": {
+      "load_kg": null,
+      "what": "2-in rocket pack (one launcher half); mass not found",
+      "status": "ai_lead",
+      "source": "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf"
+     },
+     "limits": "Rocket launchers extended: lesser of 650 kt/1.7M; no rapid rolling with launchers extended."
+    }
+   },
+   "searched": [
+    "Lightning F.53 overwing pylons 1,000 lb bombs Matra 155 SNEB rocket pods 44 2-inch rockets ventral pack",
+    "https://scottbouch.com/rtfm/manufacturer/ee-bac/53k/6/bac53k6-p2.pdf",
+    "https://scottbouch.com/rtfm/manufacturer/ee-bac/53-55sa/11/bac53-55sa11-p0.pdf",
+    "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf",
+    "https://www.pprune.org/9258754-post3.html",
+    "https://en.wikipedia.org/wiki/English_Electric_Lightning",
+    "https://www.lightningassociation.co.uk/F.52/3-T.54/5",
+    "https://en.wikipedia.org/wiki/Firestreak",
+    "https://en.wikipedia.org/wiki/Red_Top_(missile)"
+   ],
+   "summary": "KAF Pilot's Notes clear one 1,000 lb Mk 10 bomb, one 540 lb retarded bomb or one Matra launcher per underwing pylon, plus the 2-in rocket pack and Firestreak/Red Top; MTOW 42,000 lb. Twin underwing carriage and overwing weapons were BAC proposals only."
+  },
+  "raf_lightning_f2a": {
+   "airframe": "English Electric Lightning F.2A",
+   "operator": "Royal Air Force",
+   "same_as": "",
+   "station_map": {},
+   "stations": {
+    "W1S1": {
+     "cleared": [
+      {
+       "store": "Firestreak",
+       "family": "lgt_firestreak",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 136,
+       "rack_mass_kg": null,
+       "operator_scope": "RAF",
+       "status": "sourced",
+       "source": "https://www.lightningassociation.co.uk/f-2",
+       "language": "en",
+       "quote": "Two 30mm cannon plus two Firestreak AAMs or four 30mm cannon",
+       "translation": "",
+       "note": "F.2A was Firestreak-only (no Red Top per Thunder & Lightnings); no rocket pack on F.2/F.2A."
+      },
+      {
+       "store": "ADEN 30 mm gun pack (2 guns, replaces missile pack)",
+       "family": "",
+       "kind": "gun",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "RAF",
+       "status": "sourced",
+       "source": "https://www.lightningassociation.co.uk/f-2",
+       "language": "en",
+       "quote": "Two 30mm cannon plus two Firestreak AAMs or four 30mm cannon",
+       "translation": "",
+       "note": "Whole-pack alternative to both Firestreaks (both sides). Not offered by the mod. Mass not found."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 136,
+      "what": "one Firestreak (300 lb); pack structure not included",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Firestreak"
+     },
+     "limits": "No F.2A aircrew manual data accessed; no numeric rating found."
+    }
+   },
+   "searched": [
+    "\"Lightning F.2A\" overwing tanks OR \"overwing pylons\" Firestreak 610 gallon ventral tank RAF Germany conversion",
+    "Lightning F.2A overwing ferry tanks; Lightning F2A Firestreak maximum take-off weight",
+    "Lightning F Mk 2A aircrew manual maximum take-off weight",
+    "https://forum.warthunder.com/t/english-electric-lightning-f-2a-the-final-lightning/8338",
+    "https://airfighters.com/aircraft-data/english-electric-lightning-f2a",
+    "https://www.airfighters.com/aircraft-data/english-electric-lightning-f6",
+    "https://www.lightningassociation.co.uk/f-2",
+    "https://thunder-and-lightnings.co.uk/lightning/history.php",
+    "https://www.eelightningsig.uk/f2a-pilots-notes (not reachable)"
+   ],
+   "summary": "F.2A carried two Firestreaks or a 2-gun ADEN pack in the missile bay, with nose guns retained. It had no Red Top, no rocket pack and no overwing tank provision."
+  },
+  "raf_lightning_f6": {
+   "airframe": "English Electric Lightning F.6",
+   "operator": "Royal Air Force",
+   "same_as": "",
+   "station_map": {},
+   "stations": {
+    "W2S1": {
+     "cleared": [
+      {
+       "store": "260 imp gal overwing tank",
+       "family": "lgt_tank_260",
+       "kind": "tank",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "RAF",
+       "status": "sourced",
+       "source": "https://scottbouch.com/mcfs/lightningt5t55/docs/ap101b-1003-5-6-15a-part1-chap-2-al2-nov84-fuel-system.pdf",
+       "language": "en",
+       "quote": "in the case of the F Mk 6, in overwing tanks if fitted",
+       "translation": "",
+       "note": "AP Table 5: 2 x 260 gal, 2 x 2,080 lb AVTUR. Only empty tanks may be jettisoned. Empty tank mass not found."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 943,
+      "what": "one 260 gal overwing tank, fuel only (2,080 lb AVTUR); empty tank mass not found",
+      "status": "sourced",
+      "source": "https://scottbouch.com/mcfs/lightningt5t55/docs/ap101b-1003-5-6-15a-part1-chap-2-al2-nov84-fuel-system.pdf"
+     },
+     "limits": "AP 101B-1003,5&6-15A: with overwing tanks 525 kt/0.98M; g with fuel 3.5 g below 475 kt, 3 g above; empty 4 g/3.5 g."
+    },
+    "W1S1": {
+     "cleared": [
+      {
+       "store": "Firestreak",
+       "family": "lgt_firestreak",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 136,
+       "rack_mass_kg": null,
+       "operator_scope": "RAF",
+       "status": "sourced",
+       "source": "https://www.lightningassociation.co.uk/f-6",
+       "language": "en",
+       "quote": "Two Firestreak AAMs or two Red Top AAMs, plus two 30mm cannon",
+       "translation": "",
+       "note": "Guns are in the ventral pack, not this station."
+      },
+      {
+       "store": "Red Top",
+       "family": "lgt_firestreak",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 154,
+       "rack_mass_kg": null,
+       "operator_scope": "RAF",
+       "status": "sourced",
+       "source": "https://scottbouch.com/mcfs/lightningt5t55/docs/ap101b-1003-5-6-15a-part2-chap1-al2-nov84-airframe-limitations.pdf",
+       "language": "en",
+       "quote": "When winged Red Top missiles are carried, the limit is +4g",
+       "translation": "",
+       "note": "Family assumed shared with stock lgt_red_top."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 154,
+      "what": "one Red Top (340 lb)",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Red_Top_(missile)"
+     },
+     "limits": "Winged Red Top: +4 g except operational necessity. Single missile: 4 g, 650 kt/1.8M."
+    }
+   },
+   "searched": [
+    "scottbouch.com rtfm Lightning F.6 aircrew manual AP 101B-10006 overwing tanks stores limitations",
+    "Lightning F.6 overwing ferry tanks 260 gallon weight maximum take-off weight lb aircrew manual F.2A",
+    "Lightning overwing tank 260 gallon empty weight; Lightning F.6 maximum take-off weight overwing ferry tanks",
+    "https://scottbouch.com/mcfs/lightningt5t55/docs/ap101b-1003-5-6-15a-part2-chap1-al2-nov84-airframe-limitations.pdf",
+    "https://scottbouch.com/mcfs/lightningt5t55/docs/ap101b-1003-5-6-15a-part1-chap-2-al2-nov84-fuel-system.pdf",
+    "https://www.lightningassociation.co.uk/f-6",
+    "https://en.wikipedia.org/wiki/English_Electric_Lightning"
+   ],
+   "summary": "In RAF service the F.6 carried only Firestreak or Red Top on the fuselage pack and 260 gal ferry tanks on the overwing pylons. Max takeoff AUW 45,750 lb per the official Aircrew Manual."
+  },
+  "raf_lightning_f6_dg": {
+   "same_as": "raf_lightning_f6"
+  },
+  "rsaf_lightning_f53": {
+   "airframe": "BAC Lightning F.53",
+   "operator": "Royal Saudi Air Force",
+   "same_as": "",
+   "station_map": {},
+   "stations": {
+    "W5S1": {
+     "cleared": [
+      {
+       "store": "1,000 lb MC bomb Mk 10 or Mk 13-19 (Type 114 ballistic tail)",
+       "family": "mk-13:bomb",
+       "kind": "bomb",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 472,
+       "rack_mass_kg": null,
+       "operator_scope": "RSAF",
+       "status": "sourced",
+       "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+       "language": "en",
+       "quote": "Aircraft with 2-inch rocket pack and two 1,000 Ib bombs.",
+       "translation": "",
+       "note": "BAC 53-(SA)-6 Pilot's Notes (Issue 2, Dec 1983): two bombs total, one per underwing pylon. Wikipedia reports RSAF ground attack with rockets and bombs in the South Yemen border fighting. Mass = ODM increment."
+      },
+      {
+       "store": "Matra 155 SNEB launcher (18 x 68 mm)",
+       "family": "fr_type155_sneb",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 182,
+       "rack_mass_kg": null,
+       "operator_scope": "RSAF",
+       "status": "sourced",
+       "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+       "language": "en",
+       "quote": "Aircraft with 2-inch rocket pack and two Matra launchers.",
+       "translation": "",
+       "note": "Two launchers total, one per underwing pylon. Mass = ODM increment (803 lb for two)."
+      },
+      {
+       "store": "Matra 155 SNEB launcher (18 x 68 mm)",
+       "family": "fr_type155_sneb",
+       "kind": "rocket",
+       "count": 2,
+       "rack": "twin side-by-side adapter (BAC proposal)",
+       "mass_each_kg": 182,
+       "rack_mass_kg": null,
+       "operator_scope": "BAC proposal; RSAF adoption unverified",
+       "status": "ai_lead",
+       "source": "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf",
+       "language": "en",
+       "quote": "On each underwing pylon can be carried two Matra launchers",
+       "translation": "",
+       "note": "Wikipedia also says four SNEB pods. Pilot's Notes and ODM weights show 2 launchers total."
+      },
+      {
+       "store": "1,000 lb MC bomb",
+       "family": "mk-13:bomb",
+       "kind": "bomb",
+       "count": 2,
+       "rack": "side-by-side adapter (BAC proposal)",
+       "mass_each_kg": 472,
+       "rack_mass_kg": null,
+       "operator_scope": "BAC proposal; RSAF adoption unverified",
+       "status": "ai_lead",
+       "source": "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf",
+       "language": "en",
+       "quote": "or six 1,000lb bombs",
+       "translation": "",
+       "note": "Six-bomb proposal implies two per underwing pylon. Not in RSAF Pilot's Notes."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 472,
+      "what": "one 1,000 lb bomb with Type 114 tail (ODM increment 2,079 lb for two)",
+      "status": "sourced",
+      "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53-55sa/11/bac53-55sa11-p0.pdf"
+     },
+     "limits": "No numeric pylon rating found. Pilot's Notes: one 1,000 lb bomb or one Matra launcher per underwing pylon. Bombs 520 kt/0.9M, +0.5 to +3 g. Jettison: bombs 500 kt, Matra 300 kt. Asymmetric loads only in extreme necessity."
+    },
+    "W2S1": {
+     "cleared": [
+      {
+       "store": "260 imp gal overwing ferry tank",
+       "family": "lgt_tank_260",
+       "kind": "tank",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "RSAF (ferry)",
+       "status": "sourced",
+       "source": "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf",
+       "language": "en",
+       "quote": "additional fuel for ferrying in two 260 gallon jettison-tanks mounted on overwing pylons",
+       "translation": "",
+       "note": "RSAF ODM mentions overwing fuel tanks, but they are not in the Pilot's Notes cleared take-off configurations. Fuel 943 kg; empty tank mass not found."
+      },
+      {
+       "store": "1,000 lb MC bomb (overwing, cartridge-ejected)",
+       "family": "mk-13:bomb",
+       "kind": "bomb",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 472,
+       "rack_mass_kg": null,
+       "operator_scope": "BAC proposal; RSAF adoption unverified",
+       "status": "ai_lead",
+       "source": "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf",
+       "language": "en",
+       "quote": "the overwing pylons for the ferry tanks can also be used for weapons",
+       "translation": "",
+       "note": "Not in RSAF Pilot's Notes (Dec 1983). Not offered by the mod on this station."
+      },
+      {
+       "store": "Matra JL-100 SNEB rocket/fuel pod (18 x 68 mm + 50 imp gal)",
+       "family": "",
+       "kind": "rocket",
+       "count": 2,
+       "rack": "twin adapter (BAC proposal)",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "BAC proposal; RSAF adoption unverified",
+       "status": "ai_lead",
+       "source": "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf",
+       "language": "en",
+       "quote": "the overwing pylons for the ferry tanks can also be used for weapons",
+       "translation": "",
+       "note": "Wikipedia: BAC proposed JL-100 pods for overwing carriage. Not in RSAF Pilot's Notes."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 943,
+      "what": "one 260 gal overwing tank, fuel only (2,080 lb AVTUR); empty tank mass not found",
+      "status": "sourced",
+      "source": "https://scottbouch.com/mcfs/lightningt5t55/docs/ap101b-1003-5-6-15a-part1-chap-2-al2-nov84-fuel-system.pdf"
+     },
+     "limits": "No overwing stores in RSAF Pilot's Notes cleared configurations. RAF F.6 AP with overwing tanks: 525 kt/0.98M."
+    },
+    "W1S1": {
+     "cleared": [
+      {
+       "store": "Firestreak",
+       "family": "lgt_firestreak",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 136,
+       "rack_mass_kg": null,
+       "operator_scope": "RSAF",
+       "status": "sourced",
+       "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+       "language": "en",
+       "quote": "Aircraft with two Firestreak missiles.",
+       "translation": "",
+       "note": ""
+      },
+      {
+       "store": "Red Top",
+       "family": "lgt_firestreak",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 154,
+       "rack_mass_kg": null,
+       "operator_scope": "RSAF",
+       "status": "sourced",
+       "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+       "language": "en",
+       "quote": "Aircraft with two Red Top missiles.",
+       "translation": "",
+       "note": "A single wingless Red Top is not permitted. Family assumed shared with stock lgt_red_top."
+      },
+      {
+       "store": "Reconnaissance pack (5 x Vinten Type 360 70 mm cameras)",
+       "family": "",
+       "kind": "pod",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "RSAF",
+       "status": "sourced",
+       "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+       "language": "en",
+       "quote": "Aircraft with reconnaissance pack.",
+       "translation": "",
+       "note": "Equipment, not a weapon. Replaces the missile or rocket pack (whole bay). Not offered by the mod. Not in the KAF notes."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 154,
+      "what": "one Red Top (340 lb)",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Red_Top_(missile)"
+     },
+     "limits": "Firestreak firing: lesser of 650 kt/1.8M, +0.5 to +3 g. Red Top: 550 kt below 10,000 ft, +0.5 to +4 g. Jettison 300 kt/0.7M."
+    },
+    "W6S1": {
+     "cleared": [
+      {
+       "store": "2-in rocket pack (twin retractable launchers, 44 x 2 in rockets)",
+       "family": "lgt_rocket_pack",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "RSAF",
+       "status": "sourced",
+       "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+       "language": "en",
+       "quote": "Aircraft with 2-inch rocket pack and underwing pylons only.",
+       "translation": "",
+       "note": "44 rockets per Flight 1968. Replaces the missile pack in the same bay."
+      }
+     ],
+     "heaviest": {
+      "load_kg": null,
+      "what": "2-in rocket pack (one launcher half); mass not found",
+      "status": "ai_lead",
+      "source": "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf"
+     },
+     "limits": "2-in rockets air-to-ground: max 0.9M, +0.5 to +3 g; no rapid rolling with launchers extended."
+    }
+   },
+   "searched": [
+    "Lightning F.53 overwing pylons 1,000 lb bombs Matra 155 SNEB rocket pods 44 2-inch rockets ventral pack",
+    "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+    "https://scottbouch.com/rtfm/manufacturer/ee-bac/53-55sa/11/bac53-55sa11-p0.pdf",
+    "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf",
+    "https://www.pprune.org/9258754-post3.html",
+    "https://en.wikipedia.org/wiki/English_Electric_Lightning",
+    "https://www.lightningassociation.co.uk/F.52/3-T.54/5",
+    "https://en.wikipedia.org/wiki/Firestreak",
+    "https://en.wikipedia.org/wiki/Red_Top_(missile)"
+   ],
+   "summary": "RSAF Pilot's Notes clear one 1,000 lb Mk 10/Mk 13-19 bomb or one Matra launcher per underwing pylon, plus the 2-in rocket pack, Firestreak/Red Top and a recce pack; MTOW 42,000 lb. Twin carriage and overwing weapons were BAC proposals only."
+  },
+  "usn_f4d-1": {
+   "airframe": "Douglas F4D-1 Skyray",
+   "operator": "US Navy / USMC",
+   "same_as": "",
+   "station_map": {},
+   "stations": {
+    "W1S2": {
+     "cleared": [
+      {
+       "store": "Aero 1A 300 US gal drop tank",
+       "family": "usn_tank_300_a-6",
+       "kind": "tank",
+       "count": 1,
+       "rack": "Aero 7A ejector rack",
+       "mass_each_kg": 1013,
+       "rack_mass_kg": 41,
+       "operator_scope": "USN, USMC",
+       "status": "sourced",
+       "source": "https://aahs-online.org/images/Navy_SAC/F4D-1.pdf",
+       "language": "en",
+       "quote": "External Tank - 300 Gal. (2) 388",
+       "translation": "",
+       "note": "SAC 1 Jul 1957: tank 194 lb, Aero 7A rack 90 lb. Full: 2,040 lb JP-5 (SAC summary) or 1,950 lb JP-4."
+      },
+      {
+       "store": "Aero 1A 150 US gal drop tank",
+       "family": "",
+       "kind": "tank",
+       "count": 1,
+       "rack": "Aero 61B rack or Aero 7A ejector rack",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN, USMC",
+       "status": "sourced",
+       "source": "https://aahs-online.org/images/Navy_SAC/F4D-1.pdf",
+       "language": "en",
+       "quote": "2-150 GAL. DROP TANKS (D.A.C. STORE)",
+       "translation": "",
+       "note": "Feb 1954 SAC; later SAC loading with 4 AIM-9 + 2 x 150 gal. Not offered by the mod. Empty tank mass not found."
+      },
+      {
+       "store": "Aero 7D 19-tube 2.75 in FFAR package",
+       "family": "usn_lau-3a",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "Aero 7A ejector rack",
+       "mass_each_kg": 177,
+       "rack_mass_kg": null,
+       "operator_scope": "USN, USMC",
+       "status": "sourced",
+       "source": "https://archive.org/stream/douglas-f-4-d-skyray/Douglas%20F4D%20Skyray_djvu.txt",
+       "language": "en",
+       "quote": "AERO 7A EJECTOR RACK ... OR AERO 7D ROCKET PACKAGE",
+       "translation": "",
+       "note": "Ginter reproduction of the Navy stores diagram. The stock LAU-3/A stands in for the later-designated 19-tube pod. Test aircraft also had pods replacing the tanks."
+      },
+      {
+       "store": "Aero 6 7-tube 2.75 in FFAR package",
+       "family": "",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "Aero 61B rack or Aero 7A ejector rack",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN, USMC",
+       "status": "sourced",
+       "source": "https://aahs-online.org/images/Navy_SAC/F4D-1.pdf",
+       "language": "en",
+       "quote": "2 Wing Fuel or rockets",
+       "translation": "",
+       "note": "Feb 1954 SAC rack table: center stations carry fuel or rockets (alternate 2 rocket containers). Not offered by the mod."
+      },
+      {
+       "store": "2,000 lb GP bomb",
+       "family": "",
+       "kind": "bomb",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 907,
+       "rack_mass_kg": null,
+       "operator_scope": "unverified",
+       "status": "ai_lead",
+       "source": "https://en.wikipedia.org/wiki/F4D_Skyray",
+       "language": "en",
+       "quote": "Bombs: 2 × 2,000 lb (907 kg) bombs",
+       "translation": "",
+       "note": "Seen only in a Wikipedia search excerpt. Station and clearance not in the SAC; Ginter says the Ford was not built for air-to-ground."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 1054,
+      "what": "one 300 gal Aero 1A tank full of JP-5 (2,040 lb) + tank 194 lb + Aero 7A rack 90 lb",
+      "status": "sourced",
+      "source": "https://aahs-online.org/images/Navy_SAC/F4D-1.pdf"
+     },
+     "limits": "No numeric pylon rating found. Center (wet) station on Aero 61B (early) or Aero 7A ejector rack; heaviest documented store is a full 300 gal tank."
+    },
+    "W1S3": {
+     "cleared": [
+      {
+       "store": "AAM-N-7 Sidewinder 1A (AIM-9B)",
+       "family": "aim-9",
+       "kind": "missile",
+       "count": 1,
+       "rack": "Aero 3A (X3A) launcher",
+       "mass_each_kg": 73,
+       "rack_mass_kg": 22,
+       "operator_scope": "USN, USMC",
+       "status": "sourced",
+       "source": "https://archive.org/stream/douglas-f-4-d-skyray/Douglas%20F4D%20Skyray_djvu.txt",
+       "language": "en",
+       "quote": "carry Sidewinder missiles on the inboard and outboard wing stations",
+       "translation": "",
+       "note": "OCR-cleaned quote. SAC 1 Jul 1957 'F4D-1 with Sidewinder': missile 160 lb, launcher 48.5 lb, pylon install 36.75 lb each; 4 missiles plus two 300 gal tanks."
+      },
+      {
+       "store": "Aero 7D 19-tube 2.75 in FFAR package",
+       "family": "usn_lau-3a",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "Aero 14B-2 rack or Aero 20A ejector rack",
+       "mass_each_kg": 177,
+       "rack_mass_kg": null,
+       "operator_scope": "USN, USMC",
+       "status": "sourced",
+       "source": "https://aahs-online.org/images/Navy_SAC/F4D-1.pdf",
+       "language": "en",
+       "quote": "Aero 14B 4 Wing 4-19 shot",
+       "translation": "",
+       "note": "Mass = SAC payload 1,558 lb for four pods."
+      },
+      {
+       "store": "Aero 6 7-tube 2.75 in FFAR package",
+       "family": "",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "Aero 14B-2 rack or Aero 20A ejector rack",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN, USMC",
+       "status": "sourced",
+       "source": "https://aahs-online.org/images/Navy_SAC/F4D-1.pdf",
+       "language": "en",
+       "quote": "4-7-Shot Rocket Packages",
+       "translation": "",
+       "note": "SAC 1957 loading: four 7-shot packages + two 300 gal tanks (25,582 lb). Not offered by the mod."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 177,
+      "what": "one 19-shot 2.75 in package (SAC payload 1,558 lb for four)",
+      "status": "sourced",
+      "source": "https://archive.org/stream/douglas-f-4-d-skyray/Douglas%20F4D%20Skyray_djvu.txt"
+     },
+     "limits": "No numeric pylon rating found. Aero 14B-2 rack (early aircraft) or Aero 20A ejector rack; Sidewinder on Aero 3A launcher."
+    },
+    "W1S4": {
+     "cleared": [
+      {
+       "store": "AAM-N-7 Sidewinder 1A (AIM-9B)",
+       "family": "aim-9",
+       "kind": "missile",
+       "count": 1,
+       "rack": "Aero 3A (X3A) launcher",
+       "mass_each_kg": 73,
+       "rack_mass_kg": 22,
+       "operator_scope": "USN, USMC",
+       "status": "sourced",
+       "source": "https://archive.org/stream/douglas-f-4-d-skyray/Douglas%20F4D%20Skyray_djvu.txt",
+       "language": "en",
+       "quote": "carry Sidewinder missiles on the inboard and outboard wing stations",
+       "translation": "",
+       "note": "OCR-cleaned quote. Masses from SAC 1 Jul 1957."
+      },
+      {
+       "store": "Aero 7D 19-tube 2.75 in FFAR package",
+       "family": "usn_lau-3a",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "Aero 14B-2 rack or Aero 20A ejector rack",
+       "mass_each_kg": 177,
+       "rack_mass_kg": null,
+       "operator_scope": "USN, USMC",
+       "status": "sourced",
+       "source": "https://aahs-online.org/images/Navy_SAC/F4D-1.pdf",
+       "language": "en",
+       "quote": "Aero 14B 4 Wing 4-19 shot",
+       "translation": "",
+       "note": ""
+      },
+      {
+       "store": "Aero 6 7-tube 2.75 in FFAR package",
+       "family": "",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "Aero 14B-2 rack or Aero 20A ejector rack",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN, USMC",
+       "status": "sourced",
+       "source": "https://aahs-online.org/images/Navy_SAC/F4D-1.pdf",
+       "language": "en",
+       "quote": "4-7-Shot Rocket Packages",
+       "translation": "",
+       "note": "Not offered by the mod."
+      },
+      {
+       "store": "AAM-N-3 Sparrow II",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "special Sparrow II rack",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "US Navy test aircraft BuNo 134763 (1956)",
+       "status": "sourced",
+       "source": "https://archive.org/stream/douglas-f-4-d-skyray/Douglas%20F4D%20Skyray_djvu.txt",
+       "language": "en",
+       "quote": "two special Sparrow II missile racks mounted outboard of the drop tanks",
+       "translation": "",
+       "note": "Test installation only, one missile per rack; never in service. Outboard station assumed to be W1S4. Not offered by the mod."
+      }
+     ],
+     "heaviest": {
+      "load_kg": 177,
+      "what": "one 19-shot 2.75 in package; Sparrow II mass not found",
+      "status": "sourced",
+      "source": "https://archive.org/stream/douglas-f-4-d-skyray/Douglas%20F4D%20Skyray_djvu.txt"
+     },
+     "limits": "No numeric pylon rating found. Aero 14B-2 or Aero 20A ejector rack; Sidewinder on Aero 3A launcher."
+    }
+   },
+   "searched": [
+    "F4D-1 standard aircraft characteristics",
+    "F4D-1 Skyray external stores stations Sidewinder",
+    "F4D-1 Skyray NATOPS flight manual stores",
+    "Skyray 300 gallon drop tank inboard station",
+    "https://aahs-online.org/images/Navy_SAC/F4D-1.pdf",
+    "https://archive.org/stream/douglas-f-4-d-skyray/Douglas%20F4D%20Skyray_djvu.txt",
+    "https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/f/f4d-skyray.html"
+   ],
+   "summary": "Tanks (150/300 gal) and rocket packages go on the center wet stations; Sidewinder on Aero 3A launchers and 7- or 19-shot packages go on the inboard/outboard stations, one store per station. Sparrow II was tested in 1956; no bomb clearance was verified."
+  }
+ },
+ "clearance": {
+  "kaf_lightning_f53k|540 lb retarded bomb": {
+   "cleared_from": 1975,
+   "never": false,
+   "until": 1977,
+   "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53k/6/bac53k6-p2.pdf",
+   "status": "sourced",
+   "operator": "Kuwait Air Force",
+   "quote": "2 x 1000 lb ballistic bombs/540 lb retarded bombs",
+   "translation": "",
+   "note": "On the A.L.5 (Mar 1975) page of the F.53K Pilot's Notes; the clearance may be earlier. KAF flew Lightnings until 1977 (Wikipedia)."
+  },
+  "kaf_lightning_f53k|Matra JL-100 SNEB rocket/fuel pod (18 x 68 mm + 50 imp gal)": {
+   "cleared_from": null,
+   "never": true,
+   "until": null,
+   "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53k/6/bac53k6-p2.pdf",
+   "status": "sourced",
+   "operator": "Kuwait Air Force",
+   "quote": "",
+   "translation": "",
+   "note": "Absent from the Pilot's Notes cleared take-off configurations (A.L.5, Mar 1975); BAC proposal only."
+  },
+  "kaf_lightning_f53k|1,000 lb MC bomb (overwing, cartridge-ejected)": {
+   "cleared_from": null,
+   "never": true,
+   "until": null,
+   "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53k/6/bac53k6-p2.pdf",
+   "status": "sourced",
+   "operator": "Kuwait Air Force",
+   "quote": "",
+   "translation": "",
+   "note": "Overwing carriage never listed; underwing carriage of the 1,000 lb Mk 10 is cleared."
+  },
+  "rsaf_lightning_f53|Reconnaissance pack (5 x Vinten Type 360 70 mm cameras)": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+   "status": "sourced",
+   "operator": "Royal Saudi Air Force",
+   "quote": "Aircraft with reconnaissance pack.",
+   "translation": "",
+   "note": "In Pilot's Notes Issue 2 (Dec 1983); offered by BAC in 1968 (Flight). First-use year not found."
+  },
+  "rsaf_lightning_f53|Matra JL-100 SNEB rocket/fuel pod (18 x 68 mm + 50 imp gal)": {
+   "cleared_from": null,
+   "never": true,
+   "until": null,
+   "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+   "status": "sourced",
+   "operator": "Royal Saudi Air Force",
+   "quote": "",
+   "translation": "",
+   "note": "Absent from cleared take-off configurations (Dec 1983); BAC proposal only."
+  },
+  "rsaf_lightning_f53|1,000 lb MC bomb (overwing, cartridge-ejected)": {
+   "cleared_from": null,
+   "never": true,
+   "until": null,
+   "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+   "status": "sourced",
+   "operator": "Royal Saudi Air Force",
+   "quote": "",
+   "translation": "",
+   "note": "Overwing carriage never listed; underwing carriage is cleared."
+  },
+  "raf_lightning_f2a|ADEN 30 mm gun pack (2 guns, replaces missile pack)": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://www.lightningassociation.co.uk/f-2",
+   "status": "sourced",
+   "operator": "Royal Air Force",
+   "quote": "Two 30mm cannon plus two Firestreak AAMs or four 30mm cannon",
+   "translation": "",
+   "note": "Option documented for the F.2A; first-use year not found."
+  },
+  "usn_f4d-1|Aero 1A 150 US gal drop tank": {
+   "cleared_from": 1956,
+   "never": false,
+   "until": null,
+   "source": "https://aahs-online.org/images/Navy_SAC/F4D-1.pdf",
+   "status": "sourced",
+   "operator": "US Navy / USMC",
+   "quote": "2-150 GAL. DROP TANKS (D.A.C. STORE)",
+   "translation": "",
+   "note": "In the Feb 1954 SAC; fleet deliveries began 1956 (Ginter, archive.org)."
+  },
+  "usn_f4d-1|Aero 6 7-tube 2.75 in FFAR package": {
+   "cleared_from": 1956,
+   "never": false,
+   "until": null,
+   "source": "https://aahs-online.org/images/Navy_SAC/F4D-1.pdf",
+   "status": "sourced",
+   "operator": "US Navy / USMC",
+   "quote": "4-7-Shot Rocket Packages",
+   "translation": "",
+   "note": "Primary rocket store in the 1954 SAC; VF(AW)-3 flew four 7-shot pods (Ginter)."
+  },
+  "usn_f4d-1|AAM-N-3 Sparrow II": {
+   "cleared_from": 1956,
+   "never": false,
+   "until": null,
+   "source": "https://archive.org/stream/douglas-f-4-d-skyray/Douglas%20F4D%20Skyray_djvu.txt",
+   "status": "sourced",
+   "operator": "US Navy (test)",
+   "quote": "two special Sparrow II missile racks mounted outboard of the drop tanks",
+   "translation": "",
+   "note": "Test programs ran Apr-Sep 1956; never in service. Year = first test, per the ALM never-in-service rule."
+  },
+  "usn_f4d-1|2,000 lb GP bomb": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://en.wikipedia.org/wiki/F4D_Skyray",
+   "status": "ai_lead",
+   "operator": "US Navy / USMC",
+   "quote": "Bombs: 2 × 2,000 lb (907 kg) bombs",
+   "translation": "",
+   "note": "Unverified; no SAC or NATOPS confirmation found."
+  }
+ },
+ "limits": [
+  {
+   "aircraft_file": "kaf_lightning_f53k",
+   "real_type_variant": "BAC Lightning F.53K (Kuwait)",
+   "mtow_kg": 19051,
+   "empty_weight_kg": 12719,
+   "max_external_load_kg": null,
+   "source_url": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53k/6/bac53k6-p2.pdf",
+   "confidence": "high",
+   "note": "MTOW 42,000 lb per F.53K Pilot's Notes (A.L.5, Mar 1975). Empty 28,041 lb per Lightning Association (F.6-equivalent). Full internal fuel + two 1,000 lb bombs = 41,096 lb (ODM), so overwing tanks + full fuel exceed MTOW."
+  },
+  {
+   "aircraft_file": "raf_lightning_f2a",
+   "real_type_variant": "English Electric Lightning F.2A (RAF)",
+   "mtow_kg": 18008,
+   "empty_weight_kg": 12565,
+   "max_external_load_kg": null,
+   "source_url": "https://forum.warthunder.com/t/english-electric-lightning-f-2a-the-final-lightning/8338",
+   "confidence": "low",
+   "note": "Max 39,700 lb from a forum post citing Bowman; the official AP 101B-1007-15 is not freely accessible. Empty 27,700 lb per Lightning Association (forum says 25,500 lb). No overwing tank provision."
+  },
+  {
+   "aircraft_file": "raf_lightning_f6",
+   "real_type_variant": "English Electric Lightning F.6 (RAF)",
+   "mtow_kg": 20752,
+   "empty_weight_kg": 12719,
+   "max_external_load_kg": null,
+   "source_url": "https://scottbouch.com/mcfs/lightningt5t55/docs/ap101b-1003-5-6-15a-part2-chap1-al2-nov84-airframe-limitations.pdf",
+   "confidence": "high",
+   "note": "AP 101B-1003,5&6-15A (AL2, Nov 1984): F Mk 6 max takeoff AUW 45,750 lb. The commonly quoted 41,700 lb excludes overwing tanks. Empty 28,041 lb per Lightning Association."
+  },
+  {
+   "aircraft_file": "raf_lightning_f6_dg",
+   "real_type_variant": "English Electric Lightning F.6 (RAF)",
+   "mtow_kg": 20752,
+   "empty_weight_kg": 12719,
+   "max_external_load_kg": null,
+   "source_url": "https://scottbouch.com/mcfs/lightningt5t55/docs/ap101b-1003-5-6-15a-part2-chap1-al2-nov84-airframe-limitations.pdf",
+   "confidence": "high",
+   "note": "Same airframe as raf_lightning_f6."
+  },
+  {
+   "aircraft_file": "rsaf_lightning_f53",
+   "real_type_variant": "BAC Lightning F.53 (Saudi Arabia)",
+   "mtow_kg": 19051,
+   "empty_weight_kg": 12719,
+   "max_external_load_kg": null,
+   "source_url": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+   "confidence": "high",
+   "note": "MTOW 42,000 lb per BAC 53-(SA)-6 Pilot's Notes (Issue 2, Dec 1983). Heaviest full-fuel ODM configuration 41,096 lb. Empty 28,041 lb per Lightning Association."
+  },
+  {
+   "aircraft_file": "usn_f4d-1",
+   "real_type_variant": "Douglas F4D-1 Skyray",
+   "mtow_kg": 12672,
+   "empty_weight_kg": 7268,
+   "max_external_load_kg": 2815,
+   "source_url": "https://aahs-online.org/images/Navy_SAC/F4D-1.pdf",
+   "confidence": "medium",
+   "note": "SAC: empty 16,024 lb; takeoff 27,116 lb with 4 AIM-9 + 2 x 300 gal. Heaviest SAC loading 27,937 lb (4 x 19-shot + 2 tanks; Ginter OCR); catapult design gross 23,051 lb. NHHC: up to 4,000 lb (1,814 kg) of ordnance. 2,815 kg = pods + full JP-5 tanks + racks in that loading."
+  },
+  {
+   "aircraft_file": "usaf_b29a",
+   "real_type_variant": "Boeing B-29A Superfortress",
+   "mtow_kg": 63503,
+   "empty_weight_kg": 32752,
+   "max_external_load_kg": null,
+   "source_url": "https://www.generalstaff.org/CDA/Air/B-29/B-29A_Superfortress_SAC_19-APR-1950.pdf",
+   "confidence": "high",
+   "note": "SAC 19 Apr 1950: empty 72,206 lb (actual), max takeoff 140,000 lb. Max bomb load 20,000 lb (9,072 kg), internal bays only."
+  },
+  {
+   "aircraft_file": "usaf_b47e",
+   "real_type_variant": "Boeing B-47E-IV Stratojet (heavyweight)",
+   "mtow_kg": 104326,
+   "empty_weight_kg": 36630,
+   "max_external_load_kg": null,
+   "source_url": "https://www.generalstaff.org/CDA/Air/B-47/B-47E-IV_Stratojet_SAC-AUG-1962.pdf",
+   "confidence": "medium",
+   "note": "Max takeoff 230,000 lb (E-IV SAC, Aug 1962; E-II is 200,000 lb). Empty 80,756 lb (est.) from the B-47E-II SAC because the E-IV empty line is illegible (E-IV basic 81,044 lb). Bombs internal: 18,000 lb design-load mission. External: two underwing drop tanks, 3,390 US gal total."
+  }
+ ],
+ "progress": "**Searched (main sources):** BAC Pilot's Notes Part 2 for the F.53K (Kuwait, A.L.5 Mar 1975) and F.53 (BAC 53-(SA)-6, Dec 1983); the RSAF F.53/T.55 Operating Data Manual; Flight International 5 Sep 1968; the RAF Lightning F.3/T.5/F.6 Aircrew Manual (AP 101B-1003,5&6-15A, limitations and fuel chapters); Lightning Association, Thunder & Lightnings, airfighters and Wikipedia; Navy SAC charts for the F4D-1 (1954, and the Jul 1957 Sidewinder supplement) on aahs-online; the Ginter Skyray book on archive.org; NHHC; USAF SAC charts for the B-29A and B-47E-II/IV on generalstaff.org.\n\n**Findings:** F.53/F.53K underwing pylons are cleared for one 1,000 lb bomb or one Matra launcher each; Kuwait also cleared a 540 lb retarded bomb. Kuwait's clearance names the Mk 10 1,000 lb bomb only; Saudi Arabia's names Mk 10 or Mk 13-19. Neither Pilot's Notes lists any overwing store among cleared take-off configurations, and the 42,000 lb MTOW is lower than the F.6's 45,750 lb. In the real aircraft the 2-in rocket pack (W6S1) and missile pack (W1S1) share one bay and cannot be fitted together. The F.2A was Firestreak-only (or a 2-gun ADEN pack instead of missiles), with no overwing tanks and no rocket pack.\n\n**Not found:** empty mass of the 260 gal overwing tank (only its fuel, 2,080 lb); mass of the 2-in rocket pack; numeric pylon ratings for any type; the F.2A Aircrew Manual (AP 101B-1007-15) and its official weights; an F4D-1 NATOPS manual (I used the SAC charts instead); any F4D-1 bomb clearance (Wikipedia's 2 x 2,000 lb is unverified); the B-47E-IV empty weight (I used the E-II estimate). The eelightningsig.uk F.2A page could not be fetched, and a second fetch of the F.53 ODM failed."
+}

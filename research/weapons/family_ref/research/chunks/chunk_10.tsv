@@ -1,0 +1,19 @@
+kind	category	family	designation	country	stores	workbook
+operators	Pods and racks	MER (United States)	MER	United States	usn_mer_mk82_snakeye_6	08
+operators	Pods and racks	plaaf_yings-iii	plaaf_yings-iii	China	plaaf_yings-iii	08
+operators	Pods and racks	Radio guidance pod	Radio guidance pod	Unmapped (prefix idaf)	idaf_radio_guide_pod	08
+operators	Pods and racks	RB 04	RB 04C	Sweden	swe_lp_rb04c	08
+operators	Pods and racks	RB 04	RB 04D	Sweden	swe_lp_rb04d	08
+operators	Pods and racks	RB 24	RB 24	Sweden	swe_lp_rb24	08
+operators	Pods and racks	RKL-600	RKL-600 ESM Pod	China	plaaf_h-6j_esm_pod	08
+operators	Pods and racks	RKL-700	RKL-700A EW Pod	China	plaaf_rkl-700a	08
+operators	Pods and racks	Rocket rails (Sweden)	Rocket rails	Sweden	swe_lp_a_cas_1, swe_lp_a_cas_2, swe_lp_a_cas_3, swe_lp_a_cas_4	08
+operators	Pods and racks	Rocket rails (Sweden)	Rocket rails	Sweden	swe_lp_a_casr_1, swe_lp_a_casr_2, swe_lp_a_casr_3, swe_lp_a_casr_4	08
+operators	Pods and racks	Rocket rails (Sweden)	Rocket rails	Sweden	swe_lp_a_antishipheavy_1, swe_lp_a_antishipheavy_2, swe_lp_a_antishipheavy_3, swe_lp_a_antishipheavy_5, swe_lp_a_antishipheavy_6, swe_lp_a_antishipheavy_7	08
+operators	Pods and racks	SPS-141	SPS-141	Soviet Union / Russia	wp_pod_siren_jammer_f, wp_pod_siren_jammer_w	08
+operators	Pods and racks	TER (China)	TER	China	plaaf_ter_gb-250_3	08
+operators	Pods and racks	TER (China)	TER	China	plaaf_ter_gb-3_3	08
+operators	Pods and racks	TER (United States)	TER	United States	usn_ter_mk82_3	08
+operators	Pods and racks	TER (United States)	TER	United States	usn_ter_mk82_snakeye_3	08
+operators	Pods and racks	TER (United States)	usn_ter_gbu12	United States	usn_ter_gbu12	08
+operators	Pods and racks	TER (United States)	usn_ter_mk83_3	United States	usn_ter_mk83_3	08

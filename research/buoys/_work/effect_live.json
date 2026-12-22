@@ -1,0 +1,3937 @@
+{
+"ara_p-3b": {
+"types": [
+[
+"usn_ssq-53",
+0,
+false,
+false
+],
+[
+"usn_ssq-62",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1997): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (certified, from 1997): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (certified, from 1997): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-77 (certified, from 1997): recorded only - ai_lead"
+]
+]
+},
+"ara_s-61d-4": {
+"types": [
+[
+"usn_ssq-53",
+0,
+false,
+false
+],
+[
+"usn_ssq-62",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (certified, from 1987): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (certified, from 1987): recorded only - ai_lead"
+]
+]
+},
+"ara_s-61d": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1972): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1972): recorded only - ai_lead"
+]
+]
+},
+"be_nh90": {
+"types": [
+[
+"usn_ssq-53f",
+0,
+false,
+false
+],
+[
+"usn_ssq-62e",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (modernization, from 2026): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (modernization, from 2026): recorded only - ai_lead"
+]
+]
+},
+"ch_p-3a": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+0,
+false,
+false
+],
+[
+"usn_ssq-62",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1993): recorded only - ai_lead"
+]
+]
+},
+"ch_p-3ach": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+0,
+false,
+false
+],
+[
+"usn_ssq-62",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1993): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (modernization, from 2025): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (modernization, from 2025): recorded only - ai_lead"
+]
+]
+},
+"ch_shu_16b_albatros": {
+"types": [
+[
+"usn_ssq-53",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-23 (certified, from 1963): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1965): recorded only - ai_lead"
+]
+]
+},
+"de_nh90": {
+"types": [
+[
+"usn_ssq-53h",
+0,
+false,
+false
+],
+[
+"usn_ssq-62g",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (certified, from 2025): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (certified, from 2025): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"SonoFlash (Thales active sonobuoy) (designed, from 2025): no game store"
+]
+]
+},
+"dk_mh-60r": {
+"types": [
+[
+"usn_ssq-53",
+2023,
+true,
+false
+],
+[
+"usn_ssq-53h",
+0,
+false,
+false
+],
+[
+"usn_ssq-62",
+2023,
+true,
+false
+],
+[
+"usn_ssq-62g",
+0,
+false,
+false
+],
+[
+"usn_ssq-77",
+0,
+false,
+false
+]
+],
+"notes": []
+},
+"fr_as_332f": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+]
+],
+"notes": []
+},
+"fr_as_532sc": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+]
+],
+"notes": []
+},
+"fr_ec_725": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (proposed, from 2013): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (proposed, from 2015): recorded only - ai_lead"
+]
+]
+},
+"ger_nh90": {
+"types": [
+[
+"usn_ssq-53h",
+0,
+false,
+false
+],
+[
+"usn_ssq-62g",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (certified, from 2025): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (certified, from 2025): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"SonoFlash (Thales active sonobuoy) (designed, from 2025): no game store"
+]
+]
+},
+"gre_hu_16b": {
+"types": [
+[
+"usn_ssq-53",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1969): recorded only - ai_lead"
+]
+]
+},
+"hn_mh-60r": {
+"types": [
+[
+"usn_ssq-53",
+2024,
+true,
+false
+],
+[
+"usn_ssq-53f",
+0,
+false,
+false
+],
+[
+"usn_ssq-62",
+2024,
+true,
+false
+]
+],
+"notes": []
+},
+"irina_sh-3d": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1974): recorded only - ai_lead"
+]
+]
+},
+"ita_sh-101a": {
+"types": [
+[
+"usn_ssq-101",
+0,
+false,
+false
+],
+[
+"usn_ssq-53f",
+0,
+false,
+false
+],
+[
+"usn_ssq-62e",
+0,
+false,
+false
+],
+[
+"usn_ssq-77c",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53F (certified, from 2002): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62E (certified, from 2002): recorded only - ai_lead"
+]
+]
+},
+"ita_sh90": {
+"types": [
+[
+"usn_ssq-53f",
+2011,
+true,
+false
+],
+[
+"usn_ssq-53h",
+0,
+false,
+false
+],
+[
+"usn_ssq-62e",
+2011,
+true,
+false
+],
+[
+"usn_ssq-62g",
+0,
+false,
+false
+]
+],
+"notes": []
+},
+"jmsdf_hss-2": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1979): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-41B (certified, from 1979): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1979): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-50 (certified, from 1982): recorded only - ai_lead"
+]
+]
+},
+"jmsdf_ps-1": {
+"types": [
+[
+"usn_ssq-53",
+0,
+false,
+false
+],
+[
+"usn_ssq-62",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1971): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-41B (certified, from 1971): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1973): recorded only - ai_lead"
+]
+]
+},
+"jmsdf_sh-60j": {
+"types": [
+[
+"usn_ssq-53",
+1991,
+true,
+false
+],
+[
+"usn_ssq-53d",
+0,
+false,
+false
+],
+[
+"usn_ssq-62c",
+0,
+false,
+false
+],
+[
+"usn_ssq-77b",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (certified, from 1991): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-77 (certified, from 1991): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-50 (certified, from 1991): no game store"
+]
+]
+},
+"jmsdf_sh-60k": {
+"types": [
+[
+"usn_ssq-53f",
+0,
+false,
+false
+],
+[
+"usn_ssq-62e",
+0,
+false,
+false
+],
+[
+"usn_ssq-77c",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (certified, from 2005): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (certified, from 2005): recorded only - ai_lead"
+]
+]
+},
+"mgp_ash-3d": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1980,
+false,
+false
+],
+[
+"usn_ssq-53b",
+1985,
+false,
+false
+],
+[
+"usn_ssq-53d",
+1992,
+false,
+false
+],
+[
+"usn_ssq-53f",
+2002,
+false,
+false
+],
+[
+"usn_ssq-62",
+1982,
+false,
+false
+],
+[
+"usn_ssq-62b",
+1984,
+false,
+false
+],
+[
+"usn_ssq-62c",
+1997,
+false,
+false
+],
+[
+"usn_ssq-62e",
+2004,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1978): recorded only - ai_lead"
+]
+]
+},
+"mm_br1150": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1980,
+false,
+false
+],
+[
+"usn_ssq-53b",
+1985,
+false,
+false
+],
+[
+"usn_ssq-53d",
+1992,
+false,
+false
+],
+[
+"usn_ssq-53f",
+2002,
+false,
+false
+],
+[
+"usn_ssq-62",
+1982,
+false,
+false
+],
+[
+"usn_ssq-62b",
+1984,
+false,
+false
+],
+[
+"usn_ssq-62c",
+1997,
+false,
+false
+],
+[
+"usn_ssq-62e",
+2004,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1972): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1972): recorded only - ai_lead"
+]
+]
+},
+"mm_s-2f_tracker": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-2 (certified, from 1957): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1965): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-23 (modernization, from 1962): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-28 (modernization, from 1962): recorded only - ai_lead"
+]
+]
+},
+"mm_sh-3": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1980,
+false,
+false
+],
+[
+"usn_ssq-53b",
+1985,
+false,
+false
+],
+[
+"usn_ssq-62",
+1982,
+false,
+false
+],
+[
+"usn_ssq-62b",
+1984,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1969): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1969): recorded only - ai_lead"
+]
+]
+},
+"mm_sh-3_91": {
+"types": [
+[
+"usn_ssq-53b",
+0,
+false,
+false
+],
+[
+"usn_ssq-53d",
+1992,
+false,
+false
+],
+[
+"usn_ssq-53f",
+2002,
+false,
+false
+],
+[
+"usn_ssq-62b",
+0,
+false,
+false
+],
+[
+"usn_ssq-62c",
+1997,
+false,
+false
+],
+[
+"usn_ssq-62e",
+2004,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1991): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1991): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-50 (certified, from 1991): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (certified, from 1991): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (certified, from 1991): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-77 (certified, from 1991): recorded only - ai_lead"
+]
+]
+},
+"nl_nh90": {
+"types": [
+[
+"usn_ssq-53h",
+0,
+false,
+false
+],
+[
+"usn_ssq-62g",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (certified, from 2010): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (certified, from 2010): recorded only - ai_lead"
+]
+]
+},
+"nl_nh90_tth": {
+"types": [
+[
+"usn_ssq-53h",
+0,
+false,
+true
+],
+[
+"usn_ssq-62g",
+0,
+false,
+true
+]
+],
+"notes": [
+[
+"buoy_ruled_out",
+"usn_ssq-53h, usn_ssq-62g: NH90 TNFH (transport configuration): no ASW station or dipping sonar; the sonar and the sensor operator's control station are removed for transport (https://www.defensie.nl/onderwerpen/materieel/vliegtuigen-en-helikopters/nh90)"
+]
+]
+},
+"plan_ka-28": {
+"types": [
+[
+"wp_rgb-nm1",
+1998,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"RGB-16MK (proposed, from 2015): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"RGB-NM (certified, from 1998): no game store"
+],
+[
+"buoy_no_store",
+"RGB-16 (designed, from 1998): no game store"
+]
+]
+},
+"plan_sh-5": {
+"types": [
+[
+"plan_skf-1",
+0,
+false,
+false
+],
+[
+"plan_skf-2",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"SKF-1 (designed, from 1986): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SKF-2 (designed, from 1986): recorded only - ai_lead"
+]
+]
+},
+"plan_y-8fq": {
+"types": [
+[
+"plan_skf-12",
+0,
+false,
+false
+],
+[
+"plan_skf-14",
+0,
+false,
+false
+],
+[
+"plan_skf-15",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"SKF-12 (certified, from 2017): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SKF-14 (certified, from 2017): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SKF-15 (certified, from 2017): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"SQ-4 (certified, from 2017): no game store"
+],
+[
+"buoy_no_store",
+"SQ-5 (certified, from 2017): no game store"
+]
+]
+},
+"plan_y-9fq": {
+"types": [
+[
+"plan_skf-16",
+0,
+false,
+false
+],
+[
+"plan_skf-18",
+0,
+false,
+false
+],
+[
+"plan_skf-20",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"SQ-4 (certified, from 2023): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SQ-5 (certified, from 2023): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SKF-16 (certified, from 2023): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SKF-18 (certified, from 2023): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SKF-20 (certified, from 2023): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"four unnamed buoy types (certified, from 2023): no game store"
+]
+]
+},
+"plan_z-18fa": {
+"types": [
+[
+"plan_skf-16",
+0,
+false,
+false
+],
+[
+"plan_skf-20",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"SKF-16 (certified, from 2019): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SKF-20 (certified, from 2019): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"SQ-4 (certified, from 2019): no game store"
+],
+[
+"buoy_no_store",
+"SQ-5 (certified, from 2019): no game store"
+]
+]
+},
+"plan_z-20f": {
+"types": [
+[
+"plan_skf-16",
+0,
+false,
+false
+],
+[
+"plan_skf-18",
+0,
+false,
+false
+],
+[
+"plan_skf-20",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"SQ-4 (certified, from 2018): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SKF-16 (certified, from 2018): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SKF-18 (certified, from 2018): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SKF-20 (certified, from 2018): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"25 buoys of unknown type (certified, from 2018): no game store"
+]
+]
+},
+"raaf_ap-3c": {
+"types": [
+[
+"ran_ssq-801",
+2002,
+true,
+false
+],
+[
+"ran_ssq-801b",
+2002,
+true,
+false
+],
+[
+"usn_ssq-53d",
+0,
+false,
+false
+],
+[
+"usn_ssq-53f",
+2011,
+false,
+false
+],
+[
+"usn_ssq-62d",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (certified, from 2002): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (certified, from 2002): recorded only - ai_lead"
+]
+]
+},
+"raaf_p8": {
+"types": [
+[
+"usn_ssq-101",
+2016,
+true,
+false
+],
+[
+"usn_ssq-53",
+2016,
+true,
+false
+],
+[
+"usn_ssq-53g",
+2022,
+true,
+false
+],
+[
+"usn_ssq-53h",
+2026,
+true,
+false
+],
+[
+"usn_ssq-62",
+2016,
+true,
+false
+],
+[
+"usn_ssq-62f",
+2022,
+true,
+false
+],
+[
+"usn_ssq-62g",
+0,
+false,
+false
+],
+[
+"usn_ssq-77c",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-62G (certified, from 2026): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-125 (certified, from 2016): no game store"
+]
+]
+},
+"ran_mh-60r": {
+"types": [
+[
+"usn_ssq-101",
+2013,
+true,
+false
+],
+[
+"usn_ssq-53",
+2013,
+true,
+false
+],
+[
+"usn_ssq-53f",
+0,
+false,
+false
+],
+[
+"usn_ssq-53g",
+2022,
+true,
+false
+],
+[
+"usn_ssq-53h",
+2026,
+true,
+false
+],
+[
+"usn_ssq-62",
+2013,
+true,
+false
+],
+[
+"usn_ssq-62e",
+0,
+false,
+false
+],
+[
+"usn_ssq-62f",
+2022,
+true,
+false
+],
+[
+"usn_ssq-77",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-62G (certified, from 2026): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-125 (proposed, from 2013): no game store"
+]
+]
+},
+"ran_s-70b-2_seahawk": {
+"types": [
+[
+"ran_ssq-801",
+1988,
+true,
+false
+],
+[
+"ran_ssq-801b",
+1996,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (certified, from 1988): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (certified, from 1988): recorded only - ai_lead"
+]
+]
+},
+"ran_sea_lynx_3": {
+"types": [
+[
+"ran_ssq-801",
+0,
+false,
+false
+],
+[
+"ran_ssq-801b",
+1997,
+false,
+false
+]
+],
+"notes": []
+},
+"rcaf_ch-124": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1978,
+false,
+false
+],
+[
+"usn_ssq-62",
+1983,
+false,
+false
+],
+[
+"usn_ssq-77",
+1987,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (modernization, from 1981): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-522 (modernization, from 1981): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (modernization, from 1992): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (modernization, from 1992): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-530 (modernization, from 1992): recorded only - ai_lead"
+]
+]
+},
+"rcaf_ch-124a": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1978,
+false,
+false
+],
+[
+"usn_ssq-62",
+1983,
+false,
+false
+],
+[
+"usn_ssq-77",
+1987,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (modernization, from 1981): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-522 (modernization, from 1981): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (modernization, from 1992): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (modernization, from 1992): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-530 (modernization, from 1992): recorded only - ai_lead"
+]
+]
+},
+"rcaf_cp-107_mk1": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1983,
+false,
+false
+],
+[
+"usn_ssq-62",
+1983,
+false,
+false
+],
+[
+"usn_ssq-77",
+1990,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1965): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1968): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-522 (certified, from 1968): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-2 (certified, from 1957): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-503 (certified, from 1965): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-504 (certified, from 1965): no game store"
+]
+]
+},
+"rcaf_cp-107_mk1_early": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1983,
+false,
+false
+],
+[
+"usn_ssq-62",
+1983,
+false,
+false
+],
+[
+"usn_ssq-77",
+1990,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1965): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1968): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-522 (certified, from 1968): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-2 (certified, from 1957): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-503 (certified, from 1965): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-504 (certified, from 1965): no game store"
+]
+]
+},
+"rcaf_cp-107_mk1_late": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1983,
+false,
+false
+],
+[
+"usn_ssq-62",
+1983,
+false,
+false
+],
+[
+"usn_ssq-77",
+1990,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1965): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1968): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-522 (certified, from 1968): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-2 (certified, from 1957): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-503 (certified, from 1965): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-504 (certified, from 1965): no game store"
+]
+]
+},
+"rcaf_cp-107_mk2": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1983,
+false,
+false
+],
+[
+"usn_ssq-62",
+1983,
+false,
+false
+],
+[
+"usn_ssq-77",
+1990,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1965): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1968): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-522 (certified, from 1968): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-2 (certified, from 1959): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-503 (certified, from 1965): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-504 (certified, from 1965): no game store"
+]
+]
+},
+"rcaf_cp-107_mk2_early": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1983,
+false,
+false
+],
+[
+"usn_ssq-62",
+1983,
+false,
+false
+],
+[
+"usn_ssq-77",
+1990,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1965): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1968): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-522 (certified, from 1968): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-2 (certified, from 1959): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-503 (certified, from 1965): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-504 (certified, from 1965): no game store"
+]
+]
+},
+"rcaf_cp-107_mk2_late": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1983,
+false,
+false
+],
+[
+"usn_ssq-62",
+1983,
+false,
+false
+],
+[
+"usn_ssq-77",
+1990,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1965): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1968): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-522 (certified, from 1968): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-2 (certified, from 1959): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-503 (certified, from 1965): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-504 (certified, from 1965): no game store"
+]
+]
+},
+"rcaf_cp-140_early": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1980,
+true,
+false
+],
+[
+"usn_ssq-53d",
+1996,
+true,
+false
+],
+[
+"usn_ssq-62",
+1980,
+true,
+false
+],
+[
+"usn_ssq-77",
+1987,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1980): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-50 (certified, from 1980): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-523 (certified, from 1980): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-77 (certified, from 1980): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-530 (certified, from 2004): no game store"
+]
+]
+},
+"rcaf_cp-140_late": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+0,
+false,
+false
+],
+[
+"usn_ssq-53d",
+2014,
+true,
+false
+],
+[
+"usn_ssq-62",
+2014,
+true,
+false
+],
+[
+"usn_ssq-77",
+1987,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53F (certified, from 2014): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-77 (certified, from 2014): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-573 (certified, from 2014): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-565 (certified, from 2014): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-101 (certified, from 2014): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-125 (certified, from 2014): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-530 (certified, from 2014): no game store"
+]
+]
+},
+"rnzaf_p8": {
+"types": [
+[
+"usn_ssq-101",
+2023,
+true,
+false
+],
+[
+"usn_ssq-53",
+2023,
+true,
+false
+],
+[
+"usn_ssq-53g",
+2023,
+true,
+false
+],
+[
+"usn_ssq-53h",
+2026,
+true,
+false
+],
+[
+"usn_ssq-62",
+2023,
+true,
+false
+],
+[
+"usn_ssq-62f",
+2023,
+true,
+false
+],
+[
+"usn_ssq-62g",
+0,
+false,
+false
+],
+[
+"usn_ssq-77c",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-62G (certified, from 2026): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-125 (certified, from 2023): no game store"
+]
+]
+},
+"rn_merlin_hm1": {
+"types": [
+[
+"rn_ssq-906",
+0,
+false,
+false
+],
+[
+"rn_ssq-906g",
+2010,
+false,
+false
+],
+[
+"rn_ssq-926",
+0,
+false,
+false
+],
+[
+"rn_ssq-955",
+2004,
+false,
+false
+],
+[
+"rn_ssq-955b",
+2012,
+false,
+false
+],
+[
+"rn_ssq-963c",
+0,
+false,
+false
+],
+[
+"rn_ssq-963d",
+2004,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"SSQ-906 (certified, from 2001): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-954 (certified, from 2001): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-955 (certified, from 2001): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-963 (certified, from 2001): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (certified, from 2001): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-926 (modernization, from 2014): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"SSQ-801B (designed, from 2001): store ran_ssq-801b is in workshop:3820759806, which this aircraft does not require"
+],
+[
+"buoy_no_store",
+"SSQ-981 (certified, from 2004): no game store"
+]
+]
+},
+"rn_merlin_hm2": {
+"types": [
+[
+"rn_ssq-906g",
+0,
+false,
+false
+],
+[
+"rn_ssq-926",
+0,
+false,
+false
+],
+[
+"rn_ssq-955b",
+0,
+false,
+false
+],
+[
+"rn_ssq-963d",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"SSQ-906 (certified, from 2014): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-954 (certified, from 2014): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-955 (certified, from 2014): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-963 (certified, from 2014): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (certified, from 2014): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-926 (certified, from 2014): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"SSQ-801B (designed, from 2014): store ran_ssq-801b is in workshop:3820759806, which this aircraft does not require"
+],
+[
+"buoy_no_store",
+"SSQ-981 (certified, from 2014): no game store"
+]
+]
+},
+"rn_nimrod_mr1": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"Mk 1C (certified, from 1969): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1969): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1969): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-906 (modernization, from 1980): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-954 (modernization, from 1980): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-963 (modernization, from 1980): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"SSQ-801 (modernization, from 1980): store ran_ssq-801 is in workshop:3820759806, which this aircraft does not require"
+],
+[
+"buoy_no_store",
+"SSQ-981 (modernization, from 1990): no game store"
+]
+]
+},
+"rn_nimrod_mr2": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"SSQ-906 (certified, from 1980): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-954 (certified, from 1980): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-963 (certified, from 1980): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1979): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1979): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (certified, from 1979): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"SSQ-801 (certified, from 1980): store ran_ssq-801 is in workshop:3820759806, which this aircraft does not require"
+],
+[
+"buoy_no_store",
+"SSQ-981 (certified, from 1990): no game store"
+]
+]
+},
+"rn_sea_king_has5": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"SSQ-904 (certified, from 1981): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1981): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-954 (modernization, from 1990): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-963 (modernization, from 1990): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"SSQ-801 (modernization, from 1990): store ran_ssq-801 is in workshop:3820759806, which this aircraft does not require"
+],
+[
+"buoy_no_store",
+"SSQ-981 (modernization, from 1990): no game store"
+]
+]
+},
+"rn_sea_king_has6": {
+"types": [
+[
+"rn_ssq-904",
+0,
+false,
+false
+],
+[
+"rn_ssq-906",
+1989,
+false,
+false
+],
+[
+"rn_ssq-963b",
+0,
+false,
+false
+],
+[
+"rn_ssq-963c",
+1997,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"SSQ-904 (certified, from 1990): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-906 (certified, from 1990): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-954 (certified, from 1990): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"SSQ-963 (certified, from 1990): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"SSQ-801 (certified, from 1990): store ran_ssq-801 is in workshop:3820759806, which this aircraft does not require"
+],
+[
+"buoy_no_store",
+"SSQ-981 (certified, from 1990): no game store"
+]
+]
+},
+"rn_sea_lynx_has3": {
+"types": [
+[
+"rn_ssq-904",
+0,
+false,
+false
+],
+[
+"rn_ssq-906",
+1989,
+false,
+false
+],
+[
+"rn_ssq-906g",
+2010,
+false,
+false
+],
+[
+"rn_ssq-963a",
+0,
+false,
+false
+],
+[
+"rn_ssq-963b",
+1984,
+false,
+false
+]
+],
+"notes": []
+},
+"rn_sea_lynx_mk8": {
+"types": [
+[
+"rn_ssq-904",
+0,
+false,
+false
+],
+[
+"rn_ssq-906",
+0,
+false,
+false
+],
+[
+"rn_ssq-906g",
+2010,
+false,
+false
+],
+[
+"rn_ssq-955",
+2004,
+false,
+false
+],
+[
+"rn_ssq-955b",
+2012,
+false,
+false
+],
+[
+"rn_ssq-963b",
+0,
+false,
+false
+],
+[
+"rn_ssq-963c",
+1997,
+false,
+false
+],
+[
+"rn_ssq-963d",
+2004,
+false,
+false
+]
+],
+"notes": []
+},
+"rn_wessex_has3": {
+"types": [
+[
+"usn_ssq-47",
+0,
+false,
+false
+]
+],
+"notes": []
+},
+"rok_mh60": {
+"types": [
+[
+"usn_ssq-53",
+2024,
+true,
+false
+],
+[
+"usn_ssq-53f",
+0,
+false,
+false
+],
+[
+"usn_ssq-53g",
+2024,
+true,
+false
+],
+[
+"usn_ssq-53h",
+2026,
+true,
+false
+],
+[
+"usn_ssq-62",
+2024,
+true,
+false
+],
+[
+"usn_ssq-62e",
+0,
+false,
+false
+],
+[
+"usn_ssq-62f",
+2024,
+true,
+false
+],
+[
+"usn_ssq-77",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-62G (certified, from 2026): recorded only - ai_lead"
+]
+]
+},
+"rok_p-3c": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+0,
+false,
+false
+],
+[
+"usn_ssq-62",
+0,
+false,
+false
+],
+[
+"usn_ssq-77",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (certified, from 1995): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (certified, from 1995): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-77 (certified, from 1995): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-101 (certified, from 2013): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-125 (certified, from 2013): recorded only - ai_lead"
+]
+]
+},
+"sov_be12": {
+"types": [
+[
+"wp_rgb-1",
+0,
+false,
+false
+],
+[
+"wp_rgb-2",
+1976,
+true,
+false
+],
+[
+"wp_rgb-nm1",
+1973,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_no_store",
+"RGB-N (certified, from 1965): no game store"
+],
+[
+"buoy_no_store",
+"RGB-NM (certified, from 1965): no game store"
+]
+]
+},
+"sov_be12n": {
+"types": [
+[
+"wp_rgb-2",
+1976,
+true,
+false
+],
+[
+"wp_rgb-nm1",
+1976,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_no_store",
+"RGB-NM (certified, from 1976): no game store"
+]
+]
+},
+"spa_p-3a": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+1997,
+true,
+false
+],
+[
+"usn_ssq-53",
+0,
+false,
+false
+],
+[
+"usn_ssq-53b",
+1988,
+true,
+false
+],
+[
+"usn_ssq-53d",
+1997,
+true,
+false
+],
+[
+"usn_ssq-53f",
+2003,
+true,
+false
+],
+[
+"usn_ssq-62",
+0,
+false,
+false
+],
+[
+"usn_ssq-62b",
+1988,
+true,
+false
+],
+[
+"usn_ssq-77",
+1988,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1973): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (modernization, from 2006): recorded only - ai_lead"
+]
+]
+},
+"spa_sh-60b": {
+"types": [
+[
+"spa_ssq-53",
+1988,
+true,
+false
+],
+[
+"spa_ssq-62",
+1988,
+true,
+false
+],
+[
+"usn_ssq-77",
+1988,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41B (certified, from 1988): recorded only - ai_lead"
+]
+]
+},
+"spa_sh-60bv1": {
+"types": [
+[
+"spa_ssq-53",
+1988,
+true,
+false
+],
+[
+"spa_ssq-62",
+1988,
+true,
+false
+],
+[
+"usn_ssq-77",
+1988,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41B (certified, from 1988): recorded only - ai_lead"
+]
+]
+},
+"spa_sh-60bv1_block1": {
+"types": [
+[
+"spa_ssq-53",
+2002,
+true,
+false
+],
+[
+"spa_ssq-62",
+2002,
+true,
+false
+],
+[
+"usn_ssq-77",
+2002,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41B (certified, from 2002): recorded only - ai_lead"
+]
+]
+},
+"spa_sh-60b_block1": {
+"types": [
+[
+"spa_ssq-53",
+2002,
+true,
+false
+],
+[
+"spa_ssq-62",
+2002,
+true,
+false
+],
+[
+"usn_ssq-77",
+2002,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41B (certified, from 2002): recorded only - ai_lead"
+]
+]
+},
+"usn_mh-60r": {
+"types": [
+[
+"usn_ssq-101",
+2011,
+true,
+false
+],
+[
+"usn_ssq-53",
+2006,
+true,
+false
+],
+[
+"usn_ssq-53g",
+2022,
+true,
+false
+],
+[
+"usn_ssq-53h",
+2026,
+true,
+false
+],
+[
+"usn_ssq-62",
+2006,
+true,
+false
+],
+[
+"usn_ssq-62f",
+2022,
+true,
+false
+],
+[
+"usn_ssq-62g",
+0,
+false,
+false
+],
+[
+"usn_ssq-77",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53F (certified, from 2008): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62G (certified, from 2026): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-77 (certified, from 2006): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-125 (proposed, from 2011): no game store"
+]
+]
+},
+"usn_mh-60r_p2": {
+"types": [
+[
+"usn_ssq-101",
+2011,
+true,
+false
+],
+[
+"usn_ssq-53",
+2006,
+true,
+false
+],
+[
+"usn_ssq-53g",
+2022,
+true,
+false
+],
+[
+"usn_ssq-53h",
+2026,
+true,
+false
+],
+[
+"usn_ssq-62",
+2006,
+true,
+false
+],
+[
+"usn_ssq-62f",
+2022,
+true,
+false
+],
+[
+"usn_ssq-62g",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53F (certified, from 2008): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62G (certified, from 2026): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-77 (certified, from 2006): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-125 (proposed, from 2011): no game store"
+]
+]
+},
+"usn_p-2h": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-2 (certified, from 1962): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-28 (certified, from 1962): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-48 (certified, from 1962): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-15 (certified, from 1962): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1965): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-41B (certified, from 1970): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1968): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-23 (certified, from 1962): no game store"
+]
+]
+},
+"usn_p-3c": {
+"types": [
+[
+"usn_ssq-101",
+1999,
+true,
+false
+],
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-41b",
+1970,
+true,
+false
+],
+[
+"usn_ssq-53",
+1972,
+true,
+false
+],
+[
+"usn_ssq-53b",
+1984,
+true,
+false
+],
+[
+"usn_ssq-53d",
+1998,
+true,
+false
+],
+[
+"usn_ssq-62",
+1980,
+true,
+false
+],
+[
+"usn_ssq-62b",
+1983,
+true,
+false
+],
+[
+"usn_ssq-62c",
+1998,
+true,
+false
+],
+[
+"usn_ssq-62e",
+1999,
+true,
+false
+],
+[
+"usn_ssq-75",
+1993,
+true,
+false
+],
+[
+"usn_ssq-77",
+1980,
+true,
+false
+],
+[
+"usn_ssq-77b",
+1990,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1969): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1969): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-53F (certified, from 2008): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-77C (certified, from 2008): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-50 (certified, from 1972): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-53E (certified, from 1998): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-57 (certified, from 1972): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-62D (certified, from 1998): store usn_ssq-62d is in workshop:3820759806, which this aircraft does not require"
+],
+[
+"buoy_no_store",
+"AN/SSQ-125 (tested, from 2013): no game store"
+]
+]
+},
+"usn_p-8a": {
+"types": [
+[
+"usn_ssq-101",
+2014,
+true,
+false
+],
+[
+"usn_ssq-53",
+2013,
+true,
+false
+],
+[
+"usn_ssq-53g",
+2022,
+true,
+false
+],
+[
+"usn_ssq-53h",
+2026,
+true,
+false
+],
+[
+"usn_ssq-62",
+2013,
+true,
+false
+],
+[
+"usn_ssq-62f",
+2022,
+true,
+false
+],
+[
+"usn_ssq-62g",
+0,
+false,
+false
+],
+[
+"usn_ssq-77c",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-53F (certified, from 2013): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62G (certified, from 2026): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-77C (certified, from 2014): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-125 (tested, from 2014): no game store"
+]
+]
+},
+"usn_s-2e": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-2 (certified, from 1962): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-23 (certified, from 1962): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-28 (certified, from 1962): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-48 (certified, from 1962): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1965): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-41B (certified, from 1970): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (modernization, from 1972): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (modernization, from 1972): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-50 (modernization, from 1973): recorded only - ai_lead"
+]
+]
+},
+"usn_s-3a": {
+"types": [
+[
+"usn_ssq-101",
+1999,
+true,
+false
+],
+[
+"usn_ssq-41",
+1974,
+true,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1974,
+true,
+false
+],
+[
+"usn_ssq-62",
+1980,
+true,
+false
+],
+[
+"usn_ssq-75",
+1993,
+true,
+false
+],
+[
+"usn_ssq-77",
+1980,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41B (certified, from 1974): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1974): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-57 (certified, from 1974): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-50 (certified, from 1974): no game store"
+]
+]
+},
+"usn_s-3b": {
+"types": [
+[
+"usn_ssq-101",
+1999,
+true,
+false
+],
+[
+"usn_ssq-41",
+1987,
+true,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1987,
+true,
+false
+],
+[
+"usn_ssq-62",
+1987,
+true,
+false
+],
+[
+"usn_ssq-75",
+1993,
+true,
+false
+],
+[
+"usn_ssq-77",
+1987,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1987): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-57 (certified, from 1987): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-50 (certified, from 1987): no game store"
+]
+]
+},
+"usn_sh-2f": {
+"types": [
+[
+"usn_ssq-101",
+1999,
+true,
+false
+],
+[
+"usn_ssq-41",
+1973,
+true,
+false
+],
+[
+"usn_ssq-47",
+1973,
+true,
+false
+],
+[
+"usn_ssq-53",
+1973,
+true,
+false
+],
+[
+"usn_ssq-62",
+1980,
+true,
+false
+],
+[
+"usn_ssq-77",
+1980,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-50 (certified, from 1973): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-57 (modernization, from 1993): no game store"
+]
+]
+},
+"usn_sh-3h": {
+"types": [
+[
+"usn_ssq-41",
+0,
+false,
+false
+],
+[
+"usn_ssq-47",
+0,
+false,
+false
+],
+[
+"usn_ssq-53",
+1972,
+false,
+false
+],
+[
+"usn_ssq-62",
+1982,
+false,
+false
+],
+[
+"usn_ssq-77",
+1980,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41 (certified, from 1973): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-41B (certified, from 1973): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-47 (certified, from 1973): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-50 (certified, from 1973): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (certified, from 1973): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (certified, from 1980): recorded only - ai_lead"
+]
+]
+},
+"usn_sh-60b": {
+"types": [
+[
+"usn_ssq-101",
+1999,
+true,
+false
+],
+[
+"usn_ssq-53",
+1984,
+true,
+false
+],
+[
+"usn_ssq-62",
+1984,
+true,
+false
+],
+[
+"usn_ssq-77",
+1984,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41B (certified, from 1984): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-57 (certified, from 1984): no game store"
+]
+]
+},
+"usn_sh-60b_late": {
+"types": [
+[
+"usn_ssq-101",
+1999,
+true,
+false
+],
+[
+"usn_ssq-53",
+1984,
+true,
+false
+],
+[
+"usn_ssq-53d",
+1998,
+true,
+false
+],
+[
+"usn_ssq-53h",
+0,
+false,
+false
+],
+[
+"usn_ssq-62",
+1984,
+true,
+false
+],
+[
+"usn_ssq-62c",
+1998,
+true,
+false
+],
+[
+"usn_ssq-62e",
+1999,
+true,
+false
+],
+[
+"usn_ssq-62g",
+0,
+false,
+false
+],
+[
+"usn_ssq-77",
+1984,
+true,
+false
+],
+[
+"usn_ssq-77b",
+1990,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41B (certified, from 1984): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-53F (certified, from 2008): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"AN/SSQ-57 (certified, from 1984): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-53E (certified, from 1998): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-62D (certified, from 1998): store usn_ssq-62d is in workshop:3820759806, which this aircraft does not require"
+]
+]
+},
+"usn_sh-60f": {
+"types": [
+[
+"usn_ssq-101",
+1999,
+true,
+false
+],
+[
+"usn_ssq-41",
+1989,
+true,
+false
+],
+[
+"usn_ssq-47",
+1989,
+true,
+false
+],
+[
+"usn_ssq-53",
+1989,
+true,
+false
+],
+[
+"usn_ssq-53d",
+1998,
+true,
+false
+],
+[
+"usn_ssq-62",
+1989,
+true,
+false
+],
+[
+"usn_ssq-62c",
+1998,
+true,
+false
+],
+[
+"usn_ssq-77",
+1989,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_no_store",
+"AN/SSQ-50 (certified, from 1989): no game store"
+],
+[
+"buoy_no_store",
+"AN/SSQ-57 (certified, from 1989): no game store"
+]
+]
+},
+"usn_v-19a": {
+"types": [
+[
+"usn_ssq-53",
+0,
+false,
+false
+],
+[
+"usn_ssq-62",
+0,
+false,
+false
+],
+[
+"usn_ssq-77",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"AN/SSQ-41B (proposed, from 1977): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-50 (proposed, from 1977): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-53 (proposed, from 1977): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-62 (proposed, from 1980): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"AN/SSQ-77 (proposed, from 1980): recorded only - ai_lead"
+]
+]
+},
+"wp_il-38": {
+"types": [
+[
+"wp_rgb-1",
+1969,
+true,
+false
+],
+[
+"wp_rgb-2",
+1969,
+true,
+false
+],
+[
+"wp_rgb-3",
+1969,
+true,
+false
+],
+[
+"wp_rgb-75_sonobuoy",
+1980,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"MGAB-OZ / MGAB-LZ / MGAB-SZ (proposed, from 1969): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"RGB-16 (modernization, from 1984): no game store"
+],
+[
+"buoy_no_store",
+"RGB-41 (modernization, from 2001): no game store"
+],
+[
+"buoy_no_store",
+"RGB-48 (modernization, from 2001): no game store"
+]
+]
+},
+"wp_ka-27": {
+"types": [
+[
+"wp_rgb-nm1",
+1981,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_no_store",
+"RGB-NM (certified, from 1981): no game store"
+],
+[
+"buoy_no_store",
+"RGB-N (designed, from 1981): no game store"
+],
+[
+"buoy_no_store",
+"RGB-16MK (modernization, from 2017): no game store"
+],
+[
+"buoy_no_store",
+"RGB-48 (proposed, from 2014): no game store"
+],
+[
+"buoy_no_store",
+"RGB-41 (proposed, from 2014): no game store"
+]
+]
+},
+"wp_mi-14": {
+"types": [
+[
+"wp_rgb-1",
+1999,
+true,
+false
+],
+[
+"wp_rgb-3",
+0,
+false,
+false
+],
+[
+"wp_rgb-nm1",
+1975,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_no_store",
+"RGB-N (certified, from 1976): no game store"
+],
+[
+"buoy_no_store",
+"RGB-NM (certified, from 1976): no game store"
+]
+]
+},
+"wp_p-42": {
+"types": [
+[
+"wp_rgb-15_sonobuoy",
+0,
+false,
+false
+],
+[
+"wp_rgb-25_sonobuoy",
+0,
+false,
+false
+],
+[
+"wp_rgb-55_sonobuoy",
+0,
+false,
+false
+],
+[
+"wp_rgb-75_sonobuoy",
+0,
+false,
+false
+]
+],
+"notes": [
+[
+"buoy_research_recorded",
+"RGB-15 (designed, from 1972): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"RGB-25 (designed, from 1972): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"RGB-55A (designed, from 1972): recorded only - ai_lead"
+],
+[
+"buoy_research_recorded",
+"RGB-75 (designed, from 1972): recorded only - ai_lead"
+],
+[
+"buoy_no_store",
+"unspecified hydroacoustic buoys (designed, from 1972): no game store"
+]
+]
+},
+"wp_tu-142m": {
+"types": [
+[
+"wp_rgb-1",
+1980,
+true,
+false
+],
+[
+"wp_rgb-15_sonobuoy",
+1980,
+true,
+false
+],
+[
+"wp_rgb-2",
+1980,
+true,
+false
+],
+[
+"wp_rgb-25_sonobuoy",
+1980,
+true,
+false
+],
+[
+"wp_rgb-3",
+1980,
+true,
+false
+],
+[
+"wp_rgb-55_sonobuoy",
+1980,
+true,
+false
+],
+[
+"wp_rgb-75_sonobuoy",
+1980,
+true,
+false
+]
+],
+"notes": [
+[
+"buoy_no_store",
+"MGAB-OZ (certified, from 1980): no game store"
+],
+[
+"buoy_no_store",
+"MGAB-LZ (certified, from 1980): no game store"
+],
+[
+"buoy_no_store",
+"MGAB-SZ (certified, from 1980): no game store"
+],
+[
+"buoy_no_store",
+"RGB-16 (modernization, from 1987): no game store"
+],
+[
+"buoy_no_store",
+"RGB-26 (modernization, from 1987): no game store"
+],
+[
+"buoy_no_store",
+"RGB-36 (modernization, from 1987): no game store"
+]
+]
+}
+}

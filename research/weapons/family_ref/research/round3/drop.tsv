@@ -1,0 +1,33 @@
+file	designation	operator_code	mode	reason	ioc
+r3_01.tsv	AIM-26B	USA	drop	rewritten in applied_lines.tsv (ruling 8): the check line as the designer line, without its note to the controller	
+r3_01.tsv	AIM-9E	USA	drop	rewritten in applied_lines.tsv (ruling 9): the check line as the designer line	
+r3_01.tsv	AIM-9B	FRA	drop	ruling 9: applied by corrections (France's AIM-9E row moves to AIM-9B with this line's values, in US spelling)	
+r3_01.tsv	AIM-9J	USA	drop	rewritten in applied_lines.tsv (ruling 10): the check line as the designer line	
+r3_01.tsv	AIM-9J	IRN	drop	ruling 10: applied by corrections (Iran's row 1973/1975 Low, without the line's note about what to research)	
+r3_01.tsv	Aspide Mk. 1A	ITA	drop	ruling 11: the designer row does not move (China's 1987 rests on SIPRI alone, against a conflicting Japanese source)	1987
+r3_01.tsv	Aspide Mk. 1A	ITA	drop	rewritten in applied_lines.tsv (ruling 11): the Italian own-use line as the designer line, designer used: yes	1988
+r3_01.tsv	Aspide Mk. 1A	CHN	drop	ruling 11: applied by corrections (China's row stays 1987, Low)	
+r3_01.tsv	AGM-65F	USA	drop	ruling 12: the designer row does not move	1990
+r3_01.tsv	AGM-65F	ESP	drop	ruling 12: Spain's row moves to the AGM-65G heading (corrections)	
+r3_01.tsv	AGM-65F	USA	drop	rewritten in applied_lines.tsv (ruling 12): the US Navy own-use line as the designer line, designer used: yes	1991
+r3_01.tsv	AIM-9P-3	USA	drop	ruling 13: the USA own row keeps 1983/1985 (the owner's statement); this line's finding and two sources go on it by corrections	
+r3_02.tsv	LAU-68	USA	drop	ruling 15: its 1972 upper bound is later than Australia's 1969 row; applied_lines.tsv holds the ruled line	
+r3_02.tsv	Kh-31A1	RUS	drop	ruling 16: SIPRI's Kh-31A1 covers the Kh-31A and the Kh-31P; the KH-31A designer row keeps 1989/1991 High	
+r3_02.tsv	Kh-58A	SUN	drop	ruling 17: SIPRI's Kh-58A is the base Kh-58; the Kh-58 designer row keeps 1980/1982	
+r3_02.tsv	AVQ-23E	USA	drop	ruling 19: AN/AVQ-23E is the same designation	
+r3_02.tsv	Penguin Mk 2 Mod 7	ESP	drop	ruling 18: applied by corrections	
+r3_02.tsv	Penguin Mk 2 Mod 7	USA	drop	ruling 18: applied by corrections	
+r3_04.tsv	RB 04C	SWE	drop	ruling 20: the Swedish ready-loaded missile packages stay undated (research/round3/undated_skipped.tsv)	
+r3_04.tsv	RB 04D	SWE	drop	ruling 20: the Swedish ready-loaded missile packages stay undated (research/round3/undated_skipped.tsv)	
+r3_04.tsv	RB 24	SWE	drop	ruling 20: the Swedish ready-loaded missile packages stay undated (research/round3/undated_skipped.tsv)	
+r3_04.tsv	SPS-141	SUN	drop	rewritten in applied_lines.tsv (ruling 21): Low, and the basis starts with the upper bound	
+r3_05.tsv	BRP-250	ESP	drop	rewritten in applied_lines.tsv: US spelling (modeling)	
+r3_05.tsv	KB 44	DEU	drop	rewritten in applied_lines.tsv (rulings 22 and 25): without its note on the old row country	
+r3_05.tsv	LS-6 500kg (ER)	CHN	drop	ruling 23: its 2010/2012 is the plain LS-6/500's SIPRI record (Pakistan); only first test 2005 is written, by corrections	
+r3_05.tsv	LS-6/250	CHN	drop	rewritten in applied_lines.tsv: US spelling (defense)	
+r3_06.tsv	OFAB-100-120	SUN	drop	rewritten in applied_lines.tsv (ruling 26): the basis says 1989 is only the end of the Afghan war	
+r3_03.tsv	LAU-3/A	USA	drop	"rewritten in applied_lines.tsv (ruling 29): ""round 1"" becomes ""earlier research notes"""	
+r3_05.tsv	1000 lb MC Mk 13	GBR	drop	rewritten in applied_lines.tsv (ruling 29): a plain statement for its note on operators lines	
+r3_05.tsv	BR-250	ESP	drop	rewritten in applied_lines.tsv (ruling 29): a plain statement for its note on operators lines	
+r3_06.tsv	LS-6/500	CHN	drop	rewritten in applied_lines.tsv (ruling 29): a plain statement for its note on operators lines	
+r3_03.tsv	bel_hmp-250	BEL	drop	rewritten in applied_lines.tsv (ruling 29): a plain statement for its note on operators lines	

@@ -1,0 +1,340 @@
+{
+ "format": 1,
+ "aircraft": "sin_hunter_fga74",
+ "target": "aircraft/sin_hunter_fga74.ini",
+ "status": "sourced",
+ "year": 1979,
+ "note": "TASK_367: Singapore Hunter FGA.74S (Lockheed Aircraft Services Singapore upgrade, late 1970s; year 1979 by the user's decision 2026-12-06): two dedicated AIM-9 pylons at the wing roots ahead of the main gear, a centerline station with a modified TER, TERs on the outboard pylons, AGM-65 on all four wing pylons. Station points measured on the Hawker Hunter pack model (Workshop 3850089912) against the YK Goh profiles. Stations 8 and 9 are helper stations at the outboard pylon points: they carry the TER shell while LAU-10 pods hang at its shoulders (the game cannot hang a pod container on a rack container). The outboard Mk 82 pair and the inboard AGM-65 come from the loading chart (research/charts G2, sin_hunter_fga74, cleared_from 1979).",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hawker_Hunter (RSAF section; Atkins, Air Forces Monthly 67, Nov 1994)",
+  "https://www.dso.org.sg/assets/docs/publications/dtc50_commemorative_book_aviation_engineering.pdf",
+  "Asian Air Arms Newsletter 33 (Sep/Oct 2022) p.20-21, YK Goh profiles: https://6def4b95-1dbc-4ffc-87ff-eba961d63618.filesusr.com/ugd/af73d3_21a78383d5e34715b329dd7a6850e18c.pdf",
+  "https://www.scribd.com/document/326559824/Hunter-Loadouts (compilation quoting a Hawker / LASS account: TER under the fuselage for bombs up to 1000 lb, extra inboard Sidewinder pylons, AIM-9 on LAU-7, LAU-10, 1000 lb, BL755, Mk 82; TERs on the outboard pylons for twin carriage of rocket launchers, 500 lb bombs and BL755; heaviest 6 BL755 + 2 AIM-9 + 230 gal tanks, 27,400 lb)",
+  "https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201980.pdf (register: Singapore, USA, 200 AIM-9J ordered 1976, delivered 1979, for 21 F-5E/F)",
+  "https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201981.pdf (register: Singapore, USA, 200 AIM-9P ordered 1978, delivered 1979: 40, 1980: 160, in addition to 200 AIM-9Js delivered in 1979)"
+ ],
+ "expect": [
+  {
+   "section": "WeaponSystem1",
+   "key": "Type",
+   "value": "Hardpoint"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "NumberOfStations",
+   "value": "4"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "Station1",
+   "value": "-0.05134,-0.00818,-0.02048"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "Station2",
+   "value": "-0.03497,-0.00790,-0.00811"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "Station3",
+   "value": "0.03497,-0.00790,-0.00811"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "Station4",
+   "value": "0.05134,-0.00818,-0.02048"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "LAU-117Positions",
+   "value": "0.00000,-0.00298,0.00000"
+  }
+ ],
+ "absent": [
+  {
+   "section": "WeaponSystem1",
+   "key": "Station5"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "Station6"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "Station7"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "Station8"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "Station9"
+  }
+ ],
+ "keys": [
+  {
+   "section": "WeaponSystem1",
+   "key": "NumberOfStations",
+   "value": "9"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "Station5",
+   "value": "-0.026488,-0.005208,0.009673"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "Station6",
+   "value": "0.026488,-0.005208,0.009673"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "Station7",
+   "value": "0,-0.010417,0.012351"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "Station8",
+   "value": "-0.05134,-0.00818,-0.02048"
+  },
+  {
+   "section": "WeaponSystem1",
+   "key": "Station9",
+   "value": "0.05134,-0.00818,-0.02048"
+  }
+ ],
+ "rows": {
+  "1.5": "ALM: left wing root AIM-9 pylon (FGA.74S)",
+  "1.6": "ALM: right wing root AIM-9 pylon (FGA.74S)",
+  "1.7": "ALM: centerline TER (FGA.74S)"
+ },
+ "helper": [
+  "1.8",
+  "1.9"
+ ],
+ "options": [
+  {
+   "id": "root_aim9",
+   "stations": [
+    "1.5",
+    "1.6"
+   ],
+   "family": "aim-9",
+   "default": "usaf_aim-9p",
+   "mount": "container",
+   "container": "alm_pyl_hun74s_root",
+   "round": "usn_aim-9g",
+   "container_mass_kg": 60,
+   "attach": [
+    [
+     0.0,
+     -0.004985,
+     0.0
+    ]
+   ],
+   "counts": [
+    1
+   ],
+   "carriage": "pylon",
+   "status": "sourced",
+   "versions": [
+    {
+     "store": "usn_aim-9g",
+     "year": 1979,
+     "source": "Asian Air Arms Newsletter 33 (Sep/Oct 2022) p.20-21, YK Goh profiles: https://6def4b95-1dbc-4ffc-87ff-eba961d63618.filesusr.com/ugd/af73d3_21a78383d5e34715b329dd7a6850e18c.pdf",
+     "note": "early F.74S: LAU-7 for AIM-9G (no delivery year found: the station year)"
+    },
+    {
+     "store": "usaf_aim-9j",
+     "year": 1979,
+     "source": "https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201980.pdf (register: Singapore, USA, 200 AIM-9J ordered 1976, delivered 1979, for 21 F-5E/F)",
+     "note": "RSAF from 1979 (delivered with the F-5E/F); the user's rule: every AIM-9 the RSAF had"
+    },
+    {
+     "store": "usaf_aim-9p",
+     "year": 1979,
+     "source": "https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201981.pdf (register: Singapore, USA, 200 AIM-9P ordered 1978, delivered 1979: 40, 1980: 160, in addition to 200 AIM-9Js delivered in 1979) ; Asian Air Arms Newsletter 33 (Sep/Oct 2022) p.20-21, YK Goh profiles: https://6def4b95-1dbc-4ffc-87ff-eba961d63618.filesusr.com/ugd/af73d3_21a78383d5e34715b329dd7a6850e18c.pdf",
+     "note": "late F.74S: LAU-7 with adapters for AIM-9P"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hawker_Hunter (RSAF section; Atkins, Air Forces Monthly 67, Nov 1994)",
+    "Asian Air Arms Newsletter 33 (Sep/Oct 2022) p.20-21, YK Goh profiles: https://6def4b95-1dbc-4ffc-87ff-eba961d63618.filesusr.com/ugd/af73d3_21a78383d5e34715b329dd7a6850e18c.pdf",
+    "https://www.scribd.com/document/326559824/Hunter-Loadouts (compilation quoting a Hawker / LASS account: TER under the fuselage for bombs up to 1000 lb, extra inboard Sidewinder pylons, AIM-9 on LAU-7, LAU-10, 1000 lb, BL755, Mk 82; TERs on the outboard pylons for twin carriage of rocket launchers, 500 lb bombs and BL755; heaviest 6 BL755 + 2 AIM-9 + 230 gal tanks, 27,400 lb)"
+   ],
+   "not_offered": "AIM-9B: no source for Singapore service found (SIPRI registers 1975-1981 list only AIM-9J / AIM-9P)"
+  },
+  {
+   "id": "centre_mk82",
+   "stations": [
+    "1.7"
+   ],
+   "family": "mk-82",
+   "versions": [
+    {
+     "store": "usn_mk-82"
+    }
+   ],
+   "mount": "ter",
+   "rack": "alm_ter_hun74s_centre",
+   "stepper": true,
+   "counts": {
+    "1": [
+     1
+    ],
+    "2": [
+     2,
+     3
+    ],
+    "3": [
+     1,
+     2,
+     3
+    ]
+   },
+   "status": "sourced",
+   "sources": [
+    "Asian Air Arms Newsletter 33 (Sep/Oct 2022) p.20-21, YK Goh profiles: https://6def4b95-1dbc-4ffc-87ff-eba961d63618.filesusr.com/ugd/af73d3_21a78383d5e34715b329dd7a6850e18c.pdf",
+    "https://www.scribd.com/document/326559824/Hunter-Loadouts (compilation quoting a Hawker / LASS account: TER under the fuselage for bombs up to 1000 lb, extra inboard Sidewinder pylons, AIM-9 on LAU-7, LAU-10, 1000 lb, BL755, Mk 82; TERs on the outboard pylons for twin carriage of rocket launchers, 500 lb bombs and BL755; heaviest 6 BL755 + 2 AIM-9 + 230 gal tanks, 27,400 lb)"
+   ]
+  },
+  {
+   "id": "centre_bl755",
+   "stations": [
+    "1.7"
+   ],
+   "family": "bl-755",
+   "versions": [
+    {
+     "store": "raf_bl755"
+    }
+   ],
+   "mount": "ter",
+   "rack": "alm_ter_hun74s_centre",
+   "stepper": true,
+   "counts": {
+    "1": [
+     1
+    ],
+    "2": [
+     2,
+     3
+    ]
+   },
+   "status": "sourced",
+   "sources": [
+    "https://www.scribd.com/document/326559824/Hunter-Loadouts (compilation quoting a Hawker / LASS account: TER under the fuselage for bombs up to 1000 lb, extra inboard Sidewinder pylons, AIM-9 on LAU-7, LAU-10, 1000 lb, BL755, Mk 82; TERs on the outboard pylons for twin carriage of rocket launchers, 500 lb bombs and BL755; heaviest 6 BL755 + 2 AIM-9 + 230 gal tanks, 27,400 lb)"
+   ],
+   "note": "the heaviest cleared load had 2 BL755 on the centerline TER (6 in total)"
+  },
+  {
+   "id": "centre_1000lb",
+   "stations": [
+    "1.7"
+   ],
+   "family": "mk-13:bomb",
+   "versions": [
+    {
+     "store": "rn_mk13_1000lb"
+    }
+   ],
+   "mount": "ter",
+   "rack": "alm_ter_hun74s_centre",
+   "stepper": true,
+   "counts": {
+    "1": [
+     1
+    ]
+   },
+   "status": "sourced",
+   "sources": [
+    "https://www.scribd.com/document/326559824/Hunter-Loadouts (compilation quoting a Hawker / LASS account: TER under the fuselage for bombs up to 1000 lb, extra inboard Sidewinder pylons, AIM-9 on LAU-7, LAU-10, 1000 lb, BL755, Mk 82; TERs on the outboard pylons for twin carriage of rocket launchers, 500 lb bombs and BL755; heaviest 6 BL755 + 2 AIM-9 + 230 gal tanks, 27,400 lb)"
+   ],
+   "note": "TER bottom position; user decision 2026-12-06 (0.19 m ground clearance by estimate)"
+  },
+  {
+   "id": "outboard_bl755_single",
+   "stations": [
+    "1.1",
+    "1.4"
+   ],
+   "family": "bl-755",
+   "versions": [
+    {
+     "store": "raf_bl755"
+    }
+   ],
+   "mount": "group",
+   "group": "MK83",
+   "counts": [
+    1
+   ],
+   "status": "sourced",
+   "sources": [
+    "https://www.scribd.com/document/326559824/Hunter-Loadouts (compilation quoting a Hawker / LASS account: TER under the fuselage for bombs up to 1000 lb, extra inboard Sidewinder pylons, AIM-9 on LAU-7, LAU-10, 1000 lb, BL755, Mk 82; TERs on the outboard pylons for twin carriage of rocket launchers, 500 lb bombs and BL755; heaviest 6 BL755 + 2 AIM-9 + 230 gal tanks, 27,400 lb)"
+   ],
+   "note": "one BL755 on the pylon (the stock 1000 lb bomb position), as the generator offers 1..chart count"
+  },
+  {
+   "id": "outboard_bl755",
+   "stations": [
+    "1.1",
+    "1.4"
+   ],
+   "family": "bl-755",
+   "versions": [
+    {
+     "store": "raf_bl755"
+    }
+   ],
+   "mount": "ter",
+   "rack": "usn_ter_mk82_3",
+   "stepper": true,
+   "counts": {
+    "2": [
+     2,
+     3
+    ]
+   },
+   "status": "sourced",
+   "sources": [
+    "https://www.scribd.com/document/326559824/Hunter-Loadouts (compilation quoting a Hawker / LASS account: TER under the fuselage for bombs up to 1000 lb, extra inboard Sidewinder pylons, AIM-9 on LAU-7, LAU-10, 1000 lb, BL755, Mk 82; TERs on the outboard pylons for twin carriage of rocket launchers, 500 lb bombs and BL755; heaviest 6 BL755 + 2 AIM-9 + 230 gal tanks, 27,400 lb)"
+   ],
+   "note": "BL755 twin carriage on an outboard TER (LASS). Here and not in the chart because the chart's new-family rule only takes stores with the aircraft's own prefixes (raf_bl755 is not one)."
+  },
+  {
+   "id": "outboard_lau10",
+   "stations": [
+    "1.1",
+    "1.4"
+   ],
+   "family": "usn_lau-10a",
+   "versions": [
+    {
+     "store": "usn_lau-10a"
+    }
+   ],
+   "mount": "group_ter",
+   "rack": "usn_ter_mk82_3",
+   "stepper": true,
+   "shell": "alm_ter_shell_usn",
+   "shell_mass_kg": 50,
+   "companions": {
+    "1.1": "1.8",
+    "1.4": "1.9"
+   },
+   "counts": {
+    "2": [
+     2,
+     3
+    ]
+   },
+   "status": "sourced",
+   "sources": [
+    "https://www.scribd.com/document/326559824/Hunter-Loadouts (compilation quoting a Hawker / LASS account: TER under the fuselage for bombs up to 1000 lb, extra inboard Sidewinder pylons, AIM-9 on LAU-7, LAU-10, 1000 lb, BL755, Mk 82; TERs on the outboard pylons for twin carriage of rocket launchers, 500 lb bombs and BL755; heaviest 6 BL755 + 2 AIM-9 + 230 gal tanks, 27,400 lb)"
+   ],
+   "note": "rocket launchers (LAU-10 Zuni) twin carriage on an outboard TER: pods at the TER shoulders, the TER shell on the helper station"
+  }
+ ]
+}

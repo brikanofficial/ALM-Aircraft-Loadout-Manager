@@ -1,0 +1,158 @@
+{
+  "_doc": "TASK_369: the mesh of each ALM-owned container. alm2/payload.py writes the [Models] block of payload/ammunition/<item>.ini from this table when it assembles the install folder, so a real pylon mesh is ONE line here: the mesh path (an .obj under payload/weapons/, copied; or a base-game mesh folder/name, referenced). material: an ALM _mat.ini under payload/ (copied with the textures it names) or a base-game folder/name (referenced).",
+  "alm_pyl_hun74s_root": {
+    "mesh": "weapons/alm_racks/alm_pyl_hun74s_root.obj",
+    "material": "weapons/alm_racks/alm_pyl_hun74s_root_mat.ini",
+    "item": "H1 wing-root AIM-9 pylon + LAU-7"
+  },
+  "alm_ter_hun74s_centre": {
+    "mesh": "weapons/alm_racks/alm_ter_hun74s_centre.obj",
+    "material": "weapons/alm_racks/alm_ter_hun74s_centre_mat.ini",
+    "item": "H2 centerline bracket + modified TER"
+  },
+  "alm_ter_shell_usn": {
+    "mesh": "weapons/usn_ter/usn_ter",
+    "material": "weapons/usn_ter/usn_ter_mat",
+    "item": "empty US TER shell for rocket pods (base-game TER)"
+  },
+  "alm_rk_mbd3_u6_68": {
+    "mesh": "weapons/alm_racks/mbd3_u6_68.obj",
+    "material": "weapons/alm_racks/mbd3_u6_68_mat.ini",
+    "item": "TASK_370 rack: MBD3-U6-68"
+  },
+  "alm_rk_mbd3_u2t": {
+    "mesh": "weapons/alm_racks/mbd3_u2t.obj",
+    "material": "weapons/alm_racks/mbd3_u2t_mat.ini",
+    "item": "TASK_370 rack: MBD3-U2T-1"
+  },
+  "alm_rk_mbd2_67u": {
+    "mesh": "weapons/alm_racks/mbd2_67u.obj",
+    "material": "weapons/alm_racks/mbd2_67u_mat.ini",
+    "item": "TASK_370 rack: MBD2-67U"
+  },
+  "alm_rk_cn_mer6": {
+    "mesh": "weapons/alm_racks/cn_mer6.obj",
+    "material": "weapons/alm_racks/cn_mer6_mat.ini",
+    "item": "TASK_370 rack: Chinese 6-bomb rack"
+  },
+  "alm_rk_cn_twin500": {
+    "mesh": "weapons/alm_racks/cn_twin500.obj",
+    "material": "weapons/alm_racks/cn_twin500_mat.ini",
+    "item": "TASK_370 rack: Chinese twin bomb rack"
+  },
+  "alm_rk_at730": {
+    "mesh": "weapons/alm_racks/at730.obj",
+    "material": "weapons/alm_racks/at730_mat.ini",
+    "item": "TASK_370 rack: AT-730"
+  },
+  "alm_rk_clb4": {
+    "mesh": "weapons/alm_racks/clb4.obj",
+    "material": "weapons/alm_racks/clb4_mat.ini",
+    "item": "TASK_370 rack: CLB 4"
+  },
+  "alm_rk_auf2": {
+    "mesh": "weapons/alm_racks/auf2.obj",
+    "material": "weapons/alm_racks/auf2_mat.ini",
+    "item": "TASK_370 rack: AUF 2"
+  },
+  "alm_rk_rpk": {
+    "mesh": "weapons/alm_racks/rpk.obj",
+    "material": "weapons/alm_racks/rpk_mat.ini",
+    "item": "TASK_370 rack: RPK-10"
+  },
+  "alm_rk_pm3": {
+    "mesh": "weapons/alm_racks/pm3.obj",
+    "material": "weapons/alm_racks/pm3_mat.ini",
+    "item": "TASK_370 rack: PM-3"
+  },
+  "alm_rk_nafgan": {
+    "mesh": "weapons/alm_racks/nafgan.obj",
+    "material": "weapons/alm_racks/nafgan_mat.ini",
+    "item": "TASK_370 rack: Nafgan"
+  },
+  "alm_rk_jp_der": {
+    "mesh": "weapons/alm_racks/jp_der.obj",
+    "material": "weapons/alm_racks/jp_der_mat.ini",
+    "item": "TASK_370 rack: DER"
+  },
+  "alm_rk_jp_fer": {
+    "mesh": "weapons/alm_racks/jp_fer.obj",
+    "material": "weapons/alm_racks/jp_fer_mat.ini",
+    "item": "TASK_370 rack: FER"
+  },
+  "alm_rk_se_m71": {
+    "mesh": "weapons/alm_racks/se_m71.obj",
+    "material": "weapons/alm_racks/se_m71_mat.ini",
+    "item": "TASK_370 rack: m/71 bomb launcher"
+  },
+  "alm_rk_bru33": {
+    "mesh": "weapons/alm_racks/bru33.obj",
+    "material": "weapons/alm_racks/bru33_mat.ini",
+    "item": "TASK_370 rack: BRU-33"
+  },
+  "alm_rk_bru55": {
+    "mesh": "weapons/alm_racks/bru55.obj",
+    "material": "weapons/alm_racks/bru55_mat.ini",
+    "item": "TASK_370 rack: BRU-55"
+  },
+  "alm_rk_mer5e": {
+    "mesh": "weapons/alm_racks/mer5e.obj",
+    "material": "weapons/alm_racks/mer5e_mat.ini",
+    "item": "TASK_370 rack: MER-5E"
+  },
+  "alm_rk_bru3a": {
+    "mesh": "weapons/alm_racks/bru3a.obj",
+    "material": "weapons/alm_racks/bru3a_mat.ini",
+    "item": "TASK_370 rack: BRU-3A/A"
+  },
+  "alm_rk_b52_hsab": {
+    "mesh": "weapons/alm_racks/b52_hsab.obj",
+    "material": "weapons/alm_racks/b52_hsab_mat.ini",
+    "item": "TASK_370 rack: HSAB"
+  },
+  "alm_rk_b52_ibeam_f": {
+    "mesh": "weapons/alm_racks/b52_ibeam_f.obj",
+    "material": "weapons/alm_racks/b52_ibeam_mat.ini",
+    "item": "TASK_371 rack: B-52 I-beam front half + front MER"
+  },
+  "alm_rk_b52_ibeam_a": {
+    "mesh": "weapons/alm_racks/b52_ibeam_a.obj",
+    "material": "weapons/alm_racks/b52_ibeam_mat.ini",
+    "item": "TASK_371 rack: B-52 I-beam rear half + rear MER"
+  },
+  "alm_pyl_j11b_w": {
+    "mesh": "weapons/alm_racks/alm_pyl_j11b_w.obj",
+    "material": "weapons/alm_racks/alm_pyl_j11b_w_mat.ini",
+    "item": "TASK_373 pylon: Su-27-type transition beam + BD3-USK-type holder (J-11B / J-11BH, final_373)"
+  },
+  "alm_rk_j11b_pyl_mbd3": {
+    "mesh": "weapons/alm_racks/alm_rk_j11b_pyl_mbd3.obj",
+    "material": "weapons/alm_racks/alm_rk_j11b_pyl_mbd3_mat.ini",
+    "item": "TASK_373 pylon + MBD3-U6-68: Su-27-type transition beam + BD3-USK-type holder (J-11B / J-11BH, final_373)"
+  },
+  "alm_pyl_j11b_new_w": {
+    "mesh": "weapons/alm_racks/alm_pyl_j11b_new_w.obj",
+    "material": "weapons/alm_racks/alm_pyl_j11b_new_w_mat.ini",
+    "item": "TASK_373 pylon: newer J-16-type universal pylon (J-11BG / J-11BGH, final_373)"
+  },
+  "alm_rk_j11b_new_pyl_mbd3": {
+    "mesh": "weapons/alm_racks/alm_rk_j11b_new_pyl_mbd3.obj",
+    "material": "weapons/alm_racks/alm_rk_j11b_new_pyl_mbd3_mat.ini",
+    "item": "TASK_373 pylon + MBD3-U6-68: newer J-16-type universal pylon (J-11BG / J-11BGH, final_373)"
+  },
+  "alm_pyl_j11_w": {
+    "mesh": "weapons/alm_racks/alm_pyl_j11_w.obj",
+    "material": "weapons/alm_racks/alm_pyl_j11_w_mat.ini",
+    "item": "TASK_373 pylon: Su-27SK transition beam + BD3-USK-A-type holder (J-11 / J-11A, final_373)"
+  },
+  "alm_rk_j11_pyl_mbd3": {
+    "mesh": "weapons/alm_racks/alm_rk_j11_pyl_mbd3.obj",
+    "material": "weapons/alm_racks/alm_rk_j11_pyl_mbd3_mat.ini",
+    "item": "TASK_373 pylon + MBD3-U6-68: Su-27SK transition beam + BD3-USK-A-type holder (J-11 / J-11A, final_373)"
+  },
+  "alm_rk_b52_ibeam": {
+    "mesh": "weapons/alm_racks/b52_ibeam.obj",
+    "material": "weapons/alm_racks/b52_ibeam_mat.ini",
+    "item": "2026-12-12 rack (FORMAT.md 3n): B-52 I-beam with front and rear MER, 12 stores - B-52G (one station per pylon)"
+  }
+}

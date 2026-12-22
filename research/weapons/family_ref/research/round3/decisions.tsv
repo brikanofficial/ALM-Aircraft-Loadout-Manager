@@ -1,0 +1,55 @@
+decision	title	file	designation	operator_code
+1	Designer's-own rows: the designer row keeps the first delivery anywhere with no code, an own row carries the code (split_own: AIM-9P-3, Meteor, GBU-49)			
+2	Meteor: the designer row (MBDA UK) and the UK master row move to 2014, Spain's first delivery (2014–2020); the RAF's dates go on the GBR own row			
+3	The SIPRI five are researched first (r3_01); a designer row moves only where the earlier delivery is confirmed for that exact variant			
+4	Alternate names: verified ones go in the Local designation column (page column D) of the designer rows; the master's Native column stays empty			
+5	Generic mod-built racks stay undated, with no research (undated_skipped.tsv)			
+6	Door-gun mounts (2 × M2HB, 4 × M2HB) stay undated; their basis gets the owner's note			
+7	"Upper bounds allowed: ""in service by <year>"" as IOC, Low, where no delivery date exists"			
+8	AIM-26B: Canada's row removed (CAN leaves the Operators where the page no longer has it); the US designer row takes r3_01's 1962/1964 Medium			
+9	AIM-9E: France's row moves to the AIM-9B heading (1966/1968 Low, r3_01's France line); the AIM-9E designer row takes 1967/1969 Medium			
+10	AIM-9J: the designer row stays 1972 (r3_01's 1972/1974 Medium); Iran's row 1973/1975 Low (SIPRI's 1971 cannot be a J)			
+11	Aspide Mk. 1A: the designer row does not move; the Italian own-use line (1988/1990 Medium) is the designer line; China's row stays 1987, Low			
+12	AGM-65F: the designer row does not move; the US Navy line (1991/1993 High) is the designer line; Spain's row moves to AGM-65G at 1990, Low			
+13	AIM-9P-3: the USA own row keeps 1983/1985; r3_01's finding and its two sources are added to it			
+14	As researched: the GBU-49 USA own row 2018/2020 Medium; the Meteor GBR own row 2018/2019 High			
+15	Plain LAU-68: the USA designer row 1969/1971 Low (in service by 1969: Australia's RAAF Iroquois gunships), over r3_02's 1972			
+16	"Kh-31A1: SIPRI's label for the Kh-31A and Kh-31P; its nine operator rows go to ""Kh-31 (variant not stated)"" and the heading goes"			
+17	Kh-58A: SIPRI's label for the base Kh-58; the CSK row goes to the Kh-58 heading and the Kh-58A heading goes			
+18	Penguin Mk 2 Mod 7: first test 1990 (11 Jan 1990, Wallops Island, FFI) on the designer row and master spa_agm-119b			
+19	Alternate names in column D: AAM-N-6 (AIM-7C), ASM-N-10 (AGM-45A), Kh-31AD (Kh-31M), Marte Mk 1 (Marte-1)			
+20	The Swedish ready-loaded missile packages (RB 04C, RB 04D, RB 24) stay undated; the US MER and TER rows keep their rack-type dates			
+21	"SPS-141: Low, the basis starts ""in service by 1969 (approximate: end of the 1960s)"""			
+22	KB 44: its line held for the designer question (replaced by ruling 25)			
+23	LS-6 500kg (ER): only first test 2005 is written; its IOC stays pending			
+24	BRPS-500: no source shows it exists (queue_next.tsv)			
+25	KB 44 and STABO move to Germany as designer: KB 44 1984/1986 Medium; STABO 1987/1989 Medium and an ITA row 1989/1991 Low			
+26	The other r3_06 lines as researched (OFAB-100-120's basis says 1989 is only the end of the Afghan war)			
+27	A blank first test in a result line means unknown: the designer row and its master rows keep their first test unless it is later than the new IOC (RBK-250's 1970 is dropped); round 2 cleared none			
+28	Sources: France's AIM-9B row keeps SIPRI's record, marked (SIPRI labels it AIM-9E); Spain's AGM-65G row gets r3_01's Spanish Hornet source			
+29	No workflow notes in live text: LAU-3/A's "round 1" becomes "earlier research notes"; four "no … operators line" notes become plain statements			
+30	KB 44: the two DEU rows merged; the designer row keeps its values and takes the old evidence row's sources			
+31	The own-use candidates (AIM-9P-4, AIM-9S, Aspide Mk. 1A, JSM, JSM LAND, Kh-31M) go to queue_next.tsv for a later round; no split now			
+32	Under every heading of the round-3 workbooks, an operator row with the designer row's code (stores blank or the same, IOC blank or no earlier) merges into the designer row; other pairs are left and listed			
+14		r3_01.tsv	GBU-49	USA
+14		r3_01.tsv	Meteor	GBR
+19		r3_02.tsv	AIM-7C	USA
+19		r3_02.tsv	AGM-45A	USA
+19		r3_02.tsv	Kh-31M	RUS
+19		r3_02.tsv	Marte-1	ITA
+20		r3_04.tsv	MER	USA
+20		r3_04.tsv	TER	USA
+20		r3_04.tsv	usn_ter_gbu12	USA
+20		r3_04.tsv	usn_ter_mk83_3	USA
+25		r3_06.tsv	STABO	DEU
+26		r3_06.tsv	LS-6/500	CHN
+26		r3_06.tsv	M117	USA
+26		r3_06.tsv	M118	USA
+26		r3_06.tsv	OFAB-250-270	SUN
+26		r3_06.tsv	RBK-250	SUN
+26		r3_06.tsv	SAMP Type 21	FRA
+26		r3_06.tsv	SAMP Type 25	FRA
+26		r3_06.tsv	Type 100-2	CHN
+26		r3_06.tsv	Type 250-3	CHN
+26		r3_06.tsv	Type 500-2	CHN
+26		r3_06.tsv	Type 500-3	CHN

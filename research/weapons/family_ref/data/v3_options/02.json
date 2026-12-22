@@ -1,0 +1,614 @@
+[
+[
+"General",
+"IOCDate"
+],
+[
+"General",
+"FOCDate"
+],
+[
+"General",
+"Type"
+],
+[
+"General",
+"TargetType"
+],
+[
+"General",
+"LandAttackCapability"
+],
+[
+"General",
+"Mass"
+],
+[
+"General",
+"AmmoPoints"
+],
+[
+"General",
+"CIWSDefenceBonus"
+],
+[
+"General",
+"MissileDefenceBonus"
+],
+[
+"General",
+"AirLaunched"
+],
+[
+"General",
+"CanNotAttackTypes"
+],
+[
+"General",
+"SecondaryTargetType"
+],
+[
+"General",
+"SupplyCategory"
+],
+[
+"General",
+"SaturationValue"
+],
+[
+"General",
+"Armor"
+],
+[
+"General",
+"FuzeProximityDistance"
+],
+[
+"General",
+"KillProbability"
+],
+[
+"General",
+"MaxG"
+],
+[
+"General",
+"AntiJammerBonus"
+],
+[
+"General",
+"MissileEvasiveness"
+],
+[
+"General",
+"SeekerGain"
+],
+[
+"Sensor data",
+"VisualIdentificationRange"
+],
+[
+"Sensor data",
+"IRSignature"
+],
+[
+"Sensor data",
+"RCS"
+],
+[
+"Sensor data",
+"TransientRCS"
+],
+[
+"Sensor data",
+"TransientVisualIdentificationRange"
+],
+[
+"Sensor data",
+"TransientBaseNoise"
+],
+[
+"Warhead",
+"WarheadType"
+],
+[
+"Warhead",
+"LandAttackGuidanceType"
+],
+[
+"Warhead",
+"Power"
+],
+[
+"Warhead",
+"ImpactSize"
+],
+[
+"Warhead",
+"Penetration"
+],
+[
+"Warhead",
+"BombletsEjectAltitude"
+],
+[
+"Warhead",
+"FuzeProximityDistance"
+],
+[
+"Warhead",
+"KillProbability"
+],
+[
+"Warhead",
+"DudPower"
+],
+[
+"Warhead",
+"InterceptSpeedPenaltyMultiplier"
+],
+[
+"Guidance",
+"GuidanceType"
+],
+[
+"Guidance",
+"MidCourseCorrection"
+],
+[
+"Guidance",
+"InitialFlightPhaseDuration"
+],
+[
+"Guidance",
+"PerformsSlightBallisticInitialFlight"
+],
+[
+"Guidance",
+"TargetRequired"
+],
+[
+"Guidance",
+"Retargetable"
+],
+[
+"Guidance",
+"TerrainFollowFlight"
+],
+[
+"Guidance",
+"ForceDirectPoint"
+],
+[
+"Guidance",
+"DropDuration"
+],
+[
+"Guidance",
+"TimeLimited"
+],
+[
+"Guidance",
+"SeekerReliability"
+],
+[
+"Guidance",
+"CompatibleGuidanceSystems"
+],
+[
+"Guidance",
+"ForcePopUp"
+],
+[
+"Guidance",
+"InertialGuidance"
+],
+[
+"Guidance",
+"LandAttackGuidanceType"
+],
+[
+"Flight profile",
+"MaxLoftAngle"
+],
+[
+"Flight profile",
+"MaxLoftAlt"
+],
+[
+"Flight profile",
+"MaxLoftVelocity"
+],
+[
+"Flight profile",
+"LoftToSkim"
+],
+[
+"Flight profile",
+"SeaSkimmingAlt"
+],
+[
+"Flight profile",
+"SeaSkimmingMaxDescentAngle"
+],
+[
+"Flight profile",
+"SeaSkimmingNoseUp"
+],
+[
+"Flight profile",
+"SeaSkimmingStartDistToTarget"
+],
+[
+"Flight profile",
+"TerminalApproachDist"
+],
+[
+"Flight profile",
+"TerminalAlt"
+],
+[
+"Flight profile",
+"TerminalVelocity"
+],
+[
+"Flight profile",
+"TerminalDiveDistance"
+],
+[
+"Flight profile",
+"GroupSize"
+],
+[
+"Flight profile",
+"GroupJoinRange"
+],
+[
+"Flight profile",
+"GroupSpacing"
+],
+[
+"Flight profile",
+"GroupLeaderAlt"
+],
+[
+"Flight profile",
+"GroupWingmanAlt"
+],
+[
+"Flight profile",
+"SupportsBanking"
+],
+[
+"Flight profile",
+"MaxVelocity"
+],
+[
+"Flight profile",
+"Acceleration"
+],
+[
+"Flight profile",
+"MaxTurnRate"
+],
+[
+"Flight profile",
+"LaunchTurnRate"
+],
+[
+"Flight profile",
+"MinLaunchRange"
+],
+[
+"Flight profile",
+"MaxLaunchRange"
+],
+[
+"Flight profile",
+"LaunchReliability"
+],
+[
+"Flight profile",
+"AxialRotation"
+],
+[
+"Flight profile",
+"MinLaunchAltitude"
+],
+[
+"Flight profile",
+"MaxLaunchAltitude"
+],
+[
+"Flight profile",
+"WarheadReliability"
+],
+[
+"Flight profile",
+"SeaSkimming"
+],
+[
+"Flight profile",
+"TerminalPopup"
+],
+[
+"Flight profile",
+"IgnoreHeightDifferenceForTargetDist"
+],
+[
+"Flight profile",
+"ApplyKinematics"
+],
+[
+"Flight profile",
+"AccelerationTime"
+],
+[
+"Flight profile",
+"SustainerAccelerationTime"
+],
+[
+"Flight profile",
+"SustainerAcceleration"
+],
+[
+"Flight profile",
+"TypicalLaunchVelocity"
+],
+[
+"Flight profile",
+"TypicalFiringAlt"
+],
+[
+"Flight profile",
+"TypicalTargetVelocity"
+],
+[
+"Flight profile",
+"TypicalTargetAlt"
+],
+[
+"Flight profile",
+"DragCoefficient"
+],
+[
+"Flight profile",
+"VelocityBleed"
+],
+[
+"Flight profile",
+"MaxFlightTime"
+],
+[
+"Flight profile",
+"LocalTerminalOnly"
+],
+[
+"Flight profile",
+"TypicalTargetSpeed"
+],
+[
+"Flight profile",
+"TerminalLoft"
+],
+[
+"Flight profile",
+"FinalFlightPhaseAlt"
+],
+[
+"Flight profile",
+"FinalFlightPhaseDistToTarget"
+],
+[
+"Flight profile",
+"LiftFactor"
+],
+[
+"Flight profile",
+"FinalFlightPhaseMaxAngle"
+],
+[
+"Flight profile",
+"TerminalVerticalTurnRate"
+],
+[
+"Flight profile",
+"GravityFactor"
+],
+[
+"Flight profile",
+"TerminalPopUpDist"
+],
+[
+"Flight profile",
+"TerminalPopUpHeight"
+],
+[
+"Flight profile",
+"TerminalPopUpAngle"
+],
+[
+"Flight profile",
+"MinDepth"
+],
+[
+"Flight profile",
+"SelectivePopUp"
+],
+[
+"Flight profile",
+"MaxDepth"
+],
+[
+"Flight profile",
+"Deceleration"
+],
+[
+"Flight profile",
+"MaxAttackVelocity"
+],
+[
+"Flight profile",
+"RequiresTargetToProceed"
+],
+[
+"Flight profile",
+"MinAttackAltitude"
+],
+[
+"Seeker",
+"SeekerGain"
+],
+[
+"Seeker",
+"SeekerFOV"
+],
+[
+"Seeker",
+"SeekerActiveRange"
+],
+[
+"Seeker",
+"SeekerPassiveRange"
+],
+[
+"Seeker",
+"Frequency"
+],
+[
+"Seeker",
+"PeakPower"
+],
+[
+"Seeker",
+"DefaultIgnoredTypes"
+],
+[
+"Seeker",
+"UseFinalFlightInLandMode"
+],
+[
+"Seeker",
+"WobblingStrength"
+],
+[
+"Seeker",
+"WobblingSpeed"
+],
+[
+"Seeker",
+"VerticalWobblingStrength"
+],
+[
+"Seeker",
+"VerticalWobblingSpeed"
+],
+[
+"Seeker",
+"RangeGate"
+],
+[
+"Seeker",
+"SizeGate"
+],
+[
+"Seeker",
+"CircularErrorRadiusInstallation"
+],
+[
+"Seeker",
+"AntiCountermeasuresBonus"
+],
+[
+"Seeker",
+"AntiJammerBonus"
+],
+[
+"Seeker",
+"SelfDestructDelay"
+],
+[
+"Seeker",
+"NightVisionLevel"
+],
+[
+"Seeker",
+"Zoom"
+],
+[
+"Seeker",
+"SelfDestructAfterTargetGone"
+],
+[
+"Seeker",
+"TargetMemory"
+],
+[
+"Seeker",
+"CircularErrorMobileUnit"
+],
+[
+"Seeker",
+"PassiveRadarGuidanceFrequencies"
+],
+[
+"Seeker",
+"CounterMeasuresRejection"
+],
+[
+"Seeker",
+"NoiseRejection"
+],
+[
+"Seeker",
+"IsRearAspectOnly"
+],
+[
+"Seeker",
+"SeekerGimbalFOV"
+],
+[
+"Seeker",
+"SecondaryPassiveRadarGuidanceType"
+],
+[
+"Seeker",
+"CircularErrorRadius"
+],
+[
+"Seeker",
+"SearchMode"
+],
+[
+"Seeker",
+"SearchVelocity"
+],
+[
+"Seeker",
+"SnakeSearchAngle"
+],
+[
+"Seeker",
+"SnakeSearchTurnCycleTime"
+],
+[
+"Seeker",
+"ReattackMode"
+],
+[
+"Seeker",
+"LadderParams"
+],
+[
+"Seeker",
+"SpiralSearchParams"
+],
+[
+"Seeker",
+"CircularErrorProbable"
+],
+[
+"Seeker",
+"TargetRearCone"
+]
+]

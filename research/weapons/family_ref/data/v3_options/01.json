@@ -1,0 +1,370 @@
+[
+[
+"General",
+"Type"
+],
+[
+"General",
+"TargetType"
+],
+[
+"General",
+"Mass"
+],
+[
+"General",
+"AmmoPoints"
+],
+[
+"General",
+"AirLaunched"
+],
+[
+"General",
+"IOCDate"
+],
+[
+"General",
+"FOCDate"
+],
+[
+"General",
+"SupplyCategory"
+],
+[
+"General",
+"RequiresWarmUp"
+],
+[
+"General",
+"SeekerGain"
+],
+[
+"General",
+"AntiJammerBonus"
+],
+[
+"Sensor data",
+"VisualIdentificationRange"
+],
+[
+"Sensor data",
+"IRSignature"
+],
+[
+"Sensor data",
+"RCS"
+],
+[
+"Sensor data",
+"TransientRCS"
+],
+[
+"Sensor data",
+"TransientVisualIdentificationRange"
+],
+[
+"Sensor data",
+"TransientBaseNoise"
+],
+[
+"Warhead",
+"WarheadType"
+],
+[
+"Warhead",
+"Power"
+],
+[
+"Warhead",
+"ImpactSize"
+],
+[
+"Warhead",
+"Penetration"
+],
+[
+"Warhead",
+"FuzeProximityDistance"
+],
+[
+"Warhead",
+"KillProbability"
+],
+[
+"Warhead",
+"InterceptSpeedPenaltyMultiplier"
+],
+[
+"Warhead",
+"InterceptOutOfAltitudePenalty"
+],
+[
+"Warhead",
+"InterceptSizePenaltyMultiplier"
+],
+[
+"Warhead",
+"SmartFuse"
+],
+[
+"Guidance",
+"GuidanceType"
+],
+[
+"Guidance",
+"MidCourseCorrection"
+],
+[
+"Guidance",
+"DropDuration"
+],
+[
+"Guidance",
+"InitialFlightPhaseDuration"
+],
+[
+"Guidance",
+"DropEjectVelocity"
+],
+[
+"Guidance",
+"FuzeProximityDistance"
+],
+[
+"Guidance",
+"KillProbability"
+],
+[
+"Flight profile",
+"MaxLoftAngle"
+],
+[
+"Flight profile",
+"MaxLoftAlt"
+],
+[
+"Flight profile",
+"FinalFlightPhaseAlt"
+],
+[
+"Flight profile",
+"FinalFlightPhaseDistToTarget"
+],
+[
+"Flight profile",
+"TerminalApproachDist"
+],
+[
+"Flight profile",
+"LocalTerminalOnly"
+],
+[
+"Flight profile",
+"IgnoreHeightDifferenceForTargetDist"
+],
+[
+"Flight profile",
+"ApplyKinematics"
+],
+[
+"Flight profile",
+"MaxVelocity"
+],
+[
+"Flight profile",
+"MaxTurnRate"
+],
+[
+"Flight profile",
+"AccelerationTime"
+],
+[
+"Flight profile",
+"Acceleration"
+],
+[
+"Flight profile",
+"DragCoefficient"
+],
+[
+"Flight profile",
+"VelocityBleed"
+],
+[
+"Flight profile",
+"MaxFlightTime"
+],
+[
+"Flight profile",
+"MinLaunchRange"
+],
+[
+"Flight profile",
+"MaxLaunchRange"
+],
+[
+"Flight profile",
+"MinAttackAltitude"
+],
+[
+"Flight profile",
+"MaxAttackAltitude"
+],
+[
+"Flight profile",
+"MaxAttackVelocity"
+],
+[
+"Flight profile",
+"LaunchReliability"
+],
+[
+"Flight profile",
+"MaxTurnG"
+],
+[
+"Flight profile",
+"TypicalTargetSpeed"
+],
+[
+"Flight profile",
+"TimeLimited"
+],
+[
+"Flight profile",
+"MinLaunchAltitude"
+],
+[
+"Flight profile",
+"MaxLaunchAltitude"
+],
+[
+"Flight profile",
+"SeekerReliability"
+],
+[
+"Flight profile",
+"WarheadReliability"
+],
+[
+"Flight profile",
+"TerminalLoft"
+],
+[
+"Flight profile",
+"LiftFactor"
+],
+[
+"Flight profile",
+"MinLaunchVelocity"
+],
+[
+"Flight profile",
+"OptimizeLoftAlt"
+],
+[
+"Flight profile",
+"LaunchTurnRate"
+],
+[
+"Flight profile",
+"TerminalVelocity"
+],
+[
+"Seeker",
+"CircularErrorRadius"
+],
+[
+"Seeker",
+"CircularErrorRadiusLarge"
+],
+[
+"Seeker",
+"SeekerGain"
+],
+[
+"Seeker",
+"SeekerFOV"
+],
+[
+"Seeker",
+"SeekerGimbalFOV"
+],
+[
+"Seeker",
+"SecondaryPassiveRadarGuidanceType"
+],
+[
+"Seeker",
+"PassiveRadarGuidanceFrequencies"
+],
+[
+"Seeker",
+"SeekerPassiveRange"
+],
+[
+"Seeker",
+"SeekerActiveRange"
+],
+[
+"Seeker",
+"Frequency"
+],
+[
+"Seeker",
+"PeakPower"
+],
+[
+"Seeker",
+"TargetMemory"
+],
+[
+"Seeker",
+"AntiCountermeasuresBonus"
+],
+[
+"Seeker",
+"AntiJammerBonus"
+],
+[
+"Seeker",
+"SelfDestructDelay"
+],
+[
+"Seeker",
+"SustainerAccelerationTime"
+],
+[
+"Seeker",
+"SustainerAcceleration"
+],
+[
+"Seeker",
+"TypicalTargetAlt"
+],
+[
+"Seeker",
+"TypicalFiringAlt"
+],
+[
+"Seeker",
+"TypicalLaunchVelocity"
+],
+[
+"Seeker",
+"IsRearAspectOnly"
+],
+[
+"Seeker",
+"TargetRearCone"
+],
+[
+"Seeker",
+"RangeGate"
+],
+[
+"Seeker",
+"SizeGate"
+]
+]

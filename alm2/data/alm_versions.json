@@ -1,0 +1,11 @@
+{
+  "_doc": "2026-12-15 (Brikan, ASW charges thread: \"Keep PLAB-100 for now, add PLAB-250-120 and PLAB-50\", \"go ahead, and build the new weapons for ALM\"): stores ALM makes itself (ALM2/additions/ammunition) offered as extra versions of a stock store's family, wherever a station carries that stock store (same mount, same position group, count stepper and geometry checks as any version, FORMAT.md 3b). The stock store stays. Key: the stock store; value: ALM's stores joined to its family (same [General] Type only). Store values: research/new-stores (ASW charges reference sheet, pages PLAB-250-120 and PLAB-50). A value may also be {ALM store: {\"not_on\": [aircraft, ...]}}: that version is not offered on those aircraft (plan_ka-28: no source puts PLAB-50 on the Ka-28).",
+  "wp_plab-100": {
+    "alm_plab-250-120": {},
+    "alm_plab-50": {
+      "not_on": [
+        "plan_ka-28"
+      ]
+    }
+  }
+}

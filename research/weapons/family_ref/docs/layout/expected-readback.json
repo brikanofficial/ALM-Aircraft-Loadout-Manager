@@ -1,0 +1,2301 @@
+{
+ "01": {
+  "tab": "Air-to-air missiles",
+  "glossary_A1_E10": [
+   [
+    "Designer country",
+    "Family",
+    "Guidance group",
+    "Designations",
+    "Operators"
+   ],
+   [
+    "IR homing",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "China",
+    "[PL-10](https://claude.ai/artifact/EhHnkP8zHzx2jQDsiRgqEB#sheet-sht_gdkycdkzn3.16)",
+    "IR homing",
+    "PL-10",
+    "CHN"
+   ],
+   [
+    "China",
+    "[PL-2](https://claude.ai/artifact/EhHnkP8zHzx2jQDsiRgqEB#sheet-sht_gdkycdkzn3.20)",
+    "IR homing",
+    "PL-2B",
+    "ALB, BGD, CHN, IRN, MMR"
+   ],
+   [
+    "China",
+    "[PL-5](https://claude.ai/artifact/EhHnkP8zHzx2jQDsiRgqEB#sheet-sht_gdkycdkzn3.21)",
+    "IR homing",
+    "PL-5B, PL-5C",
+    "CHN, LKA, MMR, PAK, VEN, ZMB"
+   ],
+   [
+    "China",
+    "[PL-8](https://claude.ai/artifact/EhHnkP8zHzx2jQDsiRgqEB#sheet-sht_gdkycdkzn3.22)",
+    "IR homing",
+    "PL-8, PL-8B",
+    "CHN"
+   ],
+   [
+    "France",
+    "[R.550](https://claude.ai/artifact/EhHnkP8zHzx2jQDsiRgqEB#sheet-sht_gdkycdkzn3.37)",
+    "IR homing",
+    "R.550 Magic, R.550 Magic 2",
+    "ARE, ARG, AUS, BRA, ECU, EGY, FRA, GRC, IND, IRQ, JOR, KWT, LBY, MAR, PAK, PER, QAT, ROU, SAU, TWN, UKR, VEN, ZAF"
+   ],
+   [
+    "Germany",
+    "[IRIS-T](https://claude.ai/artifact/EhHnkP8zHzx2jQDsiRgqEB#sheet-sht_gdkycdkzn3.14)",
+    "IR homing",
+    "IRIS-T, RB 98",
+    "AUT, DEU, ESP, NOR, SAU, SWE, THA, UKR, ZAF"
+   ],
+   [
+    "Israel",
+    "[Python 3](https://claude.ai/artifact/EhHnkP8zHzx2jQDsiRgqEB#sheet-sht_gdkycdkzn3.23)",
+    "IR homing",
+    "Python 3",
+    "BRA, CHL, CHN, COL, ECU, ISR, SDN, THA, ZAF"
+   ],
+   [
+    "Israel",
+    "[Python 4](https://claude.ai/artifact/EhHnkP8zHzx2jQDsiRgqEB#sheet-sht_gdkycdkzn3.24)",
+    "IR homing",
+    "Python 4",
+    "BRA, CHL, COL, ECU, IND, ISR, SGP, THA, VEN"
+   ]
+  ],
+  "glossary_rows": 54,
+  "sample_page": "AIM-132",
+  "sample_rows_1_8": [
+   [
+    "[◀ Glossary](https://claude.ai/artifact/EhHnkP8zHzx2jQDsiRgqEB#sheet-sht_hncsh36z5c.0)",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Designation",
+    "Operator",
+    "Operator country",
+    "Local designation",
+    "IOC",
+    "FOC",
+    "First test",
+    "Confidence",
+    "Store(s) in game",
+    "Date basis",
+    "Sources / notes"
+   ],
+   [
+    "AIM-132",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "AIM-132",
+    "GBR",
+    "United Kingdom",
+    null,
+    2002,
+    2004,
+    null,
+    "Medium",
+    "raf_aim-132",
+    "first delivery 2002; FOC = IOC + 2; UK-developed; first production missiles delivered to RAF Tornado F3 squadrons Jan 2002; confidence medium",
+    "https://flightglobal.com/uk-raf-gets-first-asraam/41181.article [ioc]"
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "AIM-132 (variant not stated)",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "AIM-132 (variant not stated)",
+    "AUS",
+    "Australia",
+    null,
+    2000,
+    null,
+    null,
+    "High",
+    null,
+    "SIPRI first delivery year",
+    "SIPRI Arms Transfers Database: ASRAAM from United Kingdom"
+   ]
+  ],
+  "page_link": "[◀ Glossary](https://claude.ai/artifact/EhHnkP8zHzx2jQDsiRgqEB#sheet-sht_hncsh36z5c.0)",
+  "glossary_last_rows": {
+   "53": [
+    "Laser",
+    null,
+    null,
+    null,
+    null
+   ],
+   "54": [
+    "United Kingdom",
+    "[ATASK](https://claude.ai/artifact/EhHnkP8zHzx2jQDsiRgqEB#sheet-sht_gdkycdkzn3.11)",
+    "Laser",
+    "ATASK",
+    null
+   ],
+   "55": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "file": "01.base28.json",
+  "base": 28,
+  "updates": 15,
+  "expected_final_revision": 43,
+  "biggest_page": "AIM-9",
+  "biggest_first_gap_row": 34,
+  "biggest_rows_around_gap": {
+   "33": [
+    "AIM-9B",
+    "ZAF",
+    "South Africa",
+    null,
+    1956,
+    null,
+    null,
+    "High",
+    "usn_aim-9b",
+    "SIPRI first delivery year",
+    "SIPRI Arms Transfers Database: AIM-9B Sidewinder from United States"
+   ],
+   "34": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "35": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "36": [
+    "AIM-9C",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ "02": {
+  "tab": "Air-to-surface missiles",
+  "glossary_A1_E10": [
+   [
+    "Designer country",
+    "Family",
+    "Guidance group",
+    "Designations",
+    "Operators"
+   ],
+   [
+    "Unguided / none",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "China",
+    "[AKF-98](https://claude.ai/artifact/4BfcoNZhBk3j1zNTpdB4aR#sheet-sht_2z4getbg2b.18)",
+    "Unguided / none; Anti-radiation",
+    "AKF-98, AKF-98A",
+    "CHN"
+   ],
+   [
+    "China",
+    "[CJ-20](https://claude.ai/artifact/4BfcoNZhBk3j1zNTpdB4aR#sheet-sht_2z4getbg2b.28)",
+    "Unguided / none",
+    "CJ-20",
+    "CHN"
+   ],
+   [
+    "China",
+    "[JL-1](https://claude.ai/artifact/4BfcoNZhBk3j1zNTpdB4aR#sheet-sht_2z4getbg2b.33)",
+    "Unguided / none",
+    "JL-1",
+    "CHN"
+   ],
+   [
+    "Germany",
+    "[KEPD-350](https://claude.ai/artifact/4BfcoNZhBk3j1zNTpdB4aR#sheet-sht_2z4getbg2b.38)",
+    "Unguided / none; IR homing",
+    "KEPD 350, KEPD-350",
+    "DEU, ESP, KOR, SWE"
+   ],
+   [
+    "Soviet Union / Russia",
+    "[K-10](https://claude.ai/artifact/4BfcoNZhBk3j1zNTpdB4aR#sheet-sht_2z4getbg2b.35)",
+    "Unguided / none; Active radar",
+    "K-10S, K-10SP",
+    "SUN"
+   ],
+   [
+    "Soviet Union / Russia",
+    "[Kh-22](https://claude.ai/artifact/4BfcoNZhBk3j1zNTpdB4aR#sheet-sht_2z4getbg2b.39)",
+    "Unguided / none; Active radar; Anti-radiation",
+    "Kh-22P, Kh-22PG, Kh-22PSI",
+    "SUN"
+   ],
+   [
+    "United States",
+    "[AGM-86](https://claude.ai/artifact/4BfcoNZhBk3j1zNTpdB4aR#sheet-sht_2z4getbg2b.15)",
+    "Unguided / none",
+    "AGM-86C",
+    "USA"
+   ],
+   [
+    "United States",
+    "[GBU-31](https://claude.ai/artifact/4BfcoNZhBk3j1zNTpdB4aR#sheet-sht_2z4getbg2b.30)",
+    "Unguided / none; IR homing",
+    "GBU-31(V)1, GBU-31(V)4",
+    "USA"
+   ]
+  ],
+  "glossary_rows": 99,
+  "sample_page": "9M114",
+  "sample_rows_1_8": [
+   [
+    "[◀ Glossary](https://claude.ai/artifact/4BfcoNZhBk3j1zNTpdB4aR#sheet-sht_5zv2d6zj2x.0)",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Designation",
+    "Operator",
+    "Operator country",
+    "Local designation",
+    "IOC",
+    "FOC",
+    "First test",
+    "Confidence",
+    "Store(s) in game",
+    "Date basis",
+    "Sources / notes"
+   ],
+   [
+    "9M114",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "9M114",
+    "SUN",
+    "Soviet Union / Russia",
+    null,
+    1976,
+    1978,
+    1972,
+    "High",
+    "wp_at-6",
+    "service entry 1976; FOC = IOC + 2; USSR; helicopter Shturm-V adopted 28/29 Mar 1976 with Mi-24V; ground Shturm-S adopted 1978/79; confidence high; conflicts: Shturm-S ground complex 1978 or 1979",
+    "https://xn--80aafy5bs.xn--p1ai/aviamuseum/dvigateli-i-vooruzhenie/aviatsionnoe-vooruzhenie/sssr/aviatsionnye-rakety/upravlyaemye-rakety/ur-vozduh-poverhnost/protivotankovyj-raketnyj-kompleks-9k113-shturm-v [ioc,first_test]\nhttps://btvt.narod.ru/4/Shturm.htm [ioc]\nGuidance: wire guided. The game file sets GuidanceType=0 with MidCourseCorrection=2 (wire guided); the list builder read only GuidanceType and had shown Unguided / none."
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "9M114 (variant not stated)",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "9M114 (variant not stated)",
+    "BRA",
+    "Brazil",
+    null,
+    2010,
+    null,
+    null,
+    "High",
+    null,
+    "SIPRI first delivery year",
+    "SIPRI Arms Transfers Database: 9M114 Kokon from Russia"
+   ]
+  ],
+  "page_link": "[◀ Glossary](https://claude.ai/artifact/4BfcoNZhBk3j1zNTpdB4aR#sheet-sht_5zv2d6zj2x.0)",
+  "glossary_last_rows": {
+   "98": [
+    "United Kingdom",
+    "[AJ.168](https://claude.ai/artifact/4BfcoNZhBk3j1zNTpdB4aR#sheet-sht_2z4getbg2b.17)",
+    "TV",
+    "AJ.168",
+    "GBR"
+   ],
+   "99": [
+    "United States",
+    "[AGM-65](https://claude.ai/artifact/4BfcoNZhBk3j1zNTpdB4aR#sheet-sht_2z4getbg2b.12)",
+    "IR homing; Laser; TV",
+    "AGM-65B, AGM-65D, AGM-65D-2, AGM-65E, AGM-65F, AGM-65G, AGM-65G-2, RB 75, RB 75T",
+    "ARE, BEL, BHR, CAN, CHE, CHL, DEU, DNK, EGY, ESP, GBR, GRC, HUN, IDN, IRN, IRQ, ISR, ITA, JOR, KEN, KOR, KWT, MAR, MYS, NLD, NZL, OMN, PAK, PER, PHL, POL, PRT, QAT, SAU, SGP, SWE, THA, TUR, TWN, USA, YUG"
+   ],
+   "100": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "file": "02.base30.json",
+  "base": 30,
+  "updates": 19,
+  "expected_final_revision": 49,
+  "biggest_page": "AGM-65",
+  "biggest_first_gap_row": 6,
+  "biggest_rows_around_gap": {
+   "5": [
+    "AGM-65A",
+    "SWE",
+    "Sweden",
+    "RB 75",
+    1975,
+    1977,
+    null,
+    "Medium",
+    "mr_gripen_rb75",
+    "service entry 1975; FOC = IOC + 2; Imported from US; operational in Flygvapnet on AJ 37 from 1975; store is Gripen carriage (later platform); confidence medium; conflicts: Game/ALM 1976; SIPRI register: Current IOC 1975 from aef.se (operational 1975); robotmuseum says acquired 1976; SIPRI first delivery 1977",
+    "https://www.aef.se/Flygvapnet/Notiser/AJ37_Notis_2.htm [ioc]\nhttps://www.aef.se/Flygvapnet/Notiser/Robot_75_Notis.htm [producer_ioc]\nhttps://armstransfers.sipri.org/ArmsTransfer/TransferRegister [context]"
+   ],
+   "6": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "7": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "8": [
+    "AGM-65B",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ "03": {
+  "tab": "Bombs",
+  "glossary_A1_E10": [
+   [
+    "Designer country",
+    "Family",
+    "Guidance group",
+    "Designations",
+    "Operators"
+   ],
+   [
+    "Unguided / none",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "China",
+    "[Type 100](https://claude.ai/artifact/KhrT73WKZsG6Muaf2fAWMx#sheet-sht_7js8jvyn6s.60)",
+    "Unguided / none",
+    "Type 100-2",
+    "CHN"
+   ],
+   [
+    "China",
+    "[Type 250](https://claude.ai/artifact/KhrT73WKZsG6Muaf2fAWMx#sheet-sht_7js8jvyn6s.61)",
+    "Unguided / none",
+    "Type 250-3",
+    "CHN"
+   ],
+   [
+    "China",
+    "[Type 500](https://claude.ai/artifact/KhrT73WKZsG6Muaf2fAWMx#sheet-sht_7js8jvyn6s.62)",
+    "Unguided / none",
+    "Type 500-2, Type 500-3",
+    "CHN"
+   ],
+   [
+    "France",
+    "[SAMP Type 21](https://claude.ai/artifact/KhrT73WKZsG6Muaf2fAWMx#sheet-sht_7js8jvyn6s.54)",
+    "Unguided / none",
+    "SAMP Type 21",
+    "FRA"
+   ],
+   [
+    "France",
+    "[SAMP Type 25](https://claude.ai/artifact/KhrT73WKZsG6Muaf2fAWMx#sheet-sht_7js8jvyn6s.55)",
+    "Unguided / none",
+    "SAMP Type 25",
+    "FRA"
+   ],
+   [
+    "Generic",
+    "[Suicide bomb](https://claude.ai/artifact/KhrT73WKZsG6Muaf2fAWMx#sheet-sht_7js8jvyn6s.59)",
+    "Unguided / none",
+    "Suicide bomb",
+    null
+   ],
+   [
+    "Germany",
+    "[KB 44](https://claude.ai/artifact/KhrT73WKZsG6Muaf2fAWMx#sheet-sht_7js8jvyn6s.40)",
+    "Unguided / none",
+    "KB 44",
+    "DEU"
+   ],
+   [
+    "Germany",
+    "[STABO](https://claude.ai/artifact/KhrT73WKZsG6Muaf2fAWMx#sheet-sht_7js8jvyn6s.58)",
+    "Unguided / none",
+    "STABO",
+    "DEU, ITA"
+   ]
+  ],
+  "glossary_rows": 70,
+  "sample_page": "AGM-62",
+  "sample_rows_1_8": [
+   [
+    "[◀ Glossary](https://claude.ai/artifact/KhrT73WKZsG6Muaf2fAWMx#sheet-sht_z8wrnm794s.0)",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Designation",
+    "Operator",
+    "Operator country",
+    "Local designation",
+    "IOC",
+    "FOC",
+    "First test",
+    "Confidence",
+    "Store(s) in game",
+    "Date basis",
+    "Sources / notes"
+   ],
+   [
+    "AGM-62A",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "AGM-62A",
+    "USA",
+    "United States",
+    null,
+    1967,
+    1969,
+    1963,
+    "High",
+    "usn_walleye",
+    "service entry 1967; FOC = IOC + 2; USN service 1967; first combat 19 May 1967; confidence high",
+    "http://designation-systems.net/dusrm/m-62.html [ioc]\nhttps://historynet.com/arsenal-walleye-one-smart-bomb/"
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "AGM-62B",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "AGM-62B",
+    "USA",
+    "United States",
+    null,
+    1974,
+    1976,
+    1972,
+    "Medium",
+    "usn_walleye2",
+    "service entry 1974; FOC = IOC + 2; Introduced in USN service January 1974 after 1973 OPEVAL; confidence medium; conflicts: Game gives 1975; designation-systems says Jan 1974",
+    "http://designation-systems.net/dusrm/m-62.html [ioc]"
+   ]
+  ],
+  "page_link": "[◀ Glossary](https://claude.ai/artifact/KhrT73WKZsG6Muaf2fAWMx#sheet-sht_z8wrnm794s.0)",
+  "glossary_last_rows": {
+   "69": [
+    "Soviet Union / Russia",
+    "[KAB-1500](https://claude.ai/artifact/KhrT73WKZsG6Muaf2fAWMx#sheet-sht_7js8jvyn6s.38)",
+    "TV",
+    "KAB-1500Kr",
+    "CHN, ETH, IND, LBY, MYS, RUS, SYR, UGA, VEN, VNM"
+   ],
+   "70": [
+    "United States",
+    "[AGM-62](https://claude.ai/artifact/KhrT73WKZsG6Muaf2fAWMx#sheet-sht_7js8jvyn6s.6)",
+    "TV",
+    "AGM-62A, AGM-62B, AGM-62E",
+    "USA"
+   ],
+   "71": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "file": "03.base25.json",
+  "base": 25,
+  "updates": 9,
+  "expected_final_revision": 34
+ },
+ "04": {
+  "tab": "Rockets",
+  "glossary_A1_E10": [
+   [
+    "Designer country",
+    "Family",
+    "Guidance group",
+    "Designations",
+    "Operators"
+   ],
+   [
+    "Unguided / none",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Australia",
+    "[FZ90 70 mm](https://claude.ai/artifact/UcPCLK31mSMDF6osrQn4YK#sheet-sht_cdgvzyvn3s.7)",
+    "Unguided / none",
+    "FZ90 70 mm",
+    "AUS"
+   ],
+   [
+    "Canada",
+    "[CRV7](https://claude.ai/artifact/UcPCLK31mSMDF6osrQn4YK#sheet-sht_cdgvzyvn3s.6)",
+    "Unguided / none",
+    "CRV7 (HE), CRV7 (SAP)",
+    "CAN, NZL"
+   ],
+   [
+    "China",
+    "[130-2 FFAR](https://claude.ai/artifact/UcPCLK31mSMDF6osrQn4YK#sheet-sht_cdgvzyvn3s.1)",
+    "Unguided / none",
+    "130-2 FFAR",
+    null
+   ],
+   [
+    "China",
+    "[90-1 FFAR](https://claude.ai/artifact/UcPCLK31mSMDF6osrQn4YK#sheet-sht_cdgvzyvn3s.5)",
+    "Unguided / none",
+    "90-1 FFAR",
+    "CHN"
+   ],
+   [
+    "France",
+    "[SNEB](https://claude.ai/artifact/UcPCLK31mSMDF6osrQn4YK#sheet-sht_cdgvzyvn3s.16)",
+    "Unguided / none",
+    "SNEB",
+    "FRA"
+   ],
+   [
+    "Greece",
+    "[5-Inch Rocket](https://claude.ai/artifact/UcPCLK31mSMDF6osrQn4YK#sheet-sht_cdgvzyvn3s.4)",
+    "Unguided / none",
+    "5-Inch Rocket",
+    "GRC"
+   ],
+   [
+    "Soviet Union / Russia",
+    "[S-13](https://claude.ai/artifact/UcPCLK31mSMDF6osrQn4YK#sheet-sht_cdgvzyvn3s.11)",
+    "Unguided / none",
+    "S-13",
+    "SUN"
+   ],
+   [
+    "Soviet Union / Russia",
+    "[S-24](https://claude.ai/artifact/UcPCLK31mSMDF6osrQn4YK#sheet-sht_cdgvzyvn3s.12)",
+    "Unguided / none",
+    "S-24",
+    "SUN"
+   ]
+  ],
+  "glossary_rows": 21,
+  "sample_page": "CRV7",
+  "sample_rows_1_8": [
+   [
+    "[◀ Glossary](https://claude.ai/artifact/UcPCLK31mSMDF6osrQn4YK#sheet-sht_e3zb7krt8a.0)",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Designation",
+    "Operator",
+    "Operator country",
+    "Local designation",
+    "IOC",
+    "FOC",
+    "First test",
+    "Confidence",
+    "Store(s) in game",
+    "Date basis",
+    "Sources / notes"
+   ],
+   [
+    "CRV7 (HE)",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "CRV7 (HE)",
+    "CAN",
+    "Canada",
+    null,
+    1973,
+    1975,
+    1973,
+    "Medium",
+    "rcn_crv7_he",
+    "first delivery 1973; FOC = IOC + 2; Canadian Forces; produced by Bristol Aerospace Winnipeg; confidence medium; conflicts: Game says 1970; oral history says formal CF introduction ~3 years after 1973 trials (c.1976)",
+    "https://en.wikipedia.org/wiki/CRV7 [ioc]\nhttps://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1747 [ioc]"
+   ],
+   [
+    "CRV7 (HE)",
+    "NZL",
+    "New Zealand",
+    null,
+    null,
+    null,
+    null,
+    "Low",
+    "rnzaf_crv7",
+    "n/a; Imported from Canada; no NZ procurement/delivery year found; in RNZAF use by 1985 at the latest (photo of A-4G firing CRV-7). A-4K 1980 armament display showed unidentified 2.75in 19-tube pods; confidence low; conflicts: Wikipedia RNZAF list gives 1970-2001, impossible (CRV7 first production delivery 1973); game/ALM 1973 is the producer's date, not NZ's",
+    "hidden sheet, from Rockets row 113; https://en.wikipedia.org/wiki/CRV7 [producer_ioc]\nhttp://skyhawk.org/article-unit/rnzaf-75-squadron [notes]"
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "CRV7 (SAP)",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  "page_link": "[◀ Glossary](https://claude.ai/artifact/UcPCLK31mSMDF6osrQn4YK#sheet-sht_e3zb7krt8a.0)",
+  "glossary_last_rows": {
+   "20": [
+    "United States",
+    "[Hydra 70](https://claude.ai/artifact/UcPCLK31mSMDF6osrQn4YK#sheet-sht_cdgvzyvn3s.9)",
+    "Unguided / none",
+    "Hydra 70",
+    "USA"
+   ],
+   "21": [
+    "United States",
+    "[Zuni](https://claude.ai/artifact/UcPCLK31mSMDF6osrQn4YK#sheet-sht_cdgvzyvn3s.18)",
+    "Unguided / none",
+    "Zuni",
+    "USA"
+   ],
+   "22": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "file": "04.base8.json",
+  "base": 8,
+  "updates": 3,
+  "expected_final_revision": 11
+ },
+ "05": {
+  "tab": "Torpedoes",
+  "glossary_A1_E10": [
+   [
+    "Designer country",
+    "Family",
+    "Guidance group",
+    "Designations",
+    "Operators"
+   ],
+   [
+    "Unguided / none",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Soviet Union / Russia",
+    "[45-36NU](https://claude.ai/artifact/GhBnpycMCSnLS6XzsMKDQA#sheet-sht_bqvwh5eyjh.0)",
+    "Unguided / none",
+    "45-36NU",
+    "SUN"
+   ],
+   [
+    "United States",
+    "[MK 13](https://claude.ai/artifact/GhBnpycMCSnLS6XzsMKDQA#sheet-sht_bqvwh5eyjh.7)",
+    "Unguided / none",
+    "Mk-13",
+    "USA"
+   ],
+   [
+    "Active sonar homing",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "France",
+    "[L3](https://claude.ai/artifact/GhBnpycMCSnLS6XzsMKDQA#sheet-sht_bqvwh5eyjh.6)",
+    "Active sonar homing",
+    "L3",
+    "FRA"
+   ],
+   [
+    "Soviet Union / Russia",
+    "[APR-2](https://claude.ai/artifact/GhBnpycMCSnLS6XzsMKDQA#sheet-sht_bqvwh5eyjh.2)",
+    "Active sonar homing",
+    "APR-2",
+    "IND, SUN"
+   ],
+   [
+    "Soviet Union / Russia",
+    "[UMGT-1](https://claude.ai/artifact/GhBnpycMCSnLS6XzsMKDQA#sheet-sht_bqvwh5eyjh.20)",
+    "Active sonar homing",
+    "UMGT-1, UMGT-1M",
+    "SUN"
+   ],
+   [
+    "United States",
+    "[MK 43](https://claude.ai/artifact/GhBnpycMCSnLS6XzsMKDQA#sheet-sht_bqvwh5eyjh.9)",
+    "Active sonar homing",
+    "Mk-43 M3, Mk-43 Mod 2",
+    "CAN, FRA, GBR, USA"
+   ],
+   [
+    "United States",
+    "[MK 44](https://claude.ai/artifact/GhBnpycMCSnLS6XzsMKDQA#sheet-sht_bqvwh5eyjh.10)",
+    "Active sonar homing",
+    "MK 44",
+    "AUS, BRA, CAN, CHL, COL, DEU, ESP, FRA, GBR, GRC, IDN, IND, IRN, ITA, JPN, KOR, NLD, NOR, NZL, PAK, PHL, PRT, THA, TUN, TUR, URY, USA, VEN, ZAF"
+   ]
+  ],
+  "glossary_rows": 28,
+  "sample_page": "A.244",
+  "sample_rows_1_8": [
+   [
+    "[◀ Glossary](https://claude.ai/artifact/GhBnpycMCSnLS6XzsMKDQA#sheet-sht_getxqphmga.0)",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Designation",
+    "Operator",
+    "Operator country",
+    "Local designation",
+    "IOC",
+    "FOC",
+    "First test",
+    "Confidence",
+    "Store(s) in game",
+    "Date basis",
+    "Sources / notes"
+   ],
+   [
+    "A.244",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "A.244",
+    "ITA",
+    "Italy",
+    null,
+    1975,
+    1977,
+    1973,
+    "Low",
+    "mm_a244_air",
+    "first delivery (series production began 1975; Italian Navy adopted 1971) 1975; FOC = IOC + 2; Italian Navy was the A.244's first user: replaced Mk 44; adopted 1971, production from 1975. Carried on Italian Mk 32/ILAS-3 tubes of Maestrale-class frigates and Garibaldi, and AB-212ASW/SH-3D helicopters; confidence low; conflicts: Livorno/WASS history (it.wiki, livornononstop 2026) says A244 never equipped the Italian fleet; but airwar.ru, weaponsystems.net, Wikipedia, USNI 1982 and Italian ship data list it in Italian use. 1971 adoption vs 1975 production start; conflicting: an Italian source (svppbellum) says the A244 never equipped Italian Navy units, and airwar.ru says the Navy chose the Mk 46 over the A244/S",
+    "https://weaponsystems.net/system/1189-A244 [ioc]\nhttp://www.airwar.ru/weapon/at/a244.html [nation_note]\nhttps://www.usni.org/magazines/proceedings/1982/march/guiuseppe-garibaldi-italian-navys-tdc [nation_note]\nhttps://www.ammiraglia88.it/NAVI_SVELATE/GARIBALDI/gardati.html [nation_note]\nhttps://it.wikipedia.org/wiki/Classe_Maestrale_(fregata) [nation_note]\nhttp://navweaps.com/Weapons/WTIT_List.php [producer_ioc]\nhttps://svppbellum.blogspot.com/2019/04/da-whitehead-wass-leonardo-dal-1875-ai.html"
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "A.244/S",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "A.244/S",
+    null,
+    "Italy",
+    null,
+    1982,
+    1984,
+    1975,
+    "Medium",
+    "mm_a244s_air, it_a-244s_air",
+    "first delivery to anyone 1982 (SIPRI: Nigeria A244S version for Lynx ASW helicopters, deliveries 1982-84; Colombia A244/S 1983-84; airwar.ru: A244/S sold to 10 countries 1982-83); earlier SIPRI A244 deliveries 1976-82 (Argentina, Peru, India, Ecuador) are the plain A244, a different variant; FOC = IOC + 2 (matches en.wikipedia 'A244/S entered service 1984'); designer used: no (Italian sources say the A244 never equipped the Italian fleet; Italian Navy adoption of the /S is not documented)",
+    "SIPRI Arms Transfers register (local file c27b6a5c-trade-register.csv) ; http://www.airwar.ru/weapon/at/a244.html ; https://svppbellum.blogspot.com/2019/04/da-whitehead-wass-leonardo-dal-1875-ai.html ; https://www.livornononstop.it/2026/05/18/la-motofides-oggi-wass-e-i-siluri-livornesi ; https://en.wikipedia.org/wiki/A244_torpedo\nCombined entry: Sea Power's it_a-244s_air is the same A.244/S as Euromod Main Pack's mm_a244s_air (235 kg, game FOC 1984). One row covers both; the Euromod store first (Brikan's rule). Sea Power's file gives active sonar homing only."
+   ]
+  ],
+  "page_link": "[◀ Glossary](https://claude.ai/artifact/GhBnpycMCSnLS6XzsMKDQA#sheet-sht_getxqphmga.0)",
+  "glossary_last_rows": {
+   "27": [
+    "United States",
+    "[MK 50](https://claude.ai/artifact/GhBnpycMCSnLS6XzsMKDQA#sheet-sht_bqvwh5eyjh.12)",
+    "Active/passive sonar homing",
+    "MK 50",
+    "USA"
+   ],
+   "28": [
+    "United States",
+    "[MK 54](https://claude.ai/artifact/GhBnpycMCSnLS6XzsMKDQA#sheet-sht_bqvwh5eyjh.13)",
+    "Active/passive sonar homing",
+    "MK 54 M0, MK 54 M1, MK 54 M2",
+    "AUS, BEL, DEU, DNK, GBR, IND, KOR, NZL, TUR, TWN, USA"
+   ],
+   "29": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "file": "05.base13.json",
+  "base": 13,
+  "updates": 5,
+  "expected_final_revision": 18
+ },
+ "06": {
+  "tab": "ASW missiles, rockets, charges",
+  "glossary_A1_E10": [
+   [
+    "Designer country",
+    "Family",
+    "Guidance group",
+    "Designations",
+    "Operators"
+   ],
+   [
+    "Unguided / none",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Soviet Union / Russia",
+    "[BB-1](https://claude.ai/artifact/QCdTNQ9AzZqQ26KRQEvTLd#sheet-sht_zp824snyw6.0)",
+    "Unguided / none",
+    "BB-1",
+    "SUN"
+   ],
+   [
+    "Soviet Union / Russia",
+    "[PLAB-100](https://claude.ai/artifact/QCdTNQ9AzZqQ26KRQEvTLd#sheet-sht_zp824snyw6.5)",
+    "Unguided / none",
+    "PLAB-100",
+    "SUN"
+   ],
+   [
+    "United Kingdom",
+    "[Mark XI](https://claude.ai/artifact/QCdTNQ9AzZqQ26KRQEvTLd#sheet-sht_zp824snyw6.3)",
+    "Unguided / none",
+    "Mark XI",
+    "GBR"
+   ],
+   [
+    "United States",
+    "[HAAWC](https://claude.ai/artifact/QCdTNQ9AzZqQ26KRQEvTLd#sheet-sht_zp824snyw6.1)",
+    "Unguided / none",
+    "HAAWC",
+    "USA"
+   ],
+   [
+    "United States",
+    "[MK 54 Depth Bomb](https://claude.ai/artifact/QCdTNQ9AzZqQ26KRQEvTLd#sheet-sht_zp824snyw6.4)",
+    "Unguided / none",
+    "MK 54 Depth Bomb",
+    "USA"
+   ],
+   [
+    "Active sonar homing",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "China",
+    "[KSB-2](https://claude.ai/artifact/QCdTNQ9AzZqQ26KRQEvTLd#sheet-sht_zp824snyw6.2)",
+    "Active sonar homing",
+    "KSB-2",
+    null
+   ]
+  ],
+  "glossary_rows": 9,
+  "sample_page": "BB-1",
+  "sample_rows_1_8": [
+   [
+    "[◀ Glossary](https://claude.ai/artifact/QCdTNQ9AzZqQ26KRQEvTLd#sheet-sht_qcgvx4qta8.0)",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Designation",
+    "Operator",
+    "Operator country",
+    "Local designation",
+    "IOC",
+    "FOC",
+    "First test",
+    "Confidence",
+    "Store(s) in game",
+    "Date basis",
+    "Sources / notes"
+   ],
+   [
+    "BB-1",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "BB-1",
+    "SUN",
+    "Soviet Union / Russia",
+    null,
+    1933,
+    1935,
+    null,
+    "Medium",
+    "wp_dc_shell_helicopter",
+    "service entry 1933; FOC = IOC + 2; Soviet Navy; old WWII-era depth charge, still used in Cold War; confidence medium",
+    "https://navweaps.com/Weapons/WAMRussian_ASW.php [ioc]"
+   ]
+  ],
+  "page_link": "[◀ Glossary](https://claude.ai/artifact/QCdTNQ9AzZqQ26KRQEvTLd#sheet-sht_qcgvx4qta8.0)",
+  "glossary_last_rows": {
+   "8": [
+    "Active sonar homing",
+    null,
+    null,
+    null,
+    null
+   ],
+   "9": [
+    "China",
+    "[KSB-2](https://claude.ai/artifact/QCdTNQ9AzZqQ26KRQEvTLd#sheet-sht_zp824snyw6.2)",
+    "Active sonar homing",
+    "KSB-2",
+    null
+   ],
+   "10": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "file": "06.base4.json",
+  "base": 4,
+  "updates": 1,
+  "expected_final_revision": 5
+ },
+ "07": {
+  "tab": "Sonobuoys",
+  "glossary_A1_E10": [
+   [
+    "Designer country",
+    "Family",
+    "Guidance group",
+    "Designations",
+    "Operators"
+   ],
+   [
+    "Active",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "China",
+    "[SKF-15](https://claude.ai/artifact/LJ1nNCXmdzRJV1AJ8AZnaJ#sheet-sht_v2fseycfmh.26)",
+    "Active",
+    "SKF-15",
+    null
+   ],
+   [
+    "China",
+    "[SKF-20](https://claude.ai/artifact/LJ1nNCXmdzRJV1AJ8AZnaJ#sheet-sht_v2fseycfmh.30)",
+    "Active",
+    "SKF-20",
+    null
+   ],
+   [
+    "Soviet Union / Russia",
+    "[RGB-36](https://claude.ai/artifact/LJ1nNCXmdzRJV1AJ8AZnaJ#sheet-sht_v2fseycfmh.17)",
+    "Active",
+    "RGB-36",
+    "RUS"
+   ],
+   [
+    "Active (command-activated)",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Japan",
+    "[HQS-32](https://claude.ai/artifact/LJ1nNCXmdzRJV1AJ8AZnaJ#sheet-sht_v2fseycfmh.3)",
+    "Active (command-activated)",
+    "HQS-32",
+    "JPN"
+   ],
+   [
+    "United States",
+    "[SSQ-50](https://claude.ai/artifact/LJ1nNCXmdzRJV1AJ8AZnaJ#sheet-sht_v2fseycfmh.39)",
+    "Active (command-activated)",
+    "AN/SSQ-50A",
+    "USA"
+   ],
+   [
+    "Active directional",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Japan",
+    "[HQS-33](https://claude.ai/artifact/LJ1nNCXmdzRJV1AJ8AZnaJ#sheet-sht_v2fseycfmh.4)",
+    "Active directional",
+    "HQS-33, HQS-33B, HQS-33C, HQS-33D",
+    "JPN"
+   ]
+  ],
+  "glossary_rows": 65,
+  "sample_page": "HQS-13",
+  "sample_rows_1_8": [
+   [
+    "[◀ Glossary](https://claude.ai/artifact/LJ1nNCXmdzRJV1AJ8AZnaJ#sheet-sht_nqf64n2p8x.0)",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Designation",
+    "Operator",
+    "Operator country",
+    "Local designation",
+    "IOC",
+    "FOC",
+    "First test",
+    "Confidence",
+    "Store(s) in game",
+    "Date basis",
+    "Sources / notes"
+   ],
+   [
+    "HQS-13B",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "HQS-13B",
+    "JPN",
+    "Japan",
+    null,
+    1986,
+    1988,
+    null,
+    "Medium",
+    "alm_hqs-13b",
+    "sonobuoy research: HQS-13B (research sheet Sonobuoys row 33); ALM store alm_hqs-13b: IOC 1986 / FOC 1988",
+    "Sonobuoy research sheet https://claude.ai/artifact/H5npcbeURtJqd46srGqC3b (Sonobuoys tab, row 33)"
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "HQS-13D",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "HQS-13D",
+    "JPN",
+    "Japan",
+    null,
+    1999,
+    2001,
+    null,
+    "Medium",
+    "alm_hqs-13d",
+    "sonobuoy research: HQS-13D (research sheet Sonobuoys row 34); ALM store alm_hqs-13d: IOC 1999 / FOC 2001",
+    "Sonobuoy research sheet https://claude.ai/artifact/H5npcbeURtJqd46srGqC3b (Sonobuoys tab, row 34)"
+   ]
+  ],
+  "page_link": "[◀ Glossary](https://claude.ai/artifact/LJ1nNCXmdzRJV1AJ8AZnaJ#sheet-sht_nqf64n2p8x.0)",
+  "glossary_last_rows": {
+   "64": [
+    "Passive vertical line array",
+    null,
+    null,
+    null,
+    null
+   ],
+   "65": [
+    "United States",
+    "[SSQ-77](https://claude.ai/artifact/LJ1nNCXmdzRJV1AJ8AZnaJ#sheet-sht_v2fseycfmh.44)",
+    "Passive vertical line array",
+    "AN/SSQ-77, AN/SSQ-77A, AN/SSQ-77B, AN/SSQ-77C",
+    "USA"
+   ],
+   "66": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "file": "07.base13.json",
+  "base": 13,
+  "updates": 11,
+  "expected_final_revision": 24,
+  "biggest_page": "SSQ-53",
+  "biggest_first_gap_row": 7,
+  "biggest_rows_around_gap": {
+   "6": [
+    "AN/SSQ-53",
+    "ESP",
+    "Spain",
+    null,
+    1969,
+    1970,
+    null,
+    "Medium",
+    "spa_ssq-53",
+    "sonobuoy research: SSQ-53 (research sheet Sonobuoys row 118); ALM store alm_ssq-53: IOC 1968 / FOC 1970",
+    "hidden sheet, from Sonobuoys row 68; Sonobuoy research sheet https://claude.ai/artifact/H5npcbeURtJqd46srGqC3b (Sonobuoys tab, row 118)"
+   ],
+   "7": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "8": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "9": [
+    "AN/SSQ-53A",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ "08": {
+  "tab": "Pods and racks",
+  "glossary_A1_E10": [
+   [
+    "Designer country",
+    "Family",
+    "Guidance group",
+    "Designations",
+    "Operators"
+   ],
+   [
+    "Unguided / none",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Australia",
+    "[AAS-38](https://claude.ai/artifact/4fVnKWbCtrLQgxCFJTAeTK#sheet-sht_fc2gtfqzhr.10)",
+    "Unguided / none",
+    "raaf_aas-38",
+    "AUS"
+   ],
+   [
+    "Belgium",
+    "[HMP-250](https://claude.ai/artifact/4fVnKWbCtrLQgxCFJTAeTK#sheet-sht_fc2gtfqzhr.41)",
+    "Unguided / none",
+    "bel_hmp-250",
+    "KOR"
+   ],
+   [
+    "Canada",
+    "[LAU-5003](https://claude.ai/artifact/4fVnKWbCtrLQgxCFJTAeTK#sheet-sht_fc2gtfqzhr.49)",
+    "Unguided / none",
+    "LAU-5003 (CRV7 HE), LAU-5003 (CRV7 SAP)",
+    "CAN, NZL"
+   ],
+   [
+    "China",
+    "[2-bomb rack \\(China\\)](https://claude.ai/artifact/4fVnKWbCtrLQgxCFJTAeTK#sheet-sht_fc2gtfqzhr.2)",
+    "Unguided / none",
+    "2-bomb rack",
+    null
+   ],
+   [
+    "China",
+    "[3-bomb rack \\(China\\)](https://claude.ai/artifact/4fVnKWbCtrLQgxCFJTAeTK#sheet-sht_fc2gtfqzhr.4)",
+    "Unguided / none",
+    "3-bomb rack",
+    null
+   ],
+   [
+    "China",
+    "[4-bomb rack \\(China\\)](https://claude.ai/artifact/4fVnKWbCtrLQgxCFJTAeTK#sheet-sht_fc2gtfqzhr.6)",
+    "Unguided / none",
+    "4-bomb rack",
+    null
+   ],
+   [
+    "China",
+    "[HF-14](https://claude.ai/artifact/4fVnKWbCtrLQgxCFJTAeTK#sheet-sht_fc2gtfqzhr.38)",
+    "Unguided / none",
+    "HF-14",
+    "CHN"
+   ],
+   [
+    "China",
+    "[HF-20](https://claude.ai/artifact/4fVnKWbCtrLQgxCFJTAeTK#sheet-sht_fc2gtfqzhr.39)",
+    "Unguided / none",
+    "HF-20 (HS-90), plaaf_hf-20",
+    "CHN"
+   ]
+  ],
+  "glossary_rows": 86,
+  "sample_page": "AVQ-23",
+  "sample_rows_1_8": [
+   [
+    "[◀ Glossary](https://claude.ai/artifact/4fVnKWbCtrLQgxCFJTAeTK#sheet-sht_jcxtewmj75.0)",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Designation",
+    "Operator",
+    "Operator country",
+    "Local designation",
+    "IOC",
+    "FOC",
+    "First test",
+    "Confidence",
+    "Store(s) in game",
+    "Date basis",
+    "Sources / notes"
+   ],
+   [
+    "AN/AVQ-23",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "AN/AVQ-23",
+    "USA",
+    "United States",
+    null,
+    1974,
+    1976,
+    null,
+    "Medium",
+    "usaf_pave_spike",
+    "service entry 1974; FOC = IOC + 2; USAF F-4D/E; 156 original pods used 1974-1989; confidence medium; conflicts: Pave Knife (predecessor) combat from 1968; Pave Spike pod itself 1974 per USAF museum",
+    "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195741/anavq-23-pave-spike [ioc]"
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "AVQ-23E",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "AVQ-23E",
+    null,
+    "United States",
+    null,
+    1978,
+    1980,
+    null,
+    "Medium",
+    null,
+    "first delivery late 1978 (RAF Buccaneer, acquired late 1978 and in service 1978; SIPRI delivery year 1980); no FOC found, FOC = IOC + 2; designer used: no (E is the simplified export version for the RAF; USAF used the base AN/ASQ-153/AVQ-23 from 1974)",
+    "https://web.archive.org/web/20110606203517/http://www.raf.mod.uk/gulf/spiker.html ; http://www.key.aero/article/war-role-237-ocu-buccaneers ; https://en.wikipedia.org/wiki/Pave_Spike ; SIPRI trade register (local file c27b6a5c-trade-register.csv), United Kingdom from United States, AVQ-23E Pave Spike, 1980"
+   ]
+  ],
+  "page_link": "[◀ Glossary](https://claude.ai/artifact/4fVnKWbCtrLQgxCFJTAeTK#sheet-sht_jcxtewmj75.0)",
+  "glossary_last_rows": {
+   "85": [
+    "Satellite/inertial (GNSS + INS)",
+    null,
+    null,
+    null,
+    null
+   ],
+   "86": [
+    "China",
+    "[MER \\(China\\)](https://claude.ai/artifact/4fVnKWbCtrLQgxCFJTAeTK#sheet-sht_fc2gtfqzhr.56)",
+    "Satellite/inertial (GNSS + INS); Unguided / none",
+    "MER",
+    null
+   ],
+   "87": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "file": "08.base25.json",
+  "base": 25,
+  "updates": 10,
+  "expected_final_revision": 35
+ },
+ "09": {
+  "tab": "Countermeasures",
+  "glossary_A1_E10": [
+   [
+    "Designer country",
+    "Family",
+    "Guidance group",
+    "Designations",
+    "Operators"
+   ],
+   [
+    "Unguided / none",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Generic",
+    "[Chaff \\(Generic\\)](https://claude.ai/artifact/KMzbKQKirsHcBTvcqWcRrH#sheet-sht_tk7dbe4yv2.0)",
+    "Unguided / none",
+    "Chaff",
+    null
+   ],
+   [
+    "Soviet Union / Russia",
+    "[Chaff \\(Soviet Union / Russia\\)](https://claude.ai/artifact/KMzbKQKirsHcBTvcqWcRrH#sheet-sht_tk7dbe4yv2.1)",
+    "Unguided / none",
+    "Chaff",
+    "SUN"
+   ],
+   [
+    "United States",
+    "[Chaff \\(United States\\)](https://claude.ai/artifact/KMzbKQKirsHcBTvcqWcRrH#sheet-sht_tk7dbe4yv2.2)",
+    "Unguided / none",
+    "RR-144",
+    "USA"
+   ]
+  ],
+  "glossary_rows": 5,
+  "sample_page": "Chaff (Generic)",
+  "sample_rows_1_8": [
+   [
+    "[◀ Glossary](https://claude.ai/artifact/KMzbKQKirsHcBTvcqWcRrH#sheet-sht_qggt3yy2hd.0)",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Designation",
+    "Operator",
+    "Operator country",
+    "Local designation",
+    "IOC",
+    "FOC",
+    "First test",
+    "Confidence",
+    "Store(s) in game",
+    "Date basis",
+    "Sources / notes"
+   ],
+   [
+    "Chaff",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Chaff",
+    null,
+    "Generic",
+    null,
+    null,
+    null,
+    null,
+    "Medium",
+    "all_air_chaff_heavy",
+    "not datable: Generic chaff stores, 5 game stores; not datable per rules (generic chaff). Not researched further.",
+    null
+   ],
+   [
+    "Chaff",
+    null,
+    "Generic",
+    null,
+    null,
+    null,
+    null,
+    "Medium",
+    "all_air_chaff_standard",
+    "not datable: Generic chaff stores, 5 game stores; not datable per rules (generic chaff). Not researched further.",
+    null
+   ]
+  ],
+  "page_link": "[◀ Glossary](https://claude.ai/artifact/KMzbKQKirsHcBTvcqWcRrH#sheet-sht_qggt3yy2hd.0)",
+  "glossary_last_rows": {
+   "4": [
+    "Soviet Union / Russia",
+    "[Chaff \\(Soviet Union / Russia\\)](https://claude.ai/artifact/KMzbKQKirsHcBTvcqWcRrH#sheet-sht_tk7dbe4yv2.1)",
+    "Unguided / none",
+    "Chaff",
+    "SUN"
+   ],
+   "5": [
+    "United States",
+    "[Chaff \\(United States\\)](https://claude.ai/artifact/KMzbKQKirsHcBTvcqWcRrH#sheet-sht_tk7dbe4yv2.2)",
+    "Unguided / none",
+    "RR-144",
+    "USA"
+   ],
+   "6": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "file": "09.base6.json",
+  "base": 6,
+  "updates": 1,
+  "expected_final_revision": 7,
+  "glossary_full": [
+   [
+    "Designer country",
+    "Family",
+    "Guidance group",
+    "Designations",
+    "Operators"
+   ],
+   [
+    "Unguided / none",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Generic",
+    "[Chaff \\(Generic\\)](https://claude.ai/artifact/KMzbKQKirsHcBTvcqWcRrH#sheet-sht_tk7dbe4yv2.0)",
+    "Unguided / none",
+    "Chaff",
+    null
+   ],
+   [
+    "Soviet Union / Russia",
+    "[Chaff \\(Soviet Union / Russia\\)](https://claude.ai/artifact/KMzbKQKirsHcBTvcqWcRrH#sheet-sht_tk7dbe4yv2.1)",
+    "Unguided / none",
+    "Chaff",
+    "SUN"
+   ],
+   [
+    "United States",
+    "[Chaff \\(United States\\)](https://claude.ai/artifact/KMzbKQKirsHcBTvcqWcRrH#sheet-sht_tk7dbe4yv2.2)",
+    "Unguided / none",
+    "RR-144",
+    "USA"
+   ]
+  ],
+  "pages_full": {
+   "Chaff (Generic)": [
+    [
+     "[◀ Glossary](https://claude.ai/artifact/KMzbKQKirsHcBTvcqWcRrH#sheet-sht_qggt3yy2hd.0)",
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "Designation",
+     "Operator",
+     "Operator country",
+     "Local designation",
+     "IOC",
+     "FOC",
+     "First test",
+     "Confidence",
+     "Store(s) in game",
+     "Date basis",
+     "Sources / notes"
+    ],
+    [
+     "Chaff",
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "Chaff",
+     null,
+     "Generic",
+     null,
+     null,
+     null,
+     null,
+     "Medium",
+     "all_air_chaff_heavy",
+     "not datable: Generic chaff stores, 5 game stores; not datable per rules (generic chaff). Not researched further.",
+     null
+    ],
+    [
+     "Chaff",
+     null,
+     "Generic",
+     null,
+     null,
+     null,
+     null,
+     "Medium",
+     "all_air_chaff_standard",
+     "not datable: Generic chaff stores, 5 game stores; not datable per rules (generic chaff). Not researched further.",
+     null
+    ]
+   ],
+   "Chaff (Soviet Union - Russia)": [
+    [
+     "[◀ Glossary](https://claude.ai/artifact/KMzbKQKirsHcBTvcqWcRrH#sheet-sht_qggt3yy2hd.0)",
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "Designation",
+     "Operator",
+     "Operator country",
+     "Local designation",
+     "IOC",
+     "FOC",
+     "First test",
+     "Confidence",
+     "Store(s) in game",
+     "Date basis",
+     "Sources / notes"
+    ],
+    [
+     "Chaff",
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "Chaff",
+     null,
+     "Soviet Union / Russia",
+     null,
+     null,
+     null,
+     null,
+     "Medium",
+     "wp_aircraft_chaff",
+     "not datable: Generic; no service year found for any Soviet aircraft chaff type (ASO-16 tested on Tu-16 'Yolka' 1957). Left undated.",
+     "https://rusdarpa.ru/?p=1197 [notes]"
+    ],
+    [
+     "Chaff",
+     "SUN",
+     "Soviet Union",
+     null,
+     null,
+     null,
+     null,
+     "Medium",
+     "wp_aircraft_chaff",
+     "BVP-30-26M chaff dispensers on MiG-29 9-13 entering service 1986; generic chaff, family-level",
+     "https://igor113.livejournal.com/979414.html"
+    ]
+   ],
+   "Chaff (United States)": [
+    [
+     "[◀ Glossary](https://claude.ai/artifact/KMzbKQKirsHcBTvcqWcRrH#sheet-sht_qggt3yy2hd.0)",
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "Designation",
+     "Operator",
+     "Operator country",
+     "Local designation",
+     "IOC",
+     "FOC",
+     "First test",
+     "Confidence",
+     "Store(s) in game",
+     "Date basis",
+     "Sources / notes"
+    ],
+    [
+     "RR-144",
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "RR-144",
+     "USA",
+     "United States",
+     null,
+     1991,
+     1993,
+     null,
+     "Low",
+     "usn_rr144_chaff",
+     "in service by 1991 (upper bound): GAO NSIAD-98-219 Table II.2 reports 34,593 RR-144 bundles expended by the US Navy in FY1991 (RR-144/AL is the training chaff cartridge for ALE-29A/37A/39/47); no earlier delivery record found (MIL-C-85003 RR-129 base spec dated 13 Apr 1976 is the sibling operational cartridge, not RR-144); FOC = IOC + 2; designer used: yes",
+     "https://www.gao.gov/assets/nsiad-98-219.pdf ; https://www.globalsecurity.org/military/library/policy/navy/ntsp/aecm-a_2001.pdf ; https://www.history.navy.mil/content/dam/nhhc/research/archives/command-operation-reports/aviation-squadron-command-operation-reports/vfa/vfa-102/PDF/1993.pdf"
+    ]
+   ]
+  }
+ },
+ "10": {
+  "tab": "Other",
+  "glossary_A1_E10": [
+   [
+    "Designer country",
+    "Family",
+    "Guidance group",
+    "Designations",
+    "Operators"
+   ],
+   [
+    "Unguided / none",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "United States",
+    "[LAU-117](https://claude.ai/artifact/H8DQfyXTQ9tq8xFSqc1h3i#sheet-sht_v7h6nsj4qx.0)",
+    "Unguided / none",
+    "usn_lau-117",
+    "USA"
+   ],
+   [
+    "United States",
+    "[LAU-118](https://claude.ai/artifact/H8DQfyXTQ9tq8xFSqc1h3i#sheet-sht_v7h6nsj4qx.1)",
+    "Unguided / none",
+    "usn_lau-118",
+    "USA"
+   ],
+   [
+    "United States",
+    "[MER \\(United States\\)](https://claude.ai/artifact/H8DQfyXTQ9tq8xFSqc1h3i#sheet-sht_v7h6nsj4qx.2)",
+    "Unguided / none",
+    "usn_mer",
+    "USA"
+   ],
+   [
+    "United States",
+    "[TER \\(United States\\)](https://claude.ai/artifact/H8DQfyXTQ9tq8xFSqc1h3i#sheet-sht_v7h6nsj4qx.3)",
+    "Unguided / none",
+    "usn_ter",
+    "DNK, USA"
+   ],
+   [
+    "United States",
+    "[usmc_quad_tow](https://claude.ai/artifact/H8DQfyXTQ9tq8xFSqc1h3i#sheet-sht_v7h6nsj4qx.4)",
+    "Unguided / none",
+    "usmc_quad_tow",
+    "USA"
+   ]
+  ],
+  "glossary_rows": 7,
+  "sample_page": "LAU-117",
+  "sample_rows_1_8": [
+   [
+    "[◀ Glossary](https://claude.ai/artifact/H8DQfyXTQ9tq8xFSqc1h3i#sheet-sht_esf2nbhtqm.0)",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "Designation",
+    "Operator",
+    "Operator country",
+    "Local designation",
+    "IOC",
+    "FOC",
+    "First test",
+    "Confidence",
+    "Store(s) in game",
+    "Date basis",
+    "Sources / notes"
+   ],
+   [
+    "usn_lau-117",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "usn_lau-117",
+    "USA",
+    "United States",
+    null,
+    1988,
+    1990,
+    null,
+    "Low",
+    "usn_lau-117",
+    "service entry 1988; FOC = IOC + 2; US Navy single-rail AGM-65 launcher delivered mated to the missile; no source dates the launcher itself; year taken from Navy AGM-65E fleet introduction (Aug 1988) which the (V)2/A carried; confidence low; conflicts: NTSP gives AGM-65E fleet intro Aug 1988 (also Aug 1990 AV-8B / Oct 1991 F/A-18 per first pass); USAF/AGM-65A-era LAU-117 use may be earlier; no launcher date in FAS, designation-systems, Marvin, USAF P-40.",
+    "https://www.globalsecurity.org/military/library/policy/navy/ntsp/agm-65-d_2002.pdf [ioc]\nhttps://www.globalsecurity.org/military/library/policy/navy/ntsp/AGM-65F.htm [notes]"
+   ]
+  ],
+  "page_link": "[◀ Glossary](https://claude.ai/artifact/H8DQfyXTQ9tq8xFSqc1h3i#sheet-sht_esf2nbhtqm.0)",
+  "glossary_last_rows": {
+   "6": [
+    "United States",
+    "[TER \\(United States\\)](https://claude.ai/artifact/H8DQfyXTQ9tq8xFSqc1h3i#sheet-sht_v7h6nsj4qx.3)",
+    "Unguided / none",
+    "usn_ter",
+    "DNK, USA"
+   ],
+   "7": [
+    "United States",
+    "[usmc_quad_tow](https://claude.ai/artifact/H8DQfyXTQ9tq8xFSqc1h3i#sheet-sht_v7h6nsj4qx.4)",
+    "Unguided / none",
+    "usmc_quad_tow",
+    "USA"
+   ],
+   "8": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "file": "10.base5.json",
+  "base": 5,
+  "updates": 1,
+  "expected_final_revision": 6
+ }
+}

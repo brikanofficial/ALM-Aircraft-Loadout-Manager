@@ -1,0 +1,65 @@
+action	workbook	sheet	heading	operator_code	field	value	source	note
+split_own	01	AIM-9	AIM-9P-3	USA			Brikan (card, Dec 14)	decision 1: the designer row keeps the first delivery anywhere; the USA row carries the code
+split_own	01	Meteor	Meteor	GBR			Brikan (card, Dec 14)	decision 2: the RAF's own row; r3_01's GBR line fills it (ruling 14)
+split_own	03	GBU-49	GBU-49	USA		pending	Brikan (card, Dec 14)	decision 1: the US code is on the designer row; the own row waits for r3_01 (ruling 14)
+move_designer	03	KB 44	KB 44	ITA|designer		Germany	Brikan (card, Dec 14)	decision 25
+move_designer	03	STABO	STABO	ITA|designer		Germany	Brikan (card, Dec 14)	decision 25
+set	01	AIM-9	AIM-9P-3	USA|designer	ioc	1977	Brikan (card, Dec 14)	decision 1: Sweden's Rb 24J row gives the first delivery anywhere
+set	01	AIM-9	AIM-9P-3	USA|designer	foc	1979	Brikan (card, Dec 14)	decision 1
+set	01	AIM-9	AIM-9P-3	USA|designer	confidence	High	Brikan (card, Dec 14)	decision 1
+set	01	AIM-9	AIM-9P-3	USA|designer	date_basis	first delivery to anyone: Sweden (Rb 24J) 1977, an export model at first; US forces adopted the AIM-9P in 1983 (see the USA row)	Brikan (card, Dec 14)	decision 1
+set	01	AIM-9	AIM-9P-3	USA|designer	sources	https://www.aef.se/Flygvapnet/Notiser/Sidewinder.htm [ioc] ; https://sv.wikipedia.org/wiki/RB_24_Sidewinder [ioc] ; https://robotmuseum.se/robotar/rb-24j-sidewinder [conflict] ; https://armstransfers.sipri.org/ArmsTransfer/TransferRegister [ioc] ; https://flygmuseum.engelholm.se/se-och-gora/utstallningen/texter-till-qr-koder/ir-robot-24j-sidewinder.html [ioc]	Brikan (card, Dec 14)	decision 1
+set	01	AIM-9	AIM-9P-3	USA|own	date_basis	first delivery 1983 (SIPRI register: earliest deliveries named as the AIM-9P3 version, Turkey's 750 and Venezuela's 100, both ordered 1982, delivered 1983-1985); FOC = IOC + 2; USAF-sponsored export Sidewinder; the P-3 combines the P-1's active optical fuze and the P-2's reduced-smoke motor, with a strengthened warhead and guidance section and a less sensitive explosive (F-16.net; a Secret Projects member adds that the warhead is the Mk 54, an insensitive-explosive Mk 8); confidence medium; conflicts: a Secret Projects variant list (seen only in search-engine copies of the thread's page 1, not on the live page) says the P-3 (a P-1 with the SR116 motor) was introduced in 1976, but the AIM-9P itself was first delivered in 1978 (USAF fact sheet, F-16.net), so 1976 can't be right for the P-3; sv.wikipedia likens Sweden's Rb 24J (delivered 1977) to the P-3, but SIPRI calls it only an AIM-9P version; earlier P-3 deliveries listed as plain AIM-9P can't be ruled out; research found the AIM-9P-3 listed in USAF service by 1985 (Air Force Magazine, May 1985) and USAF AIM-9P procurement from 1981, with no source against 1983	research/round3/results/r3_01.tsv	decision 13
+set	01	AIM-9	AIM-9P-3	USA|own	add_source	https://www.airandspaceforces.com/app/uploads/1985/05/May1985_72.pdf	research/round3/results/r3_01.tsv	decision 13
+set	01	AIM-9	AIM-9P-3	USA|own	add_source	https://www.airandspaceforces.com/app/uploads/2024/09/AFmag_1981_11.pdf	research/round3/results/r3_01.tsv	decision 13
+set	01	Meteor	Meteor	GBR|designer	ioc	2014	Brikan (card, Dec 14)	decision 2: Spain's first delivery
+set	01	Meteor	Meteor	GBR|designer	foc	2020	Brikan (card, Dec 14)	decision 2
+set	01	Meteor	Meteor	GBR|designer	sources	https://fly-news.es/defensa-industria/espana-ensena-meteor ; https://as.com/actualidad/el-meteor-asi-es-el-misil-mas-avanzado-del-ejercito-del-aire-de-espana-n ; https://fly-news.es/defensa-industria/misil-meteor-operativo-los-eurofighter-espanoles ; https://www.aerotime.aero/articles/29984-spain-eurofighter-mbda-meteor-missile	Brikan (card, Dec 14)	decision 2: Spain's sources
+set	01	Meteor	Meteor	GBR|designer	date_basis	first delivery to anyone: Spain (Ejército del Aire) 2014; deliveries 2014–2020	Brikan (card, Dec 14)	decision 2
+out_of_scope	08	2 × M2HB	2 × M2HB	GBR		guns are out of scope (owner, Dec 2026); no date researched	Brikan (card, Dec 14)	decision 6
+out_of_scope	08	4 × M2HB	4 × M2HB	FRA		guns are out of scope (owner, Dec 2026); no date researched	Brikan (card, Dec 14)	decision 6
+delete_row	01	AIM-26	AIM-26B	CAN			Brikan (card, Dec 14)	decision 8: the owner removed Canada's row
+move_row	01	AIM-9	AIM-9E	FRA		AIM-9B	Brikan (card, Dec 14)	decision 9: the owner moved France's row to AIM-9B
+set	01	AIM-9	AIM-9B	FRA	foc	1968	research/round3/results/r3_01.tsv	decision 9
+set	01	AIM-9	AIM-9B	FRA	confidence	Low	research/round3/results/r3_01.tsv	decision 9
+set	01	AIM-9	AIM-9B	FRA	date_basis	France's actual variant is AIM-9B (Sidewinder 1A), not AIM-9E: Aeronavale F-8E(FN) Crusader sources name AIM-9B/Sidewinder 1A, a 1982 photo caption shows an AIM-9D; SIPRI lists 252 missiles delivered 1966-1967 (labeled AIM-9E) and NATO's Sidewinder production organization sold 600 to France; first Sidewinder delivery year within 1964-1966 not pinned, 1966 taken from SIPRI delivery year; FOC = IOC + 2; Aeronavale use of Sidewinder ended 1986	research/round3/results/r3_01.tsv	decision 9
+set	01	AIM-9	AIM-9B	FRA	sources	http://www.ffaa.net/aircraft/crusader/crusader_fr.htm ; https://en.wikipedia.org/wiki/Vought_F-8E(FN)_Crusader ; https://faq-fra.aviatechno.net/guide/f8.php ; https://ghostgrey.gaetanmarie.com/articles/2008/crouze-portfolio/crouzep1.htm ; https://www.nato.int/content/dam/nato/webready/documents/Archives/tools/98-VIIID.pdf ; SIPRI Arms Transfers register (local file c27b6a5c-trade-register.csv)	research/round3/results/r3_01.tsv	decision 9
+set	01	AIM-9	AIM-9J	IRN	ioc	1973	research/round3/results/r3_01.tsv	decision 10
+set	01	AIM-9	AIM-9J	IRN	foc	1975	research/round3/results/r3_01.tsv	decision 10
+set	01	AIM-9	AIM-9J	IRN	confidence	Low	research/round3/results/r3_01.tsv	decision 10
+set	01	AIM-9	AIM-9J	IRN	date_basis	SIPRI shows the 1970 order (700, delivered 1971-77, F-4E) and 1972 order (1000, delivered 1973-77, F-5E) as AIM-9J; 1971 cannot be the J (USAF first got it 1972), so 1973 (first delivery year of the 1972 order) used as Iran's earliest plausible AIM-9J; Iranian sources (jangaavaran.ir) repeat the 700/1000 order figures; iiaf.net says Iranian F-4s carried AIM-9P/J; FOC = IOC + 2	research/round3/results/r3_01.tsv	decision 10
+set	01	AIM-9	AIM-9J	IRN	add_source	https://jangaavaran.ir/7872-2	research/round3/results/r3_01.tsv	decision 10
+set	01	AIM-9	AIM-9J	IRN	add_source	http://www.iiaf.net/f4	research/round3/results/r3_01.tsv	decision 10
+set	01	AIM-9	AIM-9J	IRN	add_source	https://www.xairforces.net/airforces.asp?id=50	research/round3/results/r3_01.tsv	decision 10
+set	01	Aspide	Aspide Mk. 1A	CHN	confidence	Low	research/round3/results/r3_01.tsv	decision 11
+set	01	Aspide	Aspide Mk. 1A	CHN	date_basis	China got air-launched semi-active Aspide Mk 1 (the 1A version; Chinese Aspide used on J-8-II, basis of PL-11), SIPRI: 90 ordered 1986, delivered 1987-1991; Japanese source says 25 delivered 1990 and 60 in 1995 and a 1988 contract, which conflicts, so Low; FOC = IOC + 2; SIPRI only; a Japanese source conflicts	research/round3/results/r3_01.tsv	decision 11
+set	01	Aspide	Aspide Mk. 1A	CHN	add_source	https://en.wikipedia.org/wiki/Selenia_Aspide	research/round3/results/r3_01.tsv	decision 11
+set	01	Aspide	Aspide Mk. 1A	CHN	add_source	https://www.aereimilitari.org/Armamenti/Aspide.htm	research/round3/results/r3_01.tsv	decision 11
+set	01	Aspide	Aspide Mk. 1A	CHN	add_source	https://seesaawiki.jp/w/namacha2/d/PL-11%B6%F5%C2%D0%B6%F5%A5%DF%A5%B5%A5%A4%A5%EB	research/round3/results/r3_01.tsv	decision 11
+set	01	Aspide	Aspide Mk. 1A	CHN	add_source	http://www.mdc.idv.tw/mdc/navy/euronavy/aspite.htm	research/round3/results/r3_01.tsv	decision 11
+move_row	02	AGM-65	AGM-65F	ESP		AGM-65G	Brikan (card, Dec 14)	decision 12: the owner moved Spain's row to AGM-65G
+set	02	AGM-65	AGM-65G	ESP	confidence	Low	research/round3/results/r3_01.tsv	decision 12
+set	02	AGM-65	AGM-65G	ESP	date_basis	SIPRI lists AGM-65F and AGM-65G together; Spanish Hornet sources name only the AGM-65G	research/round3/results/r3_01.tsv	decision 12
+move_row	02	Kh-31	Kh-31A1	CHN		Kh-31 (variant not stated)	research/round3/results/r3_02.tsv	decision 16
+move_row	02	Kh-31	Kh-31A1	IDN		Kh-31 (variant not stated)	research/round3/results/r3_02.tsv	decision 16
+move_row	02	Kh-31	Kh-31A1	IND		Kh-31 (variant not stated)	research/round3/results/r3_02.tsv	decision 16
+move_row	02	Kh-31	Kh-31A1	MYS		Kh-31 (variant not stated)	research/round3/results/r3_02.tsv	decision 16
+move_row	02	Kh-31	Kh-31A1	SYR		Kh-31 (variant not stated)	research/round3/results/r3_02.tsv	decision 16
+move_row	02	Kh-31	Kh-31A1	UGA		Kh-31 (variant not stated)	research/round3/results/r3_02.tsv	decision 16
+move_row	02	Kh-31	Kh-31A1	VEN		Kh-31 (variant not stated)	research/round3/results/r3_02.tsv	decision 16
+move_row	02	Kh-31	Kh-31A1	VNM		Kh-31 (variant not stated)	research/round3/results/r3_02.tsv	decision 16
+move_row	02	Kh-31	Kh-31A1	YEM		Kh-31 (variant not stated)	research/round3/results/r3_02.tsv	decision 16
+move_row	02	Kh-58	Kh-58A	CSK		Kh-58	research/round3/results/r3_02.tsv	decision 17
+set	02	Penguin	Penguin Mk 2 Mod 7	NOR|designer	first_test	1990	research/round3/results/r3_02.tsv	decision 18
+set	02	Penguin	Penguin Mk 2 Mod 7	NOR|designer	date_basis	first delivery 1991 (SIPRI: 64 ordered 1989, delivered 1991–1993); US Navy IOC Q4 FY1993; FOC = first order fully delivered and IOC declared 1993; 66 more delivered 1994; first fleet firing June 1994; first test: earliest sourced firing 11 Jan 1990, Wallops Island (first of eight helicopter test firings, FFI)	research/round3/results/r3_02.tsv	decision 18
+set	02	Penguin	Penguin Mk 2 Mod 7	NOR|designer	add_source	https://www.ffi.no/en/news/the-norwegian-penguin-can-fly	research/round3/results/r3_02.tsv	decision 18
+set	03	LS-6	LS-6 500kg (ER)	CHN|designer	first_test	2005	research/round3/results/r3_05.tsv	decision 23
+set	03	LS-6	LS-6 500kg (ER)	CHN|designer	date_basis	announcement 2006; FOC = announcement + 2; Export-oriented CASC/Luoyang kit; PLAAF adoption unconfirmed (Diplomat 2018: LS family not adopted by PLA widely). Revealed Zhuhai Nov 2006; J-8B tests 2006; confidence low; conflicts: Wikipedia/aggregators say 'in service 2006' with no primary source; Diplomat says no wide PLA adoption; first test 2005: airborne drop test (Sina 2017)	research/round3/results/r3_05.tsv	decision 23
+set	03	LS-6	LS-6 500kg (ER)	CHN|designer	add_source	https://mil.sina.cn/sd/2017-05-08/detail-ifyeychk7134730.d.html?vt=4 [first_test]	research/round3/results/r3_05.tsv	decision 23
+set	01	AIM-9	AIM-9B	FRA	add_source	SIPRI Arms Transfers Database: AIM-9E Sidewinder from United States (SIPRI labels it AIM-9E)	research/round3/results/r3_01.tsv	decision 28: the 1966 year is SIPRI's delivery year
+set	02	AGM-65	AGM-65G	ESP	add_source	https://en.aviation-report.com/spanish-f-18-hornets-of-ala-15-in-zaragoza	research/round3/results/r3_01.tsv	decision 28: the Spanish Hornet source its basis cites
+merge	03	KB 44	KB 44	DEU		keep=1984	Brikan (card, Dec 14)	decision 30: the designer row keeps its values and takes the old DEU evidence row's sources
+merge_pairs	01						research/round3/PLAN.md (ruling 32, review finding I1)	decision 32: operator rows with the designer row's code merge into the designer row
+merge_pairs	02						research/round3/PLAN.md (ruling 32, review finding I1)	decision 32: operator rows with the designer row's code merge into the designer row
+merge_pairs	03						research/round3/PLAN.md (ruling 32, review finding I1)	decision 32: operator rows with the designer row's code merge into the designer row
+merge_pairs	08						research/round3/PLAN.md (ruling 32, review finding I1)	decision 32: operator rows with the designer row's code merge into the designer row

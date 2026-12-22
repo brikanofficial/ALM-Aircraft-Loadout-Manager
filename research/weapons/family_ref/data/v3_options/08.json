@@ -1,0 +1,46 @@
+[
+[
+"General",
+"Type"
+],
+[
+"General",
+"Mass"
+],
+[
+"General",
+"Fuel"
+],
+[
+"General",
+"IOCDate"
+],
+[
+"General",
+"FOCDate"
+],
+[
+"General",
+"AmmoPoints"
+],
+[
+"Guidance",
+"CircularErrorRadius"
+],
+[
+"Buddy refueling",
+"System"
+],
+[
+"Buddy refueling",
+"FuelLoadSpeed"
+],
+[
+"Buddy refueling",
+"SupplyRange"
+],
+[
+"Buddy refueling",
+"RecoveryFuelReserveFraction"
+]
+]

@@ -1,0 +1,26 @@
+== mgp_ab212 (Euromod - Cold War Peruvian Navy; sheet layer workshop:3851639421)
+  W1S1 Left 1 kind=pylon pair=W1S2 bay=False | stock: DateBased_torpedo | families(counts/rack): a-244[1]
+  W1S2 Right 1 kind=pylon pair=W1S1 bay=False | stock: DateBased_torpedo | families(counts/rack): a-244[1]
+== mgp_ash-3d (Euromod - Cold War Peruvian Navy; sheet layer workshop:3851639421)
+  W1S1 Left 2 kind=pylon pair=W1S2 bay=False | stock: DateBased_torpedo | families(counts/rack): a-244[1]
+  W1S8 Left 1 kind=pylon pair=W1S9 bay=False | stock: fr_am-39 | families(counts/rack): am-39[1]
+  W1S3 Buoys passive kind=buoy pair= bay=True | stock: DateBased_Buoy1 | families(counts/rack): 
+  W1S10 Buoys active kind=buoy pair= bay=True | stock: DateBased_Buoy2 | families(counts/rack): 
+  W1S9 Right 1 kind=pylon pair=W1S8 bay=False | stock: fr_am-39 | families(counts/rack): am-39[1]
+  W1S2 Right 2 kind=pylon pair=W1S1 bay=False | stock: DateBased_torpedo | families(counts/rack): a-244[1]
+== mgp_mirage_5p (Euromod - Cold War Peruvian Navy; sheet layer workshop:3851639421)
+  W1S1 Left 3 kind=pylon pair=W1S2 bay=False | stock: usn_aim-9b | families(counts/rack): aim-9[1]
+  W1S3 Left 2 kind=pylon pair=W1S4 bay=False | stock: usn_tank_300_a-6 usn_ter_mk82_3 | families(counts/rack): mk-82[1/TER,2/TER,3/TER] usn_tank_300_a-6[1]
+  W1S6 Left 1 kind=pylon pair=W1S7 bay=False | stock: rn_mk13_1000lb | families(counts/rack): mk-13:bomb[1]
+  W1S5 Center kind=pylon pair= bay=False | stock: usn_mer_mk82_6 usn_tank_300_a-6 usn_ter_mk82_snakeye_3 | families(counts/rack): mk-82[1/TER,2/TER,3/TER,4/MER,5/MER,6/MER] usn_tank_300_a-6[1]
+  W1S7 Right 1 kind=pylon pair=W1S6 bay=False | stock: rn_mk13_1000lb | families(counts/rack): mk-13:bomb[1]
+  W1S4 Right 2 kind=pylon pair=W1S3 bay=False | stock: usn_tank_300_a-6 usn_ter_mk82_3 | families(counts/rack): mk-82[1/TER,2/TER,3/TER] usn_tank_300_a-6[1]
+  W1S2 Right 3 kind=pylon pair=W1S1 bay=False | stock: usn_aim-9b | families(counts/rack): aim-9[1]
+== mgp_mirage_5p4 (Euromod - Cold War Peruvian Navy; sheet layer workshop:3851639421)
+  W1S1 Left 3 kind=pylon pair=W1S2 bay=False | stock: fr_r550_magic_2 | families(counts/rack): r-550[1]
+  W1S3 Left 2 kind=pylon pair=W1S4 bay=False | stock: usn_tank_300_a-6 usn_ter_mk82_3 | families(counts/rack): mk-82[1/TER,2/TER,3/TER] usn_tank_300_a-6[1]
+  W1S6 Left 1 kind=pylon pair=W1S7 bay=False | stock: rn_mk13_1000lb | families(counts/rack): mk-13:bomb[1]
+  W1S5 Center kind=pylon pair= bay=False | stock: usn_mer_mk82_6 usn_tank_300_a-6 usn_ter_mk82_snakeye_3 | families(counts/rack): mk-82[1/TER,2/TER,3/TER,4/MER,5/MER,6/MER] usn_tank_300_a-6[1]
+  W1S7 Right 1 kind=pylon pair=W1S6 bay=False | stock: rn_mk13_1000lb | families(counts/rack): mk-13:bomb[1]
+  W1S4 Right 2 kind=pylon pair=W1S3 bay=False | stock: usn_tank_300_a-6 usn_ter_mk82_3 | families(counts/rack): mk-82[1/TER,2/TER,3/TER] usn_tank_300_a-6[1]
+  W1S2 Right 3 kind=pylon pair=W1S1 bay=False | stock: fr_r550_magic_2 | families(counts/rack): r-550[1]

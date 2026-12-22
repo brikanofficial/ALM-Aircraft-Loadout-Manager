@@ -1,0 +1,134 @@
+[
+[
+"General",
+"Type"
+],
+[
+"General",
+"TargetType"
+],
+[
+"General",
+"Mass"
+],
+[
+"General",
+"AmmoPoints"
+],
+[
+"General",
+"FOCDate"
+],
+[
+"General",
+"SecondaryTargetType"
+],
+[
+"General",
+"IOCDate"
+],
+[
+"Sensor data",
+"IRSignature"
+],
+[
+"Sensor data",
+"RCS"
+],
+[
+"Warhead",
+"WarheadType"
+],
+[
+"Warhead",
+"Power"
+],
+[
+"Warhead",
+"ImpactSize"
+],
+[
+"Warhead",
+"Penetration"
+],
+[
+"Warhead",
+"FuzeProximityDistance"
+],
+[
+"Warhead",
+"KillProbability"
+],
+[
+"Guidance",
+"GuidanceType"
+],
+[
+"Guidance",
+"MidCourseCorrection"
+],
+[
+"Guidance",
+"InitialFlightPhaseDuration"
+],
+[
+"Guidance",
+"ForceDirectPoint"
+],
+[
+"Flight profile",
+"AxialRotation"
+],
+[
+"Flight profile",
+"MaxVelocity"
+],
+[
+"Flight profile",
+"Acceleration"
+],
+[
+"Flight profile",
+"MaxTurnRate"
+],
+[
+"Flight profile",
+"MinLaunchRange"
+],
+[
+"Flight profile",
+"MaxLaunchRange"
+],
+[
+"Flight profile",
+"WarheadReliability"
+],
+[
+"Flight profile",
+"MinLaunchAltitude"
+],
+[
+"Flight profile",
+"LaunchReliability"
+],
+[
+"Flight profile",
+"MaxLaunchAltitude"
+],
+[
+"Seeker",
+"CircularErrorRadius"
+],
+[
+"Seeker",
+"CounterMeasuresRejection"
+],
+[
+"Seeker",
+"NoiseRejection"
+],
+[
+"Seeker",
+"SelfDestructDelay"
+]
+]

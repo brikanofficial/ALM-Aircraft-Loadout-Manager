@@ -1,0 +1,5 @@
+The 2048-pixel rack textures that review/fix3716/scripts/assets_swap_payload.sh archived in models/textures_2048/
+on 2026-12-09 were moved the same day to
+    _mod_dev\Aircraft Loadout Manager HD Textures\      (weapons\alm_racks\*.png, README.txt, sha1sums.txt)
+at the user's request: set aside, apart from the normal backups, for a possible HD texture pack companion mod.
+The payload (payload/weapons/alm_racks) holds the 1024-pixel set that ALM ships since 3.7.16.

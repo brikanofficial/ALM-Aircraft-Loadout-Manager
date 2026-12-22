@@ -1,0 +1,208 @@
+{
+ "hqs6": [
+  {
+   "variant": "HQS-6 (plain; the model the brief calls HQS-6A)",
+   "year": 1970,
+   "year_kind": "in service: start of the museum placard's 使用年 (years of use) range, Showa 45; read from a low-resolution photo",
+   "description": "First model of the family, made by Oki: an improved HQS-4 that combines the HQS-3 and HQS-4 functions in one buoy, with smaller transistors and parts, selectable operating time and hydrophone depth, auto-rotating rotor descent and a green sea-dye marker. Placard years of use 1970-1978.",
+   "url": "http://usi.kir.jp/Data/CIA/KanoyaAB_Museum/JMSDF/JMSDF_08.jpg",
+   "quote": "使用年 昭和45年(1970)―昭和53年(1978)",
+   "language": "ja",
+   "translation": "Years of use: Showa 45 (1970) to Showa 53 (1978).",
+   "notes": "My reading of the left placard (Kanoya Air Base Museum) in a 616x920 photo; the digits are blurred, so medium confidence. It fits the neighboring placards in the same photos: HQS-4 reads Showa 41-45 (1966-1970), ending when HQS-6 starts, and HQS-12 reads from Showa 57 (1982), which matches kc45-jp's FY1982 mass-production start. Other placard lines (also blurred): weight about 7.6-7.8 kg, descent 自動回転翼方式 (auto-rotating rotor), marker グリーンマーカー (sea dye), donated by Oki Electric. The buoy is stenciled 'HQS-6', OKI, NSN 5845-314-9275, date '1978-4', life selector '0.5H / 3H', 'PUSH 20m'. A 2022 photo of the same display (https://maxcarter.aaa-plaza.net/archives/14714) shows the same stencils. Worth a quick look by eye to confirm the digits."
+  },
+  {
+   "variant": "HQS-6 (plain)",
+   "year": null,
+   "year_kind": "none (description only)",
+   "description": "Museum report text: passive-type buoy combining the functions of the HQS-3 and HQS-4; shown beside the HQS-4, with the HQS-6B as a separate exhibit.",
+   "url": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+   "quote": "ＨＱＳ－３とＨＱＳー４の両方の機能を併せ持つソノブイです。",
+   "language": "ja",
+   "translation": "A sonobuoy that combines the functions of both the HQS-3 and the HQS-4.",
+   "notes": "Page letters: full-width 'ＨＱＳ－６　パッシブタイプソノブイ。' and 'ＨＱＳ－６Ｂ'; no 'ＨＱＳ－６Ａ' anywhere. The unlettered HQS-6 is a real, separate first model (also stenciled that way on the buoy), not only a family name."
+  },
+  {
+   "variant": "HQS-6 (plain; specs probably of the HQS-6B)",
+   "year": 1987,
+   "year_kind": "earliest dated publication record of the name (The March No. 39, 1987, cited by aobamil); not a service date",
+   "description": "Julie/Jezebel passive buoy: 9.0 kg, 10-10,000 Hz, depths 18-305 m, life 1/3/8 h.",
+   "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+   "quote": "海上自衛隊のAN/APR-58ジュリー／AN/AQA-3ジェゼベル用ソノブイ。重量9.0kg。",
+   "language": "ja",
+   "translation": "JMSDF sonobuoy for the AN/APR-58 Julie / AN/AQA-3 Jezebel. Weight 9.0 kg.",
+   "notes": "aobamil has only full-width unlettered ＨＱＳ－６ (no 6A or 6B entry). The three-step 1/3/8 h life matches the HQS-6B placard ('operating time in 3 steps'), while the HQS-6 body shows a two-step 0.5H/3H selector, and in 1987 the HQS-6B was the model in use. So these 1987 figures (incl. 9.0 kg) likely describe the HQS-6B. Inference, not stated by the source."
+  },
+  {
+   "variant": "HQS-6A",
+   "year": null,
+   "year_kind": "not found (designation not attested)",
+   "description": "No source found uses 'HQS-6A'. The HQS-6B placard calls the HQS-6B an improvement of the 'HQS-6 type', and the first model's placard title and body stencil read plain 'HQS-6'.",
+   "url": "http://usi.kir.jp/Data/CIA/KanoyaAB_Museum/JMSDF/JMSDF_09.jpg",
+   "quote": "HQS-6型の改良型で",
+   "language": "ja",
+   "translation": "An improved version of the HQS-6 type",
+   "notes": "Quote read from the HQS-6B placard photo (opening words). Searches for HQS-6A and ＨＱＳ－６Ａ found nothing; kc45-jp and aobamil list only plain HQS-6. The brief's 'HQS-6A' looks like a label for the plain HQS-6 first model. Naming the store 'HQS-6' would follow the hardware; Brikan to decide."
+  },
+  {
+   "variant": "HQS-6B",
+   "year": 1979,
+   "year_kind": "in service: start of the museum placard's 使用年 (years of use) range, Showa 54; read from a low-resolution photo (end year hidden)",
+   "description": "Improved HQS-6 that can also be dropped from faster ASW aircraft: parachute instead of the auto-rotating rotor; operating time selectable in three steps for long operation; green sea-dye marker deleted because aircraft buoy-position systems made it unnecessary.",
+   "url": "http://usi.kir.jp/Data/CIA/KanoyaAB_Museum/JMSDF/JMSDF_09.jpg",
+   "quote": "使用年 昭和54年(1979)～",
+   "language": "ja",
+   "translation": "Years of use: Showa 54 (1979) to ... (end cut off by a reflection).",
+   "notes": "My reading of the right placard in a 616x920 photo; digits blurred, medium confidence. It follows directly on the HQS-6 range ending Showa 53 (1978). Placard text read from the photo: '落下機構が従来の自動回転翼方式からパラシュート方式へと近代化' (descent modernized from the rotor to a parachute) and '作動時間は3段階に…' (operating time in 3 steps). Weight line blurred (one digit, about 6 or 8 kg). Buoy stencil 'HQS-6B', '1506', 'PUSH 90m', partial date '198x'. Successors: HQS-12 placard from Showa 57 (1982); kc45-jp calls the HQS-13 DIFAR series an improved HQS-6, procured from FY1986."
+  },
+  {
+   "variant": "HQS-6B",
+   "year": null,
+   "year_kind": "none (description only)",
+   "description": "Museum report text on the HQS-6B exhibit: parachute descent; sea dye (green marker) deleted.",
+   "url": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+   "quote": "落下方式が自動回転翼からパラシュートに変更され",
+   "language": "ja",
+   "translation": "The descent method was changed from an auto-rotating rotor to a parachute",
+   "notes": "Same sentence continues '海面着色剤、グリーンマーカが廃止されました' (the sea dye, green marker, was deleted). Full-width 'ＨＱＳ－６Ｂ' on this page."
+  },
+  {
+   "variant": "HQS-6B",
+   "year": null,
+   "year_kind": "none (2019 is the photo date, not a service date)",
+   "description": "Second, independent physical example at the JMSDF 1st Service School (Etajima): buoy shown with its parachute deployed and a float tag reading 'HQS-6B' (channel 27).",
+   "url": "https://commons.wikimedia.org/wiki/File:HQS-6B_Sonobuoy_in_JMSDF_1st_Service_School_May_6,_2019.jpg",
+   "quote": "HQS-6B Sonobuoy in JMSDF 1st Service School May 6, 2019",
+   "language": "en",
+   "translation": "(English original: file title)",
+   "notes": "Latin letters on the hardware tag ('HQS-6B'). Confirms the designation and the parachute; the generic placard beside it gives no year. Viewed through Wikimedia's 1920 px thumbnail."
+  }
+ ],
+ "rgb25": [
+  {
+   "variant": "RGB-25K",
+   "year": 1980,
+   "year_kind": "system acceptance into service (Korshun-K on the Tu-142M, 1980); the buoy's own date was not found",
+   "description": "Named only in parentheses after RGB-25 among the four Korshun-K buoy types. RGB-25 (25K) is a passive directional audio-band buoy that measures the magnetic bearing of a noise source; hydrophone depth raised from 20 to 150 m over the RGB-2; radio-frequency set of 10.",
+   "url": "http://airwar.ru/enc/sea/tu142m.html",
+   "quote": "применяются четыре типа буев: РГБ-75, РГБ-15, РГБ-25(РГБ-25К), РГБ-55А",
+   "language": "ru",
+   "translation": "four buoy types are used: RGB-75, RGB-15, RGB-25 (RGB-25K), RGB-55A",
+   "notes": "Cyrillic К. The same wording is on airspot.ru, dogswar.ru (2011, 'РГБ-25 (РГБ-25К)') and xn--80aafy5bs.xn--p1ai (2015), so these are copies of one text, not independent sources. No source says how 25K differs from 25; it may be another name or a later version of the same buoy. Artemyev's book 'Противолодочные самолеты' (military.wikireading.ru/33967) lists the Korshun buoys as plain RGB-25 only."
+  },
+  {
+   "variant": "RGB-25K",
+   "year": null,
+   "year_kind": "none (description only)",
+   "description": "Second mention on the same page, at the start of the RGB-25 paragraph.",
+   "url": "http://airwar.ru/enc/sea/tu142m.html",
+   "quote": "Пассивные направленные буи звукового диапазона частот РГБ-25 (25К)",
+   "language": "ru",
+   "translation": "Passive directional audio-band buoys RGB-25 (25K)",
+   "notes": "The paragraph goes on: like the RGB-2 of Berkut-95 they measure magnetic bearings; hydrophone depth increased from 20 to 150 m; set of 10 buoys."
+  },
+  {
+   "variant": "RGB-25K",
+   "year": 1980,
+   "year_kind": "system acceptance into service (Korshun-K complex, November 1980)",
+   "description": "The Korshun-K complex, with its new buoy types, was tested on the first three aircraft until 1980 and accepted into service in November 1980.",
+   "url": "https://rusarmy.com/avia/tu_142m.htm",
+   "quote": "в ноябре 1980 года новый комплекс был принят на вооружение",
+   "language": "ru",
+   "translation": "in November 1980 the new complex was accepted into service",
+   "notes": "The earlier audit cites airwar.ru for a Minister of Defense order of 6 Dec 1980 accepting the Tu-142M; both give 1980. Does not name the buoys."
+  },
+  {
+   "variant": "RGB-25K",
+   "year": 1978,
+   "year_kind": "first deliveries of the carrier (serial Tu-142M with Korshun, from September 1978); earliest plausible use, not the buoy's own date",
+   "description": "Serial Tu-142M with the Korshun system began reaching Northern Fleet aviation (Kipelovo) in September 1978, before formal acceptance in 1980.",
+   "url": "http://nvo.ng.ru/armament/2018-05-18/1_996_bear.html",
+   "quote": "С сентября 1978 года начались поставки серийных противолодочных самолетов Ту-142М с поисково-прицельной системой «Коршун»",
+   "language": "ru",
+   "translation": "From September 1978, deliveries began of serial Tu-142M ASW aircraft with the Korshun search-and-sighting system",
+   "notes": "Context only; NVO does not name the buoys."
+  },
+  {
+   "variant": "RGB-25K",
+   "year": null,
+   "year_kind": "none (meaning of the letter; hypothesis)",
+   "description": "The K of the Korshun-K system comes from its Kaira buoy-processing subsystem ('Korshun-Kaira'). RGB-25K may be the buoy version for Korshun-K/Kaira, but no source says so.",
+   "url": "http://www.dogswar.ru/voennaia-aviaciia/samolety/4607-protivolodochnyi-sam.html",
+   "quote": "получила название «Коршун-Кайра» или упрощенно «Коршун-К»",
+   "language": "ru",
+   "translation": "was named 'Korshun-Kaira', or simply 'Korshun-K'",
+   "notes": "Red Samovar (French, 2019, https://redsamovar.com/2019/04/23/dossier-le-tupolev-tu-142-lours-marin) says the same: 'd'où le -K dans Korshun-K' (hence the -K in Korshun-K). Applying this to RGB-25K is my inference only."
+  },
+  {
+   "variant": "RGB-25B",
+   "year": null,
+   "year_kind": "not found (undated vendor list only)",
+   "description": "Listed as a type separate from RGB-25 among buoys usable with a vendor's 'Feniks' search-and-sighting system offered for the Il-38/Tu-142; no description, maker or date.",
+   "url": "https://kit-dn.ru/index.php?product_id=123&route=product/product",
+   "quote": "РГБ-27-1, РГБ-25, РГБ-25Б, РГБ-27-2, РГБ-48М",
+   "language": "ru",
+   "translation": "RGB-27-1, RGB-25, RGB-25B, RGB-27-2, RGB-48M",
+   "notes": "Cyrillic Б. Weak source: the page text is largely copied from Tu-142M Korshun write-ups with 'Феникс' swapped in, has typos ('РГ5-75') and lists unknown types (RGB-27-1, RGB-27-2, RGB-48M). Only source found for RGB-25B; Russian and Ukrainian searches (incl. procurement and disposal lists) found nothing else."
+  },
+  {
+   "variant": "RGB-25B (lead: modernized RGB-25)",
+   "year": 1987,
+   "year_kind": "modernization ordered (VPK decision 574-87, 9 Dec 1987); no source ties it to the name RGB-25B",
+   "description": "After trials found the RGB-75 and RGB-25 inoperable in sea state 3-5, the decision ordered specifications to replace the RGB-75 and RGB-15 and to modernize the RGB-25; Tu-142M fleet rework due in 1989, with tests in 1988.",
+   "url": "http://airwar.ru/enc/sea/tu142m.html",
+   "quote": "необходимо подготовить ТТЗ на замену РГБ-75, РГБ-15 и модернизацию РГБ-25.",
+   "language": "ru",
+   "translation": "a specification must be prepared to replace the RGB-75 and RGB-15 and to modernize the RGB-25.",
+   "notes": "Same page: '9 декабря 1987 г. принято решение ВПК No. 574-87' and 'срок доработки парка самолётов Ту-142М - 1989 г.' Also on xn--80aafy5bs.xn--p1ai (copy; writes '№ 574-87'). If RGB-25B is this modernized buoy, 1988-1989 would be its earliest plausible date; inference only."
+  },
+  {
+   "variant": "RGB-25 family (context)",
+   "year": null,
+   "year_kind": "context (successor on the Tu-142MZ)",
+   "description": "On the Tu-142MZ (Zarechye system) the RGB-26 replaced the RGB-25 for passive bearing work; airwar's Tu-142MZ armament line still lists RGB-25.",
+   "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+   "quote": "Пассивный низкозвуковой РГБ-26 поступил на замену не очень удачных РГБ-25 звукового диапазона.",
+   "language": "ru",
+   "translation": "The passive low-audio RGB-26 came in to replace the not very successful audio-band RGB-25.",
+   "notes": "Suggests that a modernized RGB-25 (perhaps RGB-25B) would have served the older Korshun-K Tu-142M fleet, per the 1987 decision. Context only."
+  }
+ ],
+ "blocked": [
+  {
+   "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+   "why": "Returns HTTP 404 with an empty page to automated requests (the earlier audit could not read pages 2-23 either). May hold RGB-25K/RGB-25B details; please open it in your browser."
+  },
+  {
+   "url": "https://otvaga2004.mybb.ru/search.php?action=search&keywords=РГБ-25К",
+   "why": "Forum search returns 404/empty to automated requests; try searching РГБ-25К and РГБ-25Б there in your browser."
+  },
+  {
+   "url": "https://zakupki.gov.ru/epz/order/extendedsearch/results.html?searchString=РГБ-25",
+   "why": "Connection reset twice from this environment (the site likely blocks foreign or automated access)."
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/HQS-6B_Sonobuoy_in_JMSDF_1st_Service_School_May_6%2C_2019.jpg",
+   "why": "Full-size original returned 429 (rate limit). Wikimedia's error page points to standard thumbnails, so the 1920 px thumbnail was used; the full size is only needed for closer zooming."
+  }
+ ],
+ "searched": [
+  "web (ja): HQS-6A ソノブイ | HQS-6B ソノブイ パラシュート | ＨＱＳ－６Ｂ ソノブイ | HQS-6 パッシブ ソノブイ 沖電気",
+  "web (ja): ソノブイ 自動回転翼方式 グリーンマーカー | HQS-6B パッシブタイプ 使用年 | 鹿屋航空基地史料館 ソノブイ HQS | HQS-6 ソノブイ 昭和54年",
+  "web (ja): ソノブイ 決算検査報告 昭和 パッシブ | site:report.jbaudit.go.jp ソノブイ | HQS-6B 防衛庁 調達 | ソノブイ HQS-6 自衛隊装備年鑑",
+  "images: HQS-6B ソノブイ | 鹿屋航空基地史料館 ソノブイ 展示 | HQS-6 sonobuoy Kanoya museum",
+  "web (ru): РГБ-25К буй | РГБ-25Б буй | РГБ-25 модернизация буй | буи РГБ-25 Коршун-К Ту-142",
+  "web (ru): РГБ-25Б | РГБ-25Б Прибой Таганрог | буй РГБ-25 модернизированный | РГБ-25К РГБ-25Б отличия | site:otvaga2004.mybb.ru РГБ-25",
+  "web (ru): РГБ-25К Ту-142МК | буй РГБ-25К Коршун | forums.airbase.ru РГБ-25 буй | радиогидроакустический буй РГБ-25 направленный",
+  "web (ru/uk): буй РГБ-25Б утилизация | РГБ-25Б військове майно | РГБ-25 буй zakupki | радіогідроакустичний буй РГБ-25 | РГБ-25К РГБ-75 РГБ-15 вес год",
+  "web (en/ru): RGB-25K sonobuoy | RGB-25 sonobuoy Korshun Tu-142M directional | РГБ-25 Кайра буй направленный пассивный | РГБ-25К принят на вооружение",
+  "fetched: http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html and its placard photos JMSDF_08.jpg, JMSDF_09.jpg",
+  "fetched: https://maxcarter.aaa-plaza.net/archives/14714 and its sonobuoy display photo (2022)",
+  "fetched: https://ameblo.jp/kc45-jp/entry-12754533368.html (no images; lists plain HQS-6)",
+  "fetched: https://aobamil.sakura.ne.jp/mil-dic/H.html (only plain ＨＱＳ－６)",
+  "fetched: https://commons.wikimedia.org HQS-6B photo (1920 px thumbnail)",
+  "fetched: https://kit-dn.ru/index.php?product_id=123&route=product/product",
+  "tried: otvaga2004.mybb.ru search and topic 2247; zakupki.gov.ru search (see blocked)"
+ ],
+ "summary": "HQS-6A: no source uses that name; the first model is plain HQS-6 (stenciled on the buoy, and the HQS-6B placard calls itself an improved 'HQS-6 type'), and the Kanoya Air Base Museum placard gives its years of use as Showa 45-53, i.e. 1970-1978. HQS-6B: the same museum's placard gives years of use starting Showa 54, i.e. 1979; both years are my reading of blurry 616x920 photos, so medium strength, but they line up with the neighboring placards (HQS-4 1966-1970, HQS-12 from 1982), and a 2019 Wikimedia Commons photo independently confirms the HQS-6B name and its parachute (no year). RGB-25K: only named in parentheses after RGB-25 among the Korshun-K buoys in one text copied across airwar.ru and other sites, with nothing on how it differs, so the best year is the Korshun-K system's acceptance into service in 1980 (first Tu-142M deliveries with Korshun from September 1978), which is weak. RGB-25B: only on an undated vendor list (kit-dn.ru), so no year was found; the only dated lead is the December 1987 VPK decision 574-87 to modernize the RGB-25 (Tu-142M fleet rework due 1989 after 1988 tests), which no source ties to the name RGB-25B."
+}

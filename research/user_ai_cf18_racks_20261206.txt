@@ -1,0 +1,42 @@
+During the Cold War (1982–1991), the CF-18 Hornet relied entirely on analog suspension hardware—specifically the BRU-32 parent rack paired with BRU-33 CVER dual racks and BRU-41/42 multiple ejector racks—because the aircraft lacked a MIL-STD-1760 digital data bus for smart multi-carriage.
+
+Cold War bomb rack & station matrix
+
+
+Station	Location	Primary Rack Options	Cold War Air-to-Ground Loads
+Stations 2 & 8	Outboard Wing	BRU-32 (Single)
+BRU-33A/A (CVER Dual)
+BRU-41/42 (IMER/ITER)	• 1x Mk 82, Mk 83, Mk 84, GBU-10, GBU-12, or GBU-16 (on BRU-32)
+• 2x Mk 82 (500 lb), Mk 83 (1,000 lb), Mk 20 Rockeye, or LAU-61/68 rocket pods (on BRU-33)
+• Up to 6x BDU-33 practice bombs (on BRU-41 IMER)
+Stations 3 & 7	Inboard Wing	BRU-32 (Single)
+BRU-33A/A (CVER Dual)
+BRU-41/42 (IMER/ITER)	• 1x 330-gallon external fuel tank (standard)
+• Same bomb/rack combinations as Stations 2 & 8 when flying clean/heavy strike
+Station 5	Centerline	BRU-32 (Single)
+BRU-41/42 (IMER/ITER)	• 1x 330-gallon fuel tank (most common)
+• 1x Mk 82, Mk 83, or Mk 84 (on BRU-32)
+• Practice bomb dispenser (BRU-41) for range training
+
+
+Operational & technical caveats (1980s–1991)
+
+• No Triple-Ejector Combat Use (BRU-42): Although the F/A-18A/B was cleared to carry the BRU-42 ITER (Triple Ejector Rack) with three Mk 82s or Mk 20 Rockeyes, aerodynamic buffeting and store-separation issues near the wing leading-edge extensions led Canada and the USN to almost exclusively use the BRU-33 CVER (dual rack) for operational combat loads. The BRU-41 IMER was heavily used at Cold Lake and Bagotville for carrying 25-lb BDU-33 practice bombs.
+• No Dual-Carriage LGBs: During the Cold War and the 1991 Gulf War (Operation Friction), CF-18s carried Paveway II laser-guided bombs (GBU-10, GBU-12, GBU-16) strictly as single stores on the parent BRU-32 rack. Because the AN/AAS-38 NITE Hawk FLIR/laser designator pod occupied Station 4 (left cheek), it did not take up a bomb pylon.
+• Canadian-Specific Munitions: RCAF Cold War squadrons in Europe (4 Wing Baden-Söllingen) frequently paired the BRU-33 CVER with British BL755 cluster bombs and CRV7 rocket pods (LAU-5003 launchers) alongside standard US Mk 80-series slick and Snakeye retarded bombs.
+If you are building a specific 1980s/1991 loadout (such as a NATO Quick Reaction Alert strike, Operation Friction Gulf War, or Cold Lake range training), let me know and I can map out the exact fuel tank and missile pairing for each pylon.
+AI can make mistakes, so double-check responses 
+
+source on the triple ejector clearance
+
+The operational clearance, drag indices, and store-separation envelopes for the BRU-42 ITER (Improved Triple Ejector Rack) and BRU-33 CVER on the Hornet are documented across three primary technical manuals and test reports:
+
+Primary technical & flight test sources
+
+• U.S. Navy Flight Manual (NAVAIR A1-F18AC-NFM-000 / -200) & Tactical Manual (NWP 3-22.5-FA18): The F/A-18A/B/C/D NATOPS Flight Manual (Part V, Flight Characteristics / Stores Limitations) and the Tactical Manual Pocket Guide (available via Scribd) explicitly govern triple-rack carriage. In these manuals, the BRU-42 (ITER) is restricted almost exclusively to light practice ordnance (such as BDU-33s and BDU-48s) and specific legacy drag-limited envelopes, whereas live 500-lb and 1,000-lb combat stores (Mk 82, Mk 83, Mk 20 Rockeye) are assigned to the BRU-33A/A CVER.
+• U.S. Navy Aviation Ordnanceman Manual (NAVEDTRA 14313A, Chapter 10): The Suspension, Arming, and Releasing Equipment manual details why the BRU-33A/A CVER (Canted Vertical Ejector Rack) was specifically developed for the F/A-18. Unlike the older straight vertical BRU-33/A VER or traditional triple racks, the CVER cants the two stores outward to force positive store separation away from adjacent pylons, drop tanks, and the fuselage flow field—eliminating the store-to-store collision and aerodynamic interference issues encountered with wider three-store racks on the Hornet's closely spaced wing stations.
+• NATO STO / AGARD Store Separation Reports (STO-EN-SCI-277): In Store Separation Lessons Learned, NATO aerodynamicists document the F/A-18's complex wing-pylon flow field during wind-tunnel (Captive Trajectory System) and flight-test campaigns, showing how adjacent pylon and fuel-tank interference dictates release envelopes and why dual-canted racks became the standard multi-carriage solution on the legacy Hornet.
+
+Canadian Forces (RCAF) documentation
+
+• CFTO C-12-188-000/MB-001 (CF-188 Aircraft Operating Instructions): Canada's national equivalent to the NATOPS flight manual mirrors the USN stores clearance matrix, restricting the BRU-41/42 multiple racks on the CF-188 to training/practice loads (primarily BDU-33s) while standardizing on the BRU-33A/A CVER for all operational multi-bomb, cluster, and rocket pod missions.

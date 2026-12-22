@@ -1,0 +1,1825 @@
+{
+ "buoys": [
+  {
+   "designation": "AN/SSQ-1 (and SSQ-1A)",
+   "nickname": "",
+   "nation": "US",
+   "kind": "passive_directional",
+   "size_class": "B",
+   "length_m": 1.524,
+   "diameter_m": 0.175,
+   "mass_kg": 27.2,
+   "hydrophone_depths_m": [
+    15.2
+   ],
+   "band_hz": [
+    15000,
+    17000
+   ],
+   "rf_channels": 16,
+   "life_h": [
+    1,
+    1
+   ],
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "No published range found. Mechanically rotated directional hydrophone gave passive bearings (cross-fix localization after omni detection).",
+   "retardation": "parachute",
+   "service_year": 1954,
+   "used_with": "Planned for S2F Tracker nacelle tubes (2 per nacelle) and VP aircraft; operated in the directional-listening role of the era (AQA-1 type indicator, ai_lead)",
+   "sources": [
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "one-hour-life sonobuoy with a 50-foot deep mechanically rotated hydrophone",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "passive bearings listening in the 15 kHz to 17 kHz acoustic band",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "It weighed 60 pounds and was packaged in a cylindrical configuration called B-size",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "(6.875-inch diameter by 60 inches long)",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "until 1954, when Magnavox began working on the design",
+     "language": "en"
+    },
+    {
+     "url": "https://prc68.com/I/Sonobuoy.shtml",
+     "quote": "15 kHz to 17 kHz rotating directional, Magnavox, B-size",
+     "language": "en"
+    },
+    {
+     "url": "https://www.historyofwar.org/articles/weapons_grumman_S2F_S2_tracker.html",
+     "quote": "Each of the engine nacelles could carry eight SSQ-2 sonobuoys and two larger SSQ-1",
+     "language": "en"
+    },
+    {
+     "url": "http://jproc.ca/rrp/rrp3/tracker_exterior_features.html",
+     "quote": "It failed acceptable tests so it wasn't deployed with the S2F",
+     "language": "en"
+    },
+    {
+     "url": "https://prc68.com/I/Sonobuoy.shtml",
+     "quote": "the first generation sonobuoys only had 16 channels",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "Restart of the WWII AN/CRT-4 concept. Plagued with problems; the Navy bought the SSQ-20 in the interim and jproc says it was not deployed on the S2F, so treat it as limited/troubled service (prc68 lists 1951 as start; Holler says Magnavox design work began 1954). ai_lead fields: rf_channels 16 (first-generation channel plan), retardation (not stated), service_year 1954 (design start used as first-test date). Conversions: 60 lb = 27.2 kg; 6.875 in x 60 in = 0.175 x 1.524 m; 50 ft = 15.2 m."
+  },
+  {
+   "designation": "AN/SSQ-2 / 2A / 2B",
+   "nickname": "",
+   "nation": "US",
+   "kind": "passive_omni_broadband",
+   "size_class": "A",
+   "length_m": 0.914,
+   "diameter_m": 0.124,
+   "mass_kg": 8.2,
+   "hydrophone_depths_m": [
+    12.2
+   ],
+   "band_hz": [
+    100,
+    10000
+   ],
+   "rf_channels": 16,
+   "life_h": [
+    1.5,
+    1.5
+   ],
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "Hydrophone listening range 0.5 to 4 miles depending on ambient water noise (1951 equipment data). Also the receiver for 'Julie' explosive echo ranging (SSQ-2B, from 1956) and CODAR pairs.",
+   "retardation": "rotochute",
+   "service_year": 1951,
+   "used_with": "AN/AQA-1 indicator (XR explosive echo-ranging mode), R-316/ARR-26 receiver; P2V Neptune, S2F Tracker, RCN Avenger/Neptune; early Julie (1956)",
+   "sources": [
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "The first acceptable AN/SSQ-2 (XN-2) sonobuoy was delivered in 1951",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "the AN/SSQ-2B became the first mass-produced sonobuoy",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "The omnidirectional broadband passive successor to the AN/CRT-1A was the A-size AN/SSQ-2",
+     "language": "en"
+    },
+    {
+     "url": "http://jproc.ca/rrp/rrp3/neptune_ssq2.html",
+     "quote": "four blades on the cap of the sonobuoy open and rotate",
+     "language": "en"
+    },
+    {
+     "url": "http://jproc.ca/rrp/rrp3/neptune_ssq2.html",
+     "quote": "Hydrophone Depth: Maximum 40 feet.",
+     "language": "en"
+    },
+    {
+     "url": "http://jproc.ca/rrp/rrp3/neptune_ssq2.html",
+     "quote": "Operating Life: At least 1.5 hours in sea water at 0 to 30C",
+     "language": "en"
+    },
+    {
+     "url": "http://jproc.ca/rrp/rrp3/neptune_ssq2.html",
+     "quote": "Hydrophone Listening Range: One half to 4 miles as determined by ambient water noise",
+     "language": "en"
+    },
+    {
+     "url": "http://jproc.ca/rrp/rrp3/neptune_ssq2.html",
+     "quote": "Transmitter Power Output: At least 0.25 watts",
+     "language": "en"
+    },
+    {
+     "url": "http://jproc.ca/rrp/rrp3/neptune_ssq2.html",
+     "quote": "within the l62 to 174 MHz range",
+     "language": "en"
+    },
+    {
+     "url": "http://jproc.ca/rrp/rrp3/neptune_ssq2.html",
+     "quote": "at higher speeds up to 250 knots at a minimum altitude of 500 feet",
+     "language": "en"
+    },
+    {
+     "url": "https://prc68.com/I/Sonobuoy.shtml",
+     "quote": "or SSQ-2B Non-directional Listening (eXplosive echo Ranging: XR) sonobuoys",
+     "language": "en"
+    },
+    {
+     "url": "https://www.prc68.com/I/SSQ53ASonobuoy.html",
+     "quote": "the AQA-1 and related R-316/ARR-26 Dual 16 Channel receiver",
+     "language": "en"
+    },
+    {
+     "url": "https://prc68.com/I/Sonobuoy.shtml",
+     "quote": "Prior art sonobuoys were 3' long, 5\" diameter and weighed 16 to 20 pounds",
+     "language": "en"
+    },
+    {
+     "url": "https://man.fas.org/dod-101/sys/ship/weaps/sonobuoys.htm",
+     "quote": "Most American sonobuoys are A-size length 36 inches, diameter 4 7/8 inches.",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "Figures are from the Nov 1951 SSQ-2 equipment data (jproc). Drop limits: <=150 kn at >=150 ft, or up to 250 kn at >=500 ft. Had an X/S-band radar beacon (X 10 mi, S 15 mi from 2,000 ft). SSQ-2B needed fleet personnel to insert batteries and tune it (reliability problems). SSQ-2A: no distinct figures found. ai_lead fields: mass_kg 8.2 (16-20 lb quoted for 'prior art' 3 ft x 5 in buoys in a 1963 Navy patent), band_hz 100-10,000 (copied from predecessor AN/CRT-1A per Holler; SSQ-2 band not found), rf_channels 16 (receiver/first-generation plan), dimensions = A-size standard. 40 ft = 12.2 m."
+  },
+  {
+   "designation": "AN/SSQ-2 (XN-8)",
+   "nickname": "improved SSQ-2 (Jezebel/CODAR era)",
+   "nation": "US",
+   "kind": "passive_omni_broadband",
+   "size_class": "A",
+   "length_m": 0.914,
+   "diameter_m": 0.124,
+   "mass_kg": 8.2,
+   "hydrophone_depths_m": [
+    24.4
+   ],
+   "band_hz": null,
+   "rf_channels": 16,
+   "life_h": [
+    3,
+    3
+   ],
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "No range figure found. Used in pairs for CODAR correlation bearings (two pairs needed for a cross fix).",
+   "retardation": "rotochute",
+   "service_year": 1956,
+   "used_with": "LOFAR-CODAR recorder; VP aircraft (P2V)",
+   "sources": [
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "Designated the AN/SSQ-2 (XN-8), the sonobuoy was delivered in 1956.",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "a one-watt RF transmitter with 16 fixed frequency channels, hydrophone depth of 80 feet",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "a 3-hour life provided by a silver-chloride seawater-activated battery",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "a rotochute instead of a parachute for in-air retardation",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "a miniature preamplifier in the hydrophone to reduce noise in the long cable",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "BTL/Magnavox improvement of the SSQ-2B; direct predecessor of the SSQ-28. ai_lead fields: mass (as SSQ-2), dimensions (A-size), band_hz unknown (broadband; LOFAR-capable use implied). 80 ft = 24.4 m."
+  },
+  {
+   "designation": "AN/SSQ-15",
+   "nickname": "",
+   "nation": "US",
+   "kind": "active_range_only",
+   "size_class": "B",
+   "length_m": 1.524,
+   "diameter_m": 0.175,
+   "mass_kg": 27.0,
+   "hydrophone_depths_m": [
+    61
+   ],
+   "band_hz": [
+    26000,
+    38000
+   ],
+   "rf_channels": 16,
+   "life_h": null,
+   "active": {
+    "freq_khz": [
+     26,
+     38
+    ],
+    "interval_s": 5,
+    "source_level_db": null,
+    "modes": "free-running omnidirectional CW pings, range-only with Doppler; same buoy receives the echo"
+   },
+   "detection": "Reliable 2,500 yd (2,286 m) range with Doppler capability.",
+   "retardation": "parachute",
+   "service_year": 1961,
+   "used_with": "AN/AQA-1 indicator (RO range-only mode), R-316/ARR-26 receiver; P-2 Neptune",
+   "sources": [
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "The first production active buoy, the AN/SSQ-15, a range-only B-size sonobuoy",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "omnidirectional continuous wave (CW) signal in the 26 kHz to 38 kHz frequency range",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "Introduced in 1961, the AN/SSQ-15 was unpopular at first",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "its reliable 2,500-yard range and Doppler capability found more acceptance",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "configuration called B-size (6.875-inch diameter by 60 inches long)",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "The B-size AN/SSQ-15 was replaced in the late 1960s by the lighter A-size AN/SSQ-47",
+     "language": "en"
+    },
+    {
+     "url": "https://prc68.com/I/Sonobuoy.shtml",
+     "quote": "SSQ-15 Range only (sends out pings every 5 seconds)",
+     "language": "en"
+    },
+    {
+     "url": "https://prc68.com/I/Sonobuoy.shtml",
+     "quote": "works with SSQ-15 Range-only (RO) Echo-ranging, SSQ-20 Directional Listening (DL)",
+     "language": "en"
+    },
+    {
+     "url": "https://archive.org/stream/ERIC_ED070572/ERIC_ED070572_djvu.txt",
+     "quote": "Operating depth is down to 200 feet.",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "interval_s 5 comes from prc68's summary of a Navy AQA-1 training film (secondary). Dimensions = B-size definition given by Holler for the SSQ-1. ai_lead fields: mass_kg 27 (Holler only says 'unwieldy size and weight'; 60 lb B-size SSQ-1 used as reference), hydrophone depth 61 m is the generic maximum for echo-ranging sonobuoys in a Navy training text (exact SSQ-15 setting not found), rf_channels 16 (ARR-26 receiver), retardation not stated. life_h not found. Source level not found."
+  },
+  {
+   "designation": "AN/SSQ-20",
+   "nickname": "US version of British T.1946",
+   "nation": "US",
+   "kind": "passive_directional",
+   "size_class": "A",
+   "length_m": 0.914,
+   "diameter_m": 0.124,
+   "mass_kg": 10.0,
+   "hydrophone_depths_m": [
+    9.8
+   ],
+   "band_hz": null,
+   "rf_channels": 16,
+   "life_h": [
+    4,
+    4
+   ],
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "No range figure found. Motor-driven hydrophone at 3 rpm with compass gives bearing, 30 deg listening cone; listens mainly for cavitation noise.",
+   "retardation": "parachute",
+   "service_year": 1956,
+   "used_with": "AN/AQA-1 indicator (DL directional-listening mode) with ARR-26; P-2 Neptune. British T1946 used with ARI 5487 (Shackleton); RCN Trackers carried 16 T.1946",
+   "sources": [
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "the AN/SSQ-20, an Americanized version of the British T-1946 directional sonobuoy",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "the U.S. Navy purchased, in the interim, the AN/SSQ-20",
+     "language": "en"
+    },
+    {
+     "url": "https://www.prc68.com/I/SSQ53ASonobuoy.html",
+     "quote": "Directional Listening (DIFAR) 32' depth, electric motor rotates hydrophone at 3 RPM",
+     "language": "en"
+    },
+    {
+     "url": "https://www.prc68.com/I/SSQ53ASonobuoy.html",
+     "quote": "compass providing bearing information, 30 deg listening cone",
+     "language": "en"
+    },
+    {
+     "url": "https://prc68.com/I/Sonobuoy.shtml",
+     "quote": "works with SSQ-15 Range-only (RO) Echo-ranging, SSQ-20 Directional Listening (DL)",
+     "language": "en"
+    },
+    {
+     "url": "https://www.iwm.org.uk/collections/item/object/1060013591",
+     "quote": "this type uses a rotating hydrophone with a narrow beam to locate a target",
+     "language": "en"
+    },
+    {
+     "url": "https://www.iwm.org.uk/collections/item/object/1060013591",
+     "quote": "soluble plugs ensure the devices sink after 4 hours",
+     "language": "en"
+    },
+    {
+     "url": "https://www.iwm.org.uk/collections/item/object/1060013591",
+     "quote": "5487 airborne equipment used for the omnidirectional sonobuoy T1945 or directional sonobuoy T1946",
+     "language": "en"
+    },
+    {
+     "url": "http://jproc.ca/rrp/rrp3/tracker_exterior_features.html",
+     "quote": "RCN Trackers carried a total of 16 air-dropped T.1946 sonobuoys.",
+     "language": "en"
+    },
+    {
+     "url": "https://archive.org/stream/ERIC_ED070572/ERIC_ED070572_djvu.txt",
+     "quote": "transmitting frequency is determined by the heading of a magnetic compass",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "The 32 ft / 3 rpm / 30 deg data are prc68's summary of the AQA-1 training film; that line is labeled 'SSQ-2' but describes the directional-listening (DL) buoy, which the same film lists as the SSQ-20 (verify). life_h 4 = scuttle time (soluble plugs) of the British T1946 per the IWM film record, so it's an upper bound. ai_lead fields: size A (16 T.1946 fit the S2F nacelle tubes that held SSQ-2s), mass_kg 10 (no figure found; WWII AN/CRT-4 directional buoy was 30 lb in a larger case), band_hz unknown, rf_channels 16 (ARR-26), retardation unknown, service_year 1956 (interim buy after SSQ-1 trouble from 1954; prc68 shows 1951). 32 ft = 9.8 m."
+  },
+  {
+   "designation": "AN/SSQ-23",
+   "nickname": "Julie",
+   "nation": "US",
+   "kind": "passive_omni_broadband",
+   "size_class": "A",
+   "length_m": 0.914,
+   "diameter_m": 0.124,
+   "mass_kg": 8.2,
+   "hydrophone_depths_m": [
+    18.3
+   ],
+   "band_hz": [
+    100,
+    3000
+   ],
+   "rf_channels": 16,
+   "life_h": null,
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "No range figure found. Receiver for Julie explosive echo ranging (echo of a practice depth charge or SUS off the submarine); AGC added because Julie charges caused heavy reverberation.",
+   "retardation": "rotochute",
+   "service_year": 1957,
+   "used_with": "Julie: AN/ASA-20 chart analyzer/recorder, ASA-31 Julie control panel; P2V-7 Julie/Jezebel, S-2; replaced by SSQ-41 in 1965",
+   "sources": [
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "In 1957, the AN/SSQ-23 omnidirectional passive sonobuoy",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "was deployed and used for Julie",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "narrowband sonobuoy with a 60-foot deep hydrophone, operating in the 100 to 3000 hertz",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "AGC (Automatic Gain Control) was added to the AN/SSQ-23 sonobuoy",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "replaced both the AN/SSQ-23 Julie sonobuoy and the AN/SSQ-28 Jezebel sonobuoy",
+     "language": "en"
+    },
+    {
+     "url": "https://prc68.com/I/Sonobuoy.shtml",
+     "quote": "Prior art sonobuoys were 3' long, 5\" diameter and weighed 16 to 20 pounds",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "ai_lead fields: size A and dimensions (not stated for SSQ-23; used the same launch tubes as the SSQ-2B it replaced), mass_kg 8.2 (period 16-20 lb figure), rf_channels 16 (first-generation plan), retardation rotochute (era practice; Holler says parachutes replaced rotochutes only with the SSQ-57A, early 1970s). life_h not found. 60 ft = 18.3 m."
+  },
+  {
+   "designation": "AN/SSQ-28",
+   "nickname": "Jezebel",
+   "nation": "US",
+   "kind": "passive_omni_lofar",
+   "size_class": "A",
+   "length_m": 0.914,
+   "diameter_m": 0.124,
+   "mass_kg": 8.6,
+   "hydrophone_depths_m": [
+    29.0
+   ],
+   "band_hz": [
+    10,
+    2500
+   ],
+   "rf_channels": 16,
+   "life_h": null,
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "No range figure found. First true LOFAR sonobuoy, exploiting the low-frequency tonals SOSUS used.",
+   "retardation": "rotochute",
+   "service_year": 1960,
+   "used_with": "AN/AQA-3/4 Jezebel (LOFAR) on P2V-7, S-2; replaced by SSQ-41 in 1965",
+   "sources": [
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "AN/SSQ-28 passive omnidirectional Jezebel-LOFAR sonobuoy",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "began production in 1960",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "operating at frequencies between 10 and 2500 hertz",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "A-size sonobuoy weighing 18 to 20 pounds",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "ceramic hydrophone at a depth of 95 feet",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "had sixteen fixed frequency RF channels",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "introduction of factory-installed water-activated batteries",
+     "language": "en"
+    },
+    {
+     "url": "https://man.fas.org/dod-101/sys/ship/weaps/sonobuoys.htm",
+     "quote": "Most American sonobuoys are A-size length 36 inches, diameter 4 7/8 inches.",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "18-20 lb = 8.2-9.1 kg (8.6 midpoint). First buoy with a quartz-stabilized transmitter; elastic silicone suspension cable; half-wave antenna. ai_lead fields: retardation (era practice), dimensions (A-size standard). life_h not found. 95 ft = 29.0 m."
+  },
+  {
+   "designation": "AN/SSQ-38",
+   "nickname": "",
+   "nation": "US",
+   "kind": "passive_omni_lofar",
+   "size_class": "A",
+   "length_m": 0.914,
+   "diameter_m": 0.124,
+   "mass_kg": 9.0,
+   "hydrophone_depths_m": null,
+   "band_hz": [
+    10,
+    6000
+   ],
+   "rf_channels": 31,
+   "life_h": null,
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "No range figure found.",
+   "retardation": "rotochute",
+   "service_year": 1964,
+   "used_with": "Jezebel/LOFAR systems; still listed (channels 1-31) in the 1976-era NAVAIR 28-SSQ-500-1 channel table",
+   "sources": [
+    {
+     "url": "https://prc68.com/I/Sonobuoy.shtml",
+     "quote": "30 day omni-directional LOFAR (replaced SSQ-28) 10 to 6,000 Hz 31 chan",
+     "language": "en"
+    },
+    {
+     "url": "https://prc68.com/I/Sonobuoy.shtml",
+     "quote": "Channels 41, 41A, 41B, 38, 50, 53, 57, 62 1-31",
+     "language": "en"
+    },
+    {
+     "url": "https://prc68.com/I/Sonobuoy.shtml",
+     "quote": "This is the time frame of NAVAIR 28-SSQ-500-1 (1976).",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "Only source is a terse prc68 table row (year 1964 from the same row). Its '30 day' text is unexplained (possibly not a life figure) and was not used. Not mentioned by Holler, who names the SSQ-41 (1965) as the SSQ-28 replacement. ai_lead fields: size/dimensions, mass_kg 9.0, retardation. Hydrophone depth and life not found."
+  },
+  {
+   "designation": "AN/SSQ-48",
+   "nickname": "Jezebel",
+   "nation": "US",
+   "kind": "passive_omni_lofar",
+   "size_class": "A",
+   "length_m": 0.914,
+   "diameter_m": 0.124,
+   "mass_kg": 8.6,
+   "hydrophone_depths_m": [
+    29.0
+   ],
+   "band_hz": null,
+   "rf_channels": null,
+   "life_h": null,
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "No range figure found.",
+   "retardation": "rotochute",
+   "service_year": 1963,
+   "used_with": "Jezebel (AN/AQA-3/4/5 type LOFAR); superseded by the SSQ-41B",
+   "sources": [
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "The AN/SSQ-48, a Jezebel buoy with a 95-foot-deep hydrophone",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "was also developed in the early 1960s as a successor to the AN/SSQ-28",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "but it was replaced by the AN/SSQ-41B which had a single hydrophone",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "Handbook Operation Instructions Sonobuoy AN/SSQ-48, NAVWEPS 16-30SSQ25-2, 1965.",
+     "language": "en"
+    },
+    {
+     "url": "https://prc68.com/I/Sonobuoy.shtml",
+     "quote": "SSQ-48 replaced by SSQ-41B",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "Thinly documented. Handbook dated 1965 (Holler ref. 53). ai_lead fields: service_year 1963 ('early 1960s'), size/dimensions, mass_kg (as SSQ-28), retardation. band_hz, rf_channels (16 or 31?) and life not found; LOFAR band of the SSQ-28/41 family (10 Hz to a few kHz) is the obvious placeholder."
+  },
+  {
+   "designation": "AN/SSQ-50 (50A/50B)",
+   "nickname": "CASS",
+   "nation": "US",
+   "kind": "active_command",
+   "size_class": "A",
+   "length_m": 0.914,
+   "diameter_m": 0.124,
+   "mass_kg": 17.2,
+   "hydrophone_depths_m": [
+    18.3,
+    457.2
+   ],
+   "band_hz": null,
+   "rf_channels": 31,
+   "life_h": [
+    0.5,
+    1
+   ],
+   "active": {
+    "freq_khz": [
+     6.5,
+     7.5,
+     8.5,
+     9.5
+    ],
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": "command-activated pings over a UHF command link (no free-running ping); range-only; transducer starts at 60 ft and can be commanded down to 1,500 ft; one fixed sonar frequency per buoy"
+   },
+   "detection": "No range figure found.",
+   "retardation": "parachute",
+   "service_year": 1971,
+   "used_with": "P-3 Orion CASS processing (successor DICASS SSQ-62); replaced the SSQ-47",
+   "sources": [
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "In the early 1970s, the AN/SSQ-50 Command Activated Sonobuoy System (CASS) was introduced",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "pinged when commanded through a UHF radio link with the aircraft",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "This was also a range-only A-size sensor",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "initially deployed to a depth of 60 feet",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "commanded to deploy to the deeper depth of 1,500 feet",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "The 38-pound CASS was available in four fixed sonar frequencies",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "in the 6.5 kHz to 9.5 kHz band",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "operated on specific fixed channels within the 31 sonobuoy RF channels",
+     "language": "en"
+    },
+    {
+     "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/anssq-50-cass/overview",
+     "quote": "The SSQ-50A configuration of the system has an operating lifetime of one hour",
+     "language": "en"
+    },
+    {
+     "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/anssq-50-cass/overview",
+     "quote": "SSQ-50B lifetime is 30 minutes.",
+     "language": "en"
+    },
+    {
+     "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/anssq-50-cass/overview",
+     "quote": "Initial production was in 1969.",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "Similar to the CASS in size, weight, and sonar frequency",
+     "language": "en"
+    },
+    {
+     "url": "https://dosits.org/galleries/technology-gallery/locating-objects-by-listening-to-their-sounds/difar",
+     "quote": "four frequencies (6.5 kHz, 7.5 kHz, 8.5 kHz, and 9.5 kHz)",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "38 lb = 17.2 kg. The four discrete frequencies are DICASS values (DOSITS) carried over via Holler's 'similar ... sonar frequency' statement (ai_lead for CASS exactly). service_year 1971 = 'early 1970s' (ai_lead); initial production 1969. ai_lead: retardation parachute (post-rotochute era, not stated). Each frequency 'flavor' used its own transducer and fixed RF channels."
+  },
+  {
+   "designation": "AN/SSQ-41 (41A/41B)",
+   "nickname": "Jezebel (LOFAR)",
+   "nation": "US",
+   "kind": "passive_omni_lofar",
+   "size_class": "A",
+   "length_m": 0.914,
+   "diameter_m": 0.124,
+   "mass_kg": 9.0,
+   "hydrophone_depths_m": [
+    18.3,
+    91.4,
+    304.8
+   ],
+   "band_hz": [
+    10,
+    20000
+   ],
+   "rf_channels": 31,
+   "life_h": [
+    1,
+    8
+   ],
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "No range figure found.",
+   "retardation": "rotochute",
+   "service_year": 1965,
+   "used_with": "AN/AQA-5/AQA-7 LOFAR/Jezebel, ARR-52 receiver; P-3, S-2; also used for Julie in the 1960s; COMPARISON STORE (already in game)",
+   "sources": [
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "In 1965, the A-size AN/SSQ-41, an improved passive, omnidirectional LOFAR (10-6000 hertz) sonobuoy",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "a 4-element shaded line array placed at a depth of either 60 or 300 feet",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "It had 31 fixed RF channels and a quarter-wavelength antenna.",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "AN/SSQ-41B sonobuoys operated in the 10 to 10,000 or 10 to 20,000 hertz band.",
+     "language": "en"
+    },
+    {
+     "url": "http://man.fas.org/dod-101/sys/ship/weaps/an-ssq-41.htm",
+     "quote": "Its omnidirectional hydrophone system operated in a frequency range of 10 Hz to 20 kHz",
+     "language": "en"
+    },
+    {
+     "url": "http://man.fas.org/dod-101/sys/ship/weaps/an-ssq-41.htm",
+     "quote": "at depths between 60 to 1000 feet for periods of 1, 3, or 8 hours",
+     "language": "en"
+    },
+    {
+     "url": "http://man.fas.org/dod-101/sys/ship/weaps/an-ssq-41.htm",
+     "quote": "Operating on one of 31 channels fixed between 163 and 173 MHz",
+     "language": "en"
+    },
+    {
+     "url": "http://man.fas.org/dod-101/sys/ship/weaps/an-ssq-41.htm",
+     "quote": "at an RF power level of 1 Watt",
+     "language": "en"
+    },
+    {
+     "url": "http://man.fas.org/dod-101/sys/ship/weaps/an-ssq-41.htm",
+     "quote": "within 60 seconds at the shallow depth and within 100 seconds at the deep setting",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "requiring the replacement of the rotochute with a parachute, initiated by a wind flap",
+     "language": "en"
+    },
+    {
+     "url": "https://man.fas.org/dod-101/sys/ship/weaps/sonobuoys.htm",
+     "quote": "Most American sonobuoys are A-size length 36 inches, diameter 4 7/8 inches.",
+     "language": "en"
+    },
+    {
+     "url": "https://man.fas.org/dod-101/sys/ship/weaps/sonobuoys.htm",
+     "quote": "will not exceed 39 pounds",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "SSQ-41 (1965): 10-6,000 Hz, 4-element line array at 60 or 300 ft. SSQ-41B: single hydrophone, 10 Hz-10/20 kHz, 60-1,000 ft, 1/3/8 h, 1 W. Depth list = 60, 300 and 1,000 ft. ai_lead fields: mass_kg 9.0 (no published weight found; A-size max is 39 lb, SSQ-28 was 18-20 lb), retardation (rotochute until the SSQ-57A switch per Holler; late SSQ-41B lots may differ)."
+  },
+  {
+   "designation": "AN/SSQ-47 (47A/47B)",
+   "nickname": "Ranger",
+   "nation": "US",
+   "kind": "active_range_only",
+   "size_class": "A",
+   "length_m": 0.914,
+   "diameter_m": 0.124,
+   "mass_kg": 13.6,
+   "hydrophone_depths_m": [
+    18.3,
+    243.8
+   ],
+   "band_hz": null,
+   "rf_channels": 12,
+   "life_h": [
+    0.5,
+    0.5
+   ],
+   "active": {
+    "freq_khz": [
+     13,
+     19
+    ],
+    "interval_s": 10,
+    "source_level_db": null,
+    "modes": "free-running CW pulse every 10 s from water entry; range-only; one of six fixed sonic frequencies per buoy"
+   },
+   "detection": "No range figure found.",
+   "retardation": "parachute",
+   "service_year": 1967,
+   "used_with": "P-3/S-2 range-only active processing; replaced SSQ-15, replaced by SSQ-50; COMPARISON STORE (already in game)",
+   "sources": [
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "the lighter A-size AN/SSQ-47 range-only active sonobuoy",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "produced a free-running continuous wave pulse every ten seconds",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "one of six fixed sonar frequencies in the 13 kHz to19 kHz band",
+     "language": "en"
+    },
+    {
+     "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-47.htm",
+     "quote": "It automatically begins pinging upon water entry",
+     "language": "en"
+    },
+    {
+     "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-47.htm",
+     "quote": "RF power output of 1/4 Watt, depth settings being 60 or 800 feet",
+     "language": "en"
+    },
+    {
+     "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-47.htm",
+     "quote": "with an expected life of 30 minutes",
+     "language": "en"
+    },
+    {
+     "url": "https://prc68.com/I/Sonobuoy.shtml",
+     "quote": "47A, 47B 1 to 12",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "The B-size AN/SSQ-15 was replaced in the late 1960s by the lighter A-size AN/SSQ-47",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "rf_channels 12 = channels 1-12 for SSQ-47A/47B in the 1976-era channel table (prc68). 60/800 ft = 18.3/243.8 m. ai_lead fields: mass_kg 13.6 (~30 lb; no published weight found; sits between SSQ-41B and the 38 lb SSQ-50), service_year 1967 ('late 1960s'), retardation."
+  },
+  {
+   "designation": "Mk 1C passive (T 9003)",
+   "nickname": "Sonics Mk 1C passive",
+   "nation": "UK",
+   "kind": "passive_directional",
+   "size_class": "other",
+   "length_m": 1.524,
+   "diameter_m": 0.229,
+   "mass_kg": 36.3,
+   "hydrophone_depths_m": [
+    18.3,
+    42.7
+   ],
+   "band_hz": null,
+   "rf_channels": 16,
+   "life_h": null,
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "About 5,000 yd (4,570 m) on a Whiskey, Zulu or Foxtrot, depending on temperature/depth profile and background noise. Rule of thumb: 1,000 yd per knot of submarine speed above its propeller cavitation speed (Foxtrot cavitating from 6 kn, running at 11 kn: about 5,000 yd).",
+   "retardation": "parachute",
+   "service_year": 1958,
+   "used_with": "Sonics Mk 1C processing/display; Shackleton MR2/MR3 (Phase 2 update), Nimrod MR1 (bomb bay)",
+   "sources": [
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "A Mk 1C sonobuoy was 5 feet long, 9 inches in diameter, weighed 80 lbs",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "Each sonobuoy was pre-set to one of 16 radio frequencies.",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "Phase 2, incorporated between 1958 and 1961, introduced: Mk 1C sonics",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "Sonics 1C active and passive buoys were large, expensive and usually in short supply",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "they were carried in, and dropped from, the bomb bay",
+     "language": "en"
+    },
+    {
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D1%83%D0%B9",
+     "quote": "Buoy mass was 30 kg, length 1.5 m",
+     "language": "ru"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "The passive sonobuoy (T 9003) detected the noise made by the submarine's propellers.",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "The hydrophone rotated at 3 rpm and thus indicated the bearing.",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "an effective range of about 5,000 yards on a Soviet submarine such as a Whiskey",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "detection range of 1,000 yards per knot of submarine speed above the propeller cavitation speed",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "Sixty feet or 140 feet for the passive buoy",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "Main source: RAF Historical Society Journal 64 (Shackleton and Nimrod veterans' papers). Two operators could each monitor two passive buoys at once. Conflict: Russian Wikipedia (citing Zarubezhnoye Voyennoye Obozreniye 1993) gives Nimrod Mk 1 system buoys T17053/T17054 as 30 kg, 1.5 m; the RAF HS figure (80 lb, 5 ft x 9 in) was used. ai_lead fields: retardation (not stated), service_year 1958 (start of the 1958-61 Phase 2 window). band_hz and life_h not found. 5 ft x 9 in = 1.524 x 0.229 m; 80 lb = 36.3 kg; 60/140 ft = 18.3/42.7 m."
+  },
+  {
+   "designation": "Mk 1C active (T 11514)",
+   "nickname": "Sonics Mk 1C active",
+   "nation": "UK",
+   "kind": "active_range_only",
+   "size_class": "other",
+   "length_m": 1.524,
+   "diameter_m": 0.229,
+   "mass_kg": 36.3,
+   "hydrophone_depths_m": [
+    18.3,
+    54.9
+   ],
+   "band_hz": null,
+   "rf_channels": 16,
+   "life_h": null,
+   "active": {
+    "freq_khz": [
+     20.4,
+     23.0
+    ],
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": "DIRECTIONAL active (range AND bearing): transducer steps 36 deg (10 steps per turn), pings at each step on one of three preset frequencies, then listens"
+   },
+   "detection": "Effective range 2,000-3,000 yd (1,830-2,740 m).",
+   "retardation": "parachute",
+   "service_year": 1958,
+   "used_with": "Sonics Mk 1C; Shackleton MR2/MR3, Nimrod MR1 (bomb bay)",
+   "sources": [
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "A Mk 1C sonobuoy was 5 feet long, 9 inches in diameter, weighed 80 lbs",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "Each sonobuoy was pre-set to one of 16 radio frequencies.",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "Phase 2, incorporated between 1958 and 1961, introduced: Mk 1C sonics",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "Sonics 1C active and passive buoys were large, expensive and usually in short supply",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "they were carried in, and dropped from, the bomb bay",
+     "language": "en"
+    },
+    {
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D1%83%D0%B9",
+     "quote": "Buoy mass was 30 kg, length 1.5 m",
+     "language": "ru"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "The hydrophone/transducer of the active sonobuoy (T 11514) rotated in steps of 36 degrees",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "one of three pre-set frequencies (between 20.4 KHz and 23.0 KHz)",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "Thus the active buoy provided both range and bearing of a target.",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "The active buoy's effective range was 2,000-3,000 yards.",
+     "language": "en"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/afc94d0b-3ea2-4eac-b54b-59641ce19710/downloads/7256d6b4-880a-44e5-9a83-ecc314e65b54/Journal_064.pdf?ver=1774810382294",
+     "quote": "60 feet or 180 feet for the active buoy",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "kind set to active_range_only because the schema has no 'active directional' value; it gives range AND bearing. Each operator could monitor one active buoy at a time. Ping interval and source level not found. Same conflicting Russian mass/length note as the passive buoy. ai_lead: retardation, service_year 1958. 60/180 ft = 18.3/54.9 m. Journal prints the frequencies as '20·4' and '23·0' KHz."
+  },
+  {
+   "designation": "SSQ-981 Barra (UK designation of SSQ-801)",
+   "nickname": "Barra",
+   "nation": "UK",
+   "kind": "passive_directional",
+   "size_class": "A",
+   "length_m": 0.917,
+   "diameter_m": 0.124,
+   "mass_kg": 12.6,
+   "hydrophone_depths_m": [
+    22,
+    130
+   ],
+   "band_hz": [
+    10,
+    2500
+   ],
+   "rf_channels": 99,
+   "life_h": [
+    0.5,
+    4
+   ],
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "No range figure found. 25-hydrophone horizontal planar array gave up to 14 dB array gain and bearings to a couple of degrees; two buoys give a fix.",
+   "retardation": "parachute",
+   "service_year": 1980,
+   "used_with": "Nimrod MR2 with GEC-Marconi AQS-901 (RAF, 1980); RAAF P-3C (1981); later SSQ-981E on Merlin HMA.1",
+   "sources": [
+    {
+     "url": "https://acoustics.asn.au/conference_proceedings/AAS2013/papers/p21.pdf",
+     "quote": "Barra entered operational service with the RAF in mid-1980",
+     "language": "en"
+    },
+    {
+     "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-801-barra/overview",
+     "quote": "Barras in British service are designated SSQ-981.",
+     "language": "en"
+    },
+    {
+     "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "Operating depths 22 or 130 m (73 or 430 ft)",
+     "language": "en"
+    },
+    {
+     "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "Acoustic bandwidth 10 to 2,500 Hz",
+     "language": "en"
+    },
+    {
+     "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "Operating life 0.5, 1, 2, 4 h",
+     "language": "en"
+    },
+    {
+     "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "Operating frequencies 99 channels between 136 and 174.5 MHz",
+     "language": "en"
+    },
+    {
+     "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "Length 917.2 mm 36.11 in Diameter 123.8 mm 4.88 in Weight 8.8 kg",
+     "language": "en"
+    },
+    {
+     "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "30 percent lighter than the original Barra SSQ-801",
+     "language": "en"
+    },
+    {
+     "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "After launch, a parachute is automatically deployed to retard the buoy's descent",
+     "language": "en"
+    },
+    {
+     "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "arrayed equidistantly on five tubular booms that deploy horizontally",
+     "language": "en"
+    },
+    {
+     "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+     "quote": "Operating Depth 22 m, 60 m, or 120 m",
+     "language": "en"
+    },
+    {
+     "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+     "quote": "Operating Life From 1 to 4 hr",
+     "language": "en"
+    },
+    {
+     "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1553",
+     "quote": "25 hydrophones arranged over a large acoustic planar array",
+     "language": "en"
+    },
+    {
+     "url": "https://www.defence.gov.au/news-events/news/2022-12-28/invention-seek-out-enemy-subs",
+     "quote": "the incoming signal was amplified by as much as 14 decibels",
+     "language": "en"
+    },
+    {
+     "url": "https://www.defence.gov.au/news-events/news/2022-12-28/invention-seek-out-enemy-subs",
+     "quote": "could determine the direction of the signal down to a couple of degrees",
+     "language": "en"
+    },
+    {
+     "url": "https://www.baesystems.com/heritage/page/hawker-siddeley-nimrod",
+     "quote": "a new acoustic processor (GEC-Marconi AQS-901)",
+     "language": "en"
+    }
+   ],
+   "status": "sourced",
+   "notes": "Australian design built for both the RAAF (SSQ-801) and the RAF (SSQ-981). Most published figures are for later variants: SSQ-801B (1996: 8.8 kg, 22/130 m, 10-2,500 Hz, 0.5-4 h, 99 ch) and SSQ-981 family (22/60/120 m, 1-4 h, 10 Hz-2 kHz plus a 400 Hz band up to 4.5 kHz, 1 W). ai_lead fields: mass_kg 12.6 for the original 1980 buoy, derived from '801B is 30% lighter' (8.8/0.7); depths, band, life and the 99-channel figure are from later variants. The SSQ-981(V) report's own dimension line (12.8 mm diameter, 9.1 kg = 10 lb) is internally inconsistent and was not used."
+  },
+  {
+   "designation": "RGB-N",
+   "nickname": "Iva (NATO: Crow Egg)",
+   "nation": "USSR",
+   "kind": "passive_omni_broadband",
+   "size_class": "other",
+   "length_m": 2.0,
+   "diameter_m": null,
+   "mass_kg": 45.0,
+   "hydrophone_depths_m": [
+    18
+   ],
+   "band_hz": null,
+   "rf_channels": 18,
+   "life_h": [
+    8,
+    24
+   ],
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "No range figure found. Receiver for buoy signals on Ka-27 (Pakhra, same 49 MHz band): 36-40 km at 100 m altitude, 90-115 km at 1,000 m.",
+   "retardation": "parachute",
+   "service_year": 1955,
+   "used_with": "'Baku' system with SPARU-55 receiver (49.2-53.4 MHz, 18 channels); Be-6PLO, Be-12, Ka-15, Ka-25PL, Mi-4M, Mi-14PL; later Ka-27 A-100 Pakhra",
+   "sources": [
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "RGB 'Iva'. 'Baku' system. 1955",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "a set of 18 non-directional passive buoys RGB-N ('Iva')",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "transmitters used fixed frequencies in the 49.2-53.4 MHz band",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "The considerable weight of the RGB-N buoy, 45 kg, was its main drawback",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "its length reached 2,000 mm, and the hydrophone went down only 18 m",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "low descent rate of 10 m/s led to considerable wind drift",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "Standby mode lasted up to one day; continuous radiation mode up to 8 h",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "scuttling time could be set from 0.5 to 24 h",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "2 W, versus 7.5 for RGB-N buoys",
+     "language": "ru"
+    },
+    {
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-25",
+     "quote": "Two types of droppable buoys were used: RGB-N 'Iva' and RGB-NM 'Chinara'",
+     "language": "ru"
+    },
+    {
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-25",
+     "quote": "SPARU-55: VHF receiver, 49.2-53.4 MHz, stepping over 18 fixed frequencies",
+     "language": "ru"
+    },
+    {
+     "url": "https://ruslet.webnode.cz/prilohy/zapadni-kody/avionika",
+     "quote": "Crow Egg: RGB-N Iva; Be-6PLO, Be-12, Ka-15, Ka-25PL, Mi-4M, Mi-14PL",
+     "language": "cs"
+    },
+    {
+     "url": "https://www.airwar.ru/enc/sh/ka27.html",
+     "quote": "buoy signal reception 36-40 km at 100 m altitude, 90-115 km at 1000 m",
+     "language": "ru"
+    }
+   ],
+   "status": "sourced",
+   "notes": "Core figures come from a detailed post by a Soviet naval aviation veteran on the otvaga2004 forum (secondary; verify if possible). Vacuum-tube electronics; 7.5 W transmitter; dry IT-6 battery of 12.2 kg; clockwork scuttle timer. The '18 m' depth is quoted as a drawback. ai_lead: retardation parachute (implied by the 10 m/s descent). Diameter, acoustic band and detection range not found."
+  },
+  {
+   "designation": "RGB-NM",
+   "nickname": "Chinara (NATO: Rook Egg)",
+   "nation": "USSR",
+   "kind": "passive_omni_broadband",
+   "size_class": "other",
+   "length_m": null,
+   "diameter_m": null,
+   "mass_kg": null,
+   "hydrophone_depths_m": [
+    20
+   ],
+   "band_hz": null,
+   "rf_channels": 18,
+   "life_h": [
+    1,
+    6
+   ],
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "About 1,800 m against a Project 641 (Foxtrot) at 6 kn in the first (most favorable) hydrology type. Buoy signal reception (Ka-27 Pakhra) 36-40 km at 100 m altitude, 90-115 km at 1,000 m.",
+   "retardation": "parachute",
+   "service_year": 1961,
+   "used_with": "'Baku' (SPARU-55) and A-100 Pakhra receivers; Be-12, Be-12N, Ka-25PL (36 in two KD1-25Ch cassettes of 18), Ka-27 (36 in search fit), Mi-4M, Mi-14PL",
+   "sources": [
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "RGB-NM 'Chinara', 1961",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "standby mode up to 6 h, continuous radiation mode up to one hour",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "battery needed 1.5-2 min after splashdown to become operational",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "limited hydrophone cable length (20 m)",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "Range against Project 641 at 6 knots, first type: 1800 m",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "Failure rate reached 25%.",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "On the Chinara there is a parachute on top",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "2 W, versus 7.5 for RGB-N buoys",
+     "language": "ru"
+    },
+    {
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-25",
+     "quote": "two KD1-25Ch cassettes with 36 RGB-NM or RGB-NM-1 buoys (18 per cassette)",
+     "language": "ru"
+    },
+    {
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-25",
+     "quote": "SPARU-55: VHF receiver, 49.2-53.4 MHz, stepping over 18 fixed frequencies",
+     "language": "ru"
+    },
+    {
+     "url": "https://www.airwar.ru/enc/sh/ka27.html",
+     "quote": "'Pakhra' direction finder operates in the 49.2-53.45 MHz band",
+     "language": "ru"
+    },
+    {
+     "url": "https://www.airwar.ru/enc/sh/ka27.html",
+     "quote": "search variant carries 36 RGB-NM or RGB-NM-1 sonobuoys",
+     "language": "ru"
+    },
+    {
+     "url": "https://ruslet.webnode.cz/prilohy/zapadni-kody/avionika",
+     "quote": "Rook Egg: RGB-NM Chinara; Be-12, Be-12N, Ka-25PL, Ka-27, Mi-4M, Mi-14PL",
+     "language": "cs"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "RGB-NM-1 ('Zheton') 1973; hydrophone depth adjustable 20, 40, 100 m",
+     "language": "ru"
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "first type, hydrophone 100 m: Sturgeon at 8 knots, 800 m reliably",
+     "language": "ru"
+    }
+   ],
+   "status": "sourced",
+   "notes": "Water-activated battery; transmitter ran continuously for 4-5 min after splashdown as a function check; 2 W transmitter (vs 7.5 W on RGB-N) gave shorter radio range. rf_channels 18 = channel count of the SPARU-55 / Pakhra receivers (18 indicator lamps on Pakhra). Follow-on RGB-NM-1 'Zheton' (1973): lower-frequency band, longer range, depths 20/40/100 m, three sensitivity settings, about 800 m vs Sturgeon at 8 kn (possible extra store). Mass, length, diameter and acoustic band not found."
+  },
+  {
+   "designation": "RGB-2",
+   "nickname": "Berkut set (NATO: Snipe Egg 2)",
+   "nation": "USSR",
+   "kind": "passive_directional",
+   "size_class": "other",
+   "length_m": null,
+   "diameter_m": null,
+   "mass_kg": 47.0,
+   "hydrophone_depths_m": [
+    25
+   ],
+   "band_hz": null,
+   "rf_channels": null,
+   "life_h": [
+    0.67,
+    0.75
+   ],
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "2 km (museum data plate); 'not less than RGB-1', whose state-trial range was 1,500-2,000 m vs a diesel sub at 6-8 kn in sea state 1-2 (Black Sea), 1.5-2x more in the Barents Sea. Il-38 passive directional audio-band buoys: up to 2 km.",
+   "retardation": "parachute",
+   "service_year": 1969,
+   "used_with": "'Berkut' search-sighting system: Il-38 (10 per load), Tu-142, Be-12N (10 carried)",
+   "sources": [
+    {
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D1%83%D0%B9",
+     "quote": "RGB-2 is passive, directional; it determines the magnetic bearing of the noise source",
+     "language": "ru"
+    },
+    {
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D1%83%D0%B9",
+     "quote": "horizontal beam width about 15 deg, rotated by an electric motor at 8 rpm",
+     "language": "ru"
+    },
+    {
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D1%83%D0%B9",
+     "quote": "operating time 40-45 min",
+     "language": "ru"
+    },
+    {
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D1%83%D0%B9",
+     "quote": "The set includes 10 buoys weighing 40 kg each",
+     "language": "ru"
+    },
+    {
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D1%83%D0%B9",
+     "quote": "RGB-2 is used from Il-38 and Tu-142 aircraft.",
+     "language": "ru"
+    },
+    {
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D1%83%D0%B9",
+     "quote": "Submarine noise reception range is not less than that of RGB-1",
+     "language": "ru"
+    },
+    {
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D1%83%D0%B9",
+     "quote": "diesel submarine at 6-8 knots ... detection range 1500-2000 m",
+     "language": "ru"
+    },
+    {
+     "url": "https://www.fotopetropavlovsk.ru/2010/08/15/rgb-2/",
+     "quote": "acoustic antenna height [depth]: 25 m",
+     "language": "ru"
+    },
+    {
+     "url": "https://www.fotopetropavlovsk.ru/2010/08/15/rgb-2/",
+     "quote": "submarine detection range: 2 km",
+     "language": "ru"
+    },
+    {
+     "url": "https://www.fotopetropavlovsk.ru/2010/08/15/rgb-2/",
+     "quote": "operating time at least 40 min; readiness time at most 30 s",
+     "language": "ru"
+    },
+    {
+     "url": "https://www.fotopetropavlovsk.ru/2010/08/15/rgb-2/",
+     "quote": "mass: 47 kg",
+     "language": "ru"
+    },
+    {
+     "url": "https://www.fotopetropavlovsk.ru/2010/08/15/rgb-2/",
+     "quote": "drop altitude: 200-2000 m; release speed up to 700 km/h",
+     "language": "ru"
+    },
+    {
+     "url": "https://www.fotopetropavlovsk.ru/2010/08/15/rgb-2/",
+     "quote": "water-entry speed: 17 m/s; communication range (aircraft-buoy): 40 km",
+     "language": "ru"
+    },
+    {
+     "url": "http://xn--80aafy5bs.xn--p1ai/aviamuseum/aviatsiya/sssr/morskaya-aviatsiya-2/morskaya-aviatsiya-1950-g-1991-g/patrulnyj-protivolodochnyj-samolet-il-38",
+     "quote": "on Il-38, passive directional audio-band buoys with range up to 2 km",
+     "language": "ru"
+    },
+    {
+     "url": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/g-m-berjev/be-12n-mail-",
+     "quote": "Be-12N usually had 10 RGB-2 buoys, running time 40-45 minutes",
+     "language": "cs"
+    },
+    {
+     "url": "https://aviadejavu.ru/Site/Crafts/Craft20461.htm",
+     "quote": "17 January 1969 the Il-38 with the Berkut system entered service",
+     "language": "ru"
+    }
+   ],
+   "status": "sourced",
+   "notes": "Mass conflict: 47 kg on the Kamchatka museum data plate vs 40 kg in Russian Wikipedia (set of 10, 1970 price 4,600 rub each). Bearing data sent as 0.2-0.3 s 'target' pulses; single receive-transmit mode. Museum plate says sea state up to 5. 25 m is the plate's 'acoustic antenna height', read as hydrophone depth (verify). ai_lead: retardation parachute (17 m/s water entry implies a chute). Dimensions, acoustic band and RF channel count not found (Berkut used 24 channels for RGB-1)."
+  },
+  {
+   "designation": "RGB-16",
+   "nickname": "",
+   "nation": "USSR",
+   "kind": "passive_omni_lofar",
+   "size_class": "other",
+   "length_m": null,
+   "diameter_m": null,
+   "mass_kg": 9.5,
+   "hydrophone_depths_m": null,
+   "band_hz": [
+    2,
+    5000
+   ],
+   "rf_channels": 64,
+   "life_h": null,
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "In comparable conditions its detection range is 'several times' that of RGB-1 (RGB-1: 1,500-2,000 m vs a diesel sub at 6-8 kn). Lower self-noise around 30 Hz, where Western submarine tonals concentrate.",
+   "retardation": "parachute",
+   "service_year": 1986,
+   "used_with": "Tu-142MZ 'Zarechye' (parallel processing of 8 RGB-16); Il-38 'Izumrud' upgrade with 68-channel 'Volkhov' receiver (about 12 aircraft)",
+   "sources": [
+    {
+     "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+     "quote": "A passive broadband (2 to 5000 Hz) buoy RGB-16 was developed",
+     "language": "ru"
+    },
+    {
+     "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+     "quote": "RGB-16 frequency set increased from 24 used in Korshun to 64",
+     "language": "ru"
+    },
+    {
+     "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+     "quote": "replacing RGB-75 and RGB-15 with one unified buoy was decided after 1984 tests",
+     "language": "ru"
+    },
+    {
+     "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+     "quote": "parallel processing of information from 8 RGB-16",
+     "language": "ru"
+    },
+    {
+     "url": "http://xn--80aafy5bs.xn--p1ai/aviamuseum/aviatsiya/sssr/morskaya-aviatsiya-2/morskaya-aviatsiya-1950-g-1991-g/patrulnyj-protivolodochnyj-samolet-il-38",
+     "quote": "RGB-16 is a passive broadband buoy (5 to 6000 Hz)",
+     "language": "ru"
+    },
+    {
+     "url": "http://xn--80aafy5bs.xn--p1ai/aviamuseum/aviatsiya/sssr/morskaya-aviatsiya-2/morskaya-aviatsiya-1950-g-1991-g/patrulnyj-protivolodochnyj-samolet-il-38",
+     "quote": "their flight-and-sea trials were completed back in 1984",
+     "language": "ru"
+    },
+    {
+     "url": "http://xn--80aafy5bs.xn--p1ai/aviamuseum/aviatsiya/sssr/morskaya-aviatsiya-2/morskaya-aviatsiya-1950-g-1991-g/patrulnyj-protivolodochnyj-samolet-il-38",
+     "quote": "RGB-16 submarine detection range exceeds that of RGB-1 several times",
+     "language": "ru"
+    },
+    {
+     "url": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/a-n-tupolev/tu-142mz-bear-f-mod-4",
+     "quote": "non-directional passive buoys RGB-16 with a mass of 9.5 kg",
+     "language": "cs"
+    },
+    {
+     "url": "https://hydrodevices.kiev.ua/ru/asw-aircraft-airplanes/23-il-38",
+     "quote": "About 12 aircraft were modernized to use the more modern RGB-16 buoys",
+     "language": "ru"
+    }
+   ],
+   "status": "sourced",
+   "notes": "Band conflict: 2-5,000 Hz (airwar.ru; printed 'Tc', a typo for Hz) vs 5-6,000 Hz (Russian aviation Il-38 article). airwar.ru lists an 'RGB-16-2' variant in the Tu-142M3 armament line. ai_lead: service_year 1986 (trials done 1984; Tu-142MZ state trials Apr 1985-1986), retardation. Depth, life and dimensions not found."
+  },
+  {
+   "designation": "RGB-26",
+   "nickname": "",
+   "nation": "USSR",
+   "kind": "passive_directional",
+   "size_class": "other",
+   "length_m": null,
+   "diameter_m": null,
+   "mass_kg": 13.9,
+   "hydrophone_depths_m": null,
+   "band_hz": null,
+   "rf_channels": null,
+   "life_h": null,
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": ""
+   },
+   "detection": "No range figure found. Low-frequency directional buoy for passive tracking with bearings on discrete (tonal) noise components.",
+   "retardation": "parachute",
+   "service_year": 1987,
+   "used_with": "Tu-142MZ 'Zarechye' (replaced the RGB-25 of the Korshun system)",
+   "sources": [
+    {
+     "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+     "quote": "Passive low-audio RGB-26 replaced the not very successful audio-band RGB-25",
+     "language": "ru"
+    },
+    {
+     "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+     "quote": "passive tracking with bearings on discrete noise components",
+     "language": "ru"
+    },
+    {
+     "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+     "quote": "passive directional RGB-26 buoys stubbornly would not measure bearing",
+     "language": "ru"
+    },
+    {
+     "url": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/a-n-tupolev/tu-142mz-bear-f-mod-4",
+     "quote": "passive buoys RGB-26 with a mass of 13.9 kg",
+     "language": "cs"
+    }
+   ],
+   "status": "sourced",
+   "notes": "ruslet labels RGB-26 'non-directional', but airwar.ru calls it directional and describes bearing trials, so passive_directional was used. Bearing problems in Tu-142MZ state trials (1985-86) moved it to a second test stage. ai_lead: service_year 1987, retardation. Depth, band, life, channels and dimensions not found."
+  },
+  {
+   "designation": "RGB-36",
+   "nickname": "",
+   "nation": "USSR",
+   "kind": "active_range_only",
+   "size_class": "other",
+   "length_m": null,
+   "diameter_m": null,
+   "mass_kg": 58.0,
+   "hydrophone_depths_m": null,
+   "band_hz": null,
+   "rf_channels": null,
+   "life_h": null,
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": "DIRECTIONAL active: simultaneous range, bearing and submarine radial speed (Doppler); ruslet also calls it passive/active"
+   },
+   "detection": "No range figure found.",
+   "retardation": "parachute",
+   "service_year": 1986,
+   "used_with": "Tu-142MZ 'Zarechye'",
+   "sources": [
+    {
+     "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+     "quote": "active directional buoy RGB-36, giving submarine radial speed, range and bearing simultaneously",
+     "language": "ru"
+    },
+    {
+     "url": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/a-n-tupolev/tu-142mz-bear-f-mod-4",
+     "quote": "directional passive/active buoys RGB-36 with a mass of 58 kg",
+     "language": "cs"
+    }
+   ],
+   "status": "sourced",
+   "notes": "kind set to active_range_only for lack of an 'active directional' value; it gives range AND bearing. Whether it pings on command (like the Berkut RGB-3) is not stated. ai_lead: service_year 1986 (part of the first Zarechye test stage, 1985-86), retardation. All other figures not found."
+  },
+  {
+   "designation": "Julie explosive echo-ranging charges (SUS Mk 61; Mk 15 Mod 12 practice depth charge; Mk 64 practice SUS)",
+   "nickname": "Julie charges / SUS",
+   "nation": "US",
+   "kind": "explosive_source",
+   "size_class": "other",
+   "length_m": null,
+   "diameter_m": null,
+   "mass_kg": null,
+   "hydrophone_depths_m": [
+    18
+   ],
+   "band_hz": null,
+   "rf_channels": null,
+   "life_h": null,
+   "active": {
+    "freq_khz": null,
+    "interval_s": null,
+    "source_level_db": null,
+    "modes": "single broadband explosive pulse dropped near passive buoys (SSQ-2B, SSQ-23, later SSQ-41); one charge per 'ping'"
+   },
+   "detection": "Not a sensor. Range depends on the receiving buoys. Ref.: a 0.82 kg SUS fired at 18.3 m gives a bubble pulse at ~0.12 s (about 8 Hz bubble frequency).",
+   "retardation": null,
+   "service_year": 1956,
+   "used_with": "Julie (AN/ASA-20, ASA-31); S2F carried 15 SUS; P2V-7, P-3",
+   "sources": [
+    {
+     "url": "https://prc68.com/I/Sonobuoy.shtml",
+     "quote": "explosion of a couple of pounds of TNT using either the Mk-15 (Mod-12) or Mk-61",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "A small explosion from a practice depth charge could be set off near the sonobuoy",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "Julie was introduced into the Fleet in 1956",
+     "language": "en"
+    },
+    {
+     "url": "https://www.navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "air crew explosive-handling safety problems, led to the cancellation of Julie",
+     "language": "en"
+    },
+    {
+     "url": "https://acousticstoday.org/wp-content/uploads/2023/02/The-Sound-from-Underwater-Explosions-David-R.-DallOsto-Peter-H.-Dahl-and-N.-Ross-Chapman.pdf",
+     "quote": "a practice charge (Mk64) only contains 31 g of HE in its fuse",
+     "language": "en"
+    },
+    {
+     "url": "https://acousticstoday.org/wp-content/uploads/2023/02/The-Sound-from-Underwater-Explosions-David-R.-DallOsto-Peter-H.-Dahl-and-N.-Ross-Chapman.pdf",
+     "quote": "The practice SUS charge, which detonated at an 18-m depth",
+     "language": "en"
+    },
+    {
+     "url": "https://acousticstoday.org/wp-content/uploads/2023/02/The-Sound-from-Underwater-Explosions-David-R.-DallOsto-Peter-H.-Dahl-and-N.-Ross-Chapman.pdf",
+     "quote": "A typical operational SUS charge (Mk82) contains 0.82 kg of HE explosive",
+     "language": "en"
+    },
+    {
+     "url": "https://acousticstoday.org/wp-content/uploads/2023/02/The-Sound-from-Underwater-Explosions-David-R.-DallOsto-Peter-H.-Dahl-and-N.-Ross-Chapman.pdf",
+     "quote": "detonated 5 times deeper than the practice charge",
+     "language": "en"
+    },
+    {
+     "url": "https://dosits.org/glossary/sus-signal-underwater-sound",
+     "quote": "consists of 0.82-kg (1.8-lb) of TNT explosive material",
+     "language": "en"
+    },
+    {
+     "url": "https://dosits.org/galleries/technology-gallery/basic-technology/explosive-sound-sources",
+     "quote": "about 0.12 seconds, giving a bubble frequency of about 8 Hz",
+     "language": "en"
+    },
+    {
+     "url": "https://www.historyofwar.org/articles/weapons_grumman_S2F_S2_tracker.html",
+     "quote": "They also carried fifteen SUS (signal-underwater-sound) devices, small explosive charges",
+     "language": "en"
+    },
+    {
+     "url": "https://www.rumaniamilitary.ro/fara-echipaj-5-sunetul-linistii-partea-v",
+     "quote": "practice depth charge (they had about 1 kg of explosive)",
+     "language": "ro"
+    }
+   ],
+   "status": "sourced",
+   "notes": "Brief entry as requested. hydrophone_depths_m holds the practice SUS (Mk 64) detonation depth, 18 m; the operational Mk 82 SUS goes off about 5x deeper (~90 m). Mk 82 is a later operational SUS cited for scale, not a Julie charge. The Mk 61's own charge weight, depth setting, mass and dimensions were not found ('a couple of pounds of TNT' per prc68). Holler: Julie was later dropped partly because crews had to handle explosives."
+  }
+ ],
+ "searched": [
+  "Holler, 'The Evolution of the Sonobuoy from World War II to the Cold War' (US Navy JUA 2014; navairdevcen.org PDF / DTIC ADA597432 full text on archive.org)",
+  "prc68.com Sonobuoy page (table of sonobuoys, channel plans, Julie/SUS) and SSQ-53A page (AQA-1 film notes)",
+  "jproc.ca: AN/SSQ-2 (Neptune/Avenger) pages, Tracker exterior features, Argus equipment page",
+  "FAS/GlobalSecurity: AN/SSQ-41, AN/SSQ-47, AN/SSQ-57 pages; Navy Consolidated Sonobuoys NTSP (1998)",
+  "Military Periscope (public summaries): AN/SSQ-50 CASS, AN/SSQ-41B, SSQ-801 Barra",
+  "Forecast International archived reports: SSQ-801 Barra, SSQ-981(V), SSQ-110, SSQ-77",
+  "RAF Historical Society Journal 64 (Shackleton/Nimrod sonics, Mk 1C)",
+  "IWM film record 'The British Directional Sonobuoy' (T1945/T1946)",
+  "DST / defence.gov.au Barra history; Acoustics 2013 (AAS) Australian sonar paper; BAE Systems Nimrod heritage",
+  "Russian Wikipedia: Gidroakusticheskiy buy (RGB-1/2/3), Ka-25, Ka-27, Julie",
+  "airwar.ru: Ka-27PL, Tu-142M3 (Zarechye: RGB-16/26/36)",
+  "ruslet.webnode.cz: NATO codes (avionika), Be-12N, Tu-142MZ",
+  "otvaga2004.mybb.ru thread 'Aviation means of searching underwater objects' (page 1)",
+  "Russian aviation site Il-38 article (RGB-16, Izumrud); hydrodevices.kiev.ua Il-38; aviadejavu Il-38; fotopetropavlovsk.ru RGB-2 display",
+  "Acoustics Today 2023 SUS article; DOSITS SUS pages; historyofwar.org S2F; rumaniamilitary.ro Julie/Jezebel article; ERIC 'Introduction to Sonar' Navy training course",
+  "Searched (no specs found): RGB-56, RGB-64, SSQ-41B/47B weights, SSQ-38 details, Mk 1C designation pages",
+  "Attempted but unreachable: DTIC AD0849291 (SSQ-41 report, bot block), archived sparton.com/buoys.htm (timeout), Ultra 'History of Sonobuoys' PDF (DNS error)"
+ ],
+ "not_found": [
+  "RGB-56: no source found under this designation (Russian/Czech/English searches); may not exist or may be confused with RGB-55/55A of the Korshun system",
+  "RGB-64: no source found under this designation; nearest real items are RGB-16's 64-channel frequency set and the Korshun-era RGB-15/25/55/75",
+  "AN/SSQ-2A: no figures distinct from SSQ-2/2B",
+  "Published weights for AN/SSQ-41/41B and AN/SSQ-47/47B (mass values in the file are estimates)",
+  "Operating life of SSQ-15, SSQ-23, SSQ-28, SSQ-38, SSQ-48; Mk 1C life",
+  "Exact SSQ-15, SSQ-20 and SSQ-1 masses/retardation and SSQ-20 acoustic band",
+  "Acoustic source levels for every active buoy (SSQ-15, SSQ-47, SSQ-50, Mk 1C active, RGB-36)",
+  "RGB-N diameter; RGB-NM mass and dimensions; RGB-2 dimensions and RF channels",
+  "RGB-16/26/36 hydrophone depths, life, dimensions; RGB-26/36 bands and channels",
+  "SSQ-48 band and RF channels; SSQ-38 depth, life and meaning of prc68's '30 day'",
+  "SUS Mk 61 charge weight, detonation depth, mass and dimensions",
+  "Detection range figures for SSQ-1, SSQ-20, SSQ-23, SSQ-28, SSQ-38, SSQ-41, SSQ-47, SSQ-48, SSQ-50, RGB-N, RGB-26, RGB-36 and Barra"
+ ]
+}

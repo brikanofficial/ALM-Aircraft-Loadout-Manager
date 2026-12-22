@@ -1,0 +1,11 @@
+kind	category	family	designation	country	stores	workbook	sheet	page_row	round1	basis	question
+designer_dates	Air-to-air missiles	AIM-7	AIM-7C	United States		01	AIM-7	3	no	SIPRI deliveries only	
+designer_dates	Air-to-air missiles	AIM-9	AIM-9JULI	Germany	spa_aim-9juli	01	AIM-9	87	yes	master row, not the designer's	
+designer_dates	Air-to-air missiles	AIM-9	AIM-9L/I	United States	ger_aim-9l-i	01	AIM-9	120	no	master row, not the designer's	
+designer_dates	Air-to-air missiles	PL-15	PL-15E	China		01	PL-15	5	no	SIPRI deliveries only	
+designer_dates	Air-to-air missiles	PL-5	PL-5E	China		01	PL-5	8	no	SIPRI deliveries only	
+designer_dates	Air-to-surface missiles	AGM-45	AGM-45A	United States		02	AGM-45	3	no	SIPRI deliveries only	
+designer_dates	Air-to-surface missiles	AGM-84	AGM-84H	United States		02	AGM-84	9	no	SIPRI deliveries only	
+designer_dates	Air-to-surface missiles	AGM-88	AGM-88F	United States		02	AGM-88	29	no	SIPRI deliveries only	
+designer_dates	Air-to-surface missiles	Brimstone	Brimstone-2	United Kingdom		02	Brimstone	9	no	SIPRI deliveries only	
+designer_dates	Air-to-surface missiles	Kh-31	Kh-31A1	Soviet Union / Russia		02	Kh-31	5	no	SIPRI deliveries only	

@@ -1,0 +1,1954 @@
+[
+ {
+  "family": "RGB-1",
+  "unlettered_is": "first model (also the family name)",
+  "first_model": {
+   "designation": "RGB-1",
+   "service_year": 1969,
+   "end_year": null,
+   "basis": "Buoy of the Berkut search-and-targeting system, accepted into Soviet Naval Aviation service with the Il-38 on 17 January 1969; RGB-1A is a later improved version.",
+   "sources": [
+    {
+     "url": "http://www.airwar.ru/enc/sea/il38.html",
+     "quote": "с поисково-прицельной системой \"Беркут\" был принят на вооружение авиации ВМФ 17 января 1969 г.",
+     "language": "ru",
+     "translation": "with the Berkut search-and-targeting system it was accepted into naval aviation service on 17 January 1969"
+    },
+    {
+     "url": "https://military.wikireading.ru/33957",
+     "quote": "Для поиска ПА предназначены три типа различных по назначению буев: пассивные ненаправленные – РГБ-1; пассивные направленные – РГБ-2; пассивно-активные направленные – РГБ-3.",
+     "language": "ru",
+     "translation": "Three buoy types are intended for submarine search: passive non-directional RGB-1, passive directional RGB-2, passive-active directional RGB-3."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "RGB-1",
+    "service_year": 1969,
+    "end_year": null,
+    "what_differs": "Original Berkut passive omni buoy: string of five hydrophones lowered to 35 or 70 m; standby (auto-start) life 2.5-3 h; 14 kg.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "http://www.airwar.ru/enc/sea/il38.html",
+      "quote": "с поисково-прицельной системой \"Беркут\" был принят на вооружение авиации ВМФ 17 января 1969 г.",
+      "language": "ru",
+      "translation": "with the Berkut search-and-targeting system it was accepted into naval aviation service on 17 January 1969"
+     },
+     {
+      "url": "https://xn--80aafy5bs.xn--p1ai/aviamuseum/aviatsiya/sssr/morskaya-aviatsiya-2/morskaya-aviatsiya-1950-g-1991-g/patrulnyj-protivolodochnyj-samolet-il-38",
+      "quote": "В момент приводнения отделяется парашют, акустическая система заглубляется на 35 (70) м.",
+      "language": "ru",
+      "translation": "At splashdown the parachute separates and the acoustic system is lowered to 35 (70) m."
+     },
+     {
+      "url": "https://encyclopaedia-russia.ru/vooruzheniya/samolyoty/tu-142/",
+      "quote": "Вес РГБ-1 — 14 кг.",
+      "language": "ru",
+      "translation": "RGB-1 weight: 14 kg."
+     },
+     {
+      "url": "https://military.wikireading.ru/33957",
+      "quote": "Продолжительность работы буя в дежурном режиме – до 2,5 – 3 ч.",
+      "language": "ru",
+      "translation": "The buoy works in standby mode for up to 2.5-3 h."
+     }
+    ]
+   },
+   {
+    "designation": "RGB-1A",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead",
+    "year_lead": "No own date found. airwar lists RGB-1A among the Berkut buoys usable by Korshun-K (Tu-142M accepted 6 Dec 1980), so 1980 at the latest; metaljournal instead says Korshun-K could use 'serial RGB-1A' only after the later Tu-142MZ modernization (accepted 1993). Conflict.",
+    "what_differs": "Improved RGB-1 (difference not described in any source found). 2012 display plate: 15 kg (vs 14), cable 35-70 m, 2.5 h continuous work, 45 min transmitting, scuttles at 3 h, 40 km link, set of 24. Shown with both the Tu-142M3 and the Il-38; a 2025 find off Wales was attributed to RGB-1A by an analyst. Russian Il-38s carry RGB-1A in containers of 18, typically eight containers (Air International 2014).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://www.airwar.ru/enc/sea/tu142m.html",
+      "quote": "Кроме того, могут применяться буи РГБ-1А, РГБ-2, РГБ-3 системы \"Беркут\".",
+      "language": "ru",
+      "translation": "In addition, the RGB-1A, RGB-2 and RGB-3 buoys of the Berkut system can be used [by Korshun]."
+     },
+     {
+      "url": "https://www.metaljournal.com.ua/tu-142-avia",
+      "quote": "стало возможным применение серийных буев РГБ-1А и РГБ-2 системы “Беркут”, РГБ-16 и 26 системы \"Нашатырь-Нефрит\". Самолет стал называться Ту-142МЗ",
+      "language": "ru",
+      "translation": "it became possible to use serial RGB-1A and RGB-2 buoys of the Berkut system and RGB-16 and 26 of Nashatyr-Nefrit. The aircraft became the Tu-142MZ"
+     },
+     {
+      "url": "https://bulat-dragon.livejournal.com/75551.html",
+      "quote": "РГБ-1А ... длина кабеля = 35-70 м, ... время непрерывной работы = 2,5 ч, время работы на излучение = 45 мин.",
+      "language": "ru",
+      "translation": "RGB-1A ... cable 35-70 m, ... continuous work 2.5 h, transmitting time 45 min (Pacific Fleet aviation exhibition plate, Knevichi, 9 Apr 2012; repost at avsem.livejournal.com/3790.html)"
+     },
+     {
+      "url": "https://bulat-dragon.livejournal.com/75551.html",
+      "quote": "время самоликвидации = 3 ч, дальность связи = 40 км, высота сброса = 200-2000 м, масса = 15 кг",
+      "language": "ru",
+      "translation": "self-scuttling time 3 h, link range 40 km, drop altitude 200-2000 m, mass 15 kg"
+     },
+     {
+      "url": "https://tsn.ua/svit/dayvery-znayshly-rosiyskyy-shpyhunskyy-prystriy-bilia-uzberezzia-velsu-shcho-vidomo-2963771.html",
+      "quote": "підірваний російський гідроакустичний буй РГБ-1А. Це модель, яку зазвичай скидають з патрульних літаків Ту-142М.",
+      "language": "uk",
+      "translation": "a blown-up Russian RGB-1A sonobuoy. This model is usually dropped from Tu-142M patrol aircraft (analyst attribution, BBC via TSN, Nov 2025)."
+     },
+     {
+      "url": "https://aviadejavu.ru/Site/Arts/Art10200.htm",
+      "quote": "An Il-38 from Russian Naval Aviation's Ostrov evaluation and crew conversion centre with 18 RGB-1A sonobuoys beside it. Typically, the airplane takes eight such containers.",
+      "language": "en",
+      "translation": "(Air International, Sept 2014, Butowski, photo caption)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "wp_rgb-1",
+    "best_match": "RGB-1",
+    "why": "Name RGB-1 and 14 kg match the original Berkut buoy (RGB-1A is 15 kg); life 2700 s equals the sourced 45 min transmitting time; depth 100 ft is not sourced (35/70 m real). File has no year.",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "RGB-1",
+    "store_id": "alm_rgb-1",
+    "name": "RGB-1",
+    "nick": "Basic Search",
+    "alias_of": "wp_rgb-1",
+    "set": {
+     "FOCDate": 1969,
+     "Mass_kg": 14,
+     "Depth_m": [
+      35,
+      70
+     ]
+    },
+    "sources": [
+     "http://www.airwar.ru/enc/sea/il38.html",
+     "https://encyclopaedia-russia.ru/vooruzheniya/samolyoty/tu-142/",
+     "https://xn--80aafy5bs.xn--p1ai/aviamuseum/aviatsiya/sssr/morskaya-aviatsiya-2/morskaya-aviatsiya-1950-g-1991-g/patrulnyj-protivolodochnyj-samolet-il-38"
+    ],
+    "notes": "Life left as file (2700 s = sourced 45 min transmit time); standby life 2.5-3 h is a game-mechanics choice."
+   },
+   {
+    "variant": "RGB-1A",
+    "store_id": "alm_rgb-1a",
+    "name": "RGB-1A",
+    "nick": "Basic Search",
+    "alias_of": "wp_rgb-1",
+    "set": {
+     "Mass_kg": 15,
+     "Depth_m": [
+      35,
+      70
+     ]
+    },
+    "lead_set": {
+     "FOCDate": 1980
+    },
+    "sources": [
+     "https://bulat-dragon.livejournal.com/75551.html",
+     "https://www.airwar.ru/enc/sea/tu142m.html"
+    ],
+    "notes": "FOCDate 1980 is only an upper bound from airwar's Korshun-K list (Tu-142M accepted 1980); metaljournal implies the Tu-142MZ era. Brikan to decide. Life left as file (plate: 45 min transmitting, 2.5 h continuous)."
+   }
+  ],
+  "master_row": "split into RGB-1, RGB-1A",
+  "blocked_sites": [],
+  "notes": "Aircraft: airwar's Korshun-K list names RGB-1A (not RGB-1) for the Tu-142M, so wp_tu-142m (from 1980) should get alm_rgb-1a; the Il-38 gets alm_rgb-1 from 1969, and RGB-1A is also the Il-38's buoy in later service (2012 plate; Air International 2014: 18 per container, eight containers). The stock links sov_be12 (from start) and wp_mi-14 (from 1999) have no source tying RGB-1 to those airframes (Be-12 and Mi-14PL used Baku-type RGB-N/NM/NM-1 buoys) - flag for the airframe check. Display plate RGB-1A data are from the Pacific Fleet aviation 80th anniversary exhibition (Knevichi, 9 Apr 2012), original post bulat-dragon.livejournal.com/75551.html, repost avsem.livejournal.com/3790.html."
+ },
+ {
+  "family": "RGB-2",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "RGB-2",
+   "service_year": 1969,
+   "end_year": null,
+   "basis": "Directional buoy of the Berkut system, accepted with the Il-38 on 17 January 1969. Searches for RGB-2A / RGB-2M found nothing; later Soviet directional buoys (RGB-25 etc.) are separate designations.",
+   "sources": [
+    {
+     "url": "http://www.airwar.ru/enc/sea/il38.html",
+     "quote": "с поисково-прицельной системой \"Беркут\" был принят на вооружение авиации ВМФ 17 января 1969 г.",
+     "language": "ru",
+     "translation": "with the Berkut search-and-targeting system it was accepted into naval aviation service on 17 January 1969"
+    },
+    {
+     "url": "https://military.wikireading.ru/33957",
+     "quote": "Буи РГБ-2 – это первые отечественные пассивные буи направленного действия, впоследствии на их основе разработаны более совершенные устройства аналогичного назначения",
+     "language": "ru",
+     "translation": "The RGB-2 were the first Soviet passive directional buoys; more advanced devices of similar purpose were later developed from them"
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "RGB-2",
+    "service_year": 1969,
+    "end_year": null,
+    "what_differs": "Rotating directional array (8 rpm) at about 20 m, 40-45 min life, set of 10, 40 kg (airwar). The 2012 display plate gives 25 m antenna depth and 47 kg.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "http://airwar.ru/enc/sea/tu142.html",
+      "quote": "Комплект включает 10 буев весом 40 кг каждый, стоимость (в ценах 1970 г.) - 4600 руб.",
+      "language": "ru",
+      "translation": "A set has 10 buoys of 40 kg each, cost (1970 prices) 4,600 rubles."
+     },
+     {
+      "url": "http://airwar.ru/enc/sea/tu142.html",
+      "quote": "Дальность приема шумов ПЛ не меньше дальности РГБ-1, продолжительность работы 40-45 мин.",
+      "language": "ru",
+      "translation": "Submarine noise reception range is no less than RGB-1's; operating time 40-45 min."
+     },
+     {
+      "url": "https://www.airwar.ru/enc/sea/tu142m.html",
+      "quote": "Учтен недостаток буев РГБ-2 и глубина погружения гидрофона увеличена с 20 до 150 м.",
+      "language": "ru",
+      "translation": "The RGB-2's shortcoming was addressed and the hydrophone depth increased from 20 to 150 m [in the RGB-25]."
+     },
+     {
+      "url": "https://bulat-dragon.livejournal.com/75551.html",
+      "quote": "Радиогидроакустический буй РГБ-2 ... глубина погружения акустической антенны = 25 м, дальность обнаружения ПЛ = 2 км, время работы = более 40 мин.",
+      "language": "ru",
+      "translation": "RGB-2 sonobuoy ... acoustic antenna depth 25 m, detection 2 km, operating time over 40 min (2012 exhibition plate)"
+     },
+     {
+      "url": "https://bulat-dragon.livejournal.com/75551.html",
+      "quote": "высота сброса = 200-2000 м, масса = 47 кг, скорость сброса с носителя = до 700 км/ч, скорость приводнения = 17 м/с",
+      "language": "ru",
+      "translation": "drop altitude 200-2000 m, mass 47 kg, release speed up to 700 km/h, water entry 17 m/s (2012 exhibition plate)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "wp_rgb-2",
+    "best_match": "RGB-2",
+    "why": "Only RGB-2 model exists; file mass 40 kg matches airwar; life 2700 s fits the 40-45 min life. Depth 100 ft vs 20 m (airwar) or 25 m (plate).",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "RGB-2",
+    "store_id": "alm_rgb-2",
+    "name": "RGB-2",
+    "nick": "Refined Search",
+    "alias_of": "wp_rgb-2",
+    "set": {
+     "FOCDate": 1969,
+     "Depth_m": [
+      20
+     ]
+    },
+    "sources": [
+     "http://www.airwar.ru/enc/sea/il38.html",
+     "https://www.airwar.ru/enc/sea/tu142m.html"
+    ],
+    "notes": "Mass stays 40 kg (file = airwar). Depth conflict: 20 m (airwar) vs 25 m (2012 plate); mass conflict 40 kg (airwar) vs 47 kg (plate) - airwar kept, as in the master list."
+   }
+  ],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "No lettered RGB-2 variant found in Russian sources. The Tu-142 (Berkut-95) used only RGB-1 and RGB-2; Korshun-K could also use RGB-2 (airwar). Be-12/Be-12N links from 1976 come from earlier research (ruslet/airwar Be-12N), not rechecked here."
+ },
+ {
+  "family": "RGB-3",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "RGB-3",
+   "service_year": 1969,
+   "end_year": null,
+   "basis": "Passive-active buoy of the Berkut system, accepted with the Il-38 on 17 January 1969. No lettered variant found; the Korshun system replaced it with the RGB-55A ranging buoy.",
+   "sources": [
+    {
+     "url": "http://www.airwar.ru/enc/sea/il38.html",
+     "quote": "с поисково-прицельной системой \"Беркут\" был принят на вооружение авиации ВМФ 17 января 1969 г.",
+     "language": "ru",
+     "translation": "with the Berkut search-and-targeting system it was accepted into naval aviation service on 17 January 1969"
+    },
+    {
+     "url": "https://www.airwar.ru/enc/sea/tu142m.html",
+     "quote": "исключение громоздкого буя РГБ-3 и переход к дальномерному бую РГБ-55А",
+     "language": "ru",
+     "translation": "[Korshun's features include] dropping the bulky RGB-3 buoy and moving to the RGB-55A ranging buoy"
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "RGB-3",
+    "service_year": 1969,
+    "end_year": null,
+    "what_differs": "Self-contained passive/active droppable sonar, 185 kg, 5 min active mode, set of 4; used from the Il-38 only (excluded from the Tu-142 Berkut-95 load).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D1%83%D0%B9",
+      "quote": "Продолжительность работы в активном режиме - 5 мин. Вес буя - 185 кг, стоимость (в ценах 1970 г.) - 12800 руб. Применяется с самолёта Ил-38.",
+      "language": "ru",
+      "translation": "Active-mode operating time 5 min. Weight 185 kg, cost (1970 prices) 12,800 rubles. Used from the Il-38."
+     },
+     {
+      "url": "http://www.combatavia.info/index7tu142.html",
+      "quote": "все, которые были связаны с применением буев РГБ-3, исключенных из боекомплекта",
+      "language": "ru",
+      "translation": "all [tasks] connected with RGB-3 buoys, which were excluded from the [Tu-142] load"
+     },
+     {
+      "url": "https://encyclopaedia-russia.ru/vooruzheniya/samolyoty/tu-142/",
+      "quote": "РГБ-1, РГБ-2, РГБ-3 (последний не нашёл практического применения на Ту-142)",
+      "language": "ru",
+      "translation": "RGB-1, RGB-2, RGB-3 (the last found no practical use on the Tu-142)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "wp_rgb-3",
+    "best_match": "RGB-3",
+    "why": "Only RGB-3 model; file 185 kg and 300 s life match the sourced weight and 5 min active mode. Depth 100 ft unsourced.",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "RGB-3",
+    "store_id": "alm_rgb-3",
+    "name": "RGB-3",
+    "nick": "Tracking",
+    "alias_of": "wp_rgb-3",
+    "set": {
+     "FOCDate": 1969
+    },
+    "sources": [
+     "http://www.airwar.ru/enc/sea/il38.html"
+    ],
+    "notes": "Mass and life already match sources; no sourced depth."
+   }
+  ],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "Aircraft check: airwar lists RGB-3 among Berkut buoys Korshun-K 'can use' but the same page says Korshun dropped the bulky RGB-3; the Tu-142 Berkut-95 excluded it. The stock links wp_tu-142m (1980) and wp_mi-14 (from start) are therefore doubtful - Mi-14PL used Baku-type buoys; flag for the airframe check."
+ },
+ {
+  "family": "RGB-15",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "RGB-15",
+   "service_year": 1980,
+   "end_year": null,
+   "basis": "Search buoy of the Korshun-K system, in service with the Tu-142M (accepted 6 Dec 1980). No lettered RGB-15 found; replacement by the unified RGB-16 was ordered by VPK decision 574-87 (9 Dec 1987).",
+   "sources": [
+    {
+     "url": "http://www.airwar.ru/enc/sea/tu142m.html",
+     "quote": "6 декабря 1980 г. состоялся приказ Министра обороны о принятии на вооружение самолёта Ту-142М.",
+     "language": "ru",
+     "translation": "On 6 December 1980 the Minister of Defense ordered the Tu-142M accepted into service."
+    },
+    {
+     "url": "http://airwar.ru/enc/sea/tu142m.html",
+     "quote": "необходимо подготовить ТТЗ на замену РГБ-75, РГБ-15 и модернизацию РГБ-25.",
+     "language": "ru",
+     "translation": "[VPK decision 574-87 of 9 Dec 1987:] a specification must be prepared to replace the RGB-75 and RGB-15 and to modernize the RGB-25."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "RGB-15",
+    "service_year": 1980,
+    "end_year": null,
+    "what_differs": "Passive omni 2-5000 Hz buoy that also receives explosive-source (MGAB) echoes; hydrophone 20, 150 or 400 m; transmits up to 2 h; 9.5 kg; set of 16; no transponder.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://www.metaljournal.com.ua/tu-142-avia",
+      "quote": "может заглубляться на глубину 20, 150 и 400 м. Продолжительность работы буя до 2 ч, вес 9,5 кг, в комплект входит 16 буев.",
+      "language": "ru",
+      "translation": "[the hydrophone] can be lowered to 20, 150 or 400 m. Buoy operating time up to 2 h, weight 9.5 kg, a set holds 16 buoys."
+     },
+     {
+      "url": "https://www.metaljournal.com.ua/tu-142-avia",
+      "quote": "Рабочий диапазон частот гидроакустического приемника этого буя от 2 до 5000 Гц",
+      "language": "ru",
+      "translation": "The hydroacoustic receiver of this buoy works from 2 to 5000 Hz"
+     },
+     {
+      "url": "http://www.airwar.ru/enc/sea/tu142m.html",
+      "quote": "6 декабря 1980 г. состоялся приказ Министра обороны о принятии на вооружение самолёта Ту-142М.",
+      "language": "ru",
+      "translation": "On 6 December 1980 the Minister of Defense ordered the Tu-142M accepted into service."
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "wp_rgb-15_sonobuoy",
+    "best_match": "RGB-15",
+    "why": "Only RGB-15 model; 9.5 kg matches. File life 2700 s vs sourced 2 h; depth 100 ft vs 20/150/400 m.",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "RGB-15",
+    "store_id": "alm_rgb-15",
+    "name": "RGB-15",
+    "nick": "Basic Search",
+    "alias_of": "wp_rgb-15_sonobuoy",
+    "set": {
+     "FOCDate": 1980,
+     "Life_h": 2,
+     "Depth_m": [
+      20,
+      150,
+      400
+     ]
+    },
+    "sources": [
+     "http://www.airwar.ru/enc/sea/tu142m.html",
+     "https://www.metaljournal.com.ua/tu-142-avia"
+    ],
+    "notes": "Mass 9.5 kg already matches."
+   }
+  ],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "FOCDate 1980 is the Tu-142M/Korshun-K adoption (the buoys were kept secret and unused for about two years after the first Tu-142M deliveries in 1979, per airwar). Stock link wp_p-42 (from start): the P-42 was a 1972-73 design study whose buoy types are unspecified (earlier airframe research) - flag for the airframe check."
+ },
+ {
+  "family": "RGB-16",
+  "unlettered_is": "first model (also the family name)",
+  "first_model": {
+   "designation": "RGB-16",
+   "service_year": 1993,
+   "end_year": null,
+   "basis": "The original RGB-16 (2-5000 Hz, 64 channels, 9.5 kg) finished flight-sea trials in 1984 and served the Il-38 'Izumrud' upgrade (decided in the 1980s, about 12 aircraft) and the Tu-142MZ 'Zarechye' (production from 1988, complex formally adopted 1993). 1993 is the first formal adoption date found; earlier Izumrud/Tu-142MZ use (1988 or before) is a lead. Later variants carry suffixes -1, -2, M, MK (Russia) and V (Ukraine).",
+   "sources": [
+    {
+     "url": "http://xn--80aafy5bs.xn--p1ai/aviamuseum/aviatsiya/sssr/morskaya-aviatsiya-2/morskaya-aviatsiya-1950-g-1991-g/patrulnyj-protivolodochnyj-samolet-il-38",
+     "quote": "Работы над буями РГБ-16 велись достаточно долго, их летно-морские испытания завершились еще в 1984 году",
+     "language": "ru",
+     "translation": "Work on the RGB-16 buoys took a long time; their flight-sea trials were completed back in 1984"
+    },
+    {
+     "url": "https://www.globalsecurity.org/military/world/russia/tu-142-var.htm",
+     "quote": "The modernized weapons complex was officially adopted in 1993.",
+     "language": "en",
+     "translation": ""
+    },
+    {
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-38",
+     "quote": "В 1980-х годах, в связи с моральным старением ППК «Беркут», всё же было решено доработать самолёт под применение новых буёв типа РГБ-16",
+     "language": "ru",
+     "translation": "In the 1980s, as the Berkut system aged, it was decided to modify the aircraft to use the new RGB-16 buoys"
+    },
+    {
+     "url": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/a-n-tupolev/tu-142mz-bear-f-mod-4",
+     "quote": "Produkce letounu typu Tu-142MZ ( Bear F mod.4 ) se rozeběhla v roce 1988.",
+     "language": "cs",
+     "translation": "Production of the Tu-142MZ began in 1988."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "RGB-16",
+    "service_year": 1993,
+    "end_year": null,
+    "year_status": "sourced (formal Tu-142MZ complex adoption); earlier use with Il-38 Izumrud (1980s) and Tu-142MZ production (1988) is a lead",
+    "what_differs": "Original unified replacement for RGB-75 and RGB-15: passive broadband 2-5000 Hz, better flow-noise protection, 64-channel set (Korshun had 24), 9.5 kg.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+      "quote": "Был разработан пассивный широкополосный (от 2 до 5000 Тц) буй РГБ-16",
+      "language": "ru",
+      "translation": "The passive broadband (2 to 5000 Hz) RGB-16 buoy was developed"
+     },
+     {
+      "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+      "quote": "Частотный комплект РГБ-16 увеличен с 24, применявшихся в системе \"Коршун\", до 64",
+      "language": "ru",
+      "translation": "The RGB-16 frequency set was increased from the 24 used in Korshun to 64"
+     },
+     {
+      "url": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/a-n-tupolev/tu-142mz-bear-f-mod-4",
+      "quote": "nesměrovými pasivními akustickými bójemi typu RGB-16 s hmotností 9,5 kg",
+      "language": "cs",
+      "translation": "non-directional passive acoustic buoys of the RGB-16 type weighing 9.5 kg"
+     },
+     {
+      "url": "https://united24media.com/latest-news/russia-forced-to-developed-specialized-buoys-to-detect-ukrainian-maritime-drones-3327",
+      "quote": "RGB-16 : Offers up to 5 hours of continuous operation, with unspecified detection range.",
+      "language": "en",
+      "translation": ""
+     }
+    ]
+   },
+   {
+    "designation": "RGB-16-1",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: in service by 2012 (shown at the Pacific Fleet exhibition with the Tu-142M3); no introduction date found",
+    "what_differs": "Display plate: 300 m cable, 5 h continuous work, scuttles within 40 h, 10 kg, release speed up to 600 km/h, water entry under 18 m/s, set of 64; also relays the carrier's radar signals.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://bulat-dragon.livejournal.com/75551.html",
+      "quote": "Радиогидроакустический буй РГБ-16-1 ... ТХ: длина кабеля = 300 м, чувствительность гидрофона = 4200-7800 мкВ*Па, время непрерывной работы = 5 ч",
+      "language": "ru",
+      "translation": "RGB-16-1 sonobuoy ... specs: cable 300 m, hydrophone sensitivity 4200-7800 uV/Pa, continuous work 5 h (Pacific Fleet aviation exhibition plate, 9 Apr 2012)"
+     },
+     {
+      "url": "https://bulat-dragon.livejournal.com/75551.html",
+      "quote": "время самоликвидации = не позднее 40 ч, высота сброса = 200-2000 м, масса = 10 кг, скорость сброса с носителя = до 600 км/ч",
+      "language": "ru",
+      "translation": "self-scuttling no later than 40 h, drop altitude 200-2000 m, mass 10 kg, release speed up to 600 km/h"
+     },
+     {
+      "url": "http://kit-dn.ru/index.php?product_id=123&route=product/product",
+      "quote": "РГБ-1А, РГБ-2, РГБ-15, РГБ-16, РГБ-16-1,РГБ-16М, РГБ-16МК, РГБ-27-1, РГБ-25, РГБ-25Б",
+      "language": "ru",
+      "translation": "RGB-1A, RGB-2, RGB-15, RGB-16, RGB-16-1, RGB-16M, RGB-16MK, RGB-27-1, RGB-25, RGB-25B (buoys a vendor's 'Feniks' system can use; vendor page, low weight)"
+     }
+    ]
+   },
+   {
+    "designation": "RGB-16-2",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: listed in airwar's Tu-142MZ armament line (aircraft complex adopted 1993); no own date",
+    "what_differs": "Not described; only the designation is listed for the Tu-142MZ.",
+    "status": "lead",
+    "sources": [
+     {
+      "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+      "quote": "радиогидроакустический буи РГБ-16-2, РГБ-25, РГБ-55А",
+      "language": "ru",
+      "translation": "sonobuoys RGB-16-2, RGB-25, RGB-55A [Tu-142MZ armament line]"
+     }
+    ]
+   },
+   {
+    "designation": "RGB-16M",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: bought under a closed MoD auction announced 14 Dec 2018 (delivery by 10 Nov 2019); first service date and carrier not found",
+    "what_differs": "Modernized RGB-16 (details not published).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://tass.ru/armiya-i-opk/5913575",
+      "quote": "извещает о проведении закрытого аукциона на поставку радиогидроакустических, радиотелеметрических буев РГБ-16М, РГБ-16МК, РТБ-93К",
+      "language": "ru",
+      "translation": "announces a closed auction for the supply of RGB-16M and RGB-16MK sonobuoys and RTB-93K telemetry buoys (TASS, 14 Dec 2018)"
+     }
+    ]
+   },
+   {
+    "designation": "RGB-16MK",
+    "service_year": 2016,
+    "end_year": null,
+    "year_status": "sourced as the date its carrier entered service: buoy of the Ka-27M 'Kema' system; first Ka-27M handed to the Navy mid-December 2016",
+    "what_differs": "Version for the Ka-27M helicopter's Kema radio-sonobuoy system (32 carried, per revistaejercitos in earlier research).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/n-i-kamov/ka-27m",
+      "quote": "instalace hydroakustické stanice typu Kema, která využívá akustické bóje typu RGB-16MK",
+      "language": "cs",
+      "translation": "installation of the Kema hydroacoustic station, which uses RGB-16MK acoustic buoys"
+     },
+     {
+      "url": "https://www.russiadefence.net/t8063-ka-27-29-31-naval-helicopters",
+      "quote": "the new Kema radio sonobuoy system with RGB-16MK buoys",
+      "language": "en",
+      "translation": "(Janes text quoted on the forum, Dec 2016)"
+     },
+     {
+      "url": "https://www.russiadefence.net/t8063-ka-27-29-31-naval-helicopters",
+      "quote": "The first upgraded Ka-27M 'Helix' anti-submarine warfare was delivered to the Russian Navy by KumAPP in mid-December.",
+      "language": "en",
+      "translation": "(forum post dated 20 Dec 2016 quoting Janes)"
+     },
+     {
+      "url": "https://tass.ru/armiya-i-opk/5913575",
+      "quote": "буев РГБ-16М, РГБ-16МК, РТБ-93К",
+      "language": "ru",
+      "translation": "RGB-16M, RGB-16MK, RTB-93K buoys (2018 MoD auction)"
+     }
+    ]
+   },
+   {
+    "designation": "RGB-16V",
+    "service_year": 2019,
+    "end_year": null,
+    "what_differs": "Ukrainian KNII Gidropriborov derivative for the Yatran system: 2-5000 Hz, 20/150/300 m, 24 programmable channels, 4 h relay, 9 +/- 0.5 kg, 120 x 1000 mm. Adopted by the Armed Forces of Ukraine on 6 June 2019 (order No. 297).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://www.ukrmilitary.com/2018/10/asw-radiohydroacoustic-system-yatran.html",
+      "quote": "РГАС «Ятрань» складається зі пасивних ненаправлених радіогідроакустичних буїв (РГБ-16В)",
+      "language": "uk",
+      "translation": "The Yatran system consists of passive non-directional sonobuoys (RGB-16V)"
+     },
+     {
+      "url": "https://www.ukrmilitary.com/2018/10/asw-radiohydroacoustic-system-yatran.html",
+      "quote": "06 червня 2019 року радіогідроакустична система «Ятрань» прийнята на озброєння Збройних Сил України наказом міністра оборони",
+      "language": "uk",
+      "translation": "On 6 June 2019 the Yatran system was adopted by the Armed Forces of Ukraine by order of the Minister of Defense"
+     },
+     {
+      "url": "https://www.ukrmilitary.com/2018/10/asw-radiohydroacoustic-system-yatran.html",
+      "quote": "Глибина занурення гідроакустичної антени – 20, 150, 300 м ... Час роботи в режимі ретрансляції – 4 год ... Маса – 9 ± 0,5 кг",
+      "language": "uk",
+      "translation": "Antenna depth 20, 150, 300 m ... relay time 4 h ... mass 9 +/- 0.5 kg"
+     }
+    ]
+   }
+  ],
+  "store_matches": [],
+  "proposed_alm_stores": [
+   {
+    "variant": "RGB-16",
+    "store_id": "alm_rgb-16",
+    "name": "RGB-16",
+    "nick": "Long-Range Search",
+    "alias_of": "wp_rgb-75_sonobuoy",
+    "set": {
+     "FOCDate": 1993,
+     "Life_h": 5
+    },
+    "sources": [
+     "https://www.globalsecurity.org/military/world/russia/tu-142-var.htm",
+     "https://united24media.com/latest-news/russia-forced-to-developed-specialized-buoys-to-detect-ukrainian-maritime-drones-3327"
+    ],
+    "notes": "Alias: wp_rgb-75_sonobuoy is the closest file (passive omni LOFAR, 9.5 kg = ruslet's RGB-16 mass, 5 h). Carriers: Tu-142MZ (Zarechye) and Il-38 with Izumrud. Life 5 h equals the file value. Depth not sourced for the base model."
+   },
+   {
+    "variant": "RGB-16-1",
+    "store_id": "alm_rgb-16-1",
+    "name": "RGB-16-1",
+    "nick": "Long-Range Search",
+    "alias_of": "wp_rgb-75_sonobuoy",
+    "set": {
+     "Mass_kg": 10,
+     "Life_h": 5,
+     "Depth_m": [
+      300
+     ]
+    },
+    "lead_set": {
+     "FOCDate": 1993
+    },
+    "sources": [
+     "https://bulat-dragon.livejournal.com/75551.html"
+    ],
+    "notes": "FOCDate unsourced (in service by 2012); 1993 proposed only as the Zarechye-era lead. Shown with the Tu-142M3."
+   },
+   {
+    "variant": "RGB-16-2",
+    "store_id": "alm_rgb-16-2",
+    "name": "RGB-16-2",
+    "nick": "Long-Range Search",
+    "alias_of": "wp_rgb-75_sonobuoy",
+    "set": {},
+    "lead_set": {
+     "FOCDate": 1993
+    },
+    "sources": [
+     "https://www.airwar.ru/enc/sea/tu142m3.html"
+    ],
+    "notes": "Only the designation is known (Tu-142MZ armament line)."
+   },
+   {
+    "variant": "RGB-16M",
+    "store_id": "alm_rgb-16m",
+    "name": "RGB-16M",
+    "nick": "Long-Range Search",
+    "alias_of": "wp_rgb-75_sonobuoy",
+    "set": {},
+    "lead_set": {
+     "FOCDate": 2018
+    },
+    "sources": [
+     "https://tass.ru/armiya-i-opk/5913575"
+    ],
+    "notes": "No carrier in the game identified; existed by the Dec 2018 tender. Make only if a carrier is sourced."
+   },
+   {
+    "variant": "RGB-16MK",
+    "store_id": "alm_rgb-16mk",
+    "name": "RGB-16MK",
+    "nick": "Long-Range Search",
+    "alias_of": "wp_rgb-75_sonobuoy",
+    "set": {
+     "FOCDate": 2016
+    },
+    "sources": [
+     "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/n-i-kamov/ka-27m",
+     "https://www.russiadefence.net/t8063-ka-27-29-31-naval-helicopters"
+    ],
+    "notes": "For wp_ka-27 under the Ka-27M modernization program (Kema)."
+   }
+  ],
+  "master_row": "split into RGB-16, RGB-16-1, RGB-16-2, RGB-16M, RGB-16MK (RGB-16V optional, Ukraine only)",
+  "blocked_sites": [
+   "https://otvaga2004.mybb.ru/viewtopic.php?id=2247&p=2 (veteran's buoy thread, pages 2-23: the fetch tool returned page 1 only; Korshun/Zarechye buoy posts are likely there)"
+  ],
+  "notes": "No stock store; the master list's 1993 service year is the Tu-142MZ complex adoption. TASS's 2018 description of 'RGB-16' copies the RGB-16-1 plate wording (relays the carrier's radar signals). The KIT-DN vendor page (kit-dn.ru) also lists RGB-27-1, RGB-27-2 and RGB-56 - designations not seen anywhere else (vendor marketing page, unverified). Which in-game airframes may use RGB-16 variants (Tu-142M under the Tu-142MZ program, Il-38 Izumrud, Ka-27M) is for the airframe check. Earlier research (CMSI 2024) says Chinese Ka-28s carry the Izumrud system (RGB-16) - a lead for plan_ka-28 under the airframe check."
+ },
+ {
+  "family": "RGB-25",
+  "unlettered_is": "first model (also the family name)",
+  "first_model": {
+   "designation": "RGB-25",
+   "service_year": 1980,
+   "end_year": null,
+   "basis": "Directional buoy of the Korshun-K system (Tu-142M accepted 6 Dec 1980). airwar names it 'RGB-25 (RGB-25K)', so RGB-25K is an alternative/variant of the same period; RGB-25 itself was still shown with the Tu-142M3 in 2012 and is listed in airwar's Tu-142MZ armament line. A 1987 VPK decision ordered RGB-25 modernized; RGB-25B appears only on a vendor list.",
+   "sources": [
+    {
+     "url": "https://www.airwar.ru/enc/sea/tu142m.html",
+     "quote": "В качестве средств поиска в ППС \"Коршун\" применяются четыре типа буев: РГБ-75, РГБ-15, РГБ-25(РГБ-25К), РГБ-55А.",
+     "language": "ru",
+     "translation": "The Korshun system uses four buoy types: RGB-75, RGB-15, RGB-25 (RGB-25K), RGB-55A."
+    },
+    {
+     "url": "http://www.airwar.ru/enc/sea/tu142m.html",
+     "quote": "6 декабря 1980 г. состоялся приказ Министра обороны о принятии на вооружение самолёта Ту-142М.",
+     "language": "ru",
+     "translation": "On 6 December 1980 the Minister of Defense ordered the Tu-142M accepted into service."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "RGB-25",
+    "service_year": 1980,
+    "end_year": null,
+    "what_differs": "Passive directional audio-band buoy (successor to RGB-2) with a folding 34-element array turned at 6-12 rpm, set to 20 or 150 m; about 40 min life; set of 10; 45 kg. 2012 plate: 230 x 1855 mm, 20-200 m, 30 min work / 45 min transmitting.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://www.metaljournal.com.ua/tu-142-avia",
+      "quote": "Акустическая система буя заглубляется на 20 или 150 м, продолжительность работы буя — порядка 40 мин, ... вес — 45 кг.",
+      "language": "ru",
+      "translation": "The acoustic system is lowered to 20 or 150 m; life about 40 min; ... weight 45 kg."
+     },
+     {
+      "url": "https://bulat-dragon.livejournal.com/75551.html",
+      "quote": "масса = 45 кг, ... глубина погружения гидрофона = 20-200 м, ... габариты = 230х1855 мм",
+      "language": "ru",
+      "translation": "mass 45 kg, ... hydrophone depth 20-200 m, ... dimensions 230 x 1855 mm (RGB-25 plate, 2012)"
+     },
+     {
+      "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+      "quote": "радиогидроакустический буи РГБ-16-2, РГБ-25, РГБ-55А",
+      "language": "ru",
+      "translation": "sonobuoys RGB-16-2, RGB-25, RGB-55A [Tu-142MZ armament line]"
+     }
+    ]
+   },
+   {
+    "designation": "RGB-25K",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: named beside RGB-25 for Korshun-K (Tu-142M, 1980); own date and differences not found",
+    "what_differs": "Not described in any source found.",
+    "status": "lead",
+    "sources": [
+     {
+      "url": "https://www.airwar.ru/enc/sea/tu142m.html",
+      "quote": "Пассивные направленные буи звукового диапазона частот РГБ-25 (25К) как и буи РГБ-2 системы \"Беркут-95\" измеряют магнитные пеленги",
+      "language": "ru",
+      "translation": "Passive directional audio-band buoys RGB-25 (25K), like the RGB-2 of Berkut-95, measure magnetic bearings"
+     }
+    ]
+   },
+   {
+    "designation": "RGB-25B",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: only on a vendor's compatibility list; may be the modernization ordered by VPK decision 574-87 (9 Dec 1987) - unconfirmed",
+    "what_differs": "Not described.",
+    "status": "lead",
+    "sources": [
+     {
+      "url": "http://kit-dn.ru/index.php?product_id=123&route=product/product",
+      "quote": "РГБ-27-1, РГБ-25, РГБ-25Б, РГБ-27-2, РГБ-48М, РГБ-55А",
+      "language": "ru",
+      "translation": "RGB-27-1, RGB-25, RGB-25B, RGB-27-2, RGB-48M, RGB-55A (vendor list of usable buoys)"
+     },
+     {
+      "url": "http://airwar.ru/enc/sea/tu142m.html",
+      "quote": "необходимо подготовить ТТЗ на замену РГБ-75, РГБ-15 и модернизацию РГБ-25.",
+      "language": "ru",
+      "translation": "a specification must be prepared to replace RGB-75 and RGB-15 and to modernize RGB-25 (VPK decision 574-87, Dec 1987)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "wp_rgb-25_sonobuoy",
+    "best_match": "RGB-25",
+    "why": "Name RGB-25 and 45 kg match the Korshun-K RGB-25; life 2700 s fits the 40-45 min life. RGB-25K has no distinguishing data. Depth 100 ft vs 20/150 m.",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "RGB-25",
+    "store_id": "alm_rgb-25",
+    "name": "RGB-25",
+    "nick": "Refined Search",
+    "alias_of": "wp_rgb-25_sonobuoy",
+    "set": {
+     "FOCDate": 1980,
+     "Depth_m": [
+      20,
+      150
+     ]
+    },
+    "sources": [
+     "http://www.airwar.ru/enc/sea/tu142m.html",
+     "https://www.metaljournal.com.ua/tu-142-avia"
+    ],
+    "notes": "Mass 45 kg already matches. No separate RGB-25K/RGB-25B store proposed: no data tell them apart (make one only if Brikan wants the name)."
+   }
+  ],
+  "master_row": "keep (RGB-25 is the first model); optionally add RGB-25K and RGB-25B as lead rows",
+  "blocked_sites": [
+   "https://otvaga2004.mybb.ru/viewtopic.php?id=2247&p=2 (pages 2-23 not readable by the fetch tool; may explain RGB-25K)"
+  ],
+  "notes": "Do not confuse with base-game wp_rgb-25 (RBU rocket). Stock links: wp_tu-142m (1980) sourced; wp_p-42 is a design study (see RGB-15 note)."
+ },
+ {
+  "family": "RGB-26",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "RGB-26",
+   "service_year": 1993,
+   "end_year": null,
+   "basis": "Low-frequency directional buoy of the Zarechye system (Tu-142MZ). Joint state trials began April 1985, the RGB-26 failed to take bearings, and it was tested in a second stage 13 Nov 1987 - 30 Nov 1988; the complex was formally adopted in 1993. No lettered variant found.",
+   "sources": [
+    {
+     "url": "http://xn--80aafy5bs.xn--p1ai/aviamuseum/aviatsiya/sssr/morskaya-aviatsiya-2/morskaya-aviatsiya-1950-g-1991-g/protivolodochnyj-samolet-tu-142/protivolodochnyj-samolet-tu-142m3",
+     "quote": "Всё получилось как нельзя лучше, но пассивные направленные буи РГБ-26 упорно не измеряли пеленг на объект шума.",
+     "language": "ru",
+     "translation": "Everything went very well, but the passive directional RGB-26 buoys stubbornly would not measure the bearing to the noise source."
+    },
+    {
+     "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+     "quote": "Второй этап испытаний, начатых 13 ноября 1987 г. завершился 30 ноября 1988 г.",
+     "language": "ru",
+     "translation": "The second trial stage, begun 13 November 1987, ended 30 November 1988."
+    },
+    {
+     "url": "https://www.globalsecurity.org/military/world/russia/tu-142-var.htm",
+     "quote": "The modernized weapons complex was officially adopted in 1993.",
+     "language": "en",
+     "translation": ""
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "RGB-26",
+    "service_year": 1993,
+    "end_year": null,
+    "what_differs": "Passive low-audio buoy that replaced the 'not very successful' RGB-25; bearings on discrete (tonal) noise components; 13.9 kg (ruslet, which calls it non-directional - conflict).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+      "quote": "Пассивный низкозвуковой РГБ-26 поступил на замену не очень удачных РГБ-25 звукового диапазона.",
+      "language": "ru",
+      "translation": "The passive low-audio RGB-26 replaced the not very successful audio-band RGB-25."
+     },
+     {
+      "url": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/a-n-tupolev/tu-142mz-bear-f-mod-4",
+      "quote": "nesměrovými pasivními akustickými bójemi typu RGB-26 s hmotností 13,9 kg",
+      "language": "cs",
+      "translation": "non-directional passive acoustic buoys of the RGB-26 type weighing 13.9 kg"
+     }
+    ]
+   }
+  ],
+  "store_matches": [],
+  "proposed_alm_stores": [
+   {
+    "variant": "RGB-26",
+    "store_id": "alm_rgb-26",
+    "name": "RGB-26",
+    "nick": "Refined Search",
+    "alias_of": "wp_rgb-25_sonobuoy",
+    "set": {
+     "FOCDate": 1993,
+     "Mass_kg": 13.9
+    },
+    "sources": [
+     "https://www.globalsecurity.org/military/world/russia/tu-142-var.htm",
+     "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/a-n-tupolev/tu-142mz-bear-f-mod-4"
+    ],
+    "notes": "Alias wp_rgb-25_sonobuoy = closest passive directional file. Life and depth not found (stay as file). Carrier: Tu-142MZ only."
+   }
+  ],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "Not in the base game. Earlier use from Tu-142MZ production (1988) is possible but the buoy was still in trials until Nov 1988."
+ },
+ {
+  "family": "RGB-36",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "RGB-36",
+   "service_year": 1993,
+   "end_year": null,
+   "basis": "Active directional buoy of the Zarechye system, Tu-142MZ only; tested in the trials begun April 1985 (first stage, which excluded only RGB-26); complex formally adopted 1993. No lettered variant found.",
+   "sources": [
+    {
+     "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+     "quote": "активный буй направленного действия РГБ-36, обеспечивающий одновременное определение радиальной скорости ПЛ, дальности и пеленга до неё",
+     "language": "ru",
+     "translation": "the active directional RGB-36 buoy, giving the submarine's radial speed, range and bearing simultaneously"
+    },
+    {
+     "url": "https://www.globalsecurity.org/military/world/russia/tu-142-var.htm",
+     "quote": "The modernized weapons complex was officially adopted in 1993.",
+     "language": "en",
+     "translation": ""
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "RGB-36",
+    "service_year": 1993,
+    "end_year": null,
+    "what_differs": "Active directional (range, bearing and Doppler radial speed); 58 kg (ruslet, 'directional passive/active'); Tu-142MZ only.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/a-n-tupolev/tu-142mz-bear-f-mod-4",
+      "quote": "směrovými pasivními/aktivními akustickými bójemi typu RGB-36 s hmotností 58 kg",
+      "language": "cs",
+      "translation": "directional passive/active acoustic buoys of the RGB-36 type weighing 58 kg"
+     },
+     {
+      "url": "https://hydrodevices.kiev.ua/ru/asw-aircraft-airplanes/24-tu-142",
+      "quote": "РГБ-36 (только Ту-142МЗ)",
+      "language": "ru",
+      "translation": "RGB-36 (Tu-142MZ only) - KNII Gidropriborov (Kyiv developer) page"
+     }
+    ]
+   }
+  ],
+  "store_matches": [],
+  "proposed_alm_stores": [
+   {
+    "variant": "RGB-36",
+    "store_id": "alm_rgb-36",
+    "name": "RGB-36",
+    "nick": "Tracking",
+    "alias_of": "wp_rgb-55_sonobuoy",
+    "set": {
+     "FOCDate": 1993,
+     "Mass_kg": 58
+    },
+    "sources": [
+     "https://www.globalsecurity.org/military/world/russia/tu-142-var.htm",
+     "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/a-n-tupolev/tu-142mz-bear-f-mod-4"
+    ],
+    "notes": "Alias wp_rgb-55_sonobuoy = closest active file by mass (55 kg); wp_rgb-3 (active directional, 185 kg) is the alternative. Life, depth and frequency not found."
+   }
+  ],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "Not in the base game."
+ },
+ {
+  "family": "RGB-41",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "RGB-41",
+   "service_year": 2006,
+   "end_year": null,
+   "basis": "Passive non-directional buoy of the Novella / Sea Dragon (2SD2) system; Butowski (2000) calls it earlier than RGB-48. No own date found; 2006 is the service entry of the first Indian Il-38SD (system date, not buoy-specific). No lettered variant found.",
+   "sources": [
+    {
+     "url": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/s-v-iljusin/il-38n",
+     "quote": "digitální radio-akustický systém typu 2SD2 spolupracující s pasivními akustickými bójemi typu RGB-41 a RGB-48",
+     "language": "cs",
+     "translation": "digital radio-acoustic system 2SD2 working with passive acoustic buoys RGB-41 and RGB-48"
+    },
+    {
+     "url": "https://www.aviacionline.com/indian-navy-withdraws-its-last-il-38-sea-dragon-maritime-patrol-aircraft-from-service",
+     "quote": "On January 15, 2006, the first modernized Il-38 SD joined the squadron.",
+     "language": "en",
+     "translation": ""
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "RGB-41",
+    "service_year": 2006,
+    "end_year": null,
+    "year_status": "system date (Il-38SD), not buoy-specific",
+    "what_differs": "Passive NON-directional (Slovak Wikipedia; resolves the earlier 'omni or directional not stated'); pairs with the GB-58 noise generator. Novella-set buoys weigh 10.5-16 kg, 120-150 mm diameter, 1-1.26 m long (per-type values not given).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://sk.wikipedia.org/wiki/Iliu%C5%A1in_Il-38",
+      "quote": "nesmerové pasívne akustické bóje RGB-41, smerové pasívne akustické bóje RGB-48, aktívne akustické bóje GB-58",
+      "language": "sk",
+      "translation": "non-directional passive acoustic buoys RGB-41, directional passive acoustic buoys RGB-48, active acoustic buoys GB-58"
+     },
+     {
+      "url": "https://sk.wikipedia.org/wiki/Iliu%C5%A1in_Il-38",
+      "quote": "Hmotnosť bójí je 10,5 - 16 kg , priemer 120−150 mm a dĺžka je 1 - 1,26 m .",
+      "language": "sk",
+      "translation": "The buoys weigh 10.5-16 kg, diameter 120-150 mm, length 1-1.26 m."
+     },
+     {
+      "url": "https://thaimilitaryandasianregion.wordpress.com/2016/01/15/ilyushin-il-38n-maritime-patrol-aircraft",
+      "quote": "GB-58 is a noise generator co-operating with passive sonobuoys (such as the RGB-48 and earlier RGB-41).",
+      "language": "en",
+      "translation": "(Butowski, Jane's IDR 2000, quoted via Bharat Rakshak)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [],
+  "proposed_alm_stores": [
+   {
+    "variant": "RGB-41",
+    "store_id": "alm_rgb-41",
+    "name": "RGB-41",
+    "nick": "Basic Search",
+    "alias_of": "wp_rgb-75_sonobuoy",
+    "set": {
+     "FOCDate": 2006
+    },
+    "sources": [
+     "https://www.aviacionline.com/indian-navy-withdraws-its-last-il-38-sea-dragon-maritime-patrol-aircraft-from-service",
+     "https://sk.wikipedia.org/wiki/Iliu%C5%A1in_Il-38"
+    ],
+    "notes": "Make only if an in-game airframe gets Novella (Il-38N program for wp_il-38). Alias = closest passive omni file with narrowband processing. Mass, life and depth not sourced per type."
+   }
+  ],
+  "master_row": "keep (set kind to passive omni)",
+  "blocked_sites": [],
+  "notes": "Kind: passive non-directional per sk.wikipedia and ruslet's 'passive'; revistaejercitos' 'active' remains the outlier. Butowski also says Soviet sonobuoys were designed by the Slavutich design bureau in Kiev and produced at the Sigma factory in Moldova."
+ },
+ {
+  "family": "RGB-48",
+  "unlettered_is": "first model (also the family name)",
+  "first_model": {
+   "designation": "RGB-48",
+   "service_year": 2006,
+   "end_year": null,
+   "basis": "Passive directional buoy developed by Leninets for Novella / Sea Dragon, shown at Gelendzhik in September 2000; 2006 is the first Il-38SD service entry (system date). RGB-48M appears only on a vendor list.",
+   "sources": [
+    {
+     "url": "https://aviadejavu.ru/Site/Arts/Art10200.htm",
+     "quote": "New buoys developed by Leninets for the Sea Dragon and Novella systems ... RGB-48 passive directional sonobuoy",
+     "language": "en",
+     "translation": "(Air International, Sept 2014, Butowski, photo caption)"
+    },
+    {
+     "url": "https://www.aviacionline.com/indian-navy-withdraws-its-last-il-38-sea-dragon-maritime-patrol-aircraft-from-service",
+     "quote": "On January 15, 2006, the first modernized Il-38 SD joined the squadron.",
+     "language": "en",
+     "translation": ""
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "RGB-48",
+    "service_year": 2006,
+    "end_year": null,
+    "year_status": "system date (Il-38SD), not buoy-specific",
+    "what_differs": "Passive DIRECTIONAL (Air International 2014, sk.wikipedia); RMB-81-sized body with acoustic receiver and processor; works 24 h at 50-300 m.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://thaimilitaryandasianregion.wordpress.com/2016/01/15/ilyushin-il-38n-maritime-patrol-aircraft",
+      "quote": "a passive sonobuoy of similar size and construction to the RMB-81 ... The buoy can operate for 24 hours, at depths from 50m to 300m",
+      "language": "en",
+      "translation": "(Butowski, Jane's IDR 2000, on the Gelendzhik Sept 2000 display, quoted via Bharat Rakshak)"
+     },
+     {
+      "url": "https://sk.wikipedia.org/wiki/Iliu%C5%A1in_Il-38",
+      "quote": "smerové pasívne akustické bóje RGB-48",
+      "language": "sk",
+      "translation": "directional passive acoustic buoys RGB-48"
+     }
+    ]
+   },
+   {
+    "designation": "RGB-48M",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: only on a vendor's compatibility list",
+    "what_differs": "Not described.",
+    "status": "lead",
+    "sources": [
+     {
+      "url": "http://kit-dn.ru/index.php?product_id=123&route=product/product",
+      "quote": "РГБ-25Б, РГБ-27-2, РГБ-48М, РГБ-55А",
+      "language": "ru",
+      "translation": "RGB-25B, RGB-27-2, RGB-48M, RGB-55A (vendor list of usable buoys)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [],
+  "proposed_alm_stores": [
+   {
+    "variant": "RGB-48",
+    "store_id": "alm_rgb-48",
+    "name": "RGB-48",
+    "nick": "Refined Search",
+    "alias_of": "wp_rgb-25_sonobuoy",
+    "set": {
+     "FOCDate": 2006,
+     "Life_h": 24,
+     "Depth_m": [
+      50,
+      300
+     ]
+    },
+    "sources": [
+     "https://thaimilitaryandasianregion.wordpress.com/2016/01/15/ilyushin-il-38n-maritime-patrol-aircraft",
+     "https://aviadejavu.ru/Site/Arts/Art10200.htm"
+    ],
+    "notes": "Alias wp_rgb-25_sonobuoy = closest passive directional file; its 45 kg is far too heavy (Novella buoys 10.5-16 kg, no per-type value) - Brikan may want a lead mass. Make only if an in-game airframe gets Novella."
+   }
+  ],
+  "master_row": "keep (set kind to passive directional); RGB-48M optional lead row",
+  "blocked_sites": [],
+  "notes": "topwar (2021, earlier research) questions whether RGB-48 was ever bought for Russian service; the Il-38SD (India) is the documented user of the Sea Dragon system."
+ },
+ {
+  "family": "RGB-75",
+  "unlettered_is": "single model, no variants known",
+  "first_model": {
+   "designation": "RGB-75",
+   "service_year": 1980,
+   "end_year": null,
+   "basis": "Infrasonic search buoy of the Korshun-K system, in service with the Tu-142M (accepted 6 Dec 1980); replacement by RGB-16 ordered in 1987. No lettered RGB-75 found.",
+   "sources": [
+    {
+     "url": "http://www.airwar.ru/enc/sea/tu142m.html",
+     "quote": "6 декабря 1980 г. состоялся приказ Министра обороны о принятии на вооружение самолёта Ту-142М.",
+     "language": "ru",
+     "translation": "On 6 December 1980 the Minister of Defense ordered the Tu-142M accepted into service."
+    },
+    {
+     "url": "https://www.airwar.ru/enc/sea/tu142m.html",
+     "quote": "В качестве средств поиска в ППС \"Коршун\" применяются четыре типа буев: РГБ-75, РГБ-15, РГБ-25(РГБ-25К), РГБ-55А.",
+     "language": "ru",
+     "translation": "The Korshun system uses four buoy types: RGB-75, RGB-15, RGB-25 (RGB-25K), RGB-55A."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "RGB-75",
+    "service_year": 1980,
+    "end_year": null,
+    "what_differs": "Infrasonic/low audio (2-60 Hz) omni buoy, transmits continuously up to 5 h, 9.5 kg, 1214 mm long, set of 24, no transponder.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://www.metaljournal.com.ua/tu-142-avia",
+      "quote": "Вес буя составляет 9,5 кг, длина 1214 мм, в комплект входит 24 буя. Передатчики буев после приводнения работают непрерывно.",
+      "language": "ru",
+      "translation": "The buoy weighs 9.5 kg, is 1214 mm long, a set holds 24 buoys. Transmitters work continuously after splashdown."
+     },
+     {
+      "url": "https://www.airwar.ru/enc/sea/tu142m.html",
+      "quote": "Передатчики буев после приводнения работают непрерывно до 5 ч.",
+      "language": "ru",
+      "translation": "The buoy transmitters work continuously for up to 5 h after splashdown."
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "wp_rgb-75_sonobuoy",
+    "best_match": "RGB-75",
+    "why": "Only RGB-75 model; file 9.5 kg and 18000 s (5 h) match the sources. Depth 100 ft unsourced.",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "RGB-75",
+    "store_id": "alm_rgb-75",
+    "name": "RGB-75",
+    "nick": "Long-Range Search",
+    "alias_of": "wp_rgb-75_sonobuoy",
+    "set": {
+     "FOCDate": 1980
+    },
+    "sources": [
+     "http://www.airwar.ru/enc/sea/tu142m.html"
+    ],
+    "notes": "Mass and life already match; no sourced depth."
+   }
+  ],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "Stock link wp_il-38 (from 1980): no Il-38 ever got Korshun buoys - the 1969 plan to fit infrasonic RGB-75 to the Il-38 was not carried out (airwar Il-38 page; earlier research). Under ALM's 'proposed counts' rule it may stay as proposed, dated by the buoy's 1980 FOC. wp_p-42: see RGB-15 note."
+ },
+ {
+  "family": "SKF-1",
+  "unlettered_is": "game designation only (fictional, base game): stands for China's first-generation passive omnidirectional sonobuoy, whose real designation is unpublished; no variants with designations",
+  "first_model": {
+   "designation": "unnamed first-generation Chinese passive omni sonobuoy",
+   "service_year": 1970,
+   "end_year": null,
+   "basis": "Developed in the 1960s by the 705 and 613 institutes for the Qing-6 (Be-6 conversion); the four Qing-6 conversions of 1970 added about 60 sonobuoys and a launcher. An improved version with longer acoustic and radio range was developed in the 1970s for the SH-5 (no date or designation).",
+   "sources": [
+    {
+     "url": "http://mil.news.sina.com.cn/jssd/2016-07-26/doc-ifxuhukv7504194.shtml?from=wap",
+     "quote": "首先是在1970年挑选状态较好的4架飞机进行了改进……机舱内增加了60个航空声呐浮标及投放机构",
+     "language": "zh",
+     "translation": "First, in 1970, four aircraft in good condition were selected and modified ... 60 airborne sonobuoys and a launching mechanism were added inside the cabin (Qing-6)"
+    },
+    {
+     "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+     "quote": "705所、613所等单位联合研制了第一代国产声呐标浮标、投放架和音响处理系统",
+     "language": "zh",
+     "translation": "the 705 Institute, 613 Institute and others jointly developed the first-generation domestic sonobuoy, launch rack and acoustic processing system"
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "first-generation passive omni (designation unpublished)",
+    "service_year": 1970,
+    "end_year": null,
+    "what_differs": "Simplest passive omni buoy; several buoys needed to fix a target; operator judged buoy/target status only by lights or sound. Carried by the Qing-6 (about 60).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+      "quote": "只有最简单的被动全向声呐浮标……需要多枚浮标才能确定目标的方位",
+      "language": "zh",
+      "translation": "only the simplest passive omnidirectional sonobuoys ... several buoys were needed to determine the target's bearing"
+     }
+    ]
+   },
+   {
+    "designation": "improved first-generation passive omni (designation unpublished)",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: developed in the 1970s for the SH-5 (SH-5 entered service 1986); no year",
+    "what_differs": "Higher sensitivity, longer working range and longer radio data-link range; better reliability.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+      "quote": "研制成功第一代国产声呐浮标的改进型，它提高了工作距离、增加无线电数据传输距离",
+      "language": "zh",
+      "translation": "successfully developed an improved version of the first-generation domestic sonobuoy, with longer working range and longer radio data-transmission range"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "plan_skf-1",
+    "best_match": "improved first-generation passive omni (unnamed)",
+    "why": "Game text 'passive-only omnidirectional sonobuoy used by the PLAN since 1960s' and its only carrier, the SH-5, point to the first-generation line; the SH-5 got the 1970s improved version. File values (FOC 1975, 14 kg, 1 h) are unsourced.",
+    "confidence": "low"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "improved first-generation passive omni",
+    "store_id": "alm_skf-1",
+    "name": "SKF-1",
+    "nick": "",
+    "alias_of": "plan_skf-1",
+    "set": {},
+    "sources": [
+     "http://mil.news.sina.com.cn/2015-07-21/1131835503.html"
+    ],
+    "notes": "Only needed so every stock buoy store is replaced; no real designation exists, so the name stays 'SKF-1' unless Brikan prefers a descriptive name. No sourced values to override (1970 is the first-generation Qing-6 date, if Brikan wants SKF-1 to stand for that buoy instead)."
+   }
+  ],
+  "master_row": "keep (note: game designation, real buoy unnamed)",
+  "blocked_sites": [],
+  "notes": "SH-5 carrier context: entered service 1986 but never achieved an operational ASW capability (Xinhua 2015: apart from visual patrol it achieved none of its listed missions; Sina 2016: no ASW combat capability until retirement). Under ALM's 'designed counts' rule the SH-5's designed buoy fit still qualifies."
+ },
+ {
+  "family": "SKF-2",
+  "unlettered_is": "game designation only (fictional, base game): stands for China's first passive directional sonobuoy (mid-1970s sea trials), whose real designation is unpublished",
+  "first_model": {
+   "designation": "unnamed first Chinese passive directional sonobuoy",
+   "service_year": null,
+   "end_year": null,
+   "basis": "Developed for the SH-5 program; 'in the mid-1970s' the passive directional buoy system was successfully developed and began sea trials. Service date unknown (SH-5 in service 1986).",
+   "sources": [
+    {
+     "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+     "quote": "在70年代中期，国产机载声呐浮标获得第一个重大突破，被动定向浮标系统研制成功，并且开始海试",
+     "language": "zh",
+     "translation": "in the mid-1970s domestic airborne sonobuoys made their first major breakthrough: the passive directional buoy system was successfully developed and began sea trials"
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "first passive directional buoy (designation unpublished)",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: sea trials mid-1970s; no service year",
+    "what_differs": "Hydrophone rotating at constant speed plus a magnetic compass with oscillator; the signal peaks when the hydrophone points at the submarine, giving its bearing (an RGB-2-like method, not DIFAR).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+      "quote": "还有带有振荡器的磁罗盘，当匀速旋转的水听器处于潜艇所在的方向时，信号增强，这样就可以获得潜艇的方位",
+      "language": "zh",
+      "translation": "it also has a magnetic compass with an oscillator; when the uniformly rotating hydrophone points toward the submarine the signal strengthens, giving the submarine's bearing"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "plan_skf-2",
+    "best_match": "first passive directional buoy (unnamed)",
+    "why": "Game text 'passive, directional sonobuoy used by the PLAN since mid-1970s' matches the Sina history; carrier SH-5. File values (FOC 1980, 14 kg, 1 h) unsourced.",
+    "confidence": "medium"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "first passive directional buoy",
+    "store_id": "alm_skf-2",
+    "name": "SKF-2",
+    "nick": "",
+    "alias_of": "plan_skf-2",
+    "set": {},
+    "sources": [
+     "http://mil.news.sina.com.cn/2015-07-21/1131835503.html"
+    ],
+    "notes": "Only so the stock store is replaced; no real designation or sourced values."
+   }
+  ],
+  "master_row": "keep (note: game designation, real buoy unnamed)",
+  "blocked_sites": [],
+  "notes": "The same history lists later active omni, active directional and environmental buoys, then vertical line-array and deployable-array systems - all without designations or dates. A 'Type 605' set (12 passive, 4 active, 1 temperature-depth, 1 temperature-salinity buoy, about 1 km range) is named by Sina 2016 and Guangming 2022; its carrier is not stated (the same 12+4+2 mix is given for the Z-9 ASW helicopter)."
+ },
+ {
+  "family": "SKF-12",
+  "unlettered_is": "mod designation only (fictional, PLAN Pack): no real buoy carries this name and no designated variants exist",
+  "first_model": {
+   "designation": "unnamed real counterpart: Chinese vertical line-array sonobuoy",
+   "service_year": null,
+   "end_year": null,
+   "basis": "No Chinese or English publication uses 'SKF'; the real buoys of this kind have no published designation or service year.",
+   "sources": [
+    {
+     "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+     "quote": "国产声呐浮标一直在进行频率上的扩展，先后发展了垂直线阵声呐浮标系统和可收放阵声呐浮标系统",
+     "language": "zh",
+     "translation": "Chinese sonobuoys have kept extending in frequency, successively developing a vertical line-array sonobuoy system and a deployable/retractable-array sonobuoy system (no dates or designations)"
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "unnamed Chinese vertical line-array sonobuoy",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: no year published",
+    "what_differs": "Vertical line-array (VLA) passive buoy, per the mod's Chinese text.",
+    "status": "lead",
+    "sources": [
+     {
+      "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+      "quote": "国产声呐浮标一直在进行频率上的扩展，先后发展了垂直线阵声呐浮标系统和可收放阵声呐浮标系统",
+      "language": "zh",
+      "translation": "Chinese sonobuoys have kept extending in frequency, successively developing a vertical line-array sonobuoy system and a deployable/retractable-array sonobuoy system (no dates or designations)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "plan_skf-12",
+    "best_match": "unnamed Chinese vertical line-array sonobuoy",
+    "why": "Only the buoy kind can be matched; designation, year and specs are unpublished. Mod IOC 1990 / FOC 1995 predate the Y-8Q/KQ-200 (prototypes shown 2011, in service 2015); harmless because ALM ties buoys to airframes.",
+    "confidence": "low"
+   }
+  ],
+  "proposed_alm_stores": [],
+  "master_row": "keep (note: mod designation, real buoy unnamed)",
+  "blocked_sites": [],
+  "notes": "PLAN Pack mod store, not stock: ALM need not replace it and has no sourced value to override. Carriers in game: plan_y-8fq."
+ },
+ {
+  "family": "SKF-14",
+  "unlettered_is": "mod designation only (fictional, PLAN Pack): no real buoy carries this name and no designated variants exist",
+  "first_model": {
+   "designation": "unnamed real counterpart: Chinese passive directional sonobuoy carried by the Y-8Q/KQ-200",
+   "service_year": null,
+   "end_year": null,
+   "basis": "No Chinese or English publication uses 'SKF'; the real buoys of this kind have no published designation or service year.",
+   "sources": [
+    {
+     "url": "https://user.guancha.cn/main/content?id=1335772",
+     "quote": "运-8Q也能搭载被动全向声呐浮标、被动定向声呐浮标，主动定向声呐浮标等，至于具体型号目前还不得而知。",
+     "language": "zh",
+     "translation": "The Y-8Q can also carry passive omnidirectional, passive directional and active directional sonobuoys, whose specific designations are not yet known (2024)."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "unnamed Chinese passive directional sonobuoy carried by the Y-8Q/KQ-200",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: no year published",
+    "what_differs": "Passive directional (DIFAR-type per the mod's own 'fictional designation' text).",
+    "status": "lead",
+    "sources": [
+     {
+      "url": "https://user.guancha.cn/main/content?id=1335772",
+      "quote": "运-8Q也能搭载被动全向声呐浮标、被动定向声呐浮标，主动定向声呐浮标等，至于具体型号目前还不得而知。",
+      "language": "zh",
+      "translation": "The Y-8Q can also carry passive omnidirectional, passive directional and active directional sonobuoys, whose specific designations are not yet known (2024)."
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "plan_skf-14",
+    "best_match": "unnamed Chinese passive directional sonobuoy carried by the Y-8Q/KQ-200",
+    "why": "Only the buoy kind can be matched; designation, year and specs are unpublished. The mod calls the name fictional itself.",
+    "confidence": "low"
+   }
+  ],
+  "proposed_alm_stores": [],
+  "master_row": "keep (note: mod designation, real buoy unnamed)",
+  "blocked_sites": [],
+  "notes": "PLAN Pack mod store, not stock: ALM need not replace it and has no sourced value to override. Carriers in game: plan_y-8fq."
+ },
+ {
+  "family": "SKF-15",
+  "unlettered_is": "mod designation only (fictional, PLAN Pack): no real buoy carries this name and no designated variants exist",
+  "first_model": {
+   "designation": "unnamed real counterpart: Chinese active directional sonobuoy carried by the Y-8Q/KQ-200",
+   "service_year": null,
+   "end_year": null,
+   "basis": "No Chinese or English publication uses 'SKF'; the real buoys of this kind have no published designation or service year.",
+   "sources": [
+    {
+     "url": "https://user.guancha.cn/main/content?id=1335772",
+     "quote": "运-8Q也能搭载被动全向声呐浮标、被动定向声呐浮标，主动定向声呐浮标等，至于具体型号目前还不得而知。",
+     "language": "zh",
+     "translation": "The Y-8Q can also carry passive omnidirectional, passive directional and active directional sonobuoys, whose specific designations are not yet known (2024)."
+    },
+    {
+     "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+     "quote": "此后国内相关厂所又研制了主动全向声呐浮标、主动定向声呐浮标",
+     "language": "zh",
+     "translation": "afterwards [after the mid-1970s] domestic plants and institutes developed active omnidirectional and active directional sonobuoys (no dates or designations)"
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "unnamed Chinese active directional sonobuoy carried by the Y-8Q/KQ-200",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: no year published",
+    "what_differs": "Active directional (DICASS-type per the mod's English text; its Chinese text says active omni).",
+    "status": "lead",
+    "sources": [
+     {
+      "url": "https://user.guancha.cn/main/content?id=1335772",
+      "quote": "运-8Q也能搭载被动全向声呐浮标、被动定向声呐浮标，主动定向声呐浮标等，至于具体型号目前还不得而知。",
+      "language": "zh",
+      "translation": "The Y-8Q can also carry passive omnidirectional, passive directional and active directional sonobuoys, whose specific designations are not yet known (2024)."
+     },
+     {
+      "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+      "quote": "此后国内相关厂所又研制了主动全向声呐浮标、主动定向声呐浮标",
+      "language": "zh",
+      "translation": "afterwards [after the mid-1970s] domestic plants and institutes developed active omnidirectional and active directional sonobuoys (no dates or designations)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "plan_skf-15",
+    "best_match": "unnamed Chinese active directional sonobuoy carried by the Y-8Q/KQ-200",
+    "why": "Only the buoy kind can be matched; designation, year and specs are unpublished. The mod calls the name fictional itself.",
+    "confidence": "low"
+   }
+  ],
+  "proposed_alm_stores": [],
+  "master_row": "keep (note: mod designation, real buoy unnamed)",
+  "blocked_sites": [],
+  "notes": "PLAN Pack mod store, not stock: ALM need not replace it and has no sourced value to override. Carriers in game: plan_y-8fq."
+ },
+ {
+  "family": "SKF-16",
+  "unlettered_is": "mod designation only (fictional, PLAN Pack): no real buoy carries this name and no designated variants exist",
+  "first_model": {
+   "designation": "unnamed real counterpart: passive directional buoy among the Y-9 ASW aircraft's 'four latest types'",
+   "service_year": null,
+   "end_year": null,
+   "basis": "No Chinese or English publication uses 'SKF'; the real buoys of this kind have no published designation or service year.",
+   "sources": [
+    {
+     "url": "https://www.thepaper.cn/newsDetail_forward_34652217",
+     "quote": "配套了最新的四型声呐浮标，以及鱼-12鱼雷等探测和打击手段",
+     "language": "zh",
+     "translation": "[the Y-9 ASW aircraft] is fitted with the four latest types of sonobuoys, plus Yu-12 torpedoes and other detection and strike means (PLA Navy spokesman, Airshow China, Dec 2026; buoys unnamed)"
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "unnamed passive directional buoy among the Y-9 ASW aircraft's 'four latest types'",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: no year published",
+    "what_differs": "Passive directional, 'in the 2020s' per the mod.",
+    "status": "lead",
+    "sources": [
+     {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34652217",
+      "quote": "配套了最新的四型声呐浮标，以及鱼-12鱼雷等探测和打击手段",
+      "language": "zh",
+      "translation": "[the Y-9 ASW aircraft] is fitted with the four latest types of sonobuoys, plus Yu-12 torpedoes and other detection and strike means (PLA Navy spokesman, Airshow China, Dec 2026; buoys unnamed)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "plan_skf-16",
+    "best_match": "unnamed passive directional buoy among the Y-9 ASW aircraft's 'four latest types'",
+    "why": "Only the buoy kind can be matched; designation, year and specs are unpublished. Mod IOC 2002 / FOC 2008 conflict with its own '2020s' text.",
+    "confidence": "low"
+   }
+  ],
+  "proposed_alm_stores": [],
+  "master_row": "keep (note: mod designation, real buoy unnamed)",
+  "blocked_sites": [],
+  "notes": "PLAN Pack mod store, not stock: ALM need not replace it and has no sourced value to override. Carriers in game: plan_y-9fq, plan_z-18fa, plan_z-20f."
+ },
+ {
+  "family": "SKF-18",
+  "unlettered_is": "mod designation only (fictional, PLAN Pack): no real buoy carries this name and no designated variants exist",
+  "first_model": {
+   "designation": "unnamed real counterpart: Chinese vertical line-array sonobuoy (possibly among the Y-9's four latest types)",
+   "service_year": null,
+   "end_year": null,
+   "basis": "No Chinese or English publication uses 'SKF'; the real buoys of this kind have no published designation or service year.",
+   "sources": [
+    {
+     "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+     "quote": "国产声呐浮标一直在进行频率上的扩展，先后发展了垂直线阵声呐浮标系统和可收放阵声呐浮标系统",
+     "language": "zh",
+     "translation": "Chinese sonobuoys have kept extending in frequency, successively developing a vertical line-array sonobuoy system and a deployable/retractable-array sonobuoy system (no dates or designations)"
+    },
+    {
+     "url": "https://www.thepaper.cn/newsDetail_forward_34652217",
+     "quote": "配套了最新的四型声呐浮标，以及鱼-12鱼雷等探测和打击手段",
+     "language": "zh",
+     "translation": "[the Y-9 ASW aircraft] is fitted with the four latest types of sonobuoys, plus Yu-12 torpedoes and other detection and strike means (PLA Navy spokesman, Airshow China, Dec 2026; buoys unnamed)"
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "unnamed Chinese vertical line-array sonobuoy (possibly among the Y-9's four latest types)",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: no year published",
+    "what_differs": "Vertical line-array, per the mod's Chinese text.",
+    "status": "lead",
+    "sources": [
+     {
+      "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+      "quote": "国产声呐浮标一直在进行频率上的扩展，先后发展了垂直线阵声呐浮标系统和可收放阵声呐浮标系统",
+      "language": "zh",
+      "translation": "Chinese sonobuoys have kept extending in frequency, successively developing a vertical line-array sonobuoy system and a deployable/retractable-array sonobuoy system (no dates or designations)"
+     },
+     {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34652217",
+      "quote": "配套了最新的四型声呐浮标，以及鱼-12鱼雷等探测和打击手段",
+      "language": "zh",
+      "translation": "[the Y-9 ASW aircraft] is fitted with the four latest types of sonobuoys, plus Yu-12 torpedoes and other detection and strike means (PLA Navy spokesman, Airshow China, Dec 2026; buoys unnamed)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "plan_skf-18",
+    "best_match": "unnamed Chinese vertical line-array sonobuoy (possibly among the Y-9's four latest types)",
+    "why": "Only the buoy kind can be matched; designation, year and specs are unpublished. ",
+    "confidence": "low"
+   }
+  ],
+  "proposed_alm_stores": [],
+  "master_row": "keep (note: mod designation, real buoy unnamed)",
+  "blocked_sites": [],
+  "notes": "PLAN Pack mod store, not stock: ALM need not replace it and has no sourced value to override. Carriers in game: plan_y-9fq, plan_z-20f."
+ },
+ {
+  "family": "SKF-20",
+  "unlettered_is": "mod designation only (fictional, PLAN Pack): no real buoy carries this name and no designated variants exist",
+  "first_model": {
+   "designation": "unnamed real counterpart: Chinese active omnidirectional sonobuoy",
+   "service_year": null,
+   "end_year": null,
+   "basis": "No Chinese or English publication uses 'SKF'; the real buoys of this kind have no published designation or service year.",
+   "sources": [
+    {
+     "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+     "quote": "此后国内相关厂所又研制了主动全向声呐浮标、主动定向声呐浮标",
+     "language": "zh",
+     "translation": "afterwards [after the mid-1970s] domestic plants and institutes developed active omnidirectional and active directional sonobuoys (no dates or designations)"
+    },
+    {
+     "url": "https://www.thepaper.cn/newsDetail_forward_34652217",
+     "quote": "配套了最新的四型声呐浮标，以及鱼-12鱼雷等探测和打击手段",
+     "language": "zh",
+     "translation": "[the Y-9 ASW aircraft] is fitted with the four latest types of sonobuoys, plus Yu-12 torpedoes and other detection and strike means (PLA Navy spokesman, Airshow China, Dec 2026; buoys unnamed)"
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "unnamed Chinese active omnidirectional sonobuoy",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: no year published",
+    "what_differs": "Active omnidirectional ('2020 Active Omni Sonobuoy' per the mod).",
+    "status": "lead",
+    "sources": [
+     {
+      "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+      "quote": "此后国内相关厂所又研制了主动全向声呐浮标、主动定向声呐浮标",
+      "language": "zh",
+      "translation": "afterwards [after the mid-1970s] domestic plants and institutes developed active omnidirectional and active directional sonobuoys (no dates or designations)"
+     },
+     {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34652217",
+      "quote": "配套了最新的四型声呐浮标，以及鱼-12鱼雷等探测和打击手段",
+      "language": "zh",
+      "translation": "[the Y-9 ASW aircraft] is fitted with the four latest types of sonobuoys, plus Yu-12 torpedoes and other detection and strike means (PLA Navy spokesman, Airshow China, Dec 2026; buoys unnamed)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "plan_skf-20",
+    "best_match": "unnamed Chinese active omnidirectional sonobuoy",
+    "why": "Only the buoy kind can be matched; designation, year and specs are unpublished. ",
+    "confidence": "low"
+   }
+  ],
+  "proposed_alm_stores": [],
+  "master_row": "keep (note: mod designation, real buoy unnamed)",
+  "blocked_sites": [],
+  "notes": "PLAN Pack mod store, not stock: ALM need not replace it and has no sourced value to override. Carriers in game: plan_y-9fq, plan_z-18fa, plan_z-20f."
+ },
+ {
+  "family": "SQ-4",
+  "unlettered_is": "single model, no variants known (a specific AVIC buoy designation)",
+  "first_model": {
+   "designation": "SQ-4",
+   "service_year": null,
+   "end_year": null,
+   "basis": "One of the only two publicly named PLAN sonobuoys; carried by the KQ-200/Y-8Q (in service from 2015 per zh.wikipedia citing Rupprecht 2018). Its role is unpublished: a Chinese commentator (2024) notes it is smaller than the SQ-5 but looks almost the same and believes it is likewise an auxiliary buoy (communications or environmental measurement), not a search buoy.",
+   "sources": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/%E7%A9%BA%E6%BD%9B-200",
+     "quote": "具有四個用於部署聲納浮標（SQ-4和SQ-5）的開口",
+     "language": "zh",
+     "translation": "[the KQ-200's sonobuoy bay] has four openings for deploying sonobuoys (SQ-4 and SQ-5)"
+    },
+    {
+     "url": "https://user.guancha.cn/main/content?id=1335772",
+     "quote": "外界认为其应与SQ-5型一样，同属于辅助性声呐浮标（通信、环境测量）",
+     "language": "zh",
+     "translation": "observers think that, like the SQ-5, it [the SQ-4] is an auxiliary sonobuoy (communications, environmental measurement)"
+    },
+    {
+     "url": "https://user.guancha.cn/main/content?id=1335772",
+     "quote": "SQ-4型在个头上要小于SQ-5型温度深度测量浮标",
+     "language": "zh",
+     "translation": "the SQ-4 is smaller than the SQ-5 temperature-depth measuring buoy"
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "SQ-4",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: KQ-200 service entry 2015 is the airframe date; no buoy date",
+    "what_differs": "Type unpublished (possibly auxiliary, per the 2024 commentary); slightly shorter than SQ-5 (CMSI 2024, earlier research).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://zh.wikipedia.org/wiki/%E7%A9%BA%E6%BD%9B-200",
+      "quote": "前兩架原型機於2011年11月在陝西飛機工廠機場首次亮相，於2015年開始量產。",
+      "language": "zh",
+      "translation": "The first two prototypes appeared at the Shaanxi Aircraft factory airfield in November 2011; series production began in 2015."
+     }
+    ]
+   }
+  ],
+  "store_matches": [],
+  "proposed_alm_stores": [],
+  "master_row": "keep (kind 'other'; do not assume it is the search buoy)",
+  "blocked_sites": [],
+  "notes": "No store proposed: the buoy's acoustic role is unknown and may be non-acoustic (communications). The same 2024 article says the Y-8Q also carries passive omni, passive directional and active directional buoys of unknown designation (see SKF-14/15)."
+ },
+ {
+  "family": "SQ-5",
+  "unlettered_is": "single model, no variants known (bathythermograph, not an acoustic search buoy)",
+  "first_model": {
+   "designation": "SQ-5",
+   "service_year": null,
+   "end_year": null,
+   "basis": "Temperature-depth buoy used to measure the ocean background before laying active/passive patterns; functionally equivalent to the US AN/SSQ-36B; carried by the KQ-200/Y-8Q. No buoy-specific year (photo published by Sina in 2016-2017).",
+   "sources": [
+    {
+     "url": "http://mil.news.sina.com.cn/jssd/2016-07-26/doc-ifxuhukv7504194.shtml?from=wap",
+     "quote": "国产SQ-5型温度深度声呐浮标，主要用于布设主被动航空反潜声呐浮标阵位前的海洋背景测量。",
+     "language": "zh",
+     "translation": "Domestic SQ-5 temperature-depth sonobuoy, mainly used to measure the ocean background before laying active/passive airborne ASW sonobuoy patterns (photo caption, July 2016)."
+    },
+    {
+     "url": "https://user.guancha.cn/main/content?id=1335772",
+     "quote": "SQ-5型温度深度测量浮标，在作用上等同于美制AN/SSQ-36B",
+     "language": "zh",
+     "translation": "the SQ-5 temperature-depth measuring buoy, equivalent in function to the US AN/SSQ-36B"
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "SQ-5",
+    "service_year": null,
+    "end_year": null,
+    "year_status": "lead: earliest dated mention is the July 2016 Sina caption",
+    "what_differs": "Bathythermograph (temperature vs depth).",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "http://mil.news.sina.com.cn/jssd/2016-07-26/doc-ifxuhukv7504194.shtml?from=wap",
+      "quote": "国产SQ-5型温度深度声呐浮标",
+      "language": "zh",
+      "translation": "domestic SQ-5 temperature-depth sonobuoy"
+     }
+    ]
+   }
+  ],
+  "store_matches": [],
+  "proposed_alm_stores": [],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "No store proposed: a bathythermograph has no acoustic detection role in the game. The earliest dated SQ-5 caption found is July 2016 (Sina), a year earlier than the June 2017 caption in the master notes."
+ },
+ {
+  "family": "RGB-55A",
+  "unlettered_is": "stock store 'RGB-55' names no separate model: no source describes an unlettered RGB-55 buoy; 'RGB-55' appears only as shorthand (airwar 'управление излучением буев РГБ-55', Defense Express). The real buoy is RGB-55A.",
+  "first_model": {
+   "designation": "RGB-55A",
+   "service_year": 1980,
+   "end_year": null,
+   "basis": "Command-activated active omni ranging buoy of the Korshun-K system (Tu-142M accepted 6 Dec 1980), replacing the bulky RGB-3; still shown with the Tu-142M3 in 2012 and listed in airwar's Tu-142MZ armament line.",
+   "sources": [
+    {
+     "url": "https://www.airwar.ru/enc/sea/tu142m.html",
+     "quote": "Применяемый в ППС буй РГБ-55А является активным, ненаправленным.",
+     "language": "ru",
+     "translation": "The RGB-55A used in the system is active and non-directional."
+    },
+    {
+     "url": "http://www.airwar.ru/enc/sea/tu142m.html",
+     "quote": "6 декабря 1980 г. состоялся приказ Министра обороны о принятии на вооружение самолёта Ту-142М.",
+     "language": "ru",
+     "translation": "On 6 December 1980 the Minister of Defense ordered the Tu-142M accepted into service."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "RGB-55A",
+    "service_year": 1980,
+    "end_year": null,
+    "what_differs": "Pings formed aboard the aircraft and sent on command; range and Doppler radial speed; passive omni when not commanded; up to 1 h life; acoustic system 20-200 m; 55 kg; set of 16 (up to 15 loaded) on 4 acoustic frequencies; two-stage parachute.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://www.metaljournal.com.ua/tu-142-avia",
+      "quote": "Продолжительность работы буя — до часа, заглубление акустической системы 20-200 м, вес буя 55 кг. Дальность обнаружения не менее 5 км.",
+      "language": "ru",
+      "translation": "Buoy life up to an hour, acoustic system depth 20-200 m, weight 55 kg. Detection range at least 5 km."
+     },
+     {
+      "url": "https://bulat-dragon.livejournal.com/75551.html",
+      "quote": "Радиогидроакустический буй РГБ-55А — Радиогидроакустический буй активного типа ненаправленного действия с формированием зондирующих сигналов на борту самолёта",
+      "language": "ru",
+      "translation": "RGB-55A sonobuoy - an active non-directional sonobuoy with the sounding signals formed aboard the aircraft (2012 exhibition plate)"
+     },
+     {
+      "url": "https://bulat-dragon.livejournal.com/75551.html",
+      "quote": "масса = 55 кг, ... глубина погружения гидрофона = 20-200 м, ... комплект = 16 шт.",
+      "language": "ru",
+      "translation": "mass 55 kg, ... hydrophone depth 20-200 m, ... set of 16 (RGB-55A plate, 2012)"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "wp_rgb-55_sonobuoy",
+    "best_match": "RGB-55A",
+    "why": "Only real model; file 55 kg matches; active+passive omni sonar matches the description. File life 2700 s vs up to 1 h; depth 100 ft vs 20-200 m.",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "RGB-55A",
+    "store_id": "alm_rgb-55a",
+    "name": "RGB-55A",
+    "nick": "",
+    "alias_of": "wp_rgb-55_sonobuoy",
+    "set": {
+     "FOCDate": 1980,
+     "Life_h": 1,
+     "Depth_m": [
+      20,
+      200
+     ]
+    },
+    "sources": [
+     "http://www.airwar.ru/enc/sea/tu142m.html",
+     "https://www.metaljournal.com.ua/tu-142-avia"
+    ],
+    "notes": "Keep the stock nick. Mass already 55 kg. Replaces wp_rgb-55_sonobuoy on wp_tu-142m and wp_p-42."
+   }
+  ],
+  "master_row": "keep (master list already has RGB-55A)",
+  "blocked_sites": [],
+  "notes": "metaljournal once calls RGB-55A 'directional' but in the same paragraph says it works as passive non-directional; airwar and the 2012 plate say non-directional (kept)."
+ },
+ {
+  "family": "RGB-NM-1",
+  "unlettered_is": "specific model: RGB-NM-1 'Zheton' is the third buoy of the Baku-system line (RGB-N, RGB-NM, RGB-NM-1), not a family name",
+  "first_model": {
+   "designation": "RGB-NM-1",
+   "service_year": 1973,
+   "end_year": null,
+   "basis": "Last Soviet auto-start buoy, entered service in 1973; lower-frequency hydrophone and deeper cable than RGB-NM. Used on Be-12, Be-12N, Ka-25PL, Mi-14PL and Ka-27PL/Ka-28; shown with the Ka-27PL in 2012.",
+   "sources": [
+    {
+     "url": "http://www.airwar.ru/enc/sea/be12.html",
+     "quote": "только в 1973 г. поступил на вооружение последний буй с автопуском - РГБ-НМ-1 \"Жетон\".",
+     "language": "ru",
+     "translation": "only in 1973 did the last auto-start buoy, RGB-NM-1 Zheton, enter service."
+    },
+    {
+     "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+     "quote": "РГБ-НМ-1 («Жетон»)1973 г. Сдвинули частоты в НЧ диапазон,возросла дальность. Глубина гидрофона регулируемая 20,40,100 м.",
+     "language": "ru",
+     "translation": "RGB-NM-1 (Zheton) 1973. Frequencies moved to the low-frequency band, range increased. Adjustable hydrophone depth 20, 40, 100 m (veteran)."
+    }
+   ]
+  },
+  "variants": [
+   {
+    "designation": "RGB-NM-1",
+    "service_year": 1973,
+    "end_year": null,
+    "what_differs": "Versus RGB-NM: lower-frequency band, deeper hydrophone (2012 plate: 25/50/75/100 m; veteran: 20/40/100 m), 5 h standby, 45 min continuous transmission, 13.5 kg, scuttles at 6 h.",
+    "status": "sourced",
+    "sources": [
+     {
+      "url": "https://bulat-dragon.livejournal.com/75551.html",
+      "quote": "буями РГБ-НМ-1 ... глубина погружения гидрофона = 25, 50, 75, 100 м, ... время работы в дежурном режиме = 5 ч",
+      "language": "ru",
+      "translation": "RGB-NM-1 buoys ... hydrophone depth 25, 50, 75, 100 m, ... standby time 5 h (plate with the Ka-27PL, 2012)"
+     },
+     {
+      "url": "https://bulat-dragon.livejournal.com/75551.html",
+      "quote": "время работы в режиме непрерывного излучения = 45 мин., ... масса = 13,5 кг",
+      "language": "ru",
+      "translation": "continuous transmission time 45 min, ... mass 13.5 kg"
+     }
+    ]
+   }
+  ],
+  "store_matches": [
+   {
+    "store": "wp_rgb-nm1",
+    "best_match": "RGB-NM-1",
+    "why": "Name and the game's Baku-suite description match; file 13 kg vs plate 13.5 kg; life 3600 s vs 45 min continuous / 5 h standby; depth 100 ft (30.5 m) vs 25-100 m.",
+    "confidence": "high"
+   }
+  ],
+  "proposed_alm_stores": [
+   {
+    "variant": "RGB-NM-1",
+    "store_id": "alm_rgb-nm-1",
+    "name": "RGB-NM-1",
+    "nick": "",
+    "alias_of": "wp_rgb-nm1",
+    "set": {
+     "FOCDate": 1973,
+     "Mass_kg": 13.5,
+     "Life_h": 0.75,
+     "Depth_m": [
+      25,
+      50,
+      75,
+      100
+     ]
+    },
+    "sources": [
+     "http://www.airwar.ru/enc/sea/be12.html",
+     "https://bulat-dragon.livejournal.com/75551.html"
+    ],
+    "notes": "Life 0.75 h follows ALM's convention for auto-start Baku buoys (alm_rgb-n 8 h and alm_rgb-nm 1 h are their continuous-transmission times); standby is 5 h. Depth from the official plate; the veteran's 20/40/100 m is the alternative. Keep the stock nick."
+   }
+  ],
+  "master_row": "keep",
+  "blocked_sites": [],
+  "notes": "Stock carriers (sov_be12 1973, sov_be12n 1976, wp_mi-14 1975, wp_ka-27 1981, plan_ka-28 1998) agree with earlier airframe research."
+ }
+]

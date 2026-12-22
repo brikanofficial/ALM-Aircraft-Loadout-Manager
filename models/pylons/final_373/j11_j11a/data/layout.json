@@ -1,0 +1,63 @@
+{
+ "units": "metres, Blender frame +X left, +Y aft (nose -Y), +Z up, origin = top attachment point on the wing underside above the lock",
+ "stations": [
+  {
+   "number": 1,
+   "kind": "B",
+   "side": 0,
+   "label": "S",
+   "store": "fab250",
+   "lock_point": [
+    0.0,
+    0.0,
+    -0.487
+   ],
+   "roll_deg_blender_y": 0.0
+  }
+ ],
+ "triangles_low": 926,
+ "triangles_high": 3512,
+ "px_per_m_2048": 1121.4109905686287,
+ "bbox": [
+  [
+   -0.12227537482976913,
+   -1.059999942779541,
+   -0.553873598575592
+  ],
+  [
+   0.12227537482976913,
+   1.059999942779541,
+   0.016745999455451965
+  ]
+ ],
+ "body": {
+  "w": 0.128,
+  "h": 0.21499999999999997,
+  "top": -0.28200000000000003,
+  "bot": -0.497
+ },
+ "beam": {
+  "front_s": 0.4,
+  "rear_top_s": -0.3,
+  "rear_bottom_s": -0.2,
+  "width": 0.11,
+  "bottom_z": -0.27
+ },
+ "length": 2.12,
+ "lock_face_z": -0.487,
+ "store_top_z": -0.528,
+ "lug_spacing": 0.25,
+ "lug_allow": 0.041000000000000036,
+ "yokes_s": 0.36,
+ "pad_centre_xz": [
+  0.07000000029802322,
+  -0.5450000166893005
+ ],
+ "pad_dir_xz": [
+  -0.5220000147819519,
+  -0.8529999852180481
+ ],
+ "wing_underside_game_y": 0.2793898664558992,
+ "station_game_y": -0.3203,
+ "station_game_z": -2.1157
+}

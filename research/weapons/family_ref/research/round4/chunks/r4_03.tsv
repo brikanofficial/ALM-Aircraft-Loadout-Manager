@@ -1,0 +1,14 @@
+kind	category	family	designation	country	stores	workbook	sheet	page_row	round1	basis	question
+designer_dates	Sonobuoys	HQS-7	HQS-7	Japan	alm_hqs-7	07	HQS-7	3	yes	sonobuoy research: HQS-7 (research sheet Sonobuoys row 40); ALM store alm_hqs-7: IOC 1971 / FOC 1973	page operators: JPN
+designer_dates	Sonobuoys	HQS-8	HQS-8	Japan	alm_hqs-8	07	HQS-8	3	yes	sonobuoy research: HQS-8 (research sheet Sonobuoys row 41); ALM store alm_hqs-8: IOC 1971 / FOC 1973	page operators: JPN
+designer_dates	Sonobuoys	HQS-9	HQS-9	Japan	alm_hqs-9	07	HQS-9	3	yes	sonobuoy research: HQS-9 (research sheet Sonobuoys row 42); ALM store alm_hqs-9: IOC 1971 / FOC 1973	page operators: JPN
+designer_dates	Sonobuoys	SKF-1	SKF-1	China	alm_skf-1	07	SKF-1	3	no	sonobuoy research: SKF-1 (research sheet Sonobuoys row 17); ALM store alm_skf-1: IOC 1975 / FOC 1977	
+designer_dates	Sonobuoys	SKF-12	SKF-12	China	plan_skf-12	07	SKF-12	3	no	sonobuoy research: SKF-12 (research sheet Sonobuoys row 18); no date in the research	
+designer_dates	Sonobuoys	SKF-14	SKF-14	China	plan_skf-14	07	SKF-14	3	no	sonobuoy research: SKF-14 (research sheet Sonobuoys row 14); no date in the research	
+designer_dates	Sonobuoys	SKF-15	SKF-15	China	plan_skf-15	07	SKF-15	3	no	sonobuoy research: SKF-15 (research sheet Sonobuoys row 9); no date in the research	
+designer_dates	Sonobuoys	SKF-16	SKF-16	China	plan_skf-16	07	SKF-16	3	no	sonobuoy research: SKF-16 (research sheet Sonobuoys row 16); no date in the research	
+designer_dates	Sonobuoys	SKF-18	SKF-18	China	plan_skf-18	07	SKF-18	3	no	sonobuoy research: SKF-18 (research sheet Sonobuoys row 19); no date in the research	
+designer_dates	Sonobuoys	SKF-2	SKF-2	China	alm_skf-2	07	SKF-2	3	no	sonobuoy research: SKF-2 (research sheet Sonobuoys row 15); ALM store alm_skf-2: IOC 1980 / FOC 1982	
+designer_dates	Sonobuoys	SKF-20	SKF-20	China	plan_skf-20	07	SKF-20	3	no	sonobuoy research: SKF-20 (research sheet Sonobuoys row 11); no date in the research	
+designer_dates	Sonobuoys	SSQ-2	AN/SSQ-2B	United States	alm_ssq-2	07	SSQ-2	3	yes	sonobuoy research: SSQ-2B (research sheet Sonobuoys row 134); ALM store alm_ssq-2: IOC - / FOC 1956	page operators: CAN, USA
+designer_dates	Sonobuoys	SSQ-41	AN/SSQ-41A	United States	alm_ssq-41a	07	SSQ-41	6	yes	sonobuoy research: SSQ-41A (research sheet Sonobuoys row 144); ALM store alm_ssq-41a: IOC 1971 / FOC 1973	page operators: USA

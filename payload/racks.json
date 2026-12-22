@@ -1,0 +1,550 @@
+{
+  "_doc": "TASK_370: ALM's own rack containers. container -> research rack ids (research/rack_research.json racks) it draws, label (the rack's name in the loadout window), the container file's round (base game), mass, fuel (RPK), attachments (FORMAT_NOTES order). TASK_370b: stock_counts_on_rack = aircraft whose stock count on this rack's kind is drawn on the ALM rack too (user 2026-12-06: J-16 / J-15T / SH-5 x6 on the Chinese MER like x2-x5). TASK_372 (user 2026-12-07): stock_counts_on_rack also F-111C / F-111C AUP x6 (BRU-3A/A), F-5E (USAF / ROK / CH) x5 (MER-5E), Mirage III / 5 TER x3 (RPK-10), B-52D M117 x4 and Mk 82 x6 (I-beam halves); alm_rk_b52_ibeam (12-station single-pylon I-beam, never used) removed - its ini and mesh are in payload/_to_delete/. TASK_373 (user 2026-12-07): J-11 family wing pylons - per pylon type a single-store pylon container (kind 'pylon', no research rack id; in-memory per store) and a pylon + MBD3-U6-68 combined container (`replaces` the MBD3 on the stations research/pylons_373.json lists; `kind_of` = the research rack whose kind it has). TASK_375: an entry '<sheet>:<station>' lists one station only (Su-24 side fuselage points W1S2 / W1S3: FAB-250 x2 on the MBD3-U6-68 instead of the game's MiG-25RB twin mesh; the glove points keep the model's own MBD3). 2026-12-12 (FORMAT.md 3m, Brikan: every ready-loaded rack): the stock count hangs on the ALM rack on every aircraft where the stock option is a ready-loaded rack container (counts.Solver `ready`); stock_counts_on_rack stays for its station entries' exact clears and for stock groups it lists.",
+  "alm_rk_mbd3_u6_68": {
+    "label": "MBD3-U6-68",
+    "rack_ids": [
+      "SU_MBD3_U6_68"
+    ],
+    "round": "wp_fab-250",
+    "mass_kg": 148,
+    "mass_source": "FORMAT_NOTES (manufacturer <= 148 kg)",
+    "fuel_kg": 0,
+    "model": "mbd3.zip",
+    "attachments": 6,
+    "labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "stock_counts_on_rack": [
+      "wp_su-24a:W1S2",
+      "wp_su-24a:W1S3",
+      "wp_su-24m:W1S2",
+      "wp_su-24m:W1S3",
+      "wp_su-24km:W1S2",
+      "wp_su-24km:W1S3"
+    ]
+  },
+  "alm_rk_mbd3_u2t": {
+    "label": "MBD3-U2T-1",
+    "rack_ids": [
+      "SU_MBD3_U2T"
+    ],
+    "round": "wp_fab-500",
+    "mass_kg": 140,
+    "mass_source": "FORMAT_NOTES (manufacturer 140 kg)",
+    "fuel_kg": 0,
+    "model": "mbd3u2t.zip",
+    "attachments": 2,
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "alm_rk_mbd2_67u": {
+    "label": "MBD2-67U",
+    "rack_ids": [
+      "SU_MBD2_67U"
+    ],
+    "round": "wp_fab-100",
+    "mass_kg": 60,
+    "mass_source": "estimate (TASK_370; no source)",
+    "fuel_kg": 0,
+    "model": "mbd2.zip",
+    "attachments": 4,
+    "labels": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  "alm_rk_cn_mer6": {
+    "label": "Chinese 6-bomb rack",
+    "rack_ids": [
+      "CN_MER6"
+    ],
+    "round": "wp_fab-250",
+    "mass_kg": 148,
+    "mass_source": "as MBD3-U6-68 (same mesh)",
+    "fuel_kg": 0,
+    "model": "cn_mer6.zip",
+    "attachments": 6,
+    "labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "stock_counts_on_rack": [
+      "plaaf_j-16",
+      "plan_j-15t",
+      "plan_sh-5"
+    ]
+  },
+  "alm_rk_cn_twin500": {
+    "label": "Chinese twin bomb rack",
+    "rack_ids": [
+      "CN_TWIN500",
+      "CN_TWIN250"
+    ],
+    "round": "wp_fab-500",
+    "mass_kg": 140,
+    "mass_source": "as MBD3-U2T (same mesh)",
+    "fuel_kg": 0,
+    "model": "cn_twin500.zip",
+    "attachments": 2,
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "alm_rk_at730": {
+    "label": "AT-730",
+    "rack_ids": [
+      "FR_AT730"
+    ],
+    "round": "usn_mk-82",
+    "mass_kg": 70,
+    "mass_source": "estimate (TASK_370; no source)",
+    "fuel_kg": 0,
+    "model": "at730.zip",
+    "attachments": 3,
+    "labels": [
+      "G",
+      "C",
+      "D"
+    ]
+  },
+  "alm_rk_clb4": {
+    "label": "CLB 4",
+    "rack_ids": [
+      "FR_CLB4"
+    ],
+    "round": "usn_mk-82",
+    "mass_kg": 100,
+    "mass_source": "estimate (TASK_370; no source)",
+    "fuel_kg": 0,
+    "model": "clb4.zip",
+    "attachments": 4,
+    "labels": [
+      "1 FL",
+      "2 FR",
+      "3 AL",
+      "4 AR"
+    ]
+  },
+  "alm_rk_auf2": {
+    "label": "AUF 2",
+    "rack_ids": [
+      "FR_AUF2"
+    ],
+    "round": "usn_mk-82",
+    "mass_kg": 80,
+    "mass_source": "FORMAT_NOTES (Aresia AUF 2 sheet)",
+    "fuel_kg": 0,
+    "model": "auf2.zip",
+    "attachments": 2,
+    "labels": [
+      "1 L",
+      "2 R"
+    ]
+  },
+  "alm_rk_rpk": {
+    "label": "RPK-10",
+    "rack_ids": [
+      "FR_RPK4",
+      "AU_RPK10"
+    ],
+    "round": "usn_mk-82",
+    "mass_kg": 100,
+    "mass_source": "FORMAT_NOTES (RAAF Mirage IIIO manual, empty)",
+    "fuel_kg": 390,
+    "model": "rpk.zip",
+    "attachments": 4,
+    "labels": [
+      "1 FO",
+      "2 AO",
+      "3 FI",
+      "4 AI"
+    ],
+    "stock_counts_on_rack": [
+      "ch_mirage_v_pantera",
+      "ch_mirage_vc",
+      "ch_mirage_vfc",
+      "fr_mirage_iii"
+    ]
+  },
+  "alm_rk_pm3": {
+    "label": "PM-3",
+    "rack_ids": [
+      "FR_PM3"
+    ],
+    "round": "usn_mk-82",
+    "mass_kg": 70,
+    "mass_source": "FORMAT_NOTES (RAAF Mirage IIIO manual, 70.3 kg)",
+    "fuel_kg": 0,
+    "model": "pm3.zip",
+    "attachments": 2,
+    "labels": [
+      "1 F",
+      "2 A"
+    ]
+  },
+  "alm_rk_nafgan": {
+    "label": "Nafgan",
+    "rack_ids": [
+      "IL_NAFGAN"
+    ],
+    "round": "usn_mk-82",
+    "mass_kg": 60,
+    "mass_source": "estimate (TASK_370; no source)",
+    "fuel_kg": 0,
+    "model": "nafgan.zip",
+    "attachments": 2,
+    "labels": [
+      "1 F",
+      "2 A"
+    ]
+  },
+  "alm_rk_jp_der": {
+    "label": "DER",
+    "rack_ids": [
+      "JP_DER"
+    ],
+    "round": "usn_mk-82",
+    "mass_kg": 45,
+    "mass_source": "estimate (TASK_370; no source)",
+    "fuel_kg": 0,
+    "model": "jp_der.zip",
+    "attachments": 2,
+    "labels": [
+      "1 L",
+      "2 R"
+    ]
+  },
+  "alm_rk_jp_fer": {
+    "label": "FER",
+    "rack_ids": [
+      "JP_FER"
+    ],
+    "round": "usn_mk-82",
+    "mass_kg": 80,
+    "mass_source": "estimate (TASK_370; no source)",
+    "fuel_kg": 0,
+    "model": "jp_fer.zip",
+    "attachments": 4,
+    "labels": [
+      "1 FL",
+      "2 FR",
+      "3 AL",
+      "4 AR"
+    ]
+  },
+  "alm_rk_se_m71": {
+    "label": "m/71 bomb launcher",
+    "rack_ids": [
+      "SE_M71_QUAD"
+    ],
+    "round": "usn_mk-82",
+    "mass_kg": 125,
+    "mass_source": "FORMAT_NOTES (AJS-37 manual)",
+    "fuel_kg": 0,
+    "model": "se_m71.zip",
+    "attachments": 4,
+    "labels": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  "alm_rk_bru33": {
+    "label": "BRU-33",
+    "rack_ids": [
+      "US_BRU33"
+    ],
+    "round": "usn_mk-83",
+    "mass_kg": 91,
+    "mass_source": "FORMAT_NOTES (A1-F18EA-NFM-200, 200 lb)",
+    "fuel_kg": 0,
+    "model": "bru33.zip",
+    "attachments": 2,
+    "labels": [
+      "1 L",
+      "2 R"
+    ]
+  },
+  "alm_rk_bru55": {
+    "label": "BRU-55",
+    "rack_ids": [
+      "US_BRU55"
+    ],
+    "round": "usn_mk-83",
+    "mass_kg": 100,
+    "mass_source": "FORMAT_NOTES (estimate)",
+    "fuel_kg": 0,
+    "model": "bru55.zip",
+    "attachments": 2,
+    "labels": [
+      "1 L",
+      "2 R"
+    ]
+  },
+  "alm_rk_mer5e": {
+    "label": "MER-5E",
+    "rack_ids": [
+      "US_MER5E"
+    ],
+    "round": "usn_mk-82",
+    "mass_kg": 95,
+    "mass_source": "estimate (TASK_370; MER-10 class)",
+    "fuel_kg": 0,
+    "model": "mer5e.zip",
+    "attachments": 5,
+    "labels": [
+      "1 FB",
+      "2 FL",
+      "3 FR",
+      "4 AL",
+      "5 AR"
+    ],
+    "stock_counts_on_rack": [
+      "ch_f-5e",
+      "rok_f5e",
+      "usaf_f-5e"
+    ]
+  },
+  "alm_rk_bru3a": {
+    "label": "BRU-3A/A",
+    "rack_ids": [
+      "US_BRU3A"
+    ],
+    "round": "usaf_m117",
+    "mass_kg": 150,
+    "mass_source": "estimate (TASK_370; no source)",
+    "fuel_kg": 0,
+    "model": "bru3a.zip",
+    "attachments": 6,
+    "labels": [
+      "1 FB",
+      "2 FL",
+      "3 FR",
+      "4 AB",
+      "5 AL",
+      "6 AR"
+    ],
+    "stock_counts_on_rack": [
+      "raaf_f-111c",
+      "raaf_f-111c_aup"
+    ]
+  },
+  "alm_rk_b52_hsab": {
+    "label": "HSAB",
+    "rack_ids": [
+      "US_HSAB"
+    ],
+    "round": "usaf_m117",
+    "mass_kg": 1000,
+    "mass_source": "FORMAT_NOTES (estimate)",
+    "fuel_kg": 0,
+    "model": "b52_hsab.zip",
+    "attachments": 9,
+    "labels": [
+      "1 FB",
+      "2 FL",
+      "3 FR",
+      "4 MB",
+      "5 ML",
+      "6 MR",
+      "7 AB",
+      "8 AL",
+      "9 AR"
+    ]
+  },
+  "alm_rk_b52_ibeam_f": {
+    "label": "I-beam front MER",
+    "rack_ids": [
+      "US_B52_MER_F"
+    ],
+    "round": "usaf_m117",
+    "mass_kg": 450,
+    "mass_source": "half of the I-beam estimate (FORMAT_NOTES 900 kg)",
+    "fuel_kg": 0,
+    "model": "b52_ibeam.zip (TASK_371 half: scripts/racktool.py)",
+    "attachments": 6,
+    "labels": [
+      "1 FB",
+      "2 FL",
+      "3 FR",
+      "4 AB",
+      "5 AL",
+      "6 AR"
+    ],
+    "stock_counts_on_rack": [
+      "usaf_b-52d"
+    ]
+  },
+  "alm_rk_b52_ibeam_a": {
+    "label": "I-beam rear MER",
+    "rack_ids": [
+      "US_B52_MER_A"
+    ],
+    "round": "usaf_m117",
+    "mass_kg": 450,
+    "mass_source": "half of the I-beam estimate (FORMAT_NOTES 900 kg)",
+    "fuel_kg": 0,
+    "model": "b52_ibeam.zip (TASK_371 half: scripts/racktool.py)",
+    "attachments": 6,
+    "labels": [
+      "1 FB",
+      "2 FL",
+      "3 FR",
+      "4 AB",
+      "5 AL",
+      "6 AR"
+    ],
+    "stock_counts_on_rack": [
+      "usaf_b-52d"
+    ]
+  },
+  "alm_rk_b52_ibeam": {
+    "label": "I-beam (2 MER)",
+    "rack_ids": [
+      "US_IBEAM2MER"
+    ],
+    "round": "usaf_m117",
+    "mass_kg": 900,
+    "mass_source": "FORMAT_NOTES (estimate, 900 kg)",
+    "fuel_kg": 0,
+    "model": "b52_ibeam.zip (the whole I-beam: export/b52_ibeam.obj without LODs)",
+    "attachments": 12,
+    "labels": [
+      "1 F1B",
+      "2 F1L",
+      "3 F1R",
+      "4 A1B",
+      "5 A1L",
+      "6 A1R",
+      "7 F2B",
+      "8 F2L",
+      "9 F2R",
+      "10 A2B",
+      "11 A2L",
+      "12 A2R"
+    ]
+  },
+  "alm_pyl_j11b_w": {
+    "label": "pylon",
+    "rack_ids": [],
+    "kind": "pylon",
+    "pylon_type": "j11b_old",
+    "round": "wp_fab-250",
+    "mass_kg": 65.0,
+    "mass_source": "estimate (MESH_INFO, no source)",
+    "fuel_kg": 0,
+    "model": "models/pylons/final_373/j11b_old/obj/alm_pyl_j11b_w.obj",
+    "attachments": 1,
+    "labels": [
+      "1"
+    ]
+  },
+  "alm_rk_j11b_pyl_mbd3": {
+    "label": "MBD3-U6-68 on pylon",
+    "rack_ids": [],
+    "kind_of": "SU_MBD3_U6_68",
+    "replaces": "alm_rk_mbd3_u6_68",
+    "pylon_type": "j11b_old",
+    "round": "wp_fab-250",
+    "mass_kg": 213.0,
+    "mass_source": "pylon 65 (estimate) + MBD3-U6-68 148 (FORMAT_NOTES)",
+    "fuel_kg": 0,
+    "model": "alm_rk_j11b_pyl_mbd3",
+    "attachments": 6,
+    "labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "alm_pyl_j11b_new_w": {
+    "label": "pylon",
+    "rack_ids": [],
+    "kind": "pylon",
+    "pylon_type": "j11bg_new",
+    "round": "wp_fab-250",
+    "mass_kg": 90.0,
+    "mass_source": "estimate (MESH_INFO, no source)",
+    "fuel_kg": 0,
+    "model": "models/pylons/final_373/j11bg_new/obj/alm_pyl_j11b_new_w.obj",
+    "attachments": 1,
+    "labels": [
+      "1"
+    ]
+  },
+  "alm_rk_j11b_new_pyl_mbd3": {
+    "label": "MBD3-U6-68 on pylon",
+    "rack_ids": [],
+    "kind_of": "SU_MBD3_U6_68",
+    "replaces": "alm_rk_mbd3_u6_68",
+    "pylon_type": "j11bg_new",
+    "round": "wp_fab-250",
+    "mass_kg": 238.0,
+    "mass_source": "pylon 90 (estimate) + MBD3-U6-68 148 (FORMAT_NOTES)",
+    "fuel_kg": 0,
+    "model": "alm_rk_j11b_new_pyl_mbd3",
+    "attachments": 6,
+    "labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "alm_pyl_j11_w": {
+    "label": "pylon",
+    "rack_ids": [],
+    "kind": "pylon",
+    "pylon_type": "j11_j11a",
+    "round": "wp_fab-250",
+    "mass_kg": 65.0,
+    "mass_source": "estimate (MESH_INFO, no source)",
+    "fuel_kg": 0,
+    "model": "models/pylons/final_373/j11_j11a/obj/alm_pyl_j11_w.obj",
+    "attachments": 1,
+    "labels": [
+      "1"
+    ]
+  },
+  "alm_rk_j11_pyl_mbd3": {
+    "label": "MBD3-U6-68 on pylon",
+    "rack_ids": [],
+    "kind_of": "SU_MBD3_U6_68",
+    "replaces": "alm_rk_mbd3_u6_68",
+    "pylon_type": "j11_j11a",
+    "round": "wp_fab-250",
+    "mass_kg": 213.0,
+    "mass_source": "pylon 65 (estimate) + MBD3-U6-68 148 (FORMAT_NOTES)",
+    "fuel_kg": 0,
+    "model": "alm_rk_j11_pyl_mbd3",
+    "attachments": 6,
+    "labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  }
+}

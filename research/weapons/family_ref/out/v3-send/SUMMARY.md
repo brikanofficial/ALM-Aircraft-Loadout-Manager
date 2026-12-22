@@ -1,0 +1,424 @@
+# Layout V3 migration
+
+Built with: `python3 -m famref.migrate_v3 build`
+
+Each file holds one workbook's updates, in the order they are sent. The first update of each file uses the base revision in its name; update k uses base + k - 1. The Glossary sheets and the master list get no edit. The Specifications label and option-name rows are written once per page and copied (copyCells) for every other block of the workbook, across sheets. Rows that were just inserted are blank, so only their values are written. Row numbers below are rows of the live sheet as it is today (layout V2).
+
+Total: 10 files, 583 updates, 1675497 characters of JSON (1.7 MB), 9783 edits, 16946 null cells written.
+
+## 01 Air-to-air missiles
+
+- File: `01.base43.json`: 101 updates, 1469 edits, 289248 characters of JSON, base revision 43, expected final revision 144
+- Pages: 42 (42 converted, 0 rewritten in full, 0 left alone)
+- Variant blocks: 118; option columns: 92
+- Store rows: 126
+- copyCells edits: 117; null cells written: 4699
+- Stores not found in any source (0): none
+- Stores with several source files (8): usn_aim-9l (2 copies, copy unconfirmed); usn_aim-9m (2 copies, copy unconfirmed); spa_meteor (2 copies, copy unconfirmed); fr_meteor (2 copies, copy unconfirmed); mr_gripen_meteor (2 copies, copy unconfirmed); is_python3 (2 copies, copy unconfirmed); wp_aa-12 (2 copies, copy unconfirmed); fr_r550-2 (2 copies, copy unconfirmed)
+- Each block's first designer row, when it has no operator code, moves into the heading and is deleted (country to B, local designation to D, dates to E-G, confidence to H, basis to J, sources to K, stores to the store rows) (9): AIM-424 row 4 (AIM-424); AIM-9 row 102 (AIM-9JULI); AIM-9 row 173 (AIM-9P-3); AIM-9 row 181 (AIM-9P-4); AIM-9 row 192 (AIM-9S); ATASK row 4 (ATASK); Meteor row 4 (Meteor); PL-15 row 8 (PL-15E); R-37 row 4 (R-37)
+- Rewritten in full: none
+- Left alone (live page differs from its V2 rendering, or left by hand): none
+
+## 02 Air-to-surface missiles
+
+- File: `02.base49.json`: 142 updates, 2560 edits, 443539 characters of JSON, base revision 49, expected final revision 191
+- Pages: 72 (72 converted, 0 rewritten in full, 0 left alone)
+- Variant blocks: 158; option columns: 153
+- Store rows: 154
+- copyCells edits: 157; null cells written: 6997
+- Stores not found in any source (0): none
+- Stores with several source files (10): usa_agm-114m_bf (2 copies, copy unconfirmed); usa_agm-114r_mp (2 copies, copy unconfirmed); usn_agm-65d (2 copies, copy unconfirmed); usn_agm-65f (2 copies, copy unconfirmed); usn_agm-88e (2 copies, copy unconfirmed); fr_as11 (2 copies, copy unconfirmed); fr_as12 (2 copies, copy unconfirmed); usa_bgm-71a (2 copies, copy unconfirmed); it_marte_mk2 (2 copies, copy unconfirmed); rn_sea_skua (3 copies, copy unconfirmed)
+- Each block's first designer row, when it has no operator code, moves into the heading and is deleted (country to B, local designation to D, dates to E-G, confidence to H, basis to J, sources to K, stores to the store rows) (15): AKF-98 row 4 (AKF-98); AKF-98 row 9 (AKF-98A); AS.37 row 4 (AS.37); BRM-90 row 4 (BRM-90A); GBU-75 row 4 (GBU-75); Kh-29 row 12 (Kh-29TE); Kh-41 row 4 (Kh-41); Kh-59 row 14 (Kh-59ME); Kh-59 row 21 (Kh-59MK); LD-8 row 4 (LD-8A); Marte row 13 (MBDA Marte ER); Penguin row 9 (Penguin Mk 2 Mod 7); YJ-1 row 4 (YJ-1); YJ-9 row 8 (YJ-9E); YJ-98 row 4 (YJ-98)
+- Rewritten in full: none
+- Left alone (live page differs from its V2 rendering, or left by hand): none
+
+## 03 Bombs
+
+- File: `03.base34.json`: 79 updates, 1593 edits, 241318 characters of JSON, base revision 34, expected final revision 113
+- Pages: 64 (64 converted, 0 rewritten in full, 0 left alone)
+- Variant blocks: 79; option columns: 85
+- Store rows: 88
+- copyCells edits: 78; null cells written: 1733
+- Stores not found in any source (0): none
+- Stores with several source files (5): usn_gbu-12d (2 copies, copy unconfirmed); usn_gbu-24 (2 copies, copy unconfirmed); usn_mk-82 (2 copies, copy unconfirmed); usn_mk-83 (2 copies, copy unconfirmed); usn_mk-84 (2 copies, copy unconfirmed)
+- Each block's first designer row, when it has no operator code, moves into the heading and is deleted (country to B, local designation to D, dates to E-G, confidence to H, basis to J, sources to K, stores to the store rows) (11): 100 kg bomb row 4 (100 kg bomb); BBM2 row 4 (BBM2); BR-125 row 4 (BR-125); BRPS-500 row 4 (BRPS-500); GB-1000 row 4 (GB-1000); GB-250 row 4 (GB-250); GB-3 row 4 (GB-3); GBU-49 row 4 (GBU-49); LS-6 row 4 (LS-6 500kg (ER)); LS-6 row 10 (LS-6/250); LS-6 row 15 (LS-6/500)
+- Rewritten in full: none
+- Left alone (live page differs from its V2 rendering, or left by hand): none
+
+## 04 Rockets
+
+- File: `04.base11.json`: 21 updates, 382 edits, 63808 characters of JSON, base revision 11, expected final revision 32
+- Pages: 19 (19 converted, 0 rewritten in full, 0 left alone)
+- Variant blocks: 21; option columns: 33
+- Store rows: 27
+- copyCells edits: 20; null cells written: 367
+- Stores not found in any source (0): none
+- Stores with several source files (2): adf_fz90 (2 copies, no ALM marker); fr_sneb (2 copies, copy unconfirmed)
+- Each block's first designer row, when it has no operator code, moves into the heading and is deleted (country to B, local designation to D, dates to E-G, confidence to H, basis to J, sources to K, stores to the store rows) (3): 130-2 FFAR row 4 (130-2 FFAR); hpsrak m-49B row 4 (hpsrak m/49B); psrak m-49B row 4 (psrak m/49B)
+- Rewritten in full: none
+- Left alone (live page differs from its V2 rendering, or left by hand): none
+
+## 05 Torpedoes
+
+- File: `05.base218.json`: 41 updates, 616 edits, 127738 characters of JSON, base revision 218, expected final revision 259
+- Pages: 23 (22 converted, 1 rewritten in full, 0 left alone)
+- Variant blocks: 42; option columns: 79
+- Store rows: 51
+- copyCells edits: 36; null cells written: 1405
+- Stores not found in any source (0): none
+- Stores with several source files (5): fr_f17_mod1 (2 copies, no ALM marker); fr_l3 (2 copies, copy unconfirmed); usn_mk50_air (2 copies, copy unconfirmed); usn_mk54_air (3 copies, copy unconfirmed); fr_mu_90_air (3 copies, copy unconfirmed)
+- Each block's first designer row, when it has no operator code, moves into the heading and is deleted (country to B, local designation to D, dates to E-G, confidence to H, basis to J, sources to K, stores to the store rows) (3): A.244 row 8 (A.244/S); MK 54 row 12 (MK 54 M2); Yu-7 row 4 (Y-7C)
+- Rewritten in full: MK 46
+- Left alone (live page differs from its V2 rendering, or left by hand): none
+
+### MK 46: cells the full rewrite overwrites
+
+226 owner cells (the owner approves these before the send), 56 Specifications cells (the approved replacements: label and option-name rows, store rows).
+
+- owner B3: live 'Desginer', new 'Designer'
+- owner B8: live 460, new None
+- owner C8: live 'ASW', new None
+- owner D8: live 230, new None
+- owner I8: live 'VeryTiny', new None
+- owner J8: live 'VerySmall', new None
+- owner K8: live 115, new None
+- owner L8: live 0.5, new None
+- owner M8: live 0, new None
+- owner N8: live 1, new None
+- owner O8: live 0.99, new None
+- owner P8: live 100, new None
+- owner Q8: live 80, new None
+- owner R8: live 0, new None
+- owner S8: live 27, new None
+- owner T8: live 'Medium', new None
+- owner U8: live 'Always', new None
+- owner V8: live 10, new None
+- owner W8: live True, new None
+- owner X8: live 10, new None
+- owner Y8: live 0, new None
+- owner Z8: live 2, new None
+- owner AA8: live 45, new None
+- owner AB8: live 10, new None
+- owner AC8: live 10, new None
+- owner AD8: live 0.5, new None
+- owner AE8: live 5, new None
+- owner AF8: live 100, new None
+- owner AG8: live 1000, new None
+- owner AH8: live 1450, new None
+- owner AI8: live 0.85, new None
+- owner AJ8: live 0.85, new None
+- owner AK8: live 90, new None
+- owner AL8: live 1, new None
+- owner AM8: live 1, new None
+- owner AN8: live 30, new None
+- owner AO8: live 210, new None
+- owner AP8: live 0.15, new None
+- owner AQ8: live 8, new None
+- owner AR8: live 25, new None
+- owner AS8: live 3, new None
+- owner AT8: live 45, new None
+- owner AU8: live 1, new None
+- owner AV8: live 10, new None
+- owner AW8: live 65900, new None
+- owner AX8: live 0.5, new None
+- owner AY8: live 6, new None
+- owner AZ8: live 200, new None
+- owner B10: live 'Operator', new None
+- owner C10: live 'Operator country', new None
+- owner D10: live 'Local designation', new None
+- owner I10: live 'Store(s) in game', new None
+- owner J10: live 'Date basis', new None
+- owner K10: live 'Sources / notes', new None
+- owner B11: live 'USA', new 'Operator'
+- owner C11: live 'United States', new 'Operator country'
+- owner E11: live 1965, new 'IOC'
+- owner F11: live 1967, new 'FOC'
+- owner H11: live 'Medium', new 'Confidence'
+- owner I11: live 'usn_mk46_mod0_air', new 'Store(s) in game'
+- owner J11: live 'service entry 1965; FOC = IOC + 2; US Navy, own design; confidence medium; c..., new 'Date basis'
+- owner K11: live 'https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167898/..., new 'Sources / notes'
+- owner A14: live 'MK 46 M1', new None
+- owner B15: live 'USA', new 'United States'
+- owner C15: live 'United States', new None
+- owner I15: live 'usn_mk46_mod1_air', new None
+- owner A18: live 'MK 46 M2', new 'Store'
+- owner A19: live 'MK 46 M2', new 'Real world'
+- owner B19: live 'USA', new None
+- owner C19: live 'United States', new None
+- owner E19: live 1972, new None
+- owner F19: live 1975, new None
+- owner G19: live 1971, new None
+- owner H19: live 'Medium', new None
+- owner I19: live 'usn_mk46_air', new None
+- owner J19: live 'service entry 1972; US Navy own design (Aerojet/Honeywell); Mod 2 added snak..., new None
+- owner K19: live 'https://weaponsystems.net/system/450-Mk%2046 [ioc]\nhttps://ja.wikipedia.org..., new None
+- owner A22: live 'MK 46 M5', new None
+- owner A23: live 'MK 46 M5', new None
+- owner E23: live 1979, new 1967
+- owner F23: live 1984, new 1969
+- owner H23: live 'Medium', new 'Low'
+- owner I23: live 'usn_mk46_5_air, usn_mk46_mod5_air', new 'usn_mk46_mod1_air'
+- owner J23: live 'service entry 1979; US Navy, own design; confidence medium; conflicts: navwe..., new 'service entry (Mod 1 dated 1967 by Wikipedia; no delivery record found) 1967...
+- owner K23: live "https://en.wikipedia.org/wiki/Mark_46_torpedo [ioc]\nhttps://navweaps.com/We..., new 'https://en.wikipedia.org/wiki/Mark_46_torpedo [ioc]\nhttps://www.navy.mil/Re...
+- owner A26: live 'MK 46 (variant not stated)', new 'MK 46 M2'
+- owner A27: live 'MK 46 (variant not stated)', new None
+- owner B27: live 'AUS', new None
+- owner C27: live 'Australia', new None
+- owner E27: live 1975, new None
+- owner H27: live 'High', new None
+- owner J27: live 'SIPRI first delivery year', new None
+- owner K27: live 'SIPRI Arms Transfers Database: Mk-46; Mk-46 Mod-5 NEARTIP from United States', new None
+- owner A28: live 'MK 46 (variant not stated)', new 'Specifications'
+- owner B28: live 'BEL', new None
+- owner C28: live 'Belgium', new None
+- owner E28: live 1989, new None
+- owner H28: live 'High', new None
+- owner J28: live 'SIPRI first delivery year', new None
+- owner K28: live 'SIPRI Arms Transfers Database: Mk-46 Mod-5 NEARTIP from United States', new None
+- owner A29: live 'MK 46 (variant not stated)', new 'Store'
+- owner B29: live 'BHR', new 'Source'
+- owner C29: live 'Bahrain', new 'Used by ALM'
+- owner E29: live 1997, new 'TargetType'
+- owner H29: live 'High', new 'FOCDate'
+- owner J29: live 'SIPRI first delivery year', new 'AirLaunched'
+- owner K29: live 'SIPRI Arms Transfers Database: Mk-46 Mod-5 NEARTIP from United States', new 'SecondaryTargetType'
+- owner A30: live 'MK 46 (variant not stated)', new 'Real world'
+- owner B30: live 'BRA', new None
+- owner C30: live 'Brazil', new None
+- owner E30: live 1992, new None
+- owner H30: live 'High', new None
+- owner J30: live 'SIPRI first delivery year', new None
+- owner K30: live 'SIPRI Arms Transfers Database: Mk-46 Mod-5 NEARTIP from United States', new None
+- owner A31: live 'MK 46 (variant not stated)', new 'usn_mk46_air'
+- owner B31: live 'CAN', new 'Sea Power (base game)'
+- owner C31: live 'Canada', new '✓ 67 aircraft'
+- owner E31: live 1975, new 'ASW'
+- owner H31: live 'High', new 1970
+- owner J31: live 'SIPRI first delivery year', new 'True'
+- owner K31: live 'SIPRI Arms Transfers Database: Mk-46; Mk-46 Mod-5 NEARTIP from United States', new None
+- owner A32: live 'MK 46 (variant not stated)', new None
+- owner B32: live 'DEU', new None
+- owner C32: live 'Germany', new None
+- owner E32: live 1966, new None
+- owner H32: live 'High', new None
+- owner J32: live 'SIPRI first delivery year', new None
+- owner K32: live 'SIPRI Arms Transfers Database: Mk-46 from United States', new None
+- owner A33: live 'MK 46 (variant not stated)', new None
+- owner B33: live 'EGY', new 'Operator'
+- owner C33: live 'Egypt', new 'Operator country'
+- owner E33: live 1994, new 'IOC'
+- owner H33: live 'High', new 'Confidence'
+- owner J33: live 'SIPRI first delivery year', new 'Date basis'
+- owner K33: live 'SIPRI Arms Transfers Database: Mk-46 Mod-5 NEARTIP from United States', new 'Sources / notes'
+- owner A34: live 'MK 46 (variant not stated)', new None
+- owner B34: live 'ESP', new 'USA'
+- owner C34: live 'Spain', new 'United States'
+- owner E34: live 1991, new 1972
+- owner H34: live 'High', new 'Medium'
+- owner J34: live 'SIPRI first delivery year', new 'service entry 1972; US Navy own design (Aerojet/Honeywell); Mod 2 added snak...
+- owner K34: live 'SIPRI Arms Transfers Database: Mk-46 Mod-5 NEARTIP from United States', new 'https://weaponsystems.net/system/450-Mk%2046 [ioc]\nhttps://ja.wikipedia.org...
+- owner A35: live 'MK 46 (variant not stated)', new None
+- owner B35: live 'FRA', new None
+- owner C35: live 'France', new None
+- owner E35: live 1971, new None
+- owner H35: live 'High', new None
+- owner J35: live 'SIPRI first delivery year', new None
+- owner K35: live 'SIPRI Arms Transfers Database: Mk-46 from United States', new None
+- owner A36: live 'MK 46 (variant not stated)', new None
+- owner B36: live 'GBR', new None
+- owner C36: live 'United Kingdom', new None
+- owner E36: live 1972, new None
+- owner H36: live 'High', new None
+- owner J36: live 'SIPRI first delivery year', new None
+- owner K36: live 'SIPRI Arms Transfers Database: Mk-46 from United States', new None
+- owner A37: live 'MK 46 (variant not stated)', new 'MK 46 M5'
+- owner B37: live 'ISR', new 'United States'
+- owner C37: live 'Israel', new None
+- owner E37: live 1975, new 1979
+- owner H37: live 'High', new 'Medium'
+- owner J37: live 'SIPRI first delivery year', new 'service entry 1979; US Navy, own design; confidence medium; conflicts: navwe...
+- owner K37: live 'SIPRI Arms Transfers Database: Mk-46 from United States', new "https://en.wikipedia.org/wiki/Mark_46_torpedo [ioc]\nhttps://navweaps.com/We...
+- owner A38: live 'MK 46 (variant not stated)', new None
+- owner B38: live 'ITA', new None
+- owner C38: live 'Italy', new None
+- owner E38: live 1972, new None
+- owner H38: live 'High', new None
+- owner J38: live 'SIPRI first delivery year', new None
+- owner K38: live 'SIPRI Arms Transfers Database: Mk-46 from United States', new None
+- owner A39: live 'MK 46 (variant not stated)', new 'Specifications'
+- owner B39: live 'JPN', new None
+- owner C39: live 'Japan', new None
+- owner E39: live 1982, new None
+- owner H39: live 'High', new None
+- owner J39: live 'SIPRI first delivery year', new None
+- owner K39: live 'SIPRI Arms Transfers Database: Mk-46 Mod-5 NEARTIP from United States', new None
+- owner A40: live 'MK 46 (variant not stated)', new 'Store'
+- owner B40: live 'NLD', new 'Source'
+- owner C40: live 'Netherlands', new 'Used by ALM'
+- owner E40: live 1973, new 'TargetType'
+- owner H40: live 'High', new 'FOCDate'
+- owner J40: live 'SIPRI first delivery year', new 'AirLaunched'
+- owner K40: live 'SIPRI Arms Transfers Database: Mk-46; Mk-46 Mod-5 NEARTIP from United States', new 'SecondaryTargetType'
+- owner A41: live 'MK 46 (variant not stated)', new 'Real world'
+- owner B41: live 'NOR', new None
+- owner C41: live 'Norway', new None
+- owner E41: live 1981, new None
+- owner H41: live 'High', new None
+- owner J41: live 'SIPRI first delivery year', new None
+- owner K41: live 'SIPRI Arms Transfers Database: Mk-46 from United States', new None
+- owner A42: live 'MK 46 (variant not stated)', new 'usn_mk46_5_air'
+- owner B42: live 'NZL', new 'Euromod - Main Pack'
+- owner C42: live 'New Zealand', new '✓ 67 aircraft'
+- owner E42: live 1972, new 'ASW'
+- owner H42: live 'High', new None
+- owner J42: live 'SIPRI first delivery year', new 'True'
+- owner K42: live 'SIPRI Arms Transfers Database: Mk-46; Mk-46 Mod-5 NEARTIP from United States', new None
+- owner A43: live 'MK 46 (variant not stated)', new 'usn_mk46_mod5_air'
+- owner B43: live 'PAK', new 'Sea Power (base game)'
+- owner C43: live 'Pakistan', new '✓ 67 aircraft'
+- owner E43: live 1978, new 'ASW'
+- owner H43: live 'High', new 1984
+- owner J43: live 'SIPRI first delivery year', new 'True'
+- owner K43: live 'SIPRI Arms Transfers Database: Mk-46 from United States', new 'ASuW'
+- owner A44: live 'MK 46 (variant not stated)', new None
+- owner B44: live 'PRT', new None
+- owner C44: live 'Portugal', new None
+- owner E44: live 1988, new None
+- owner H44: live 'High', new None
+- owner J44: live 'SIPRI first delivery year', new None
+- owner K44: live 'SIPRI Arms Transfers Database: Mk-46 from United States', new None
+- owner A45: live 'MK 46 (variant not stated)', new None
+- owner B45: live 'TUR', new 'Operator'
+- owner C45: live 'Turkey', new 'Operator country'
+- owner E45: live 1991, new 'IOC'
+- owner H45: live 'High', new 'Confidence'
+- owner J45: live 'SIPRI first delivery year', new 'Date basis'
+- owner K45: live 'SIPRI Arms Transfers Database: Mk-46 Mod-5 NEARTIP from United States', new 'Sources / notes'
+- owner A46: live 'MK 46 (variant not stated)', new None
+- owner B46: live 'TWN', new 'USA'
+- owner C46: live 'Taiwan', new 'United States'
+- owner E46: live 1992, new 1979
+- owner H46: live 'High', new 'Medium'
+- owner J46: live 'SIPRI first delivery year', new 'service entry 1979; US Navy, own design; confidence medium; conflicts: navwe...
+- owner K46: live 'SIPRI Arms Transfers Database: Mk-46; Mk-46 Mod-5 NEARTIP from United States', new "https://en.wikipedia.org/wiki/Mark_46_torpedo [ioc]\nhttps://navweaps.com/We...
+- specifications B6: live 'Specifications', new None
+- specifications C6: live 'usn_mk46_mod0_air', new None
+- specifications I6: live 'Sensor Data', new None
+- specifications K6: live 'Sonar', new None
+- specifications O6: live 'Physics', new None
+- specifications R6: live 'Warhead', new None
+- specifications X6: live 'Guidance', new None
+- specifications AA6: live 'Fligth Profile', new 'Warhead'
+- specifications AK6: live 'Seeker', new None
+- specifications B7: live 'Points', new 'Source'
+- specifications C7: live 'Target Type', new 'Used by ALM'
+- specifications D7: live 'Mass (kg)', new 'Type'
+- specifications I7: live 'IRsignature', new 'SupplyCategory'
+- specifications J7: live 'RCS', new 'AirLaunched'
+- specifications K7: live 'Base Noise', new 'SecondaryTargetType'
+- specifications L7: live 'Flow Noise', new 'IOCDate'
+- specifications M7: live 'Cavitation Noise', new 'SaturationValue'
+- specifications N7: live 'Target Reflection Strength', new 'IRSignature'
+- specifications O7: live 'ParacuteSlowDown', new 'RCS'
+- specifications P7: live 'ParachuteEndVelocity', new 'BaseNoise'
+- specifications Q7: live 'MaxAngleWithParachute', new 'FlowNoise'
+- specifications R7: live 'Type', new 'CavitationNoise'
+- specifications S7: live 'Power', new 'TargetReflectionStrength'
+- specifications T7: live 'Impact', new 'TransientRCS'
+- specifications U7: live 'Penetration', new 'TransientVisualIdentificationRange'
+- specifications V7: live 'FuzeProximityDistance', new 'TransientBaseNoise'
+- specifications W7: live 'SmartFuse', new 'ParachuteSlowDown'
+- specifications X7: live 'Gudiance Type', new 'ParachuteEndVelocity'
+- specifications Y7: live 'MidCourseCorrection', new 'MaxAngleWithParachute'
+- specifications Z7: live 'InitalFligthPhaseDuration', new 'UnderWaterVelocityDamping'
+- specifications AA7: live 'MaxVelocity', new 'WarheadType'
+- specifications AB7: live 'Acceleration', new 'Power'
+- specifications AC7: live 'MaxTurnRate', new 'ImpactSize'
+- specifications AD7: live 'MinLaunchRange', new 'Penetration'
+- specifications AE7: live 'MaxLaunchRange', new 'MaxDepth'
+- specifications AF7: live 'MinLaunchAltitude', new 'FuzeProximityDistance'
+- specifications AG7: live 'MaxLaunchAltitude', new 'SmartFuse'
+- specifications AH7: live 'MaxDepth', new 'GuidanceType'
+- specifications AI7: live 'SeekerReliability', new 'MidCourseCorrection'
+- specifications AJ7: live 'WarheadReliability', new 'InitialFlightPhaseDuration'
+- specifications AK7: live 'SeekerFOV', new 'VesselAttackGuidanceType'
+- specifications AL7: live 'SeekerActiveRange', new 'TerminalVelocity'
+- specifications AM7: live 'SeekerPassiveRange', new 'MaxVelocity'
+- specifications AN7: live 'SeekerGain', new 'Acceleration'
+- specifications AO7: live 'SeekerOutputPower', new 'MaxTurnRate'
+- specifications AP7: live 'AntiCountermeasuresBonus', new 'MinLaunchRange'
+- specifications AQ7: live 'MinAfterSpoofEffectTime', new 'MaxLaunchRange'
+- specifications AR7: live 'MaxAfterSpoofEffect Time', new 'MinLaunchAltitude'
+- specifications AS7: live 'SearchMode', new 'MaxLaunchAltitude'
+- specifications AT7: live 'SearchVelocity', new 'MaxDepth'
+- specifications AU7: live 'ReattackMode', new 'WarheadReliability'
+- specifications AV7: live 'ReattackCircleDegreePerSecond', new 'LaunchReliability'
+- specifications AW7: live 'SpiralSearchParms', new 'SeekerReliability'
+- specifications AX7: live 'SpiralSearchRadius', new 'SpeedSettings'
+- specifications AY7: live 'SpiralSearchAngle', new 'SpeedSettingRanges'
+- specifications AZ7: live 'DefualtDepth', new 'WireControlsDepth'
+
+## 06 ASW missiles, rockets, charges
+
+- File: `06.base5.json`: 6 updates, 123 edits, 20349 characters of JSON, base revision 5, expected final revision 11
+- Pages: 6 (6 converted, 0 rewritten in full, 0 left alone)
+- Variant blocks: 6; option columns: 66
+- Store rows: 7
+- copyCells edits: 5; null cells written: 169
+- Stores not found in any source (0): none
+- Stores with several source files (1): usn_haawc_p8 (2 copies, copy unconfirmed)
+- Each block's first designer row, when it has no operator code, moves into the heading and is deleted (country to B, local designation to D, dates to E-G, confidence to H, basis to J, sources to K, stores to the store rows) (1): KSB-2 row 4 (KSB-2)
+- Rewritten in full: none
+- Left alone (live page differs from its V2 rendering, or left by hand): none
+
+## 07 Sonobuoys
+
+- File: `07.base24.json`: 92 updates, 1368 edits, 215454 characters of JSON, base revision 24, expected final revision 116
+- Pages: 52 (52 converted, 0 rewritten in full, 0 left alone)
+- Variant blocks: 97; option columns: 24
+- Store rows: 134
+- copyCells edits: 96; null cells written: 792
+- Stores not found in any source (0): none
+- Stores with several source files (5): usn_ssq-101 (2 copies, copy unconfirmed); usn_ssq-53d (2 copies, copy unconfirmed); usn_ssq-53f (2 copies, copy unconfirmed); usn_ssq-62c (2 copies, copy unconfirmed); usn_ssq-62e (2 copies, copy unconfirmed)
+- Each block's first designer row, when it has no operator code, moves into the heading and is deleted (country to B, local designation to D, dates to E-G, confidence to H, basis to J, sources to K, stores to the store rows) (22): HQS-7 row 4 (HQS-7); HQS-8 row 4 (HQS-8); HQS-9 row 4 (HQS-9); SKF-1 row 4 (SKF-1); SKF-12 row 4 (SKF-12); SKF-14 row 4 (SKF-14); SKF-15 row 4 (SKF-15); SKF-16 row 4 (SKF-16); SKF-18 row 4 (SKF-18); SKF-2 row 4 (SKF-2); SKF-20 row 4 (SKF-20); SSQ-50 row 4 (AN/SSQ-50A); SSQ-530 row 4 (AN/SSQ-530); SSQ-75 row 4 (AN/SSQ-75); SSQ-904 row 4 (SSQ-904); SSQ-906 row 4 (SSQ-906G); SSQ-954 row 4 (SSQ-954); SSQ-955 row 9 (SSQ-955B); SSQ-963 row 4 (SSQ-963A); SSQ-963 row 8 (SSQ-963B); SSQ-963 row 12 (SSQ-963C); SSQ-963 row 16 (SSQ-963D)
+- Rewritten in full: none
+- Left alone (live page differs from its V2 rendering, or left by hand): none
+
+## 08 Pods and racks
+
+- File: `08.base35.json`: 93 updates, 1532 edits, 250964 characters of JSON, base revision 35, expected final revision 128
+- Pages: 82 (82 converted, 0 rewritten in full, 0 left alone)
+- Variant blocks: 97; option columns: 7
+- Store rows: 153
+- copyCells edits: 96; null cells written: 717
+- Stores not found in any source (0): none
+- Stores with several source files (4): usmc_alq-164 (2 copies, copy unconfirmed); usmc_25mm_gunpod (2 copies, copy unconfirmed); usn_lau-33 (2 copies, no ALM marker); adf_lau-68 (2 copies, copy unconfirmed)
+- Each block's first designer row, when it has no operator code, moves into the heading and is deleted (country to B, local designation to D, dates to E-G, confidence to H, basis to J, sources to K, stores to the store rows) (21): 2 in rocket pack row 4 (2 in rocket pack (22)); 2 × M2HB row 4 (2 × M2HB); 2-bomb rack (China) row 4 (2-bomb rack); 2-bomb rack (Sweden) row 4 (2-bomb rack); 3-bomb rack (China) row 4 (3-bomb rack); 4 × M2HB row 4 (4 × M2HB); 4-bomb rack (China) row 4 (4-bomb rack); AVQ-23 row 8 (AVQ-23E); BD3-UMK2B row 4 (BD3-UMK2B); Bomb rack (Sweden) row 4 (Bomb rack); HF-6 row 4 (HF-6); HMP-250 row 4 (bel_hmp-250); HVAR rails row 4 (HVAR rails); Litening row 11 (Litening-5); MER (China) row 4 (MER); plaaf_yings-iii row 4 (plaaf_yings-iii); RB 04 row 4 (RB 04C); RB 04 row 9 (RB 04D); RB 24 row 4 (RB 24); Rocket rails (Sweden) row 4 (Rocket rails); TER (China) row 4 (TER)
+- Rewritten in full: none
+- Left alone (live page differs from its V2 rendering, or left by hand): none
+
+## 09 Countermeasures
+
+- File: `09.base7.json`: 3 updates, 52 edits, 8426 characters of JSON, base revision 7, expected final revision 10
+- Pages: 3 (3 converted, 0 rewritten in full, 0 left alone)
+- Variant blocks: 3; option columns: 6
+- Store rows: 4
+- copyCells edits: 2; null cells written: 30
+- Stores not found in any source (0): none
+- Stores with several source files (0): none
+- Each block's first designer row, when it has no operator code, moves into the heading and is deleted (country to B, local designation to D, dates to E-G, confidence to H, basis to J, sources to K, stores to the store rows) (1): Chaff (Soviet Union - Russia) row 4 (Chaff)
+- Rewritten in full: none
+- Left alone (live page differs from its V2 rendering, or left by hand): none
+
+## 10 Other
+
+- File: `10.base6.json`: 5 updates, 88 edits, 14653 characters of JSON, base revision 6, expected final revision 11
+- Pages: 5 (5 converted, 0 rewritten in full, 0 left alone)
+- Variant blocks: 5; option columns: 0
+- Store rows: 5
+- copyCells edits: 4; null cells written: 37
+- Stores not found in any source (0): none
+- Stores with several source files (0): none
+- Each block's first designer row, when it has no operator code, moves into the heading and is deleted (country to B, local designation to D, dates to E-G, confidence to H, basis to J, sources to K, stores to the store rows) (2): MER (United States) row 4 (usn_mer); TER (United States) row 4 (usn_ter)
+- Rewritten in full: none
+- Left alone (live page differs from its V2 rendering, or left by hand): none

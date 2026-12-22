@@ -1,0 +1,2882 @@
+{
+"ara_p-3b": [
+{
+"store": "usn_ssq-53",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"ara_s-61d": [
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"ara_s-61d-4": [
+{
+"store": "usn_ssq-53",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"be_nh90": [
+{
+"store": "usn_ssq-53f",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62e",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"ch_p-3a": [
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"ch_p-3ach": [
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"ch_shu_16b_albatros": [
+{
+"store": "alm_ssq-23",
+"from": 1963,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 1965,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"de_nh90": [
+{
+"store": "usn_ssq-53h",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62g",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"dk_mh-60r": [
+{
+"store": "usn_ssq-53",
+"from": 2023,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53h",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 2023,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62g",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"fr_as_332f": [
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"fr_as_532sc": [
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"fr_ec_725": [
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"ger_nh90": [
+{
+"store": "usn_ssq-53h",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62g",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"gre_hu_16b": [
+{
+"store": "usn_ssq-53",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"hn_mh-60r": [
+{
+"store": "usn_ssq-53",
+"from": 2024,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 2024,
+"until": 0,
+"role": "active"
+}
+],
+"irina_sh-3d": [
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"ita_sh-101a": [
+{
+"store": "usn_ssq-101",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62e",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77c",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"ita_sh90": [
+{
+"store": "usn_ssq-53f",
+"from": 2011,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53h",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62e",
+"from": 2011,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62g",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"jmsdf_hss-2": [
+{
+"store": "alm_hqs-32",
+"from": 1983,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"jmsdf_ps-1": [
+{
+"store": "alm_hqs-6",
+"from": 1975,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_hqs-7",
+"from": 1971,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_hqs-8",
+"from": 1971,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_hqs-9",
+"from": 1971,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 1971,
+"until": 0,
+"withdrawn": true,
+"same_as": "alm_hqs-7",
+"role": "passive"
+},
+{
+"store": "usn_ssq-41b",
+"from": 1975,
+"until": 0,
+"withdrawn": true,
+"same_as": "alm_hqs-6",
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"jmsdf_sh-60j": [
+{
+"store": "alm_hqs-13b",
+"from": 1991,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_hqs-13d",
+"from": 1999,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_ssq-50",
+"from": 1991,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1991,
+"until": 0,
+"withdrawn": true,
+"same_as": "alm_hqs-13b",
+"role": "passive"
+},
+{
+"store": "usn_ssq-53d",
+"from": 0,
+"until": 0,
+"withdrawn": true,
+"same_as": "alm_hqs-13d",
+"role": "passive"
+},
+{
+"store": "usn_ssq-62c",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77b",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"jmsdf_sh-60k": [
+{
+"store": "alm_hqs-13b",
+"from": 2005,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_hqs-13d",
+"from": 2005,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_hqs-13f",
+"from": 2006,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_hqs-13g-1",
+"from": 2010,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_hqs-13h",
+"from": 2022,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 0,
+"until": 0,
+"withdrawn": true,
+"same_as": "alm_hqs-13f",
+"role": "passive"
+},
+{
+"store": "usn_ssq-62e",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77c",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"mgp_ash-3d": [
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1980,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53b",
+"from": 1985,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53d",
+"from": 1992,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 2002,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1982,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62b",
+"from": 1984,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62c",
+"from": 1997,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62e",
+"from": 2004,
+"until": 0,
+"role": "active"
+}
+],
+"mm_ab47j": [],
+"mm_br1150": [
+{
+"store": "usn_ssq-41",
+"from": 1972,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1980,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53b",
+"from": 1985,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53d",
+"from": 1992,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 2002,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1982,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62b",
+"from": 1984,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62c",
+"from": 1997,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62e",
+"from": 2004,
+"until": 0,
+"role": "active"
+}
+],
+"mm_s-2f_tracker": [
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"mm_sh-3": [
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1980,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53b",
+"from": 1985,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1982,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62b",
+"from": 1984,
+"until": 0,
+"role": "active"
+}
+],
+"mm_sh-3_91": [
+{
+"store": "usn_ssq-53b",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53d",
+"from": 1992,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 2002,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62b",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62c",
+"from": 1997,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62e",
+"from": 2004,
+"until": 0,
+"role": "active"
+}
+],
+"nl_nh90": [
+{
+"store": "usn_ssq-53h",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62g",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"nl_nh90_tth": [
+{
+"store": "usn_ssq-53h",
+"from": 0,
+"until": 0,
+"withdrawn": true,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62g",
+"from": 0,
+"until": 0,
+"withdrawn": true,
+"role": "active"
+}
+],
+"plan_ka-28": [
+{
+"store": "alm_rgb-nm",
+"from": 1998,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-nm1",
+"from": 1998,
+"until": 0,
+"role": "passive"
+}
+],
+"plan_sh-5": [
+{
+"store": "plan_skf-1",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "plan_skf-2",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"plan_y-8fq": [
+{
+"store": "plan_skf-12",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "plan_skf-14",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "plan_skf-15",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"plan_y-9fq": [
+{
+"store": "plan_skf-16",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "plan_skf-18",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "plan_skf-20",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"plan_z-18fa": [
+{
+"store": "plan_skf-16",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "plan_skf-20",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"plan_z-20f": [
+{
+"store": "plan_skf-16",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "plan_skf-18",
+"from": 0,
+"until": 0,
+"role": "VLAD"
+},
+{
+"store": "plan_skf-20",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"pol_mi4me": [],
+"raaf_ap-3c": [
+{
+"store": "ran_ssq-801",
+"from": 2002,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "ran_ssq-801b",
+"from": 2002,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 2002,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53d",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 2011,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 2002,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62d",
+"from": 0,
+"until": 0,
+"role": "VLAD"
+}
+],
+"raaf_p8": [
+{
+"store": "usn_ssq-101",
+"from": 2016,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 2016,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53g",
+"from": 2022,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53h",
+"from": 2026,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 2016,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62f",
+"from": 2022,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62g",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77c",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"ran_mh-60r": [
+{
+"store": "usn_ssq-101",
+"from": 2013,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 2013,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53g",
+"from": 2022,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53h",
+"from": 2026,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 2013,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62e",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62f",
+"from": 2022,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"ran_s-70b-2_seahawk": [
+{
+"store": "ran_ssq-801",
+"from": 1988,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "ran_ssq-801b",
+"from": 1996,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 1988,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1988,
+"until": 0,
+"role": "active"
+}
+],
+"ran_sea_lynx_3": [
+{
+"store": "ran_ssq-801",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "ran_ssq-801b",
+"from": 1997,
+"until": 0,
+"role": "passive"
+}
+],
+"rcaf_ch-124": [
+{
+"store": "usn_ssq-41",
+"from": 1989,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1986,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1983,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1987,
+"until": 0,
+"role": "passive"
+}
+],
+"rcaf_ch-124a": [
+{
+"store": "usn_ssq-41",
+"from": 1989,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1986,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1983,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1987,
+"until": 0,
+"role": "passive"
+}
+],
+"rcaf_cp-107_mk1": [
+{
+"store": "alm_ssq-2",
+"from": 1957,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 1965,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1983,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1983,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1990,
+"until": 0,
+"role": "passive"
+}
+],
+"rcaf_cp-107_mk1_early": [
+{
+"store": "alm_ssq-2",
+"from": 1957,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 1965,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1983,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1983,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1990,
+"until": 0,
+"role": "passive"
+}
+],
+"rcaf_cp-107_mk1_late": [
+{
+"store": "alm_ssq-2",
+"from": 1957,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 1965,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1983,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1983,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1990,
+"until": 0,
+"role": "passive"
+}
+],
+"rcaf_cp-107_mk2": [
+{
+"store": "alm_ssq-2",
+"from": 1959,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 1965,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1983,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1983,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1990,
+"until": 0,
+"role": "passive"
+}
+],
+"rcaf_cp-107_mk2_early": [
+{
+"store": "alm_ssq-2",
+"from": 1959,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 1965,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1983,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1983,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1990,
+"until": 0,
+"role": "passive"
+}
+],
+"rcaf_cp-107_mk2_late": [
+{
+"store": "alm_ssq-2",
+"from": 1959,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 1965,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1983,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1983,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1990,
+"until": 0,
+"role": "passive"
+}
+],
+"rcaf_cp-140_early": [
+{
+"store": "alm_ssq-50",
+"from": 1980,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-41",
+"from": 1980,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1980,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53d",
+"from": 1996,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1980,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1980,
+"until": 0,
+"role": "passive"
+}
+],
+"rcaf_cp-140_late": [
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53d",
+"from": 2014,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 2014,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 2014,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1980,
+"until": 0,
+"role": "passive"
+}
+],
+"rn_merlin_hm1": [
+{
+"store": "alm_ssq-801",
+"from": 2001,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-906",
+"from": 2019,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-906g",
+"from": 2010,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-926",
+"from": 2019,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-955",
+"from": 2004,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-955b",
+"from": 2012,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-963c",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "rn_ssq-963d",
+"from": 2004,
+"until": 0,
+"role": "active"
+}
+],
+"rn_merlin_hm2": [
+{
+"store": "alm_ssq-801",
+"from": 2014,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-906",
+"from": 2019,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-906g",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-926",
+"from": 2019,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-955",
+"from": 2019,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-955b",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-963d",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"rn_nimrod_mr1": [
+{
+"store": "alm_mk1c",
+"from": 1969,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"rn_nimrod_mr2": [
+{
+"store": "alm_ssq-801",
+"from": 1980,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"rn_sea_king_has5": [
+{
+"store": "alm_ssq-801",
+"from": 1990,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-904",
+"from": 1982,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"rn_sea_king_has6": [
+{
+"store": "alm_ssq-801",
+"from": 1990,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-904",
+"from": 1990,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-906",
+"from": 1989,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-963b",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "rn_ssq-963c",
+"from": 1997,
+"until": 0,
+"role": "active"
+}
+],
+"rn_sea_lynx_has3": [
+{
+"store": "rn_ssq-904",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-906",
+"from": 1989,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-906g",
+"from": 2010,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-963a",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "rn_ssq-963b",
+"from": 1984,
+"until": 0,
+"role": "active"
+}
+],
+"rn_sea_lynx_mk8": [
+{
+"store": "rn_ssq-904",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-906",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-906g",
+"from": 2010,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-955",
+"from": 2004,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-955b",
+"from": 2012,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "rn_ssq-963b",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "rn_ssq-963c",
+"from": 1997,
+"until": 0,
+"role": "active"
+},
+{
+"store": "rn_ssq-963d",
+"from": 2004,
+"until": 0,
+"role": "active"
+}
+],
+"rn_wessex_has3": [
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"rnzaf_p8": [
+{
+"store": "usn_ssq-101",
+"from": 2023,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 2023,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53g",
+"from": 2023,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53h",
+"from": 2026,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 2023,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62f",
+"from": 2023,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62g",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77c",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"rok_mh60": [
+{
+"store": "usn_ssq-53",
+"from": 2024,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53g",
+"from": 2024,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53h",
+"from": 2026,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 2024,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62e",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62f",
+"from": 2024,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"rok_p-3c": [
+{
+"store": "alm_kan-ssq-53d",
+"from": 2015,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53d",
+"from": 1995,
+"until": 0,
+"replaced_from": 2015,
+"replaced_by": "alm_kan-ssq-53d",
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1995,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 0,
+"until": 0,
+"role": "VLAD"
+}
+],
+"sov_be12": [
+{
+"store": "alm_rgb-n",
+"from": 1965,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_rgb-nm",
+"from": 1965,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-1",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-2",
+"from": 1976,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-nm1",
+"from": 1973,
+"until": 0,
+"role": "passive"
+}
+],
+"sov_be12n": [
+{
+"store": "alm_rgb-nm",
+"from": 1976,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-2",
+"from": 1976,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-nm1",
+"from": 1976,
+"until": 0,
+"role": "passive"
+}
+],
+"sov_mi4m": [],
+"spa_p-3a": [
+{
+"store": "usn_ssq-41",
+"from": 1973,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 1997,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53b",
+"from": 1988,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53d",
+"from": 1997,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 2003,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1998,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62b",
+"from": 1988,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 0,
+"until": 0,
+"role": "VLAD"
+}
+],
+"spa_sh-60b": [
+{
+"store": "spa_ssq-53",
+"from": 0,
+"until": 0,
+"withdrawn": true,
+"same_as": "usn_ssq-53",
+"role": "passive"
+},
+{
+"store": "spa_ssq-62",
+"from": 0,
+"until": 0,
+"withdrawn": true,
+"same_as": "usn_ssq-62",
+"role": "active"
+},
+{
+"store": "usn_ssq-41b",
+"from": 1988,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 1988,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1988,
+"until": 0,
+"role": "active"
+}
+],
+"spa_sh-60b_block1": [
+{
+"store": "spa_ssq-53",
+"from": 0,
+"until": 0,
+"withdrawn": true,
+"same_as": "usn_ssq-53",
+"role": "passive"
+},
+{
+"store": "spa_ssq-62",
+"from": 0,
+"until": 0,
+"withdrawn": true,
+"same_as": "usn_ssq-62",
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 2002,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 2002,
+"until": 0,
+"role": "active"
+}
+],
+"spa_sh-60bv1": [
+{
+"store": "spa_ssq-53",
+"from": 0,
+"until": 0,
+"withdrawn": true,
+"same_as": "usn_ssq-53",
+"role": "passive"
+},
+{
+"store": "spa_ssq-62",
+"from": 0,
+"until": 0,
+"withdrawn": true,
+"same_as": "usn_ssq-62",
+"role": "active"
+},
+{
+"store": "usn_ssq-41b",
+"from": 1988,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 1988,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1988,
+"until": 0,
+"role": "active"
+}
+],
+"spa_sh-60bv1_block1": [
+{
+"store": "spa_ssq-53",
+"from": 0,
+"until": 0,
+"withdrawn": true,
+"same_as": "usn_ssq-53",
+"role": "passive"
+},
+{
+"store": "spa_ssq-62",
+"from": 0,
+"until": 0,
+"withdrawn": true,
+"same_as": "usn_ssq-62",
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 2002,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 2002,
+"until": 0,
+"role": "active"
+}
+],
+"usn_mh-60r": [
+{
+"store": "usn_ssq-101",
+"from": 2011,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 2006,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 2011,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53g",
+"from": 2022,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53h",
+"from": 2026,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 2006,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62f",
+"from": 2022,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62g",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"usn_mh-60r_p2": [
+{
+"store": "usn_ssq-101",
+"from": 2011,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 2006,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 2011,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53g",
+"from": 2022,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53h",
+"from": 2026,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 2006,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62f",
+"from": 2022,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62g",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"usn_p-2h": [
+{
+"store": "alm_ssq-2",
+"from": 1962,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_ssq-23",
+"from": 1962,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_ssq-28",
+"from": 1962,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_ssq-48",
+"from": 1965,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 1965,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41b",
+"from": 1975,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+}
+],
+"usn_p-3c": [
+{
+"store": "alm_ssq-50",
+"from": 1972,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-101",
+"from": 1999,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41b",
+"from": 1975,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 1972,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53b",
+"from": 1984,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53d",
+"from": 1998,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 2013,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1980,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62b",
+"from": 1983,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62c",
+"from": 1998,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62e",
+"from": 1999,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-75",
+"from": 1985,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1980,
+"until": 0,
+"role": "VLAD"
+},
+{
+"store": "usn_ssq-77b",
+"from": 1990,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-77c",
+"from": 2012,
+"until": 0,
+"role": "passive"
+}
+],
+"usn_p-8a": [
+{
+"store": "usn_ssq-101",
+"from": 2014,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 2013,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 2013,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53g",
+"from": 2022,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53h",
+"from": 2026,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 2013,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62f",
+"from": 2022,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62g",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77c",
+"from": 2013,
+"until": 0,
+"role": "passive"
+}
+],
+"usn_s-2e": [
+{
+"store": "alm_ssq-2",
+"from": 1962,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_ssq-23",
+"from": 1962,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_ssq-28",
+"from": 1962,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_ssq-48",
+"from": 1965,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 1965,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41b",
+"from": 1975,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1972,
+"until": 0,
+"role": "passive"
+}
+],
+"usn_s-3a": [
+{
+"store": "alm_ssq-50",
+"from": 1974,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-101",
+"from": 1999,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 1974,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1974,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1980,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-75",
+"from": 1987,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1980,
+"until": 0,
+"role": "VLAD"
+}
+],
+"usn_s-3b": [
+{
+"store": "alm_ssq-50",
+"from": 1987,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-101",
+"from": 1999,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 1987,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1987,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1987,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-75",
+"from": 1987,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1987,
+"until": 0,
+"role": "passive"
+}
+],
+"usn_sh-2f": [
+{
+"store": "usn_ssq-101",
+"from": 1999,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 1973,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 1973,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1973,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1980,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1980,
+"until": 0,
+"role": "passive"
+}
+],
+"usn_sh-3h": [
+{
+"store": "usn_ssq-41",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1972,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1982,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1980,
+"until": 0,
+"role": "VLAD"
+}
+],
+"usn_sh-60b": [
+{
+"store": "usn_ssq-101",
+"from": 1999,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 1984,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1984,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1984,
+"until": 0,
+"role": "passive"
+}
+],
+"usn_sh-60b_late": [
+{
+"store": "usn_ssq-101",
+"from": 1999,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53",
+"from": 1984,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53d",
+"from": 1998,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53f",
+"from": 2013,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53h",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1984,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62c",
+"from": 1998,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62e",
+"from": 1999,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62g",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1984,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-77b",
+"from": 1990,
+"until": 0,
+"role": "passive"
+}
+],
+"usn_sh-60f": [
+{
+"store": "alm_ssq-50",
+"from": 1989,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-101",
+"from": 1999,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-41",
+"from": 1989,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-47",
+"from": 1989,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-53",
+"from": 1989,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-53d",
+"from": 1998,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 1989,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-62c",
+"from": 1998,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 1989,
+"until": 0,
+"role": "passive"
+}
+],
+"usn_v-19a": [
+{
+"store": "usn_ssq-53",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "usn_ssq-62",
+"from": 0,
+"until": 0,
+"role": "active"
+},
+{
+"store": "usn_ssq-77",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"wp_il-38": [
+{
+"store": "wp_rgb-1",
+"from": 1969,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-2",
+"from": 1969,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-3",
+"from": 1969,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-75_sonobuoy",
+"from": 1980,
+"until": 0,
+"role": "passive"
+}
+],
+"wp_ka-25": [],
+"wp_ka-27": [
+{
+"store": "alm_rgb-n",
+"from": 1981,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_rgb-nm",
+"from": 1981,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-nm1",
+"from": 1981,
+"until": 0,
+"role": "passive"
+}
+],
+"wp_mi-14": [
+{
+"store": "alm_rgb-n",
+"from": 1976,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "alm_rgb-nm",
+"from": 1976,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-1",
+"from": 1999,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-3",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-nm1",
+"from": 1975,
+"until": 0,
+"role": "passive"
+}
+],
+"wp_p-42": [
+{
+"store": "wp_rgb-15_sonobuoy",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-25_sonobuoy",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-55_sonobuoy",
+"from": 0,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-75_sonobuoy",
+"from": 0,
+"until": 0,
+"role": "passive"
+}
+],
+"wp_tu-142m": [
+{
+"store": "wp_rgb-1",
+"from": 1980,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-15_sonobuoy",
+"from": 1980,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-2",
+"from": 1980,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-25_sonobuoy",
+"from": 1980,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-3",
+"from": 1980,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-55_sonobuoy",
+"from": 1980,
+"until": 0,
+"role": "passive"
+},
+{
+"store": "wp_rgb-75_sonobuoy",
+"from": 1980,
+"until": 0,
+"role": "passive"
+}
+]
+}

@@ -1,0 +1,694 @@
+workbook	page	block	store	code	nation	n_aircraft	via	block_operators	aircraft
+ASW missiles, rockets, charges	MK 54 Depth Bomb	Mk 54 Mod 0	usn_mk54_dc	ARG	Argentina	5		USA	ara_p-3b ara_p-95 ara_s-61d ara_s-61d-4 usn_s-2e
+ASW missiles, rockets, charges	MK 54 Depth Bomb	Mk 54 Mod 0	usn_mk54_dc	AUS	Australia	1		USA	usn_p-3c
+ASW missiles, rockets, charges	MK 54 Depth Bomb	Mk 54 Mod 0	usn_mk54_dc	CAN	Canada	9		USA	rcaf_ch-124 rcaf_cp-107_mk1 rcaf_cp-107_mk1_early rcaf_cp-107_mk1_late rcaf_cp-107_mk2 rcaf_cp-107_mk2_early rcaf_cp-107_mk2_late rcaf_cp-140_early rcaf_cp-140_late
+ASW missiles, rockets, charges	MK 54 Depth Bomb	Mk 54 Mod 0	usn_mk54_dc	CHL	Chile	3		USA	ch_p-3a ch_p-3ach ch_shu_16b_albatros
+ASW missiles, rockets, charges	MK 54 Depth Bomb	Mk 54 Mod 0	usn_mk54_dc	ESP	Spain	3		USA	spa_p-3a spa_sh-3d spa_sh-3dv1
+ASW missiles, rockets, charges	MK 54 Depth Bomb	Mk 54 Mod 0	usn_mk54_dc	GRC	Greece	2		USA	gre_hu_16b hn_p-3b
+ASW missiles, rockets, charges	MK 54 Depth Bomb	Mk 54 Mod 0	usn_mk54_dc	IRN	Iran	1		USA	usn_sh-3h
+ASW missiles, rockets, charges	MK 54 Depth Bomb	Mk 54 Mod 0	usn_mk54_dc	ITA	Italy	1		USA	mm_s-2f_tracker
+ASW missiles, rockets, charges	MK 54 Depth Bomb	Mk 54 Mod 0	usn_mk54_dc	JPN	Japan	1		USA	usn_p-3c
+ASW missiles, rockets, charges	MK 54 Depth Bomb	Mk 54 Mod 0	usn_mk54_dc	KOR	South_Korea	1		USA	rok_p-3c
+ASW missiles, rockets, charges	MK 54 Depth Bomb	Mk 54 Mod 0	usn_mk54_dc	NOR	Norway	1		USA	usn_p-3c
+ASW missiles, rockets, charges	MK 54 Depth Bomb	Mk 54 Mod 0	usn_mk54_dc	NZL	NewZealand	1		USA	usn_p-3c
+ASW missiles, rockets, charges	Mark XI	Mark XI / Mark XI* (WWII)	rn_dc_mk11	ARG	Argentina	2		AUS GBR	rn_lynx_has2 usn_s-2e
+ASW missiles, rockets, charges	Mark XI	Mark XI / Mark XI* (WWII)	rn_dc_mk11	DNK	Denmark	1		AUS GBR	rn_lynx_has2
+ASW missiles, rockets, charges	Mark XI	Mark XI / Mark XI* (WWII)	rn_dc_mk11	FRA	France	1		AUS GBR	rn_lynx_has2
+ASW missiles, rockets, charges	Mark XI	Mark XI / Mark XI* (WWII)	rn_dc_mk11	IDN	Indonesia	2		AUS GBR	raaf_searchmaster_b raaf_searchmaster_l
+ASW missiles, rockets, charges	Mark XI	Mark XI / Mark XI* (WWII)	rn_dc_mk11	IND	India	3		AUS GBR	ins_sea_king_mk42 ins_sea_king_mk42a ins_sea_king_mk42b
+ASW missiles, rockets, charges	Mark XI	Mark XI / Mark XI* (WWII)	rn_dc_mk11	KOR	South_Korea	2		AUS GBR	rok_mk99 rok_mk99_a
+ASW missiles, rockets, charges	Mark XI	Mark XI / Mark XI* (WWII)	rn_dc_mk11	NLD	Netherlands	1		AUS GBR	rn_lynx_has2
+ASW missiles, rockets, charges	Mark XI	Mark XI / Mark XI* (WWII)	rn_dc_mk11	USA	US	2		AUS GBR	raaf_searchmaster_b raaf_searchmaster_l
+Air-to-air missiles	AIM-120	AIM-120D3	usn_aim-120d3	JPN	Japan	1		AUS USA	jasdf_f-35b
+Air-to-air missiles	AIM-120	AIM-120D3	usn_aim-120d3	KOR	South_Korea	2		AUS USA	rok_f15k rok_f35a
+Air-to-air missiles	AIM-424	AIM-424	usn_aim-424	KOR	South_Korea	1		USA	rok_f35a
+Air-to-air missiles	AIM-7	AIM-7E-2	usn_aim-7e2	ESP	Spain	1		GBR IRN USA	spa_f-4c
+Air-to-air missiles	AIM-7	AIM-7E-2	usn_aim-7e2	ISR	Israel	1		GBR IRN USA	iaf_f-4e_kurnass
+Air-to-air missiles	AIM-7	AIM-7E-2	usn_aim-7e2	ITA	Italy	2		GBR IRN USA	am_f104s am_f104sasa
+Air-to-air missiles	AIM-7	AIM-7E-2	usn_aim-7e2	KOR	South_Korea	1		GBR IRN USA	rok_f4e
+Air-to-air missiles	AIM-7	AIM-7E-4	usn_aim-7e4	AUS	Australia	1		IRN USA	ran_a-4au_new
+Air-to-air missiles	AIM-7	AIM-7E-4	usn_aim-7e4	JPN	Japan	1		IRN USA	jasdf_f-4ej
+Air-to-air missiles	AIM-7	AIM-7F	usn_aim-7f	AUS	Australia	2		CAN ESP GRC ISR JPN KOR KWT SAU TUR USA	ran_a-4au_new usn_fa-18a
+Air-to-air missiles	AIM-7	AIM-7M	usn_aim-7m	ESP	Spain	2		AUS CAN EGY GRC IRQ ISR JOR JPN KOR MYS SAU SGP TWN UKR USA	spa_f-18a usn_fa-18a
+Air-to-air missiles	AIM-7	AIM-7M	usn_aim-7m	GBR	UK	1		AUS CAN EGY GRC IRQ ISR JOR JPN KOR MYS SAU SGP TWN UKR USA	ms_p1154
+Air-to-air missiles	AIM-9	AIM-9E	usaf_aim-9e	ESP	Spain	1		CHL EGY FIN IRN JPN PRT THA USA YEM	usaf_f-5a
+Air-to-air missiles	AIM-9	AIM-9E	usaf_aim-9e	GRC	Greece	1		CHL EGY FIN IRN JPN PRT THA USA YEM	usaf_f-5a
+Air-to-air missiles	AIM-9	AIM-9E	usaf_aim-9e	KOR	South_Korea	1		CHL EGY FIN IRN JPN PRT THA USA YEM	rok_f4e
+Air-to-air missiles	AIM-9	AIM-9E	usaf_aim-9e	NLD	Netherlands	1		CHL EGY FIN IRN JPN PRT THA USA YEM	usaf_f-5a
+Air-to-air missiles	AIM-9	AIM-9E	usaf_aim-9e	NOR	Norway	1		CHL EGY FIN IRN JPN PRT THA USA YEM	usaf_f-5a
+Air-to-air missiles	AIM-9	AIM-9E	usaf_aim-9e	PHL	Philippines	1		CHL EGY FIN IRN JPN PRT THA USA YEM	usaf_f-5a
+Air-to-air missiles	AIM-9	AIM-9E	usaf_aim-9e	RVN	South_Vietnam	1		CHL EGY FIN IRN JPN PRT THA USA YEM	usaf_f-5a
+Air-to-air missiles	AIM-9	AIM-9E	usaf_aim-9e	TUR	Turkey	1		CHL EGY FIN IRN JPN PRT THA USA YEM	usaf_f-5a
+Air-to-air missiles	AIM-9	AIM-9J	usaf_aim-9j	ITA	Italy	3		AUT BHR CHE CHL EGY ESP GRC IDN IRN ISR JOR JPN KEN KOR MAR MEX MYS NZL OMN PAK PRT SAU SDN SGP SWE THA TUR TWN USA VEN	am_f104g am_f104s am_f104sasa
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	BRA	Brazil	1		ESP GRC IRN SGP USA	usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	CHE	Switzerland	1		ESP GRC IRN SGP USA	usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	CHL	Chile	1		ESP GRC IRN SGP USA	usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	IDN	Indonesia	2		ESP GRC IRN SGP USA	idn_a-4e usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	ISR	Israel	1		ESP GRC IRN SGP USA	iaf_f-4e_kurnass
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	JOR	Jordan	1		ESP GRC IRN SGP USA	usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	JPN	Japan	3		ESP GRC IRN SGP USA	jasdf_f-1 jasdf_f-4ej jasdf_t-2
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	KOR	South_Korea	3		ESP GRC IRN SGP USA	rok_f4e rok_f5e usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	MAR	Morocco	1		ESP GRC IRN SGP USA	usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	MEX	Mexico	1		ESP GRC IRN SGP USA	usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	MYS	Malaysia	1		ESP GRC IRN SGP USA	usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	NLD	Netherlands	1		ESP GRC IRN SGP USA	usaf_f-5a
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	NOR	Norway	1		ESP GRC IRN SGP USA	usaf_f-5a
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	PHL	Philippines	1		ESP GRC IRN SGP USA	usaf_f-5a
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	RVN	South_Vietnam	1		ESP GRC IRN SGP USA	usaf_f-5a
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	SAU	Saudi	2		ESP GRC IRN SGP USA	rsaf_tsr2_gr51 usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	SDN	Sudan	1		ESP GRC IRN SGP USA	usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	THA	Thailand	1		ESP GRC IRN SGP USA	usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	TUN	Tunisia	1		ESP GRC IRN SGP USA	usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	TUR	Turkey	1		ESP GRC IRN SGP USA	usaf_f-5a
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	TWN	RoC	1		ESP GRC IRN SGP USA	usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9P	usaf_aim-9p	VNM	Vietnam	1		ESP GRC IRN SGP USA	usaf_f-5e
+Air-to-air missiles	AIM-9	AIM-9B	usn_aim-9b	FIN	Finland	1		ARG AUS BEL BRA CAN CHE CHL DEU DNK ESP ETH FRA GBR GRC IRN ISR ITA JPN KOR MAR NLD NOR PAK PHL SWE THA TUR TWN USA VEN YUG ZAF	fin_j35fs
+Air-to-air missiles	AIM-9	AIM-9B	usn_aim-9b	NZL	NewZealand	2		ARG AUS BEL BRA CAN CHE CHL DEU DNK ESP ETH FRA GBR GRC IRN ISR ITA JPN KOR MAR NLD NOR PAK PHL SWE THA TUR TWN USA VEN YUG ZAF	ran_a-4g ran_a-4g_new
+Air-to-air missiles	AIM-9	AIM-9B	usn_aim-9b	PER	Peru	1		ARG AUS BEL BRA CAN CHE CHL DEU DNK ESP ETH FRA GBR GRC IRN ISR ITA JPN KOR MAR NLD NOR PAK PHL SWE THA TUR TWN USA VEN YUG ZAF	usaf_f86f
+Air-to-air missiles	AIM-9	AIM-9B	usn_aim-9b	PRT	Portugal	1		ARG AUS BEL BRA CAN CHE CHL DEU DNK ESP ETH FRA GBR GRC IRN ISR ITA JPN KOR MAR NLD NOR PAK PHL SWE THA TUR TWN USA VEN YUG ZAF	usaf_f86f
+Air-to-air missiles	AIM-9	AIM-9B	usn_aim-9b	SAU	Saudi	1		ARG AUS BEL BRA CAN CHE CHL DEU DNK ESP ETH FRA GBR GRC IRN ISR ITA JPN KOR MAR NLD NOR PAK PHL SWE THA TUR TWN USA VEN YUG ZAF	usaf_f86f
+Air-to-air missiles	AIM-9	AIM-9B	usn_aim-9b	SGP	Singapore	1		ARG AUS BEL BRA CAN CHE CHL DEU DNK ESP ETH FRA GBR GRC IRN ISR ITA JPN KOR MAR NLD NOR PAK PHL SWE THA TUR TWN USA VEN YUG ZAF	sin_hunter_fga74
+Air-to-air missiles	AIM-9	AIM-9B	usn_aim-9b	TUN	Tunisia	1		ARG AUS BEL BRA CAN CHE CHL DEU DNK ESP ETH FRA GBR GRC IRN ISR ITA JPN KOR MAR NLD NOR PAK PHL SWE THA TUR TWN USA VEN YUG ZAF	usaf_f86f
+Air-to-air missiles	AIM-9	AIM-9D	usn_aim-9d	ARG	Argentina	1		BRA GBR ISR KWT NZL USA	ara_dagger
+Air-to-air missiles	AIM-9	AIM-9G	usn_aim-9g	AUS	Australia	1		USA	ran_a-4g_new
+Air-to-air missiles	AIM-9	AIM-9G	usn_aim-9g	ESP	Spain	1		USA	spa_av-8a
+Air-to-air missiles	AIM-9	AIM-9G	usn_aim-9g	GBR	UK	3		USA	raf_gr3 rn_frs1 rn_nimrod_mr2
+Air-to-air missiles	AIM-9	AIM-9G	usn_aim-9g	NZL	NewZealand	4		USA	ran_a-4g ran_a-4g_new rnzaf_a-4gk rnzaf_a-4k
+Air-to-air missiles	AIM-9	AIM-9H	usn_aim-9h	AUS	Australia	1		USA	ran_a-4au_new
+Air-to-air missiles	AIM-9	AIM-9M	usn_aim-9m	ESP	Spain	2		ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	spa_ef2000 usn_fa-18a
+Air-to-air missiles	AIM-9	AIM-9X	usn_aim-9x	CHL	Chile	1		ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	ch_f-16
+Air-to-air missiles	AIM-92	AIM-92	usa_aim-92	AUS	Australia	1		DEU JPN MAR TUR TWN USA	adf_ah-64e
+Air-to-air missiles	Meteor	Meteor	fr_meteor	ARE	UAE	2		BRA DEU ESP FRA GBR GRC IDN IND ITA QAT SWE	exp_rafale_b_l exp_rafale_c_l
+Air-to-air missiles	Meteor	Meteor	fr_meteor	EGY	Egypt	2		BRA DEU ESP FRA GBR GRC IDN IND ITA QAT SWE	exp_rafale_b_l exp_rafale_c_l
+Air-to-air missiles	Meteor	Meteor	fr_meteor	HRV	Croatia	2		BRA DEU ESP FRA GBR GRC IDN IND ITA QAT SWE	exp_rafale_b_l exp_rafale_c_l
+Air-to-air missiles	Meteor	Meteor	fr_meteor	KOR	South_Korea	1		BRA DEU ESP FRA GBR GRC IDN IND ITA QAT SWE	rok_kf21
+Air-to-air missiles	Meteor	Meteor	fr_meteor	SRB	Serbia	2		BRA DEU ESP FRA GBR GRC IDN IND ITA QAT SWE	exp_rafale_b_l exp_rafale_c_l
+Air-to-air missiles	PL-2	PL-2	pla_pl-2	PAK	Pakistan	1		ALB CHN	pla_f-5
+Air-to-air missiles	PL-2	PL-2	pla_pl-2	PRK	North_Korea	1		ALB CHN	pla_f-5
+Air-to-air missiles	PL-2	PL-2B	pla_pl-2b	PRK	North_Korea	1		BGD CHN IRN MMR	pla_j-7c
+Air-to-air missiles	PL-5	PL-5B	pla_pl-5b	PRK	North_Korea	1		CHN MMR	pla_j-7c
+Air-to-air missiles	PL-5	PL-5C	pla_pl-5c	PRK	North_Korea	1		CHN	pla_j-7c
+Air-to-air missiles	R-13	R-13M1	wp_aa-2-2	CUB	Cuba	2		SUN	wp_mig-23mld wp_mig-28
+Air-to-air missiles	R-13	R-13M1	wp_aa-2-2	DDR	DDR	1		SUN	wp_mig-23mld
+Air-to-air missiles	R-23	R-23T	wp_aa-7b	IRQ	Iraq	2		BGR CSK CUB DDR DZA HUN IND KAZ POL ROU SUN	wp_mig-23mf wp_mig-23ml
+Air-to-air missiles	R-23	R-23T	wp_aa-7b	LBY	Libya	2		BGR CSK CUB DDR DZA HUN IND KAZ POL ROU SUN	wp_mig-23mf wp_mig-23mla
+Air-to-air missiles	R-23	R-23T	wp_aa-7b	SYR	Syria	2		BGR CSK CUB DDR DZA HUN IND KAZ POL ROU SUN	wp_mig-23mf wp_mig-23ml
+Air-to-air missiles	R-24	R-24R	wp_aa-7c	DDR	DDR	4		AGO BGR CUB KAZ PRK SUN	wp_mig-23mf wp_mig-23ml wp_mig-23mla wp_mig-23mld
+Air-to-air missiles	R-24	R-24R	wp_aa-7c	IRQ	Iraq	2		AGO BGR CUB KAZ PRK SUN	wp_mig-23mf wp_mig-23ml
+Air-to-air missiles	R-24	R-24R	wp_aa-7c	LBY	Libya	2		AGO BGR CUB KAZ PRK SUN	wp_mig-23mf wp_mig-23mla
+Air-to-air missiles	R-24	R-24R	wp_aa-7c	SYR	Syria	2		AGO BGR CUB KAZ PRK SUN	wp_mig-23mf wp_mig-23ml
+Air-to-air missiles	R-24	R-24T	wp_aa-7d	DDR	DDR	4		AGO BGR CUB KAZ PRK SUN	wp_mig-23mf wp_mig-23ml wp_mig-23mla wp_mig-23mld
+Air-to-air missiles	R-24	R-24T	wp_aa-7d	IRQ	Iraq	2		AGO BGR CUB KAZ PRK SUN	wp_mig-23mf wp_mig-23ml
+Air-to-air missiles	R-24	R-24T	wp_aa-7d	LBY	Libya	2		AGO BGR CUB KAZ PRK SUN	wp_mig-23mf wp_mig-23mla
+Air-to-air missiles	R-24	R-24T	wp_aa-7d	SYR	Syria	2		AGO BGR CUB KAZ PRK SUN	wp_mig-23mf wp_mig-23ml
+Air-to-air missiles	R-3	R-3S	wp_aa-2a	IRN	Iran	1		AFG BGD BGR CHN CSK CUB DDR DZA EGY FIN HUN IDN IND IRQ MNG POL PRK ROU SDN SOM SUN SYR UGA VNM YMD YUG	sov_mig19s
+Air-to-air missiles	R-3	R-3S	wp_aa-2a	LBY	Libya	1		AFG BGD BGR CHN CSK CUB DDR DZA EGY FIN HUN IDN IND IRQ MNG POL PRK ROU SDN SOM SUN SYR UGA VNM YMD YUG	wp_mig-23ms
+Air-to-air missiles	R-3	R-3S	wp_aa-2a	PAK	Pakistan	1		AFG BGD BGR CHN CSK CUB DDR DZA EGY FIN HUN IDN IND IRQ MNG POL PRK ROU SDN SOM SUN SYR UGA VNM YMD YUG	sov_mig19s
+Air-to-air missiles	R-3	R-3S	wp_aa-2a	PER	Peru	2		AFG BGD BGR CHN CSK CUB DDR DZA EGY FIN HUN IDN IND IRQ MNG POL PRK ROU SDN SOM SUN SYR UGA VNM YMD YUG	mgp_mirage_5p mgp_mirage_5p4
+Air-to-air missiles	R-3	R-3R	wp_aa-2c	CUB	Cuba	3		BGR FIN KHM POL SUN VNM	wp_mig-21 wp_mig-21bis wp_mig-23ms
+Air-to-air missiles	R-3	R-3R	wp_aa-2c	DDR	DDR	3		BGR FIN KHM POL SUN VNM	wp_mig-21 wp_mig-21bis_lazur-m wp_mig-21bis_lazur-m_82
+Air-to-air missiles	R-3	R-3R	wp_aa-2c	EGY	Egypt	1		BGR FIN KHM POL SUN VNM	wp_mig-21
+Air-to-air missiles	R-3	R-3R	wp_aa-2c	IRQ	Iraq	1		BGR FIN KHM POL SUN VNM	wp_mig-23ms
+Air-to-air missiles	R-3	R-3R	wp_aa-2c	LBY	Libya	1		BGR FIN KHM POL SUN VNM	wp_mig-23ms
+Air-to-air missiles	R-3	R-3R	wp_aa-2c	PRK	North_Korea	1		BGR FIN KHM POL SUN VNM	wp_mig-21bis
+Air-to-air missiles	R-3	R-3R	wp_aa-2c	SYR	Syria	3		BGR FIN KHM POL SUN VNM	wp_mig-21 wp_mig-21bis wp_mig-23ms
+Air-to-air missiles	R-3	R-3R	wp_aa-2c	YMD	South_Yemen	2		BGR FIN KHM POL SUN VNM	wp_mig-21 wp_mig-21bis
+Air-to-air missiles	R-37	R-37M	su_aa-13	CHN	China	1		RUS	wp_su-35s
+Air-to-air missiles	R-60	R-60	wp_aa-8a	CUB	Cuba	1		DDR HUN IND IRQ SUN SYR VNM YMD YUG	wp_mig-23ml
+Air-to-air missiles	R-77	R-77-1	su_aa-12_1	CHN	China	1		RUS	wp_su-35s
+Air-to-air missiles	R-77	R-77M	su_aa-12_m	CHN	China	1		RUS	wp_su-35s
+Air-to-air missiles	R.530	R.530 EM	fr_r530em	CHE	Switzerland	1		ARG AUS BRA COL EGY FRA ISR JOR LBN LBY MAR PAK VEN ZAF	fr_mirage_iii
+Air-to-air missiles	R.530	R.530 EM	fr_r530em	ESP	Spain	1		ARG AUS BRA COL EGY FRA ISR JOR LBN LBY MAR PAK VEN ZAF	spa_mirage_iii
+Air-to-air missiles	R.550	R.550 Magic	fr_r550	CHE	Switzerland	1		ARE ARG AUS ECU EGY ESP FRA GRC IND IRQ JOR KWT LBY MAR PAK PER QAT SAU ZAF	fr_mirage_iii
+Air-to-air missiles	R.550	R.550 Magic 2	fr_r550_magic_2	EGY	Egypt	2		ARE BRA ECU FRA GRC IND MAR PER QAT ROU TWN UKR VEN	eaf_m2kbm eaf_m2kem
+Air-to-air missiles	Super 530F	Super 530F	fr_super-530f	ARE	UAE	2		ECU ESP FRA IRQ JOR KWT QAT	uae_m2k_dad uae_m2k_ead
+Air-to-air missiles	Super 530F	Super 530F	fr_super-530f	BRA	Brazil	2		ECU ESP FRA IRQ JOR KWT QAT	bre_m2kb bre_m2kc_rdi
+Air-to-air missiles	Super 530F	Super 530F	fr_super-530f	EGY	Egypt	2		ECU ESP FRA IRQ JOR KWT QAT	eaf_m2kbm eaf_m2kem
+Air-to-air missiles	Super 530F	Super 530F	fr_super-530f	GRC	Greece	3		ECU ESP FRA IRQ JOR KWT QAT	fr_f1c gre_m2kbg gre_m2keg
+Air-to-air missiles	Super 530F	Super 530F	fr_super-530f	IND	India	2		ECU ESP FRA IRQ JOR KWT QAT	iaf_m2kh iaf_m2kth
+Air-to-air missiles	Super 530F	Super 530F	fr_super-530f	LBY	Libya	1		ECU ESP FRA IRQ JOR KWT QAT	fr_f1e
+Air-to-air missiles	Super 530F	Super 530F	fr_super-530f	ZAF	South_Africa	1		ECU ESP FRA IRQ JOR KWT QAT	fr_f1c
+Air-to-surface missiles	AGM-114	AGM-114B	usa_agm-114b_zz	JPN	Japan	1		USA	jmsdf_sh-60k
+Air-to-surface missiles	AGM-114	AGM-114K	usa_agm-114k	BRA	Brazil	1		AUS FRA GBR JPN NLD USA	fr_ec_725
+Air-to-surface missiles	AGM-114	AGM-114K	usa_agm-114k	DEU	Germany	1		AUS FRA GBR JPN NLD USA	bw_ec_665_had-e
+Air-to-surface missiles	AGM-114	AGM-114K	usa_agm-114k	ESP	Spain	1		AUS FRA GBR JPN NLD USA	sp_ec_665_had-e
+Air-to-surface missiles	AGM-114	AGM-114K	usa_agm-114k_hh	KOR	South_Korea	1		AUS FRA GBR JPN NLD USA	rok_mh60
+Air-to-surface missiles	AGM-114	AGM-114L	usa_agm-114l_mm	AUS	Australia	2		ARE GBR IND ISR JPN KWT UKR USA	adf_ah-64e ran_mh-60r
+Air-to-surface missiles	AGM-114	AGM-114L	usa_agm-114l_mm	KOR	South_Korea	1		ARE GBR IND ISR JPN KWT UKR USA	rok_mh60
+Air-to-surface missiles	AGM-12	AGM-12B	usn_agm-12b	CAN	Canada	7		DNK GBR ISR KOR NOR TUR TWN USA	rcaf_cp-107_mk1 rcaf_cp-107_mk1_early rcaf_cp-107_mk1_late rcaf_cp-107_mk2 rcaf_cp-107_mk2_early rcaf_cp-107_mk2_late rcaf_cp-140_early
+Air-to-surface missiles	AGM-12	AGM-12B	usn_agm-12b	ESP	Spain	1		DNK GBR ISR KOR NOR TUR TWN USA	usaf_f-5a
+Air-to-surface missiles	AGM-12	AGM-12B	usn_agm-12b	GRC	Greece	1		DNK GBR ISR KOR NOR TUR TWN USA	usaf_f-5a
+Air-to-surface missiles	AGM-12	AGM-12B	usn_agm-12b	IRN	Iran	1		DNK GBR ISR KOR NOR TUR TWN USA	iiaf_tsr2_gr50
+Air-to-surface missiles	AGM-12	AGM-12B	usn_agm-12b	NLD	Netherlands	1		DNK GBR ISR KOR NOR TUR TWN USA	usaf_f-5a
+Air-to-surface missiles	AGM-12	AGM-12B	usn_agm-12b	PHL	Philippines	1		DNK GBR ISR KOR NOR TUR TWN USA	usaf_f-5a
+Air-to-surface missiles	AGM-12	AGM-12B	usn_agm-12b	RVN	South_Vietnam	1		DNK GBR ISR KOR NOR TUR TWN USA	usaf_f-5a
+Air-to-surface missiles	AGM-122	AGM-122A	usn_agm-122a	ITA	Italy	1		USA	mm_av-8b_plus
+Air-to-surface missiles	AGM-123	AGM-123	usn_agm-123	CAN	Canada	2		USA	rcaf_cf-18 rcaf_cp-140_late
+Air-to-surface missiles	AGM-142	AGM-142E	raaf_agm-142e	IND	India	2		AUS	iaf_m2ki iaf_m2kti
+Air-to-surface missiles	AGM-158	AGM-158C-3	usn_agm-158c-3	AUS	Australia	4		USA	raaf_f-35a_blk4 raaf_fa-18f raaf_p8 ran_f-35b_late
+Air-to-surface missiles	AGM-158	AGM-158C-3	usn_agm-158c-3	JPN	Japan	1		USA	jasdf_f-35b
+Air-to-surface missiles	AGM-45	AGM-45A	usn_agm-45	CAN	Canada	3		GBR IRN ISR USA	rcaf_cf-18 rcaf_ef-188b rcaf_ep-140b
+Air-to-surface missiles	AGM-45	AGM-45A	usn_agm-45	GRC	Greece	1		GBR IRN ISR USA	gre_f-4e
+Air-to-surface missiles	AGM-45	AGM-45A	usn_agm-45	KOR	South_Korea	1		GBR IRN ISR USA	rok_f4e
+Air-to-surface missiles	AGM-45	AGM-45A	usn_agm-45	NZL	NewZealand	1		GBR IRN ISR USA	raf_vulcan
+Air-to-surface missiles	AGM-65	AGM-65D-2	usaf_agm-65d2	ITA	Italy	1		USA	mm_av-8b_plus
+Air-to-surface missiles	AGM-65	AGM-65E	usmc_agm-65e	ITA	Italy	1		USA	mm_av-8b_plus
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	AUS	Australia	1		CHE GRC ISR NZL SAU USA	ran_a-4au_new
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	BRA	Brazil	1		CHE GRC ISR NZL SAU USA	usaf_f-5e
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	CAN	Canada	3		CHE GRC ISR NZL SAU USA	rcaf_cf-18 rcaf_cp-140_late rcaf_ep-140b
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	CHL	Chile	2		CHE GRC ISR NZL SAU USA	ch_f-5e usaf_f-5e
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	IDN	Indonesia	1		CHE GRC ISR NZL SAU USA	usaf_f-5e
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	IRN	Iran	5		CHE GRC ISR NZL SAU USA	iiaf_tsr2_gr50 iriaf_ah-1j iriaf_f-4e iriaf_tsr2_gr50 usaf_f-5e
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	JOR	Jordan	1		CHE GRC ISR NZL SAU USA	usaf_f-5e
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	KOR	South_Korea	3		CHE GRC ISR NZL SAU USA	rok_f4e rok_f5e usaf_f-5e
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	MAR	Morocco	1		CHE GRC ISR NZL SAU USA	usaf_f-5e
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	MEX	Mexico	1		CHE GRC ISR NZL SAU USA	usaf_f-5e
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	MYS	Malaysia	1		CHE GRC ISR NZL SAU USA	usaf_f-5e
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	SDN	Sudan	1		CHE GRC ISR NZL SAU USA	usaf_f-5e
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	SGP	Singapore	1		CHE GRC ISR NZL SAU USA	sin_hunter_fga74
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	THA	Thailand	1		CHE GRC ISR NZL SAU USA	usaf_f-5e
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	TUN	Tunisia	1		CHE GRC ISR NZL SAU USA	usaf_f-5e
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	TWN	RoC	1		CHE GRC ISR NZL SAU USA	usaf_f-5e
+Air-to-surface missiles	AGM-65	AGM-65B	usn_agm-65b	VNM	Vietnam	1		CHE GRC ISR NZL SAU USA	usaf_f-5e
+Air-to-surface missiles	AGM-65	AGM-65D	usn_agm-65d	GBR	UK	1		KOR SAU USA	ms_p1154
+Air-to-surface missiles	AGM-65	AGM-65D	usn_agm-65d	NZL	NewZealand	1		KOR SAU USA	rnzaf_p8
+Air-to-surface missiles	AGM-78	AGM-78D	usn_agm-78	IRN	Iran	1		USA	iriaf_f-4e
+Air-to-surface missiles	AGM-78	AGM-78D	usn_agm-78	ISR	Israel	1		USA	iaf_f-4e_kurnass
+Air-to-surface missiles	AGM-84	AGM-84A	usn_agm-84a	ARG	Argentina	1		AUS ESP GBR PAK THA USA	ara_p-3b
+Air-to-surface missiles	AGM-84	AGM-84A	usn_agm-84a	CAN	Canada	1		AUS ESP GBR PAK THA USA	usn_fa-18a
+Air-to-surface missiles	AGM-84	AGM-84A	usn_agm-84a	GRC	Greece	1		AUS ESP GBR PAK THA USA	hn_p-3b
+Air-to-surface missiles	AGM-84	AGM-84A	usn_agm-84a	JPN	Japan	1		AUS ESP GBR PAK THA USA	usn_p-3c
+Air-to-surface missiles	AGM-84	AGM-84A	usn_agm-84a	KOR	South_Korea	1		AUS ESP GBR PAK THA USA	rok_p-3c
+Air-to-surface missiles	AGM-84	AGM-84A	usn_agm-84a	NOR	Norway	1		AUS ESP GBR PAK THA USA	usn_p-3c
+Air-to-surface missiles	AGM-84	AGM-84A	usn_agm-84a	NZL	NewZealand	1		AUS ESP GBR PAK THA USA	usn_p-3c
+Air-to-surface missiles	AGM-84	AGM-84C	usn_agm-84c	AUS	Australia	3		USA	raaf_f-111c usn_fa-18a usn_p-3c
+Air-to-surface missiles	AGM-84	AGM-84C	usn_agm-84c	CAN	Canada	1		USA	usn_fa-18a
+Air-to-surface missiles	AGM-84	AGM-84C	usn_agm-84c	ESP	Spain	3		USA	spa_f-18a spa_f-18m usn_fa-18a
+Air-to-surface missiles	AGM-84	AGM-84C	usn_agm-84c	GBR	UK	1		USA	rn_nimrod_mr2
+Air-to-surface missiles	AGM-84	AGM-84C	usn_agm-84c	GRC	Greece	1		USA	hn_p-3b
+Air-to-surface missiles	AGM-84	AGM-84C	usn_agm-84c	JPN	Japan	1		USA	usn_p-3c
+Air-to-surface missiles	AGM-84	AGM-84C	usn_agm-84c	KOR	South_Korea	1		USA	rok_p-3c
+Air-to-surface missiles	AGM-84	AGM-84C	usn_agm-84c	NOR	Norway	1		USA	usn_p-3c
+Air-to-surface missiles	AGM-84	AGM-84C	usn_agm-84c	NZL	NewZealand	1		USA	usn_p-3c
+Air-to-surface missiles	AGM-84	AGM-84D	usn_agm-84d	CAN	Canada	1		AUS EGY JPN KWT MYS NZL OMN SGP TWN USA	usn_fa-18a
+Air-to-surface missiles	AGM-84	AGM-84D	usn_agm-84d	CHL	Chile	1		AUS EGY JPN KWT MYS NZL OMN SGP TWN USA	ch_p-3ach
+Air-to-surface missiles	AGM-84	AGM-84D	usn_agm-84d	ESP	Spain	1		AUS EGY JPN KWT MYS NZL OMN SGP TWN USA	usn_fa-18a
+Air-to-surface missiles	AGM-84	AGM-84D	usn_agm-84d	GRC	Greece	1		AUS EGY JPN KWT MYS NZL OMN SGP TWN USA	hn_p-3b
+Air-to-surface missiles	AGM-84	AGM-84D	usn_agm-84d	KOR	South_Korea	1		AUS EGY JPN KWT MYS NZL OMN SGP TWN USA	rok_p-3c
+Air-to-surface missiles	AGM-84	AGM-84D	usn_agm-84d	NOR	Norway	1		AUS EGY JPN KWT MYS NZL OMN SGP TWN USA	usn_p-3c
+Air-to-surface missiles	AGM-88	AGM-88A	usn_agm-88a	AUS	Australia	2		USA	ran_a-4au_new usn_fa-18a
+Air-to-surface missiles	AGM-88	AGM-88A	usn_agm-88a	CAN	Canada	1		USA	usn_fa-18a
+Air-to-surface missiles	AGM-88	AGM-88A	usn_agm-88a	ESP	Spain	3		USA	spa_f-18a spa_f-18m usn_fa-18a
+Air-to-surface missiles	AGM-88	AGM-88B Block IIIA	usn_agm-88b_blk3a	ITA	Italy	1		AUS USA	am_tornado_ecr
+Air-to-surface missiles	AJ.168	AJ.168	tsr_martel_aj168	AUS	Australia	1		GBR	raaf_tsr2_gr52
+Air-to-surface missiles	AJ.168	AJ.168	tsr_martel_aj168	SAU	Saudi	1		GBR	rsaf_tsr2_gr51
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	BRA	Brazil	2		ARE ARG EGY FRA QAT	fr_as_332f fr_ec_725
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	CHL	Chile	2		ARE ARG EGY FRA QAT	fr_as_332f fr_as_532sc
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	ECU	Ecuador	1		ARE ARG EGY FRA QAT	fr_f1e
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	ESP	Spain	2		ARE ARG EGY FRA QAT	fr_f1c fr_f1e
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	GRC	Greece	8		ARE ARG EGY FRA QAT	exp_rafale_b exp_rafale_c fr_f1c gre_m2k-5_bg gre_m2k-5_mk2 gre_m2k-5_mk2_late gre_m2kbg gre_m2keg
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	HRV	Croatia	2		ARE ARG EGY FRA QAT	exp_rafale_b exp_rafale_c
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	IDN	Indonesia	2		ARE ARG EGY FRA QAT	exp_rafale_b exp_rafale_c
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	IND	India	3		ARE ARG EGY FRA QAT	exp_rafale_b exp_rafale_c exp_rafale_m
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	IRQ	Iraq	3		ARE ARG EGY FRA QAT	fr_f1e fr_sa-321 fr_sa-321g
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	JOR	Jordan	2		ARE ARG EGY FRA QAT	fr_f1c fr_f1e
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	KWT	Kuwait	1		ARE ARG EGY FRA QAT	fr_f1c
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	LBY	Libya	1		ARE ARG EGY FRA QAT	fr_f1e
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	NLD	Netherlands	1		ARE ARG EGY FRA QAT	fr_ec_725
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	PER	Peru	1		ARE ARG EGY FRA QAT	mgp_ash-3d
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	SRB	Serbia	2		ARE ARG EGY FRA QAT	exp_rafale_b exp_rafale_c
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	USA	US	1		ARE ARG EGY FRA QAT	fr_h700
+Air-to-surface missiles	AM-39	AM-39 B1	fr_am-39	ZAF	South_Africa	1		ARE ARG EGY FRA QAT	fr_f1c
+Air-to-surface missiles	AM-39	AM-39 B2M1	fr_am-39_blk2_mod1	ARE	UAE	2		FRA GRC	exp_rafale_b_l exp_rafale_c_l
+Air-to-surface missiles	AM-39	AM-39 B2M1	fr_am-39_blk2_mod1	EGY	Egypt	2		FRA GRC	exp_rafale_b_l exp_rafale_c_l
+Air-to-surface missiles	AM-39	AM-39 B2M1	fr_am-39_blk2_mod1	HRV	Croatia	2		FRA GRC	exp_rafale_b_l exp_rafale_c_l
+Air-to-surface missiles	AM-39	AM-39 B2M1	fr_am-39_blk2_mod1	IDN	Indonesia	2		FRA GRC	exp_rafale_b_l exp_rafale_c_l
+Air-to-surface missiles	AM-39	AM-39 B2M1	fr_am-39_blk2_mod1	IND	India	3		FRA GRC	exp_rafale_b_l exp_rafale_c_l exp_rafale_m_l
+Air-to-surface missiles	AM-39	AM-39 B2M1	fr_am-39_blk2_mod1	QAT	Qatar	2		FRA GRC	exp_rafale_b_l exp_rafale_c_l
+Air-to-surface missiles	AM-39	AM-39 B2M1	fr_am-39_blk2_mod1	SRB	Serbia	2		FRA GRC	exp_rafale_b_l exp_rafale_c_l
+Air-to-surface missiles	AS.11	AS.11	gre_as11	BEL	Belgium	1		ARG ESP FRA GBR GRC IND IRQ KWT LBN TUR USA	fr_alouette_ii
+Air-to-surface missiles	AS.11	AS.11	gre_as11	BRA	Brazil	2		ARG ESP FRA GBR GRC IND IRQ KWT LBN TUR USA	fr_alouette_ii rn_wasp_has1
+Air-to-surface missiles	AS.11	AS.11	gre_as11	CHE	Switzerland	2		ARG ESP FRA GBR GRC IND IRQ KWT LBN TUR USA	fr_alouette_ii fr_alouette_iii
+Air-to-surface missiles	AS.11	AS.11	gre_as11	DEU	Germany	1		ARG ESP FRA GBR GRC IND IRQ KWT LBN TUR USA	fr_alouette_ii
+Air-to-surface missiles	AS.11	AS.11	gre_as11	IDN	Indonesia	1		ARG ESP FRA GBR GRC IND IRQ KWT LBN TUR USA	rn_wasp_has1
+Air-to-surface missiles	AS.11	AS.11	gre_as11	MYS	Malaysia	1		ARG ESP FRA GBR GRC IND IRQ KWT LBN TUR USA	rn_wasp_has1
+Air-to-surface missiles	AS.11	AS.11	gre_as11	NLD	Netherlands	2		ARG ESP FRA GBR GRC IND IRQ KWT LBN TUR USA	rn_wasp_has1 rnn_ah-12a
+Air-to-surface missiles	AS.11	AS.11	gre_as11	NZL	NewZealand	2		ARG ESP FRA GBR GRC IND IRQ KWT LBN TUR USA	ara_uh1 rn_wasp_has1
+Air-to-surface missiles	AS.11	AS.11	gre_as11	PHL	Philippines	2		ARG ESP FRA GBR GRC IND IRQ KWT LBN TUR USA	fr_alouette_ii rn_wasp_has1
+Air-to-surface missiles	AS.11	AS.11	gre_as11	PRT	Portugal	2		ARG ESP FRA GBR GRC IND IRQ KWT LBN TUR USA	fr_alouette_ii fr_alouette_iii
+Air-to-surface missiles	AS.11	AS.11	gre_as11	SWE	Sweden	1		ARG ESP FRA GBR GRC IND IRQ KWT LBN TUR USA	fr_alouette_ii
+Air-to-surface missiles	AS.11	AS.11	gre_as11	ZAF	South_Africa	1		ARG ESP FRA GBR GRC IND IRQ KWT LBN TUR USA	rn_wasp_has1
+Air-to-surface missiles	AS.12	AS.12	gre_as12	BEL	Belgium	1		ARG ESP FRA GBR GRC IRN IRQ ITA KOR KWT LBN NLD NZL TUR VEN	fr_alouette_ii
+Air-to-surface missiles	AS.12	AS.12	gre_as12	BRA	Brazil	2		ARG ESP FRA GBR GRC IRN IRQ ITA KOR KWT LBN NLD NZL TUR VEN	fr_alouette_ii rn_wasp_has1
+Air-to-surface missiles	AS.12	AS.12	gre_as12	CHE	Switzerland	2		ARG ESP FRA GBR GRC IRN IRQ ITA KOR KWT LBN NLD NZL TUR VEN	fr_alouette_ii fr_alouette_iii
+Air-to-surface missiles	AS.12	AS.12	gre_as12	DEU	Germany	1		ARG ESP FRA GBR GRC IRN IRQ ITA KOR KWT LBN NLD NZL TUR VEN	fr_alouette_ii
+Air-to-surface missiles	AS.12	AS.12	gre_as12	DNK	Denmark	1		ARG ESP FRA GBR GRC IRN IRQ ITA KOR KWT LBN NLD NZL TUR VEN	rn_lynx_has2
+Air-to-surface missiles	AS.12	AS.12	gre_as12	IDN	Indonesia	1		ARG ESP FRA GBR GRC IRN IRQ ITA KOR KWT LBN NLD NZL TUR VEN	rn_wasp_has1
+Air-to-surface missiles	AS.12	AS.12	gre_as12	MYS	Malaysia	1		ARG ESP FRA GBR GRC IRN IRQ ITA KOR KWT LBN NLD NZL TUR VEN	rn_wasp_has1
+Air-to-surface missiles	AS.12	AS.12	gre_as12	PHL	Philippines	2		ARG ESP FRA GBR GRC IRN IRQ ITA KOR KWT LBN NLD NZL TUR VEN	fr_alouette_ii rn_wasp_has1
+Air-to-surface missiles	AS.12	AS.12	gre_as12	PRT	Portugal	2		ARG ESP FRA GBR GRC IRN IRQ ITA KOR KWT LBN NLD NZL TUR VEN	fr_alouette_ii fr_alouette_iii
+Air-to-surface missiles	AS.12	AS.12	gre_as12	SWE	Sweden	1		ARG ESP FRA GBR GRC IRN IRQ ITA KOR KWT LBN NLD NZL TUR VEN	fr_alouette_ii
+Air-to-surface missiles	AS.12	AS.12	gre_as12	ZAF	South_Africa	1		ARG ESP FRA GBR GRC IRN IRQ ITA KOR KWT LBN NLD NZL TUR VEN	rn_wasp_has1
+Air-to-surface missiles	AS.34	AS.34 Kormoran 2	am_as34_2	ITA	Italy	2		DEU	am_tornado_ids am_tornado_ids_95
+Air-to-surface missiles	AS.37	AS.37	tsr_martel_as37	AUS	Australia	1		FRA GBR	raaf_tsr2_gr52
+Air-to-surface missiles	AS.37	AS.37	tsr_martel_as37	SAU	Saudi	1		FRA GBR	rsaf_tsr2_gr51
+Air-to-surface missiles	BGM-71	BGM-71A	usa_bgm-71a	GBR	UK	1		IRN ISR JOR KOR USA	raac_lynx_ah7
+Air-to-surface missiles	BRM-90	BRM-90A	plaaf_hs-90a	CHN	China	2	plaaf_hf-20_hs-90		plaaf_j-16 plan_j-15t
+Air-to-surface missiles	JSM	JSM	usn_jsm	JPN	Japan	1		AUS NOR	jasdf_f-35b
+Air-to-surface missiles	JSM	JSM	usn_jsm	KOR	South_Korea	1		AUS NOR	rok_f35a
+Air-to-surface missiles	JSM	JSM	usn_jsm	USA	US	7		AUS NOR	usmc_f-35b usmc_f-35b_blk4 usn_f-35c usn_f-35c_blk4 usn_fa-18e_blk3 usn_fa-18f_blk3 usn_fa-18f_blk3c
+Air-to-surface missiles	JSM	JSM LAND	usn_jsm_land	KOR	South_Korea	1		NOR	rok_f35a
+Air-to-surface missiles	JSM	JSM LAND	usn_jsm_land	USA	US	5		NOR	usn_f-35c usn_f-35c_blk4 usn_fa-18e_blk3 usn_fa-18f_blk3 usn_fa-18f_blk3c
+Air-to-surface missiles	Kh-22	Kh-22PG	wp_as-4	IRQ	Iraq	1		SUN UKR	sov_tu22kd
+Air-to-surface missiles	Kh-22	Kh-22PSI	wp_as-4b	IRQ	Iraq	1		SUN	sov_tu22kd
+Air-to-surface missiles	Kh-23	Kh-23	wp_as-7	CUB	Cuba	4		CSK SUN	wp_mig-23mf wp_mig-23ml wp_mig-23mld wp_mig-28
+Air-to-surface missiles	Kh-23	Kh-23	wp_as-7	DDR	DDR	4		CSK SUN	wp_mig-23mf wp_mig-23ml wp_mig-23mla wp_mig-23mld
+Air-to-surface missiles	Kh-23	Kh-23	wp_as-7	IRQ	Iraq	2		CSK SUN	wp_mig-23mf wp_mig-23ml
+Air-to-surface missiles	Kh-23	Kh-23	wp_as-7	LBY	Libya	2		CSK SUN	wp_mig-23mf wp_mig-23mla
+Air-to-surface missiles	Kh-23	Kh-23	wp_as-7	SYR	Syria	2		CSK SUN	wp_mig-23mf wp_mig-23ml
+Air-to-surface missiles	Kh-25	Kh-25	wp_as-10	CSK	Czech	1		SUN	sov_su25
+Air-to-surface missiles	Kh-25	Kh-25MP	wp_as-12	CSK	Czech	1		SUN	sov_su7um
+Air-to-surface missiles	Kh-25	Kh-25MP	wp_as-12	CUB	Cuba	1		SUN	wp_mig-28
+Air-to-surface missiles	Kh-25	Kh-25MP	wp_as-12	POL	Poland	1		SUN	sov_su7um
+Air-to-surface missiles	Kh-29	Kh-29L	wp_as-14a	CSK	Czech	1		BLR SUN	sov_su25
+Air-to-surface missiles	Kh-29	Kh-29T	wp_as-14b	CUB	Cuba	1		SUN	wp_mig-28
+Air-to-surface missiles	Kh-31	Kh-31A	su_as-17	CHN	China	2		EGY SUN	wp_su-30mkk wp_su-35s
+Air-to-surface missiles	Kh-31	Kh-31P	su_as-17a	CHN	China	2		SUN	wp_su-30mkk wp_su-35s
+Air-to-surface missiles	Kh-35	Kh-35	su_as-20	CHN	China	1		RUS	wp_su-35s
+Air-to-surface missiles	Kh-35	Kh-35	su_kh-35	CHN	China	1		RUS	wp_su-35s
+Air-to-surface missiles	Kh-38	Kh-38ME	su_kh-38	CHN	China	1		RUS	wp_su-35s
+Air-to-surface missiles	Kh-41	Kh-41	wp_as-27	SUN	Soviet	1			wp_su-27kub
+Air-to-surface missiles	Kh-59	Kh-59M	su_as-18	CHN	China	1		IDN SUN UKR	wp_su-30mkk
+Air-to-surface missiles	Kh-66	Kh-66	wp_kh-66	CUB	Cuba	1		SUN	wp_mig-21pfm
+Air-to-surface missiles	Kh-66	Kh-66	wp_kh-66	DDR	DDR	1		SUN	wp_mig-21pfm
+Air-to-surface missiles	Kh-66	Kh-66	wp_kh-66	EGY	Egypt	1		SUN	wp_mig-21pfm
+Air-to-surface missiles	Kh-66	Kh-66	wp_kh-66	POL	Poland	1		SUN	wp_mig-21pfm
+Air-to-surface missiles	Kh-66	Kh-66	wp_kh-66	PRK	North_Korea	1		SUN	wp_mig-21pfm
+Air-to-surface missiles	Kh-66	Kh-66	wp_kh-66	SYR	Syria	1		SUN	wp_mig-21pfm
+Air-to-surface missiles	Kh-66	Kh-66	wp_kh-66	VNM	Vietnam	1		SUN	wp_mig-21pfm
+Air-to-surface missiles	LD-8	LD-8A	plaaf_ld-8a	CHN	China	2			plaaf_j-16d plan_j-15dt
+Air-to-surface missiles	LD-8	LD-8A	plaaf_ld-8a_s	CHN	China	1			plan_j-35
+Air-to-surface missiles	M282	M282	usa_apkws_2_m282	AUS	Australia	1	usn_agr-20b_apache	USA	adf_ah-64e
+Air-to-surface missiles	Marte	Marte MK 2/S	it_marte_mk2	DEU	Germany	1		ITA	de_nh90
+Air-to-surface missiles	Penguin	Penguin Mk 2	knm_penguin_mk2	GBR	UK	1		NOR	ms_p1154
+Air-to-surface missiles	Penguin	Penguin Mk 2 Mod 7	spa_agm-119b	KOR	South_Korea	1		AUS BRA ESP GRC NZL TUR USA	rok_mh60
+Air-to-surface missiles	Sea Eagle	Sea Eagle	tsr_sea_eagle	SAU	Saudi	1		GBR	rsaf_tsr2_gr51
+Air-to-surface missiles	Sea Skua	Sea Skua	rn_sea_skua	AUS	Australia	1		GBR	ran_sea_lynx_3
+Air-to-surface missiles	Sea Skua	Sea Skua	rn_sea_skua	KOR	South_Korea	2		GBR	rok_mk99 rok_mk99_a
+Air-to-surface missiles	YJ-1	YJ-1	pla_yj-1	CHN	China	1			plan_sh-5
+Air-to-surface missiles	YJ-98	YJ-98	plaaf_yj-98	CHN	China	2			plaaf_j-16 plan_j-15t
+Bombs	1000 lb MC Mk 13	1000 lb MC Mk 13	rn_mk13_1000lb	NZL	NewZealand	1		ARG AUS CAN CHE CHL GBR IND IRN IRQ JOR KWT PER SAU SGP	raf_vulcan
+Bombs	GBU-10	GBU-10/B	usn_gbu-10	CAN	Canada	2		AUS GRC KOR USA	rcaf_cf-18 rcaf_cp-140_late
+Bombs	GBU-12	GBU-12D	usn_gbu-12d	FRA	France	1		AUS CHL JPN KOR USA	fr_mq-9a
+Bombs	GBU-15	GBU-15	usaf_gbu-15	AUS	Australia	2		USA	raaf_f-111c raaf_f-111c_aup
+Bombs	GBU-24	GBU-24	usn_gbu-24	CAN	Canada	2		ARE AUS CHL EGY FRA GRC HRV IDN IND ITA QAT SRB USA	rcaf_cf-18 rcaf_cp-140_late
+Bombs	M117	M117	usaf_m117	GBR	UK	1		AUS BRA CAN CHE CHL IDN IRN ISR JOR JPN KOR MAR MEX MYS PAK SAU SDN THA TUN TWN USA VNM	usaf_b29a
+Bombs	MK 83	MK 83	usn_mk-83	DEU	Germany	1		ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	usaf_f86f
+Bombs	MK 83	MK 83	usn_mk-83	GBR	UK	2		ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	usaf_b29a usaf_f86f
+Bombs	MK 83	MK 83	usn_mk-83	IRN	Iran	1		ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	usaf_f86f
+Bombs	MK 83	MK 83	usn_mk-83	PAK	Pakistan	1		ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	usaf_f86f
+Bombs	MK 83	MK 83	usn_mk-83	PER	Peru	1		ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	usaf_f86f
+Bombs	MK 83	MK 83	usn_mk-83	PHL	Philippines	1		ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	usaf_f86f
+Bombs	MK 83	MK 83	usn_mk-83	PRT	Portugal	1		ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	usaf_f86f
+Bombs	MK 83	MK 83	usn_mk-83	SAU	Saudi	1		ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	usaf_f86f
+Bombs	MK 83	MK 83	usn_mk-83	THA	Thailand	1		ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	usaf_f86f
+Bombs	MK 83	MK 83	usn_mk-83	TUN	Tunisia	1		ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	usaf_f86f
+Bombs	MK 83	MK 83	usn_mk-83	TUR	Turkey	1		ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	usaf_f86f
+Bombs	MK 83	MK 83	usn_mk-83	TWN	RoC	1		ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	usaf_f86f
+Bombs	MK 84	MK 84	usn_mk-84	GBR	UK	1		ARE ARG AUS CAN ESP FRA GRC IND JPN NLD PRT RVN USA	usaf_b29a
+Bombs	Type 100	Type 100-2	pla_type-2	CUB	Cuba	1		CHN PAK PRK	pla_q-5
+Bombs	Type 250	Type 250-3	pla_type-3-250	CUB	Cuba	1		CHN PAK PRK	pla_q-5
+Pods and racks	Active electronic jamming pods	AN/ALQ-167	usn_alq-167	AUS	Australia	1		GBR USA	usn_fa-18a
+Pods and racks	Active electronic jamming pods	AN/ALQ-167	usn_alq-167	CAN	Canada	1		GBR USA	usn_fa-18a
+Pods and racks	Active electronic jamming pods	AN/ALQ-167	usn_alq-167	ESP	Spain	1		GBR USA	usn_fa-18a
+Pods and racks	Active electronic jamming pods	AN/ALQ-99	usn_alq-99	CAN	Canada	2		USA	rcaf_ef-188b rcaf_ep-140b
+Pods and racks	Bomb racks	MBD3-U6-68	mbd_pyl_ofab-100	CHN	China	2		SUN	plaaf_j-11 plaaf_j-11a
+Pods and racks	Bomb racks	BRU-61/A	usn_bru-61a_storm	AUS	Australia	1		SWE USA	ran_f-35b_late
+Pods and racks	Bomb racks	BRU-61/A	usn_bru-61a_storm	JPN	Japan	1		SWE USA	jasdf_f-35b
+Pods and racks	Bomb racks	BRU-61/A	usn_gbu-39_quad	AUS	Australia	2		SWE USA	raaf_f-35a raaf_f-35a_blk4
+Pods and racks	Bomb racks	MER	usn_mer_mk82_6	ARG	Argentina	2		USA	ara_dagger usaf_c-130
+Pods and racks	Bomb racks	MER	usn_mer_mk82_6	AUS	Australia	3		USA	raaf_f-111c raaf_f-111c_aup ran_a-4g
+Pods and racks	Bomb racks	MER	usn_mer_mk82_6	GBR	UK	1		USA	usaf_c-130
+Pods and racks	Bomb racks	MER	usn_mer_mk82_6	IRN	Iran	1		USA	usaf_c-130
+Pods and racks	Bomb racks	MER	usn_mer_mk82_6	NZL	NewZealand	1		USA	ran_a-4g
+Pods and racks	Bomb racks	MER	usn_mer_mk82_6	PER	Peru	2		USA	mgp_mirage_5p mgp_mirage_5p4
+Pods and racks	Bomb racks	MER	usn_mer_mk82_snakeye_6	AUS	Australia	1		USA	ran_a-4g
+Pods and racks	Bomb racks	MER	usn_mer_mk82_snakeye_6	NZL	NewZealand	1		USA	ran_a-4g
+Pods and racks	Bomb racks	TER	usn_ter_mk82_3	ARG	Argentina	4		USA	ara_dagger ara_pucara fr_mirage_iii spa_mirage_iii
+Pods and racks	Bomb racks	TER	usn_ter_mk82_3	AUS	Australia	2		USA	fr_mirage_iii ran_a-4g
+Pods and racks	Bomb racks	TER	usn_ter_mk82_3	CHE	Switzerland	1		USA	fr_mirage_iii
+Pods and racks	Bomb racks	TER	usn_ter_mk82_3	CHL	Chile	3		USA	ch_mirage_v_pantera ch_mirage_vc ch_mirage_vfc
+Pods and racks	Bomb racks	TER	usn_ter_mk82_3	FRA	France	1		USA	fr_mirage_iii
+Pods and racks	Bomb racks	TER	usn_ter_mk82_3	NZL	NewZealand	1		USA	ran_a-4g
+Pods and racks	Bomb racks	TER	usn_ter_mk82_3	PER	Peru	2		USA	mgp_mirage_5p mgp_mirage_5p4
+Pods and racks	Bomb racks	TER	usn_ter_mk82_snakeye_3	ARG	Argentina	4		USA	ara_a-4p ara_a-4q ara_dagger ara_pucara
+Pods and racks	Bomb racks	TER	usn_ter_mk82_snakeye_3	CHL	Chile	2		USA	ch_mirage_v_pantera ch_mirage_vc
+Pods and racks	Bomb racks	TER	usn_ter_mk82_snakeye_3	PER	Peru	2		USA	mgp_mirage_5p mgp_mirage_5p4
+Pods and racks	Defensive jamming pods	AN/ALQ-119	usaf_alq-119	GRC	Greece	1		USA	gre_f-4e
+Pods and racks	Defensive jamming pods	AN/ALQ-119	usaf_alq-119	IRN	Iran	2		USA	iriaf_f-4d iriaf_f-4e
+Pods and racks	Defensive jamming pods	AN/ALQ-119	usaf_alq-119	KOR	South_Korea	1		USA	rok_f4e
+Pods and racks	Defensive jamming pods	AN/ALQ-131	usaf_alq-131v2+	AUS	Australia	1		USA	raaf_f-111c_aup
+Pods and racks	Defensive jamming pods	SPS-141	wp_pod_siren_jammer_f	CUB	Cuba	1		CSK DDR IRQ SUN	wp_mig-28
+Pods and racks	Fuel tanks	750 l. Droptank	usn_sh60_tank	DNK	Denmark	1		AUS JPN KOR USA	dk_mh-60r
+Pods and racks	Guidance and data-link pods	AN/ASW-55 data-link pod (Popeye / AGM-142)	idaf_radio_guide_pod	IND	India	2		AUS ISR	iaf_m2ki iaf_m2kti
+Pods and racks	Guidance and data-link pods	AN/AWW-9	usn_pod_aww-9	AUS	Australia	1		USA	usn_fa-18a
+Pods and racks	Guidance and data-link pods	AN/AWW-9	usn_pod_aww-9	CAN	Canada	1		USA	usn_fa-18a
+Pods and racks	Guidance and data-link pods	AN/AWW-9	usn_pod_aww-9	ESP	Spain	1		USA	usn_fa-18a
+Pods and racks	Guidance and data-link pods	APK-9	wp_apk-9	CHN	China	1		SUN	wp_su-30mkk
+Pods and racks	Guidance and data-link pods	Delta-NG	wp_pod_delta_fcr	CUB	Cuba	4		SUN	wp_mig-23mf wp_mig-23ml wp_mig-23mld wp_mig-28
+Pods and racks	Guidance and data-link pods	Delta-NG	wp_pod_delta_fcr	DDR	DDR	4		SUN	wp_mig-23mf wp_mig-23ml wp_mig-23mla wp_mig-23mld
+Pods and racks	Guidance and data-link pods	Delta-NG	wp_pod_delta_fcr	IRQ	Iraq	2		SUN	wp_mig-23mf wp_mig-23ml
+Pods and racks	Guidance and data-link pods	Delta-NG	wp_pod_delta_fcr	LBY	Libya	2		SUN	wp_mig-23mf wp_mig-23mla
+Pods and racks	Guidance and data-link pods	Delta-NG	wp_pod_delta_fcr	SYR	Syria	2		SUN	wp_mig-23mf wp_mig-23ml
+Pods and racks	Gun pods	FN HMP250	bel_hmp-250	ARG	Argentina	1		KOR	ara_uh1
+Pods and racks	Gun pods	FN HMP250	bel_hmp-250	AUS	Australia	3		KOR	raaf_n22 raaf_searchmaster_b raaf_searchmaster_l
+Pods and racks	Gun pods	FN HMP250	bel_hmp-250	BRA	Brazil	1		KOR	fr_ec_725
+Pods and racks	Gun pods	FN HMP250	bel_hmp-250	FRA	France	1		KOR	fr_ec_725
+Pods and racks	Gun pods	FN HMP250	bel_hmp-250	IDN	Indonesia	3		KOR	raaf_n22 raaf_searchmaster_b raaf_searchmaster_l
+Pods and racks	Gun pods	FN HMP250	bel_hmp-250	IRQ	Iraq	1		KOR	iqaf_md500
+Pods and racks	Gun pods	FN HMP250	bel_hmp-250	NLD	Netherlands	1		KOR	fr_ec_725
+Pods and racks	Gun pods	FN HMP250	bel_hmp-250	NZL	NewZealand	1		KOR	ara_uh1
+Pods and racks	Gun pods	FN HMP250	bel_hmp-250	PHL	Philippines	1		KOR	raaf_n22
+Pods and racks	Gun pods	FN HMP250	bel_hmp-250	THA	Thailand	1		KOR	raaf_n22
+Pods and racks	Gun pods	FN HMP250	bel_hmp-250	USA	US	4		KOR	iqaf_md500 raaf_n22 raaf_searchmaster_b raaf_searchmaster_l
+Pods and racks	Gun pods	4 × M2HB	fr_alouette_4xm2hb	BEL	Belgium	1			fr_alouette_ii
+Pods and racks	Gun pods	4 × M2HB	fr_alouette_4xm2hb	BRA	Brazil	1			fr_alouette_ii
+Pods and racks	Gun pods	4 × M2HB	fr_alouette_4xm2hb	CHE	Switzerland	1			fr_alouette_ii
+Pods and racks	Gun pods	4 × M2HB	fr_alouette_4xm2hb	DEU	Germany	1			fr_alouette_ii
+Pods and racks	Gun pods	4 × M2HB	fr_alouette_4xm2hb	ESP	Spain	1			fr_alouette_ii
+Pods and racks	Gun pods	4 × M2HB	fr_alouette_4xm2hb	FRA	France	1			fr_alouette_ii
+Pods and racks	Gun pods	4 × M2HB	fr_alouette_4xm2hb	PHL	Philippines	1			fr_alouette_ii
+Pods and racks	Gun pods	4 × M2HB	fr_alouette_4xm2hb	PRT	Portugal	1			fr_alouette_ii
+Pods and racks	Gun pods	4 × M2HB	fr_alouette_4xm2hb	SWE	Sweden	1			fr_alouette_ii
+Pods and racks	Gun pods	4 × M2HB	fr_alouette_4xm2hb	TUR	Turkey	1			fr_alouette_ii
+Pods and racks	Gun pods	2 × M2HB	rn_wessex_2xm2hb	GBR	UK	1			rn_wessex_hu5
+Pods and racks	Gun pods	SUU-23/A	usaf_suu-23	ESP	Spain	1		USA	spa_f-4c
+Pods and racks	Gun pods	SUU-23/A	usaf_suu-23	IRN	Iran	1		USA	iriaf_f-4d
+Pods and racks	Gun pods	GAU-12/U	usmc_25mm_gunpod	ITA	Italy	1		ESP USA	mm_av-8b_plus
+Pods and racks	Gun pods	GAU-22/A	usn_f-35_gun_pod	AUS	Australia	2		USA	ran_f-35b ran_f-35b_late
+Pods and racks	Gun pods	GAU-22/A	usn_f-35_gun_pod	JPN	Japan	1		USA	jasdf_f-35b
+Pods and racks	Gun pods	GAU-22/A	usn_f-35_gun_pod	KOR	South_Korea	1		USA	rok_f35a
+Pods and racks	Gun pods	UPK-23-250	wp_upk_23-250	CHN	China	1		SUN	plan_ka-28
+Pods and racks	Gun pods	UPK-23-250	wp_upk_23-250	CSK	Czech	1		SUN	sov_su25
+Pods and racks	Gun pods	UPK-23-250	wp_upk_23-250	DDR	DDR	1		SUN	wp_mi-14
+Pods and racks	Gun pods	UPK-23-250	wp_upk_23-250	POL	Poland	1		SUN	wp_mi-14
+Pods and racks	Reconnaissance modules	Recon pod	wp_pod_rfk-t_vrecon	CHN	China	1		SUN	pla_j-7c
+Pods and racks	Reconnaissance modules	Recon pod	wp_pod_rfk-t_vrecon	CUB	Cuba	4		SUN	wp_mig-21 wp_mig-21bis wp_mig-21mf wp_mig-21pfm
+Pods and racks	Reconnaissance modules	Recon pod	wp_pod_rfk-t_vrecon	DDR	DDR	5		SUN	wp_mig-21 wp_mig-21bis_lazur-m wp_mig-21bis_lazur-m_82 wp_mig-21mf wp_mig-21pfm
+Pods and racks	Reconnaissance modules	Recon pod	wp_pod_rfk-t_vrecon	EGY	Egypt	3		SUN	wp_mig-21 wp_mig-21mf wp_mig-21pfm
+Pods and racks	Reconnaissance modules	Recon pod	wp_pod_rfk-t_vrecon	FIN	Finland	2		SUN	fi_mig-21bis fi_mig-21f
+Pods and racks	Reconnaissance modules	Recon pod	wp_pod_rfk-t_vrecon	POL	Poland	4		SUN	wp_mig-21 wp_mig-21bis wp_mig-21mf wp_mig-21pfm
+Pods and racks	Reconnaissance modules	Recon pod	wp_pod_rfk-t_vrecon	PRK	North_Korea	4		SUN	pla_j-7c wp_mig-21bis wp_mig-21mf wp_mig-21pfm
+Pods and racks	Reconnaissance modules	Recon pod	wp_pod_rfk-t_vrecon	SYR	Syria	4		SUN	wp_mig-21 wp_mig-21bis wp_mig-21mf wp_mig-21pfm
+Pods and racks	Reconnaissance modules	Recon pod	wp_pod_rfk-t_vrecon	VNM	Vietnam	4		SUN	wp_mig-21 wp_mig-21bis wp_mig-21mf wp_mig-21pfm
+Pods and racks	Reconnaissance modules	Recon pod	wp_pod_rfk-t_vrecon	YMD	South_Yemen	3		SUN	wp_mig-21 wp_mig-21bis wp_mig-21mf
+Pods and racks	Refueling units	D-704 Refueling Pod	usn_d-704	ARG	Argentina	2		USA	arg_a-4p_new arg_a-4q_new
+Pods and racks	Refueling units	D-704 Refueling Pod	usn_d-704	AUS	Australia	2		USA	ran_a-4au_new ran_a-4g_new
+Pods and racks	Refueling units	D-704 Refueling Pod	usn_d-704	IDN	Indonesia	1		USA	idn_a-4e
+Pods and racks	Refueling units	D-704 Refueling Pod	usn_d-704	ISR	Israel	1		USA	idf_a-4h
+Pods and racks	Refueling units	D-704 Refueling Pod	usn_d-704	NZL	NewZealand	4		USA	ran_a-4g_new rnzaf_a-4_kahu rnzaf_a-4gk rnzaf_a-4k
+Pods and racks	Rocket and missile pods	Matra Type 155	fr_type155_sneb	ARG	Argentina	1		FIN FRA GBR IND ZAF	fr_super_etendard
+Pods and racks	Rocket and missile pods	Matra Type 155	fr_type155_sneb	AUS	Australia	1		FIN FRA GBR IND ZAF	raaf_tsr2_gr52
+Pods and racks	Rocket and missile pods	Matra Type 155	fr_type155_sneb	CHE	Switzerland	2		FIN FRA GBR IND ZAF	sui_hunter_f58 sui_hunter_t68
+Pods and racks	Rocket and missile pods	Matra Type 155	fr_type155_sneb	CHL	Chile	5		FIN FRA GBR IND ZAF	ch_mirage_v_pantera ch_mirage_vc ch_mirage_vfc chi_hunter_fga71 chi_hunter_t72
+Pods and racks	Rocket and missile pods	Matra Type 155	fr_type155_sneb	IRN	Iran	2		FIN FRA GBR IND ZAF	iiaf_tsr2_gr50 iriaf_tsr2_gr50
+Pods and racks	Rocket and missile pods	Matra Type 155	fr_type155_sneb	IRQ	Iraq	2		FIN FRA GBR IND ZAF	irq_hunter_fga59 irq_hunter_t69
+Pods and racks	Rocket and missile pods	Matra Type 155	fr_type155_sneb	JOR	Jordan	2		FIN FRA GBR IND ZAF	jor_hunter_fga73 jor_hunter_t66b
+Pods and racks	Rocket and missile pods	Matra Type 155	fr_type155_sneb	KWT	Kuwait	3		FIN FRA GBR IND ZAF	kaf_lightning_f53k kuw_hunter_fga57 kuw_hunter_t67
+Pods and racks	Rocket and missile pods	Matra Type 155	fr_type155_sneb	PER	Peru	2		FIN FRA GBR IND ZAF	mgp_mirage_5p mgp_mirage_5p4
+Pods and racks	Rocket and missile pods	Matra Type 155	fr_type155_sneb	SAU	Saudi	2		FIN FRA GBR IND ZAF	rsaf_lightning_f53 rsaf_tsr2_gr51
+Pods and racks	Rocket and missile pods	Matra Type 155	fr_type155_sneb	SGP	Singapore	2		FIN FRA GBR IND ZAF	sin_hunter_fga74 sin_hunter_t75
+Pods and racks	Rocket and missile pods	LAU-3/A	usa_lau-3a_apache	AUS	Australia	1		KOR USA	adf_ah-64e
+Pods and racks	Rocket and missile pods	M260 (APKWS II)	usn_agr-20b_apache	AUS	Australia	1		USA	adf_ah-64e
+Pods and racks	Rocket and missile pods	LAU-10A/A	usn_lau-10a	ARG	Argentina	4		USA	ara_p-3b arg_a-4p_new arg_a-4q_new usn_s-2e
+Pods and racks	Rocket and missile pods	LAU-10A/A	usn_lau-10a	AUS	Australia	6		USA	raaf_fa-18a raaf_fa-18a_2011 ran_a-4au_new ran_a-4g ran_a-4g_new usn_fa-18a
+Pods and racks	Rocket and missile pods	LAU-10A/A	usn_lau-10a	CAN	Canada	1		USA	usn_fa-18a
+Pods and racks	Rocket and missile pods	LAU-10A/A	usn_lau-10a	CHL	Chile	1		USA	ch_shu_16b_albatros
+Pods and racks	Rocket and missile pods	LAU-10A/A	usn_lau-10a	ESP	Spain	6		USA	spa_ah-1g spa_av-8a spa_av-8b spa_f104g spa_p-3a usn_fa-18a
+Pods and racks	Rocket and missile pods	LAU-10A/A	usn_lau-10a	GRC	Greece	1		USA	gre_hu_16b
+Pods and racks	Rocket and missile pods	LAU-10A/A	usn_lau-10a	IDN	Indonesia	1		USA	idn_a-4e
+Pods and racks	Rocket and missile pods	LAU-10A/A	usn_lau-10a	IRN	Iran	1		USA	iriaf_ah-1j
+Pods and racks	Rocket and missile pods	LAU-10A/A	usn_lau-10a	ISR	Israel	1		USA	idf_a-4h
+Pods and racks	Rocket and missile pods	LAU-10A/A	usn_lau-10a	ITA	Italy	1		USA	mm_s-2f_tracker
+Pods and racks	Rocket and missile pods	LAU-10A/A	usn_lau-10a	NZL	NewZealand	2		USA	ran_a-4g ran_a-4g_new
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	ARG	Argentina	2		KOR USA	usaf_f86f usn_f9f-8t
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	AUS	Australia	1		KOR USA	usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	BRA	Brazil	2		KOR USA	fr_as_332f fr_ec_725
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	CAN	Canada	1		KOR USA	usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	CHL	Chile	2		KOR USA	fr_as_332f fr_as_532sc
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	DEU	Germany	2		KOR USA	bw_ec_665_had-e usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	ESP	Spain	6		KOR USA	sp_ec_665_had-e spa_ah-1g spa_f-4c spa_f104g usaf_f-5a usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	FRA	France	6		KOR USA	fr_as_332f fr_as_532l fr_as_532l2 fr_as_532sc fr_ec_665_had-e fr_ec_725
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	GBR	UK	3		KOR USA	raac_ah_mk_1 raac_lynx_ah7 usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	GRC	Greece	2		KOR USA	usaf_f-5a usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	IRN	Iran	2		KOR USA	iriaf_ah-1j usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	ITA	Italy	3		KOR USA	am_f104g am_f104s am_f104sasa
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	JPN	Japan	3		KOR USA	jasdf_f-1 jasdf_t-2 usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	NLD	Netherlands	3		KOR USA	fr_as_532l2 fr_ec_725 usaf_f-5a
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	NOR	Norway	2		KOR USA	usaf_f-5a usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	NZL	NewZealand	1		KOR USA	rnzaf_a-4k
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	PAK	Pakistan	1		KOR USA	usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	PER	Peru	1		KOR USA	usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	PHL	Philippines	2		KOR USA	usaf_f-5a usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	PRT	Portugal	1		KOR USA	usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	RVN	South_Vietnam	3		KOR USA	usaf_f-5a usn_ad-5 usn_ad-6
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	SAU	Saudi	1		KOR USA	usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	THA	Thailand	1		KOR USA	usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	TUN	Tunisia	1		KOR USA	usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	TUR	Turkey	2		KOR USA	usaf_f-5a usaf_f86f
+Pods and racks	Rocket and missile pods	LAU-3/A	usn_lau-3a	TWN	RoC	1		KOR USA	usaf_f86f
+Pods and racks	Rocket and missile pods	M261 (APKWS II)	usn_lau-3a_apkws	AUS	Australia	1		USA	adf_ah-64e
+Pods and racks	Rocket and missile pods	LAU-68D/A	usn_lau-68	ARG	Argentina	3		USA	ara_p-95 ara_pucara fr_alouette_iii
+Pods and racks	Rocket and missile pods	LAU-68D/A	usn_lau-68	AUS	Australia	3		USA	raaf_n22 raaf_searchmaster_b raaf_searchmaster_l
+Pods and racks	Rocket and missile pods	LAU-68D/A	usn_lau-68	BRA	Brazil	1		USA	fab_c-95
+Pods and racks	Rocket and missile pods	LAU-68D/A	usn_lau-68	CHE	Switzerland	1		USA	fr_alouette_iii
+Pods and racks	Rocket and missile pods	LAU-68D/A	usn_lau-68	DEU	Germany	1		USA	bw_ec_665_had-e
+Pods and racks	Rocket and missile pods	LAU-68D/A	usn_lau-68	ESP	Spain	4		USA	fr_alouette_iii sp_ec_665_had-e spa_ah-1g spa_mirage_iii
+Pods and racks	Rocket and missile pods	LAU-68D/A	usn_lau-68	FRA	France	2		USA	fr_alouette_iii fr_ec_665_had-e
+Pods and racks	Rocket and missile pods	LAU-68D/A	usn_lau-68	GBR	UK	1		USA	rn_wessex_hu5
+Pods and racks	Rocket and missile pods	LAU-68D/A	usn_lau-68	IDN	Indonesia	3		USA	raaf_n22 raaf_searchmaster_b raaf_searchmaster_l
+Pods and racks	Rocket and missile pods	LAU-68D/A	usn_lau-68	IRN	Iran	1		USA	iriaf_ah-1j
+Pods and racks	Rocket and missile pods	LAU-68D/A	usn_lau-68	PHL	Philippines	1		USA	raaf_n22
+Pods and racks	Rocket and missile pods	LAU-68D/A	usn_lau-68	PRT	Portugal	1		USA	fr_alouette_iii
+Pods and racks	Rocket and missile pods	LAU-68D/A	usn_lau-68	THA	Thailand	1		USA	raaf_n22
+Pods and racks	Rocket and missile pods	M260	usn_pod_m260	ARG	Argentina	1		USA	ara_uh1
+Pods and racks	Rocket and missile pods	M260	usn_pod_m260	IRQ	Iraq	1		USA	iqaf_md500
+Pods and racks	Rocket and missile pods	M260	usn_pod_m260	NZL	NewZealand	1		USA	ara_uh1
+Pods and racks	Rocket and missile pods	B-8M1	wp_b8m-1	CHN	China	7		SUN	pla_z-8 plaaf_j-11 plaaf_j-11a plaaf_j-11b plaaf_j-11bg plaaf_j-11bgh plaaf_j-11bh
+Pods and racks	Rocket and missile pods	B-8M1	wp_b8m-1	CSK	Czech	1		SUN	sov_su25
+Pods and racks	Rocket and missile pods	B-8M1	wp_b8m-1	CUB	Cuba	4		SUN	wp_mig-23mf wp_mig-23ml wp_mig-23mld wp_mig-23ms
+Pods and racks	Rocket and missile pods	B-8M1	wp_b8m-1	DDR	DDR	4		SUN	wp_mig-23mf wp_mig-23ml wp_mig-23mla wp_mig-23mld
+Pods and racks	Rocket and missile pods	B-8M1	wp_b8m-1	IRQ	Iraq	3		SUN	wp_mig-23mf wp_mig-23ml wp_mig-23ms
+Pods and racks	Rocket and missile pods	B-8M1	wp_b8m-1	LBY	Libya	3		SUN	wp_mig-23mf wp_mig-23mla wp_mig-23ms
+Pods and racks	Rocket and missile pods	B-8M1	wp_b8m-1	PRK	North_Korea	1		SUN	pla_z-8
+Pods and racks	Rocket and missile pods	B-8M1	wp_b8m-1	SYR	Syria	3		SUN	wp_mig-23mf wp_mig-23ml wp_mig-23ms
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	BGR	Bulgaria	1		SUN	sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	CHN	China	6		SUN	pla_f-5 pla_j-5 pla_j-7c pla_q-5 pla_q-5a sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	CSK	Czech	1		SUN	sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	CUB	Cuba	2		SUN	pla_q-5 sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	DDR	DDR	1		SUN	sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	EGY	Egypt	1		SUN	sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	HUN	Hungary	1		SUN	sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	IDN	Indonesia	1		SUN	sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	IRN	Iran	1		SUN	sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	IRQ	Iraq	1		SUN	sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	PAK	Pakistan	3		SUN	pla_f-5 pla_q-5 sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	POL	Poland	1		SUN	sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	PRK	North_Korea	3		SUN	pla_f-5 pla_j-7c sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	ROU	Romania	1		SUN	sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	SDN	Sudan	1		SUN	sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	SYR	Syria	1		SUN	sov_mig19s
+Pods and racks	Rocket and missile pods	ORO-57K	wp_oro-57k	VNM	Vietnam	1		SUN	sov_mig19s
+Pods and racks	Rocket and missile pods	PU-O-25	wp_s-25_pod	CSK	Czech	1		SUN	sov_su25
+Pods and racks	Rocket and missile pods	UB-16-57	wp_ub-16-57	CHN	China	1		SUN	pla_q-5a
+Pods and racks	Rocket and missile pods	UB-16-57	wp_ub-16-57	CUB	Cuba	7		SUN	wp_mig-17 wp_mig-17as wp_mig-17f wp_mig-21 wp_mig-21bis wp_mig-21mf wp_mig-21pfm
+Pods and racks	Rocket and missile pods	UB-16-57	wp_ub-16-57	DDR	DDR	6		SUN	wp_lim-6 wp_mig-21 wp_mig-21bis_lazur-m wp_mig-21bis_lazur-m_82 wp_mig-21mf wp_mig-21pfm
+Pods and racks	Rocket and missile pods	UB-16-57	wp_ub-16-57	DZA	Algeria	2		SUN	wp_mig-17 wp_mig-17f
+Pods and racks	Rocket and missile pods	UB-16-57	wp_ub-16-57	EGY	Egypt	5		SUN	wp_mig-17 wp_mig-17f wp_mig-21 wp_mig-21mf wp_mig-21pfm
+Pods and racks	Rocket and missile pods	UB-16-57	wp_ub-16-57	FIN	Finland	2		SUN	fi_mig-21bis fi_mig-21f
+Pods and racks	Rocket and missile pods	UB-16-57	wp_ub-16-57	POL	Poland	6		SUN	pol_mi2urn wp_lim-6 wp_mig-21 wp_mig-21bis wp_mig-21mf wp_mig-21pfm
+Pods and racks	Rocket and missile pods	UB-16-57	wp_ub-16-57	PRK	North_Korea	3		SUN	wp_mig-21bis wp_mig-21mf wp_mig-21pfm
+Pods and racks	Rocket and missile pods	UB-16-57	wp_ub-16-57	SYR	Syria	6		SUN	wp_mig-17 wp_mig-17f wp_mig-21 wp_mig-21bis wp_mig-21mf wp_mig-21pfm
+Pods and racks	Rocket and missile pods	UB-16-57	wp_ub-16-57	VNM	Vietnam	6		SUN	wp_mig-17 wp_mig-17f wp_mig-21 wp_mig-21bis wp_mig-21mf wp_mig-21pfm
+Pods and racks	Rocket and missile pods	UB-16-57	wp_ub-16-57	YMD	South_Yemen	3		SUN	wp_mig-21 wp_mig-21bis wp_mig-21mf
+Pods and racks	Rocket and missile pods	UB-16-57UV/UMV (helicopter)	wp_ub-16-57kv	CHN	China	1		SUN	plan_ka-28
+Pods and racks	Rocket and missile pods	UB-16-57UV/UMV (helicopter)	wp_ub-16-57kv	DDR	DDR	1		SUN	wp_mi-14
+Pods and racks	Rocket and missile pods	UB-16-57UV/UMV (helicopter)	wp_ub-16-57kv	POL	Poland	1		SUN	wp_mi-14
+Pods and racks	Rocket and missile pods	UB-16-57UM	wp_ub-16-57um	CHN	China	1		SUN	plan_ka-28
+Pods and racks	Rocket and missile pods	UB-16-57UM	wp_ub-16-57um	CSK	Czech	2		SUN	sov_su7bm sov_su7um
+Pods and racks	Rocket and missile pods	UB-16-57UM	wp_ub-16-57um	DDR	DDR	1		SUN	wp_mi-14
+Pods and racks	Rocket and missile pods	UB-16-57UM	wp_ub-16-57um	DZA	Algeria	1		SUN	sov_su7bmk
+Pods and racks	Rocket and missile pods	UB-16-57UM	wp_ub-16-57um	EGY	Egypt	1		SUN	sov_su7bmk
+Pods and racks	Rocket and missile pods	UB-16-57UM	wp_ub-16-57um	IND	India	1		SUN	sov_su7bmk
+Pods and racks	Rocket and missile pods	UB-16-57UM	wp_ub-16-57um	IRQ	Iraq	1		SUN	sov_su7bmk
+Pods and racks	Rocket and missile pods	UB-16-57UM	wp_ub-16-57um	POL	Poland	3		SUN	sov_su7bm sov_su7um wp_mi-14
+Pods and racks	Rocket and missile pods	UB-16-57UM	wp_ub-16-57um	PRK	North_Korea	1		SUN	sov_su7bmk
+Pods and racks	Rocket and missile pods	UB-16-57UM	wp_ub-16-57um	SYR	Syria	1		SUN	sov_su7bmk
+Pods and racks	Rocket and missile pods	UB-32	wp_ub-32-57	CHN	China	1		SUN	plaaf_j-7ii
+Pods and racks	Sensor and acquisition pods	Litening	usaf_aaq-28_litening	ITA	Italy	1		ESP ISR SWE USA	mm_av-8b_plus
+Pods and racks	Sensor and acquisition pods	AN/AVQ-23	usaf_pave_spike	CAN	Canada	2		USA	rcaf_cf-18 rcaf_cp-140_late
+Pods and racks	Sensor and acquisition pods	AN/AVQ-23	usaf_pave_spike	GRC	Greece	1		USA	gre_f-4e
+Pods and racks	Sensor and acquisition pods	AN/AVQ-23	usaf_pave_spike	IRN	Iran	2		USA	iriaf_f-4d iriaf_f-4e
+Pods and racks	Sensor and acquisition pods	AN/AVQ-23	usaf_pave_spike	KOR	South_Korea	1		USA	rok_f4e
+Pods and racks	Sensor and acquisition pods	Litening	usn_aaq-28_litening	AUS	Australia	1		ESP ISR SWE USA	raaf_fa-18a_2011
+Pods and racks	Sensor and acquisition pods	Litening	usn_aaq-28_litening	IND	India	4		ESP ISR SWE USA	iaf_m2kh iaf_m2ki iaf_m2kth iaf_m2kti
+Rockets	2 in rocket	2 in rocket	lgt_2in_rocket	KWT	Kuwait	1	lgt_rocket_pack	GBR SAU	kaf_lightning_f53k
+Rockets	Hydra 70	Hydra 70	usn_hydra	ARG	Argentina	6	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	ara_p-95 ara_pucara ara_uh1 fr_alouette_iii usaf_f86f usn_f9f-8t
+Rockets	Hydra 70	Hydra 70	usn_hydra	BRA	Brazil	3	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	fab_c-95 fr_as_332f fr_ec_725
+Rockets	Hydra 70	Hydra 70	usn_hydra	CAN	Canada	1	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	usaf_f86f
+Rockets	Hydra 70	Hydra 70	usn_hydra	CHE	Switzerland	1	usn_lau-68	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	fr_alouette_iii
+Rockets	Hydra 70	Hydra 70	usn_hydra	CHL	Chile	2	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	fr_as_332f fr_as_532sc
+Rockets	Hydra 70	Hydra 70	usn_hydra	DEU	Germany	2	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	bw_ec_665_had-e usaf_f86f
+Rockets	Hydra 70	Hydra 70	usn_hydra	FRA	France	7	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	fr_alouette_iii fr_as_332f fr_as_532l fr_as_532l2 fr_as_532sc fr_ec_665_had-e fr_ec_725
+Rockets	Hydra 70	Hydra 70	usn_hydra	IDN	Indonesia	3	usn_lau-68	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	raaf_n22 raaf_searchmaster_b raaf_searchmaster_l
+Rockets	Hydra 70	Hydra 70	usn_hydra	IRN	Iran	2	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	iriaf_ah-1j usaf_f86f
+Rockets	Hydra 70	Hydra 70	usn_hydra	KOR	South_Korea	1	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	usaf_f86f
+Rockets	Hydra 70	Hydra 70	usn_hydra	NOR	Norway	2	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	usaf_f-5a usaf_f86f
+Rockets	Hydra 70	Hydra 70	usn_hydra	NZL	NewZealand	2	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	ara_uh1 rnzaf_a-4k
+Rockets	Hydra 70	Hydra 70	usn_hydra	PAK	Pakistan	1	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	usaf_f86f
+Rockets	Hydra 70	Hydra 70	usn_hydra	PER	Peru	1	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	usaf_f86f
+Rockets	Hydra 70	Hydra 70	usn_hydra	PRT	Portugal	2	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	fr_alouette_iii usaf_f86f
+Rockets	Hydra 70	Hydra 70	usn_hydra	RVN	South_Vietnam	3	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	usaf_f-5a usn_ad-5 usn_ad-6
+Rockets	Hydra 70	Hydra 70	usn_hydra	SAU	Saudi	1	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	usaf_f86f
+Rockets	Hydra 70	Hydra 70	usn_hydra	TUN	Tunisia	1	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	usaf_f86f
+Rockets	Hydra 70	Hydra 70	usn_hydra	TWN	RoC	1	usn_lau-3a	AUS ESP GBR GRC IRQ ITA JPN NLD PHL THA TUR USA	usaf_f86f
+Rockets	S-24	S-24	wp_s-24	EGY	Egypt	4		CSK CUB DDR DZA IND IRQ LBY POL PRK SUN SYR VNM	sov_su7bmk wp_mig-21 wp_mig-21mf wp_mig-21pfm
+Rockets	S-24	S-24	wp_s-24	YMD	South_Yemen	3		CSK CUB DDR DZA IND IRQ LBY POL PRK SUN SYR VNM	wp_mig-21 wp_mig-21bis wp_mig-21mf
+Rockets	S-5	S-5	wp_s-5	DZA	Algeria	3	wp_ub-16-57	BGR CHN CSK CUB DDR EGY FIN HUN IDN IND IRN IRQ PAK POL PRK ROU SDN SUN SYR VNM	sov_su7bmk wp_mig-17 wp_mig-17f
+Rockets	S-5	S-5	wp_s-5	YMD	South_Yemen	3	wp_ub-16-57	BGR CHN CSK CUB DDR EGY FIN HUN IDN IND IRN IRQ PAK POL PRK ROU SDN SUN SYR VNM	wp_mig-21 wp_mig-21bis wp_mig-21mf
+Rockets	SNEB	SNEB	fr_sneb	ARG	Argentina	1	fr_type155_sneb	CHL ESP FRA GBR IND IRQ PER SAU SGP	fr_super_etendard
+Rockets	SNEB	SNEB	fr_sneb	AUS	Australia	1	fr_type155_sneb	CHL ESP FRA GBR IND IRQ PER SAU SGP	raaf_tsr2_gr52
+Rockets	SNEB	SNEB	fr_sneb	CHE	Switzerland	2	fr_type155_sneb	CHL ESP FRA GBR IND IRQ PER SAU SGP	sui_hunter_f58 sui_hunter_t68
+Rockets	SNEB	SNEB	fr_sneb	DEU	Germany	1	fr_fz-225	CHL ESP FRA GBR IND IRQ PER SAU SGP	bw_ec_665_had-e
+Rockets	SNEB	SNEB	fr_sneb	IRN	Iran	2	fr_type155_sneb	CHL ESP FRA GBR IND IRQ PER SAU SGP	iiaf_tsr2_gr50 iriaf_tsr2_gr50
+Rockets	SNEB	SNEB	fr_sneb	JOR	Jordan	2	fr_type155_sneb	CHL ESP FRA GBR IND IRQ PER SAU SGP	jor_hunter_fga73 jor_hunter_t66b
+Rockets	SNEB	SNEB	fr_sneb	KWT	Kuwait	3	fr_type155_sneb	CHL ESP FRA GBR IND IRQ PER SAU SGP	kaf_lightning_f53k kuw_hunter_fga57 kuw_hunter_t67
+Rockets	Zuni	Zuni	usn_zuni	CAN	Canada	1	usn_lau-10a	ARG AUS ESP ISR ITA JPN NZL USA	usn_fa-18a
+Rockets	Zuni	Zuni	usn_zuni	CHL	Chile	1	usn_lau-10a	ARG AUS ESP ISR ITA JPN NZL USA	ch_shu_16b_albatros
+Rockets	Zuni	Zuni	usn_zuni	GRC	Greece	1	usn_lau-10a	ARG AUS ESP ISR ITA JPN NZL USA	gre_hu_16b
+Rockets	Zuni	Zuni	usn_zuni	IDN	Indonesia	1	usn_lau-10a	ARG AUS ESP ISR ITA JPN NZL USA	idn_a-4e
+Rockets	Zuni	Zuni	usn_zuni	IRN	Iran	1	usn_lau-10a	ARG AUS ESP ISR ITA JPN NZL USA	iriaf_ah-1j
+Rockets	Zuni	Zuni	usn_zuni	RVN	South_Vietnam	2		ARG AUS ESP ISR ITA JPN NZL USA	usn_ad-5 usn_ad-6
+Sonobuoys	RGB-1	RGB-1	wp_rgb-1	DDR	DDR	1		SUN VNM	wp_mi-14
+Sonobuoys	RGB-1	RGB-1	wp_rgb-1	POL	Poland	1		SUN VNM	wp_mi-14
+Sonobuoys	RGB-3	RGB-3	wp_rgb-3	DDR	DDR	1		SUN	wp_mi-14
+Sonobuoys	RGB-3	RGB-3	wp_rgb-3	POL	Poland	1		SUN	wp_mi-14
+Sonobuoys	RGB-N	RGB-NM-1	wp_rgb-nm1	EGY	Egypt	1		CHN DDR POL SUN VNM	pol_mi4me
+Sonobuoys	SSQ-101	AN/SSQ-101A	usn_ssq-101	ITA	Italy	1		AUS NOR USA	ita_sh-101a
+Sonobuoys	SSQ-101	AN/SSQ-101A	usn_ssq-101	NZL	NewZealand	1		AUS NOR USA	rnzaf_p8
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	ARG	Argentina	3		AUS FRA NLD NZL USA	ara_s-61d usn_p-2h usn_s-2e
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	BRA	Brazil	2		AUS FRA NLD NZL USA	fr_as_332f fr_ec_725
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	CAN	Canada	11		AUS FRA NLD NZL USA	rcaf_ch-124 rcaf_ch-124a rcaf_cp-107_mk1 rcaf_cp-107_mk1_early rcaf_cp-107_mk1_late rcaf_cp-107_mk2 rcaf_cp-107_mk2_early rcaf_cp-107_mk2_late rcaf_cp-140_early rcaf_cp-140_late usn_p-2h
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	CHL	Chile	4		AUS FRA NLD NZL USA	ch_p-3a ch_p-3ach fr_as_332f fr_as_532sc
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	ESP	Spain	1		AUS FRA NLD NZL USA	spa_p-3a
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	GBR	UK	3		AUS FRA NLD NZL USA	rn_nimrod_mr1 rn_nimrod_mr2 rn_sea_king_has5
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	GRC	Greece	1		AUS FRA NLD NZL USA	hn_p-3b
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	IND	India	2		AUS FRA NLD NZL USA	ins_sea_king_mk42 ins_sea_king_mk42a
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	IRN	Iran	2		AUS FRA NLD NZL USA	irina_sh-3d usn_sh-3h
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	ITA	Italy	4		AUS FRA NLD NZL USA	mm_ab47j mm_br1150 mm_s-2f_tracker mm_sh-3
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	JPN	Japan	3		AUS FRA NLD NZL USA	jmsdf_hss-2 usn_p-2h usn_p-3c
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	KOR	South_Korea	1		AUS FRA NLD NZL USA	rok_p-3c
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	NOR	Norway	1		AUS FRA NLD NZL USA	usn_p-3c
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	PER	Peru	1		AUS FRA NLD NZL USA	mgp_ash-3d
+Sonobuoys	SSQ-41	AN/SSQ-41	usn_ssq-41	PRT	Portugal	1		AUS FRA NLD NZL USA	usn_p-2h
+Sonobuoys	SSQ-47	AN/SSQ-47	usn_ssq-47	ARG	Argentina	3		AUS USA	ara_s-61d usn_p-2h usn_s-2e
+Sonobuoys	SSQ-47	AN/SSQ-47	usn_ssq-47	CAN	Canada	11		AUS USA	rcaf_ch-124 rcaf_ch-124a rcaf_cp-107_mk1 rcaf_cp-107_mk1_early rcaf_cp-107_mk1_late rcaf_cp-107_mk2 rcaf_cp-107_mk2_early rcaf_cp-107_mk2_late rcaf_cp-140_early rcaf_cp-140_late usn_p-2h
+Sonobuoys	SSQ-47	AN/SSQ-47	usn_ssq-47	FRA	France	1		AUS USA	usn_p-2h
+Sonobuoys	SSQ-47	AN/SSQ-47	usn_ssq-47	GBR	UK	4		AUS USA	rn_nimrod_mr1 rn_nimrod_mr2 rn_sea_king_has5 rn_wessex_has3
+Sonobuoys	SSQ-47	AN/SSQ-47	usn_ssq-47	IND	India	2		AUS USA	ins_sea_king_mk42 ins_sea_king_mk42a
+Sonobuoys	SSQ-47	AN/SSQ-47	usn_ssq-47	IRN	Iran	1		AUS USA	usn_sh-3h
+Sonobuoys	SSQ-47	AN/SSQ-47	usn_ssq-47	ITA	Italy	3		AUS USA	mm_br1150 mm_s-2f_tracker mm_sh-3
+Sonobuoys	SSQ-47	AN/SSQ-47	usn_ssq-47	JPN	Japan	1		AUS USA	usn_p-2h
+Sonobuoys	SSQ-47	AN/SSQ-47	usn_ssq-47	NLD	Netherlands	1		AUS USA	usn_p-2h
+Sonobuoys	SSQ-47	AN/SSQ-47	usn_ssq-47	PER	Peru	1		AUS USA	mgp_ash-3d
+Sonobuoys	SSQ-47	AN/SSQ-47	usn_ssq-47	PRT	Portugal	1		AUS USA	usn_p-2h
+Sonobuoys	SSQ-53	AN/SSQ-53	spa_ssq-53	ESP	Spain	4		USA	spa_sh-60b spa_sh-60b_block1 spa_sh-60bv1 spa_sh-60bv1_block1
+Sonobuoys	SSQ-53	AN/SSQ-53	usn_ssq-53	ARG	Argentina	2		USA	ara_p-3b ara_s-61d-4
+Sonobuoys	SSQ-53	AN/SSQ-53	usn_ssq-53	AUS	Australia	1		USA	usn_p-3c
+Sonobuoys	SSQ-53	AN/SSQ-53	usn_ssq-53	CAN	Canada	10		USA	rcaf_ch-124 rcaf_ch-124a rcaf_cp-107_mk1 rcaf_cp-107_mk1_early rcaf_cp-107_mk1_late rcaf_cp-107_mk2 rcaf_cp-107_mk2_early rcaf_cp-107_mk2_late rcaf_cp-140_early rcaf_cp-140_late
+Sonobuoys	SSQ-53	AN/SSQ-53	usn_ssq-53	CHL	Chile	3		USA	ch_p-3a ch_p-3ach ch_shu_16b_albatros
+Sonobuoys	SSQ-53	AN/SSQ-53	usn_ssq-53	ESP	Spain	1		USA	spa_p-3a
+Sonobuoys	SSQ-53	AN/SSQ-53	usn_ssq-53	GRC	Greece	2		USA	gre_hu_16b hn_p-3b
+Sonobuoys	SSQ-53	AN/SSQ-53	usn_ssq-53	IND	India	2		USA	ins_sea_king_mk42 ins_sea_king_mk42a
+Sonobuoys	SSQ-53	AN/SSQ-53	usn_ssq-53	IRN	Iran	1		USA	usn_sh-3h
+Sonobuoys	SSQ-53	AN/SSQ-53	usn_ssq-53	ITA	Italy	2		USA	mm_br1150 mm_sh-3
+Sonobuoys	SSQ-53	AN/SSQ-53	usn_ssq-53	JPN	Japan	2		USA	jmsdf_ps-1 usn_p-3c
+Sonobuoys	SSQ-53	AN/SSQ-53	usn_ssq-53	KOR	South_Korea	1		USA	rok_p-3c
+Sonobuoys	SSQ-53	AN/SSQ-53	usn_ssq-53	NOR	Norway	1		USA	usn_p-3c
+Sonobuoys	SSQ-53	AN/SSQ-53	usn_ssq-53	NZL	NewZealand	1		USA	usn_p-3c
+Sonobuoys	SSQ-53	AN/SSQ-53	usn_ssq-53	PER	Peru	1		USA	mgp_ash-3d
+Sonobuoys	SSQ-53	AN/SSQ-53B	usn_ssq-53b	IND	India	3		AUS CAN ESP NLD NOR NZL PER USA	ins_sea_king_mk42 ins_sea_king_mk42a ins_sea_king_mk42b
+Sonobuoys	SSQ-53	AN/SSQ-53B	usn_ssq-53b	ITA	Italy	3		AUS CAN ESP NLD NOR NZL PER USA	mm_br1150 mm_sh-3 mm_sh-3_91
+Sonobuoys	SSQ-53	AN/SSQ-53D	usn_ssq-53d	ITA	Italy	2		AUS CAN CHL ESP KOR NOR USA	mm_br1150 mm_sh-3_91
+Sonobuoys	SSQ-53	AN/SSQ-53D	usn_ssq-53d	JPN	Japan	1		AUS CAN CHL ESP KOR NOR USA	jmsdf_sh-60j
+Sonobuoys	SSQ-53	AN/SSQ-53D	usn_ssq-53d	PER	Peru	1		AUS CAN CHL ESP KOR NOR USA	mgp_ash-3d
+Sonobuoys	SSQ-53	AN/SSQ-53F	usn_ssq-53f	BEL	Belgium	1		AUS CAN ESP ITA KOR PER USA	be_nh90
+Sonobuoys	SSQ-53	AN/SSQ-53F	usn_ssq-53f	GRC	Greece	1		AUS CAN ESP ITA KOR PER USA	hn_mh-60r
+Sonobuoys	SSQ-53	AN/SSQ-53F	usn_ssq-53f	JPN	Japan	1		AUS CAN ESP ITA KOR PER USA	jmsdf_sh-60k
+Sonobuoys	SSQ-53	AN/SSQ-53H	usn_ssq-53h	DEU	Germany	2		AUS NZL USA	de_nh90 ger_nh90
+Sonobuoys	SSQ-53	AN/SSQ-53H	usn_ssq-53h	DNK	Denmark	1		AUS NZL USA	dk_mh-60r
+Sonobuoys	SSQ-53	AN/SSQ-53H	usn_ssq-53h	ITA	Italy	1		AUS NZL USA	ita_sh90
+Sonobuoys	SSQ-53	AN/SSQ-53H	usn_ssq-53h	NLD	Netherlands	2		AUS NZL USA	nl_nh90 nl_nh90_tth
+Sonobuoys	SSQ-62	AN/SSQ-62	spa_ssq-62	ESP	Spain	4		CAN USA	spa_sh-60b spa_sh-60b_block1 spa_sh-60bv1 spa_sh-60bv1_block1
+Sonobuoys	SSQ-62	AN/SSQ-62	usn_ssq-62	ARG	Argentina	2		CAN USA	ara_p-3b ara_s-61d-4
+Sonobuoys	SSQ-62	AN/SSQ-62	usn_ssq-62	AUS	Australia	1		CAN USA	usn_p-3c
+Sonobuoys	SSQ-62	AN/SSQ-62	usn_ssq-62	CHL	Chile	2		CAN USA	ch_p-3a ch_p-3ach
+Sonobuoys	SSQ-62	AN/SSQ-62	usn_ssq-62	ESP	Spain	1		CAN USA	spa_p-3a
+Sonobuoys	SSQ-62	AN/SSQ-62	usn_ssq-62	GRC	Greece	1		CAN USA	hn_p-3b
+Sonobuoys	SSQ-62	AN/SSQ-62	usn_ssq-62	IND	India	2		CAN USA	ins_sea_king_mk42 ins_sea_king_mk42a
+Sonobuoys	SSQ-62	AN/SSQ-62	usn_ssq-62	IRN	Iran	1		CAN USA	usn_sh-3h
+Sonobuoys	SSQ-62	AN/SSQ-62	usn_ssq-62	ITA	Italy	2		CAN USA	mm_br1150 mm_sh-3
+Sonobuoys	SSQ-62	AN/SSQ-62	usn_ssq-62	JPN	Japan	2		CAN USA	jmsdf_ps-1 usn_p-3c
+Sonobuoys	SSQ-62	AN/SSQ-62	usn_ssq-62	KOR	South_Korea	1		CAN USA	rok_p-3c
+Sonobuoys	SSQ-62	AN/SSQ-62	usn_ssq-62	NOR	Norway	1		CAN USA	usn_p-3c
+Sonobuoys	SSQ-62	AN/SSQ-62	usn_ssq-62	NZL	NewZealand	1		CAN USA	usn_p-3c
+Sonobuoys	SSQ-62	AN/SSQ-62	usn_ssq-62	PER	Peru	1		CAN USA	mgp_ash-3d
+Sonobuoys	SSQ-62	AN/SSQ-62B	usn_ssq-62b	IND	India	3		ARG AUS CAN ESP NOR NZL USA	ins_sea_king_mk42 ins_sea_king_mk42a ins_sea_king_mk42b
+Sonobuoys	SSQ-62	AN/SSQ-62B	usn_ssq-62b	ITA	Italy	3		ARG AUS CAN ESP NOR NZL USA	mm_br1150 mm_sh-3 mm_sh-3_91
+Sonobuoys	SSQ-62	AN/SSQ-62B	usn_ssq-62b	PER	Peru	1		ARG AUS CAN ESP NOR NZL USA	mgp_ash-3d
+Sonobuoys	SSQ-62	AN/SSQ-62C	usn_ssq-62c	ITA	Italy	2		AUS CAN NOR USA	mm_br1150 mm_sh-3_91
+Sonobuoys	SSQ-62	AN/SSQ-62C	usn_ssq-62c	JPN	Japan	1		AUS CAN NOR USA	jmsdf_sh-60j
+Sonobuoys	SSQ-62	AN/SSQ-62C	usn_ssq-62c	PER	Peru	1		AUS CAN NOR USA	mgp_ash-3d
+Sonobuoys	SSQ-62	AN/SSQ-62E	usn_ssq-62e	BEL	Belgium	1		AUS CAN ITA KOR NOR PER USA	be_nh90
+Sonobuoys	SSQ-62	AN/SSQ-62E	usn_ssq-62e	GRC	Greece	1		AUS CAN ITA KOR NOR PER USA	hn_mh-60r
+Sonobuoys	SSQ-62	AN/SSQ-62E	usn_ssq-62e	JPN	Japan	1		AUS CAN ITA KOR NOR PER USA	jmsdf_sh-60k
+Sonobuoys	SSQ-62	AN/SSQ-62G	usn_ssq-62g	DEU	Germany	2		AUS NZL USA	de_nh90 ger_nh90
+Sonobuoys	SSQ-62	AN/SSQ-62G	usn_ssq-62g	DNK	Denmark	1		AUS NZL USA	dk_mh-60r
+Sonobuoys	SSQ-62	AN/SSQ-62G	usn_ssq-62g	ITA	Italy	1		AUS NZL USA	ita_sh90
+Sonobuoys	SSQ-62	AN/SSQ-62G	usn_ssq-62g	NLD	Netherlands	2		AUS NZL USA	nl_nh90 nl_nh90_tth
+Sonobuoys	SSQ-77	AN/SSQ-77	usn_ssq-77	AUS	Australia	1		CAN USA	ran_mh-60r
+Sonobuoys	SSQ-77	AN/SSQ-77	usn_ssq-77	DNK	Denmark	1		CAN USA	dk_mh-60r
+Sonobuoys	SSQ-77	AN/SSQ-77	usn_ssq-77	IRN	Iran	1		CAN USA	usn_sh-3h
+Sonobuoys	SSQ-77	AN/SSQ-77	usn_ssq-77	KOR	South_Korea	1		CAN USA	rok_mh60
+Sonobuoys	SSQ-77	AN/SSQ-77B	usn_ssq-77b	JPN	Japan	1		CAN USA	jmsdf_sh-60j
+Sonobuoys	SSQ-77	AN/SSQ-77C	usn_ssq-77c	AUS	Australia	1		USA	raaf_p8
+Sonobuoys	SSQ-77	AN/SSQ-77C	usn_ssq-77c	ITA	Italy	1		USA	ita_sh-101a
+Sonobuoys	SSQ-77	AN/SSQ-77C	usn_ssq-77c	JPN	Japan	1		USA	jmsdf_sh-60k
+Sonobuoys	SSQ-77	AN/SSQ-77C	usn_ssq-77c	NZL	NewZealand	1		USA	rnzaf_p8
+Torpedoes	A.244	A.244/S	it_a-244s_air	PRK	North_Korea	1		ARG CHN COL ECU IDN LBY NGA VEN	pla_z-8
+Torpedoes	A.244	A.244	mm_a244_air	USA	US	1		ARG IND ITA PER	mm_s-2f_tracker
+Torpedoes	A.244	A.244/S	mm_a244s_air	IND	India	3		ARG CHN COL ECU IDN LBY NGA VEN	ins_sea_king_mk42 ins_sea_king_mk42a ins_sea_king_mk42b
+Torpedoes	A.244	A.244/S	mm_a244s_air	ITA	Italy	3		ARG CHN COL ECU IDN LBY NGA VEN	mm_ab212 mm_br1150 mm_sh-3
+Torpedoes	A.244	A.244/S	mm_a244s_air	PER	Peru	2		ARG CHN COL ECU IDN LBY NGA VEN	mgp_ab212 mgp_ash-3d
+Torpedoes	A.244	A.244/S M1	mm_a244s_mod1_air	FRA	France	1		ARE BGD BGR CHL DZA GRC IDN IND ITA MYS PAK POL SGP SWE TUR	fr_as-565_sa
+Torpedoes	A.244	A.244/S M1	mm_a244s_mod1_air	PER	Peru	2		ARE BGD BGR CHL DZA GRC IDN IND ITA MYS PAK POL SGP SWE TUR	mgp_ab212 mgp_ash-3d
+Torpedoes	AT-1	AT-1	wp_at-1	DDR	DDR	1		IND SUN VNM	wp_mi-14
+Torpedoes	AT-1	AT-1	wp_at-1	POL	Poland	1		IND SUN VNM	wp_mi-14
+Torpedoes	MK 13	Mk-13	usn_mk13	RVN	South_Vietnam	2		ARG USA	usn_ad-5 usn_ad-6
+Torpedoes	MK 44	MK 44	usn_mk44_air	CHE	Switzerland	1		ARG AUS BRA CAN CHL COL DEU ESP FRA GBR GRC IDN IND IRN ITA JPN KOR NLD NOR NZL PAK PER PHL PRT THA TUN TUR TWN URY USA VEN ZAF	fr_alouette_iii
+Torpedoes	MK 44	MK 44	usn_mk44_air	DNK	Denmark	1		ARG AUS BRA CAN CHL COL DEU ESP FRA GBR GRC IDN IND IRN ITA JPN KOR NLD NOR NZL PAK PER PHL PRT THA TUN TUR TWN URY USA VEN ZAF	rn_lynx_has2
+Torpedoes	MK 44	MK 44	usn_mk44_air	MYS	Malaysia	1		ARG AUS BRA CAN CHL COL DEU ESP FRA GBR GRC IDN IND IRN ITA JPN KOR NLD NOR NZL PAK PER PHL PRT THA TUN TUR TWN URY USA VEN ZAF	rn_wasp_has1
+Torpedoes	MK 46	MK 46 M2	usn_mk46_air	ARG	Argentina	3		CAN CHL ESP GBR GRC IDN IRN ISR ITA JPN KOR MAR NLD NZL PAK PRT USA VEN	ara_p-3b fr_sa-319 rn_lynx_has2
+Torpedoes	MK 46	MK 46 M2	usn_mk46_air	AUS	Australia	1		CAN CHL ESP GBR GRC IDN IRN ISR ITA JPN KOR MAR NLD NZL PAK PRT USA VEN	usn_p-3c
+Torpedoes	MK 46	MK 46 M2	usn_mk46_air	BRA	Brazil	2		CAN CHL ESP GBR GRC IDN IRN ISR ITA JPN KOR MAR NLD NZL PAK PRT USA VEN	fr_as_332f fr_ec_725
+Torpedoes	MK 46	MK 46 M2	usn_mk46_air	DNK	Denmark	1		CAN CHL ESP GBR GRC IDN IRN ISR ITA JPN KOR MAR NLD NZL PAK PRT USA VEN	rn_lynx_has2
+Torpedoes	MK 46	MK 46 M2	usn_mk46_air	FRA	France	7		CAN CHL ESP GBR GRC IDN IRN ISR ITA JPN KOR MAR NLD NZL PAK PRT USA VEN	fr_as_332f fr_as_532sc fr_ec_725 fr_sa-319 fr_sa-321 fr_sa-321g rn_lynx_has2
+Torpedoes	MK 46	MK 46 M2	usn_mk46_air	IRQ	Iraq	2		CAN CHL ESP GBR GRC IDN IRN ISR ITA JPN KOR MAR NLD NZL PAK PRT USA VEN	fr_sa-321 fr_sa-321g
+Torpedoes	MK 46	MK 46 M2	usn_mk46_air	NOR	Norway	1		CAN CHL ESP GBR GRC IDN IRN ISR ITA JPN KOR MAR NLD NZL PAK PRT USA VEN	usn_p-3c
+Torpedoes	MK 46	MK 46 M5	usn_mk46_mod5_air	IRN	Iran	1		ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	usn_sh-3h
+Torpedoes	MK 50	MK 50	usn_mk50_air	JPN	Japan	2		USA	jmsdf_sh-60j jmsdf_sh-60k
+Torpedoes	MK 54	MK 54 M2	usn_mk54_2_air	DNK	Denmark	1		AUS USA	dk_mh-60r
+Torpedoes	MK 54	MK 54 M0	usn_mk54_air	GRC	Greece	2		AUS BEL BRA CAN DEU DNK ESP GBR IND ISR KOR NLD NOR NZL SAU SGP THA TUR TWN USA	gre_ab212 gre_hu_16b
+Torpedoes	MK 54	MK 54 M0	usn_mk54_air	JPN	Japan	2		AUS BEL BRA CAN DEU DNK ESP GBR IND ISR KOR NLD NOR NZL SAU SGP THA TUR TWN USA	jmsdf_sh-60j jmsdf_sh-60k
+Torpedoes	MU90	MU90	fr_mu_90_air	NLD	Netherlands	2		ARE AUS DEU DNK DZA EGY FRA GRC ITA MAR POL QAT SAU	nl_nh90 nl_nh90_tth
+Torpedoes	UMGT-1	UMGT-1	wp_umgt-1	CHN	China	1		SUN	plan_ka-28

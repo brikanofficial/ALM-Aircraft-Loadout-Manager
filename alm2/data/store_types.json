@@ -1,0 +1,11 @@
+{
+  "_doc": "Store types ALM uses instead of the ammunition file's [General] Type (scan.scan_store keeps the file's own as game_type; FORMAT.md 3m). 2026-12-12 Brikan, master list comment thread 3c709fde on the PLAAF Aircraft Pack's LS-6: \"These are bombs, guided glide bombs.\" (moved to the Bombs tab). As bombs they get the count stepper, and the pack's ready-loaded LS-6 MERs become bomb racks (counts.unit_of). 2026-12-12 (Brikan, question card): GB-3, GBU-39 (US and Gripen copies), GBU-53 and BBM2 are bombs too - their loaded racks (J-16/J-15T GB-3 TER, J-10C triple GB-3 rack, BRU-61/A, 4x GJ) get a count.",
+  "plaaf_ls-6_250": "bomb",
+  "plaaf_ls-6_500": "bomb",
+  "plaaf_ls-6_500_zc": "bomb",
+  "plaaf_gb-3": "bomb",
+  "usn_gbu-39": "bomb",
+  "mr_gripen_gbu39": "bomb",
+  "usn_gbu-53": "bomb",
+  "plaaf_bbm2": "bomb"
+}

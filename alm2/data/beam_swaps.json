@@ -1,0 +1,10 @@
+{
+  "_doc": "2026-12-12 (Brikan, B-52G cards: 'ALM's HSAB for x1-6', 'Build the I-beam'; FORMAT.md 3n): an aircraft whose stock pylon part is a stub pylon with a rack beam in one mesh. `part`: the sub-model (side split); `top`: mesh-local game units - an island of a side half whose box top (max y) is at or below it is the half's removable beam, the others are the stub pylon; `racks`: ALM rack containers that replace the beam (their count entries list '<part>:beam' in parts_hide, the plugin hides that wing's beam islands, the builder leaves them out of the geometry and hangs the rack from the stub pylon); `rack_first`: {family: ALM rack} - the family hangs on that rack for every count, one store included.",
+  "usaf_b-52g": {
+    "part": "Pylons",
+    "top": 0.005,
+    "racks": ["alm_rk_b52_hsab", "alm_rk_b52_ibeam"],
+    "rack_first": {"mk-84": "alm_rk_b52_hsab"},
+    "note": "stock mesh usaf_b-52g_hsab: per side 2 stub pylon islands (box tops 1.23 / 1.00 m above the W2S1 point) and 28 beam islands (HSAB beam, sway braces, ejectors; tops at most 0.66 m); the stub pylon ends 0.27 m above the station point"
+  }
+}

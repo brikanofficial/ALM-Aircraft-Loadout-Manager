@@ -1,0 +1,7605 @@
+{
+ "_doc": "Firm additions only. aircraft -> station family id -> versions to offer next to the ones the family has today. nations = game nation name -> first year for that nation (already max(store year, nation's sheet year)); a nation of the aircraft that is not listed does not get the version. year = the earliest of those. Built by research/airframe-config/eligible.py from the reference sheets of 2026-12-19 and build/scan + build/stations of Dec 19 03:41 UTC. Stock loadouts are not touched.",
+ "aircraft": {
+  "ara_s-61d": {
+   "a-244": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (ITA)",
+     "nations": {
+      "Argentina": 1976
+     },
+     "sheet": "Torpedoes / A.244",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "mm_a244_air",
+     "variant": "A.244",
+     "year": 1976
+    }
+   ]
+  },
+  "ara_s-61d-4": {
+   "a-244": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (ITA)",
+     "nations": {
+      "Argentina": 1976
+     },
+     "sheet": "Torpedoes / A.244",
+     "stations": [
+      "W1S1",
+      "W1S4",
+      "W1S5",
+      "W1S2"
+     ],
+     "store": "mm_a244_air",
+     "variant": "A.244",
+     "year": 1976
+    }
+   ]
+  },
+  "ch_mirage_v_pantera": {
+   "aim-9~1988": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Chile": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1978
+    }
+   ]
+  },
+  "ch_mirage_vc": {
+   "aim-9~1995": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Chile": 1976
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1976
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Chile": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1978
+    }
+   ]
+  },
+  "ch_mirage_vfc": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Chile": 1976
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1976
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Chile": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1978
+    }
+   ]
+  },
+  "chi_hunter_fga71": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Chile": 1976
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1976
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Chile": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1978
+    }
+   ]
+  },
+  "dk_mh-60r": {
+   "mk-54:torpedo": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Denmark": 2025
+     },
+     "sheet": "Torpedoes / MK 54",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk54_1_air",
+     "variant": "MK 54 M1",
+     "year": 2025
+    }
+   ]
+  },
+  "fin_j35fs": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Finland": 1974
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1974
+    }
+   ]
+  },
+  "fr_alouette_iii": {
+   "mk-46~1974": [
+    {
+     "confidence": "Low/Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "France": 1971,
+      "Portugal": 1968
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1968
+    }
+   ]
+  },
+  "fr_as_332f": {
+   "mk-46": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "France": 1971
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1971
+    }
+   ]
+  },
+  "fr_as_532sc": {
+   "mk-46": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "France": 1971
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1971
+    }
+   ]
+  },
+  "fr_ec_725": {
+   "am-39": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "France": 2012
+     },
+     "sheet": "Air-to-surface missiles / AM-39",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "fr_am-39_blk2_mod2",
+     "variant": "AM-39 B2M2",
+     "year": 2012
+    }
+   ],
+   "mk-46": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "France": 1971
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1971
+    }
+   ]
+  },
+  "fr_mirage_iii": {
+   "aim-9~1965": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Switzerland": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1978
+    }
+   ]
+  },
+  "fr_rafale_b": {
+   "am-39": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "France": 2012
+     },
+     "sheet": "Air-to-surface missiles / AM-39",
+     "stations": [
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "fr_am-39_blk2_mod2",
+     "variant": "AM-39 B2M2",
+     "year": 2012
+    }
+   ],
+   "am-39~2012": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "France": 2012
+     },
+     "sheet": "Air-to-surface missiles / AM-39",
+     "stations": [
+      "W1S11"
+     ],
+     "store": "fr_am-39_blk2_mod2",
+     "variant": "AM-39 B2M2",
+     "year": 2012
+    }
+   ]
+  },
+  "fr_rafale_b_l": {
+   "am-39": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "France": 2012
+     },
+     "sheet": "Air-to-surface missiles / AM-39",
+     "stations": [
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "fr_am-39_blk2_mod2",
+     "variant": "AM-39 B2M2",
+     "year": 2012
+    }
+   ]
+  },
+  "fr_rafale_b_l_nuclear": {
+   "am-39~2012": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "France": 2012
+     },
+     "sheet": "Air-to-surface missiles / AM-39",
+     "stations": [
+      "W1S11"
+     ],
+     "store": "fr_am-39_blk2_mod2",
+     "variant": "AM-39 B2M2",
+     "year": 2012
+    }
+   ]
+  },
+  "fr_rafale_c": {
+   "am-39": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "France": 2012
+     },
+     "sheet": "Air-to-surface missiles / AM-39",
+     "stations": [
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "fr_am-39_blk2_mod2",
+     "variant": "AM-39 B2M2",
+     "year": 2012
+    }
+   ],
+   "am-39~2012": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "France": 2012
+     },
+     "sheet": "Air-to-surface missiles / AM-39",
+     "stations": [
+      "W1S11"
+     ],
+     "store": "fr_am-39_blk2_mod2",
+     "variant": "AM-39 B2M2",
+     "year": 2012
+    }
+   ]
+  },
+  "fr_rafale_c_l": {
+   "am-39": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "France": 2012
+     },
+     "sheet": "Air-to-surface missiles / AM-39",
+     "stations": [
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "fr_am-39_blk2_mod2",
+     "variant": "AM-39 B2M2",
+     "year": 2012
+    }
+   ]
+  },
+  "fr_rafale_m": {
+   "am-39": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "France": 2012
+     },
+     "sheet": "Air-to-surface missiles / AM-39",
+     "stations": [
+      "W1S11"
+     ],
+     "store": "fr_am-39_blk2_mod2",
+     "variant": "AM-39 B2M2",
+     "year": 2012
+    }
+   ]
+  },
+  "fr_rafale_m_l": {
+   "am-39": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "France": 2012
+     },
+     "sheet": "Air-to-surface missiles / AM-39",
+     "stations": [
+      "W1S11"
+     ],
+     "store": "fr_am-39_blk2_mod2",
+     "variant": "AM-39 B2M2",
+     "year": 2012
+    }
+   ]
+  },
+  "fr_rafale_m_l_nuclear": {
+   "am-39~2012": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "France": 2012
+     },
+     "sheet": "Air-to-surface missiles / AM-39",
+     "stations": [
+      "W1S11"
+     ],
+     "store": "fr_am-39_blk2_mod2",
+     "variant": "AM-39 B2M2",
+     "year": 2012
+    }
+   ]
+  },
+  "fr_sa-319": {
+   "mk-46": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "France": 1971
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1971
+    }
+   ]
+  },
+  "fr_sa-321": {
+   "mk-46": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "France": 1971
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1971
+    }
+   ]
+  },
+  "fr_sa-321g": {
+   "mk-46": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "France": 1971
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1971
+    }
+   ]
+  },
+  "gre_f-4e": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Greece": 1961
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usn_aim-9b",
+     "variant": "AIM-9B",
+     "year": 1961
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Greece": 1985
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usn_aim-9l",
+     "variant": "AIM-9L",
+     "year": 1985
+    },
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Greece": 1989
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usn_aim-9m",
+     "variant": "AIM-9M",
+     "year": 1989
+    }
+   ]
+  },
+  "iaf_f-4e_kurnass": {
+   "agm-62": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Israel": 1975
+     },
+     "sheet": "Bombs / AGM-62",
+     "stations": [
+      "W1S6",
+      "W1S8"
+     ],
+     "store": "usn_walleye2",
+     "variant": "AGM-62B",
+     "year": 1975
+    }
+   ],
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Israel": 1993
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S2",
+      "W1S3",
+      "W1S7",
+      "W1S4"
+     ],
+     "store": "usn_aim-9s",
+     "variant": "AIM-9S",
+     "year": 1993
+    }
+   ]
+  },
+  "idf_a-4h": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Israel": 1976
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1976
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Israel": 1993
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9s",
+     "variant": "AIM-9S",
+     "year": 1993
+    }
+   ],
+   "aim-9~1965": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Israel": 1976
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1976
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Israel": 1993
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9s",
+     "variant": "AIM-9S",
+     "year": 1993
+    }
+   ]
+  },
+  "iriaf_f-14a": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Iran": 1985
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usn_aim-9l",
+     "variant": "AIM-9L",
+     "year": 1985
+    }
+   ]
+  },
+  "iriaf_f-4d": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Iran": 1961
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usn_aim-9b",
+     "variant": "AIM-9B",
+     "year": 1961
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Iran": 1985
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usn_aim-9l",
+     "variant": "AIM-9L",
+     "year": 1985
+    }
+   ]
+  },
+  "iriaf_f-4e": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Iran": 1961
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usn_aim-9b",
+     "variant": "AIM-9B",
+     "year": 1961
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Iran": 1985
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usn_aim-9l",
+     "variant": "AIM-9L",
+     "year": 1985
+    }
+   ]
+  },
+  "iriaf_tsr2_gr50": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Iran": 1985
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usn_aim-9l",
+     "variant": "AIM-9L",
+     "year": 1985
+    }
+   ]
+  },
+  "mm_av-8b_plus": {
+   "agm-65": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Italy": 2006
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S25",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usn_agm-65f",
+     "variant": "AGM-65F",
+     "year": 2006
+    }
+   ],
+   "aim-120": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Italy": 2003
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S25",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usn_aim-120c5",
+     "variant": "AIM-120C-5",
+     "year": 2003
+    }
+   ]
+  },
+  "mm_s-2f_tracker": {
+   "mk-46": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1966
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W2S5",
+      "W2S1",
+      "W2S2",
+      "W2S6"
+     ],
+     "store": "usn_mk46_mod0_air",
+     "variant": "MK 46 M0",
+     "year": 1966
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1968
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W2S5",
+      "W2S1",
+      "W2S2",
+      "W2S6"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1968
+    }
+   ]
+  },
+  "mr_gripen_jas39a": {
+   "mr_gripen_rb75": [
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "Sweden": 1989
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "mr_viggen_rb75t",
+     "variant": "RB 75T",
+     "year": 1989
+    }
+   ],
+   "mr_gripen_rb99": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Sweden": 1998
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usaf_aim-120a",
+     "variant": "AIM-120A",
+     "year": 1998
+    },
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Sweden": 2005
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usn_aim-120c5",
+     "variant": "AIM-120C-5",
+     "year": 2005
+    }
+   ]
+  },
+  "mr_gripen_jas39c": {
+   "mr_gripen_rb15f": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "Sweden": 2026
+     },
+     "sheet": "Air-to-surface missiles / RB 15",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "mr_gripen_e_rbs15mk4",
+     "variant": "RBS 15 Mk4",
+     "year": 2026
+    }
+   ],
+   "mr_gripen_rb75": [
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "Sweden": 1989
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "mr_viggen_rb75t",
+     "variant": "RB 75T",
+     "year": 1989
+    }
+   ],
+   "mr_gripen_rb99": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Sweden": 2005
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usn_aim-120c5",
+     "variant": "AIM-120C-5",
+     "year": 2005
+    }
+   ]
+  },
+  "mr_gripen_jas39e": {
+   "mr_gripen_rb75": [
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "Sweden": 1989
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "mr_viggen_rb75t",
+     "variant": "RB 75T",
+     "year": 1989
+    }
+   ],
+   "mr_gripen_rb99": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Sweden": 2005
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S7",
+      "W1S9",
+      "W1S8",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usn_aim-120c5",
+     "variant": "AIM-120C-5",
+     "year": 2005
+    }
+   ]
+  },
+  "mr_viggen_aj37": {
+   "mr_viggen_rb04e": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "Sweden": 1969
+     },
+     "sheet": "Air-to-surface missiles / RB 04",
+     "stations": [
+      "W1S2",
+      "W1S5"
+     ],
+     "store": "swe_rb04d",
+     "variant": "RB 04D",
+     "year": 1969
+    }
+   ],
+   "mr_viggen_rb24j": [
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "Sweden": 1960
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S6"
+     ],
+     "store": "swe_rb24",
+     "variant": "AIM-9B",
+     "year": 1960
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Sweden": 1977
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S6"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1977
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "Sweden": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S6"
+     ],
+     "store": "mr_viggen_rb74",
+     "variant": "AIM-9L",
+     "year": 1986
+    }
+   ],
+   "mr_viggen_rb75t": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Sweden": 1977
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "mr_gripen_rb75",
+     "variant": "AGM-65A",
+     "year": 1977
+    }
+   ]
+  },
+  "mr_viggen_ajs37": {
+   "mr_viggen_rb24j": [
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "Sweden": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "mr_viggen_rb74",
+     "variant": "AIM-9L",
+     "year": 1986
+    }
+   ]
+  },
+  "mr_viggen_ja37": {
+   "mr_viggen_rb24j": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Sweden": 1977
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S6"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1977
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "Sweden": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S6"
+     ],
+     "store": "mr_viggen_rb74",
+     "variant": "AIM-9L",
+     "year": 1986
+    }
+   ],
+   "mr_viggen_rb74": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Sweden": 1977
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S6"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1977
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "Sweden": 1977
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S6"
+     ],
+     "store": "mr_viggen_rb24j",
+     "variant": "AIM-9P-3",
+     "year": 1977
+    }
+   ]
+  },
+  "pla_h-6a": {
+   "type-3-500": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S1"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "pla_h-6d": {
+   "type-3-500": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W2S1"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_h-6j": {
+   "plaaf_500-ⅱ": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1993
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W2S1"
+     ],
+     "store": "plaaf_500-ⅲ",
+     "variant": "Type 500-3",
+     "year": 1993
+    }
+   ],
+   "type-3-500~2019": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S5",
+      "W1S3",
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S6"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_h-6k_early": {
+   "plaaf_500-ⅱ": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1993
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W2S1"
+     ],
+     "store": "plaaf_500-ⅲ",
+     "variant": "Type 500-3",
+     "year": 1993
+    }
+   ],
+   "type-3-500~2011": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S5",
+      "W1S3",
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S6"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_h-6k_late": {
+   "plaaf_500-ⅱ": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1993
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W2S1"
+     ],
+     "store": "plaaf_500-ⅲ",
+     "variant": "Type 500-3",
+     "year": 1993
+    }
+   ],
+   "type-3-500~2011": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S5",
+      "W1S3",
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S6"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_h-6n": {
+   "type-3-500~2019": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S5",
+      "W1S3",
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S6"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_j-10a": {
+   "type-3-500": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S7",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_j-10c": {
+   "type-3-500": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S7",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_j-11b": {
+   "plaaf_500-ⅲ": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S6",
+      "W1S4",
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S5"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_j-11bg": {
+   "plaaf_500-ⅲ": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S6",
+      "W1S4",
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S5"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_j-11bgh": {
+   "plaaf_500-ⅲ": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S6",
+      "W1S4",
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S5"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_j-11bh": {
+   "plaaf_500-ⅲ": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S6",
+      "W1S4",
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S5"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_j-7e": {
+   "plaaf_500-ⅲ": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S4",
+      "W1S1",
+      "W1S2",
+      "W1S5"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_j-7ii": {
+   "pl-2": [
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "China": 1981
+     },
+     "sheet": "Air-to-air missiles / PL-2",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "pla_pl-2b",
+     "variant": "PL-2B",
+     "year": 1981
+    }
+   ]
+  },
+  "plaaf_j-7iiia": {
+   "plaaf_500-ⅲ": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_j-8b": {
+   "plaaf_500-ⅲ": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_j-8e": {
+   "plaaf_500-ⅲ": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "plaaf_j-8f": {
+   "plaaf_500-ⅲ": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 1979
+     },
+     "sheet": "Bombs / Type 500",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "plaaf_500-ⅱ",
+     "variant": "Type 500-2",
+     "year": 1979
+    }
+   ]
+  },
+  "raaf_f-35a": {
+   "agm-158~2027": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Australia": 2009
+     },
+     "sheet": "Air-to-surface missiles / AGM-158",
+     "stations": [
+      "W4S5",
+      "W4S6"
+     ],
+     "store": "raaf_agm-158a",
+     "variant": "AGM-158A",
+     "year": 2009
+    }
+   ]
+  },
+  "raaf_fa-18a": {
+   "aim-120": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Australia": 2001
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S3",
+      "W1S1",
+      "W1S6",
+      "W1S7",
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usaf_aim-120a",
+     "variant": "AIM-120A",
+     "year": 2001
+    }
+   ],
+   "aim-132": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Australia": 2009
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S8",
+      "W1S3",
+      "W1S4",
+      "W1S9"
+     ],
+     "store": "usn_aim-9x",
+     "variant": "AIM-9X",
+     "year": 2009
+    }
+   ]
+  },
+  "raaf_fa-18a_2011": {
+   "aim-120": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Australia": 2001
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S3",
+      "W1S1",
+      "W1S6",
+      "W1S7",
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usaf_aim-120a",
+     "variant": "AIM-120A",
+     "year": 2001
+    }
+   ]
+  },
+  "raaf_fa-18f": {
+   "aim-120": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Australia": 2001
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S4",
+      "W1S26",
+      "W1S6",
+      "W1S24",
+      "W1S16",
+      "W1S12",
+      "W1S11",
+      "W1S15",
+      "W1S23",
+      "W1S5",
+      "W1S25",
+      "W1S3"
+     ],
+     "store": "usaf_aim-120a",
+     "variant": "AIM-120A",
+     "year": 2001
+    }
+   ]
+  },
+  "raaf_p8": {
+   "agm-158": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Australia": 2009
+     },
+     "sheet": "Air-to-surface missiles / AGM-158",
+     "stations": [
+      "W2S2",
+      "W2S4",
+      "W2S3",
+      "W2S1"
+     ],
+     "store": "raaf_agm-158a",
+     "variant": "AGM-158A",
+     "year": 2009
+    }
+   ],
+   "mk-54:torpedo": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Australia": 2023
+     },
+     "sheet": "Torpedoes / MK 54",
+     "stations": [
+      "W1S5",
+      "W1S4",
+      "W1S3",
+      "W1S2",
+      "W1S1"
+     ],
+     "store": "usn_mk54_1_air",
+     "variant": "MK 54 M1",
+     "year": 2023
+    }
+   ]
+  },
+  "ran_a-4g": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    }
+   ]
+  },
+  "ran_f-35b": {
+   "agm-158": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Australia": 2026
+     },
+     "sheet": "Air-to-surface missiles / AGM-158",
+     "stations": [
+      "W2S5",
+      "W2S6"
+     ],
+     "store": "usn_agm-158b-2",
+     "variant": "AGM-158B-2",
+     "year": 2026
+    }
+   ]
+  },
+  "ran_mh-60r": {
+   "mk-54:torpedo": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Australia": 2023
+     },
+     "sheet": "Torpedoes / MK 54",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk54_1_air",
+     "variant": "MK 54 M1",
+     "year": 2023
+    }
+   ]
+  },
+  "ran_s-70b-2_seahawk": {
+   "mk-46": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Australia": 1975
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1975
+    }
+   ]
+  },
+  "ran_sea_lynx_3": {
+   "mk-46": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Australia": 1975
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1975
+    }
+   ]
+  },
+  "rcaf_cf-18": {
+   "agm-65": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Canada": 2002
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S5",
+      "W1S1"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 2002
+    }
+   ],
+   "agm-65~2011": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Canada": 2002
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S4",
+      "W1S8",
+      "W1S7",
+      "W1S3"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 2002
+    }
+   ]
+  },
+  "rcaf_cp-140_late": {
+   "agm-65": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Canada": 2002
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W2S2",
+      "W2S6",
+      "W2S10",
+      "W2S14",
+      "W2S13",
+      "W2S9",
+      "W2S5",
+      "W2S1"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 2002
+    }
+   ],
+   "gbu-12": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Canada": 1982
+     },
+     "sheet": "Bombs / MK 82",
+     "stations": [
+      "W2S6",
+      "W2S10",
+      "W2S14",
+      "W1S2",
+      "W1S6",
+      "W1S4",
+      "W1S8",
+      "W1S3",
+      "W1S7",
+      "W1S1",
+      "W1S5",
+      "W2S13",
+      "W2S9",
+      "W2S5"
+     ],
+     "store": "usn_mk-82_snakeye",
+     "variant": "MK 82 Snakeye",
+     "year": 1982
+    }
+   ]
+  },
+  "rcaf_ef-188b": {
+   "agm-65~2011": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Canada": 2002
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S2",
+      "W1S4",
+      "W1S8",
+      "W1S6",
+      "W1S7",
+      "W1S5",
+      "W1S1",
+      "W1S3"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 2002
+    }
+   ]
+  },
+  "rcaf_ep-140b": {
+   "agm-65": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Canada": 2002
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W2S6",
+      "W2S5"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 2002
+    }
+   ]
+  },
+  "rn_lynx_has2": {
+   "a-244": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (ITA)",
+     "nations": {
+      "Argentina": 1976
+     },
+     "sheet": "Torpedoes / A.244",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "mm_a244_air",
+     "variant": "A.244",
+     "year": 1976
+    }
+   ],
+   "mk-46": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "France": 1971
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1971
+    }
+   ]
+  },
+  "rnzaf_a-4_kahu": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "NewZealand": 1989
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1989
+    }
+   ]
+  },
+  "rok_f15k": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (DEU)",
+     "nations": {
+      "South_Korea": 2012
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "ger_aim-9l-i",
+     "variant": "AIM-9L/I",
+     "year": 2012
+    }
+   ]
+  },
+  "rok_f35a": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (DEU)",
+     "nations": {
+      "South_Korea": 2012
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "ger_aim-9l-i",
+     "variant": "AIM-9L/I",
+     "year": 2012
+    }
+   ]
+  },
+  "rok_f4e": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (DEU)",
+     "nations": {
+      "South_Korea": 2012
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S3",
+      "W1S12",
+      "W1S13",
+      "W1S4",
+      "W1S11"
+     ],
+     "store": "ger_aim-9l-i",
+     "variant": "AIM-9L/I",
+     "year": 2012
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "South_Korea": 1997
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S3",
+      "W1S12",
+      "W1S13",
+      "W1S4",
+      "W1S11"
+     ],
+     "store": "usn_aim-9s",
+     "variant": "AIM-9S",
+     "year": 1997
+    }
+   ]
+  },
+  "rok_f5e": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (DEU)",
+     "nations": {
+      "South_Korea": 2012
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "ger_aim-9l-i",
+     "variant": "AIM-9L/I",
+     "year": 2012
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "South_Korea": 1998
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9m",
+     "variant": "AIM-9M",
+     "year": 1998
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "South_Korea": 1997
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9s",
+     "variant": "AIM-9S",
+     "year": 1997
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "South_Korea": 2006
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9x",
+     "variant": "AIM-9X",
+     "year": 2006
+    }
+   ]
+  },
+  "rok_fa50": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "South_Korea": 1974
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S1"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1974
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "South_Korea": 1997
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S1"
+     ],
+     "store": "usn_aim-9s",
+     "variant": "AIM-9S",
+     "year": 1997
+    }
+   ]
+  },
+  "rok_kf16": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (DEU)",
+     "nations": {
+      "South_Korea": 2012
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "ger_aim-9l-i",
+     "variant": "AIM-9L/I",
+     "year": 2012
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "South_Korea": 1997
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9s",
+     "variant": "AIM-9S",
+     "year": 1997
+    }
+   ]
+  },
+  "rok_p-3c": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "South_Korea": 1997
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usn_aim-9s",
+     "variant": "AIM-9S",
+     "year": 1997
+    }
+   ]
+  },
+  "rsaf_tsr2_gr51": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Saudi": 1989
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1989
+    }
+   ]
+  },
+  "sov_mig19s": {
+   "aa-2": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ]
+  },
+  "sov_su25": {
+   "as-10": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1980
+     },
+     "sheet": "Air-to-surface missiles / Kh-25",
+     "stations": [
+      "W1S9",
+      "W1S5",
+      "W1S6",
+      "W1S10"
+     ],
+     "store": "wp_as-12",
+     "variant": "Kh-25MP",
+     "year": 1980
+    }
+   ]
+  },
+  "sov_su7um": {
+   "as-12": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1975
+     },
+     "sheet": "Air-to-surface missiles / Kh-25",
+     "stations": [
+      "W1S4"
+     ],
+     "store": "wp_as-10",
+     "variant": "Kh-25",
+     "year": 1975
+    }
+   ]
+  },
+  "spa_av-8a": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1980
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1980
+    },
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1980
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1980
+    }
+   ]
+  },
+  "spa_av-8b": {
+   "agm-65": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1990
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S2",
+      "W1S3",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 1990
+    }
+   ],
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1980
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1980
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "Spain": 1996
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "spa_aim-9juli",
+     "variant": "AIM-9JULI",
+     "year": 1996
+    },
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1980
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1980
+    }
+   ]
+  },
+  "spa_av-8b_plus": {
+   "agm-65": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1990
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S2",
+      "W1S3",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 1990
+    }
+   ],
+   "aim-120": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1999
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S2",
+      "W1S3",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usaf_aim-120a",
+     "variant": "AIM-120A",
+     "year": 1999
+    },
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 2019
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S2",
+      "W1S3",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_aim-120c7",
+     "variant": "AIM-120C7",
+     "year": 2019
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 2025
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S2",
+      "W1S3",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_aim-120d",
+     "variant": "AIM-120D",
+     "year": 2025
+    }
+   ],
+   "aim-9": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "Spain": 1996
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "spa_aim-9juli",
+     "variant": "AIM-9JULI",
+     "year": 1996
+    }
+   ]
+  },
+  "spa_ef2000": {
+   "aim-120": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 2019
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S11",
+      "W1S9",
+      "W1S10",
+      "W1S12"
+     ],
+     "store": "usn_aim-120c7",
+     "variant": "AIM-120C7",
+     "year": 2019
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 2025
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S11",
+      "W1S9",
+      "W1S10",
+      "W1S12"
+     ],
+     "store": "usn_aim-120d",
+     "variant": "AIM-120D",
+     "year": 2025
+    }
+   ]
+  },
+  "spa_f-18a": {
+   "agm-65": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1990
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 1990
+    }
+   ],
+   "aim-120": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1999
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S3",
+      "W1S7",
+      "W1S8",
+      "W1S4"
+     ],
+     "store": "usaf_aim-120a",
+     "variant": "AIM-120A",
+     "year": 1999
+    }
+   ],
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1980
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1980
+    },
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1980
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1980
+    }
+   ]
+  },
+  "spa_f-18m": {
+   "aim-120": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1999
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S3",
+      "W1S7",
+      "W1S8",
+      "W1S4"
+     ],
+     "store": "usaf_aim-120a",
+     "variant": "AIM-120A",
+     "year": 1999
+    },
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 2019
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S3",
+      "W1S7",
+      "W1S8",
+      "W1S4"
+     ],
+     "store": "usn_aim-120c7",
+     "variant": "AIM-120C7",
+     "year": 2019
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 2025
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S3",
+      "W1S7",
+      "W1S8",
+      "W1S4"
+     ],
+     "store": "usn_aim-120d",
+     "variant": "AIM-120D",
+     "year": 2025
+    }
+   ]
+  },
+  "spa_f1c": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1960
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S7"
+     ],
+     "store": "usn_aim-9b",
+     "variant": "AIM-9B",
+     "year": 1960
+    },
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S7"
+     ],
+     "store": "usn_aim-9l",
+     "variant": "AIM-9L",
+     "year": 1986
+    }
+   ]
+  },
+  "spa_f1e": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-9l",
+     "variant": "AIM-9L",
+     "year": 1986
+    }
+   ]
+  },
+  "spa_p-3a": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1980
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1980
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "Spain": 1996
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "spa_aim-9juli",
+     "variant": "AIM-9JULI",
+     "year": 1996
+    },
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1980
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1980
+    }
+   ]
+  },
+  "spa_sh-60b_block1": {
+   "agm-114": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 2025
+     },
+     "sheet": "Air-to-surface missiles / AGM-114",
+     "stations": [
+      "W1S11",
+      "W1S9",
+      "W1S10",
+      "W1S12"
+     ],
+     "store": "usa_agm-114r_mp",
+     "variant": "AGM-114R",
+     "year": 2025
+    }
+   ]
+  },
+  "spa_sh-60bv1_block1": {
+   "agm-114": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 2025
+     },
+     "sheet": "Air-to-surface missiles / AGM-114",
+     "stations": [
+      "W1S11",
+      "W1S9",
+      "W1S10",
+      "W1S12"
+     ],
+     "store": "usa_agm-114r_mp",
+     "variant": "AGM-114R",
+     "year": 2025
+    }
+   ]
+  },
+  "sui_hunter_f58": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Switzerland": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1978
+    }
+   ]
+  },
+  "swe_j35f": {
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "Sweden": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "swe_rb24j",
+     "variant": "AIM-9P-3",
+     "year": 1978
+    }
+   ]
+  },
+  "usaf_f-15a": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ]
+  },
+  "usaf_f-15c": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1978
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ]
+  },
+  "usaf_f-4d": {
+   "agm-65": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1985
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usmc_agm-65e",
+     "variant": "AGM-65E",
+     "year": 1985
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1989
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 1989
+    }
+   ],
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S3",
+      "W1S12",
+      "W1S13",
+      "W1S4",
+      "W1S11"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S3",
+      "W1S12",
+      "W1S13",
+      "W1S4",
+      "W1S11"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ]
+  },
+  "usaf_f-4e": {
+   "agm-65": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1985
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usmc_agm-65e",
+     "variant": "AGM-65E",
+     "year": 1985
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1989
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 1989
+    }
+   ],
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S3",
+      "W1S12",
+      "W1S13",
+      "W1S4",
+      "W1S11"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S3",
+      "W1S12",
+      "W1S13",
+      "W1S4",
+      "W1S11"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S3",
+      "W1S12",
+      "W1S13",
+      "W1S4",
+      "W1S11"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ]
+  },
+  "usaf_f-5a": {
+   "aim-9": [
+    {
+     "confidence": "High/Medium",
+     "copy": "own nation",
+     "nations": {
+      "Greece": 1961,
+      "Netherlands": 1958,
+      "Norway": 1959,
+      "Philippines": 1963,
+      "Spain": 1960,
+      "Turkey": 1958,
+      "US": 1956
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9b",
+     "variant": "AIM-9B",
+     "year": 1956
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1965
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C",
+     "year": 1965
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1965
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9d",
+     "variant": "AIM-9D",
+     "year": 1965
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1970
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G",
+     "year": 1970
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H",
+     "year": 1972
+    },
+    {
+     "confidence": "High/Medium",
+     "copy": "own nation",
+     "nations": {
+      "Greece": 1985,
+      "Netherlands": 1979,
+      "Norway": 1982,
+      "Spain": 1986,
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9l",
+     "variant": "AIM-9L",
+     "year": 1978
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9m",
+     "variant": "AIM-9M",
+     "year": 1983
+    },
+    {
+     "confidence": "High/Medium",
+     "copy": "own nation",
+     "nations": {
+      "Turkey": 1983,
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ]
+  },
+  "usaf_f-5e": {
+   "agm-65": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1985
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usmc_agm-65e",
+     "variant": "AGM-65E",
+     "year": 1985
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1989
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 1989
+    }
+   ],
+   "aim-9": [
+    {
+     "confidence": "High/Medium",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Brazil": 1975,
+      "Chile": 1978,
+      "Morocco": 1976,
+      "RoC": 1958,
+      "South_Korea": 1958,
+      "Switzerland": 1963
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9b",
+     "variant": "AIM-9B",
+     "year": 1958
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1965
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C",
+     "year": 1965
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1965
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9d",
+     "variant": "AIM-9D",
+     "year": 1965
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1970
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G",
+     "year": 1970
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H",
+     "year": 1972
+    },
+    {
+     "confidence": "High/Medium",
+     "copy": "own nation",
+     "nations": {
+      "Iran": 1985,
+      "Malaysia": 1981,
+      "Saudi": 1982,
+      "South_Korea": 1978,
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9l",
+     "variant": "AIM-9L",
+     "year": 1978
+    },
+    {
+     "confidence": "High/Medium",
+     "copy": "own nation",
+     "nations": {
+      "Malaysia": 1997,
+      "RoC": 1997,
+      "Saudi": 1995,
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9m",
+     "variant": "AIM-9M",
+     "year": 1983
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "High/Low",
+     "copy": "own nation",
+     "nations": {
+      "Saudi": 1989,
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1989
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    },
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Malaysia": 1997,
+      "RoC": 1997,
+      "South_Korea": 1997
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9s",
+     "variant": "AIM-9S",
+     "year": 1997
+    }
+   ]
+  },
+  "usaf_f100d": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S5",
+      "W1S1",
+      "W1S2",
+      "W1S6"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    }
+   ]
+  },
+  "usaf_f105d": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1978
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    }
+   ]
+  },
+  "usaf_f105f": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1978
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    }
+   ]
+  },
+  "usaf_f86f": {
+   "aim-9": [
+    {
+     "confidence": "High/Medium",
+     "copy": "own nation",
+     "nations": {
+      "Iran": 1968,
+      "Japan": 1968,
+      "Portugal": 1977,
+      "Thailand": 1971,
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "High/Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Iran": 1973,
+      "Japan": 1979,
+      "RoC": 1974,
+      "South_Korea": 1974
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1973
+    },
+    {
+     "confidence": "Low",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Iran": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1978
+    }
+   ]
+  },
+  "usmc_ah-1t": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1978
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ]
+  },
+  "usmc_ah-1w": {
+   "aim-9~1986": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1978
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ]
+  },
+  "usmc_ah-1w_late": {
+   "aim-9~1986": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    }
+   ]
+  },
+  "usmc_ah-1z": {
+   "aim-9": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    }
+   ]
+  },
+  "usmc_av-8a": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1978
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ]
+  },
+  "usmc_av-8b+": {
+   "agm-65": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 2007
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S25",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65d2",
+     "variant": "AGM-65D-2",
+     "year": 2007
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1999
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S25",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g2",
+     "variant": "AGM-65G-2",
+     "year": 1999
+    }
+   ]
+  },
+  "usn_a-4e": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    }
+   ]
+  },
+  "usn_a-4f": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    }
+   ]
+  },
+  "usn_a-6e": {
+   "agm-88": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1993
+     },
+     "sheet": "Air-to-surface missiles / AGM-88",
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_agm-88c",
+     "variant": "AGM-88C",
+     "year": 1993
+    }
+   ],
+   "aim-9~1979": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ]
+  },
+  "usn_a-7e": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1978
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ],
+   "walleye-2": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1975
+     },
+     "sheet": "Bombs / AGM-62",
+     "stations": [
+      "W1S5",
+      "W1S4",
+      "W1S7",
+      "W1S8"
+     ],
+     "store": "usn_agm-62e",
+     "variant": "AGM-62E",
+     "year": 1975
+    }
+   ]
+  },
+  "usn_f-14a": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1978
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ]
+  },
+  "usn_f-14b": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1978
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ]
+  },
+  "usn_f-4j": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1978
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ],
+   "aim-9~1965": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1978
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ]
+  },
+  "usn_f-8a": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S1"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    }
+   ]
+  },
+  "usn_f-8b": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S1"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    }
+   ]
+  },
+  "usn_f-8c": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    }
+   ]
+  },
+  "usn_f-8d": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    }
+   ]
+  },
+  "usn_f-8e": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    }
+   ]
+  },
+  "usn_f-8h": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    }
+   ]
+  },
+  "usn_f-8j": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    }
+   ]
+  },
+  "usn_f-8k": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    }
+   ]
+  },
+  "usn_f-8l": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    }
+   ]
+  },
+  "usn_f11f-1": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S1",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    }
+   ]
+  },
+  "usn_f9f-8": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S2",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S2",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    }
+   ]
+  },
+  "usn_f9f-8b": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S2",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S2",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    }
+   ]
+  },
+  "usn_f9f-8t": {
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S2",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S3",
+      "W1S2",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    }
+   ]
+  },
+  "usn_fa-18a": {
+   "agm-65~1991": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1985
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S1",
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usmc_agm-65e",
+     "variant": "AGM-65E",
+     "year": 1985
+    },
+    {
+     "confidence": "High/Medium",
+     "copy": "own nation",
+     "nations": {
+      "Canada": 2002,
+      "Spain": 1990,
+      "US": 1989
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S1",
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 1989
+    }
+   ],
+   "agm-88": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1993
+     },
+     "sheet": "Air-to-surface missiles / AGM-88",
+     "stations": [
+      "W1S3",
+      "W1S1",
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_agm-88c",
+     "variant": "AGM-88C",
+     "year": 1993
+    }
+   ],
+   "aim-9": [
+    {
+     "confidence": "High",
+     "copy": "home copy (USA)",
+     "nations": {
+      "Spain": 1980
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S8",
+      "W1S3",
+      "W1S4",
+      "W1S9"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1980
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "Spain": 1996
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S8",
+      "W1S3",
+      "W1S4",
+      "W1S9"
+     ],
+     "store": "spa_aim-9juli",
+     "variant": "AIM-9JULI",
+     "year": 1996
+    },
+    {
+     "confidence": "Low/Medium",
+     "copy": "own nation",
+     "nations": {
+      "Spain": 1980,
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S8",
+      "W1S3",
+      "W1S4",
+      "W1S9"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1978
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S8",
+      "W1S3",
+      "W1S4",
+      "W1S9"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S8",
+      "W1S3",
+      "W1S4",
+      "W1S9"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S8",
+      "W1S3",
+      "W1S4",
+      "W1S9"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ],
+   "walleye-2": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1975
+     },
+     "sheet": "Bombs / AGM-62",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_agm-62e",
+     "variant": "AGM-62E",
+     "year": 1975
+    }
+   ]
+  },
+  "usn_fa-18a+": {
+   "agm-65~1991": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 2007
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S15",
+      "W1S16",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65d2",
+     "variant": "AGM-65D-2",
+     "year": 2007
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1985
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S15",
+      "W1S16",
+      "W1S4"
+     ],
+     "store": "usmc_agm-65e",
+     "variant": "AGM-65E",
+     "year": 1985
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1989
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S15",
+      "W1S16",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 1989
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1999
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S15",
+      "W1S16",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g2",
+     "variant": "AGM-65G-2",
+     "year": 1999
+    }
+   ],
+   "agm-88": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1993
+     },
+     "sheet": "Air-to-surface missiles / AGM-88",
+     "stations": [
+      "W1S3",
+      "W1S15",
+      "W1S16",
+      "W1S4"
+     ],
+     "store": "usn_agm-88c",
+     "variant": "AGM-88C",
+     "year": 1993
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 2000
+     },
+     "sheet": "Air-to-surface missiles / AGM-88",
+     "stations": [
+      "W1S3",
+      "W1S15",
+      "W1S16",
+      "W1S4"
+     ],
+     "store": "usn_agm-88c_blk5",
+     "variant": "AGM-88C Block V",
+     "year": 2000
+    }
+   ],
+   "aim-120": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1991
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S3",
+      "W1S7",
+      "W1S8",
+      "W1S4"
+     ],
+     "store": "usaf_aim-120a",
+     "variant": "AIM-120A",
+     "year": 1991
+    }
+   ],
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S9",
+      "W1S11",
+      "W1S12",
+      "W1S10",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S9",
+      "W1S11",
+      "W1S12",
+      "W1S10",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S9",
+      "W1S11",
+      "W1S12",
+      "W1S10",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ],
+   "walleye-2": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1975
+     },
+     "sheet": "Bombs / AGM-62",
+     "stations": [
+      "W1S4"
+     ],
+     "store": "usn_agm-62e",
+     "variant": "AGM-62E",
+     "year": 1975
+    }
+   ]
+  },
+  "usn_fa-18c(n)": {
+   "agm-62": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1975
+     },
+     "sheet": "Bombs / AGM-62",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_walleye2",
+     "variant": "AGM-62B",
+     "year": 1975
+    }
+   ],
+   "agm-65": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 2007
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65d2",
+     "variant": "AGM-65D-2",
+     "year": 2007
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1989
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 1989
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1999
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g2",
+     "variant": "AGM-65G-2",
+     "year": 1999
+    }
+   ],
+   "agm-88": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1993
+     },
+     "sheet": "Air-to-surface missiles / AGM-88",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usn_agm-88c",
+     "variant": "AGM-88C",
+     "year": 1993
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 2000
+     },
+     "sheet": "Air-to-surface missiles / AGM-88",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usn_agm-88c_blk5",
+     "variant": "AGM-88C Block V",
+     "year": 2000
+    }
+   ],
+   "aim-120": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1991
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S7",
+      "W1S8",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usaf_aim-120a",
+     "variant": "AIM-120A",
+     "year": 1991
+    }
+   ],
+   "aim-9": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ]
+  },
+  "usn_fa-18d": {
+   "agm-62": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1975
+     },
+     "sheet": "Bombs / AGM-62",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_walleye2",
+     "variant": "AGM-62B",
+     "year": 1975
+    }
+   ],
+   "agm-65": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 2007
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usaf_agm-65d2",
+     "variant": "AGM-65D-2",
+     "year": 2007
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1985
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usmc_agm-65e",
+     "variant": "AGM-65E",
+     "year": 1985
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1989
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 1989
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1999
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usaf_agm-65g2",
+     "variant": "AGM-65G-2",
+     "year": 1999
+    }
+   ],
+   "agm-65~1991": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 2007
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65d2",
+     "variant": "AGM-65D-2",
+     "year": 2007
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1985
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usmc_agm-65e",
+     "variant": "AGM-65E",
+     "year": 1985
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1989
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 1989
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1999
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g2",
+     "variant": "AGM-65G-2",
+     "year": 1999
+    }
+   ],
+   "agm-88": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1993
+     },
+     "sheet": "Air-to-surface missiles / AGM-88",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usn_agm-88c",
+     "variant": "AGM-88C",
+     "year": 1993
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 2000
+     },
+     "sheet": "Air-to-surface missiles / AGM-88",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usn_agm-88c_blk5",
+     "variant": "AGM-88C Block V",
+     "year": 2000
+    }
+   ],
+   "aim-120": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1991
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S7",
+      "W1S8",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usaf_aim-120a",
+     "variant": "AIM-120A",
+     "year": 1991
+    }
+   ],
+   "aim-9": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ]
+  },
+  "usn_fa-18e": {
+   "agm-65": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 2007
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S4",
+      "W1S6",
+      "W1S5",
+      "W1S3"
+     ],
+     "store": "usaf_agm-65d2",
+     "variant": "AGM-65D-2",
+     "year": 2007
+    }
+   ]
+  },
+  "usn_fa-18e_blk3": {
+   "agm-65": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 2007
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S4",
+      "W1S6",
+      "W1S5",
+      "W1S3"
+     ],
+     "store": "usaf_agm-65d2",
+     "variant": "AGM-65D-2",
+     "year": 2007
+    }
+   ]
+  },
+  "usn_fa-18f": {
+   "agm-65": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 2007
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S4",
+      "W1S6",
+      "W1S5",
+      "W1S3"
+     ],
+     "store": "usaf_agm-65d2",
+     "variant": "AGM-65D-2",
+     "year": 2007
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1999
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S4",
+      "W1S6",
+      "W1S5",
+      "W1S3"
+     ],
+     "store": "usaf_agm-65g2",
+     "variant": "AGM-65G-2",
+     "year": 1999
+    }
+   ],
+   "agm-88": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1993
+     },
+     "sheet": "Air-to-surface missiles / AGM-88",
+     "stations": [
+      "W1S6",
+      "W1S16",
+      "W1S15",
+      "W1S5"
+     ],
+     "store": "usn_agm-88c",
+     "variant": "AGM-88C",
+     "year": 1993
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 2000
+     },
+     "sheet": "Air-to-surface missiles / AGM-88",
+     "stations": [
+      "W1S6",
+      "W1S16",
+      "W1S15",
+      "W1S5"
+     ],
+     "store": "usn_agm-88c_blk5",
+     "variant": "AGM-88C Block V",
+     "year": 2000
+    }
+   ],
+   "agm-88~2001": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1993
+     },
+     "sheet": "Air-to-surface missiles / AGM-88",
+     "stations": [
+      "W1S4",
+      "W1S3"
+     ],
+     "store": "usn_agm-88c",
+     "variant": "AGM-88C",
+     "year": 1993
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 2000
+     },
+     "sheet": "Air-to-surface missiles / AGM-88",
+     "stations": [
+      "W1S4",
+      "W1S3"
+     ],
+     "store": "usn_agm-88c_blk5",
+     "variant": "AGM-88C Block V",
+     "year": 2000
+    }
+   ],
+   "aim-120": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1991
+     },
+     "sheet": "Air-to-air missiles / AIM-120",
+     "stations": [
+      "W1S4",
+      "W1S26",
+      "W1S6",
+      "W1S24",
+      "W1S16",
+      "W1S12",
+      "W1S11",
+      "W1S15",
+      "W1S23",
+      "W1S5",
+      "W1S25",
+      "W1S3"
+     ],
+     "store": "usaf_aim-120a",
+     "variant": "AIM-120A",
+     "year": 1991
+    }
+   ],
+   "aim-9": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W1S2",
+      "W1S4",
+      "W1S3",
+      "W1S1"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    }
+   ]
+  },
+  "usn_fa-18f_blk3": {
+   "agm-65": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 2007
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S4",
+      "W1S6",
+      "W1S5",
+      "W1S3"
+     ],
+     "store": "usaf_agm-65d2",
+     "variant": "AGM-65D-2",
+     "year": 2007
+    }
+   ]
+  },
+  "usn_fa-18f_blk3c": {
+   "agm-65": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 2007
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W1S4",
+      "W1S6",
+      "W1S5",
+      "W1S3"
+     ],
+     "store": "usaf_agm-65d2",
+     "variant": "AGM-65D-2",
+     "year": 2007
+    }
+   ]
+  },
+  "usn_mh-60r": {
+   "mk-54:torpedo": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 2023
+     },
+     "sheet": "Torpedoes / MK 54",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk54_1_air",
+     "variant": "MK 54 M1",
+     "year": 2023
+    }
+   ]
+  },
+  "usn_mh-60r_p2": {
+   "mk-54:torpedo": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 2023
+     },
+     "sheet": "Torpedoes / MK 54",
+     "stations": [
+      "W1S8",
+      "W1S7"
+     ],
+     "store": "usn_mk54_1_air",
+     "variant": "MK 54 M1",
+     "year": 2023
+    }
+   ]
+  },
+  "usn_p-2h": {
+   "a-244": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (ITA)",
+     "nations": {
+      "Argentina": 1976
+     },
+     "sheet": "Torpedoes / A.244",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "mm_a244_air",
+     "variant": "A.244",
+     "year": 1976
+    }
+   ]
+  },
+  "usn_p-3c": {
+   "aim-9": [
+    {
+     "confidence": "High/Medium",
+     "copy": "own nation",
+     "nations": {
+      "Japan": 1968,
+      "US": 1967
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usaf_aim-9e",
+     "variant": "AIM-9E",
+     "year": 1967
+    },
+    {
+     "confidence": "High/Medium",
+     "copy": "own nation",
+     "nations": {
+      "Japan": 1979,
+      "NewZealand": 1989,
+      "US": 1972
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usaf_aim-9j",
+     "variant": "AIM-9J",
+     "year": 1972
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1978
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usaf_aim-9p",
+     "variant": "AIM-9P",
+     "year": 1978
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1983
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usaf_aim-9p-3",
+     "variant": "AIM-9P-3",
+     "year": 1983
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1994
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usaf_aim-9p-4",
+     "variant": "AIM-9P-4",
+     "year": 1994
+    },
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 1986
+     },
+     "sheet": "Air-to-air missiles / AIM-9",
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usaf_aim-9p-5",
+     "variant": "AIM-9P-5",
+     "year": 1986
+    }
+   ],
+   "mk-46": [
+    {
+     "confidence": "High/Medium",
+     "copy": "own nation",
+     "nations": {
+      "Australia": 1975,
+      "US": 1968
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W2S4",
+      "W2S3",
+      "W2S10",
+      "W2S9",
+      "W1S3",
+      "W1S7",
+      "W1S1",
+      "W1S5",
+      "W1S4",
+      "W1S8",
+      "W1S2",
+      "W1S6",
+      "W2S8",
+      "W2S7",
+      "W2S2",
+      "W2S1"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1968
+    }
+   ]
+  },
+  "usn_p-8a": {
+   "mk-54:torpedo": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 2023
+     },
+     "sheet": "Torpedoes / MK 54",
+     "stations": [
+      "W1S5",
+      "W1S4",
+      "W1S3",
+      "W1S2",
+      "W1S1"
+     ],
+     "store": "usn_mk54_1_air",
+     "variant": "MK 54 M1",
+     "year": 2023
+    }
+   ]
+  },
+  "usn_qh-50c": {
+   "mk-46": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1966
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S3"
+     ],
+     "store": "usn_mk46_mod0_air",
+     "variant": "MK 46 M0",
+     "year": 1966
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1968
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S3"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1968
+    }
+   ]
+  },
+  "usn_qh-50d": {
+   "mk-46": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1966
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S3"
+     ],
+     "store": "usn_mk46_mod0_air",
+     "variant": "MK 46 M0",
+     "year": 1966
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1968
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S3"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1968
+    }
+   ]
+  },
+  "usn_s-2e": {
+   "a-244": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (ITA)",
+     "nations": {
+      "Argentina": 1976
+     },
+     "sheet": "Torpedoes / A.244",
+     "stations": [
+      "W1S2",
+      "W1S1"
+     ],
+     "store": "mm_a244_air",
+     "variant": "A.244",
+     "year": 1976
+    }
+   ],
+   "mk-46": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1966
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W2S5",
+      "W2S1",
+      "W2S2",
+      "W2S6"
+     ],
+     "store": "usn_mk46_mod0_air",
+     "variant": "MK 46 M0",
+     "year": 1966
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1968
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W2S5",
+      "W2S1",
+      "W2S2",
+      "W2S6"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1968
+    }
+   ]
+  },
+  "usn_s-3a": {
+   "mk-46": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1966
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod0_air",
+     "variant": "MK 46 M0",
+     "year": 1966
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1968
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1968
+    }
+   ]
+  },
+  "usn_s-3b": {
+   "agm-65": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "US": 2007
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usaf_agm-65d2",
+     "variant": "AGM-65D-2",
+     "year": 2007
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1985
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usmc_agm-65e",
+     "variant": "AGM-65E",
+     "year": 1985
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1989
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usaf_agm-65g",
+     "variant": "AGM-65G",
+     "year": 1989
+    },
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1999
+     },
+     "sheet": "Air-to-surface missiles / AGM-65",
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usaf_agm-65g2",
+     "variant": "AGM-65G-2",
+     "year": 1999
+    }
+   ]
+  },
+  "usn_sh-2f": {
+   "mk-46": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1966
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod0_air",
+     "variant": "MK 46 M0",
+     "year": 1966
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1968
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1968
+    }
+   ]
+  },
+  "usn_sh-3h": {
+   "mk-46": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 1966
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod0_air",
+     "variant": "MK 46 M0",
+     "year": 1966
+    },
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "US": 1968
+     },
+     "sheet": "Torpedoes / MK 46",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk46_mod1_air",
+     "variant": "MK 46 M1",
+     "year": 1968
+    }
+   ]
+  },
+  "usn_sh-60b_late": {
+   "mk-54:torpedo": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 2023
+     },
+     "sheet": "Torpedoes / MK 54",
+     "stations": [
+      "W1S8",
+      "W1S7"
+     ],
+     "store": "usn_mk54_1_air",
+     "variant": "MK 54 M1",
+     "year": 2023
+    }
+   ]
+  },
+  "usn_sh-60f": {
+   "mk-54:torpedo": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "US": 2023
+     },
+     "sheet": "Torpedoes / MK 54",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk54_1_air",
+     "variant": "MK 54 M1",
+     "year": 2023
+    }
+   ]
+  },
+  "wp_ka-27": {
+   "as-10": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1980
+     },
+     "sheet": "Air-to-surface missiles / Kh-25",
+     "stations": [
+      "W2S4",
+      "W2S2"
+     ],
+     "store": "wp_as-12",
+     "variant": "Kh-25MP",
+     "year": 1980
+    }
+   ],
+   "umgt-1": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1991
+     },
+     "sheet": "Torpedoes / UMGT-1",
+     "stations": [
+      "W1S1"
+     ],
+     "store": "wp_umgt-1m",
+     "variant": "UMGT-1M",
+     "year": 1991
+    }
+   ]
+  },
+  "wp_mig-17as": {
+   "aa-2": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S4"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ]
+  },
+  "wp_mig-21": {
+   "aa-2": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ]
+  },
+  "wp_mig-21bis": {
+   "aa-2": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ]
+  },
+  "wp_mig-21pfm": {
+   "aa-2": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ],
+   "aa-2-2": [
+    {
+     "confidence": "High/Low",
+     "copy": "own nation",
+     "nations": {
+      "Poland": 1980,
+      "Soviet": 1967,
+      "Vietnam": 1979
+     },
+     "sheet": "Air-to-air missiles / R-3",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "wp_aa-2c",
+     "variant": "R-3R",
+     "year": 1967
+    }
+   ]
+  },
+  "wp_mig-21sm": {
+   "aa-2": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ],
+   "aa-2-2": [
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1967
+     },
+     "sheet": "Air-to-air missiles / R-3",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "wp_aa-2c",
+     "variant": "R-3R",
+     "year": 1967
+    }
+   ],
+   "aa-2~1967": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ]
+  },
+  "wp_mig-23a": {
+   "aa-11": [
+    {
+     "confidence": "High",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1974
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "wp_aa-2d",
+     "variant": "R-13M",
+     "year": 1974
+    }
+   ],
+   "aa-2~1982": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ]
+  },
+  "wp_mig-23m": {
+   "aa-2~1974": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ]
+  },
+  "wp_mig-23mf": {
+   "aa-2": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ],
+   "aa-2~1978": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ]
+  },
+  "wp_mig-23ml": {
+   "aa-2~1976": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ]
+  },
+  "wp_mig-23mla": {
+   "aa-2~1978": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ]
+  },
+  "wp_mig-23mld": {
+   "aa-11": [
+    {
+     "confidence": "High/Low/Medium",
+     "copy": "own nation",
+     "nations": {
+      "Cuba": 1976,
+      "DDR": 1975,
+      "Soviet": 1974
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "wp_aa-2d",
+     "variant": "R-13M",
+     "year": 1974
+    }
+   ],
+   "aa-2~1982": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ]
+  },
+  "wp_mig-23ms": {
+   "aa-2": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ]
+  },
+  "wp_mig-27": {
+   "aa-2~1975": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1977
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "wp_aa-2-2",
+     "variant": "R-13M1",
+     "year": 1977
+    }
+   ],
+   "as-12": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1975
+     },
+     "sheet": "Air-to-surface missiles / Kh-25",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "wp_as-10",
+     "variant": "Kh-25",
+     "year": 1975
+    }
+   ]
+  },
+  "wp_mig-28": {
+   "aa-11": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (SUN)",
+     "nations": {
+      "Cuba": 1976
+     },
+     "sheet": "Air-to-air missiles / R-13",
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "wp_aa-2d",
+     "variant": "R-13M",
+     "year": 1976
+    }
+   ]
+  },
+  "wp_p-42": {
+   "umgt-1": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1991
+     },
+     "sheet": "Torpedoes / UMGT-1",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "wp_umgt-1m",
+     "variant": "UMGT-1M",
+     "year": 1991
+    }
+   ]
+  },
+  "wp_su-24km": {
+   "as-10": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1980
+     },
+     "sheet": "Air-to-surface missiles / Kh-25",
+     "stations": [
+      "W1S7",
+      "W1S8"
+     ],
+     "store": "wp_as-12",
+     "variant": "Kh-25MP",
+     "year": 1980
+    }
+   ],
+   "as-10~1983": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1980
+     },
+     "sheet": "Air-to-surface missiles / Kh-25",
+     "stations": [
+      "W1S1",
+      "W1S4"
+     ],
+     "store": "wp_as-12",
+     "variant": "Kh-25MP",
+     "year": 1980
+    }
+   ],
+   "as-13": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (SUN)",
+     "nations": {
+      "Soviet": 2004
+     },
+     "sheet": "Air-to-surface missiles / Kh-59",
+     "stations": [
+      "W1S1",
+      "W1S4"
+     ],
+     "store": "su_as-18",
+     "variant": "Kh-59M",
+     "year": 2004
+    }
+   ]
+  },
+  "wp_su-24m": {
+   "as-10": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1980
+     },
+     "sheet": "Air-to-surface missiles / Kh-25",
+     "stations": [
+      "W1S7",
+      "W1S8"
+     ],
+     "store": "wp_as-12",
+     "variant": "Kh-25MP",
+     "year": 1980
+    }
+   ],
+   "as-10~1983": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1980
+     },
+     "sheet": "Air-to-surface missiles / Kh-25",
+     "stations": [
+      "W1S1",
+      "W1S4"
+     ],
+     "store": "wp_as-12",
+     "variant": "Kh-25MP",
+     "year": 1980
+    }
+   ],
+   "as-12": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1975
+     },
+     "sheet": "Air-to-surface missiles / Kh-25",
+     "stations": [
+      "W1S7",
+      "W1S8"
+     ],
+     "store": "wp_as-10",
+     "variant": "Kh-25",
+     "year": 1975
+    }
+   ],
+   "as-13": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (SUN)",
+     "nations": {
+      "Soviet": 2004
+     },
+     "sheet": "Air-to-surface missiles / Kh-59",
+     "stations": [
+      "W1S1",
+      "W1S4"
+     ],
+     "store": "su_as-18",
+     "variant": "Kh-59M",
+     "year": 2004
+    }
+   ]
+  },
+  "wp_su-27km": {
+   "aa-12": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (SUN)",
+     "nations": {
+      "Soviet": 2011
+     },
+     "sheet": "Air-to-air missiles / R-77",
+     "stations": [
+      "W2S2",
+      "W2S1",
+      "W1S2",
+      "W1S1"
+     ],
+     "store": "su_aa-12_1",
+     "variant": "R-77-1",
+     "year": 2011
+    },
+    {
+     "confidence": "Low",
+     "copy": "home copy (SUN)",
+     "nations": {
+      "Soviet": 2025
+     },
+     "sheet": "Air-to-air missiles / R-77",
+     "stations": [
+      "W2S2",
+      "W2S1",
+      "W1S2",
+      "W1S1"
+     ],
+     "store": "su_aa-12_m",
+     "variant": "R-77M",
+     "year": 2025
+    }
+   ],
+   "aa-13": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (SUN)",
+     "nations": {
+      "Soviet": 2014
+     },
+     "sheet": "Air-to-air missiles / R-37",
+     "stations": [
+      "W2S2",
+      "W2S1",
+      "W1S2",
+      "W1S1"
+     ],
+     "store": "su_aa-13",
+     "variant": "R-37M",
+     "year": 2014
+    }
+   ],
+   "as-10": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1980
+     },
+     "sheet": "Air-to-surface missiles / Kh-25",
+     "stations": [
+      "W4S5",
+      "W2S2",
+      "W4S6",
+      "W2S1",
+      "W1S2",
+      "W4S7",
+      "W1S1",
+      "W4S8"
+     ],
+     "store": "wp_as-12",
+     "variant": "Kh-25MP",
+     "year": 1980
+    }
+   ]
+  },
+  "wp_su-27ku": {
+   "aa-12~1999": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (SUN)",
+     "nations": {
+      "Soviet": 2011
+     },
+     "sheet": "Air-to-air missiles / R-77",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S7",
+      "W1S9",
+      "W1S11",
+      "W1S12",
+      "W1S10",
+      "W1S8",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "su_aa-12_1",
+     "variant": "R-77-1",
+     "year": 2011
+    }
+   ],
+   "as-10": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1980
+     },
+     "sheet": "Air-to-surface missiles / Kh-25",
+     "stations": [
+      "W1S5",
+      "W1S7",
+      "W1S11",
+      "W1S12",
+      "W1S8",
+      "W1S6"
+     ],
+     "store": "wp_as-12",
+     "variant": "Kh-25MP",
+     "year": 1980
+    }
+   ]
+  },
+  "wp_su-27kub": {
+   "aa-12~1999": [
+    {
+     "confidence": "Medium",
+     "copy": "home copy (SUN)",
+     "nations": {
+      "Soviet": 2011
+     },
+     "sheet": "Air-to-air missiles / R-77",
+     "stations": [
+      "W1S3",
+      "W1S5",
+      "W1S7",
+      "W1S9",
+      "W1S11",
+      "W1S12",
+      "W1S10",
+      "W1S8",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "su_aa-12_1",
+     "variant": "R-77-1",
+     "year": 2011
+    }
+   ]
+  },
+  "wp_su-27sm": {
+   "as-18~2004": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1984
+     },
+     "sheet": "Air-to-surface missiles / Kh-59",
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "wp_as-13",
+     "variant": "Kh-59",
+     "year": 1984
+    }
+   ]
+  },
+  "wp_su-30mkk": {
+   "as-14~2000": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 2001
+     },
+     "sheet": "Air-to-surface missiles / Kh-29",
+     "stations": [
+      "W1S1",
+      "W1S8",
+      "W1S3",
+      "W1S4",
+      "W1S7",
+      "W1S2"
+     ],
+     "store": "plaaf_kh-29te",
+     "variant": "Kh-29TE",
+     "year": 2001
+    }
+   ]
+  },
+  "wp_su-35s": {
+   "aa-13": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 2014
+     },
+     "sheet": "Air-to-air missiles / R-37",
+     "stations": [
+      "W1S7",
+      "W1S8"
+     ],
+     "store": "wp_aa-13",
+     "variant": "R-37",
+     "year": 2014
+    }
+   ],
+   "as-14~2014": [
+    {
+     "confidence": "Low",
+     "copy": "own nation",
+     "nations": {
+      "China": 2001
+     },
+     "sheet": "Air-to-surface missiles / Kh-29",
+     "stations": [
+      "W1S2",
+      "W1S4",
+      "W1S5",
+      "W1S6",
+      "W1S3",
+      "W1S1"
+     ],
+     "store": "plaaf_kh-29te",
+     "variant": "Kh-29TE",
+     "year": 2001
+    }
+   ]
+  },
+  "wp_su-47k": {
+   "aa-13": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 2014
+     },
+     "sheet": "Air-to-air missiles / R-37",
+     "stations": [
+      "W2S2",
+      "W2S1",
+      "W1S2",
+      "W1S1"
+     ],
+     "store": "wp_aa-13",
+     "variant": "R-37",
+     "year": 2014
+    }
+   ]
+  },
+  "wp_taifun": {
+   "as-12": [
+    {
+     "confidence": "Medium",
+     "copy": "own nation",
+     "nations": {
+      "Soviet": 1975
+     },
+     "sheet": "Air-to-surface missiles / Kh-25",
+     "stations": [
+      "W2S5",
+      "W2S6"
+     ],
+     "store": "wp_as-10",
+     "variant": "Kh-25",
+     "year": 1975
+    }
+   ],
+   "as-13": [
+    {
+     "confidence": "Low",
+     "copy": "home copy (SUN)",
+     "nations": {
+      "Soviet": 2004
+     },
+     "sheet": "Air-to-surface missiles / Kh-59",
+     "stations": [
+      "W2S5",
+      "W2S6"
+     ],
+     "store": "su_as-18",
+     "variant": "Kh-59M",
+     "year": 2004
+    }
+   ]
+  }
+ }
+}

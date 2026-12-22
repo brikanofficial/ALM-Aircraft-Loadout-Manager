@@ -1,0 +1,418 @@
+{
+"plan_skf-1": {
+"layer": "base",
+"mass": 14.0,
+"year": [
+1975,
+"base"
+]
+},
+"plan_skf-12": {
+"layer": "workshop:3775128499",
+"mass": 20.0,
+"year": [
+1990,
+"file"
+]
+},
+"plan_skf-14": {
+"layer": "workshop:3775128499",
+"mass": 30.0,
+"year": [
+1995,
+"file"
+]
+},
+"plan_skf-15": {
+"layer": "workshop:3775128499",
+"mass": 20.0,
+"year": [
+1998,
+"file"
+]
+},
+"plan_skf-16": {
+"layer": "workshop:3775128499",
+"mass": 30.0,
+"year": [
+2002,
+"file"
+]
+},
+"plan_skf-18": {
+"layer": "workshop:3775128499",
+"mass": 20.0,
+"year": [
+2006,
+"file"
+]
+},
+"plan_skf-2": {
+"layer": "base",
+"mass": 14.0,
+"year": [
+1980,
+"base"
+]
+},
+"plan_skf-20": {
+"layer": "workshop:3775128499",
+"mass": 20.0,
+"year": [
+2010,
+"file"
+]
+},
+"ran_ssq-801": {
+"layer": "workshop:3820759806",
+"mass": 5.0,
+"year": [
+0,
+"none"
+]
+},
+"ran_ssq-801b": {
+"layer": "workshop:3820759806",
+"mass": 5.0,
+"year": [
+1996,
+"research"
+]
+},
+"rn_ssq-904": {
+"layer": "workshop:3629144864",
+"mass": 2.5,
+"year": [
+1982,
+"file"
+]
+},
+"rn_ssq-906": {
+"layer": "workshop:3629144864",
+"mass": 2.5,
+"year": [
+1989,
+"file"
+]
+},
+"rn_ssq-906g": {
+"layer": "workshop:3629144864",
+"mass": 2.5,
+"year": [
+2010,
+"file"
+]
+},
+"rn_ssq-926": {
+"layer": "workshop:3629144864",
+"mass": 14.5,
+"year": [
+2002,
+"file"
+]
+},
+"rn_ssq-954": {
+"layer": "workshop:3629144864",
+"mass": 5.0,
+"year": [
+1986,
+"file"
+]
+},
+"rn_ssq-955": {
+"layer": "workshop:3629144864",
+"mass": 2.5,
+"year": [
+2004,
+"file"
+]
+},
+"rn_ssq-955b": {
+"layer": "workshop:3629144864",
+"mass": 2.5,
+"year": [
+2012,
+"file"
+]
+},
+"rn_ssq-963a": {
+"layer": "workshop:3629144864",
+"mass": 16.3,
+"year": [
+1979,
+"file"
+]
+},
+"rn_ssq-963b": {
+"layer": "workshop:3629144864",
+"mass": 16.3,
+"year": [
+1984,
+"file"
+]
+},
+"rn_ssq-963c": {
+"layer": "workshop:3629144864",
+"mass": 16.3,
+"year": [
+1997,
+"file"
+]
+},
+"rn_ssq-963d": {
+"layer": "workshop:3629144864",
+"mass": 16.3,
+"year": [
+2004,
+"file"
+]
+},
+"spa_ssq-53": {
+"layer": "workshop:3731208477",
+"mass": 9.5,
+"year": [
+1972,
+"file"
+]
+},
+"spa_ssq-62": {
+"layer": "workshop:3731208477",
+"mass": 16.3,
+"year": [
+1980,
+"file"
+]
+},
+"usn_ssq-101": {
+"layer": "workshop:3629144864",
+"mass": 14.5,
+"year": [
+1999,
+"base"
+]
+},
+"usn_ssq-41": {
+"layer": "base",
+"mass": 9.5,
+"year": [
+1965,
+"base"
+]
+},
+"usn_ssq-41b": {
+"layer": "workshop:3629144864",
+"mass": 9.5,
+"year": [
+0,
+"none"
+]
+},
+"usn_ssq-47": {
+"layer": "base",
+"mass": 16.3,
+"year": [
+1968,
+"base"
+]
+},
+"usn_ssq-53": {
+"layer": "base",
+"mass": 9.5,
+"year": [
+1972,
+"base"
+]
+},
+"usn_ssq-53b": {
+"layer": "workshop:3629144864",
+"mass": 9.5,
+"year": [
+0,
+"none"
+]
+},
+"usn_ssq-53d": {
+"layer": "workshop:3629144864",
+"mass": 9.5,
+"year": [
+0,
+"none"
+]
+},
+"usn_ssq-53f": {
+"layer": "workshop:3629144864",
+"mass": 9.5,
+"year": [
+0,
+"none"
+]
+},
+"usn_ssq-53g": {
+"layer": "workshop:3629144864",
+"mass": 9.5,
+"year": [
+0,
+"none"
+]
+},
+"usn_ssq-53h": {
+"layer": "workshop:3629144864",
+"mass": 9.5,
+"year": [
+0,
+"none"
+]
+},
+"usn_ssq-62": {
+"layer": "base",
+"mass": 16.3,
+"year": [
+1980,
+"base"
+]
+},
+"usn_ssq-62b": {
+"layer": "workshop:3629144864",
+"mass": 16.3,
+"year": [
+0,
+"none"
+]
+},
+"usn_ssq-62c": {
+"layer": "workshop:3629144864",
+"mass": 16.3,
+"year": [
+0,
+"none"
+]
+},
+"usn_ssq-62d": {
+"layer": "workshop:3820759806",
+"mass": 16.3,
+"year": [
+0,
+"none"
+]
+},
+"usn_ssq-62e": {
+"layer": "workshop:3629144864",
+"mass": 16.3,
+"year": [
+0,
+"none"
+]
+},
+"usn_ssq-62f": {
+"layer": "workshop:3629144864",
+"mass": 16.3,
+"year": [
+0,
+"none"
+]
+},
+"usn_ssq-62g": {
+"layer": "workshop:3629144864",
+"mass": 16.3,
+"year": [
+0,
+"none"
+]
+},
+"usn_ssq-75": {
+"layer": "workshop:3629144864",
+"mass": 20.0,
+"year": [
+0,
+"none"
+]
+},
+"usn_ssq-77": {
+"layer": "base",
+"mass": 20.0,
+"year": [
+1980,
+"base"
+]
+},
+"usn_ssq-77b": {
+"layer": "workshop:3629144864",
+"mass": 20.0,
+"year": [
+0,
+"none"
+]
+},
+"usn_ssq-77c": {
+"layer": "workshop:3629144864",
+"mass": 20.0,
+"year": [
+0,
+"none"
+]
+},
+"wp_rgb-1": {
+"layer": "base",
+"mass": 45.0,
+"year": [
+0,
+"none"
+]
+},
+"wp_rgb-15_sonobuoy": {
+"layer": "base",
+"mass": 45.0,
+"year": [
+0,
+"none"
+]
+},
+"wp_rgb-2": {
+"layer": "base",
+"mass": 14.0,
+"year": [
+0,
+"none"
+]
+},
+"wp_rgb-25_sonobuoy": {
+"layer": "base",
+"mass": 45.0,
+"year": [
+0,
+"none"
+]
+},
+"wp_rgb-3": {
+"layer": "base",
+"mass": 18.5,
+"year": [
+0,
+"none"
+]
+},
+"wp_rgb-55_sonobuoy": {
+"layer": "base",
+"mass": 45.0,
+"year": [
+0,
+"none"
+]
+},
+"wp_rgb-75_sonobuoy": {
+"layer": "base",
+"mass": 50.0,
+"year": [
+0,
+"none"
+]
+},
+"wp_rgb-nm1": {
+"layer": "base",
+"mass": 13.0,
+"year": [
+0,
+"none"
+]
+}
+}

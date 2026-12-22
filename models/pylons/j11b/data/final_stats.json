@@ -1,0 +1,10 @@
+{
+ "triangles": {
+  "lod0": 1978,
+  "lod1": 1200,
+  "lod2": 500
+ },
+ "overlaps": {
+  "PLACEHOLDER_fab250_S": 0
+ }
+}

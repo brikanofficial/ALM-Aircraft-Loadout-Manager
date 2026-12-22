@@ -1,0 +1,21 @@
+{
+ "_doc": "ALM 3.7.12: clearance years of chart-added families (charts.clearance).",
+ "usmc_ah-1z|usn_lau-68": {
+  "cleared_from": 2011,
+  "source": "https://www.navair.navy.mil/product/AH-1Z-Viper",
+  "status": "sourced",
+  "operator": "USMC",
+  "quote": "Initial Operational Capabilities (IOC) date: Feb 2011",
+  "translation": "",
+  "note": "LAU-68 on any of the four universal stations from the start (Bell pilot guide 2003); the AH-1Z's IOC year is the first year"
+ },
+ "usmc_ah-1z|usn_lau-3a_apkws": {
+  "cleared_from": 2012,
+  "source": "https://www.defensemedianetwork.com/stories/advanced-precision-kill-weapon-system-ii-apkws-ii-goes-to-war",
+  "status": "sourced",
+  "operator": "USMC",
+  "quote": "PMA 242 declared Initial Operational capability (IOC) on March 27.",
+  "translation": "",
+  "note": "APKWS II IOC 2012 (AH-1W / UH-1Y); AH-1Z carriage per Bell spec and Wikipedia; the AH-1Z's own first date not found"
+ }
+}

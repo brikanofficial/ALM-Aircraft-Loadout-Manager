@@ -1,0 +1,7 @@
+kind	category	family	designation	country	stores	workbook	sheet	page_row	round1	basis	question
+check	Air-to-air missiles	AIM-9	RB24J	Sweden	swe_rb24j, mr_viggen_rb24j	01	Which US Sidewinder variant was the Swedish Rb 24J (AIM-9J or AIM-9P-3, or other), and in what year did Sweden take first delivery? Give Sweden's IOC/FOC and the variant, with sources.				
+check	Pods and racks	LAU-68	LAU-68	United States	usn_lau-68	08	First delivery year of the LAU-68 (7-tube 2.75 in rocket pod) to US forces, and which LAU-68 sub-variant (LAU-68/A, B/A, C/A, D/A…) the year belongs to. Designer row IOC/FOC with sources.				
+check	Air-to-surface missiles	Penguin	Penguin Mk 2 Mod 7	Norway	spa_agm-119b	02	First delivery year of the Penguin Mk 2 Mod 7 / AGM-119B to the US Navy (its first user; Norway designed it but did not use this variant). 1991 or 1994? IOC/FOC with sources.				
+check	Bombs	GBU-49	GBU-49	France		03	France: first delivery year of GBU-49 (Enhanced Paveway II) to the French Air Force (sources say 2005 and 2009). Which is right, with sources? Also the first delivery to anyone.				
+check	Air-to-air missiles	Meteor	Meteor	Spain	spa_meteor	01	Spain: first delivery year of Meteor to the Spanish Air Force for service (not trials). A source says 2014; Meteor first entered service in 2016 (Sweden). IOC/FOC with sources.				
+check	Air-to-surface missiles	Marte	MBDA Marte ER	Italy	it_marte_mk2	02	MBDA Marte ER: first delivery year (IOC) and FOC to its first user (Italy or Qatar?), with sources; the row currently carries 1987, which is the Marte Mk 2 date.				

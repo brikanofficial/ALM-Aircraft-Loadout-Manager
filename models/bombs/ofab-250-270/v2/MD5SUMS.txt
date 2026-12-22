@@ -1,0 +1,7 @@
+# md5 of the six game-ready files (byte-exact; also inside ofab-250-270-v2-game-ready.zip, md5 80e916f1ee2527d012b7cd6c15f49e3a)
+c56993d6438762ff0ed2fceefa874e72  game-ready/weapons/alm_bombs/ofab_250_270.mtl
+85a22deebb1e2cdac556bc270e556885  game-ready/weapons/alm_bombs/ofab_250_270.obj
+6faa66d6bf3821f51f2e698c3a98bcc4  game-ready/weapons/alm_bombs/ofab_250_270_diff.png
+70cb7f298c18e0a05092f89a9ab4d05a  game-ready/weapons/alm_bombs/ofab_250_270_mat.ini
+42d11917e237615bcc97d172f1ac6d10  game-ready/weapons/alm_bombs/ofab_250_270_nrm.png
+c8310c0973d57d3a43161fa7b5b79ae9  game-ready/weapons/alm_bombs/ofab_250_270_spec.png

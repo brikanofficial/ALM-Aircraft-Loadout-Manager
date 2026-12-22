@@ -1,0 +1,84 @@
+tab	row	store	code	country name	sentence
+Air-to-air missiles	8	plaaf_pl-8	ISR	Israel	license: China from Israel (Rafael) 1982, production from 1988;
+Air-to-air missiles	9	plaaf_pl-8b	ISR	Israel	license: China from Israel 1983, production from 1988;
+Air-to-air missiles	13	is_python3	LBN	Lebanon	conflicts: Combat debut 1982 Lebanon;
+Air-to-air missiles	26	wp_aa-8	IND	India	the MK export variant went abroad with MiG-29B from 1986 (India first).
+Air-to-air missiles	27	wp_aa-11, su_aa-11	DDR	GDR	export R-73E first delivered to GDR 1988 (Warsaw Pact generic store uses Soviet date);
+Air-to-air missiles	32	mr_gripen_rb98	ESP	Spain	conflicts: Spain received first series missiles 2007;
+Air-to-air missiles	42	usaf_aim-9e	VNM	Vietnam	in Vietnam use from 1968;
+Air-to-air missiles	49	usaf_aim-9p-3	TUR	Turkey	first delivery 1983 (SIPRI register: earliest deliveries named as the AIM-9P3 version, Turkey's 750 and Venezuela's 100, both ordered 1982, delivered 1983-1985);
+Air-to-air missiles	49	usaf_aim-9p-3	VEN	Venezuela	first delivery 1983 (SIPRI register: earliest deliveries named as the AIM-9P3 version, Turkey's 750 and Venezuela's 100, both ordered 1982, delivered 1983-1985);
+Air-to-air missiles	49	usaf_aim-9p-3	SWE	Sweden	sv.wikipedia likens Sweden's Rb 24J (delivered 1977) to the P-3, but SIPRI calls it only an AIM-9P version;
+Air-to-air missiles	50	usaf_aim-9p-4	EGY	Egypt	first delivery 1986 (SIPRI register: Egypt's 5,000 AIM-9P3 and AIM-9P4, ordered 1984, delivered 1986-2000, assembled from kits in Egypt;
+Air-to-air missiles	50	usaf_aim-9p-4	SAU	Saudi Arabia	conflicts: the first P-4-only deliveries in SIPRI are Saudi Arabia's 671 (ordered 1986, delivered 1989-1991);
+Air-to-air missiles	52	usn_aim-9s	TUR	Turkey	first delivery 1993 (SIPRI register: Turkey's 310 and Israel's 300 AIM-9S, both ordered 1990, delivered 1993-1995);
+Air-to-air missiles	52	usn_aim-9s	ISR	Israel	first delivery 1993 (SIPRI register: Turkey's 310 and Israel's 300 AIM-9S, both ordered 1990, delivered 1993-1995);
+Air-to-air missiles	52	usn_aim-9s	TWN	Taiwan	later buyers Taiwan, Malaysia, Singapore and South Korea, delivered 1997-2001;
+Air-to-air missiles	52	usn_aim-9s	MYS	Malaysia	later buyers Taiwan, Malaysia, Singapore and South Korea, delivered 1997-2001;
+Air-to-air missiles	52	usn_aim-9s	SGP	Singapore	later buyers Taiwan, Malaysia, Singapore and South Korea, delivered 1997-2001;
+Air-to-air missiles	52	usn_aim-9s	KOR	South Korea	later buyers Taiwan, Malaysia, Singapore and South Korea, delivered 1997-2001;
+Air-to-air missiles	52	usn_aim-9s	TUR	Turkey	Turkey's sale was announced Jan 1990 and a Saudi sale of 300 approved in 1992;
+Air-to-air missiles	58	am_slyflash	GBR	UK	conflicts: First pass used UK 1978;
+Air-to-air missiles	68	swe_rb71, mr_viggen_rb71	GBR	UK	Imported from UK (BAe);
+Air-to-air missiles	83	wp_aa-13	RUS	Russia	USSR/Russia;
+Air-to-air missiles	89	mbda_meteor, eu_meteor	SWE	Sweden	Europe (MBDA) store: first service entry anywhere = Sweden Gripen C/D, July 2016.
+Air-to-air missiles	91	usaf_aim-120a	ITA	Italy	Italy import date not researched;
+Air-to-surface missiles	12	it_seakiller_2	IRN	Iran	conflicts: Game 1971 is the Iran delivery year (1971-72), not an Italian service date
+Air-to-surface missiles	18	gre_as11	FRA	France	Imported from France;
+Air-to-surface missiles	32	spa_agm-119b	NOR	Norway	first delivery 2004 (SIPRI register: 20 Penguin-2 Mod-7 for the SH-60B (S-70B), ordered from Norway c.2000 in a NOK 230 m deal with offsets for Norway's frigate order, delivered 2004;
+Air-to-surface missiles	32	spa_agm-119b	NOR	Norway	Imported from Norway (Kongsberg) for SH-60B Block I;
+Air-to-surface missiles	33	spa_kepd-350	DEU	Germany	Imported from Germany/Sweden JV (LFK/Saab);
+Air-to-surface missiles	33	spa_kepd-350	SWE	Sweden	Imported from Germany/Sweden JV (LFK/Saab);
+Air-to-surface missiles	45	usn_jsm	NOR	Norway	Imported from Norway (Kongsberg;
+Air-to-surface missiles	45	usn_jsm	NOR	Norway	Norway first delivery 28 Apr 2025;
+Air-to-surface missiles	45	usn_jsm	JPN	Japan	Japan first delivery Mar 2026 (not US)
+Air-to-surface missiles	46	usn_jsm_land	NOR	Norway	conflicts: Producer IOC: Norway first delivery 28 Apr 2025 (some sites say 2024 entered service).
+Air-to-surface missiles	65	am_as34_2	DEU	Germany	Kormoran 2 operated by Germany only (first deliveries 1992);
+Air-to-surface missiles	65	am_as34_2	DEU	Germany	conflicts: FI 2002 says primary Kormoran 2 customers 'expected' to include Italian Air Force and possibly Navy, but states Kormoran 2 deployed by Germany only;
+Air-to-surface missiles	67	it_marte_mk2	QAT	Qatar	Not the Marte ER (Qatar 2022;
+Air-to-surface missiles	67	it_marte_mk2	QAT	Qatar	First pass dated Qatar's Marte ER (2022), wrong for this store.
+Air-to-surface missiles	75	su_as-20, su_kh-35, wp_as-20	IND	India	The Ulyanovsk row's research gave first test 2005: the air-launched version, completed for India's Il-38SD.
+Air-to-surface missiles	93	plaaf_yj-91_l111	RUS	Russia	license: China from Russia 1997, production from 2007;
+Air-to-surface missiles	94	plaaf_yj-91_l112	RUS	Russia	license: China from Russia 1997, production from 2007;
+Air-to-surface missiles	95	plaaf_yj-91_l113	RUS	Russia	license: China from Russia 1997, production from 2007;
+Air-to-surface missiles	96	plaaf_yj-91a	RUS	Russia	license: China from Russia 1997, production from 2007;
+Air-to-surface missiles	101	tsr_martel_as37	FRA	France	France received AS.37 from 1970 (3e EC), IOC 1972 per Forecast Intl;
+Air-to-surface missiles	101	tsr_martel_as37	FRA	France	conflicts: France 1969 (GlobalSecurity) vs 1970 (fr.wikipedia, traditions-air.fr);
+Air-to-surface missiles	115	mr_gripen_brimstone	GBR	UK	Dated by UK first service (producer) as nearest real basis.;
+Air-to-surface missiles	120	usa_agm-114r2_hob	GBR	UK	exported (UK 2017, Australia 2021);
+Air-to-surface missiles	120	usa_agm-114r2_hob	AUS	Australia	exported (UK 2017, Australia 2021);
+Air-to-surface missiles	128	plaaf_kh-29te	RUS	Russia	Imported from Russia with PLAAF Su-30MKK (first fighters Dec 2000);
+Bombs	7	pla_type-3-250	TWN	Taiwan	conflicts: Sina/Taiwan author (2006) says only that Type 3/4 low-drag bombs were mainly deployed from the 1990s;
+Bombs	9	plaaf_500-ⅲ	TWN	Taiwan	conflicts: Sina/Taiwan author (2006) says only that Type 3/4 low-drag bombs were mainly deployed from the 1990s;
+Bombs	10	pla_type-3-500	TWN	Taiwan	conflicts: Sina/Taiwan author (2006) says only that Type 3/4 low-drag bombs were mainly deployed from the 1990s;
+Bombs	15	am_stabo	DEU	Germany	Imported from Germany.
+Bombs	31	spa_brp-250	ARG	Argentina	conflicts: Argentina bought 250 kg BR/BRP in 1978 (so Spanish service <=1978).
+Bombs	36	swe_ls_bomb500	GBR	UK	Bought from the UK in the mid-1950s for A 32A Lansen (in service spring 1956);
+Bombs	51	usaf_m117	VNM	Vietnam	USAF (also Navy/USMC in Vietnam);
+Bombs	58	usn_mk-84	VNM	Vietnam	"conflicts: Wikipedia: ""entering service during the Vietnam War"" vs ""since 1950s"";"
+Bombs	78	su_kab-1500kr	CHN	China	China's own date not researched).
+Rockets	3	adf_fz90	FRA	France	first 70mm firings Cazaux France 2004;
+Rockets	20	lgt_2in_rocket	KWT	Kuwait	The Lightning F.53 22+22-round pack was offered only to export customers (Saudi Dec 1967, Kuwait 1968);
+Torpedoes	20	eu_mu_90_air	ITA	Italy	Italy, Germany, Denmark, Poland followed;
+Torpedoes	20	eu_mu_90_air	DEU	Germany	Italy, Germany, Denmark, Poland followed;
+Torpedoes	20	eu_mu_90_air	DNK	Denmark	Italy, Germany, Denmark, Poland followed;
+Torpedoes	20	eu_mu_90_air	POL	Poland	Italy, Germany, Denmark, Poland followed;
+Torpedoes	22	mm_a244s_air, it_a-244s_air	IND	India	license: India from Italy ?;
+Torpedoes	39	usn_mk54_2_air	AUS	Australia	US Navy, cooperative development with Australia;
+Pods and racks	24	fr_alouette_4xm2hb, fr_alouette_iii_4xm2hb	PRT	Portugal	conflicts: Wikipedia: only Portugal trialled twin M2 Browning on Alouette III in 1960s;
+Pods and racks	25	fr_type155_sneb	GBR	UK	license: UK (Thomas French & Sons) from France ?;
+Pods and racks	51	spa_litening	USA	USA	SIPRI register: 2 Litening-2 pods for AV-8B ordered 2000, delivered 2000 (via USA, US production line);
+Pods and racks	57	mr_viggen_akan55	FRA	France	license: Sweden (FFV) from France (Matra) 1967, production from 1970;
+Pods and racks	75	lgt_rocket_pack	KWT	Kuwait	first service use = export F.53 (Saudi deliveries from 1 Jul 1968, Kuwait from 18 Dec 1968) where the 44-rocket pack was an option;
+Pods and racks	77	f4d_aero7a	CHN	China	an Aero 7D first firing of 156 rockets at China Lake 22 Jun 1956 is only a forum photo caption;
+Pods and racks	78	usaf_aaq-28_litening, usn_aaq-28_litening	ISR	Israel	Wikipedia says generic IOC 1995 (Israel)
+Pods and racks	79	usaf_alq-131v2+	JPN	Japan	license: Japan from US ?, production from 1999;
+Pods and racks	107	usn_lau-68	VNM	Vietnam	conflicts: Base LAU-68/A (M158A1, Vietnam era) undated by any source;
+Pods and racks	108	idaf_radio_guide_pod	FRA	France	conflicts: Candidates only: Popeye 1 AN/ASW-55 data-link pod (IAF 1986), Walleye ERDL AN/AWW-9 pod (US 1975), AS.20/AS.30 radio-command (France 1961/1963).
+Fuel tanks	8	pla_fueltank760	SUN	USSR	license: China from USSR 1957, production from 1964;
+Fuel tanks	21	am_tornado_adv_tank	DEU	Germany	Italy and Germany use only 1,000/1,500 L tanks per Encyclopedia of World Military Aircraft.
+Fuel tanks	22	am_tornado_ids_tank	DEU	Germany	Italy and Germany use only 1,000/1,500 L tanks per Encyclopedia of World Military Aircraft.
+Fuel tanks	26	pol_mi2urn_tank_l, pol_mi2urn_tank_r	SUN	USSR	license: Poland from USSR ?;
+Fuel tanks	38	spa_tank_230_av-8s	GBR	UK	Dédalo reached Rota with the first seven AV-8A in Dec 1976 (5 more bought from UK 1980);
+Other	21	usn_mer	VNM	Vietnam	MER/TER in Vietnam combat by 1965-67.
+Other	22	usn_ter	VNM	Vietnam	MER/TER in Vietnam combat by 1965-67.

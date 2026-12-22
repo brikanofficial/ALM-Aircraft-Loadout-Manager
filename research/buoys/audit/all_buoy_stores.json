@@ -1,0 +1,362 @@
+{
+ "alm_hqs-13b": {
+  "name": "HQS-13B",
+  "source": "ALM",
+  "file_year": 1986
+ },
+ "alm_hqs-13d": {
+  "name": "HQS-13D",
+  "source": "ALM",
+  "file_year": 1999
+ },
+ "alm_hqs-13f": {
+  "name": "HQS-13F",
+  "source": "ALM",
+  "file_year": 2006
+ },
+ "alm_hqs-13g-1": {
+  "name": "HQS-13G-1",
+  "source": "ALM",
+  "file_year": 2010
+ },
+ "alm_hqs-13h": {
+  "name": "HQS-13H",
+  "source": "ALM",
+  "file_year": 2022
+ },
+ "alm_mk1c": {
+  "name": "Mk 1C",
+  "source": "ALM",
+  "file_year": 1958
+ },
+ "alm_rgb-n": {
+  "name": "RGB-N",
+  "source": "ALM",
+  "file_year": 1955
+ },
+ "alm_rgb-nm": {
+  "name": "RGB-NM",
+  "source": "ALM",
+  "file_year": 1961
+ },
+ "alm_ssq-2": {
+  "name": "AN/SSQ-2",
+  "source": "ALM",
+  "file_year": 1950
+ },
+ "alm_ssq-23": {
+  "name": "AN/SSQ-23",
+  "source": "ALM",
+  "file_year": 1957
+ },
+ "alm_ssq-28": {
+  "name": "AN/SSQ-28",
+  "source": "ALM",
+  "file_year": 1960
+ },
+ "alm_ssq-48": {
+  "name": "AN/SSQ-48",
+  "source": "ALM",
+  "file_year": 1965
+ },
+ "alm_ssq-50": {
+  "name": "AN/SSQ-50",
+  "source": "ALM",
+  "file_year": 1972
+ },
+ "alm_ssq-801": {
+  "name": "SSQ-801A Barra",
+  "source": "ALM",
+  "file_year": 1967
+ },
+ "plan_skf-1": {
+  "name": "SKF-1",
+  "source": "Sea Power (stock)",
+  "file_year": 1975
+ },
+ "plan_skf-12": {
+  "name": "SKF-12",
+  "source": "PLAN Pack",
+  "file_year": 1990
+ },
+ "plan_skf-14": {
+  "name": "SKF-14",
+  "source": "PLAN Pack",
+  "file_year": 1995
+ },
+ "plan_skf-15": {
+  "name": "SKF-15",
+  "source": "PLAN Pack",
+  "file_year": 1998
+ },
+ "plan_skf-16": {
+  "name": "SKF-16",
+  "source": "PLAN Pack",
+  "file_year": 2002
+ },
+ "plan_skf-18": {
+  "name": "SKF-18",
+  "source": "PLAN Pack",
+  "file_year": 2006
+ },
+ "plan_skf-2": {
+  "name": "SKF-2",
+  "source": "Sea Power (stock)",
+  "file_year": 1980
+ },
+ "plan_skf-20": {
+  "name": "SKF-20",
+  "source": "PLAN Pack",
+  "file_year": 2010
+ },
+ "ran_ssq-801": {
+  "name": "SSQ-801 Barra",
+  "source": "Euromod - Modern Royal Australian Navy Mod",
+  "file_year": 0
+ },
+ "ran_ssq-801b": {
+  "name": "SSQ-801B Barra",
+  "source": "Euromod - Modern Royal Australian Navy Mod",
+  "file_year": 1996
+ },
+ "rn_ssq-904": {
+  "name": "SSQ-904",
+  "source": "Euromod - Main Pack",
+  "file_year": 1982
+ },
+ "rn_ssq-906": {
+  "name": "SSQ-906",
+  "source": "Euromod - Main Pack",
+  "file_year": 1989
+ },
+ "rn_ssq-906g": {
+  "name": "SSQ-906G",
+  "source": "Euromod - Main Pack",
+  "file_year": 2010
+ },
+ "rn_ssq-926": {
+  "name": "SSQ-926",
+  "source": "Euromod - Main Pack",
+  "file_year": 2002
+ },
+ "rn_ssq-954": {
+  "name": "SSQ-954",
+  "source": "Euromod - Main Pack",
+  "file_year": 1986
+ },
+ "rn_ssq-955": {
+  "name": "SSQ-955",
+  "source": "Euromod - Main Pack",
+  "file_year": 2004
+ },
+ "rn_ssq-955b": {
+  "name": "SSQ-955B",
+  "source": "Euromod - Main Pack",
+  "file_year": 2012
+ },
+ "rn_ssq-963a": {
+  "name": "SSQ-963A",
+  "source": "Euromod - Main Pack",
+  "file_year": 1979
+ },
+ "rn_ssq-963b": {
+  "name": "SSQ-963B",
+  "source": "Euromod - Main Pack",
+  "file_year": 1984
+ },
+ "rn_ssq-963c": {
+  "name": "SSQ-963C",
+  "source": "Euromod - Main Pack",
+  "file_year": 1997
+ },
+ "rn_ssq-963d": {
+  "name": "SSQ-963D",
+  "source": "Euromod - Main Pack",
+  "file_year": 2004
+ },
+ "spa_ssq-53": {
+  "name": "AN/SSQ-53",
+  "source": "Spanish Navy Mod (Modern)",
+  "file_year": 1972
+ },
+ "spa_ssq-62": {
+  "name": "AN/SSQ-62",
+  "source": "Spanish Navy Mod (Modern)",
+  "file_year": 1980
+ },
+ "usn_ssq-101": {
+  "name": "AN/SSQ-101A",
+  "source": "Euromod - Main Pack",
+  "file_year": 1999
+ },
+ "usn_ssq-41": {
+  "name": "AN/SSQ-41",
+  "source": "Sea Power (stock)",
+  "file_year": 1965
+ },
+ "usn_ssq-41b": {
+  "name": "AN/SSQ-41B",
+  "source": "Euromod - Main Pack",
+  "file_year": 0
+ },
+ "usn_ssq-47": {
+  "name": "AN/SSQ-47",
+  "source": "Sea Power (stock)",
+  "file_year": 1968
+ },
+ "usn_ssq-53": {
+  "name": "AN/SSQ-53",
+  "source": "Sea Power (stock)",
+  "file_year": 1972
+ },
+ "usn_ssq-53b": {
+  "name": "AN/SSQ-53B",
+  "source": "Euromod - Main Pack",
+  "file_year": 0
+ },
+ "usn_ssq-53d": {
+  "name": "AN/SSQ-53D",
+  "source": "Euromod - Main Pack",
+  "file_year": 0
+ },
+ "usn_ssq-53f": {
+  "name": "AN/SSQ-53F",
+  "source": "Euromod - Main Pack",
+  "file_year": 0
+ },
+ "usn_ssq-53g": {
+  "name": "AN/SSQ-53G",
+  "source": "Euromod - Main Pack",
+  "file_year": 0
+ },
+ "usn_ssq-53h": {
+  "name": "AN/SSQ-53H",
+  "source": "Euromod - Main Pack",
+  "file_year": 0
+ },
+ "usn_ssq-62": {
+  "name": "AN/SSQ-62",
+  "source": "Sea Power (stock)",
+  "file_year": 1980
+ },
+ "usn_ssq-62b": {
+  "name": "AN/SSQ-62B",
+  "source": "Euromod - Main Pack",
+  "file_year": 0
+ },
+ "usn_ssq-62c": {
+  "name": "AN/SSQ-62C",
+  "source": "Euromod - Main Pack",
+  "file_year": 0
+ },
+ "usn_ssq-62d": {
+  "name": "AN/SSQ-62D/B",
+  "source": "Euromod - Modern Royal Australian Navy Mod",
+  "file_year": 0
+ },
+ "usn_ssq-62e": {
+  "name": "AN/SSQ-62E",
+  "source": "Euromod - Main Pack",
+  "file_year": 0
+ },
+ "usn_ssq-62f": {
+  "name": "AN/SSQ-62F",
+  "source": "Euromod - Main Pack",
+  "file_year": 0
+ },
+ "usn_ssq-62g": {
+  "name": "AN/SSQ-62G",
+  "source": "Euromod - Main Pack",
+  "file_year": 0
+ },
+ "usn_ssq-75": {
+  "name": "AN/SSQ-75A",
+  "source": "Euromod - Main Pack",
+  "file_year": 0
+ },
+ "usn_ssq-77": {
+  "name": "AN/SSQ-77",
+  "source": "Sea Power (stock)",
+  "file_year": 1980
+ },
+ "usn_ssq-77b": {
+  "name": "AN/SSQ-77B",
+  "source": "Euromod - Main Pack",
+  "file_year": 0
+ },
+ "usn_ssq-77c": {
+  "name": "AN/SSQ-77C",
+  "source": "Euromod - Main Pack",
+  "file_year": 0
+ },
+ "wp_rgb-1": {
+  "name": "RGB-1",
+  "source": "Sea Power (stock)",
+  "file_year": 0
+ },
+ "wp_rgb-15_sonobuoy": {
+  "name": "RGB-15",
+  "source": "Sea Power (stock)",
+  "file_year": 0
+ },
+ "wp_rgb-2": {
+  "name": "RGB-2",
+  "source": "Sea Power (stock)",
+  "file_year": 0
+ },
+ "wp_rgb-25_sonobuoy": {
+  "name": "RGB-25",
+  "source": "Sea Power (stock)",
+  "file_year": 0
+ },
+ "wp_rgb-3": {
+  "name": "RGB-3",
+  "source": "Sea Power (stock)",
+  "file_year": 0
+ },
+ "wp_rgb-55_sonobuoy": {
+  "name": "RGB-55",
+  "source": "Sea Power (stock)",
+  "file_year": 0
+ },
+ "wp_rgb-75_sonobuoy": {
+  "name": "RGB-75",
+  "source": "Sea Power (stock)",
+  "file_year": 0
+ },
+ "wp_rgb-nm1": {
+  "name": "RGB-NM-1",
+  "source": "Sea Power (stock)",
+  "file_year": 0
+ },
+ "alm_hqs-6": {
+  "name": "HQS-6",
+  "source": "ALM",
+  "file_year": 1975
+ },
+ "alm_hqs-7": {
+  "name": "HQS-7",
+  "source": "ALM",
+  "file_year": 1971
+ },
+ "alm_hqs-8": {
+  "name": "HQS-8",
+  "source": "ALM",
+  "file_year": 1971
+ },
+ "alm_hqs-9": {
+  "name": "HQS-9",
+  "source": "ALM",
+  "file_year": 1971
+ },
+ "alm_hqs-32": {
+  "name": "HQS-32",
+  "source": "ALM",
+  "file_year": 1983
+ },
+ "alm_kan-ssq-53d": {
+  "name": "KAN/SSQ-53D",
+  "source": "ALM",
+  "file_year": 2015
+ }
+}

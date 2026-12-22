@@ -1,0 +1,599 @@
+{
+ "charts": {
+  "rn_tsr2_s1": {
+   "airframe": "BAC TSR-2 (naval what-if; RAF design pylon ratings)",
+   "operator": "Royal Navy (Fleet Air Arm)",
+   "same_as": "",
+   "station_map": {},
+   "stations": {
+    "W2S1": {
+     "cleared": [
+      {
+       "store": "1,000 lb MC bomb",
+       "family": "mk-13:bomb",
+       "kind": "bomb",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 454,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://en.wikipedia.org/wiki/Supermarine_Scimitar",
+       "language": "en",
+       "quote": "Four × 1,000 lb (454 kg) bombs",
+       "translation": "",
+       "note": "RN Scimitar, Sea Vixen FAW.1, Buccaneer; what-if: fits the planned outer rating"
+      },
+      {
+       "store": "500 lb MC bomb",
+       "family": "",
+       "kind": "bomb",
+       "count": 2,
+       "rack": "Buccaneer double ejector rack",
+       "mass_each_kg": 227,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://gvgoebel.nekoweb.org/av/avbucc.html",
+       "language": "en",
+       "quote": "a double-ejector rack was used on occasion to carry two 225-kilogram (500-pound) bombs",
+       "translation": "",
+       "note": "RN Buccaneer rack; what-if: 454 kg fits the planned outer rating"
+      },
+      {
+       "store": "2-in RP rocket pod (36-tube)",
+       "family": "",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://en.wikipedia.org/wiki/2-inch_RP",
+       "language": "en",
+       "quote": "developed by the Royal Navy in the 1950s",
+       "translation": "",
+       "note": "RN's own rocket (Microcell 24/32/36-tube pods); also the TSR-2 planned pod; what-if: fits the planned outer rating"
+      },
+      {
+       "store": "AGM-12B Bullpup",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "http://www.radfanhunters.co.uk/FAA.htm",
+       "language": "en",
+       "quote": "Fitted to some the Mark 1s in 1963, the Bullpup air-to-surface missile",
+       "translation": "",
+       "note": "RN Sea Vixen, Scimitar, Buccaneer S.2; also TSR-2 planned (to 1962); what-if: fits the planned outer rating"
+      },
+      {
+       "store": "Martel AS.37",
+       "family": "tsr_martel_as37",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 550,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://gvgoebel.nekoweb.org/av/avbucc.html",
+       "language": "en",
+       "quote": "The Martel was available in anti-radar (AS.37) and television-guided (AJ.168) versions",
+       "translation": "",
+       "note": "RN Buccaneer Martel update (first aircraft Oct 1972); 30 kg over the planned outer AS.30 (520 kg)"
+      },
+      {
+       "store": "Martel AJ.168",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 550,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://gvgoebel.nekoweb.org/av/avbucc.html",
+       "language": "en",
+       "quote": "could carry no more than three television-guided Martels",
+       "translation": "",
+       "note": "needs a datalink pod on another pylon; 30 kg over the planned outer AS.30"
+      },
+      {
+       "store": "BL755",
+       "family": "",
+       "kind": "bomb",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 264,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://en.wikipedia.org/wiki/BL755",
+       "language": "en",
+       "quote": "used in combat by the Royal Navy and the RAF during the Falklands War",
+       "translation": "",
+       "note": "RN Sea Harrier 1982; what-if: fits the planned outer rating"
+      },
+      {
+       "store": "AIM-9G/L Sidewinder",
+       "family": "aim-9",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://www.iwm.org.uk/history/cold-war-and-late-20th-century-conflict/the-falklands/how-sea-harriers-defied-the-odds-in-the-falklands-conflict",
+       "language": "en",
+       "quote": "They had few AIM-9Gs and even fewer of the latest AIM-9Ls.",
+       "translation": "",
+       "note": "RN Sea Harrier; the Scimitar spec also lists AIM-9 (undated); what-if: fits the planned outer rating"
+      },
+      {
+       "store": "Sea Eagle",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 580,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "ai_lead",
+       "source": "https://dunsfoldairfield.org/harrier-part-2-of-3",
+       "language": "en",
+       "quote": "The Sea Eagle went into service in 1987.",
+       "translation": "",
+       "note": "RN Sea Harrier; 580 kg is over the planned outer AS.30 (520 kg)"
+      },
+      {
+       "store": "Matra 155 SNEB pod",
+       "family": "fr_type155_sneb",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "ai_lead",
+       "source": "https://thunder-and-lightnings.co.uk/seavixen/history.php",
+       "language": "en",
+       "quote": "four 500 lb bombs, four SNEB rocket pods, two Bullpup AGMs",
+       "translation": "",
+       "note": "T&L lists SNEB for the Sea Vixen FAW.2, but SNEB was not cleared for shipboard carriage (Wikipedia 2-inch RP); probably the RN's 2-in pods"
+      },
+      {
+       "store": "450 imp gal drop tank",
+       "family": "tsr_tank_450",
+       "kind": "tank",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "airframe",
+       "status": "ai_lead",
+       "source": "http://www.ausairpower.net/Profile-BAC-TSR.2.html",
+       "language": "en",
+       "quote": "up to four 450 Imp.Gal drop tanks could be carried on wing stations",
+       "translation": "",
+       "note": "airframe tank; outboard carriage unconfirmed (same as RAF)"
+      }
+     ],
+     "heaviest": {
+      "load_kg": 520,
+      "what": "RAF design: 1 x AS.30 (planned). The heaviest RN store that fits is Martel at 550 kg.",
+      "status": "sourced",
+      "source": "https://d8e7jbdw4fu0e.cloudfront.net/12483/4fd791e0-8cf1-11f0-9fd1-8983573a365f-wx2Ee72.full.pdf"
+     },
+     "limits": "RAF design: no official rating found. Planned single stores are up to about 520 kg; tandem 2 x 1,000 lb (about 908 kg) is unverified."
+    },
+    "W2S2": {
+     "cleared": [
+      {
+       "store": "1,000 lb MC bomb",
+       "family": "mk-13:bomb",
+       "kind": "bomb",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 454,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://en.wikipedia.org/wiki/Supermarine_Scimitar",
+       "language": "en",
+       "quote": "Four × 1,000 lb (454 kg) bombs",
+       "translation": "",
+       "note": "what-if: fits the planned inner rating"
+      },
+      {
+       "store": "1,000 lb MC bomb",
+       "family": "mk-13:bomb",
+       "kind": "bomb",
+       "count": 3,
+       "rack": "Buccaneer triple ejector rack",
+       "mass_each_kg": 454,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://gvgoebel.nekoweb.org/av/avbucc.html",
+       "language": "en",
+       "quote": "allowing three 450-kilogram (1,000-pound) bombs to be carried on each pylon",
+       "translation": "",
+       "note": "RN Buccaneer Martel-pylon provision, never used in practice; what-if: 1,362 kg fits the planned inner rating"
+      },
+      {
+       "store": "500 lb MC bomb",
+       "family": "",
+       "kind": "bomb",
+       "count": 2,
+       "rack": "Buccaneer double ejector rack",
+       "mass_each_kg": 227,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://gvgoebel.nekoweb.org/av/avbucc.html",
+       "language": "en",
+       "quote": "a double-ejector rack was used on occasion to carry two 225-kilogram (500-pound) bombs",
+       "translation": "",
+       "note": "what-if: fits the planned inner rating"
+      },
+      {
+       "store": "WE.177A",
+       "family": "we-177",
+       "kind": "bomb",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 282,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://airsciences.org.uk/aircraft-on-display-we177-a-and-b-free-fall-nuclear-weapons",
+       "language": "en",
+       "quote": "The smaller ‘A’ variant entered service with the Royal Navy in 1969",
+       "translation": "",
+       "note": "RN Buccaneer and Sea Harrier; the TSR-2 plan put WE.177 on the inboard pylons (Gibson); not in the current RN stock"
+      },
+      {
+       "store": "Red Beard",
+       "family": "",
+       "kind": "bomb",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "ai_lead",
+       "source": "https://en.wikipedia.org/wiki/Supermarine_Scimitar",
+       "language": "en",
+       "quote": "one Red Beard freefall nuclear bomb",
+       "translation": "",
+       "note": "RN Scimitar carried it externally (subsonic). The TSR-2 papers judged it unsuited to supersonic external carriage; it was planned as a bay store"
+      },
+      {
+       "store": "2-in RP rocket pod (36-tube)",
+       "family": "",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://en.wikipedia.org/wiki/2-inch_RP",
+       "language": "en",
+       "quote": "developed by the Royal Navy in the 1950s",
+       "translation": "",
+       "note": "what-if: fits the planned inner rating"
+      },
+      {
+       "store": "AGM-12B Bullpup",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "http://www.radfanhunters.co.uk/FAA.htm",
+       "language": "en",
+       "quote": "Fitted to some the Mark 1s in 1963, the Bullpup air-to-surface missile",
+       "translation": "",
+       "note": "what-if: fits the planned inner rating"
+      },
+      {
+       "store": "Martel AS.37",
+       "family": "tsr_martel_as37",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 550,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://gvgoebel.nekoweb.org/av/avbucc.html",
+       "language": "en",
+       "quote": "The Martel was available in anti-radar (AS.37) and television-guided (AJ.168) versions",
+       "translation": "",
+       "note": "the TSR-2 plan had Martel on the inboard pylons; fits the planned inner rating"
+      },
+      {
+       "store": "Martel AJ.168",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 550,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://gvgoebel.nekoweb.org/av/avbucc.html",
+       "language": "en",
+       "quote": "could carry no more than three television-guided Martels",
+       "translation": "",
+       "note": "needs a datalink pod; fits the planned inner rating"
+      },
+      {
+       "store": "BL755",
+       "family": "",
+       "kind": "bomb",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 264,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://en.wikipedia.org/wiki/BL755",
+       "language": "en",
+       "quote": "used in combat by the Royal Navy and the RAF during the Falklands War",
+       "translation": "",
+       "note": "what-if: fits the planned inner rating"
+      },
+      {
+       "store": "Sea Eagle",
+       "family": "",
+       "kind": "missile",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": 580,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "sourced",
+       "source": "https://dunsfoldairfield.org/harrier-part-2-of-3",
+       "language": "en",
+       "quote": "A Sea Harrier FRS.1 could carry two Sea Eagles.",
+       "translation": "",
+       "note": "RN in service 1987; what-if: fits the planned inner rating"
+      },
+      {
+       "store": "Matra 155 SNEB pod",
+       "family": "fr_type155_sneb",
+       "kind": "rocket",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "RN",
+       "status": "ai_lead",
+       "source": "https://thunder-and-lightnings.co.uk/seavixen/history.php",
+       "language": "en",
+       "quote": "four 500 lb bombs, four SNEB rocket pods, two Bullpup AGMs",
+       "translation": "",
+       "note": "RN SNEB use doubtful (not cleared for ships)"
+      },
+      {
+       "store": "450 imp gal drop tank",
+       "family": "tsr_tank_450",
+       "kind": "tank",
+       "count": 1,
+       "rack": "",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "airframe",
+       "status": "sourced",
+       "source": "https://en.wikipedia.org/wiki/BAC_TSR-2",
+       "language": "en",
+       "quote": "one 450-imperial-gallon (540 US gal; 2,000 L) tank under each wing",
+       "translation": "",
+       "note": "airframe tank, inboard per the Nov 1962 cutaway; a full tank is about 1,640 kg of fuel plus the tank"
+      }
+     ],
+     "heaviest": {
+      "load_kg": 1814,
+      "what": "RAF design: 4 x 1,000 lb (structural study). The heaviest RN load that fits is 3 x 1,000 lb on the Buccaneer TER (1,362 kg plus rack).",
+      "status": "sourced",
+      "source": "https://forum.warthunder.com/t/british-aircraft-corporation-tsr-2-the-bomber-that-never-was/261396"
+     },
+     "limits": "RAF design: about 4,000 lb (1,814 kg), covering a 450 gal tank or up to 4 x 1,000 lb. Nuclear stores go on the inner pylons only."
+    }
+   },
+   "searched": [
+    "Wikipedia: Buccaneer, Sea Vixen, Sea Harrier, Scimitar, 2-inch RP",
+    "Sea Harrier Sea Eagle/BL755/Sidewinder dates",
+    "RN Bullpup and Martel dates",
+    "verification: Goebel Buccaneer, Dunsfold Sea Harrier, radfanhunters FAA, T&L Sea Vixen, IWM Sea Harrier"
+   ],
+   "summary": "The RN's own air-launched stores fit the RAF ratings: 1,000 lb and 500 lb bombs (Buccaneer triple and double racks), 2-in RP pods, Bullpup, Martel AS.37/AJ.168, WE.177A, BL755, Sea Eagle and AIM-9. The RN never air-launched AGM-84. SNEB is doubtful for the RN. Red Beard fits only as a bay store."
+  }
+ },
+ "clearance": {
+  "rn_tsr2_s1|500 lb MC bomb": {
+   "cleared_from": 1959,
+   "never": false,
+   "until": null,
+   "source": "https://thunder-and-lightnings.co.uk/seavixen/history.php",
+   "status": "sourced",
+   "operator": "RN",
+   "quote": "Two Microcell 2-inch rocket packs, four Firestreak IR AAMs, four 500 lb bombs.",
+   "translation": "",
+   "note": "Sea Vixen FAW.1 (in service July 1959, Wikipedia)"
+  },
+  "rn_tsr2_s1|2-in RP rocket pod (36-tube)": {
+   "cleared_from": 1961,
+   "never": false,
+   "until": null,
+   "source": "https://en.wikipedia.org/wiki/2-inch_RP",
+   "status": "sourced",
+   "operator": "RN",
+   "quote": "the 2-inch entered service on the Sea Vixen and Scimitar in 1961",
+   "translation": "",
+   "note": "the source sentence is marked citation needed; T&L already lists Microcell packs for the Sea Vixen FAW.1"
+  },
+  "rn_tsr2_s1|AGM-12B Bullpup": {
+   "cleared_from": 1963,
+   "never": false,
+   "until": null,
+   "source": "http://www.radfanhunters.co.uk/FAA.htm",
+   "status": "sourced",
+   "operator": "RN",
+   "quote": "Fitted to some the Mark 1s in 1963, the Bullpup air-to-surface missile",
+   "translation": "",
+   "note": "Sea Vixen; also on the Scimitar and Buccaneer S.2"
+  },
+  "rn_tsr2_s1|Martel AJ.168": {
+   "cleared_from": 1973,
+   "never": false,
+   "until": null,
+   "source": "https://en.wikipedia.org/wiki/Sea_Eagle_(missile)",
+   "status": "sourced",
+   "operator": "RN",
+   "quote": "entered service with the RAF in October 1972 and the Royal Navy one year later",
+   "translation": "",
+   "note": "first Martel Buccaneers reached the RN in Oct 1972 (Goebel); the S.2D was operational with Martels from 1975 (Wikipedia Buccaneer)"
+  },
+  "rn_tsr2_s1|Martel AS.37": {
+   "cleared_from": 1973,
+   "never": false,
+   "until": null,
+   "source": "https://gvgoebel.nekoweb.org/av/avbucc.html",
+   "status": "ai_lead",
+   "operator": "RN",
+   "quote": "",
+   "translation": "",
+   "note": "stock item; the RN Martel update covered both versions; no RN date for AS.37 alone found"
+  },
+  "rn_tsr2_s1|WE.177A": {
+   "cleared_from": 1969,
+   "never": false,
+   "until": 1992,
+   "source": "https://airsciences.org.uk/aircraft-on-display-we177-a-and-b-free-fall-nuclear-weapons",
+   "status": "sourced",
+   "operator": "RN",
+   "quote": "The smaller ‘A’ variant entered service with the Royal Navy in 1969",
+   "translation": "",
+   "note": "naval version retired 1992 (same source)"
+  },
+  "rn_tsr2_s1|Red Beard": {
+   "cleared_from": null,
+   "never": false,
+   "until": 1971,
+   "source": "https://en.wikipedia.org/wiki/Supermarine_Scimitar",
+   "status": "ai_lead",
+   "operator": "RN",
+   "quote": "",
+   "translation": "",
+   "note": "RN Scimitar and Sea Vixen; Buccaneer nuclear clearance 1965 (Wikipedia Buccaneer); Red Beard retired 1971 (airsciences, RAF)"
+  },
+  "rn_tsr2_s1|BL755": {
+   "cleared_from": 1982,
+   "never": false,
+   "until": null,
+   "source": "https://en.wikipedia.org/wiki/BL755",
+   "status": "sourced",
+   "operator": "RN",
+   "quote": "used in combat by the Royal Navy and the RAF during the Falklands War",
+   "translation": "",
+   "note": "first dated RN use; an earlier adoption date was not found"
+  },
+  "rn_tsr2_s1|AIM-9G/L Sidewinder": {
+   "cleared_from": 1982,
+   "never": false,
+   "until": null,
+   "source": "https://www.iwm.org.uk/history/cold-war-and-late-20th-century-conflict/the-falklands/how-sea-harriers-defied-the-odds-in-the-falklands-conflict",
+   "status": "ai_lead",
+   "operator": "RN",
+   "quote": "They had few AIM-9Gs and even fewer of the latest AIM-9Ls.",
+   "translation": "",
+   "note": "earliest dated RN use found; the Scimitar (1958-69) spec lists AIM-9, so adoption was probably earlier"
+  },
+  "rn_tsr2_s1|Sea Eagle": {
+   "cleared_from": 1987,
+   "never": false,
+   "until": null,
+   "source": "https://dunsfoldairfield.org/harrier-part-2-of-3",
+   "status": "sourced",
+   "operator": "RN",
+   "quote": "The Sea Eagle went into service in 1987.",
+   "translation": "",
+   "note": "a Navy League dossier says the Sea Harrier was wired for it from 1985"
+  },
+  "rn_tsr2_s1|Matra 155 SNEB pod": {
+   "cleared_from": null,
+   "never": false,
+   "until": null,
+   "source": "https://en.wikipedia.org/wiki/2-inch_RP",
+   "status": "ai_lead",
+   "operator": "RN",
+   "quote": "The SNEB had not been cleared for carriage on ships",
+   "translation": "",
+   "note": "stock item; RN use is doubtful; replace with the 2-in RP pod"
+  },
+  "rn_tsr2_s1|AGM-84 Harpoon": {
+   "cleared_from": null,
+   "never": true,
+   "until": null,
+   "source": "https://www.thinkdefence.co.uk/2022/11/harpoon-missile/",
+   "status": "sourced",
+   "operator": "RN",
+   "quote": "some RAF Nimrod MR.2 aircraft were fitted with air-launched Harpoon missiles",
+   "translation": "",
+   "note": "stock item; the RN had only submarine- and ship-launched Harpoon; air-launched Harpoon was RAF only"
+  }
+ },
+ "racks": {
+  "rn_tsr2_s1": {
+   "operator": "Royal Navy",
+   "family": "BAC TSR-2",
+   "sources": [
+    "https://gvgoebel.nekoweb.org/av/avbucc.html"
+   ],
+   "pylons": {
+    "W2S2": {
+     "single": "direct",
+     "racks": [
+      "Buccaneer triple ejector rack (3 x 1,000 lb; came with the Martel pylons, never used in practice)",
+      "Buccaneer double ejector rack (2 x 500 lb; used occasionally)"
+     ],
+     "max_kg": 1814,
+     "max_kg_source": "https://forum.warthunder.com/t/british-aircraft-corporation-tsr-2-the-bomber-that-never-was/261396",
+     "notes": "RAF design inner rating; these are British Buccaneer racks, not US_TER",
+     "sources": [
+      "https://gvgoebel.nekoweb.org/av/avbucc.html"
+     ]
+    },
+    "W2S1": {
+     "single": "direct",
+     "racks": [
+      "Buccaneer double ejector rack (2 x 500 lb)"
+     ],
+     "max_kg": 520,
+     "max_kg_source": "assumed",
+     "notes": "from the planned outer AS.30; 2 x 500 lb = 454 kg",
+     "sources": [
+      "https://gvgoebel.nekoweb.org/av/avbucc.html"
+     ]
+    }
+   }
+  }
+ },
+ "bay_loads": {
+  "rn_tsr2_s1": "RAF bay design (6,000 lb) with RN stores: 6 x 1,000 lb; 2 x WE.177A (RN from 1969); Red Beard (the bay was sized for it; RN Buccaneers carried it internally from 1965). BL755 in the bay is what-if."
+ },
+ "progress": "**Searched (2 searches, 2 fetches):** Wikipedia (Buccaneer, Sea Vixen, Sea Harrier, Scimitar, 2-inch RP); Sea Harrier dates for Sea Eagle, BL755 and AIM-9; RN dates for Bullpup and Martel. Verification fetch of Goebel (Buccaneer), Dunsfold (Sea Harrier), radfanhunters (FAA), T&L Sea Vixen and IWM.\n**Not found:** an RN date for AS.37 alone; the RN Sidewinder adoption year (Scimitar era); an RN BL755 date before 1982; masses for Bullpup and the 2-in pod; RN dates for Red Beard.\n**Stock flags:** drop AGM-84 for the RN (never air-launched by the RN). SNEB is doubtful for the RN; use the RN's own 2-in RP pod instead. Add WE.177A, Bullpup, 2-in RP, AJ.168, BL755, Sea Eagle and AIM-9. The Buccaneer triple and double ejector racks are the RN's own multiple carriers."
+}

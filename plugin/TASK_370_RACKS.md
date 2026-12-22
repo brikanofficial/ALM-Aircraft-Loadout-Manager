@@ -1,0 +1,14 @@
+# TASK_370 - Put ALM's own rack models into the game (build only, not installed)
+
+User approved (2026-12-06 10:17, "5. yes"): place the finished racks in game, once the model queue was done (done 14:30). Base: the 3.6.0 code in the project (payload system, meshes.json, ALM-owned container stores, companion field, _mat.ini [Models] pattern from TASK_369b). Build into ~/alm370; never install.
+
+Racks (device backups _mod_dev/ALM2/models/racks/<rack>.zip: game OBJ with _lod1/_lod2, _mat.ini, 2k diff/spec/nrm, FORMAT_NOTES with attachment points in game units and suggested container mass):
+mbd3 (MBD3-U6-68), mbd3u2t (MBD3-U2T-1), mbd2 (MBD2-67U), cn_mer6, cn_twin500 (also CN_TWIN250), at730 (Rafale), clb4, auf2 (AUF-1/2), rpk (RPK-10 / RPK tank+4 bombs, fuel too), pm3, nafgan, jp_der, jp_fer, se_m71, bru33, bru55, mer5e, bru3a, b52_hsab, b52_ibeam.
+
+1. One ALM-owned container store per rack (ammunition ini + mesh + textures in the payload), attachment points and mass from FORMAT_NOTES (check the roll sign: +45 to the +x store, as usn_ter / usn_mer). RPK carries fuel as well as bombs (check how the game models a tank with stores; if it can't, carry it as a rack and note the fuel).
+2. Generator: map research rack ids / chart rack names to these containers (SU_MBD3_U6_68, SU_MBD3_U2T, SU_MBD2_67U, CN_MER6, CN_TWIN500/250, FR_AT730, FR_CLB4, FR_AUF2, FR_RPK4/AU_RPK10, FR_PM3, IL_NAFGAN, JP_DER, JP_FER, SE_M71_QUAD, US BRU-33/BRU-55/MER-5E/BRU-3A/HSAB/B-52 I-beam ...). Where a nation's own rack now exists it replaces the US TER/MER stand-in (user: "I would prefer if they used their own specific racks"); stock options keep their stock drawing.
+3. Re-evaluate what becomes drawable: the chart_not_drawn entries (counts that failed only because no rack part existed), the TASK_363/364 single-store sheets where the nation's own rack now exists (165 sheets / 674 stations - apply the nation-inventory rule with own racks, physical limits, charts, clearance years), Flanker / Su-24 MBD3 loads, F-1 DER/FER, Viggen m/71, Mirage PM-3 / RPK, Dagger Nafgan, Hornet BRU-33, F-111 BRU-3A, B-52 HSAB / I-beam. Geometry / clash / gear checks always apply.
+4. Plugin: whatever is needed to place these containers in memory like usn_ter / usn_mer (count subsets per rack positions). Tests.
+5. Renders for the user before install: for each rack, one aircraft that uses it, loaded, from behind and below (ALM render tools), plus a contact sheet of all. Save under _mod_dev/ALM2/review/racks_in_game/.
+6. Full rebuild, both test suites, install folder in ~/alm370/install as 3.7.0 (changelog line), report plugin/REPORT_370.md: options added / removed / re-drawn per aircraft, what still can't be drawn and why, open questions. Keep the report current (usage limits).
+Same rules: no other mods' assets, stock untouched, rm not permitted in connected folders, keep output short.

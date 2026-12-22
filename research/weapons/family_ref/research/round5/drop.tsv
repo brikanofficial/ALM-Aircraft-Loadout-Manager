@@ -1,0 +1,4 @@
+file	designation	operator_code	mode	reason	ioc
+r5_01.tsv	AIM-9P-4	USA	drop	rewritten in applied_lines.tsv (ruling 5): the ruled basis; the local designation repeats the row's name	
+r5_01.tsv	Derby	ISR	drop	ruling 6: applied by corrections (the designer row keeps ISR 2002/2004; its basis gains the IAF note; r5_01's sources plus the old ones)	
+r5_02.tsv	YJ-98	CHN	drop	ruling 9: AKF98A would assert an identity with the AKF-98A that round 4 calls speculative	

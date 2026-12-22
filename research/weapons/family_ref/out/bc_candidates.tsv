@@ -1,0 +1,52 @@
+tab	row	name	country	family	designer	why
+Air-to-air missiles	4	PL-2A	China	R-3	Soviet Union / Russia	known local designation (PL-2A/B); country China differs from designer Soviet Union / Russia
+Air-to-air missiles	5	PL-2B	China	PL-2	China	known local designation (PL-2A/B)
+Air-to-air missiles	12	AIM-9L/I	Germany	AIM-9	United States	known local designation (AIM-9L/I); country Germany differs from designer United States; designation looks United States, row is Germany
+Air-to-air missiles	29	AIM-9JULI	Spain	AIM-9	United States	known local designation (AIM-9JULI); country Spain differs from designer United States; designation looks United States, row is Spain
+Air-to-air missiles	30	IRIS-T	Spain	IRIS-T	Germany	country Spain differs from designer Germany
+Air-to-air missiles	31	RB 28	Sweden	AIM-4	United States	country Sweden differs from designer United States
+Air-to-air missiles	32	RB 98	Sweden	IRIS-T	Germany	country Sweden differs from designer Germany
+Air-to-air missiles	33	RB24	Sweden	AIM-9	United States	known local designation (RB 24 family); country Sweden differs from designer United States
+Air-to-air missiles	34	RB24J	Sweden	AIM-9	United States	known local designation (RB 24 family); country Sweden differs from designer United States
+Air-to-air missiles	35	RB24L	Sweden	AIM-9	United States	known local designation (RB 24 family); country Sweden differs from designer United States
+Air-to-air missiles	36	AIM-132	United Kingdom	AIM-132	United Kingdom	designation looks United States, row is United Kingdom
+Air-to-air missiles	58	Skyflash	Italy	Skyflash	United Kingdom	country Italy differs from designer United Kingdom
+Air-to-air missiles	67	RB 27	Sweden	AIM-26	United States	country Sweden differs from designer United States
+Air-to-air missiles	68	RB71	Sweden	Skyflash	United Kingdom	country Sweden differs from designer United Kingdom
+Air-to-air missiles	88	RB 99	Sweden	AIM-120	United States	country Sweden differs from designer United States
+Air-to-surface missiles	8	KEPD 350	Sweden	KEPD-350	Germany	country Sweden differs from designer Germany
+Air-to-surface missiles	26	AGM-154C-1	Australia	AGM-154	United States	country Australia differs from designer United States; designation looks United States, row is Australia
+Air-to-surface missiles	27	AGM-158A	Australia	AGM-158	United States	country Australia differs from designer United States; designation looks United States, row is Australia
+Air-to-surface missiles	32	AGM-119B	Spain	Penguin	Norway	country Spain differs from designer Norway; designation looks United States, row is Spain
+Air-to-surface missiles	33	KEPD-350	Spain	KEPD-350	Germany	country Spain differs from designer Germany
+Air-to-surface missiles	115	Brimstone	Sweden	Brimstone	United Kingdom	country Sweden differs from designer United Kingdom
+Air-to-surface missiles	125	AGM-142E	Australia	AGM-142	Israel	country Australia differs from designer Israel; designation looks United States, row is Australia
+Air-to-surface missiles	128	Kh-29TE	China	Kh-29	Soviet Union / Russia	country China differs from designer Soviet Union / Russia; designation looks Soviet Union / Russia, row is China
+Air-to-surface missiles	132	RB 75	Sweden	AGM-65	United States	country Sweden differs from designer United States
+Air-to-surface missiles	133	RB 75T	Sweden	AGM-65	United States	country Sweden differs from designer United States
+Bombs	13	Suicide bomb	Generic	Suicide bomb	Generic	country Generic differs from designer Generic
+Bombs	69	GBU-49	Sweden	GBU-49	United States	country Sweden differs from designer United States; designation looks United States, row is Sweden
+Torpedoes	6	Mk-43 Mod 2	Canada	MK 43	United States	country Canada differs from designer United States; designation looks United States, row is Canada
+Torpedoes	11	Mk-43 M3	Spain	MK 43	United States	country Spain differs from designer United States; designation looks United States, row is Spain
+Torpedoes	14	Mk.30 Dealer	Canada	MK 30	United Kingdom	country Canada differs from designer United Kingdom; designation looks United States, row is Canada
+Sonobuoys	14	SSQ-963A	United Kingdom	SSQ-963	United Kingdom	designation looks United States, row is United Kingdom
+Sonobuoys	15	SSQ-963B	United Kingdom	SSQ-963	United Kingdom	designation looks United States, row is United Kingdom
+Sonobuoys	16	SSQ-963C	United Kingdom	SSQ-963	United Kingdom	designation looks United States, row is United Kingdom
+Sonobuoys	17	SSQ-963D	United Kingdom	SSQ-963	United Kingdom	designation looks United States, row is United Kingdom
+Sonobuoys	35	SSQ-926	United Kingdom	SSQ-926	United Kingdom	designation looks United States, row is United Kingdom
+Sonobuoys	47	Mk 1C	United Kingdom	MK 1	United Kingdom	designation looks United States, row is United Kingdom
+Sonobuoys	49	SSQ-801A Barra	Australia	SSQ-801	Australia	designation looks United States, row is Australia
+Sonobuoys	50	SSQ-801B Barra	Australia	SSQ-801	Australia	designation looks United States, row is Australia
+Sonobuoys	60	AN/SSQ-530	Canada	SSQ-530	Canada	designation looks United States, row is Canada
+Sonobuoys	66	KAN/SSQ-53D	South Korea	SSQ-53	United States	known local designation (KAN/ licensed buoy); country South Korea differs from designer United States; designation looks United States, row is South Korea
+Sonobuoys	67	SSQ-954	United Kingdom	SSQ-954	United Kingdom	designation looks United States, row is United Kingdom
+Sonobuoys	68	SSQ-955	United Kingdom	SSQ-955	United Kingdom	designation looks United States, row is United Kingdom
+Sonobuoys	69	SSQ-955B	United Kingdom	SSQ-955	United Kingdom	designation looks United States, row is United Kingdom
+Sonobuoys	98	SSQ-904	United Kingdom	SSQ-904	United Kingdom	designation looks United States, row is United Kingdom
+Sonobuoys	99	SSQ-906G	United Kingdom	SSQ-906	United Kingdom	designation looks United States, row is United Kingdom
+Pods and racks	51	spa_litening	Spain	Litening	Israel	country Spain differs from designer Israel
+Pods and racks	62	Brimstone launcher	Sweden	Brimstone launcher	United Kingdom	country Sweden differs from designer United Kingdom
+Pods and racks	63	Litening III	Sweden	Litening	Israel	country Sweden differs from designer Israel
+Pods and racks	69	RB 24	Sweden	RB 24	Sweden	known local designation (RB 24 family)
+Pods and racks	78	AN/AAQ-28	United States	Litening	Israel	country United States differs from designer Israel
+Pods and racks	108	Radio guidance pod	Unmapped (prefix idaf)	Radio guidance pod	Unknown	country Unmapped (prefix idaf) differs from designer Unknown

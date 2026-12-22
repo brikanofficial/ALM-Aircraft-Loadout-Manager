@@ -1,0 +1,655 @@
+workbook	page	family	block	row	ioc	foc	first_test	confidence	stores	operators	designer
+ASW missiles, rockets, charges	BB-1		BB-1	4	1933	1935	1932	Medium	wp_dc_shell_helicopter	SUN	Ostekhbyuro, Leningrad (Soviet Union) (inferred); built by unidentified Soviet plants (inferred) · confidence low
+ASW missiles, rockets, charges	HAAWC		HAAWC	4	2022	2024	2016	High	usn_haawc_p8 usn_haawc_p8	USA AUS	Boeing Defense, Space & Security (USA); built by Boeing (St. Charles, Missouri), Ferra Engineering (Australia, wing kits
+ASW missiles, rockets, charges	DUK001		DUK001	4	2020	2022	2012	Medium	plan_ksb-2_dc	CHN	China State Shipbuilding Corporation, CSSC (China); built by CSSC (inferred; designing institute unconfirmed: 705 or 710
+ASW missiles, rockets, charges	Mark XI		Mark XI / Mark XI* (WWII)	4	1942	1943	1942	High	rn_dc_mk11	GBR AUS	Admiralty, Superintendent of Mine Design / HMS Vernon (GBR); built by Royal Ordnance Factory filling factories and ordna
+ASW missiles, rockets, charges	Mark XI		Mk 11 Mod 2	16	1951	1953		Low		GBR	Admiralty (GBR); built by Royal Ordnance Factories (inferred) · confidence low
+ASW missiles, rockets, charges	Mark XI		Mk 11 Mod 3	26	1971	1973		Medium	rnn_mk_11 rn_mk_11	GBR NLD AUS IDN ARG FRA DNK	Admiralty Underwater Weapons Establishment, Portland (GBR); built by Royal Ordnance (inferred), later British Aerospace 
+ASW missiles, rockets, charges	MK 54 Depth Bomb		Mk 54 Mod 0	4	1944	1946		High	usn_mk54_dc	USA	US Navy Bureau of Ordnance (USA); built by builder not found (Navy ammunition depots loaded and issued the bombs, inferr
+ASW missiles, rockets, charges	MK 54 Depth Bomb		AN-Mk 54 Mod 1	15	1947	1949		Medium		USA JPN CAN ITA NOR CHL ESP NZL AUS GRC KOR ARG IRN	US Navy Bureau of Ordnance (USA); built by builder not found (Navy ammunition depots loaded HBX, inferred) · confidence 
+ASW missiles, rockets, charges	MK 54 Depth Bomb		Type 67 150 kg ASW bomb (JPN)	37	1967	1969		Low		JPN	Japan Defense Agency (Japan) (inferred); built by Chugoku Kayaku (inferred, from a photo of a '150kg対潜爆弾2形' marked by th
+ASW missiles, rockets, charges	PLAB-100		PLAB-100	4	1940	1942		Medium	wp_plab-100	SUN EGY DDR POL VNM CHN	NIO of plant No. 67 'Mastyazhart' (work begun 1935-36), from 1938 GSKB-47 (now NPO Bazalt), Moscow; designers A.F. Turak
+ASW missiles, rockets, charges	PLAB-100		MPLAB-100	20	1943	1945		Low		SUN	GSKB-47 (now NPO Bazalt), Moscow; A.F. Turakhin and N.A. Kotov (USSR); built by People's Commissariat of Ammunition plan
+ASW missiles, rockets, charges	PLAB-250-120		PLAB-250-120	4	1963	1965		Medium	alm_plab-250-120	SUN EGY POL DDR VNM CHN	GSKB-47 (State Union Design Bureau No. 47, now AO NPO Bazalt), Moscow (USSR); built by Soviet ammunition-industry serial
+ASW missiles, rockets, charges	PLAB-50		PLAB-50-64	4	1964	1966		Medium	alm_plab-50	SUN EGY POL	GSKB-47 (renamed GSKB Priborostroeniya 1964, NPO Bazalt 1981, GNPP Bazalt 1991), Moscow; development theme «Скворец» (Sk
+ASW missiles, rockets, charges	PLAB-50		PLAB-50-65	17	1968	1970		Low		SUN DDR POL VNM	GSKB-47 (renamed GSKB Priborostroeniya 1964, NPO Bazalt 1981, GNPP Bazalt 1991), Moscow; development theme «Скворец» (Sk
+Air-to-air missiles	AIM-120		AIM-120A	4	1991	1993	1984	Medium	usaf_aim-120a	ARE AUS BEL BHR CHE DEU DNK ESP FIN GBR GRC ISR ITA JPN KOR NLD NOR SWE TUR UKR USA	Hughes Aircraft Company (United States); built by Hughes Aircraft and Raytheon (United States) · Sources: designation-sy
+Air-to-air missiles	AIM-120		AIM-120B	35	1994	1996		Medium	usn_aim-120b spa_aim-120b mr_gripen_rb99	ESP SWE USA	Hughes Aircraft Company (United States); built by Hughes Missile Systems and Raytheon (United States) · Sources: designa
+Air-to-air missiles	AIM-120		AIM-120C7	50	2006	2008		Medium	usn_aim-120c7	ARE AUS BGR BHR CHE CHL DNK FIN GRC IDN JOR JPN KOR KWT MAR NLD NOR OMN QAT ROU SAU SGP SVK TUR TWN USA	Raytheon Missile Systems, on the Hughes design (United States); built by Raytheon, Tucson (United States) · Sources: des
+Air-to-air missiles	AIM-120		AIM-120C-5	86	2000	2002		Medium	usn_aim-120c5 spa_aim-120c	AUS CAN CHL CZE ESP GBR GRC HUN ISR ITA JOR JPN KOR MYS OMN PAK POL PRT SAU SGP SWE THA TWN USA	Raytheon Missile Systems, on the Hughes design (United States); built by Raytheon, Tucson (United States) · Sources: des
+Air-to-air missiles	AIM-120		AIM-120D	121	2015	2017		Medium	usn_aim-120d	AUS BHR ESP GBR KOR KWT NOR SAU UKR USA	Raytheon Missile Systems (United States); built by Raytheon, Tucson (United States) · Sources: DOT&E FY2025, Forecast In
+Air-to-air missiles	AIM-120		AIM-120D3	141	2024	2026	2022	Medium	usn_aim-120d3	USA	Raytheon, an RTX business (United States); built by Raytheon, Tucson (United States) · Sources: DOT&E FY2025, The War Zo
+Air-to-air missiles	AIM-132		AIM-132	4	2002	2004		High	raf_aim-132	AUS GBR IND OMN QAT	British Aerospace Dynamics (United Kingdom; with Bodenseewerk Geraetetechnik of Germany until 1989); built by BAe Dynami
+Air-to-air missiles	AIM-174		AIM-174B	4	2024	2026	2018	High	usn_aim-174b	USA	Raytheon, an RTX business, with the US Navy (United States); built by Raytheon, Tucson (United States) · Sources: US Nav
+Air-to-air missiles	AIM-26		AIM-26B	4	1962	1964	1962	Medium	swe_rb27	CHE FIN GRC SWE TUR USA	Hughes Aircraft Company (United States); built by Hughes Aircraft (United States); licence-built as Rb 27 and HM-55S by 
+Air-to-air missiles	AIM-4		AIM-4C	4	1957	1959		Medium	swe_rb28	FIN GRC IRN JPN SWE TUR USA	Hughes Aircraft Company (United States); built by Hughes Aircraft (United States); licence-built as Rb 28 by Saab, Bofor
+Air-to-air missiles	AIM-424		AIM-424	4	2026	2028	2026	Medium	usn_aim-424	USA	Raytheon, an RTX business, for the US Navy (United States); built by Raytheon (United States), in development · confiden
+Air-to-air missiles	AIM-54		AIM-54A	4	1975	1977	1965	High	usn_aim-54a	IRN USA	Hughes Aircraft Company (United States); built by Hughes Aircraft, Tucson (United States) · Sources: designation-systems
+Air-to-air missiles	AIM-54		AIM-54C	16	1986	1988	1979	High	usn_aim-54c	USA	Hughes Aircraft Company (United States); built by Hughes Aircraft, Tucson, and Raytheon, Lowell (United States) · Source
+Air-to-air missiles	AIM-7		AIM-7C	4	1958	1960		High		AUS IRN ISR JPN USA	Raytheon (United States); built by Raytheon (United States) · Sources: designation-systems.net, Forecast International
+Air-to-air missiles	AIM-7		AIM-7D	18	1959	1961		Medium	usn_aim-7d	USA	Raytheon (United States); built by Raytheon (United States) · Sources: designation-systems.net, Forecast International
+Air-to-air missiles	AIM-7		AIM-7E	29	1963	1965		Medium	usn_aim-7e	BHR EGY ESP GBR GRC IRN ISR ITA JPN KOR TUR USA	Raytheon (United States); built by Raytheon (United States); licence-built by Mitsubishi Electric (Japan) and Selenia (I
+Air-to-air missiles	AIM-7		AIM-7E-2	51	1969	1971		Medium	usn_aim-7e2	USA	Raytheon (United States); built by Raytheon (United States) · confidence medium · Sources: designation-systems.net, Fore
+Air-to-air missiles	AIM-7		AIM-7E-4	62	1975	1977		Low	usn_aim-7e4	IRN USA	Raytheon (United States); built by Raytheon (United States) · confidence medium · Sources: designation-systems.net, Fore
+Air-to-air missiles	AIM-7		AIM-7F	74	1976	1978		Medium	usn_aim-7f	CAN ESP GRC ISR JPN KOR KWT SAU TUR USA	Raytheon (United States); built by Raytheon and General Dynamics Pomona Division (United States); licence-built by Mitsu
+Air-to-air missiles	AIM-7		AIM-7M	94	1982	1984	1980	Medium	usn_aim-7m	AUS CAN EGY GRC IRQ ISR JOR JPN KOR MYS SAU SGP TWN UKR USA	Raytheon (United States); built by Raytheon and General Dynamics Pomona Division, later Hughes Missile Systems (United S
+Air-to-air missiles	AIM-7		AIM-7P	119	1987	1989		Medium	usn_aim-7p	ESP USA	Raytheon (United States); built by Raytheon and Hughes Missile Systems (United States), new and by converting AIM-7M · c
+Air-to-air missiles	AIM-9		AIM-9B	4	1956	1958		Medium	usn_aim-9b swe_rb24	ARG AUS BEL BRA CAN CHE DEU DNK ETH FRA GBR GRC IRN ITA JPN KOR MAR NLD NOR PAK PHL SWE THA TUR TWN USA VEN YUG ZAF	Naval Ordnance Test Station (NOTS), China Lake (United States); built by Philco and General Electric (United States); li
+Air-to-air missiles	AIM-9		AIM-9C	44	1965	1967		Medium	usn_aim-9c	USA	Naval Ordnance Test Station (NOTS), China Lake (United States); built by Motorola (United States) · confidence medium · 
+Air-to-air missiles	AIM-9		AIM-9D	55	1965	1967		Medium	usn_aim-9d	BRA GBR ISR KWT NZL USA	Naval Ordnance Test Station (NOTS), China Lake (United States); built by Philco-Ford and Raytheon (United States) · conf
+Air-to-air missiles	AIM-9		AIM-9E	71	1967	1969		Medium	usaf_aim-9e	CHL EGY FIN IRN JPN PRT THA USA YEM	Philco-Ford for the US Air Force (United States); built by Philco-Ford (United States), by converting AIM-9B · confidenc
+Air-to-air missiles	AIM-9		AIM-9G	90	1970	1972		Medium	usn_aim-9g	USA	Naval Weapons Center (NWC), China Lake (United States); built by Raytheon (United States) · confidence medium · Sources:
+Air-to-air missiles	AIM-9		AIM-9H	101	1972	1974		Medium	usn_aim-9h	USA	Naval Weapons Center (NWC), China Lake (United States); built by Philco-Ford and Raytheon (United States) · confidence m
+Air-to-air missiles	AIM-9		AIM-9J	112	1972	1974	1968	Medium	usaf_aim-9j	AUT BHR CHE EGY ESP GRC IDN IRN ISR JOR JPN KEN KOR MAR MEX MYS NZL OMN PAK PRT SAU SDN SGP SWE THA TUR TWN USA VEN	Philco-Ford for the US Air Force (United States); built by Philco-Ford / Ford Aerospace (United States), mostly by conve
+Air-to-air missiles	AIM-9		AIM-9JULI	151	1996	1998		Low	spa_aim-9juli	ESP	Bodenseewerk Geraetetechnik, BGT (Germany); built by BGT (Germany) as a conversion of AIM-9J/N/P, with CLAEX of the Span
+Air-to-air missiles	AIM-9		AIM-9L	162	1978	1980	1972	Medium	usn_aim-9l usn_aim-9l swe_rb24l mr_viggen_rb74 mr_gripen_rb74	ARE ARG AUS BHR CAN DEU DNK EGY GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PAK SAU SWE USA VEN	Naval Weapons Center (NWC), China Lake (United States); built by Raytheon and Ford Aerospace (United States); licence-bu
+Air-to-air missiles	AIM-9		AIM-9L/I	203	1989	1991		Low	ger_aim-9l-i	DEU EGY KOR PHL UKR	Bodenseewerk Geraetetechnik, BGT (Germany); built by BGT, later Diehl BGT Defence (Germany) · confidence medium · Source
+Air-to-air missiles	AIM-9		AIM-9M	218	1983	1985	1978	Medium	usn_aim-9m usn_aim-9m	ARE BEL CAN CZE EGY FIN GBR ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	Naval Weapons Center (NWC), China Lake (United States); built by Raytheon and Ford Aerospace, later Loral Aeronutronic (
+Air-to-air missiles	AIM-9		AIM-9P	249	1978	1980		Medium	usaf_aim-9p	USA	Ford Aerospace & Communications, Aeronutronic Division, for the US Air Force (United States); built by Ford Aerospace (U
+Air-to-air missiles	AIM-9		AIM-9P-3	260	1977	1979		High	usaf_aim-9p-3 swe_rb24j mr_viggen_rb24j	SWE TUR USA VEN	Ford Aerospace & Communications, Aeronutronic Division, for the US Air Force (United States); built by Ford Aerospace (U
+Air-to-air missiles	AIM-9		AIM-9P-4	276	1986	1988		Low	usaf_aim-9p-4	EGY SAU USA	Ford Aerospace & Communications, Aeronutronic Division (United States); built by Ford Aerospace, later Loral Aeronutroni
+Air-to-air missiles	AIM-9		AIM-9P-5	289	1986	1988		Low	usaf_aim-9p-5	USA	Ford Aerospace & Communications, Aeronutronic Division (United States); built by Ford Aerospace, later Loral Aeronutroni
+Air-to-air missiles	AIM-9		AIM-9S	300	1993	1995		Medium	usn_aim-9s	ISR KOR MYS SGP TUR TWN	Raytheon, from the Naval Weapons Center's AIM-9M (United States); built by Raytheon and Loral Aeronutronic (United State
+Air-to-air missiles	AIM-9		AIM-9X	316	2002	2004	1998	Medium	usn_aim-9x	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN POL QAT ROU SAU SGP SVK TUR TWN UKR USA	Hughes Missile Systems, from December 1997 Raytheon Missile Systems (United States); built by Raytheon, Tucson (United S
+Air-to-air missiles	AIM-92		AIM-92	4	1987	1990	1981	Medium	usa_aim-92	DEU JPN MAR TUR TWN USA	General Dynamics, Pomona Division, with US Army Missile Command (United States); built by General Dynamics, later Hughes
+Air-to-air missiles	Aspide		Aspide Mk. 1A	4	1988	1990	1975	Medium	am_aspide_1_air plaaf_aspide-1a	CHN ITA	Selenia (Italy); built by Selenia (from 1990 Alenia, 1998 Alenia Marconi Systems, 2001 MBDA Italia) with motor by SNIA V
+Air-to-air missiles	ATASK		ATASK	4	2005	2007	1998	Medium	rn_starstreak_air	GBR USA	Shorts Missile Systems, Belfast (United Kingdom; Short Brothers / Thomson-CSF joint venture, later Thales Air Defence); 
+Air-to-air missiles	Derby		Derby	4	2002	2004		Medium	is_derby	BRA CHL COL ECU IND ISR	Rafael Armament Development Authority (Israel), seeker by Israel Aircraft Industries MBT; built by Rafael (prime) with I
+Air-to-air missiles	Firestreak		Firestreak	4	1958	1960	1954	High	lgt_firestreak	GBR KWT SAU	de Havilland Propellers (United Kingdom); built by de Havilland Propellers at Lostock, Farnworth and Walkden (design at 
+Air-to-air missiles	IRIS-T		IRIS-T	4	2005	2007	2000	Medium	spa_iris-t mr_gripen_rb98	AUT DEU ESP GRC ITA NOR SAU SWE THA ZAF	Bodenseewerk Geraetetechnik (BGT), from 2004 Diehl BGT Defence (Germany, leading a six-nation programme); built by Diehl
+Air-to-air missiles	Meteor		Meteor	4	2016	2018	2006	High	mbda_meteor eu_meteor spa_meteor spa_meteor fr_meteor fr_meteor_lqs mr_gripen_meteor mr_gripen_meteor	BRA DEU ESP FRA GBR GRC IND ITA QAT SWE	Matra BAe Dynamics / MBDA UK (United Kingdom, leading a six-nation team); built by MBDA UK (prime, 39.6%) with MBDA Fran
+Air-to-air missiles	Meteor		Meteor (F-35 fins)	31	2030	2032	2025	Low	mbda_meteor_mod	GBR	MBDA UK (United Kingdom, leading the six-nation Meteor team); built by MBDA UK with the standard Meteor partners (inferr
+Air-to-air missiles	PL-10		PL-10	4	2015	2017	2008	Medium	plaaf_pl-10	CHN	China Airborne Missile Academy (ex 612 Institute), Luoyang, AVIC (China); built by China Airborne Missile Academy, Luoya
+Air-to-air missiles	PL-12		PL-12	4	2005	2007	2004	Medium	plaaf_pl-12	CHN MMR PAK	China Airborne Missile Academy (612 Institute), Luoyang, with Russian seeker help from AGAT (China); built by China Airb
+Air-to-air missiles	PL-12		PL-12A	17	2016	2018		Low	plaaf_pl-12a	CHN	China Airborne Missile Academy, Luoyang, AVIC (China); built by China Airborne Missile Academy, Luoyang (inferred) · con
+Air-to-air missiles	PL-15		PL-15	4	2017	2019	2015	Low	plaaf_pl-15 plaaf_pl-15_s	CHN	China Airborne Missile Academy (ex 612 Institute), Luoyang, AVIC; seeker by 607 Institute (China); built by China Airbor
+Air-to-air missiles	PL-15		PL-15E	16	2021	2023		Medium		PAK	China Airborne Missile Academy (AVIC Air-to-Air Missile Research Institute), Luoyang (China); built by China Airborne Mi
+Air-to-air missiles	PL-17		PL-17	4	2022	2024	2016	Medium	plaaf_pl-17	CHN	Not officially disclosed: Shanghai Academy of Spaceflight Technology (CASC 8th Academy) per Wikipedia, or China Airborne
+Air-to-air missiles	PL-2		PL-2B	4	1981	1983		High	pla_pl-2b	BGD CHN IRN MMR	Nanfeng Machinery Plant (Factory 202) Hanzhong, with Factory 331 Zhuzhou and the 612 Institute Luoyang (China); built by
+Air-to-air missiles	PL-2		PL-2	18	1967	1970	1964	High	pla_pl-2 plaaf_pl-2	ALB CHN	Copy of the Soviet OKB-134 K-13 / R-3S, reproduced by Factory 331 Zhuzhou (China); built by Factory 331 Zhuzhou (1964-70
+Air-to-air missiles	PL-5		PL-5B	4	1986	1991	1981	High	pla_pl-5b plaaf_pl-5b	CHN MMR	612 Institute Luoyang / China Airborne Missile Academy (China); built by Nanfeng Machinery Plant (Factory 202), Hanzhong
+Air-to-air missiles	PL-5		PL-5C	17	1992	1994		Low	pla_pl-5c plaaf_pl-5c	CHN	612 Institute Luoyang / China Airborne Missile Academy (China); built by Nanfeng Machinery Plant (Factory 202), Hanzhong
+Air-to-air missiles	PL-5		PL-5E	29	1999	2001	1997	Medium		CHN LKA MMR PAK VEN ZMB	612 Institute Luoyang / China Airborne Missile Academy (China); built by Nanfeng Machinery Plant (Factory 202) Hanzhong,
+Air-to-air missiles	PL-8		PL-8	4	1986	1991	1984	High	plaaf_pl-8	CHN	Rafael, Israel (Python 3), licensed to China, Chinese lead 612 Institute / China Airborne Missile Academy Luoyang (China
+Air-to-air missiles	PL-8		PL-8B	15	1994	1996	1993	Medium	plaaf_pl-8b	CHN SDN	612 Institute / China Airborne Missile Academy Luoyang, from Rafael's Python 3 (China); built by Xi'an Eastern Machinery
+Air-to-air missiles	Python 3		Python 3	4	1978	1980		Medium	is_python3 is_python3	BRA CHL CHN COL ECU ISR THA ZAF	Rafael Armament Development Authority (Israel); built by Rafael; licence-built in China as PL-8 from 1988 by the Luoyang
+Air-to-air missiles	Python 4		Python 4	4	1993	1995		Medium	is_python4	BRA CHL COL ECU IND ISR SGP THA VEN	Rafael Armament Development Authority (Israel); built by Rafael (own rocket motor); no licence builders · Sources: Air P
+Air-to-air missiles	R-13		R-13M	4	1974	1976	1971	High	wp_aa-2d	AFG AGO COG CSK CUB DDR DZA EGY ETH FIN HUN IND IRQ LAO LBY NGA PER POL PRK ROU SUN SYR VNM YEM YMD YUG	Vympel, formerly OKB-134 (Soviet Union); built by Plant No. 43 "Kommunar" Moscow · confidence medium · Sources: ruslet R
+Air-to-air missiles	R-13		R-13M1	40	1977	1982	1975	Medium	wp_aa-2-2	SUN	Vympel, formerly OKB-134 (Soviet Union); built by Plant No. 43 "Kommunar" Moscow · confidence medium · Sources: ruslet R
+Air-to-air missiles	R-23		R-23R	4	1974	1976	1967	Medium	wp_aa-7a	BGR CSK CUB DDR DZA HUN IND IRQ KAZ LBY POL ROU SUN SYR	Vympel, formerly OKB-134 (Soviet Union); built by Plant No. 485 "Artem" Kiev, Plant No. 43 "Kommunar" Moscow and Kovrov 
+Air-to-air missiles	R-23		R-23T	28	1974	1976	1967	Medium	wp_aa-7b	BGR CSK CUB DDR DZA HUN IND KAZ POL ROU SUN	Vympel, formerly OKB-134 (Soviet Union); built by Plant No. 485 "Artem" Kiev, Plant No. 43 "Kommunar" Moscow and Kovrov 
+Air-to-air missiles	R-24		R-24R	4	1981	1983	1975	Medium	wp_aa-7c	AGO BGR CUB KAZ PRK SUN	Vympel, formerly OKB-134 (Soviet Union); built by Plant No. 485 "Artem" Kiev and Kovrov Mechanical Plant (No. 575) · con
+Air-to-air missiles	R-24		R-24T	20	1981	1983	1978	Medium	wp_aa-7d	AGO BGR CUB KAZ PRK SUN	Vympel, formerly OKB-134 (Soviet Union); built by Plant No. 485 "Artem" Kiev and Kovrov Mechanical Plant (No. 575) · con
+Air-to-air missiles	R-27		R-27ER	4	1990	1992	1979	Medium	wp_aa-10c	BLR CHN DZA IND KAZ MMR MYS PRK SRB SUN VEN VNM	MKB Vympel (Soviet Union); built by Artem, Kiev (ex Plant No. 485; Ukraine after 1991), later also Vympel, Moscow (Russi
+Air-to-air missiles	R-27		R-27ET	26	1990	1992	1980	Medium	wp_aa-10d su_aa-10d	CHN IND SUN VEN VNM	MKB Vympel (Soviet Union); built by Artem, Kiev (ex Plant No. 485; Ukraine after 1991), later also Vympel, Moscow (Russi
+Air-to-air missiles	R-27		R-27R	42	1983	1985	1979	Medium	wp_aa-10a	AZE BGD BGR BLR CHN CSK CUB DDR DZA ERI ETH HUN IDN IND IRN IRQ KAZ MMR MYS PER POL PRK ROU SRB SUN SVK SYR TCD VEN VNM YEM YUG	MKB Vympel (Soviet Union); built by Artem, Kiev (ex Plant No. 485; Ukraine after 1991), later also Vympel, Moscow (Russi
+Air-to-air missiles	R-27		R-27T	84	1983	1985	1980	Medium	wp_aa-10b	AZE CHN DZA IRN KAZ SUN VEN VNM YEM	MKB Vympel (Soviet Union); built by Artem, Kiev (ex Plant No. 485; Ukraine after 1991), later also Vympel, Moscow (Russi
+Air-to-air missiles	R-3		R-3R	4	1967	1969		High	wp_aa-2c	BGR KHM POL SUN VNM	OKB-134 Toropov, later Vympel (Soviet Union); built by Plant No. 43 "Kommunar" Moscow and Plant No. 485 "Artem" Kiev · c
+Air-to-air missiles	R-3		R-3S	19	1960	1962	1959	Medium	wp_aa-2a	AFG BGD BGR CHN CSK CUB DDR DZA EGY FIN HUN IDN IND IRQ MNG POL PRK ROU SDN SOM SUN SYR UGA VNM YMD YUG	OKB-134 Toropov, later Vympel (Soviet Union); built by Plant No. 43 "Kommunar" Moscow and Plant No. 485 "Artem" Kiev; li
+Air-to-air missiles	R-37		R-37	4	1988	1990	1988	Medium	wp_aa-13	SUN	MKB Vympel (Soviet Union); test batches only, built by Vympel's pilot plant, Moscow (inferred), no series production · c
+Air-to-air missiles	R-37		R-37M	15	2014	2018	2011	Medium	su_aa-13 su_aa-13_folding_fin	RUS	GosMKB Vympel, part of KTRV (Russia); built by Tactical Missiles Corporation (KTRV), Korolyov · confidence medium · Sour
+Air-to-air missiles	R-40		R-40R	4	1970	1972	1966	Medium	wp_aa-6a	DZA IRQ LBY SUN SYR	OKB-4 / MKB Molniya, Bisnovat (Soviet Union); built by Kaliningrad Machine-Building Plant (ex Plant No. 455, Moscow Obla
+Air-to-air missiles	R-40		R-40RD	19	1979	1980	1977	Medium	wp_aa-6c	DZA IRQ LBY SUN	MKB Molniya, formerly OKB-4 (Soviet Union); built by Kaliningrad Machine-Building Plant (ex Plant No. 455, Moscow Oblast
+Air-to-air missiles	R-40		R-40T	33	1970	1972	1968	Medium	wp_aa-6b	DZA IRQ LBY SUN SYR	OKB-4 / MKB Molniya, Bisnovat (Soviet Union); built by Kaliningrad Machine-Building Plant (ex Plant No. 455, Moscow Obla
+Air-to-air missiles	R-40		R-40TD	48	1979	1980	1977	Medium	wp_aa-6d	DZA IRQ LBY SUN	MKB Molniya, formerly OKB-4 (Soviet Union); built by Kaliningrad Machine-Building Plant (ex Plant No. 455, Moscow Oblast
+Air-to-air missiles	R-60		R-60	4	1974	1976	1971	High	wp_aa-8a	DDR HUN IND IRQ SUN SYR VNM YMD YUG	OKB-4 / MKB Molniya, Bisnovat (Soviet Union); built by Tbilisi Aviation Plant, Izhevsk Mechanical Plant and Plant No. 43
+Air-to-air missiles	R-60		R-60M	23	1978	1982	1977	Low	wp_aa-8	AFG AGO BGR CSK CUB FIN HUN IND IRN IRQ LBY PER POL PRK ROU SUN SYR YUG	MKB Molniya, formerly OKB-4 (Soviet Union); built by Tbilisi Aviation Plant, Izhevsk Mechanical Plant and Plant No. 43 "
+Air-to-air missiles	R-73		R-73A	4	1984	1986	1979	High	wp_aa-11 su_aa-11	BGD BGR CHN CSK CUB DDR DZA EGY ERI ETH HUN IDN IND IRN KAZ MMR MYS PER POL PRK ROU SUN SVK SYR UGA UZB VEN VNM YEM YUG	MKB Molniya (ex OKB-4), completed by MKB Vympel from 1982 (Soviet Union); built by Plant No. 43 "Kommunar" / Duks Moscow
+Air-to-air missiles	R-77		R-77	4	1994	1996		High	su_aa-12 wp_aa-12 wp_aa-12	CHN DZA EGY IDN IND MYS PER RUS SRB SVK SYR VEN YEM	MKB Vympel (Soviet Union / Russia); built by Artem, Kiev (ex Plant No. 485; pre-series batches to 1991); export RVV-AE b
+Air-to-air missiles	R-77		R-77-1	29	2011	2017		Medium	su_aa-12_1	RUS	GosMKB Vympel, part of KTRV (Russia); built by GosMKB Vympel's own plant, Moscow · Sources: missilery.info R-77-1, ru.wi
+Air-to-air missiles	R-77		R-77M	40	2025	2027	2016	Low	su_aa-12_m	RUS	GosMKB Vympel, part of KTRV (Russia); built by GosMKB Vympel, Moscow (inferred) · confidence low · Sources: missilery.in
+Air-to-air missiles	R-98		R-98MR	4	1975	1977	1970	Medium	wp_aa-3e	SUN	MKB Molniya, formerly OKB-4, Bisnovat (Soviet Union); built by Kaliningrad Machine-Building Plant (ex Plant No. 455, Mos
+Air-to-air missiles	R-98		R-98MT	15	1975	1977	1970	Medium	wp_aa-3f	SUN	MKB Molniya, formerly OKB-4, Bisnovat (Soviet Union); built by Kaliningrad Machine-Building Plant (ex Plant No. 455, Mos
+Air-to-air missiles	R.530		R.530 EM	4	1964	1966	1961	High	fr_r530em	ARG AUS BRA COL EGY FRA ISR JOR LBN LBY MAR PAK VEN ZAF	Engins Matra (France); built by Matra (Salbris) with AD 26 radar seeker by Electronique Marcel Dassault (IR-version seek
+Air-to-air missiles	R.550		R.550 Magic	4	1975	1977	1973	High	fr_r550	ARE ARG AUS ECU EGY FRA GRC IND IRQ JOR KWT LBY MAR PAK SAU ZAF	Matra (France); built by Matra (Salbris) with AD 3601 infrared seeker by SAT and Romeo motor by SNPE/PROTAC; no licence 
+Air-to-air missiles	R.550		R.550 Magic 2	30	1985	1987	1983	Medium	fr_r550_magic_2 fr_r550-2 fr_r550-2	ARE BRA ECU FRA GRC IND MAR PER QAT ROU TWN UKR VEN	Matra (France); built by Matra (Salbris; later Matra BAe Dynamics / MBDA France for support) with AD 3633 seeker by SAT 
+Air-to-air missiles	Red Top		Red Top	4	1964	1966		Medium	lgt_red_top	GBR KWT SAU	de Havilland Propellers, from 1963 Hawker Siddeley Dynamics (United Kingdom); built by Hawker Siddeley Dynamics at Losto
+Air-to-air missiles	Shafrir 2		Shafrir 2	4	1969	1971		Medium	isaf_shafrir_2	ARG CHL COL ECU HND ISR TWN	Rafael Armament Development Authority (Israel); built by Rafael's own production unit (later the MITAL plant), not by Is
+Air-to-air missiles	Skyflash		Skyflash	4	1978	1980		Medium	am_slyflash swe_rb71 mr_viggen_rb71	GBR ITA SAU SWE	Hawker Siddeley Dynamics with Marconi Space and Defence Systems (United Kingdom; on the Raytheon AIM-7E-2 airframe); bui
+Air-to-air missiles	Super 530F		Super 530F	4	1979	1981	1973	High	fr_super-530f	ECU ESP FRA IRQ JOR KWT QAT	Matra (France); built by Matra (Salbris) with Super AD 26 radar seeker by Electronique Marcel Dassault (Electronique Ser
+Air-to-surface missiles	3SM		3SM	4	2035	2037		Medium	knm_3sm_tyrfing	NOR	Norway / Germany
+Air-to-surface missiles	9M114		9M114	4	1976	1978	1972	High	wp_at-6	SUN CSK HUN BGR DDR	Soviet Union / Russia
+Air-to-surface missiles	9M114		9M114 (variant not stated)	19						POL IND KAZ UKR HRV CZE IRN IDN GEO BRA IRQ NGA UGA	
+Air-to-surface missiles	9M17		9M17P	4	1972	1973	1970	Medium	sov_mi24d_9m17p sov_mi8tv_9m17p	SUN CSK DDR HUN POL BGR IRQ LBY SYR PER IND NIC	Soviet Union / Russia
+Air-to-surface missiles	9M17		9M17 (variant not stated)	27						AFG VNM AGO	
+Air-to-surface missiles	ADM-160		ADM-160B	4	2009	2010	2006	Medium	usn_adm-160b	USA	United States
+Air-to-surface missiles	AGM-114		AGM-114B	4	1986	1988	1984	Medium	usa_agm-114b_zz	USA	United States
+Air-to-surface missiles	AGM-114		AGM-114K	15	1994	1996	1993	Medium	usa_agm-114k_hh usa_agm-114k uav_agm-114k	USA	United States
+Air-to-surface missiles	AGM-114		AGM-114L	28	1998	2000	1994	High	usa_agm-114l_mm	USA GBR ARE ISR KWT IND UKR	United States
+Air-to-surface missiles	AGM-114		AGM-114M	45	2000	2002		High	usa_agm-114m_bf usa_agm-114m_bf spa_agm-114m	USA JPN IRQ ESP	United States
+Air-to-surface missiles	AGM-114		AGM-114R	61	2012	2014	2009	Medium	usa_agm-114r_mp usa_agm-114r_mp	USA THA	United States
+Air-to-surface missiles	AGM-114		AGM-114R2	74	2015	2017		Low	usa_agm-114r2_hob	USA GBR AUS	United States
+Air-to-surface missiles	AGM-114		AGM-114 (variant not stated)	87						ISR ARE SAU TWN EGY GRC NLD NOR TUR SGP AUS LBN FRA IRQ JOR KOR HRV IDN TUN QAT ITA BHR CZE POL MAR	
+Air-to-surface missiles	AGM-12		AGM-12B	4	1960	1962	1959	Medium	usn_agm-12b	USA TUR DNK GBR NOR TWN ISR KOR	United States
+Air-to-surface missiles	AGM-122		AGM-122A	4	1986	1988	1981	High	usn_agm-122a	USA	United States
+Air-to-surface missiles	AGM-123		AGM-123	4	1985	1987	1984	Medium	usn_agm-123	USA	United States
+Air-to-surface missiles	AGM-142		AGM-142E	4	2006	2008	2005	Medium	raaf_agm-142e	AUS	Israel
+Air-to-surface missiles	AGM-142		AGM-142 (variant not stated)	15						ISR USA KOR TUR IND	
+Air-to-surface missiles	AGM-154		AGM-154C	4	2005	2007		High	usn_agm-154c raaf_agm-154c	USA AUS CAN	United States
+Air-to-surface missiles	AGM-154		AGM-154C-1	18	2016	2018		High	raaf_agm-154c-1	USA SAU AUS	United States
+Air-to-surface missiles	AGM-154		AGM-154 (variant not stated)	31						TUR POL SGP GRC FIN QAT	
+Air-to-surface missiles	AGM-158		AGM-158A	4	2003	2005	1999	High	raaf_agm-158a	USA AUS POL FIN	United States
+Air-to-surface missiles	AGM-158		AGM-158B	18	2014	2018		High		USA POL AUS	United States
+Air-to-surface missiles	AGM-158		AGM-158B-2	30	2024	2026	2022	Medium	usn_agm-158b-2	USA JPN NLD	United States
+Air-to-surface missiles	AGM-158		AGM-158C	43	2018	2019		High		USA AUS	United States
+Air-to-surface missiles	AGM-158		AGM-158C-3	54	2027	2029	2026	Medium	usn_agm-158c-3	USA	United States
+Air-to-surface missiles	AGM-45		AGM-45A	4	1964	1966	1962	Medium	usn_agm-45	USA ISR IRN GBR	United States
+Air-to-surface missiles	AGM-45		AGM-45B	18	1973	1975		Low		USA	United States
+Air-to-surface missiles	AGM-65		AGM-65A	4	1972	1974		High	mr_gripen_rb75	USA SWE	United States
+Air-to-surface missiles	AGM-65		AGM-65B	16	1975	1977		Medium	usn_agm-65b	USA	United States
+Air-to-surface missiles	AGM-65		AGM-65D	27	1983	1986	1977	High	usaf_agm-65d usn_agm-65d usn_agm-65d	USA	United States
+Air-to-surface missiles	AGM-65		AGM-65D-2	40	2007	2009		Low	usaf_agm-65d2	USA	United States
+Air-to-surface missiles	AGM-65		AGM-65E	51	1985	1987		Medium	usmc_agm-65e usn_agm-65e	USA	United States
+Air-to-surface missiles	AGM-65		AGM-65F	63	1991	1993	1989	High	usn_agm-65f usn_agm-65f spa_agm-65f	USA ESP JPN	United States
+Air-to-surface missiles	AGM-65		AGM-65G	78	1989	1991	1988	High	usaf_agm-65g	USA ESP	United States
+Air-to-surface missiles	AGM-65		AGM-65G-2	90	1999	2001		Medium	usaf_agm-65g2	USA	United States
+Air-to-surface missiles	AGM-65		RB 75T	101	1989	1991		High	mr_viggen_rb75t	SWE	United States
+Air-to-surface missiles	AGM-65		AGM-65 (variant not stated)	112						IRN ISR SAU KEN EGY JOR KOR THA TWN SGP CHE GRC MAR YUG DEU NZL PAK IDN BHR DNK KWT PRT TUR ITA MYS BEL NLD GBR CAN ARE OMN POL CHL HUN IRQ PER PHL QAT	
+Air-to-surface missiles	AGM-78		AGM-78D	4	1973	1975		Medium	usn_agm-78	USA	United States
+Air-to-surface missiles	AGM-78		AGM-78 (variant not stated)	15						ISR	
+Air-to-surface missiles	AGM-84		AGM-84A	4	1979	1981	1972	Medium	usn_agm-84a	USA GBR AUS THA ESP PAK	United States
+Air-to-surface missiles	AGM-84		AGM-84C	20	1982	1984		Medium	usn_agm-84c	USA	United States
+Air-to-surface missiles	AGM-84		AGM-84D	31	1985	1987		Medium	usn_agm-84d	USA JPN SGP KWT MYS TWN EGY OMN	United States
+Air-to-surface missiles	AGM-84		AGM-84H	49	1998	2000	1997	High		USA KOR TUR SAU	United States
+Air-to-surface missiles	AGM-84		AGM-84 (variant not stated)	62						ARE CHL IND BRA	
+Air-to-surface missiles	AGM-86		AGM-86C	4	1986	1993		Medium	usaf_agm-86c	USA	United States
+Air-to-surface missiles	AGM-88		AGM-88A	4	1983	1985	1975	High	usn_agm-88a	USA	United States
+Air-to-surface missiles	AGM-88		AGM-88B (variant not stated)	15						DEU ITA ESP TUR KOR GRC ARE MAR SAU UKR	
+Air-to-surface missiles	AGM-88		AGM-88B Block II	34	1987	1989		Medium	usn_agm-88b	USA	United States
+Air-to-surface missiles	AGM-88		AGM-88B Block IIIA	45	1999	2001		Medium	usn_agm-88b_blk3a	USA	United States
+Air-to-surface missiles	AGM-88		AGM-88C	56	1993	1995	1991	Medium	usn_agm-88c	USA	United States
+Air-to-surface missiles	AGM-88		AGM-88C Block V	67	2000	2002	1998	Medium	usn_agm-88c_blk5	USA	United States
+Air-to-surface missiles	AGM-88		AGM-88E	78	2012	2014	2007	High	usn_agm-88e usn_agm-88e	USA AUS ITA DEU	United States / Italy
+Air-to-surface missiles	AGM-88		AGM-88F	93	2013	2015	2012	Medium		USA TWN BHR QAT	United States
+Air-to-surface missiles	AGM-88		AGM-88G	106	2026	2028	2021	Medium	usn_agm-88g	USA	United States
+Air-to-surface missiles	AJ.168		AJ.168	4	1972	1974		Medium	tsr_martel_aj168	GBR	United Kingdom
+Air-to-surface missiles	AKF-98		AKF-98	4	2022	2024		Low	plaaf_akf-98	CHN	China
+Air-to-surface missiles	AKF-98		AKF-98A	15	2022	2024		Low	plaaf_akf-98a	CHN	China
+Air-to-surface missiles	AM-39		AM-39 B1	4	1979	1981	1976	High	fr_am-39	FRA	France
+Air-to-surface missiles	AM-39		AM-39 B2M1	15	1992	1994		Low	fr_am-39_blk2_mod1 fr_am-39_b2	FRA	France
+Air-to-surface missiles	AM-39		AM-39 B2M2	27	2012	2013	2012	Medium	fr_am-39_blk2_mod2	FRA	France
+Air-to-surface missiles	AM-39		AM-39 (variant not stated)	38						IRQ PAK LBY ARG EGY ARE QAT KWT PER SAU VEN BRA CHL GRC	
+Air-to-surface missiles	AS.11		AS.11	4	1956	1958	1956	Medium	fr_as11 fr_as11 gre_as11	FRA USA ESP ARG GBR TUR IND IRQ KWT GRC LBN	France
+Air-to-surface missiles	AS.12		AS.12	4	1960	1962	1957	Medium	fr_as12 fr_as12 gre_as12	FRA ESP NLD GBR ITA ARG TUR IRQ NZL KWT GRC KOR IRN VEN LBN	France
+Air-to-surface missiles	AS.34		AS.34 Kormoran	4	1977	1979	1969	Medium	am_as34	DEU ITA	Germany
+Air-to-surface missiles	AS.34		AS.34 Kormoran 2	16	1991	1993	1986	Medium	am_as34_2	DEU	Germany
+Air-to-surface missiles	AS.37		AS.37	4	1972	1974	1967	Medium	tsr_martel_as37	FRA GBR	France
+Air-to-surface missiles	ASM-1		ASM-1	4	1980	1982	1977	Medium	jasdf_asm-1	JPN	Japan
+Air-to-surface missiles	BGM-71		BGM-71A	4	1970	1972		High	usa_bgm-71a usa_bgm-71a	USA IRN KOR ISR JOR	United States
+Air-to-surface missiles	BGM-71		BGM-71C	20	1981	1983		Medium	usa_bgm-71c	USA KEN GBR JPN PAK SWE BEL SGP	United States
+Air-to-surface missiles	BGM-71		BGM-71D	38	1983	1985	1981	High	usa_bgm-71d	USA THA DNK ITA SAU TUR TWN BHR	United States
+Air-to-surface missiles	Brimstone		Brimstone	4	2005	2005	1999	High	mr_gripen_brimstone	GBR SWE SAU QAT	United Kingdom
+Air-to-surface missiles	Brimstone		Brimstone-2	18	2016	2018	2013	High		GBR DEU	United Kingdom
+Air-to-surface missiles	BRM-90		BRM-90A	4	2012	2014		Low	plaaf_hs-90a		China
+Air-to-surface missiles	CJ-20		CJ-20	4	2012	2014		Low	plaaf_cj-20	CHN	China
+Air-to-surface missiles	Gabriel 3AS		Gabriel 3AS	4	1982	1984	1978	Low	is_gabriel_3as	ISR	Israel
+Air-to-surface missiles	JL-1		JL-1	4	2024	2026	2016	Medium	plaaf_jl-1	CHN	China
+Air-to-surface missiles	JSM		JSM	4	2025	2027	2015	High	usn_jsm	NOR AUS	Norway
+Air-to-surface missiles	JSM		JSM LAND	16	2025	2027	2015	High	usn_jsm_land	NOR	Norway
+Air-to-surface missiles	JSM		JSM (variant not stated)	27						JPN	
+Air-to-surface missiles	K-10		K-10S	4	1961	1963	1958	Medium	wp_as-2	SUN	Soviet Union / Russia
+Air-to-surface missiles	K-10		K-10SP	15	1979	1981	1976	Medium	wp_as-2b	SUN	Soviet Union / Russia
+Air-to-surface missiles	KD-63		KD-63	4	2004	2006		Medium	plaaf_kd-63	CHN	China
+Air-to-surface missiles	KD-63		KD-63B	15	2013	2015		Low	plaaf_kd-63b	CHN	China
+Air-to-surface missiles	KD-63		KD-63C	26	2024	2026		Low	plaaf_kd-63c	CHN	China
+Air-to-surface missiles	KD-88		KD-88	4	2006	2008		Medium	plaaf_kd-88	CHN	China
+Air-to-surface missiles	KD-88		KD-88A	15	2017	2019	2016	Low	plaaf_kd-88a	CHN	China
+Air-to-surface missiles	KEPD-350		KEPD 350	4	2005	2007	2002	Medium	mr_gripen_kepd350 spa_kepd-350	DEU ESP SWE	Germany / Sweden
+Air-to-surface missiles	KEPD-350		KEPD-350 (variant not stated)	18						KOR	
+Air-to-surface missiles	Kh-22		Kh-22P	4	1976	1978	1963	Medium	wp_as-4c	SUN	Soviet Union / Russia
+Air-to-surface missiles	Kh-22		Kh-22PG	15	1968	1970	1963	Medium	wp_as-4	SUN UKR	Soviet Union / Russia
+Air-to-surface missiles	Kh-22		Kh-22PSI	27	1971	1973	1963	Medium	wp_as-4b	SUN	Soviet Union / Russia
+Air-to-surface missiles	Kh-23		Kh-23	4	1973	1975	1968	Medium	wp_as-7	SUN CSK	Soviet Union / Russia
+Air-to-surface missiles	Kh-23		Kh-23 (variant not stated)	16						BGR IRQ DDR ROU VNM HUN IND POL YUG	
+Air-to-surface missiles	Kh-25		Kh-25	4	1975	1977	1974	Medium	wp_as-10	SUN	Soviet Union / Russia
+Air-to-surface missiles	Kh-25		Kh-25M (variant not stated)	15						VNM CSK IRQ POL BGR DDR HUN ROU AFG SYR PRK IND LBY BLR IRN KAZ UKR PER ETH	
+Air-to-surface missiles	Kh-25		Kh-25MP	43	1980	1982	1975	Medium	wp_as-12	SUN	Soviet Union / Russia
+Air-to-surface missiles	Kh-26		Kh-26	4	1969	1971	1964	Medium	wp_as-6	SUN	Soviet Union / Russia
+Air-to-surface missiles	Kh-29		Kh-29L	4	1980	1982	1976	Medium	wp_as-14a	SUN BLR	Soviet Union / Russia
+Air-to-surface missiles	Kh-29		Kh-29T	16	1980	1982	1976	Medium	wp_as-14b	SUN	Soviet Union / Russia
+Air-to-surface missiles	Kh-29		Kh-29TE	27	1997	1999		Low	plaaf_kh-29te	CHN	Russia
+Air-to-surface missiles	Kh-29		Kh-29 (variant not stated)	38						HUN BGR CSK POL DDR IRQ LBY SYR IRN GEO UKR PER KAZ ETH IND VNM YEM MYS DZA VEN IDN SRB	
+Air-to-surface missiles	Kh-31		Kh-31A	4	1989	1991		High	su_as-17 wp_as-17b	SUN EGY	Soviet Union / Russia
+Air-to-surface missiles	Kh-31		Kh-31M	17	2015	2017		Low		RUS	Russia
+Air-to-surface missiles	Kh-31		Kh-31P	27	1988	1990	1982	Medium	su_as-17a wp_as-17a	SUN	Soviet Union / Russia
+Air-to-surface missiles	Kh-31		Kh-31 (variant not stated)	39						IND CHN YEM VNM DZA MYS VEN SYR IDN UGA SRB	
+Air-to-surface missiles	Kh-35		Kh-35	4	2015	2017	1985	Low	su_as-20 su_kh-35 wp_as-20	RUS	Soviet Union / Russia
+Air-to-surface missiles	Kh-35		Kh-35 (variant not stated)	17						IND TKM EGY	
+Air-to-surface missiles	Kh-38		Kh-38ME	4	2015	2017	2010	Low	su_kh-38	RUS	Soviet Union / Russia
+Air-to-surface missiles	Kh-41		Kh-41	4	1992	1994		Low	wp_as-27		Soviet Union / Russia
+Air-to-surface missiles	Kh-58		Kh-58	4	1980	1982	1974	Medium	wp_as-11 wp_as-11a	SUN CSK IRQ BLR IRN KAZ UKR UZB	Soviet Union / Russia
+Air-to-surface missiles	Kh-58		Kh-58U	23	1991	1993		Medium		SUN PER	Soviet Union / Russia
+Air-to-surface missiles	Kh-59		Kh-59	4	1984	1986	1975	Medium	wp_as-13	SUN	Soviet Union / Russia
+Air-to-surface missiles	Kh-59		Kh-59M	15	1988	1990		Low	su_as-18	SUN UKR IDN	Soviet Union / Russia
+Air-to-surface missiles	Kh-59		Kh-59ME	28	2001	2003		Medium		IND CHN MYS VEN	Russia
+Air-to-surface missiles	Kh-59		Kh-59MK	41	2008	2010		Medium		CHN VNM	Russia
+Air-to-surface missiles	Kh-59		Kh-59 (variant not stated)	52						DZA	
+Air-to-surface missiles	Kh-66		Kh-66	4	1968	1970	1967	Medium	wp_kh-66	SUN	Soviet Union / Russia
+Air-to-surface missiles	KS-1		KS-1 Komet	4	1953	1955	1952	Medium	sov_tu4ks_ks1	SUN IDN EGY	Soviet Union / Russia
+Air-to-surface missiles	LD-8		LD-8A	4	2024	2026		Low	plaaf_ld-8a plaaf_ld-8a_s		China
+Air-to-surface missiles	M282		M282	4	2018	2020	2012	Low	usa_apkws_2_m282	USA	United States
+Air-to-surface missiles	Marte		Marte MK 2/S	4	2007	2008	2005	High	mm_marte it_marte_mk2 it_marte_mk2	ITA	Italy
+Air-to-surface missiles	Marte		Marte-1	17	1977	1979		Medium		ITA VEN	Italy
+Air-to-surface missiles	Marte		MBDA Marte ER	28	2023	2025	2018	Medium		QAT	Italy
+Air-to-surface missiles	Penguin		Penguin Mk 2	4	1980	1982		Medium	knm_penguin_mk2	NOR	Norway
+Air-to-surface missiles	Penguin		Penguin Mk 2 Mod 7	15	1993	1995	1990	Medium	spa_agm-119b usn_agm-119_air	USA GRC AUS TUR ESP BRA NZL	Norway
+Air-to-surface missiles	RB 04		RB 04C	4	1961	1963	1955	Medium	swe_rb04c	SWE	Sweden
+Air-to-surface missiles	RB 04		RB 04D	15	1969	1971		Low	swe_rb04d	SWE	Sweden
+Air-to-surface missiles	RB 04		RB 04E	26	1975	1977		Medium	mr_viggen_rb04e	SWE	Sweden
+Air-to-surface missiles	RB 05		RB 05A	4	1972	1974		Medium	mr_viggen_rb05a	SWE	Sweden
+Air-to-surface missiles	RB 15		RB 15F	4	1989	1991		Medium	mr_gripen_rb15f mr_viggen_rb15f	SWE THA	Sweden
+Air-to-surface missiles	RB 15		RBS 15 Mk4	17	2026	2028		Low	mr_gripen_e_rbs15mk4	SWE	Sweden
+Air-to-surface missiles	Sea Eagle		Sea Eagle	4	1985	1987	1979	High	tsr_sea_eagle	GBR	United Kingdom
+Air-to-surface missiles	Sea Eagle		Sea Eagle (variant not stated)	15						IND SAU	
+Air-to-surface missiles	Sea Killer		Sea Killer MK 2	4	1977	1979		Medium	it_seakiller_2	IRN ITA	Italy
+Air-to-surface missiles	Sea Skua		Sea Skua	4	1982	1984	1979	High	rn_sea_skua rn_sea_skua rn_sea_skua	GBR	United Kingdom
+Air-to-surface missiles	Sea Skua		Sea Skua (variant not stated)	17						BRA TUR DEU KOR MYS	
+Air-to-surface missiles	WZ-8		WZ-8 Recon Drone	4	2019	2021	2015	Medium	plaaf_wz-8	CHN	China
+Air-to-surface missiles	YJ-1		YJ-1	4	1983	1985	1983	Medium	pla_yj-1		China
+Air-to-surface missiles	YJ-12		YJ-12	4	2013	2015	2009	Medium	plaaf_yj-12	CHN	China
+Air-to-surface missiles	YJ-15		YJ-15	4	2025	2027		Low	plan_yj-15	CHN	China
+Air-to-surface missiles	YJ-21		YJ-21	4	2025	2027	2024	Low	plaaf_yj-21	CHN	China
+Air-to-surface missiles	YJ-6		YJ-6	4	1987	1989	1982	Medium	pla_yj-6	CHN IRQ	China
+Air-to-surface missiles	YJ-83		YJ-83KH	4	2017	2019		Low	plan_yj-83kh	CHN	China
+Air-to-surface missiles	YJ-83		YJ-83 (variant not stated)	15						PAK MMR	
+Air-to-surface missiles	YJ-9		YJ-9	4	2016	2018		Low	plan_yj-9	CHN	China
+Air-to-surface missiles	YJ-9		YJ-9E	15	2016	2018		Medium		ZMB	China
+Air-to-surface missiles	YJ-91		YJ-91 (L-111)	4	2007	2009		Low	plaaf_yj-91_l111	CHN	China
+Air-to-surface missiles	YJ-91		YJ-91 (L-112)	15	2007	2009		Low	plaaf_yj-91_l112	CHN	China
+Air-to-surface missiles	YJ-91		YJ-91 (L-113)	26	2007	2009		Low	plaaf_yj-91_l113	CHN	China
+Air-to-surface missiles	YJ-91		YJ-91A	37	2007	2009		Low	plaaf_yj-91a	CHN	China
+Air-to-surface missiles	YJ-98		YJ-98	4	2022	2024		Low	plaaf_yj-98		China
+Bombs	100 kg bomb		100 kg bomb	4				Medium	swe_ls_bomb100	SWE	Sweden
+Bombs	1000 lb MC Mk 13		1000 lb MC Mk 13	4	1970	1972		Low	rn_mk13_1000lb	GBR ARG AUS CHE CHL IND IRN IRQ JOR KWT PER SAU SGP CAN	United Kingdom
+Bombs	1000 lb Paveway II		1000 lb Paveway II	4	1978	1980		Medium	rn_cp123	GBR	United Kingdom
+Bombs	250 kg bomb		250 kg bomb	4	1950	1952		Medium	swe_ls_bomb250	SWE	Sweden
+Bombs	500 kg bomb		500 kg bomb	4	1956	1958		Medium	swe_ls_bomb500	SWE	Sweden
+Bombs	600 kg bomb		600 kg bomb	4	1950	1952		Medium	swe_ls_bomb600	SWE	Sweden
+Bombs	AGM-62		AGM-62A	4	1967	1969	1963	High	usn_walleye	USA ISR	United States
+Bombs	AGM-62		AGM-62B	16	1974	1976	1972	Medium	usn_walleye2	USA ISR CAN AUS ESP	United States
+Bombs	AGM-62		AGM-62E	31	1975	1977		Medium	usn_agm-62e	USA	United States
+Bombs	BBM2		BBM2	4	2016	2018		Low	plaaf_bbm2	CHN	China
+Bombs	BK 90		BK 90	4	1997	1999	1991	Medium	mr_viggen_bk90 mr_gripen_bk90	SWE	Sweden
+Bombs	BL755		BL755	4	1972	1974	1970	High	raf_bl755	GBR AUS CAN CHE IRN KOR SAU	United Kingdom
+Bombs	BME-330		BME-330	4	1990	1992	1989	Medium	spa_bme-330	ESP	Spain
+Bombs	BMEP-330		BMEP-330	4	1990	1992		Low	spa_bmep-330	ESP	Spain
+Bombs	BR-125		BR-125	4	1978	1980		Low	spa_br-125	ARG ESP	Spain
+Bombs	BR-250		BR-250	4	1978	1980		Low	spa_br-250	ESP ARG	Spain
+Bombs	BR-500		BR-500	4	1982	1984		Low	spa_br-500	ESP ARG	Spain
+Bombs	BRP-250		BRP-250	4	1978	1980		Low	spa_brp-250	ESP ARG	Spain
+Bombs	BRPS-250		BRPS-250	4	2000	2002		Low	spa_brps-250	ESP	Spain
+Bombs	BRPS-500		BRPS-500	4				Low	spa_brps-500	ESP	Spain
+Bombs	CBU-100		CBU-100	4	1968	1970	1966	Medium	usn_rockeye	USA AUS GRC ISR NZL NOR ESP CHL JPN CAN ITA KOR ARG	United States
+Bombs	CBU-24		CBU-24	4	1966	1967	1965	Medium	usaf_cbu-24	USA JPN	United States
+Bombs	FAB-1500		FAB-1500 M-54	4	1954	1956		Medium	wp_fab-1500_m54	SUN CHN POL PRK CSK EGY DDR DZA VNM IRQ LBY	Soviet Union / Russia
+Bombs	FAB-250		FAB-250 M-62	4	1962	1964	1957	Medium	wp_fab-250	SUN BGR CHN CSK CUB DDR EGY HUN IDN IRQ POL PRK ROU SYR DZA VNM PAK IND LBY SDN IRN	Soviet Union / Russia
+Bombs	FAB-3000		FAB-3000 M-54	4	1954	1956		High	wp_fab-3000_m54	SUN CHN	Soviet Union / Russia
+Bombs	FAB-500		FAB-500 M-54	4	1954	1956		High	wp_fab-500_m54	SUN CHN POL PRK CSK EGY DDR IRQ DZA VNM LBY	Soviet Union / Russia
+Bombs	FAB-500		FAB-500 M-62	25	1962	1964		High	wp_fab-500	SUN DDR EGY POL CUB PRK SYR CSK VNM IRQ IND DZA YMD LBY CHN	Soviet Union / Russia
+Bombs	FAB-9000		FAB-9000 M-54	4	1954	1956		High	wp_fab-9000_m54	SUN EGY IRQ LBY	Soviet Union / Russia
+Bombs	GB-1000		GB-1000	4	2012	2014		Low	plaaf_gb-1000	CHN	China
+Bombs	GB-250		GB-250	4	2012	2014		Low	plaaf_gb-250	CHN	China
+Bombs	GB-3		GB-3	4	2012	2014		Low	plaaf_gb-3	CHN	China
+Bombs	GB-500		GB-500	4	2017	2019		Medium	plaaf_gb-500	CHN	China
+Bombs	GBU-10		GBU-10/B	4	1976	1978	1974	Medium	usn_gbu-10	USA AUS GRC KOR	United States
+Bombs	GBU-12		GBU-12/B	4	1976	1978	1974	Medium	usn_gbu-12 fr_gbu-12	USA FRA AUS PER CAN IND ESP GRC ARE ITA SWE	United States
+Bombs	GBU-12		GBU-12D	26	1976	1978	1974	Medium	usn_gbu-12d usn_gbu-12d uav_gbu-12d	USA USA KOR CHL AUS JPN	United States
+Bombs	GBU-15		GBU-15	4	1985	1987	1975	Medium	usaf_gbu-15	USA	United States
+Bombs	GBU-15		GBU-15 (variant not stated)	15						AUS ISR	
+Bombs	GBU-16		GBU-16/B	4	1976	1978	1974	Medium	usn_gbu-16	USA AUS NZL CAN ITA ESP	United States
+Bombs	GBU-2		GBU-2	4	1968	1970	1965	Low	usaf_gbu-2	USA IRN	United States
+Bombs	GBU-24		GBU-24	4	1983	1985		Medium	usn_gbu-24 usn_gbu-24 fr_gbu-24	USA FRA AUS ITA IND GRC CHL EGY QAT HRV ARE IDN SRB	United States
+Bombs	GBU-31		GBU-31(V)1	4	1998	2001	1996	Medium	usn_gbu-31v1	USA CHL AUS KOR	United States
+Bombs	GBU-31		GBU-31(V)4	18	1999	2001	1996	Medium	usn_gbu-31v4	USA AUS	United States
+Bombs	GBU-32		GBU-32(V)2	4	2002	2004	1998	Medium	usn_gbu-32v2	USA CHL AUS JPN	United States
+Bombs	GBU-39		GBU-39	4	2006	2008	2003	Medium	usn_gbu-39 mr_gripen_gbu39	USA SWE AUS ISR NLD NOR ARE ITA DNK SAU KOR BEL JPN SGP UKR BGR	United States
+Bombs	GBU-49		GBU-49	4	2007	2009		Medium	uav_gbu-49 mr_gripen_gbu49 fr_gbu-49	FRA SWE USA	United States
+Bombs	GBU-53		GBU-53	4	2020	2022	2010	Medium	usn_gbu-53	USA JPN AUS KOR	United States
+Bombs	GBU-75		GBU-75	4	2026	2028	2026	High	usn_gbu-75_jdam_lr	USA	United States
+Bombs	KAB-1500		KAB-1500Kr	4	1996	1998		Medium	su_kab-1500kr plaaf_kab-1500kr	RUS CHN	Soviet Union / Russia
+Bombs	KAB-500		KAB-500/1500 (variant not stated)	4						ETH IND LBY MYS SYR UGA VEN VNM	
+Bombs	KAB-500		KAB-500L	21	1976	1979	1974	Medium	wp_kab-500l	SUN	Soviet Union / Russia
+Bombs	KB 44		KB 44	4	1984	1986	1978	Medium	am_kb44	DEU ITA	Germany
+Bombs	LS-6		LS-6 500kg (ER)	4	2014	2016	2005	Low	plaaf_ls-6_500_zc	CHN SRB	China
+Bombs	LS-6		LS-6/250	16	2019	2021	2006	Low	plaaf_ls-6_250	CHN	China
+Bombs	LS-6		LS-6/500	27	2010	2012	2006	Medium	plaaf_ls-6_500	PAK ZMB CHN	China
+Bombs	m-71		m/71	4	1971	1973		Low	mr_viggen_m71	SWE	Sweden
+Bombs	M117		M117	4	1955	1957	1953	Medium	usaf_m117	USA AUS ISR PAK TWN CAN IRN KOR MAR THA SAU JOR BRA MYS VNM CHL JPN CHE IDN MEX SDN TUN	United States
+Bombs	M118		M118	4	1955	1957		Low	usaf_m118	USA KOR	United States
+Bombs	MK 81		MK 81	4	1955	1957	1950	Medium	usn_mk-81	USA ITA RVN BRA AUS IDN PHL ARG THA	United States
+Bombs	MK 82		MK 82	4	1955	1957	1950	Medium	usn_mk-82 usn_mk-82	USA AUS CAN FRA GRC NLD JPN ARG PRT RVN CHE ITA ESP IRN KOR PHL TUR TWN GBR MAR NOR NZL THA ISR PER SAU JOR BRA MYS VNM CHL IDN MEX SDN TUN ARE QAT	United States
+Bombs	MK 82		MK 82 AIR	52	1982	1983	1972	Medium	usn_bsu-49	USA	United States
+Bombs	MK 82		MK 82 Snakeye	63	1964	1966		Medium	usn_mk-82_snakeye	USA ARG AUS ISR PER GBR KOR NZL CHL ESP IDN ITA CAN	United States
+Bombs	MK 83		MK 83	4	1955	1957	1952	Medium	usn_mk-83 usn_mk-83	USA GRC RVN ITA ESP ARG NZL AUS ISR NOR CAN CHL IDN JPN ARE KOR	United States
+Bombs	MK 84		MK 84	4	1955	1957	1952	Medium	usn_mk-84 usn_mk-84	USA AUS CAN FRA GRC NLD JPN ARG PRT RVN IND ESP ARE	United States
+Bombs	OFAB-100		OFAB-100-120	4	1961	1963	1960	Medium	wp_fab-100	SUN RUS DDR EGY POL SYR CUB PRK DZA VNM YMD CHN	Soviet Union / Russia
+Bombs	OFAB-250		OFAB-250-270	4	1959	1961		Low	sov_il102_fab250	SUN RUS SYR	Soviet Union / Russia
+Bombs	RBK-250		RBK-250	4	1960	1962		Low	wp_rbk-250	SUN BGR CUB ETH HRV HUN LBY MDA MOZ PER SVK SYR UKR CSK POL EGY IRQ IND DZA PRK DDR CHN	Soviet Union / Russia
+Bombs	RBK-500		RBK-500	4	1987	1989		Medium	wp_rbk-500	SUN CSK	Soviet Union / Russia
+Bombs	Red Beard		Red Beard	4	1961	1963	1956	Medium	tsr_red_beard	GBR	United Kingdom
+Bombs	SAMP Type 21		SAMP Type 21	4	1970	1972		Low	fr_samp_t21	FRA GBR ESP GRC ZAF KWT LBY ECU CHL IRQ JOR QAT PER EGY	France
+Bombs	SAMP Type 25		SAMP Type 25	4	1970	1972		Low	fr_samp_t25	FRA GBR ESP GRC ZAF KWT LBY ECU ARG IRQ JOR QAT PER EGY IND HRV ARE IDN SRB	France
+Bombs	sb m-47		sb m/47	4	1947	1949		Medium	swe_sb47	SWE	Sweden
+Bombs	sb m-61		sb m/61	4	1961	1963		Medium	swe_sb61	SWE	Sweden
+Bombs	STABO		STABO	4	1987	1989	1978	Medium	am_stabo	DEU ITA	Germany
+Bombs	Suicide bomb		Suicide bomb	4					suicide_bomb		
+Bombs	Type 100		Type 100-2	4	1979	1981	1967	Low	pla_type-2	CHN PRK PAK	China
+Bombs	Type 250		Type 250-3	4	1993	1995		Low	pla_type-3-250	CHN PAK PRK	China
+Bombs	Type 500		Type 500-2	4	1979	1981	1967	Low	plaaf_500-ⅱ	CHN	China
+Bombs	Type 500		Type 500-3	15	1993	1995		Low	plaaf_500-ⅲ pla_type-3-500	CHN CHN	China
+Bombs	WE.177		WE.177A	4	1969	1971		Medium	tsr_we177a	GBR	United Kingdom
+Bombs	WE.177		WE.177B	15	1966	1968		High	tsr_we177b	GBR	United Kingdom
+Bombs	WE.177		WE.177C	26	1973	1977		Medium	tsr_we177c	GBR	United Kingdom
+Pods and racks	Fuel tanks		1817 l. Droptank	4	1982	1984		Medium	rcaf_cf-18_tank_1820	CAN	Brunswick Corp. Defense Division with McDonnell Douglas (USA), 480 US gal composite tank; built by Brunswick (USA) and E
+Pods and racks	Fuel tanks		750L Fuel Tank	15	1980	1982	1978	Medium	plaaf_750l_fueltank	CHN	Chengdu Aircraft Factory 132 (China), J-7II / J-7E 720 L (about 740 L) centreline tank; the game puts it only on the J-7
+Pods and racks	Fuel tanks		760 l. Droptank	26	1955	1957		Medium	pla_fueltank760	SUN BGR POL CSK ROU SYR DDR HUN IRQ CUB EGY IDN PRK CHN PAK VNM SDN IRN	Mikoyan-Gurevich OKB-155 (USSR, inferred: MiG-19 tank); built in China by Shenyang Factory 112 (probable) and Changjiang
+Pods and racks	Fuel tanks		800 l. Droptank	54	2003	2005		Medium	plaaf_800l_fueltank_j-10	CHN	Designer not found (J-10 by 611 Institute / Chengdu); built by AVIC Jianghang, Hefei (China, inferred) · confidence low 
+Pods and racks	Fuel tanks		800 l. Droptank (J-8F finish)	65	1981	1983		Low	plaaf_800l_fueltank_new	CHN	Designer not found (Chinese standard tank FYX-800, HB 6210-1989); built by AVIC Jianghang, Hefei (China, inferred) · con
+Pods and racks	Fuel tanks		800 l. Droptank (J-8I finish)	76	1981	1983		Low	plaaf_800l_fueltank	CHN	Designer not found (Chinese standard tank FYX-800, HB 6210-1989); built by AVIC Jianghang, Hefei (China, inferred) · con
+Pods and racks	Fuel tanks		1400L Fuel Tank	87	1995	1997		Low	plaaf_1400l_fueltank plaaf_1400l_fueltank_new	CHN CHN	Designer not found (Chinese standard tank FYX-1400, HB 6118-1987); built by AVIC Jianghang, Hefei (China, inferred) · co
+Pods and racks	Fuel tanks		1600 l. Droptank	100	2003	2005		Medium	plaaf_1600l_fueltank_j-10	CHN	Designer not found (611 Institute or AVIC Jianghang); built by AVIC Jianghang, Hefei (China, inferred) · confidence low 
+Pods and racks	Fuel tanks		1170 l. Droptank	111	1973	1975		Medium	fr_tank_1170_f1	AUS CHE PER ARG FRA ESP GRC ZAF KWT LBY ECU CHL IRQ JOR QAT	Dassault Aviation (France, inferred), RP35 tank; built by SECAN (Chausson group), later AEds, now Aresia (France) · conf
+Pods and racks	Fuel tanks		851L	136	1956	1958		Medium	gre_tank_225	GRC	Republic Aviation (USA), F-84F / RF-84F 230 US gal outboard tank (Type I, P/N RAC-00500; the game puts it on F-84F and R
+Pods and racks	Fuel tanks		1100L	147	1975	1977		Medium	gre_tank_300	GRC	Douglas Aircraft (USA), Aero 1D 300 US gal family; built by Sargent-Fletcher (USA, inferred) · Sources: tailspintopics.b
+Pods and racks	Fuel tanks		1700L	158	1957	1959		Low	gre_tank_450	GRC	Republic Aviation (USA, inferred: F-84F 450 US gal tank); builder not found · confidence low · Sources: britmodeller.com
+Pods and racks	Fuel tanks		455 l. Droptank	169	1955	1957		High	hun_tank_100	GBR IND IRQ CHE JOR KWT CHL SGP	Bristol Aeroplane Co. Plastics Department (UK, probable), fitted by Hawker; built by Bristol Aeroplane Co. (UK) · confid
+Pods and racks	Fuel tanks		1045 l. Droptank	187	1960	1962	1958	High	hun_tank_230	GBR JOR IRQ KWT IND CHL SGP CHE	Hawker Aircraft Ltd (UK); built by Hawker · Sources: gruppofalchi.com, archive.org, radfanhunters.co.uk
+Pods and racks	Fuel tanks		1400 l. Droptank (IRIAF)	205	1968	1970		Medium	iriaf_tank_370_f-4e	IRN	McDonnell Aircraft (USA); built by McDonnell, Sargent Fletcher (USA) and Royal Industries / Royal Jet (USA, disputed). N
+Pods and racks	Fuel tanks		2270 l. Droptank (IRIAF)	216	1968	1970		Medium	iriaf_tank_600_f-4e	IRN	McDonnell Aircraft (USA); built by McDonnell and Royal Industries / Royal Jet (USA). No Iranian copy found · Sources: ta
+Pods and racks	Fuel tanks		1500 l. Droptank	227	1963	1965		Low	am_f104_tank	ITA	Lockheed (USA), taken as the 195 US gal pylon tank (no 1500 L F-104 tank exists); builder not found · confidence medium 
+Pods and racks	Fuel tanks		1800 l. Droptank	238	1981	1983		Low	am_tornado_adv_tank am_tornado_ids_tank	ITA ITA	British Aerospace, Warton (UK, inferred), taken as the 2250 L 'Hindenburger' tank (about 1800 kg fuel); builder not foun
+Pods and racks	Fuel tanks		830 l. Droptank	251	1975	1977		Medium	jasdf_tank_830_f-1	JPN	Mitsubishi Heavy Industries (Japan, prime contractor); built by Shin Meiwa Industry (Japan). Designer split between MHI 
+Pods and racks	Fuel tanks		685 l. Cabin tank	262	1979	1981		Low	rnn_tank_685 nl_tank_685	NLD KOR	Westland Helicopters (UK, inferred), Lynx cabin ferry tank; the game puts it on the Dutch SH-14B/C and Korean Lynx Mk.99
+Pods and racks	Fuel tanks		238 l. Tank	275	1967	1969		Medium	pol_mi2urn_tank_l pol_mi2urn_tank_r	POL	Mil OKB (USSR, inferred); built by WSK PZL-Swidnik (Poland), which took over Mi-2 development from 1964 · confidence med
+Pods and racks	Fuel tanks		400 l. Droptank	287	1952	1954	1950	Low	wp_fueltank400_w	SUN CHN POL EGY FRA PRK DDR SYR CHE PRT BEL DEU IDN SWE GBR ZAF CUB DZA VNM BRA NLD NZL PHL PAK ARG ESP DNK TUR MYS	Mikoyan-Gurevich OKB-155 (USSR, inferred); Soviet builder not found; Chinese copies by Fushun Machinery & Electrical Pla
+Pods and racks	Fuel tanks		450 l. Droptank	326	1959	1961		Medium	wp_fueltank450_w	SUN POL CHN DDR EGY FIN CUB PRK SYR VNM YMD	Mikoyan OKB-155 (USSR, inferred), MiG-21 drop tank; the game model is the MiG-21's own tank, carried only by MiG-21s and
+Pods and racks	Fuel tanks		600 l. Droptank	347	1960	1962	1958	Medium	wp_fueltank600_f	SUN CSK POL EGY IRQ SYR IND DZA PRK	Sukhoi OKB (USSR), PTB-600 (type T43-6100-800, 640 L, first made for the Su-9 interceptor); the game puts it only on Suk
+Pods and racks	Fuel tanks		800 l. Droptank	366	1969	1971		Low	wp_fueltank800_f wp_fueltank800_w wp_tank_800_ko-45	SUN SUN SUN CSK DDR EGY POL SYR VNM CUB IRQ YMD LBY FIN PRK CHN	Mikoyan OKB (USSR, inferred), MiG-23 800 L belly and wing tanks (both game models are MiG-23 tanks; mods also hang the w
+Pods and racks	Fuel tanks		3000 l. Droptank	394	1973	1975		Medium	wp_fueltank3000_w	SUN	Sukhoi OKB (USSR, inferred: Su-24 PTB-3000); builder not found · confidence medium · Sources: xn--80aafy5bs.xn--p1ai, av
+Pods and racks	Fuel tanks		5280 l Droptank	405	1970	1972		Medium	wp_tank_5280_mig-25	SUN LBY IRQ	Mikoyan OKB-155 (USSR, inferred: MiG-25 tank); builder not found · confidence medium · Sources: airwar.ru, arms-russia.r
+Pods and racks	Fuel tanks		454 l. Droptank	418	1976	1978		Medium	spa_tank_230_av-8s	ESP	Hawker Siddeley Aviation, later British Aerospace (UK), 100 imp gal tank; built by British Aerospace (UK) · confidence m
+Pods and racks	Fuel tanks		455 l. Droptank	429	1988	1990		Medium	spa_sh-60b_120gal_tank	ESP	Sikorsky Aircraft (USA), 120 US gal tank; built by Sikorsky · Sources: wbparts.com, wbparts.com, wpage.unina.it
+Pods and racks	Fuel tanks		645 l. Droptank	440	1965	1965		Medium	spa_f-104_tank	ESP	Lockheed (USA), 170 US gal tip tank; built by Lockheed · Sources: wbparts.com, wbparts.com, usaf-sig.org, en.wikipedia.o
+Pods and racks	Fuel tanks		1000 l. Droptank	451	2004	2006		Medium	spa_ef2000_fueltank	ESP	British Aerospace Hamble (UK; later Smiths, GE Aviation, now Aernnova Hamble); built by Hamble (UK), EADS CASA (Spain), 
+Pods and racks	Fuel tanks		1135 l. Droptank	462	1987	1988		Medium	spa_av-8b_tank_left spa_av-8b_tank_right	ESP	McDonnell Douglas (USA), 300 US gal tank derived from the Douglas Aero 1D; built by McDonnell Aircraft (USA) · confidenc
+Pods and racks	Fuel tanks		1249 l. Droptank	474	1986	1988		Medium	spa_f-18a_fueltank	ESP	McDonnell Douglas with Brunswick (USA), FPU-8/A 330 US gal; built by McDonnell Douglas, Brunswick, Sargent Fletcher (USA
+Pods and racks	Fuel tanks		RP62 1300lt fueltank.	485	1970	1972		Medium	spa_miii_fueltank_1300	ESP	Dassault Aviation (France, inferred), RP62 tank; built by SECAN (Chausson group), later AEds, now Aresia (France) · conf
+Pods and racks	Fuel tanks		RPK-10 500 l tank	496	1970	1972		Low	spa_miii_fueltank_500 spa_miii_fueltank_rpk10_l spa_miii_fueltank_rpk10_r	ESP	Dassault Aviation (France, inferred), RPK-10 combined 500 L tank and 4-bomb carrier (reservoir pendulaire kangourou, Alk
+Pods and racks	Fuel tanks		1100 l. Droptank	509	1996	1997	1993	Medium	mr_gripen_tank1100	SWE	Saab (Sweden, presumed), Swedish FTS 1100 L tank; builder not found. Export NATO tank: Sargent Fletcher (USA), later RUA
+Pods and racks	Fuel tanks		260 gal overwing tank	520	1966	1968	1961	Medium	lgt_tank_260	GBR SAU KWT	English Electric / BAC, Warton (UK); builder not found · confidence medium · Sources: airvectors.net, key.aero, aviation
+Pods and racks	Fuel tanks		450 gal tank	533	1967	1969	1964	Medium	tsr_tank_450	GBR AUS IRN SAU	British Aircraft Corporation (UK, inferred); builder not found · confidence low · Sources: en.wikipedia.org
+Pods and racks	Fuel tanks		454 l. Droptank	547	1979	1981	1978	Medium	rn_tank_230_frs	GBR	Hawker Siddeley Aviation, Kingston (UK, inferred), 100 imp gal tank; built by HSA / BAe Hamble (UK) · confidence medium 
+Pods and racks	Fuel tanks		rn_tank_230_frs1	558	1979	1981	1978	Medium	rn_tank_230_frs1	GBR	Hawker Siddeley Aviation, Kingston (UK, inferred), 100 imp gal tank (same values as rn_tank_230_frs; no aircraft in the 
+Pods and racks	Fuel tanks		227 l. Droptank	569	1963	1965		Low	usn_tank_60gal_sh-2	USA AUS	Kaman Aircraft (USA, inferred); builder not found. Real SH-2F tank is 120 US gal, not 60 · confidence low · Sources: en.
+Pods and racks	Fuel tanks		454 l. Droptank	581	1969	1971		High	usaf_tank_230_av-8a	GBR CHL USA	Hawker Siddeley Aviation, later British Aerospace (UK), 100 imp gal tank; built by British Aerospace (UK) · confidence m
+Pods and racks	Fuel tanks		567 l. Droptank	594	1964	1966	1963	Medium	usaf_tank_150_f-5 usn_tank_150_v-19a usaf_tank_150_f-5a	USA USA USA ARG GRC IRN KOR PHL TUR TWN MAR NOR THA RVN NLD ESP SAU JOR BRA MYS VNM CHL CHE IDN MEX SDN TUN CUB SUN	Sargent-Fletcher (USA) for Northrop; built by Sargent-Fletcher · confidence medium · Sources: airlift-tanker-association
+Pods and racks	Fuel tanks		750 l. Droptank	635	1984	1986		Medium	usn_sh60_tank	USA AUS JPN KOR	Sikorsky Aircraft (USA), taken as the 120 US gal tank (no 750 L external SH-60 tank found); built by Sikorsky · confiden
+Pods and racks	Fuel tanks		871 l. Droptank	649	1983	1985	1981	Low	usmc_tank_230_av-8b usmc_tank_230_av-8b	USA ITA	McDonnell Douglas (USA), taken as the AV-8B 300 US gal tank (no 230 gal AV-8B tank found); built by McDonnell Aircraft (
+Pods and racks	Fuel tanks		1010 l. Droptank	662	1972	1974	1970	Medium	usn_tank_267_f-14	USA	Grumman (USA, inferred), FPU-1/A tank; builder not found. Iran made unnamed local copies late in the Iran-Iraq War · con
+Pods and racks	Fuel tanks		1135 l. Droptank	673	1963	1965	1960	Medium	usn_tank_300_a-6	USA RVN ARG AUS PER NZL	Douglas Aircraft (USA), Aero 1D 300 US gal; built by Sargent-Fletcher (USA, inferred) · Sources: tailspintopics.blogspot
+Pods and racks	Fuel tanks		1135 l. Droptank (custom paint)	689	1963	1965	1960	Medium	usn_tank_300_a-6_c	USA RVN ARG AUS NZL	Douglas Aircraft (USA), Aero 1D 300 US gal; built by Sargent-Fletcher (USA, inferred) · Sources: tailspintopics.blogspot
+Pods and racks	Fuel tanks		1250 l. Droptank	704	1980	1983	1978	Medium	usn_fa-18_tank_330	USA FRA ARG CAN AUS ESP	McDonnell Douglas with Brunswick (USA), FPU-8/A 330 US gal; built by McDonnell Douglas, Brunswick, Sargent Fletcher (USA
+Pods and racks	Fuel tanks		1400 l. Droptank	720	1960	1962	1958	Medium	usaf_tank_370_f-4e usaf_tank_370_f-5 usn_tank_370_f-4j	USA USA USA IRN KOR ESP JPN GRC SAU TWN BRA JOR MYS VNM CHL CHE THA IDN MAR MEX SDN TUN CUB SUN	McDonnell Aircraft (USA); built by McDonnell, Sargent Fletcher (USA) and Royal Industries / Royal Jet (USA, disputed) · 
+Pods and racks	Fuel tanks		2270 l. Droptank	756	1960	1962	1958	Medium	usaf_tank_600_f-4e usn_tank_600_f-4j	USA USA IRN KOR AUS ESP JPN GRC CAN	McDonnell Aircraft (USA); built by McDonnell and Royal Industries / Royal Jet (USA) · Sources: tailspintopics.blogspot.c
+Pods and racks	Fuel tanks		2309 l. Droptank	776	1974	1976	1972	Medium	usaf_tank_610_f-15	USA KOR	Sargent Fletcher for McDonnell Douglas (USA, designer inferred); built by Sargent Fletcher (USA) and Elbit Cyclone (Isra
+Pods and racks	Fuel tanks		Aero 1D	788	1956	1958		Medium	usn_tank_aero1d	USA ARG AUS ISR NZL IDN	Douglas Aircraft (USA); built by Sargent-Fletcher (USA, inferred) · Sources: tailspintopics.blogspot.com, wbparts.com, w
+Pods and racks	Fuel tanks		F-18 Fuel Tanks	804	1980	1983	1978	Medium	usn_tank_370_f-18	USA	McDonnell Douglas with Brunswick (USA), taken as the Hornet FPU-8/A by name (no 370 gal Hornet tank exists); built by Mc
+Pods and racks	Fuel tanks		F/A-18E/F Center Mount Tank	815	1999	2001	1997	Medium	usn_tank_1200_f-18	USA AUS	Smiths Aerospace, Santa Ana (USA), FPU-12/A 480 US gal; built by Smiths, then GE Aviation, Integral Aerospace and PCX Ae
+Pods and racks	Fuel tanks		F/A-18E/F Fuel Tank	827	1999	2001		Medium	usn_tank_610_f-18	USA AUS	Smiths Aerospace, Santa Ana (USA), FPU-12/A 480 US gal; built by Smiths, then GE Aviation, Integral Aerospace and PCX Ae
+Pods and racks	Fuel tanks		usn_tank_280_f-14	839	1972	1974	1970	Medium	usn_tank_280_f-14	USA	Grumman (USA, inferred), FPU-1/A tank (same as the 267 gal row); builder not found. Iran made unnamed local copies late 
+Pods and racks	Active electronic jamming pods		Adrian	4	1972	1974		Medium	swe_lp_pod_adrian	SWE	SATT Elektronik (Sweden); built by SATT Elektronik / SATT Communications AB (Sweden) · Sources: aef.se, robotmuseum.se, 
+Pods and racks	Active electronic jamming pods		Mera	15	1972	1974		Medium	swe_lp_pod_mera	SWE	Designer not identified; FMV-specified system built around AGA FR-21 / FR-28 radio sets by AGA AB (Sweden); built by SAT
+Pods and racks	Active electronic jamming pods		Petrus	26	1972	1974	1970	High	swe_lp_pod_petrus	SWE	LM Ericsson, Molndal (generator) with Svenska Radioaktiebolaget SRA (transmitter), on FMV contract (Sweden); built by LM
+Pods and racks	Active electronic jamming pods		AN/ALQ-99	37	1971	1973	1968	High	usn_alq-99	USA	AIL (Airborne Instruments Laboratory, Cutler-Hammer / Eaton) (United States); built by AIL (later EDO, ITT/Exelis, L3Har
+Pods and racks	Active electronic jamming pods		AN/ALQ-167	48	1980	1982		Medium	usn_alq-167	USA GBR	US Navy Pacific Missile Test Center / NAWCWD Point Mugu, government-owned design (United States); built by Rodale Electr
+Pods and racks	Chaff dispenser pods		BOZ chaff pod	4	1982	1984		Low	am_boz	ITA	Arenco Electronics (original BOZ, mid-1960s) and Philips Elektronikindustrier AB (BOZ-100 family, late 1970s) (Sweden); 
+Pods and racks	Chaff dispenser pods		BOX 3	15	1966	1968		High	swe_lp_pod_box3	SWE	Arenco Electronics, Stockholm (Sweden); built by Arenco (Sweden), chaff packages from Chemring (United Kingdom) · Source
+Pods and racks	Defensive jamming pods		RKL-700A EW Pod	4	2013	2015		Low	plaaf_rkl-700a	CHN PAK	CETC 29th Research Institute (Southwest Institute of Electronic Equipment, SWIEE), Chengdu (China); built by CETC 29th I
+Pods and racks	Defensive jamming pods		SPS-141	16	1969	1971		Low	wp_pod_siren_jammer_f wp_pod_siren_jammer_w	SUN CSK IRQ DDR	TsNIRTI (Central Radio-Technical Research Institute), Moscow, 'Siren' design team (Soviet Union / Russia); built by Barn
+Pods and racks	Defensive jamming pods		AN/ALQ-119	31	1972	1974	1970	Medium	usaf_alq-119	USA	Westinghouse Electric, Baltimore (United States); built by Westinghouse (now Northrop Grumman) (United States); about 95
+Pods and racks	Defensive jamming pods		AN/ALQ-131	42	1986	1988	1985	Medium	usaf_alq-131v2+	USA	Westinghouse Electric (United States); built by Westinghouse (now Northrop Grumman), Block II receiver/processor by Lora
+Pods and racks	Defensive jamming pods		AN/ALQ-164	53	1991	1993		Low	usmc_alq-164 usmc_alq-164	USA ITA	Sanders Associates (United States); built by Sanders (later Lockheed Sanders, BAE Systems), using Sanders ALQ-126 and No
+Pods and racks	ELINT and ESM pods		RKL-600 ESM Pod	4	2018	2020		Low	plaaf_h-6j_esm_pod	CHN	CETC 29th Research Institute (SWIEE), Chengdu (China, inferred from the K/RKL naming); built by CETC 29th Institute (Chi
+Pods and racks	ELINT and ESM pods		Fantasmagoria	15	1982	1984		Low	wp_fantasmagoria	SUN	TsKBA (Central Design Bureau of Automatics), Omsk (Soviet Union / Russia); built by the Barnaul plant (Soviet Union), la
+Pods and racks	ELINT and ESM pods		SRS-14	26	1977	1979		Medium	wp_pod_tangazh_elint	SUN	NII Ekran (Kuibyshev KB 'Ekran'), Samara (Soviet Union / Russia, inferred from SRS-13 Tangazh); built by NII Ekran (Sovi
+Pods and racks	Guidance and data-link pods		KD-88 Data-link Pod	4	2006	2008		Medium	plaaf_kd-88_pod	CHN	CASIC Third Academy (China Haiying Electro-Mechanical Technology Academy) (China, inferred for the pod); built by CASIC 
+Pods and racks	Guidance and data-link pods		APK-9	15	1980	1982	1982	Medium	wp_apk-9	SUN	Lviv NPO of Television Technology ('Tekon' TV-command system), Ukrainian SSR (Soviet Union / Russia), for MKB Raduga's K
+Pods and racks	Guidance and data-link pods		Delta-NG	26	1974	1976	1971	Medium	wp_pod_delta_fcr	SUN	OKB Zvezda (Kh-23 system prime, Kaliningrad/Korolyov) with an unnamed radio-electronics subcontractor for the 'Delta' co
+Pods and racks	Guidance and data-link pods		AN/AWW-9	37	1975	1977		Medium	usn_pod_aww-9	USA	Naval Weapons Center China Lake (Walleye extended-range data-link programme) (United States); built by Martin Marietta o
+Pods and racks	Guidance and data-link pods		AN/ASW-55 data-link pod (Popeye / AGM-142)	48	1985	1987		Medium	idaf_radio_guide_pod	ISR AUS	Rafael Armament Development Authority (Israel); built by Rafael (Israel) and PGSUS (Rafael / Lockheed Martin joint ventu
+Pods and racks	Gun pods		FN HMP250	4	1985	1987		Low	bel_hmp-250	KOR	FN Herstal (Belgium); built by FN Herstal (Belgium) · Sources: fnherstal.com, weaponsystems.net, army-technology.com
+Pods and racks	Gun pods		QJK-99	15	2006	2008	2005	Low	pla_gun_pod_qjk-99_left pla_gun_pod_qjk-99_right	CHN	China Ordnance Industries 208th Research Institute (China North Industries Group), Beijing (China); builder unknown, lik
+Pods and racks	Gun pods		4 × M2HB	27				Low	fr_alouette_4xm2hb fr_alouette_iii_4xm2hb		Mount designer not found; guns are Browning M2HB (John M. Browning design) (United States); built by FN Herstal (Belgium
+Pods and racks	Gun pods		UPK-23-250	38	1971	1973		Medium	wp_upk_23-250 sov_il102_upk23	SUN	Yakovlev OKB (pod, for the Yak-38) with KBP Tula (GSh-23L gun) (Soviet Union / Russia); built by V.A. Degtyarev Plant, K
+Pods and racks	Gun pods		Akan m/55	50	1970	1972	1967	Medium	mr_viggen_akan55	SWE	S.A. Engins Matra (France), designed for the Swedish KFF with Forsvarets Fabriksverk FFV (Sweden); built by FFV (Sweden)
+Pods and racks	Gun pods		2 × M2HB	61				Low	rn_wessex_2xm2hb		Mount designer not found; guns are Browning M2HB (John M. Browning design) (United States); built by FN Herstal (Belgium
+Pods and racks	Gun pods		GAU-12/U	71	1985	1987	1984	Medium	usmc_25mm_gunpod usmc_25mm_gunpod spa_av-8b_gau12	USA ESP	General Electric Armament Systems Department, Burlington VT, with McDonnell Douglas (pod fairings) (United States); buil
+Pods and racks	Gun pods		GAU-22/A	85	2018	2020	2017	Medium	usn_f-35_gun_pod	USA	General Dynamics Armament and Technical Products (prime, United States), pod designed by Terma A/S (Denmark); built by T
+Pods and racks	Gun pods		SUU-23/A	96	1967	1969		Medium	usaf_suu-23	USA	General Electric, Burlington VT (United States); built by General Electric (United States) · Sources: airwar.ru, designa
+Pods and racks	Reconnaissance modules		KKR recon pod	4	1977	1979		Low	wp_pod_kkrm_vrecon	SUN PER POL VNM IRQ HUN BGR DDR	Sukhoi OKB (dedicated container department) (Soviet Union / Russia); built by the Su-17 production plant at Komsomolsk-o
+Pods and racks	Reconnaissance modules		Recon pod	22	1977	1979		Low	wp_pod_rfk-t_vrecon	SUN	Mikoyan OKB-155 (Soviet Union / Russia, inferred); built by Plant No. 21, Gorky (Soviet Union, inferred) · confidence lo
+Pods and racks	Reconnaissance modules		SPK 39	33	2006	2008	2005	Medium	mr_gripen_spk39	SWE	SaabTech / Saab Avionics (prime, Sweden), to FMV requirements; built by Saab with pod structure by Terma A/S (Denmark), 
+Pods and racks	Reconnaissance modules		TARPS Pod	44	1996	1998	1996	Medium	usn_pod_tarps_late	USA	US Navy Naval Air Development Center, Warminster (United States); built by Naval Avionics Center, Indianapolis, pod shel
+Pods and racks	Refueling units		D-704 Refueling Pod	4	1957	1959	1955	High	usn_d-704	USA	Douglas Aircraft Company (United States); built by Douglas, later the near-identical lower-cost store by Sargent Fletche
+Pods and racks	Sensor and acquisition pods		AN/AAS-38	4	1991	1993		Medium	raaf_aas-38	AUS	Ford Aerospace (Aeronutronic), Newport Beach CA (United States); built by Ford Aerospace, Loral Aeronutronic (1990) and 
+Pods and racks	Sensor and acquisition pods		YINGS-III	15	2023	2025	2016	Medium	plaaf_yings-iii	CHN	AVIC Luoyang Institute of Electro-Optical Equipment (613 Institute, AVIC Optronics) (China); built by AVIC (China, infer
+Pods and racks	Sensor and acquisition pods		CLDP	26	1993	1995	1988	Low	fr_tv-ct_cldp am_cldp	FRA ITA	Thomson-CSF (now Thales) (France); built by Thomson-CSF / Thomson-TRT Defense (France) · Sources: sfte-ec.org, es.wikipe
+Pods and racks	Sensor and acquisition pods		CLDP (variant not stated)	39						ITA	Thomson-CSF (now Thales) (France); built by Thomson-CSF / Thomson-TRT Defense (France) · Sources: sfte-ec.org, es.wikipe
+Pods and racks	Sensor and acquisition pods		Litening	49	1994	1996		Medium	spa_litening mr_gripen_litening usaf_aaq-28_litening usn_aaq-28_litening	ISR ESP SWE USA	Rafael Advanced Defense Systems, Missiles Division, Haifa (Israel); built by Rafael (Israel), Northrop Grumman as AN/AAQ
+Pods and racks	Sensor and acquisition pods		Litening-5	66	2021	2023		Medium		AUT ESP GBR SWE	Rafael Advanced Defense Systems, Missiles Division, Haifa (Israel); built by Rafael (Israel), Northrop Grumman as AN/AAQ
+Pods and racks	Sensor and acquisition pods		Litening (variant not stated)	79						AUS BRA CHL COL CZE DEU DNK ESP FIN GBR GRC HUN IND ITA KAZ NLD PRT ROU SGP SWE THA USA VEN ZAF	Rafael Advanced Defense Systems, Missiles Division, Haifa (Israel); built by Rafael (Israel), Northrop Grumman as AN/AAQ
+Pods and racks	Sensor and acquisition pods		AN/AVQ-23	112	1974	1976		Medium	usaf_pave_spike	USA	Westinghouse Electric (United States); built by Westinghouse (United States); RAF AVQ-23E integration for the Buccaneer 
+Pods and racks	Sensor and acquisition pods		AVQ-23E	123	1978	1980		Medium		GBR	Westinghouse Electric (United States); built by Westinghouse (United States); RAF AVQ-23E integration for the Buccaneer 
+Pods and racks	Bomb racks		2-bomb rack	4	2004	2006		Medium	plaaf_j-10_bombx2_pyl	CHN	Designer not found; probably Chengdu Aircraft Design Institute (611 Institute) as part of the J-10 stores fit (China); b
+Pods and racks	Bomb racks		3-bomb rack	15	2018	2020		Low	plaaf_j-10c_gb-3_3	CHN	Designer not found; probably Chengdu Aircraft Design Institute (611 Institute) for the J-10C/CE (China); built by Guizho
+Pods and racks	Bomb racks		4-bomb rack	26	2015	2017		Low	plaaf_4xgj	CHN	Designer not found (China); built by Guizhou Fenglei Aviation Ordnance, Anshun (China, inferred) · confidence low · Sour
+Pods and racks	Bomb racks		MER	37	1996	1998		Medium	plaaf_mer_ls-6_250_6 plaaf_mer_ls-6_500_4l plaaf_mer_ls-6_500_4r plaaf_mer_type-3-250_6	CHN CHN	Designer not found (China); built by Guizhou Fenglei Aviation Ordnance, Anshun, or AVIC Qing'an / Zhengzhou Aircraft Equ
+Pods and racks	Bomb racks		TER	52	2017	2019		Low	plaaf_ter_gb-250_3 plaaf_ter_gb-3_3	CHN	Designer not found (China); built by Guizhou Fenglei Aviation Ordnance, Anshun, or AVIC Qing'an / Zhengzhou Aircraft Equ
+Pods and racks	Bomb racks		BD3-UMK2B	64	1970	1974		Low	wp_ua	SUN	GosMKB Vympel (Soviet Union / Russia); built by Vympel, and KEMZ Kizlyar from 2017 (Russia) · confidence medium · Source
+Pods and racks	Bomb racks		MBD3-U6-68	75	1968	1970	1967	Low	mbd_pyl_ofab-100	SUN	GosMKB Vympel (Soviet Union / Russia); built by Vympel, Moscow (Russia); possibly KAZ Krasilov (Ukraine, inferred) · con
+Pods and racks	Bomb racks		Twin bomb pylon (A 32A)	86	1950	1952		Medium	swe_lp_a_strike_1 swe_lp_a_strike_3	SWE	Saab (Sweden); built by Saab, Linköping (Sweden) · confidence medium · Sources: aef.se, sv.wikipedia.org, ipmsstockholm.
+Pods and racks	Bomb racks		4-bomb rack	98	1971	1973		Low	mr_viggen_m71_rack4 swe_lp_a_strikelight_1 swe_lp_a_strikelight_3 swe_lp_a_strikelight100_1 swe_lp_a_strikelight100_3	SWE SWE SWE	Saab (Sweden, inferred); built by Saab, Linköping (Sweden, inferred) · confidence low · Sources: flygplanshistorik.se, s
+Pods and racks	Bomb racks		Bomb pylon (A 32A)	115	1947	1949		Low	swe_lp_a_strikelightearly_1 swe_lp_a_strikelightearly_2 swe_lp_a_strikelightearly_3 swe_lp_a_strikelightearly_4 swe_lp_a_strikelightearly_5 swe_lp_a_strikelightearly_6 swe_lp_a_strikelightearly_7 swe_lp_a_strikelightearly_8 swe_lp_a_strikeheavy_1 swe_lp_a_strikeheavy_5 swe_lp_a_strikelongrange_1 swe_lp_a_strikelongrange_5	SWE SWE	Saab (Sweden); built by Saab, Linköping (Sweden) · confidence medium · Sources: sv.wikipedia.org, ipmsstockholm.se, aef.
+Pods and racks	Bomb racks		BRU-61/A	138	2006	2008	2004	Medium	usn_gbu-39_quad usn_bru-61a_storm usn_gbu-53_quad mr_gripen_e_gbu39_bru61s mr_gripen_gbu39_bru61	USA USA USA SWE	Boeing with Sargent Fletcher (United States); built by Sargent Fletcher, El Monte CA, later Cobham Mission Systems (Carl
+Pods and racks	Bomb racks		MER	156	1964	1966	1962	Medium	usn_mer_rockeye_6 usn_mer_mk82_6 usn_mer_mk82_snakeye_6	USA USA USA	US Navy (VX-5 / NOTS China Lake concept by William Fitch) with Douglas Aircraft (United States); built by Douglas Aircra
+Pods and racks	Bomb racks		MER (bare rack)	171	1964	1966	1962	Medium	usn_mer	USA	US Navy (VX-5 / NOTS China Lake concept by William Fitch) with Douglas Aircraft (United States); built by Douglas Aircra
+Pods and racks	Bomb racks		TER	182	1965	1967	1963	Low	usn_ter_mk82_3 usn_ter_mk82_snakeye_3	USA USA	US Navy (VX-5 / NOTS China Lake concept by William Fitch) with Douglas Aircraft (United States); built by Marvin Enginee
+Pods and racks	Bomb racks		TER (3 × GBU-12)	195	1965	1967	1963	Low	usn_ter_gbu12	USA	US Navy (VX-5 / NOTS China Lake concept by William Fitch) with Douglas Aircraft (United States); built by Marvin Enginee
+Pods and racks	Bomb racks		TER (3 × Mk 83)	206	1965	1967	1963	Low	usn_ter_mk83_3	USA	US Navy (VX-5 / NOTS China Lake concept by William Fitch) with Douglas Aircraft (United States); built by Marvin Enginee
+Pods and racks	Bomb racks		TER (bare rack)	217	1965	1967	1963	Low	usn_ter	DNK USA	US Navy (VX-5 / NOTS China Lake concept by William Fitch) with Douglas Aircraft (United States); built by Marvin Enginee
+Pods and racks	Launch rails		HVAR rails	4	1949	1951		Low	gre_hvar_rack	GRC	Caltech rocket group (NDRC Section L) with the US Navy Bureau of Ordnance (United States); built by US Navy contractors 
+Pods and racks	Launch rails		9M17P twin rail	15	1973	1975		Medium	sov_mi24d_9m17_twin sov_mi8tv_9m17_twin	SUN	OKB-16 / KB Tochmash (A.E. Nudelman), Falanga-PV helicopter complex 9P145 (Soviet Union / Russia); built by Kovrov Mecha
+Pods and racks	Launch rails		9M114 twin rail	27	1976	1978	1972	Medium	wp_at-6_rack	SUN	KBM Kolomna (S.P. Nepobedimy), 9K113 Shturm-V complex (Soviet Union / Russia); built by Arsenyev 'Progress' and Rostov h
+Pods and racks	Launch rails		AKU-58	38	1980	1982	1977	Medium	wp_aku-58	SUN	MKB Vympel (Soviet Union / Russia); built by Irkutsk and Novosibirsk aviation plants (serial), later KEMZ Kizlyar (Sovie
+Pods and racks	Launch rails		Rb 04C pylon (A 32A)	49	1961	1963	1955	High	swe_lp_rb04c	SWE	Saab (Sweden); built by Saab, Linköping (Sweden) · confidence medium · Sources: sv.wikipedia.org, ipmsstockholm.se, aef.
+Pods and racks	Launch rails		Rb 04D pylon (A 32A)	60	1969	1971		Low	swe_lp_rb04d	SWE	Saab (Sweden); built by Saab, Linköping (Sweden) · confidence medium · Sources: sv.wikipedia.org, ipmsstockholm.se, aef.
+Pods and racks	Launch rails		Rb 24 launch rail (J 32B)	71	1960	1962		Medium	swe_lp_rb24	SWE	Saab (Sweden, inferred); built by Saab, Linköping (Sweden, inferred) · confidence low · Sources: sv.wikipedia.org, migfl
+Pods and racks	Launch rails		Rocket rails (A 32A)	82	1951	1953		Low	swe_lp_a_cas_1 swe_lp_a_cas_2 swe_lp_a_cas_3 swe_lp_a_cas_4 swe_lp_a_casr_1 swe_lp_a_casr_2 swe_lp_a_casr_3 swe_lp_a_casr_4 swe_lp_a_antishipheavy_1 swe_lp_a_antishipheavy_2 swe_lp_a_antishipheavy_3 swe_lp_a_antishipheavy_5 swe_lp_a_antishipheavy_6 swe_lp_a_antishipheavy_7	SWE SWE	Saab (Sweden); built by Saab, Linköping (Sweden) · confidence medium · Sources: sv.wikipedia.org, ipmsstockholm.se (A32 
+Pods and racks	Launch rails		Brimstone launcher	107	2005	2005	2000	High	mr_gripen_brimstone_rail	GBR SWE	Flight Refuelling Ltd (launcher structure) with Boeing (launcher electronics), for prime Alenia Marconi Systems / MBDA (
+Pods and racks	Launch rails		LAU-117/A	119	1988	1990		Low	usn_lau-117	USA	US Navy and US Air Force Maverick programme (United States); built by Marvin Engineering, Inglewood CA (United States) ·
+Pods and racks	Launch rails		LAU-118/A	130	1983	1985		Low	usn_lau-118	USA	US Navy, derived from the Martin AERO-5B-1 launcher (United States); built by Klune Industries, Spanish Fork UT (origina
+Pods and racks	Launch rails		TOW quad launcher (AH-1)	141	1978	1980	1976	Medium	usmc_quad_tow	USA	Hughes Aircraft (United States); built by Hughes Aircraft (United States); Kawasaki licence for the JGSDF (Japan) · Sour
+Pods and racks	Rocket and missile pods		LAU-5003 (CRV7 HE)	4	1978	1980	1973	Low	rcn_pod_crv7_he	CAN	Bristol Aerospace with Canada's DND (CARDE) CRV7 programme (Canada); built by Bristol Aerospace, Winnipeg, now Magellan 
+Pods and racks	Rocket and missile pods		LAU-5003 (CRV7 SAP)	15	1978	1981	1973	Low	rcn_pod_crv7_ap	CAN	Bristol Aerospace with Canada's DND (CARDE) CRV7 programme (Canada); built by Bristol Aerospace, Winnipeg, now Magellan 
+Pods and racks	Rocket and missile pods		LAU-5003 (variant not stated)	26					rnzaf_lau-5003	NZL	Bristol Aerospace with Canada's DND (CARDE) CRV7 programme (Canada); built by Bristol Aerospace, Winnipeg, now Magellan 
+Pods and racks	Rocket and missile pods		HF-6	37	2002	2004		Low	plaaf_hf-6	CHN	Designer not found (China); built by Guizhou Fenglei Aviation Ordnance, Anshun (China, inferred) · confidence low · Sour
+Pods and racks	Rocket and missile pods		HF-14	48	2019	2021		Low	plaaf_hf-14	CHN	Designer not found (China); built by Guizhou Fenglei Aviation Ordnance, Anshun (China, inferred) · confidence low · Sour
+Pods and racks	Rocket and missile pods		HF-20 (HS-90)	59	2019	2021		Low	plaaf_hf-20_hs-90	CHN	Designer not found (China); two-ring layout copied from the Soviet B-8M1; built by Guizhou Fenglei Aviation Ordnance, An
+Pods and racks	Rocket and missile pods		HF-20 (90-I)	70	2019	2021		Low	plaaf_hf-20	CHN	Designer not found (China); two-ring layout copied from the Soviet B-8M1; built by Guizhou Fenglei Aviation Ordnance, An
+Pods and racks	Rocket and missile pods		Matra Type 155	81	1966	1968	1954	Low	fr_type155_sneb	FRA IND ZAF GBR FIN	Matra (France); built by Matra, Boulogne-Billancourt (France); licence versions by Thomas French & Sons (United Kingdom)
+Pods and racks	Rocket and missile pods		B-8M1	96	1982	1984	1974	Low	wp_b8m-1	SUN	GosMKB Vympel, lead designer A. Utkin (Soviet Union / Russia); built by Aviaagregat, Kuibyshev/Samara, and Vympel (Sovie
+Pods and racks	Rocket and missile pods		B-13L	107	1983	1985	1980	High	sov_il102_b13l	SUN	GosMKB Vympel (Soviet Union / Russia); built by Aviaagregat, Samara (Soviet Union / Russia) · Sources: aviaros.narod.ru,
+Pods and racks	Rocket and missile pods		ORO-57K	118	1955	1957		High	wp_oro-57k	SUN	OKB-155 (Mikoyan) armament department, N.I. Volkov and N.I. Khramov, from OKB-16's RO-57 tubes (Soviet Union / Russia); 
+Pods and racks	Rocket and missile pods		PU-O-25	129	1975	1977	1971	High	wp_s-25_pod	SUN	KB Tochmash (ex-OKB-16), with the S-25 rocket (Soviet Union / Russia); built by Bryansk Chemical Plant named after the 5
+Pods and racks	Rocket and missile pods		UB-16-57UM (S-5P chaff)	140	1966	1968		Medium	sov_yak28pp_ub16_chaff	SUN	OKB-424, Dolgoprudny (chief designer V.P. Grigoriev), based on Mikoyan's ORO-57K (Soviet Union / Russia); built by Aviaa
+Pods and racks	Rocket and missile pods		UB-16-57	151	1960	1962		High	wp_ub-16-57	SUN	OKB-424, Dolgoprudny (chief designer V.P. Grigoriev), based on Mikoyan's ORO-57K (Soviet Union / Russia); built by Aviaa
+Pods and racks	Rocket and missile pods		UB-16-57UV/UMV (helicopter)	162	1968	1970	1965	Low	wp_ub-16-57kv	SUN	OKB-424, Dolgoprudny (chief designer V.P. Grigoriev), based on Mikoyan's ORO-57K (Soviet Union / Russia); built by Aviaa
+Pods and racks	Rocket and missile pods		UB-16-57UM	173	1966	1968		Medium	wp_ub-16-57um	SUN	OKB-424, Dolgoprudny (chief designer V.P. Grigoriev), based on Mikoyan's ORO-57K (Soviet Union / Russia); built by Aviaa
+Pods and racks	Rocket and missile pods		UB-32	184	1968	1970		Medium	sov_mi24d_ub32 sov_mi8tv_ub32 wp_ub-32-57 wp_ub-32	SUN	MKB Vympel (Soviet Union / Russia); built by Aviaagregat, Kuibyshev (Soviet Union) · Sources: airwar.ru, ru.wikipedia.or
+Pods and racks	Rocket and missile pods		Raketkapsel m/70	198	1970	1972		Low	mr_viggen_m70_pod mr_gripen_m70_pod	SWE	Bofors (Sweden); built by Bofors, Karlskoga (Sweden) · Sources: airandspace.si.edu, sv.wikipedia.org, digitaltmuseum.se 
+Pods and racks	Rocket and missile pods		2 in rocket pack (22)	210	1968	1970		Medium	lgt_rocket_pack	KWT SAU	Microcell Ltd with English Electric Aviation (United Kingdom); built by Microcell Ltd (United Kingdom) · confidence medi
+Pods and racks	Rocket and missile pods		Aero 6A rocket pod (7)	222	1954	1956		Low	f4d_aero6a	USA	US Navy Bureau of Aeronautics (Aero-series launcher, MIL-R-8613) (United States); built by builder unknown · confidence 
+Pods and racks	Rocket and missile pods		Aero 7A rocket pod (19)	233	1956	1958	1956	Low	f4d_aero7a	USA	US Navy Bureau of Aeronautics (Aero 7D launcher, MIL-R-19168) (United States); built by builder unknown · confidence low
+Pods and racks	Rocket and missile pods		LAU-3/A	244	1966	1968		Low	usn_lau-3a usn_lau-3a_apache usa_lau-3a_apache	USA KOR	US Navy (NOTS China Lake 2.75-in FFAR programme) (United States); built by Chromcraft / Harvard Industries / Arnold Defe
+Pods and racks	Rocket and missile pods		LAU-10A/A	258	1957	1959		Medium	usn_lau-10a	USA	US Naval Ordnance Test Station China Lake, for the Bureau of Ordnance (United States); built by Lockley Manufacturing, N
+Pods and racks	Rocket and missile pods		LAU-33/A	269	1964	1966	1962	Low	usn_lau-33 usn_lau-33	USA	US Navy (NOTS China Lake Zuni programme, inferred) with Vought for the F-8 adapter (United States); built by Vought, Dal
+Pods and racks	Rocket and missile pods		LAU-35/A	281	1964	1966	1962	Low	usn_lau-35	USA	US Navy (NOTS China Lake Zuni programme, inferred) with Vought for the F-8 adapter (United States); built by Vought, Dal
+Pods and racks	Rocket and missile pods		LAU-68	292	1969	1971		Low	adf_lau-68 adf_lau-68	USA AUS	US Navy (NOTS China Lake 2.75-in FFAR programme) (United States); built by Arnold Defense (ex-Chromcraft / Harvard Indus
+Pods and racks	Rocket and missile pods		LAU-68D/A	305	1985	1987		Medium	usn_lau-68	USA	US Navy (NOTS China Lake 2.75-in FFAR programme) (United States); built by Arnold Defense (ex-Chromcraft / Harvard Indus
+Pods and racks	Rocket and missile pods		M260	316	1989	1991	1980	Low	usn_pod_m260	USA	US Army (Hydra 70 lightweight launcher) (United States); built by Arnold Defense, St Louis (United States) · confidence 
+Pods and racks	Rocket and missile pods		M260 (APKWS II)	327	2012	2014		Medium	usn_agr-20b_apache	USA	US Army (Hydra 70 lightweight launcher) (United States); built by Arnold Defense, St Louis (United States) · confidence 
+Pods and racks	Rocket and missile pods		M261 (APKWS II)	338	2012	2014		Medium	usn_lau-3a_apkws	USA	US Army (Hydra 70 lightweight launcher) (United States); built by Arnold Defense, St Louis (United States) · confidence 
+Rockets	13.5 cm m-70		13.5 cm m/70	4	1973	1975		Medium	mr_viggen_m70 mr_gripen_m70	SWE	Bofors (Sweden); built by Bofors · Sources: en.wikipedia: Swedish Air Force weapons, NE: Viggen, Swedish rockets (blockh
+Rockets	130-2 FFAR		130-2 FFAR	4	2002	2004		Low	plaaf_130-ⅱ_rocket	CHN	Harbin Jiancheng Group, NORINCO (inferred; developed for the improved Q-5) (China); built by Harbin Jiancheng Group (inf
+Rockets	2 in rocket		2 in rocket	4	1959	1961		Low	lgt_2in_rocket	GBR SAU	Royal Navy / Admiralty, from 1950 on the wartime 2-inch UP motor (United Kingdom); built by builder not found (launchers
+Rockets	2.75 in FFAR		2.75 in FFAR MK 4	4	1953	1954		Medium	f4d_ffar_mk4	USA	Naval Ordnance Test Station China Lake, US Navy Bureau of Ordnance (United States); built by Hunter-Douglas Division, Br
+Rockets	5 in HVAR		5 in HVAR	4	1952	1953		Low	gre_hvar	GRC	US Navy Bureau of Ordnance with Caltech (Caltech inferred) (United States); built by Firestone Tire and Rubber Co. and o
+Rockets	90-1 FFAR		90-1 FFAR	4	2002	2004		Low	plaaf_90-ⅰ_rocket	CHN	Harbin Jiancheng Group, NORINCO (inferred) (China); built by Harbin Jiancheng Group · confidence low · Sources: 163.com:
+Rockets	CRV7		CRV7 (HE)	4	1979	1981	1973	Low	rcn_crv7_he	CAN NZL	CARDE (now DRDC Valcartier) with Bristol Aerospace (Canada); built by Bristol Aerospace, Winnipeg (later Magellan Aerosp
+Rockets	CRV7		CRV7 (SAP)	16	1979	1981	1977	Low	rcn_crv7_ap rnzaf_crv7	CAN NZL	CARDE (now DRDC Valcartier) with Bristol Aerospace (Canada); built by Bristol Aerospace, Winnipeg · confidence medium · 
+Rockets	FZ90 70 mm		FZ90 70 mm	4	2004	2006	2004	Low	adf_fz90 adf_fz90	AUS	Forges de Zeebrugge, now Thales Belgium (Belgium); built by Forges de Zeebrugge · Sources: FZ: history, FZ: FZ90 motor
+Rockets	hpsrak m-49B		hpsrak m/49B	4	1955	1957		Low	swe_ls_rak180	SWE	Bofors (Sweden); built by Bofors (inferred) · confidence medium · Sources: sv.wikipedia: Saab 18 (Bofors 18,4 cm raket),
+Rockets	Hydra 70		Hydra 70	4	1986	1986	1972	Medium	usn_hydra	JPN USA TUR THA GRC NLD ITA IRQ PHL AUS GBR ESP	US Army, Mk 66 motor (United States); built by BEI Defense Systems, then Lockheed Martin Ordnance Systems, then General 
+Rockets	psrak m-49B		psrak m/49B	4	1955	1957		Low	swe_ls_rak145	SWE	Bofors (Sweden); built by Bofors (inferred) · confidence medium · Sources: sv.wikipedia: Saab 18 (Bofors 10,3 cm raket),
+Rockets	S-13		S-13	4	1983	1985	1979	Medium	sov_il102_s13	SUN	Institute of Applied Physics, Novosibirsk (Soviet Union); built by Novosibirsk Artificial Fibre Plant, Iskitim (inferred
+Rockets	S-24		S-24	4	1960	1964		Medium	wp_s-24	SUN CSK POL DZA IRQ PRK IND SYR CUB LBY DDR VNM	NII-1 branch (Moscow Institute of Thermal Technology), chief designer M. A. Lyapunov (Soviet Union); built by builder no
+Rockets	S-25		S-25	4	1975	1977	1971	Medium	wp_s-25	SUN CSK	KB Tochmash (OKB-16), chief designer V. Baranov (Soviet Union); built by Bryansk Chemical Plant named for the 50th anniv
+Rockets	S-5		S-5	4	1955	1957		Medium	wp_s-5	SUN BGR CHN CSK DDR POL CUB IDN PRK ROU FIN HUN PAK VNM EGY IND SYR IRQ IRN SDN	OKB-16, chief designer A. E. Nudelman (Soviet Union); built by builder not found · Sources: aviaros: S-5, Russian aviati
+Rockets	S-5		S-5M	34	1959	1960		High	sov_mi24d_s5 sov_mi8tv_s5	SUN	OKB-16, chief designer A. E. Nudelman (Soviet Union); built by builder not found · Sources: Russian aviation museum: S-5
+Rockets	S-8		S-8	4	1973	1984	1971	Low		SUN DDR CSK	OKB-16 / KB Tochmash, chief designer A. E. Nudelman; later variants incl. S-8KOM by the Institute of Applied Physics, No
+Rockets	S-8		S-8KOM	16	1986	1988		Low	wp_s-8	SUN DDR CSK PRK CUB CHN SYR IRQ LBY	Institute of Applied Physics (IPF), Novosibirsk: 9-GShch-4421 motor and modernised rounds, on the OKB-16 / KB Tochmash S
+Rockets	SNEB		SNEB	4	1955	1957		Medium	fr_sneb fr_sneb	FRA IND CHL GBR PER SAU SGP ESP IRQ	Société nouvelle des établissements Brandt (SNEB) (France); built by SNEB, later Thomson-Brandt Armements, now TDA Armem
+Rockets	srak m-51		srak m/51	4	1951	1953		Low	swe_ls_srak15	SWE	Bofors (Sweden); built by Bofors (inferred) · confidence medium · Sources: sv.wikipedia: Saab 18 (Bofors 10,3 cm raket),
+Rockets	Zuni		Zuni	4	1958	1959		Medium	usn_zuni	USA AUS ISR JPN NZL ARG ESP ITA	Naval Ordnance Test Station China Lake (United States); built by Hunter-Douglas Division, Bridgeport Brass Co. · Sources
+Sonobuoys	G-ALFEA		G-ALFEA	4	2022	2024		Medium	alm_g-alfea	GBR	Ultra Electronics Ltd (United Kingdom, inferred from ALFEA); built by Ultra Maritime (inferred) · confidence low · Sourc
+Sonobuoys	HF-1		HF-1	4	1970	1972	1970	Low		CHN	Not confirmed; Chinese press says the 705 and 613 institutes developed the first buoy, launcher and processor together i
+Sonobuoys	HF-2		HF-2	4	1987	1989	1984	Low		CHN	Not identified (China); builder not found · confidence low · Sources: mil.news.sina.com.cn
+Sonobuoys	HQS-12		HQS-12	4	1982	1984	1981	Medium	alm_hqs-12	JPN	TRDI, Defense Agency Technical Research and Development Institute 技術研究本部 with Oki Electric (Japan); built by Oki Electri
+Sonobuoys	HQS-13		HQS-13B	4	1986	1988		Medium	alm_hqs-13b	JPN	TRDI and Oki Electric; SSQ-53-class DIFAR (Japan, inferred); built by Oki Electric 沖電気工業 (inferred) · confidence low · S
+Sonobuoys	HQS-13		HQS-13D	15	1999	2001		Medium	alm_hqs-13d	JPN	TRDI and Oki Electric; SSQ-53-class DIFAR (Japan, inferred); built by Oki Electric 沖電気工業 (inferred) · confidence low · S
+Sonobuoys	HQS-13		HQS-13F	26	2006	2008		Medium	alm_hqs-13f	JPN	TRDI and Oki Electric (Japan, inferred); built by Oki Electric 沖電気工業 · confidence medium · Sources: archive.dpj.or.jp, i
+Sonobuoys	HQS-13		HQS-13G-1	37	2010	2012		Medium	alm_hqs-13g-1	JPN	TRDI and Oki Electric (Japan, inferred); built by Oki Electric 沖電気工業 · confidence medium · Sources: archive.dpj.or.jp, i
+Sonobuoys	HQS-13		HQS-13H	48	2022	2024		Medium	alm_hqs-13h	JPN	Oki Electric 沖電気工業 (Japan); built by Oki Electric · Sources: mod.go.jp, jm2040.blogspot.com, chotatsu-archive.com
+Sonobuoys	HQS-32		HQS-32	4	1983	1985		Medium	alm_hqs-32	JPN	TRDI, Defense Agency Technical Research and Development Institute 技術研究本部 (Japan); built by Oki Electric or NEC (inferred
+Sonobuoys	HQS-33		HQS-33	4	1985	1987		Medium	alm_hqs-33	JPN	TRDI with NEC; SSQ-62-class DICASS (Japan, inferred); built by NEC 日本電気 (inferred) · confidence low · Sources: ameblo.jp
+Sonobuoys	HQS-33		HQS-33B	15	1999	2001		Medium	alm_hqs-33b	JPN	TRDI with NEC; SSQ-62-class DICASS (Japan, inferred); built by NEC 日本電気 (inferred) · confidence low · Sources: ameblo.jp
+Sonobuoys	HQS-33		HQS-33C	26	2003	2005		Medium	alm_hqs-33c	JPN	NEC 日本電気 (Japan, inferred); built by NEC · confidence medium · Sources: archive.dpj.or.jp
+Sonobuoys	HQS-33		HQS-33D	37	2009	2011		Medium	alm_hqs-33d	JPN	NEC 日本電気 (Japan); built by NEC · Sources: mod.go.jp, nsearch.jp, ameblo.jp
+Sonobuoys	HQS-6		HQS-6A	4	1970	1972		Medium	alm_hqs-6	JPN	TRDI, Defense Agency Technical Research and Development Institute 技術研究本部 (Japan, inferred); built by Oki Electric 沖電気工業 
+Sonobuoys	HQS-6		HQS-6B	15	1979	1981		Medium	alm_hqs-6b	JPN	TRDI, Defense Agency Technical Research and Development Institute 技術研究本部 (Japan, inferred); built by Oki Electric 沖電気工業 
+Sonobuoys	HQS-7		HQS-7	4	1971	1973		Medium	alm_hqs-7	JPN	TRDI, Defense Agency Technical Research and Development Institute 技術研究本部 (Japan, inferred); built by Oki Electric 沖電気工業 
+Sonobuoys	HQS-8		HQS-8	4	1971	1973		Medium	alm_hqs-8	JPN	TRDI, Defense Agency Technical Research and Development Institute 技術研究本部 (Japan, inferred); built by Oki Electric 沖電気工業 
+Sonobuoys	HQS-9		HQS-9	4	1971	1973		Medium	alm_hqs-9	JPN	TRDI, Defense Agency Technical Research and Development Institute 技術研究本部 (Japan, inferred); built by Oki Electric 沖電気工業 
+Sonobuoys	MK 1		Mk 1C	4	1961	1963	1960	Low	alm_mk1c	GBR	Not identified, probably a UK Admiralty research establishment (United Kingdom, inferred); builder not found · confidenc
+Sonobuoys	RGB-1		RGB-1	4	1969	1971	1963	Medium	alm_rgb-1 wp_rgb-1	SUN SUN DDR POL VNM	NII-753 of the Ministry of Shipbuilding Industry, НИИ-753 МСП (possibly the Kyiv NII Gidropribor) (Soviet Union); builde
+Sonobuoys	RGB-1		RGB-1A	20	1980	1982		Medium	alm_rgb-1a	SUN	NII-753 of the Ministry of Shipbuilding Industry, НИИ-753 МСП (possibly the Kyiv NII Gidropribor) (Soviet Union); builde
+Sonobuoys	RGB-15		RGB-15	4	1980	1982		Medium	alm_rgb-15 wp_rgb-15_sonobuoy	SUN SUN	Kyiv NII Gidropribor, КНИИ Гидроприборов (Soviet Union, Ukrainian SSR); built by an experimental plant in Kyiv and a ser
+Sonobuoys	RGB-16		RGB-16	4	1993	1995	1984	Medium	alm_rgb-16	RUS CHN	Kyiv NII Gidropribor, КНИИ Гидроприборов (Soviet Union, Ukrainian SSR); built by an experimental plant in Kyiv and a ser
+Sonobuoys	RGB-16		RGB-16MK	16	2016	2018		Medium	alm_rgb-16mk	RUS	Not identified; modernized RGB-16 (Russia or Ukraine, unverified); builder not found · confidence low · Sources: nvo.ng.
+Sonobuoys	RGB-2		RGB-2	4	1969	1971		Medium	alm_rgb-2 wp_rgb-2	SUN SUN VNM	NII-753 of the Ministry of Shipbuilding Industry, НИИ-753 МСП (possibly the Kyiv NII Gidropribor) (Soviet Union); builde
+Sonobuoys	RGB-25		RGB-25	4	1980	1982		Medium	alm_rgb-25 wp_rgb-25_sonobuoy	SUN SUN	Kyiv NII Gidropribor, КНИИ Гидроприборов (Soviet Union, Ukrainian SSR); built by an experimental plant in Kyiv and a ser
+Sonobuoys	RGB-25		RGB-25B	17	1989	1991		Medium	alm_rgb-25b	SUN	Kyiv NII Gidropribor, КНИИ Гидроприборов (Soviet Union, Ukrainian SSR); built by an experimental plant in Kyiv and a ser
+Sonobuoys	RGB-25		RGB-25K	28	1980	1982		Medium	alm_rgb-25k	SUN	Kyiv NII Gidropribor, КНИИ Гидроприборов (Soviet Union, Ukrainian SSR); built by an experimental plant in Kyiv and a ser
+Sonobuoys	RGB-26		RGB-26	4	1993	1995	1985	Medium	alm_rgb-26	RUS	Kyiv NII Gidropribor, КНИИ Гидроприборов (Soviet Union, Ukrainian SSR, inferred); built by an experimental plant in Kyiv
+Sonobuoys	RGB-3		RGB-3	4	1969	1971		Medium	alm_rgb-3 wp_rgb-3	SUN SUN DDR POL	NII-753 of the Ministry of Shipbuilding Industry, НИИ-753 МСП (possibly the Kyiv NII Gidropribor) (Soviet Union); builde
+Sonobuoys	RGB-36		RGB-36	4	1993	1995	1985	Medium	alm_rgb-36	RUS	Kyiv NII Gidropribor, КНИИ Гидроприборов (Soviet Union, Ukrainian SSR, inferred); built by an experimental plant in Kyiv
+Sonobuoys	RGB-41		RGB-41	4	2006	2008		Medium	alm_rgb-41	RUS	Not identified; buoy of the Il-38 Morskoy Zmey system (Russia, unverified); builder not found · confidence low · Sources
+Sonobuoys	RGB-48		RGB-48	4	2006	2008		Medium	alm_rgb-48	RUS	Not identified; buoy of the Il-38 Morskoy Zmey system (Russia, unverified); builder not found · confidence low · Sources
+Sonobuoys	RGB-55		RGB-55A	4	1980	1982		Medium	alm_rgb-55a wp_rgb-55_sonobuoy	SUN SUN	Kyiv NII Gidropribor, КНИИ Гидроприборов (Soviet Union, Ukrainian SSR); built by an experimental plant in Kyiv and a ser
+Sonobuoys	RGB-75		RGB-75	4	1980	1982		Medium	alm_rgb-75 wp_rgb-75_sonobuoy	SUN SUN	Kyiv NII Gidropribor, КНИИ Гидроприборов (Soviet Union, Ukrainian SSR); built by an experimental plant in Kyiv and a ser
+Sonobuoys	RGB-N		RGB-N	4	1955	1957		Medium	alm_rgb-n	SUN DDR POL VNM	Not identified; buoy of the Baku system (Soviet Union); builder not found · confidence low · Sources: universalinternetl
+Sonobuoys	RGB-N		RGB-NM	18	1961	1963		Medium	alm_rgb-nm	SUN DDR POL VNM CHN	Not identified; buoy of the Baku system (Soviet Union); builder not found · confidence low · Sources: universalinternetl
+Sonobuoys	RGB-N		RGB-NM-1	33	1973	1975		Medium	alm_rgb-nm-1 wp_rgb-nm1	SUN SUN DDR DDR EGY POL POL VNM CHN CHN	Not identified; buoy of the Baku system (Soviet Union); builder not found · confidence low · Sources: universalinternetl
+Sonobuoys	SKF-1		SKF-1	4	1975	1977		Medium	alm_skf-1 plan_skf-1	CHN CHN	Game/mod designation, no real-world source (China); builder not found. Nearest real system: HF-1 on the Qing-6 (first te
+Sonobuoys	SKF-12		SKF-12	4				Medium	plan_skf-12	CHN	Game/mod designation (PLAN Pack), no real-world source (China); builder not found · confidence low · Sources: mil.news.s
+Sonobuoys	SKF-14		SKF-14	4				Medium	plan_skf-14	CHN	Game/mod designation (PLAN Pack), no real-world source (China); builder not found · confidence low · Sources: mil.news.s
+Sonobuoys	SKF-15		SKF-15	4				Medium	plan_skf-15	CHN	Game/mod designation (PLAN Pack), no real-world source (China); builder not found · confidence low · Sources: mil.news.s
+Sonobuoys	SKF-16		SKF-16	4				Medium	plan_skf-16	CHN	Game/mod designation (PLAN Pack), no real-world source (China); builder not found · confidence low · Sources: mil.news.s
+Sonobuoys	SKF-18		SKF-18	4				Medium	plan_skf-18	CHN	Game/mod designation (PLAN Pack), no real-world source (China); builder not found · confidence low · Sources: mil.news.s
+Sonobuoys	SKF-2		SKF-2	4	1980	1982		Medium	alm_skf-2 plan_skf-2	CHN CHN	Game/mod designation, no real-world source (China); builder not found. Nearest real system: an unnamed passive direction
+Sonobuoys	SKF-20		SKF-20	4				Medium	plan_skf-20	CHN	Game/mod designation (PLAN Pack), no real-world source (China); builder not found · confidence low · Sources: mil.news.s
+Sonobuoys	SQ-4		SQ-4	4	2015	2017		Low		CHN	AVIC, probably the Luoyang Electro-Optical Equipment Research Institute (613所) (China, inferred); builder not found · co
+Sonobuoys	SQ-5		SQ-5	4	2015	2017		Low		CHN	AVIC, probably the Luoyang Electro-Optical Equipment Research Institute (613所) (China, inferred); builder not found · co
+Sonobuoys	SSQ-101		AN/SSQ-101	4	2001	2003	1997	Medium	alm_ssq-101	USA AUS JPN NOR NZL ITA	United States
+Sonobuoys	SSQ-101		AN/SSQ-101A	20	2010	2012		Medium	alm_ssq-101a usn_ssq-101 usn_ssq-101	USA USA AUS AUS ITA JPN NOR NZL NZL	United States
+Sonobuoys	SSQ-101		AN/SSQ-101B	41	2018	2020		Medium	alm_ssq-101b	USA AUS JPN NOR NZL	United States
+Sonobuoys	SSQ-101		AN/SSQ-101C	56	2026	2028		Medium	alm_ssq-101c	USA AUS	United States
+Sonobuoys	SSQ-125		AN/SSQ-125B	4	2026	2028		Medium	alm_ssq-125b	USA AUS	United States
+Sonobuoys	SSQ-2		AN/SSQ-2B	4	1951	1956		Low	alm_ssq-2	USA CAN AUS FRA JPN NLD PRT ARG	Not identified; the SSQ-2 line began with Bell Telephone Laboratories and the US Navy (United States); built by Sparton 
+Sonobuoys	SSQ-23		AN/SSQ-23A	4	1957	1959		Medium	alm_ssq-23	USA	Not identified (United States); built by General Electric, Motorola, Magnavox, Sparton (supply records) · confidence low
+Sonobuoys	SSQ-23		AN/SSQ-23B	15	1961	1963		Medium	alm_ssq-23b	USA AUS CAN FRA JPN NLD PRT CHL ARG	Not identified (United States); built by General Electric, Motorola, Magnavox, Sparton (inferred from the SSQ-23A record
+Sonobuoys	SSQ-28		AN/SSQ-28	4	1960	1962		Medium	alm_ssq-28	USA AUS CAN FRA JPN NLD PRT ARG	Magnavox (United States, inferred); built by Magnavox · confidence medium · Sources: navairdevcen.org, varenvliegenmeten
+Sonobuoys	SSQ-41		AN/SSQ-41	4	1965	1967		Medium	alm_ssq-41 usn_ssq-41	USA USA AUS AUS CAN CAN CHL CHL FRA FRA ITA ITA JPN JPN NLD NLD PRT PRT NZL NZL GBR GBR ARG ARG ESP IRN PER BRA NOR NOR KOR	Magnavox (United States, inferred); built by Magnavox, Sparton · confidence low · Sources: man.fas.org, courtlistener.co
+Sonobuoys	SSQ-41		AN/SSQ-41A	46	1971	1973		Low	alm_ssq-41a	USA AUS CAN FRA JPN NLD NZL PRT ARG ITA ESP IRN NOR	Magnavox (United States, inferred); built by Magnavox; Sparton (inferred) · confidence low · Sources: aerobasegroup.com,
+Sonobuoys	SSQ-41		AN/SSQ-41B	69	1975	1977		Medium	alm_ssq-41b usn_ssq-41b	USA USA AUS CAN FRA JPN NLD NZL PRT IRN ARG PER GBR ESP NOR BRA CHL KOR	Magnavox (United States, inferred); built by Magnavox, Sparton · confidence medium · Sources: man.fas.org, wbparts.com, 
+Sonobuoys	SSQ-41		AN/SSQ-41N	98	1975	1977		Medium	alm_ssq-41n	USA AUS CAN FRA JPN NLD NZL PRT IRN ARG NOR	Not identified; calibrated SSQ-41B derivative (United States); built by Magnavox (inferred), Sparton (inferred) · confid
+Sonobuoys	SSQ-47		AN/SSQ-47	4	1968	1970		Low	usn_ssq-47	USA AUS CAN FRA GBR ITA JPN NLD PRT ARG IRN PER ESP	Sparton (United States, inferred); built by Sparton (inferred) · confidence low · Sources: nsndepot.com, ss.sites.mtu.ed
+Sonobuoys	SSQ-47		AN/SSQ-47A	27	1968	1970		Medium	alm_ssq-47a	USA AUS CAN FRA GBR ITA JPN NLD PRT ARG IRN	Sparton (United States, inferred); built by Sparton (inferred) · confidence low · Sources: nsndepot.com, navairdevcen.or
+Sonobuoys	SSQ-47		AN/SSQ-47B	48	1975	1977		Medium	alm_ssq-47b	USA AUS CAN FRA JPN NLD PRT IRN ARG PER GBR ESP	Sparton (United States, inferred); built by Sparton · confidence medium · Sources: nsndepot.com, ss.sites.mtu.edu, man.f
+Sonobuoys	SSQ-48		AN/SSQ-48	4	1965	1967		Low	alm_ssq-48	USA GBR AUS CAN FRA JPN NLD PRT ARG	Magnavox (United States, inferred); built by Magnavox, Sparton · confidence medium · Sources: wbparts.com, wbparts.com, 
+Sonobuoys	SSQ-50		AN/SSQ-50A	4	1969	1971		Medium	alm_ssq-50	USA NZL AUS CAN JPN NOR	Sparton (United States, inferred); built by Sparton (from SSQ-50 records) · confidence medium · Sources: nsndepot.com, n
+Sonobuoys	SSQ-53		AN/SSQ-53	4	1968	1970		Medium	alm_ssq-53 usn_ssq-53 spa_ssq-53	USA USA CHL GRC GRC ARG ARG JPN JPN NZL NZL ESP ESP ESP IRN IRN AUS AUS CAN ITA PER NOR NOR KOR	United States
+Sonobuoys	SSQ-53		AN/SSQ-53A	40	1974	1976		Medium	alm_ssq-53a	USA CHL NZL IRN ARG AUS CAN ITA PER JPN NOR	United States
+Sonobuoys	SSQ-53		AN/SSQ-53B	61	1981	1983	1983	Medium	alm_ssq-53b usn_ssq-53b	USA USA ARG AUS ESP IRN ITA ITA JPN NZL CAN PER PER NOR NLD	United States
+Sonobuoys	SSQ-53		AN/SSQ-53D	87	1989	1991		Medium	alm_ssq-53d usn_ssq-53d usn_ssq-53d alm_kan-ssq-53d	USA USA ARG AUS AUS IRN JPN JPN NOR NZL CAN ITA ITA PER PER CHL KOR ESP KOR	United States
+Sonobuoys	SSQ-53		AN/SSQ-53E	119	1998	2000		Medium	alm_ssq-53e	USA ARG AUS IRN JPN NOR NZL	United States
+Sonobuoys	SSQ-53		AN/SSQ-53F	136	2000	2002		Medium	alm_ssq-53f usn_ssq-53f usn_ssq-53f	USA USA ARG AUS AUS IRN JPN JPN NOR NZL ITA ITA PER PER ESP BEL BEL CAN GRC GRC KOR KOR	United States
+Sonobuoys	SSQ-53		AN/SSQ-53G	170	2017	2019	2015	Medium	alm_ssq-53g usn_ssq-53g	USA USA ARG AUS IRN JPN NOR NZL DNK GRC KOR CAN ESP	United States
+Sonobuoys	SSQ-53		AN/SSQ-53H	194	2024	2026		Medium	alm_ssq-53h usn_ssq-53h	USA USA ARG AUS AUS DNK DNK IRN ITA ITA JPN NLD NLD NOR NZL NZL DEU DEU KOR	United States
+Sonobuoys	SSQ-530		AN/SSQ-530	4	1980	1982		Medium	alm_ssq-530	CAN	Canada
+Sonobuoys	SSQ-62		AN/SSQ-62	4	1980	1983		Medium	alm_ssq-62 usn_ssq-62 spa_ssq-62	USA USA ESP ARG AUS AUS CAN CAN ESP ESP IRN JPN JPN NZL NZL ITA PER NOR NOR CHL KOR	United States
+Sonobuoys	SSQ-62		AN/SSQ-62A	37	1981	1983		Medium	alm_ssq-62a	USA AUS JPN NZL IRN NOR	United States
+Sonobuoys	SSQ-62		AN/SSQ-62B	53	1982	1984		Medium	alm_ssq-62b usn_ssq-62b	USA USA AUS IRN ITA ITA JPN NZL PER PER CAN ARG ESP NOR CHL	United States
+Sonobuoys	SSQ-62		AN/SSQ-62C	79	1995	1997		Medium	alm_ssq-62c usn_ssq-62c usn_ssq-62c	USA USA AUS IRN JPN JPN KOR NOR NZL CAN ITA ITA PER PER	United States
+Sonobuoys	SSQ-62		AN/SSQ-62D	105	1997	1999		Medium	alm_ssq-62d usn_ssq-62d	USA USA ARG AUS AUS IRN JPN NOR NZL ESP	United States
+Sonobuoys	SSQ-62		AN/SSQ-62E	126	1999	2001		Medium	alm_ssq-62e usn_ssq-62e usn_ssq-62e	USA USA AUS AUS CAN ESP IRN JPN JPN NOR NZL ITA ITA PER PER NLD BEL BEL KOR KOR	United States
+Sonobuoys	SSQ-62		AN/SSQ-62F	158	2016	2018	2015	Medium	alm_ssq-62f usn_ssq-62f	USA USA AUS IRN JPN NOR NZL DNK KOR ESP GRC	United States
+Sonobuoys	SSQ-62		AN/SSQ-62G	180	2024	2026		Medium	alm_ssq-62g usn_ssq-62g	USA USA AUS AUS DNK DNK IRN ITA ITA JPN NLD NLD NOR NZL NZL DEU DEU	United States
+Sonobuoys	SSQ-75		AN/SSQ-75	4	1993	1995	1981	Medium	alm_ssq-75	USA AUS JPN NOR NZL	ERAPSCO, the Magnavox and Sparton joint venture; earlier development by Bunker Ramo/Bendix (United States); built by ERA
+Sonobuoys	SSQ-77		AN/SSQ-77	4	1980	1982	1978	Medium	alm_ssq-77 usn_ssq-77	USA USA AUS AUS CAN CAN ESP IRN IRN NZL NZL JPN JPN NOR NOR KOR DNK	United States
+Sonobuoys	SSQ-77		AN/SSQ-77A	32	1981	1983		Medium	alm_ssq-77a	USA AUS ESP IRN JPN NZL CAN NOR	United States
+Sonobuoys	SSQ-77		AN/SSQ-77B	50	1989	1991		Medium	alm_ssq-77b usn_ssq-77b	USA USA AUS CAN IRN JPN JPN NOR NZL KOR	United States
+Sonobuoys	SSQ-77		AN/SSQ-77C	71	2004	2006		Medium	alm_ssq-77c usn_ssq-77c	USA USA AUS AUS IRN ITA ITA JPN JPN NOR NZL NZL CAN DNK KOR	United States
+Sonobuoys	SSQ-801		SSQ-801A Barra	4	1980	1982	1967	Medium	alm_ssq-801 ran_ssq-801	AUS AUS GBR	Australia
+Sonobuoys	SSQ-801		SSQ-801B Barra	18	1996	1998		Medium	ran_ssq-801b	AUS	Australia
+Sonobuoys	SSQ-904		SSQ-904	4	1982	1984		Medium	alm_ssq-904 rn_ssq-904	GBR GBR	Ultra Electronics Ltd (United Kingdom); built by Ultra Electronics (part of the Dowty Group from 1977) · confidence medi
+Sonobuoys	SSQ-906		SSQ-906	4	1989	1991		Low	rn_ssq-906	GBR	Ultra Electronics Ltd (United Kingdom, inferred; a Dowty Group company 1977–1993); built by Ultra Electronics (inferred)
+Sonobuoys	SSQ-906		SSQ-906G	15	2010	2012		Medium	alm_ssq-906g rn_ssq-906g	GBR GBR	Ultra Electronics Ltd (United Kingdom); built by Ultra Electronics / Ultra Maritime · Sources: umaritime.com, cobhamultr
+Sonobuoys	SSQ-926		SSQ-926	4	2019	2021	2000	Low	alm_ssq-926 rn_ssq-926	GBR GBR	Ultra Electronics Ltd (United Kingdom); built by Ultra Electronics / Ultra Maritime · Sources: umaritime.com, annualrepo
+Sonobuoys	SSQ-954		SSQ-954	4				Medium	rn_ssq-954		Ultra Electronics Ltd (United Kingdom, inferred); built by Ultra Electronics / Dowty Electronics (inferred) · confidence
+Sonobuoys	SSQ-955		SSQ-955	4	1999	2000		Low	alm_ssq-955a rn_ssq-955	GBR GBR	Ultra Electronics Ltd (United Kingdom); built by Ultra Electronics / Ultra Maritime · Sources: umaritime.com, annualrepo
+Sonobuoys	SSQ-955		SSQ-955B	17	2012	2014		Medium	alm_ssq-955b rn_ssq-955b	GBR GBR	Ultra Electronics Ltd (United Kingdom); built by Ultra Electronics / Ultra Maritime · Sources: umaritime.com, annualrepo
+Sonobuoys	SSQ-963		SSQ-963A	4	1979	1981		Medium	alm_ssq-963a rn_ssq-963a	GBR GBR	Ultra Electronics Ltd (United Kingdom, inferred; early lots may be Dowty-era); built by Ultra Electronics (inferred) · c
+Sonobuoys	SSQ-963		SSQ-963B	17	1984	1986		Medium	alm_ssq-963b rn_ssq-963b	GBR GBR	Ultra Electronics Ltd (United Kingdom, inferred; early lots may be Dowty-era); built by Ultra Electronics (inferred) · c
+Sonobuoys	SSQ-963		SSQ-963C	30	1997	1999		Medium	alm_ssq-963c rn_ssq-963c	GBR GBR	Ultra Electronics Ltd (United Kingdom, inferred); built by Ultra Electronics (inferred) · confidence low · Sources: umar
+Sonobuoys	SSQ-963		SSQ-963D	43	2004	2006		Medium	alm_ssq-963d rn_ssq-963d	GBR GBR	Ultra Electronics Ltd (United Kingdom); built by Ultra Electronics / Ultra Maritime · Sources: umaritime.com, cobhamultr
+Torpedoes	45-36ANU		45-36ANU	4	1949	1951		Medium	sov_m4_45-36nu sov_il28_45-36nu	SUN IDN	NIMTI VMF with TsKB-39 (later NII-400, then TsNII Gidropribor) (Soviet Union), aircraft versions of the Whitehead 45F (I
+Torpedoes	A.244		A.244	4	1975	1977	1973	Low	mm_a244_air	ITA ARG PER IND	Whitehead Motofides, Livorno (Italy); built by Whitehead Motofides, Livorno (Italy) · Sources: Wikipedia, Wikipédia FR, 
+Torpedoes	A.244		A.244/S	18	1982	1984	1975	Medium	mm_a244s_air it_a-244s_air	NGA COL ECU ARG VEN CHN IDN LBY	Whitehead Motofides, Livorno (Italy); built by Whitehead Motofides, later Whitehead Alenia Sistemi Subacquei, Livorno (I
+Torpedoes	A.244		A.244/S M1	37	1987	1989		Medium	mm_a244s_mod1_air	ITA GRC TUR SWE PAK SGP ARE MYS IND POL BGD CHL IDN DZA BGR	Whitehead (ex-Whitehead Motofides), Livorno (Italy); built by Whitehead, later Whitehead Alenia Sistemi Subacquei, Livor
+Torpedoes	APR-2		APR-2	4	1976	1978	1969	Medium	wp_apr-2	SUN IND VNM CUB CHN	NII PGM (later NPO Region, now GNPP Region), chief designer M. Lisichko (Soviet Union); built by Sibselmash, Novosibirsk
+Torpedoes	AT-1		AT-1	4	1963	1965	1961	Medium	wp_at-1	SUN IND VNM	NII-400 (later TsNII Gidropribor), chief designer A.G. Belyakov (Soviet Union); built by Plant No. 182 'Dagdizel', Kaspi
+Torpedoes	AT-2		AT-2M	4	1972	1974		Medium	wp_at-2	SUN VNM	NII-400 (later TsNII Gidropribor), chief designer V.S. Osipov (Soviet Union); built by Plant No. 182 'Dagdizel', Kaspiys
+Torpedoes	MK 13		Mk-13	4	1938	1940	1932	Medium	usn_mk13	USA ARG	Naval Torpedo Station Newport (USA); built by Naval Torpedo Station Newport (USA), Pontiac Motor Division of General Mot
+Torpedoes	MK 30		Mk 30	4	1954	1956		High	rcn_mk30_air	GBR AUS CAN	Admiralty Torpedo Experimental Establishment, Greenock (UK); built by Royal Naval Torpedo Factory, Alexandria (UK, infer
+Torpedoes	MK 43		Mk-43 M3	4	1955	1957		Low	spa_mk43_mod3_air	USA GBR ESP FRA	Brush Development Co. / Clevite Research Corp. with Naval Ordnance Test Station Pasadena (USA); built by Brush Electroni
+Torpedoes	MK 43		Mk NC 43 Mod 3	18	1958	1960		Low	rcn_mk43_air	CAN	Brush Development Co. / Clevite Research Corp. with Naval Ordnance Test Station Pasadena (USA); built by Canadian Westin
+Torpedoes	MK 44		MK 44	4	1957	1959		Medium	usn_mk44_air	USA ITA CAN FRA GBR JPN ZAF DEU NLD NOR AUS ESP GRC KOR PAK PHL TUR NZL BRA IRN PRT TWN VEN COL IND THA TUN URY CHL ARG IDN PER	General Electric with Naval Ordnance Test Station Pasadena (USA); built by General Electric (USA), Naval Ordnance Plant 
+Torpedoes	MK 46		MK 46 M0	4	1965	1967		Medium	usn_mk46_mod0_air	USA DEU	Aerojet-General with Naval Ordnance Test Station Pasadena (USA); built by Aerojet-General (USA), Naval Ordnance Plant Fo
+Torpedoes	MK 46		MK 46 M1	16	1967	1969		High	usn_mk46_mod1_air	USA PRT FRA AUS	Aerojet-General with Naval Ordnance Test Station Pasadena (USA); built by Aerojet-General (USA), Honeywell (USA, second 
+Torpedoes	MK 46		MK 46 M2	30	1972	1975	1971	Medium	usn_mk46_air	USA GBR ITA NZL ESP NLD PRT CAN IRN ISR KOR PAK VEN GRC IDN MAR JPN CHL	Honeywell (USA); built by Honeywell (USA), Naval Torpedo Station Keyport (USA, Mod 1 conversions, inferred) · confidence
+Torpedoes	MK 46		MK 46 M5	58	1979	1984		Medium	usn_mk46_5_air usn_mk46_mod5_air	USA PER NOR NZL SAU JPN NLD BEL ESP PRT TUR BRA GRC TWN EGY ISR THA AUS CAN ARE BHR MEX KOR CHL ECU PHL	Honeywell (USA); built by Honeywell, later Alliant Techsystems and Raytheon (USA), Mitsubishi Heavy Industries (Japan, l
+Torpedoes	MK 50		MK 50	4	1992	1994		Medium	usn_mk50_air usn_mk50_air	USA	Honeywell with Garrett (Allied-Signal) and Naval Ocean Systems Center (USA); built by Honeywell / Alliant Techsystems (U
+Torpedoes	MK 54		MK 54 M0	4	2004	2006		High	usn_mk54_air usn_mk54_air usn_mk54_air	USA TUR AUS IND THA GBR TWN KOR NZL ISR NOR BEL BRA DEU ESP SAU CAN NLD SGP	Raytheon with Naval Undersea Warfare Center Newport (USA); built by Raytheon (USA), Northrop Grumman (USA, sonar array k
+Torpedoes	MK 54		MK 54 M1	35	2023	2025		Medium	usn_mk54_1_air	USA AUS BEL GBR TWN DNK	Progeny Systems with NAVSEA and Naval Undersea Warfare Center Newport (USA); built by Progeny Systems / General Dynamics
+Torpedoes	MK 54		MK 54 M2	51	2031	2033	2026	Low	usn_mk54_2_air	USA AUS	US Navy NAVSEA with Penn State Applied Research Laboratory (USA); built by Northrop Grumman (USA), L3Harris Aerojet Rock
+Torpedoes	MU90		MU90	4	2007	2009	1994	Medium	eu_mu_90_air fr_mu_90_air fr_mu_90_air fr_mu_90_air fr_mu90_air it_mu_90_air mm_mu_90	DEU DNK FRA ITA POL AUS MAR DZA EGY QAT ARE GRC SAU	Eurotorp: DCN (now Naval Group) and Thomson-Sintra (now Thales) (France) and Whitehead Alenia Sistemi Subacquei (now WAS
+Torpedoes	Stingray		Stingray M0	4	1983	1985		High	rn_stingray_mod0_air rn_stingray_air rn_stingray	GBR EGY THA NOR ROU	Admiralty Underwater Weapons Establishment, Portland (UK) with Marconi Space and Defence Systems (UK); built by Marconi 
+Torpedoes	Stingray		Stingray M1	21	2006	2008		Medium	rn_stingray_mod1_air	GBR NOR DEU	BAE Systems Underwater Systems (UK); built by BAE Systems, Portsmouth and Waterlooville (UK), BAE Systems, Hillend (UK, 
+Torpedoes	Torped 45		Torped 45	4	1993	1995		Medium	swe_torped_45	SWE FIN	Swedish Ordnance (ex-FFV), later Bofors Underwater Systems, Motala (Sweden); built by Bofors Underwater Systems, Motala 
+Torpedoes	Torped 47		Torped 47	4	2022	2023	2020	High	swe_torped_47	SWE FIN	Saab Dynamics (Sweden); built by Saab Dynamics, Linköping and Motala (Sweden) · Sources: FMV, Saab 2022, Saab story 2022
+Torpedoes	UMGT-1		UMGT-1	4	1984	1986		Medium	wp_umgt-1	SUN	NPO Uran / TsNII Gidropribor (ex-NII-400), chief designer V.A. Levin (Soviet Union); built by Frunze Physical Instrument
+Torpedoes	UMGT-1		UMGT-1M	15	1991	1993		Medium	wp_umgt-1m	SUN	TsNII Gidropribor (ex-NII-400, later Concern MPO-Gidropribor) (Soviet Union / Russia); built by Dastan, Bishkek (Kyrgyzs
+Torpedoes	Yu-12		Yu-12	4	2025	2027		Low	plan_yu-12_air plan_yu-12_ship	CHN	705 Institute, Xi'an Precision Machinery Research Institute (China, inferred); built by Factory 872 Xi'an Dongfeng Instr
+Torpedoes	Yu-7		Y-7C	4	2000	2002		Low	plan_yu-7c_air	CHN	705 Institute, Xi'an Precision Machinery Research Institute (China, inferred); built by Factory 872 Xi'an Dongfeng Instr
+Torpedoes	Yu-7		Yu-7	15	1994	1996		Medium	plan_yu-7_air	CHN PAK MMR BGD	705 Institute, Xi'an Precision Machinery Research Institute (China); built by Factory 872 Xi'an Dongfeng Instrument Fact

@@ -1,0 +1,14 @@
+kind	category	family	designation	country	stores	workbook
+designer_dates	Air-to-air missiles	AIM-26	AIM-26B Falcon (Hughes GAR-11 / HM-55)	United States	swe_rb27	01
+designer_dates	Air-to-air missiles	AIM-4	AIM-4C Falcon (GAR-2 body with GAR-4 seeker, Hughes HM-58)	United States	swe_rb28	01
+designer_dates	Air-to-air missiles	AIM-9	AIM-9J/N/P (seeker section replaced with AIM-9L DSQ-29)	Germany	spa_aim-9juli	01
+designer_dates	Air-to-air missiles	IRIS-T	IRIS-T	Germany	mr_gripen_rb98 | spa_iris-t	01
+designer_dates	Air-to-air missiles	Skyflash	Skyflash	United Kingdom	swe_rb71, mr_viggen_rb71 | am_slyflash	01
+operators	Air-to-air missiles	AIM-424	AIM-424	United States	usn_aim-424	01
+operators	Air-to-air missiles	AIM-7	AIM-7E-4	United States	usn_aim-7e4	01
+operators	Air-to-air missiles	AIM-9	AIM-9JULI	Germany	spa_aim-9juli	01
+operators	Air-to-air missiles	AIM-92	AIM-92	United States	usa_aim-92	01
+operators	Air-to-air missiles	ATASK	ATASK	United Kingdom	rn_starstreak_air	01
+operators	Air-to-air missiles	Derby	Derby	Israel	is_derby	01
+operators	Air-to-air missiles	PL-12	PL-12A	China	plaaf_pl-12a	01
+operators	Air-to-air missiles	R-37	R-37	Soviet Union / Russia	wp_aa-13	01

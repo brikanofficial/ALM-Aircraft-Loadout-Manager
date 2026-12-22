@@ -1,0 +1,1064 @@
+{
+ "SSQ-41": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni LOFAR",
+  "introduced": 1965,
+  "lettered_rows_on_master_list": [
+   "SSQ-41B",
+   "SSQ-41A"
+  ],
+  "catalog_key": "SSQ-41",
+  "catalog": {
+   "designation": "AN/SSQ-41",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": 1965,
+   "replaced": "AN/SSQ-23; AN/SSQ-28",
+   "replaced_by": null,
+   "game_store": "usn_ssq-41",
+   "status": "sourced",
+   "notes": "4-element shaded line array at 60 or 300 ft; 31 fixed RF channels. No foreign operator found in any source."
+  },
+  "master_notes": "Holler: in 1965 the A-size SSQ-41 (10-6,000 Hz) replaced both the SSQ-23 (Julie) and SSQ-28 (Jezebel) as the fleet's primary passive buoy; 4-element shaded line array at 60 or 300 ft (18.3/91.4 m); 31 fixed RF channels; quarter-wave antenna. That description is footnoted to the SSQ-41A spec (MIL-S-22793C(AS), 1971), so it may describe the -41A. SSQ-41B: single hydrophone, 10-10,000 or 10-20,000 Hz. FAS (SSQ-41B): 10 Hz-20 kHz, depths 60 to 1,000 ft, 1/3/8 h, 31 channels at 1 W, fully working within 60 s (shallow) or 100 s (deep) after impact; SSQ-41N calibrated 5 Hz-2.4 kHz. life_h settings are the SSQ-41B's; the original SSQ-41's life was not found. Russian Wikipedia (translated): 'Manufacturers Sparton, Magnavox. Adopted in 1964. The SSQ-41B was produced 1975-1982'; AQA-3 and AQA-5 processed 8 and 16 buoys at once (citing Zarubezhnoye Voyennoye Obozreniye 1993). Chinese review 2019 (translated): 'In 1965 AN/SSQ-41 production began, replacing the Julie series and the SSQ-28; the later AN/SSQ-41B became standard on the P-3C.' MIL-S-22793E Notice 1 (SSQ-41B) is dated 15 Jun 1987. Game check: 3,600 s life = the 1-h setting; 100 m depth is close to the 300-ft (91.4 m) setting. Mass not found (known 9.0 kg was ai_lead); the Sparton product page could not be fetched: search failed after retries. Conversions: 60/300/1,000 ft = 18.3/91.4/305 m.",
+  "master_aka": "AN/SSQ-41A; AN/SSQ-41B (single hydrophone, wideband); AN/SSQ-41N (calibrated, 5-2,400 Hz); MIL-S-22793; Jezebel/LOFAR buoy",
+  "game_stores": {
+   "usn_ssq-41": {
+    "name": "AN/SSQ-41",
+    "nick": "LOFAR",
+    "source": "Sea Power (stock)",
+    "file_year": 1965,
+    "mass_kg": 9.5,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SSQ-41_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-41b": {
+    "name": "AN/SSQ-41B",
+    "nick": "LOFAR",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-41B_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {
+   "SSQ-41A": {
+    "status": "ai_lead",
+    "game_store": "usn_ssq-41",
+    "notes": "Year inferred from the date of the SSQ-41A military specification revision cited by NRL; not a stated service date. Size assumed from the SSQ-41 family."
+   },
+   "SSQ-41B": {
+    "service_year": 1975,
+    "status": "sourced",
+    "game_store": "usn_ssq-41b",
+    "notes": "Single-hydrophone LOFAR, 10 Hz-20 kHz, 60-1000 ft, 31 channels (FAS). A Chinese review says it became standard on the P-3C (P-3C introduced 1968). Service year not found. Size assumed from the SSQ-41 family."
+   }
+  },
+  "aircraft_that_get_each_store": {
+   "usn_ssq-41": [
+    "ara_s-61d from start",
+    "ch_p-3a from start",
+    "ch_p-3ach from start",
+    "ch_shu_16b_albatros from 1965",
+    "fr_as_332f from start",
+    "fr_as_532sc from start",
+    "fr_ec_725 from start",
+    "irina_sh-3d from start",
+    "jmsdf_hss-2 from start",
+    "mgp_ash-3d from start",
+    "mm_br1150 from 1972",
+    "mm_s-2f_tracker from start",
+    "mm_sh-3 from start",
+    "rcaf_ch-124 from 1989",
+    "rcaf_ch-124a from 1989",
+    "rcaf_cp-107_mk1 from 1965",
+    "rcaf_cp-107_mk1_early from 1965",
+    "rcaf_cp-107_mk1_late from 1965",
+    "rcaf_cp-107_mk2 from 1965",
+    "rcaf_cp-107_mk2_early from 1965",
+    "rcaf_cp-107_mk2_late from 1965",
+    "rcaf_cp-140_early from 1980",
+    "rcaf_cp-140_late from start",
+    "rn_nimrod_mr1 from start",
+    "rn_nimrod_mr2 from start",
+    "rn_sea_king_has5 from start",
+    "rok_p-3c from start",
+    "spa_p-3a from 1973",
+    "usn_p-2h from 1965",
+    "usn_p-3c from start",
+    "usn_s-2e from 1965",
+    "usn_s-3a from 1974",
+    "usn_s-3b from 1987",
+    "usn_sh-2f from 1973",
+    "usn_sh-3h from start",
+    "usn_sh-60f from 1989"
+   ],
+   "usn_ssq-41b": [
+    "spa_sh-60b from 1988",
+    "spa_sh-60bv1 from 1988",
+    "usn_p-2h from 1975",
+    "usn_p-3c from 1975",
+    "usn_s-2e from 1975"
+   ]
+  }
+ },
+ "SSQ-47": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "active range-only",
+  "introduced": null,
+  "lettered_rows_on_master_list": [
+   "SSQ-47B"
+  ],
+  "catalog_key": "SSQ-47",
+  "catalog": {
+   "designation": "AN/SSQ-47",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": "AN/SSQ-15",
+   "replaced_by": "AN/SSQ-50",
+   "game_store": "usn_ssq-47",
+   "status": "sourced",
+   "notes": "Sources give only 'late 1960s' (NRL) and '1960s' (museum); no exact year. Free-running CW ping every 10 s at one of six fixed frequencies (13-19 kHz)."
+  },
+  "master_notes": "Service year not found: NRL says \"late 1960s\"; the hobbyist prc68 table gives 1968 (secondary, not used). Free-running CW pulse every 10 s (NRL). Specs from FAS describe the 47B. Replaced the B-size SSQ-15; replaced in turn by the SSQ-50 CASS from the early 1970s (NRL). The 13.6 kg mass in the input \"specs\" was an unsourced estimate and is not used (game uses 16.3). Channels 1-12 come from the 1976-era table on prc68. No RF range or source level found.",
+  "master_aka": "range-only (RO) active sonobuoy; \"ranger buoy\" (FAS); variants SSQ-47A, SSQ-47B",
+  "game_stores": {
+   "usn_ssq-47": {
+    "name": "AN/SSQ-47",
+    "nick": "Range-Only",
+    "source": "Sea Power (stock)",
+    "file_year": 1968,
+    "mass_kg": 16.3,
+    "life_s": "1800",
+    "depth_ft": "100",
+    "sonar": "SSQ-47_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {
+   "SSQ-47B": {
+    "service_year": 1975,
+    "status": "ai_lead",
+    "game_store": "usn_ssq-47",
+    "notes": "Only evidence is a 1975 operating manual, so it existed by 1975; introduction year not found. The base-game store usn_ssq-47 may represent this model; not verified."
+   }
+  },
+  "aircraft_that_get_each_store": {
+   "usn_ssq-47": [
+    "ara_s-61d from start",
+    "mgp_ash-3d from start",
+    "mm_br1150 from start",
+    "mm_s-2f_tracker from start",
+    "mm_sh-3 from start",
+    "rcaf_ch-124 from start",
+    "rcaf_ch-124a from start",
+    "rcaf_cp-107_mk1 from start",
+    "rcaf_cp-107_mk1_early from start",
+    "rcaf_cp-107_mk1_late from start",
+    "rcaf_cp-107_mk2 from start",
+    "rcaf_cp-107_mk2_early from start",
+    "rcaf_cp-107_mk2_late from start",
+    "rcaf_cp-140_early from start",
+    "rcaf_cp-140_late from start",
+    "rn_nimrod_mr1 from start",
+    "rn_nimrod_mr2 from start",
+    "rn_sea_king_has5 from start",
+    "rn_wessex_has3 from start",
+    "spa_p-3a from 1997",
+    "usn_p-2h from start",
+    "usn_s-2e from start",
+    "usn_s-3a from start",
+    "usn_s-3b from start",
+    "usn_sh-2f from 1973",
+    "usn_sh-3h from start",
+    "usn_sh-60f from 1989"
+   ]
+  }
+ },
+ "SSQ-50": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "active command-activated CASS",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-50",
+  "catalog": {
+   "designation": "AN/SSQ-50",
+   "nickname": "CASS",
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": "AN/SSQ-47",
+   "replaced_by": null,
+   "game_store": "alm_ssq-50",
+   "status": "sourced",
+   "notes": "Introduced 'early 1970s' (no exact year found). 38 lb; four fixed sonar frequencies 6.5-9.5 kHz. Japan's HQS-32 is described as an SSQ-50 equivalent (blog, ai_lead)."
+  },
+  "master_notes": "Holler: introduced in the early 1970s to replace the SSQ-47; range-only A-size buoy that pinged only when commanded over a UHF link; transducer first at 60 ft (18.3 m), commandable down to 1,500 ft (457 m); 38 lb (17.2 kg); four fixed sonar frequencies in 6.5-9.5 kHz, with non-interchangeable transducers; each frequency version used specific channels within the 31 RF channels. Military Periscope: initial production 1969; SSQ-50A life 1 h, SSQ-50B 30 min; one of four sonar frequencies; 31 RF channels; hydrophone dropped to one of two preset depths. service_year left null ('early 1970s' only; production 1969); the known 1971 was ai_lead. Exact CASS frequencies are not given; DOSITS lists 6.5/7.5/8.5/9.5 kHz for the DICASS, which Holler calls similar to the CASS in sonar frequency, so the same set is likely (unconfirmed). Japan built an equivalent, the HQS-32 (Japanese blog citing Defense Agency procurement histories, translated: 'CASS buoy, equivalent of the SSQ-50; about 3,500 produced, procured FY1982-86; operating time 30-60 min'; low confidence; the blog's year conversions are inconsistent). The Russian Wikipedia 'AN/SSQ-50' article actually describes an SSQ-41-type passive Jezebel buoy and is disregarded. The FAS AN/SSQ-50 page is dead and its archive copy could not be read: search failed after retries. Manufacturer, source level and detection range not found.",
+  "master_aka": "CASS (Command Activated Sonobuoy System); AN/SSQ-50A (1 h life); AN/SSQ-50B (30 min life)",
+  "game_stores": {
+   "alm_ssq-50": {
+    "name": "AN/SSQ-50",
+    "nick": "CASS",
+    "source": "ALM",
+    "file_year": 1972,
+    "mass_kg": 17.2,
+    "life_s": "3600",
+    "depth_ft": "60",
+    "sonar": "ALM_SSQ-50_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-47"
+    ]
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "alm_ssq-50": [
+    "jmsdf_sh-60j from 1991",
+    "rcaf_cp-140_early from 1980",
+    "usn_p-3c from 1972",
+    "usn_s-3a from 1974",
+    "usn_s-3b from 1987",
+    "usn_sh-60f from 1989"
+   ]
+  }
+ },
+ "SSQ-53": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive directional DIFAR",
+  "introduced": 1969,
+  "lettered_rows_on_master_list": [
+   "SSQ-53A",
+   "SSQ-53B",
+   "SSQ-53D",
+   "SSQ-53E",
+   "SSQ-53F",
+   "SSQ-53G",
+   "SSQ-53H"
+  ],
+  "catalog_key": "SSQ-53",
+  "catalog": {
+   "designation": "AN/SSQ-53",
+   "nickname": "DIFAR",
+   "first_test_year": null,
+   "service_year": 1969,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "usn_ssq-53",
+   "status": "sourced",
+   "notes": "Development began 1965 (NRL). FAS says introduced 1968; NRL and a Chinese review give 1969 production. FMS operators are listed here when the notice names 'AN/SSQ-36/53/62' without a variant. Japan entry is a lead only: Japanese P-3Cs (from April 1981) carried DIFAR processors, but Japan also built its own DIFAR buoys (HQS-12/13). The Spanish Navy mod store spa_ssq-53 is a Spanish-operated copy of this buoy. A Japanese blog claims Korea license-builds some SSQ-53s (unconfirmed)."
+  },
+  "master_notes": "Holler: development began 1965; production 1969; DIFAR uses two orthogonal directional sensors, a compass and an omni hydrophone; noise issues remained after production started (drogues and mass dampers added). Cote: Admiral Martell, as OP-95, directed that DIFAR buoys be developed on a priority basis. Court record (Sparton v. US): Magnavox and Sanders were selected in FY1964-65; the original SSQ-53 first went into production in FY1968 (so first deliveries may predate the 1969 service year used here); Sparton became the third supplier in FY1969; the original hydrophone deployed to about 90 ft (27.4 m); the Navy wanted a dual-depth (about 1,000 ft) option, which led to Sparton's 'Deep DIFAR' (by Sept 1970) and the SSQ-53A; Sparton's first contract was 1,600 SSQ-53s for a little over $1 million. Chinese review 2019 (translated): 'The AN/SSQ-53 is A-size, 31 RF channels, one depth setting, acoustic band 10-2,400 Hz, finalized for production in 1969; the 53A added a second depth and two operating times; the 53B entered service in 1984 with 99 channels, 3 depths and 3 operating times.' FAS: 53B 100/400/1,000 ft, 1/3/8 h, 99 channels; 53C same in G-size (16.5 in); 53D 0.5-8 h, 90/400/1,000 ft, low cut 5 Hz; 53E adds UHF command function select and a 45-ft constant shallow omni. Ultra 2021 card (later variants): 53D(3) 7.1 kg, 53F 8.2 kg, 53G 9.5 kg; original SSQ-53 mass not found. Game check: 28,800 s (8 h) and 100 m fit the 53A/B era, not the 1969 original (fixed ~27 m); 100 m matches no stated setting (53B: 30.5/122/305 m); game mass 9.5 kg equals the modern SSQ-53G. The known FAS 'introduced 1968' claim is not on the current FAS page. Japan (lead only): JMSDF P-2Js got a DIFAR modernization from FY1981 (Japanese Wikipedia: 'DIFARソノブイの搭載に対応した近代化改修', 'modernization to carry DIFAR sonobuoys') and P-3Cs arrived from 1981 with AN/AQA-7(V)8 sets (ANU Press, ai_lead), but Japan also built its own DIFAR buoys (HQS-11/12/13), so SSQ-53 use by Japan is unconfirmed; Korean license production (Japanese blog) is unconfirmed. FMS operators are listed where notices name 'AN/SSQ-36/53/62' without a variant.",
+  "master_aka": "DIFAR (Directional Frequency Analysis and Recording); AN/SSQ-53A (dual depth; Sparton 'Deep DIFAR'); AN/SSQ-53B (EFS, 99 channels); AN/SSQ-53C (G-size); later AN/SSQ-53D/E/F/G",
+  "game_stores": {
+   "spa_ssq-53": {
+    "name": "AN/SSQ-53",
+    "nick": "DIFAR",
+    "source": "Spanish Navy Mod (Modern)",
+    "file_year": 1972,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-53_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-53"
+    ]
+   },
+   "usn_ssq-53": {
+    "name": "AN/SSQ-53",
+    "nick": "DIFAR",
+    "source": "Sea Power (stock)",
+    "file_year": 1972,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-53_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-53b": {
+    "name": "AN/SSQ-53B",
+    "nick": "DIFAR",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-53B_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-53d": {
+    "name": "AN/SSQ-53D",
+    "nick": "DIFAR",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-53D_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-53f": {
+    "name": "AN/SSQ-53F",
+    "nick": "DIFAR",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-53F_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-53g": {
+    "name": "AN/SSQ-53G",
+    "nick": "DIFAR",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-53G_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-53h": {
+    "name": "AN/SSQ-53H",
+    "nick": "DIFAR",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-53H_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {
+   "SSQ-53A": {
+    "service_year": 1974,
+    "status": "ai_lead",
+    "game_store": "usn_ssq-53",
+    "notes": "Existed by December 1975 (manual date); introduction year not found. Adds a second depth and two life settings (Chinese review)."
+   },
+   "SSQ-53B": {
+    "service_year": 1981,
+    "first_test_year": 1983,
+    "status": "sourced",
+    "game_store": "usn_ssq-53b",
+    "notes": "99 RF channels, three depths, three life settings. Foreign operators are a lead only: they flew P-3s with the AQA-7 processor built for SSQ-53B/62B/77A, but no source says they bought these buoys. SSQ-53C was a G-size 53B (FAS); no store. Deliveries from Aug 1981 precede the listed 1983 first test; Brikan 2026-12-11 (question 3): delivery and contract dates."
+   },
+   "SSQ-53D": {
+    "service_year": 1989,
+    "status": "sourced",
+    "game_store": "usn_ssq-53d",
+    "notes": "Entered service 1991 per a Chinese review; Russian Wikipedia says produced from 1989. Canadian-made derivatives SSQ-53D(3) and 53D(4, GPS) are still offered by Ultra Maritime (Canada spec). Canada date is 'in use by 1996'."
+   },
+   "SSQ-53E": {
+    "service_year": 1998,
+    "status": "sourced",
+    "notes": "ECP developed FY97: adds Constant Shallow Omni, CFS, extra 200-ft depth and AGC. FY97 contracts awarded April-May 1997; first deliveries September 1998 to January 1999 (same budget exhibit). No store."
+   },
+   "SSQ-53F": {
+    "service_year": 2000,
+    "status": "sourced",
+    "game_store": "usn_ssq-53f",
+    "notes": "Year from a Chinese review (2000); no US primary source for first delivery found. Taiwan report is a news blog citing the Taipei Times (Jan 2012). Italy 2021 buy was a stock replenishment."
+   },
+   "SSQ-53G": {
+    "service_year": 2017,
+    "first_test_year": 2015,
+    "status": "sourced",
+    "game_store": "usn_ssq-53g",
+    "notes": "First test year = April 2015 order for P-8A Increment 2 IOC training buoys (FPDS record via GovTribe). Service year = first production delivery order found (FY17, April 2017, USAspending). An export 'SSQ-53G (GPS)' model exists (Forecast International). Foreign dates are order or notification years, not delivery."
+   },
+   "SSQ-53H": {
+    "service_year": 2024,
+    "status": "sourced",
+    "game_store": "usn_ssq-53h",
+    "notes": "LRIP awards September-October 2024 (Ultra Maritime and Sparton); full production delivery orders followed in June 2025. No foreign buyer found yet."
+   }
+  },
+  "aircraft_that_get_each_store": {
+   "spa_ssq-53": [],
+   "usn_ssq-53": [
+    "ara_p-3b from start",
+    "ara_s-61d-4 from start",
+    "ch_p-3a from start",
+    "ch_p-3ach from start",
+    "ch_shu_16b_albatros from start",
+    "dk_mh-60r from 2023",
+    "gre_hu_16b from start",
+    "hn_mh-60r from 2024",
+    "jmsdf_ps-1 from start",
+    "mgp_ash-3d from 1980",
+    "mm_br1150 from 1980",
+    "mm_sh-3 from 1980",
+    "raaf_ap-3c from 2002",
+    "raaf_p8 from 2016",
+    "ran_mh-60r from 2013",
+    "ran_s-70b-2_seahawk from 1988",
+    "rcaf_ch-124 from 1986",
+    "rcaf_ch-124a from 1986",
+    "rcaf_cp-107_mk1 from 1983",
+    "rcaf_cp-107_mk1_early from 1983",
+    "rcaf_cp-107_mk1_late from 1983",
+    "rcaf_cp-107_mk2 from 1983",
+    "rcaf_cp-107_mk2_early from 1983",
+    "rcaf_cp-107_mk2_late from 1983",
+    "rcaf_cp-140_early from 1980",
+    "rcaf_cp-140_late from start",
+    "rnzaf_p8 from 2023",
+    "rok_mh60 from 2024",
+    "rok_p-3c from start",
+    "spa_p-3a from start",
+    "spa_sh-60b from 1988",
+    "spa_sh-60b_block1 from 2002",
+    "spa_sh-60bv1 from 1988",
+    "spa_sh-60bv1_block1 from 2002",
+    "usn_mh-60r from 2006",
+    "usn_mh-60r_p2 from 2006",
+    "usn_p-3c from 1972",
+    "usn_p-8a from 2013",
+    "usn_s-2e from 1972",
+    "usn_s-3a from 1974",
+    "usn_s-3b from 1987",
+    "usn_sh-2f from 1973",
+    "usn_sh-3h from 1972",
+    "usn_sh-60b from 1984",
+    "usn_sh-60b_late from 1984",
+    "usn_sh-60f from 1989",
+    "usn_v-19a from start"
+   ],
+   "usn_ssq-53b": [
+    "mgp_ash-3d from 1985",
+    "mm_br1150 from 1985",
+    "mm_sh-3 from 1985",
+    "mm_sh-3_91 from start",
+    "spa_p-3a from 1988",
+    "usn_p-3c from 1984"
+   ],
+   "usn_ssq-53d": [
+    "mgp_ash-3d from 1992",
+    "mm_br1150 from 1992",
+    "mm_sh-3_91 from 1992",
+    "raaf_ap-3c from start",
+    "rcaf_cp-140_early from 1996",
+    "rcaf_cp-140_late from 2014",
+    "rok_p-3c from 1995",
+    "spa_p-3a from 1997",
+    "usn_p-3c from 1998",
+    "usn_sh-60b_late from 1998",
+    "usn_sh-60f from 1998"
+   ],
+   "usn_ssq-53f": [
+    "be_nh90 from start",
+    "hn_mh-60r from start",
+    "ita_sh-101a from start",
+    "ita_sh90 from 2011",
+    "mgp_ash-3d from 2002",
+    "mm_br1150 from 2002",
+    "mm_sh-3_91 from 2002",
+    "raaf_ap-3c from 2011",
+    "ran_mh-60r from start",
+    "rcaf_cp-140_late from 2014",
+    "rok_mh60 from start",
+    "spa_p-3a from 2003",
+    "usn_mh-60r from 2011",
+    "usn_mh-60r_p2 from 2011",
+    "usn_p-3c from 2013",
+    "usn_p-8a from 2013",
+    "usn_sh-60b_late from 2013"
+   ],
+   "usn_ssq-53g": [
+    "raaf_p8 from 2022",
+    "ran_mh-60r from 2022",
+    "rnzaf_p8 from 2023",
+    "rok_mh60 from 2024",
+    "usn_mh-60r from 2022",
+    "usn_mh-60r_p2 from 2022",
+    "usn_p-8a from 2022"
+   ],
+   "usn_ssq-53h": [
+    "de_nh90 from start",
+    "dk_mh-60r from start",
+    "ger_nh90 from start",
+    "ita_sh90 from start",
+    "nl_nh90 from start",
+    "raaf_p8 from 2026",
+    "ran_mh-60r from 2026",
+    "rnzaf_p8 from 2026",
+    "rok_mh60 from 2026",
+    "usn_mh-60r from 2026",
+    "usn_mh-60r_p2 from 2026",
+    "usn_p-8a from 2026",
+    "usn_sh-60b_late from start"
+   ]
+  }
+ },
+ "SSQ-57": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni LOFAR",
+  "introduced": 1969,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-57",
+  "catalog": {
+   "designation": "AN/SSQ-57",
+   "nickname": null,
+   "first_test_year": 1969,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": "AN/SSQ-53F (merged)",
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Calibrated special-purpose LOFAR (ambient noise, source level). 'Early 1970s' only; handbook for SSQ-57(XN-3) dated 1969. No store."
+  },
+  "master_notes": "Special-purpose buoy for calibrating ambient sea noise, monitoring exercises or collecting acoustic intelligence (Forecast International); NRL: \"introduced in the early 1970s\". First test year 1969 = date of the handbook for the experimental SSQ-57(XN-3) (no later than). Service year not found (hobbyist prc68 lists the 57A from 1972; not used). Last SSQ-57B order completed in 1991 (Forecast International); the 1998 NTSP still lists the 57B; the 2000 NTSP says a contact can be fixed with as few as three 57B buoys. SSQ-57A: launch up to 25,000 ft and 380 kt with a parachute instead of the rotochute, CO2-inflated float (NRL); spec MIL-S-81478C(AS) of 1 April 1985 superseded the 1979 issue (prc68). SSQ-57M: moored, 12-hour battery, anchors in 25-120 m of water with salinity down to zero (FAS). The SSQ-57 role passed to the calibrated omni of the SSQ-53F (NRL). 60/90/400 ft = 18.3/27.4/121.9 m. No mass or RF range found.",
+  "master_aka": "calibrated LOFAR; SSQ-57(XN-3), SSQ-57A, SSQ-57B; SSQ-57M = moored version of the 57A",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "SSQ-62": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "active directional DICASS",
+  "introduced": 1980,
+  "lettered_rows_on_master_list": [
+   "SSQ-62A",
+   "SSQ-62B",
+   "SSQ-62C",
+   "SSQ-62D",
+   "SSQ-62E",
+   "SSQ-62F",
+   "SSQ-62G"
+  ],
+  "catalog_key": "SSQ-62",
+  "catalog": {
+   "designation": "AN/SSQ-62",
+   "nickname": "DICASS",
+   "first_test_year": null,
+   "service_year": 1980,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "usn_ssq-62",
+   "status": "sourced",
+   "notes": "ASU June 1980 (FAS); NRL says introduced late 1970s. The Spanish Navy mod store spa_ssq-62 is a Spanish-operated copy. Variant not stated in FMS notices or the 1996 Canadian source."
+  },
+  "master_notes": "Approval for Service Use June 1980 (FAS); NRL: \"introduced in the late 1970s\". With the SSQ-77 it gave a \"three-to-five fold improvement over existing active and passive airborne sensors\" (FAS). NRL: similar to the CASS in size, weight (CASS: 38 lb = 17.2 kg) and sonar frequency, with CW plus FM sweeps; early DICASS shared the CASS transducer problem (one frequency per transducer). No weight, life or depth was found for the original 62 (a hobbyist page cites \"4-hour life and 50 seconds of ping time\" without a source; not used). FMS notices name \"SSQ-62\" without a variant. Japanese counterpart: JMSDF HQS-33 DICASS, procured from FY1985 (Japanese blog citing the Defense Agency procurement history: \"昭和60年度(1985年)から調達を始めた\" = \"procurement began in FY1985\"). No RF range or source level found.",
+  "master_aka": "DICASS (Directional Command Activated Sonobuoy System); early SSQ-62A; Japanese counterpart HQS-33",
+  "game_stores": {
+   "spa_ssq-62": {
+    "name": "AN/SSQ-62",
+    "nick": "DICASS",
+    "source": "Spanish Navy Mod (Modern)",
+    "file_year": 1980,
+    "mass_kg": 16.3,
+    "life_s": "14400",
+    "depth_ft": "100",
+    "sonar": "SSQ-62_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-62"
+    ]
+   },
+   "usn_ssq-62": {
+    "name": "AN/SSQ-62",
+    "nick": "DICASS",
+    "source": "Sea Power (stock)",
+    "file_year": 1980,
+    "mass_kg": 16.3,
+    "life_s": "14400",
+    "depth_ft": "100",
+    "sonar": "SSQ-62_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-62b": {
+    "name": "AN/SSQ-62B",
+    "nick": "DICASS",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 16.3,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-62B_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-62c": {
+    "name": "AN/SSQ-62C",
+    "nick": "DICASS",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 16.3,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-62C_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-62d": {
+    "name": "AN/SSQ-62D/B",
+    "nick": "DICASS",
+    "source": "Euromod - Modern Royal Australian Navy Mod",
+    "file_year": 0,
+    "mass_kg": 16.3,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-62D_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-62e": {
+    "name": "AN/SSQ-62E",
+    "nick": "DICASS",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 16.3,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-62E_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-62f": {
+    "name": "AN/SSQ-62F",
+    "nick": "DICASS",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 16.3,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-62E_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-62g": {
+    "name": "AN/SSQ-62G",
+    "nick": "DICASS",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 16.3,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-62G_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {
+   "SSQ-62B": {
+    "service_year": 1981,
+    "status": "sourced",
+    "game_store": "usn_ssq-62b",
+    "notes": "31 preset RF channels, four preset sonar channels, 90/400/1500 ft. Introduction year not found."
+   },
+   "SSQ-62C": {
+    "service_year": 1995,
+    "status": "sourced",
+    "game_store": "usn_ssq-62c",
+    "notes": "Development contracts late 1991 (Magnavox and Sparton). 86 preset sonar/RF channel pairs; 1500/2500-ft deep option."
+   },
+   "SSQ-62D": {
+    "service_year": 1997,
+    "status": "sourced",
+    "game_store": "usn_ssq-62d",
+    "notes": "FY94 lot: contract awarded August 1996, first delivery May 1997. Thermal battery, shallow/deep depth families. Store is in Euromod RAN."
+   },
+   "SSQ-62E": {
+    "service_year": 1999,
+    "status": "sourced",
+    "game_store": "usn_ssq-62e",
+    "notes": "Adds CFS and all four sonar channels in one buoy. FY98 contracts awarded February 1998; first deliveries June-August 1999. Defense Industry Daily list (c. 2015) gives buyers without years."
+   },
+   "SSQ-62F": {
+    "service_year": 2016,
+    "first_test_year": 2015,
+    "status": "sourced",
+    "game_store": "usn_ssq-62f",
+    "notes": "GPS-capable 62E successor. First test year = April 2015 P-8A Inc 2 training order; service year = first production delivery order found (FY17, awarded November 2016; FPDS record via GovTribe). That FY17 order was later modified for UK FMS buoys (2018), so UK use may predate 2021."
+   },
+   "SSQ-62G": {
+    "service_year": 2024,
+    "status": "sourced",
+    "game_store": "usn_ssq-62g",
+    "notes": "LRIP contract July 29, 2024 (Ultra Maritime); production delivery order October 2025. No foreign buyer found yet."
+   },
+   "SSQ-62A": {
+    "service_year": 1981,
+    "status": "sourced",
+    "notes": "Magnavox deliveries 1981-93 (court record). No game store; the nearest is the unlettered usn_ssq-62. On the ROK Navy list. Brikan 2026-12-11 (question 3): delivery and contract dates."
+   }
+  },
+  "aircraft_that_get_each_store": {
+   "spa_ssq-62": [],
+   "usn_ssq-62": [
+    "ara_p-3b from start",
+    "ara_s-61d-4 from start",
+    "ch_p-3a from start",
+    "ch_p-3ach from start",
+    "dk_mh-60r from 2023",
+    "hn_mh-60r from 2024",
+    "jmsdf_ps-1 from start",
+    "mgp_ash-3d from 1982",
+    "mm_br1150 from 1982",
+    "mm_sh-3 from 1982",
+    "raaf_ap-3c from 2002",
+    "raaf_p8 from 2016",
+    "ran_mh-60r from 2013",
+    "ran_s-70b-2_seahawk from 1988",
+    "rcaf_ch-124 from 1983",
+    "rcaf_ch-124a from 1983",
+    "rcaf_cp-107_mk1 from 1983",
+    "rcaf_cp-107_mk1_early from 1983",
+    "rcaf_cp-107_mk1_late from 1983",
+    "rcaf_cp-107_mk2 from 1983",
+    "rcaf_cp-107_mk2_early from 1983",
+    "rcaf_cp-107_mk2_late from 1983",
+    "rcaf_cp-140_early from 1980",
+    "rcaf_cp-140_late from 2014",
+    "rnzaf_p8 from 2023",
+    "rok_mh60 from 2024",
+    "rok_p-3c from 1995",
+    "spa_p-3a from 1998",
+    "spa_sh-60b from 1988",
+    "spa_sh-60b_block1 from 2002",
+    "spa_sh-60bv1 from 1988",
+    "spa_sh-60bv1_block1 from 2002",
+    "usn_mh-60r from 2006",
+    "usn_mh-60r_p2 from 2006",
+    "usn_p-3c from 1980",
+    "usn_p-8a from 2013",
+    "usn_s-3a from 1980",
+    "usn_s-3b from 1987",
+    "usn_sh-2f from 1980",
+    "usn_sh-3h from 1982",
+    "usn_sh-60b from 1984",
+    "usn_sh-60b_late from 1984",
+    "usn_sh-60f from 1989",
+    "usn_v-19a from start"
+   ],
+   "usn_ssq-62b": [
+    "mgp_ash-3d from 1984",
+    "mm_br1150 from 1984",
+    "mm_sh-3 from 1984",
+    "mm_sh-3_91 from start",
+    "spa_p-3a from 1988",
+    "usn_p-3c from 1983"
+   ],
+   "usn_ssq-62c": [
+    "jmsdf_sh-60j from start",
+    "mgp_ash-3d from 1997",
+    "mm_br1150 from 1997",
+    "mm_sh-3_91 from 1997",
+    "usn_p-3c from 1998",
+    "usn_sh-60b_late from 1998",
+    "usn_sh-60f from 1998"
+   ],
+   "usn_ssq-62d": [
+    "raaf_ap-3c from start"
+   ],
+   "usn_ssq-62e": [
+    "be_nh90 from start",
+    "ita_sh-101a from start",
+    "ita_sh90 from 2011",
+    "jmsdf_sh-60k from start",
+    "mgp_ash-3d from 2004",
+    "mm_br1150 from 2004",
+    "mm_sh-3_91 from 2004",
+    "ran_mh-60r from start",
+    "rok_mh60 from start",
+    "usn_p-3c from 1999",
+    "usn_sh-60b_late from 1999"
+   ],
+   "usn_ssq-62f": [
+    "raaf_p8 from 2022",
+    "ran_mh-60r from 2022",
+    "rnzaf_p8 from 2023",
+    "rok_mh60 from 2024",
+    "usn_mh-60r from 2022",
+    "usn_mh-60r_p2 from 2022",
+    "usn_p-8a from 2022"
+   ],
+   "usn_ssq-62g": [
+    "de_nh90 from start",
+    "dk_mh-60r from start",
+    "ger_nh90 from start",
+    "ita_sh90 from start",
+    "nl_nh90 from start",
+    "raaf_p8 from start",
+    "rnzaf_p8 from start",
+    "usn_mh-60r from start",
+    "usn_mh-60r_p2 from start",
+    "usn_p-8a from start",
+    "usn_sh-60b_late from start"
+   ]
+  }
+ },
+ "SSQ-75": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "other",
+  "introduced": 1981,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-75",
+  "catalog": {
+   "designation": "AN/SSQ-75",
+   "nickname": "ERAPS",
+   "first_test_year": 1981,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "usn_ssq-75",
+   "status": "sourced",
+   "notes": "Expendable Reliable Acoustic Path Sonobuoy: command-activated long-range active buoy (range, bearing, Doppler). Funded FY76; about 1,305 low-rate units built; platforms P-3C and S-3B. Never in full production, so no service year; per the ALM rule use the first test year (OT-IIA, FY93). TECHEVAL/OPEVAL FY94. An FY76 study looked at a B-size buoy, but final size is not stated."
+  },
+  "master_notes": "Kind \"other\": an expendable, command-activated, long-range active buoy using the reliable acoustic path (closest listed kind: active directional DICASS). First test year corrected from 1993 to 1981: Forecast International records air-drop tests of the engineering development models in FY81 (more air-drop and over-the-side sea tests FY83, OT-IIA with a stand-alone processor FY86, OT-IIB FY88, OT-IIA complete FY93, TECHEVAL/OPEVAL FY94); FY78 tests only proved reliable-acoustic-path propagation. Never entered full production: Approval for Limited Production April 1985, LRIP from 1992, development cancelled 1997, last contract completed 1999; about 900 pre-production units by end 1995 and about 1,305 by 2001 (Forecast International). Size not stated (an FY76 contract studied a B-size buoy). Detection range 27.8 km = Forecast International's \"maximum range is 15 nautical miles\". Unit cost about US$6,000 (FY92). Caution: Forecast International describes the July 1992 ERAPSCO contract (N62269-92-C-0570) as \"1,275 air deployable active receiver sonobuoy systems\" - the ADAR (SSQ-101) name - so some ERAPS production counts may be ADAR units. 60-16,500 ft = 18.3-5,029 m. No RF data found.",
+  "master_aka": "ERAPS (Expendable Reliable Acoustic Path Sonobuoy)",
+  "game_stores": {
+   "usn_ssq-75": {
+    "name": "AN/SSQ-75A",
+    "nick": "ERAPS",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 20.0,
+    "life_s": "10800",
+    "depth_ft": "100",
+    "sonar": "SSQ-75_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "usn_ssq-75": [
+    "usn_p-3c from 1985",
+    "usn_s-3a from 1987",
+    "usn_s-3b from 1987"
+   ]
+  }
+ },
+ "SSQ-77": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "VLAD vertical line array",
+  "introduced": 1980,
+  "lettered_rows_on_master_list": [
+   "SSQ-77A",
+   "SSQ-77B",
+   "SSQ-77C"
+  ],
+  "catalog_key": "SSQ-77",
+  "catalog": {
+   "designation": "AN/SSQ-77",
+   "nickname": "VLAD",
+   "first_test_year": 1978,
+   "service_year": 1980,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "usn_ssq-77",
+   "status": "sourced",
+   "notes": "Development began late 1970s (NRL). First production model was SSQ-77A (1981); the base-game store usn_ssq-77 is mapped here (likely represents 77A). Hermes (Canada) was a second production source."
+  },
+  "master_notes": "First test year kept at 1978: FY76 funds bought about 2,000 Service Test Models for OPEVAL planned in FY78; Forecast International then says OPEVAL started in FY79 (Oct 1978-Sep 1979). Approval for Service Use June 1980 (FAS). Hazeltine won a FY80 contract for 615 buoys; first-article testing slipped to late FY81 and the House Appropriations Committee recommended deleting FY81 funds over reliability problems. Production model SSQ-77A from 1981 (NRL). Channel, life and depth data are Forecast International's for the SSQ-77(V) family; nothing separate for the original buoy. With the SSQ-62 it gave a \"three-to-five fold improvement\" (FAS). Japanese counterpart: JMSDF HQS-42 VLAD (Japanese blog: \"DIFARの中でも長距離探知を目的としたVLADブイ\" = \"a VLAD buoy aimed at long-range detection\"). No mass or RF range found.",
+  "master_aka": "VLAD (Vertical Line Array DIFAR); Japanese counterpart HQS-42",
+  "game_stores": {
+   "usn_ssq-77": {
+    "name": "AN/SSQ-77",
+    "nick": "VLAD",
+    "source": "Sea Power (stock)",
+    "file_year": 1980,
+    "mass_kg": 10.4,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-77_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-77b": {
+    "name": "AN/SSQ-77B",
+    "nick": "VLAD",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 11.3,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-77B_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-77c": {
+    "name": "AN/SSQ-77C",
+    "nick": "VLAD",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 20.0,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-77C_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {
+   "SSQ-77A": {
+    "service_year": 1981,
+    "status": "sourced",
+    "game_store": "usn_ssq-77",
+    "notes": "See AN/SSQ-77 for the store."
+   },
+   "SSQ-77B": {
+    "service_year": 1990,
+    "status": "sourced",
+    "game_store": "usn_ssq-77b",
+    "notes": "In production by 1995 at the latest; introduction year not found."
+   },
+   "SSQ-77C": {
+    "service_year": 2004,
+    "status": "sourced",
+    "game_store": "usn_ssq-77c",
+    "notes": "Listed in the Navy production sonobuoy specification dated October 2008; introduction year not found."
+   }
+  },
+  "aircraft_that_get_each_store": {
+   "usn_ssq-77": [
+    "dk_mh-60r from start",
+    "ran_mh-60r from start",
+    "rcaf_ch-124 from 1987",
+    "rcaf_ch-124a from 1987",
+    "rcaf_cp-107_mk1 from 1990",
+    "rcaf_cp-107_mk1_early from 1990",
+    "rcaf_cp-107_mk1_late from 1990",
+    "rcaf_cp-107_mk2 from 1990",
+    "rcaf_cp-107_mk2_early from 1990",
+    "rcaf_cp-107_mk2_late from 1990",
+    "rcaf_cp-140_early from 1980",
+    "rcaf_cp-140_late from 1980",
+    "rok_mh60 from start",
+    "rok_p-3c from start",
+    "spa_p-3a from start",
+    "usn_mh-60r from start",
+    "usn_p-3c from 1980",
+    "usn_s-3a from 1980",
+    "usn_s-3b from 1987",
+    "usn_sh-2f from 1980",
+    "usn_sh-3h from 1980",
+    "usn_sh-60b from 1984",
+    "usn_sh-60b_late from 1984",
+    "usn_sh-60f from 1989",
+    "usn_v-19a from start"
+   ],
+   "usn_ssq-77b": [
+    "jmsdf_sh-60j from start",
+    "usn_p-3c from 1990",
+    "usn_sh-60b_late from 1990"
+   ],
+   "usn_ssq-77c": [
+    "ita_sh-101a from start",
+    "jmsdf_sh-60k from start",
+    "raaf_p8 from start",
+    "rnzaf_p8 from start",
+    "usn_p-3c from 2012",
+    "usn_p-8a from 2013"
+   ]
+  }
+ },
+ "SSQ-101": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "multistatic receiver",
+  "introduced": 2001,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-101",
+  "catalog": {
+   "designation": "AN/SSQ-101",
+   "nickname": "ADAR",
+   "first_test_year": 1997,
+   "service_year": 2001,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "usn_ssq-101",
+   "status": "sourced",
+   "notes": "Multistatic receiver (planar array) for IEER/MAC. IOC year is the scheduled date from the October 1999 training plan; actual IOC not confirmed. A Chinese review says use began 1991 (conflicts; likely development start). SSQ-101B replaced 101A (Ultra reference card) and was in full-rate production FY19-23."
+  },
+  "master_notes": "Years: DT-I FY97 (VX-1), demonstrations 1997 and 1998, DT-II FY98 on S-3B, OT-II Oct-Dec 1998, Milestone III (full production) March 1999; the Sept 1998 NTSP planned fleet introduction in FY99, the Oct 1999 NTSP moved IOC to late FY2001 (kept as service year). A Chinese review (Electronics Optics & Control, 2019) says the US Navy began using the SSQ-101 in 1991 (\"1991 年,美国海军开始使用...\" = \"in 1991 the US Navy began using\") and gives \"阵元数量40\" (\"40 array elements\"); the 1991 date conflicts with all US sources and is likely the start of development. Mass 14.1 kg (31 lb) is for SSQ-101B; no SSQ-101/101A weight was found (game uses 14.5). The Navy production spec dated March 2016 still covered SSQ-101A; a 2020 DPA Title III effort aimed at capacity for up to 18,000 SSQ-101B per year. Forecast International's SSQ-75 report lists a July 1992 ERAPSCO contract for \"1,275 air deployable active receiver sonobuoy systems\", which may be ADAR units credited to ERAPS. Japanese equivalent: JMSDF HQS-15 horizontal-array buoy (Japanese blog: \"水平型ソノブイ。AN/SSQ-101の同格\" = \"horizontal sonobuoy, equivalent of AN/SSQ-101\"). No RF range found.",
+  "master_aka": "ADAR (FAS/NTSP: Air Deployable Active Receiver; NRL: Advanced Deployable Acoustic Receiver); variants AN/SSQ-101A, AN/SSQ-101B",
+  "game_stores": {
+   "usn_ssq-101": {
+    "name": "AN/SSQ-101A",
+    "nick": "ADAR",
+    "source": "Euromod - Main Pack",
+    "file_year": 1999,
+    "mass_kg": 14.5,
+    "life_s": "14400",
+    "depth_ft": "100",
+    "sonar": "SSQ-101A_Sonar",
+    "file_built_on": null
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "usn_ssq-101": [
+    "ita_sh-101a from start",
+    "raaf_p8 from 2016",
+    "ran_mh-60r from 2013",
+    "rnzaf_p8 from 2023",
+    "usn_mh-60r from 2011",
+    "usn_mh-60r_p2 from 2011",
+    "usn_p-3c from 1999",
+    "usn_p-8a from 2014",
+    "usn_s-3a from 1999",
+    "usn_s-3b from 1999",
+    "usn_sh-2f from 1999",
+    "usn_sh-60b from 1999",
+    "usn_sh-60b_late from 1999",
+    "usn_sh-60f from 1999"
+   ]
+  }
+ },
+ "SSQ-125": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "active multistatic source",
+  "introduced": 2015,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-125",
+  "catalog": {
+   "designation": "AN/SSQ-125",
+   "nickname": "MAC source",
+   "first_test_year": 2010,
+   "service_year": 2015,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Coherent electro-acoustic source used with SSQ-101 receivers. First production buy FY2011 (first delivery April 2012); MAC fielded 2015. SSQ-125A was newly qualified in 2022 (Sparton press release). No store listed in scope. Norway date is the year Congress was notified (December 2016)."
+  },
+  "master_notes": "Source level 213 dB and 950 Hz fundamental come only from a Chinese review (Electronics Optics & Control, 2019: \"SSQ-125 采用多个压电陶瓷换能器构成线列发射阵，基频 950 Hz,声源级 213 dB\" = \"uses several piezoceramic transducers as a line transmit array, fundamental 950 Hz, source level 213 dB\"); no US source gives a figure (Ultra only says \"industry-leading source level\"). Test history: MAC operational test events on P-3C off Jacksonville in spring 2012, IOT&E on P-3C completed October 2013 (limited by a shortage of source buoys); MAC Phase 1 fielded 2015 (DOT&E). First test year 2010 kept from input (FY2011 budget data), not re-checked here. Duty cycle 10 % max (Sparton) or 8.3 % max (125B). Variants: SSQ-125A (NAVAIR FY24-26 sources sought, up to 18,000 a year; second source Lockheed Martin RMS), SSQ-125B (Ultra, 17.2 kg / 38 lb, 97 channels), \"Modified High Duty Cycle\" SSQ-125 (Sparton IDIQ for up to 20,000, 2024). Mass: 16.3 kg (36 lb) for SSQ-125 (Ultra card, Sparton). Japanese equivalent: JMSDF HQS-34 electric sound-source buoy (Japanese blog: \"電気式音源ブイ…SSQ-110シリーズ SSQ-125シリーズの同格\" = \"electric source buoy, equivalent of SSQ-110/SSQ-125 series\"). No RF range found.",
+  "master_aka": "MAC source; Low Frequency Coherent Source (LFCS, Ultra); Air Deployable Coherent Source (Forecast International); AEER source / ADLFP (Chinese review); variants SSQ-125A, SSQ-125B; \"Modified High Duty Cycle\" version (2024 contract)",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "SSQ-36": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "bathythermograph",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-36",
+  "catalog": {
+   "designation": "AN/SSQ-36",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Brief per scope. First service year not found; spec MIL-B-22356 had reached revision F by 1985. SSQ-36B was being bought from Hermes (Canada) and Sparton by FY94. Canada date is 'in use by' (Air Fan International, July 1996, quoted on jproc.ca). Italian buys were stock replenishments, so earlier use is implied."
+  },
+  "master_notes": "Service year not found; the SSQ-36 already appears (channels 12/14/16) in the channel table that prc68 places in the time frame of NAVAIR 28-SSQ-500-1 (1976), so it was in use by about 1976. SSQ-36B mass varies by maker and sheet: 7.7 kg / 17 lb (Ultra 2021 card and Feb 2024 datasheet), 8.53 kg / 18.8 lb (Sparton), and an internally inconsistent \"14.9 lbs / 4.8 kg\" on Ultra's March 2026 sheet. Operating depth 2,625 ft = 800 m; 1000/2000 ft = 305/610 m. NAVAIR FY24-26 sources sought: up to 7,500 SSQ-36B a year. India requested the SSQ-36 with the 53G/62F in Aug 2024 for P-8I/MH-60R (IDSA). Japanese Wikipedia: the JMSDF uses its own BT buoy HQS-51 instead (\"海上自衛隊では、BTブイ HQS-51を使用している\" = \"the JMSDF uses the HQS-51 BT buoy\"). No RF range found.",
+  "master_aka": "BT (bathythermograph) sonobuoy; SSQ-36B \"EXBT\"; Navy spec title \"Bathythermograph Transmitting Set AN/SSQ-36B\"",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ }
+}

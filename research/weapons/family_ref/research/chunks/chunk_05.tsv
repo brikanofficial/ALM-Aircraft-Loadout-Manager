@@ -1,0 +1,15 @@
+kind	category	family	designation	country	stores	workbook
+operators	Bombs	M117	M117	United States	usaf_m117	03
+operators	Bombs	M118	M118	United States	usaf_m118	03
+operators	Bombs	OFAB-100	OFAB-100-120	Soviet Union / Russia	wp_fab-100	03
+operators	Bombs	OFAB-250	OFAB-250-270	Soviet Union / Russia	sov_il102_fab250	03
+operators	Bombs	RBK-250	RBK-250	Soviet Union / Russia	wp_rbk-250	03
+operators	Bombs	SAMP Type 21	SAMP Type 21	France	fr_samp_t21	03
+operators	Bombs	SAMP Type 25	SAMP Type 25	France	fr_samp_t25	03
+operators	Bombs	STABO	STABO	Italy	am_stabo	03
+operators	Bombs	Suicide bomb	Suicide bomb	Generic	suicide_bomb	03
+operators	Bombs	Type 100	Type 100-2	China	pla_type-2	03
+operators	Bombs	Type 250	Type 250-3	China	pla_type-3-250	03
+operators	Bombs	Type 500	Type 500-2	China	plaaf_500-ⅱ	03
+operators	Bombs	Type 500	Type 500-3	China	plaaf_500-ⅲ	03
+operators	Bombs	Type 500	Type 500-3	China	pla_type-3-500	03

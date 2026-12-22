@@ -1,0 +1,2016 @@
+{
+ "A-4 (ADF/RAN)|agm-12": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_A-4G_Skyhawk",
+  "status": "sourced",
+  "operator": "Australia (RAN FAA)",
+  "quote": "it lacked the A-4F's ability to launch guided air-to-ground weapons",
+  "translation": "",
+  "note": "RAN A-4G (1967-84) had no Bullpup/Shrike capability. (A-4 (ADF/RAN) treated as the RAN A-4G.)"
+ },
+ "A-4 (ADF/RAN)|agm-45": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_A-4G_Skyhawk",
+  "status": "sourced",
+  "operator": "Australia (RAN FAA)",
+  "quote": "it lacked the A-4F's ability to launch guided air-to-ground weapons",
+  "translation": "",
+  "note": "RAN A-4G (1967-84) had no Bullpup/Shrike capability. (A-4 (ADF/RAN) treated as the RAN A-4G.)"
+ },
+ "A-4 (ADF/RAN)|mk-50": {
+  "never": true,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "Australia",
+  "quote": "1) MK-50 with MK-15 Parapack",
+  "translation": "",
+  "note": "Chart-to-family mismatch: the A-4 SAC lists the Mk 50 aircraft-laid MINE, but game family mk-50 is the Mk 50 torpedo (1992). No A-4 ever carried a lightweight torpedo, and the Mk 50 torpedo was never exported."
+ },
+ "A-4 (ADF/RAN)|mk-81": {
+  "cleared_from": 1967,
+  "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_A-4G_Skyhawk",
+  "status": "sourced",
+  "operator": "Australia",
+  "quote": "five single 250 or 500 lb (110 or 230 kg) bombs",
+  "translation": "",
+  "note": "Treated as RAN A-4G (sheet ran_a-4au_new). RAN A-4G from 1967."
+ },
+ "A-4 (ADF/RAN)|mk-83": {
+  "cleared_from": 1967,
+  "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_A-4G_Skyhawk",
+  "status": "sourced",
+  "operator": "Australia",
+  "quote": "three single 1,000 lb (450 kg) bombs",
+  "translation": "",
+  "note": "Treated as RAN A-4G; 1,000 lb bombs listed."
+ },
+ "A-4 (ADF/RAN)|mk-84": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_A-4G_Skyhawk",
+  "status": "sourced",
+  "operator": "Australia (RAN FAA)",
+  "quote": "three single 1,000 lb (450 kg) bombs",
+  "translation": "",
+  "note": "Heaviest bomb in the RAN A-4G armament is 1,000 lb; no 2,000 lb Mk 84 use found. Absence-based: moderate confidence."
+ },
+ "A-4E Skyhawk|agm-45": {
+  "cleared_from": 1971,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Shrike and Bullpup Provisions",
+  "translation": "",
+  "note": "Confirmed: A-4F SAC (Jun 1971) lists Shrike; USN A-4s used Shrike in Vietnam from 1966, so 1971 is conservative. Key also covers Indonesia (TNI-AU A-4E from 1982), which never had Shrike."
+ },
+ "A-4E Skyhawk|m-117": {
+  "cleared_from": 1971,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "",
+  "translation": "",
+  "note": "Confirmed (SAC Jun 1971 lists M117 750 lb). Indonesia from 1982. (M117 entry taken from the prior chart pass; not re-seen in the SAC excerpt I read.)"
+ },
+ "A-4E Skyhawk|mk-50": {
+  "never": true,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "US Navy / USMC; Indonesia",
+  "quote": "1) MK-50 with MK-15 Parapack",
+  "translation": "",
+  "note": "Chart-to-family mismatch: the A-4 SAC lists the Mk 50 aircraft-laid MINE, but game family mk-50 is the Mk 50 torpedo (1992). No A-4 ever carried a lightweight torpedo, and the Mk 50 torpedo was never exported."
+ },
+ "A-4E Skyhawk|mk-81": {
+  "cleared_from": 1971,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "(12) MK 81 SNAKEYES",
+  "translation": "",
+  "note": "Confirmed (SAC Jun 1971); Mk 81 used by A-4s well before 1971. Indonesia from 1982."
+ },
+ "A-4E Skyhawk|mk-84": {
+  "cleared_from": 1971,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "18) MK-83 19) MK-84",
+  "translation": "",
+  "note": "Confirmed (SAC Jun 1971, centerline). Indonesia from 1982."
+ },
+ "A-4F Skyhawk|agm-12": {
+  "cleared_from": 1971,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Shrike and Bullpup Provisions",
+  "translation": "",
+  "note": "Confirmed (SAC Jun 1971); USN Bullpup on A-4 since early 1960s, so conservative."
+ },
+ "A-4F Skyhawk|mk-50": {
+  "never": true,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "1) MK-50 with MK-15 Parapack",
+  "translation": "",
+  "note": "Chart-to-family mismatch: the A-4 SAC lists the Mk 50 aircraft-laid MINE, but game family mk-50 is the Mk 50 torpedo (1992). No A-4 ever carried a lightweight torpedo, and the Mk 50 torpedo was never exported."
+ },
+ "A-4F Skyhawk|mk-81": {
+  "cleared_from": 1971,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "(12) MK 81 SNAKEYES",
+  "translation": "",
+  "note": "Confirmed (SAC Jun 1971)."
+ },
+ "A-4F Skyhawk|mk-84": {
+  "cleared_from": 1971,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "18) MK-83 19) MK-84",
+  "translation": "",
+  "note": "Confirmed (SAC Jun 1971)."
+ },
+ "A-4G Skyhawk|agm-12": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_A-4G_Skyhawk",
+  "status": "sourced",
+  "operator": "Australia (RAN FAA)",
+  "quote": "it lacked the A-4F's ability to launch guided air-to-ground weapons",
+  "translation": "",
+  "note": "RAN A-4G (1967-84) had no Bullpup/Shrike capability. (A-4 (ADF/RAN) treated as the RAN A-4G.)"
+ },
+ "A-4G Skyhawk|agm-45": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_A-4G_Skyhawk",
+  "status": "sourced",
+  "operator": "Australia (RAN FAA)",
+  "quote": "it lacked the A-4F's ability to launch guided air-to-ground weapons",
+  "translation": "",
+  "note": "RAN A-4G (1967-84) had no Bullpup/Shrike capability. (A-4 (ADF/RAN) treated as the RAN A-4G.)"
+ },
+ "A-4G Skyhawk|mk-50": {
+  "never": true,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "Australia (RAN FAA)",
+  "quote": "1) MK-50 with MK-15 Parapack",
+  "translation": "",
+  "note": "Chart-to-family mismatch: the A-4 SAC lists the Mk 50 aircraft-laid MINE, but game family mk-50 is the Mk 50 torpedo (1992). No A-4 ever carried a lightweight torpedo, and the Mk 50 torpedo was never exported."
+ },
+ "A-4G Skyhawk|mk-81": {
+  "cleared_from": 1967,
+  "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_A-4G_Skyhawk",
+  "status": "sourced",
+  "operator": "Australia (RAN FAA)",
+  "quote": "five single 250 or 500 lb (110 or 230 kg) bombs",
+  "translation": "",
+  "note": "RAN A-4G from 1967; 250 lb bombs in its armament. The A-4G could not launch guided air-to-ground weapons (no Bullpup/Shrike) and no 2,000 lb bomb is listed."
+ },
+ "A-4G Skyhawk|mk-84": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_A-4G_Skyhawk",
+  "status": "sourced",
+  "operator": "Australia (RAN FAA)",
+  "quote": "three single 1,000 lb (450 kg) bombs",
+  "translation": "",
+  "note": "Heaviest bomb in the RAN A-4G armament is 1,000 lb; no 2,000 lb Mk 84 use found. Absence-based: moderate confidence."
+ },
+ "A-4G/K Skyhawk|agm-12": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Royal_New_Zealand_Air_Force_and_Royal_New_Zealand_Navy",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "500-lb (227-kg) Mark 82 bomb – Carried by the A-4G and A-4K Skyhawk",
+  "translation": "",
+  "note": "RNZAF guided missiles were AIM-9 and AGM-65 (from 1986) only; no Bullpup or Shrike."
+ },
+ "A-4G/K Skyhawk|agm-45": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Royal_New_Zealand_Air_Force_and_Royal_New_Zealand_Navy",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "500-lb (227-kg) Mark 82 bomb – Carried by the A-4G and A-4K Skyhawk",
+  "translation": "",
+  "note": "RNZAF guided missiles were AIM-9 and AGM-65 (from 1986) only; no Bullpup or Shrike."
+ },
+ "A-4G/K Skyhawk|mk-50": {
+  "never": true,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "1) MK-50 with MK-15 Parapack",
+  "translation": "",
+  "note": "Chart-to-family mismatch: the A-4 SAC lists the Mk 50 aircraft-laid MINE, but game family mk-50 is the Mk 50 torpedo (1992). No A-4 ever carried a lightweight torpedo, and the Mk 50 torpedo was never exported."
+ },
+ "A-4G/K Skyhawk|mk-81": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Royal_New_Zealand_Air_Force_and_Royal_New_Zealand_Navy",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "500-lb (227-kg) Mark 82 bomb – Carried by the A-4G and A-4K Skyhawk",
+  "translation": "",
+  "note": "RNZAF free-fall bombs listed: Mk 82 and Mk 83 only (Kahu loads also Mk 82/83, GBU-16). No Mk 81/Mk 84 found. Absence-based: moderate confidence."
+ },
+ "A-4G/K Skyhawk|mk-84": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Royal_New_Zealand_Air_Force_and_Royal_New_Zealand_Navy",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "500-lb (227-kg) Mark 82 bomb – Carried by the A-4G and A-4K Skyhawk",
+  "translation": "",
+  "note": "RNZAF free-fall bombs listed: Mk 82 and Mk 83 only (Kahu loads also Mk 82/83, GBU-16). No Mk 81/Mk 84 found. Absence-based: moderate confidence."
+ },
+ "A-4H Ayit|agm-12": {
+  "cleared_from": 1973,
+  "source": "https://vdoc.pub/documents/israeli-a-4-skyhawk-units-in-combat-44pdhp3tld70",
+  "status": "sourced",
+  "operator": "Israel (IAF)",
+  "quote": "The Skyhawks used all three during the Yom Kippur War",
+  "translation": "",
+  "note": "Correction (doc default 1971): Bullpup was on the US export ban list for the A-4H in 1966; Walleye and Shrike were released only in 1970 (National Interest). First IAF Bullpup use is the Oct 1973 war (Aloni). Exact delivery year not found; 1973 used."
+ },
+ "A-4H Ayit|mk-50": {
+  "never": true,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "Israel (IAF)",
+  "quote": "1) MK-50 with MK-15 Parapack",
+  "translation": "",
+  "note": "Chart-to-family mismatch: the A-4 SAC lists the Mk 50 aircraft-laid MINE, but game family mk-50 is the Mk 50 torpedo (1992). No A-4 ever carried a lightweight torpedo, and the Mk 50 torpedo was never exported."
+ },
+ "A-4H Ayit|mk-81": {
+  "cleared_from": 1971,
+  "source": "https://warhistory.org/article/israeli-skyhawks",
+  "status": "sourced",
+  "operator": "Israel (IAF)",
+  "quote": "IDF/AF A-4s could carry the full range of US ‘dumb’ bombs",
+  "translation": "",
+  "note": "Confirmed at the doc year (A-4F SAC 1971). First A-4H missions in 1968 used French 250/500 lb bombs; US bombs followed, date not pinned down."
+ },
+ "A-4H Ayit|mk-84": {
+  "cleared_from": 1971,
+  "source": "https://warhistory.org/article/israeli-skyhawks",
+  "status": "sourced",
+  "operator": "Israel (IAF)",
+  "quote": "IDF/AF A-4s could carry the full range of US ‘dumb’ bombs",
+  "translation": "",
+  "note": "Confirmed at the doc year (A-4F SAC 1971). First A-4H missions in 1968 used French 250/500 lb bombs; US bombs followed, date not pinned down."
+ },
+ "A-4K Kahu|agm-12": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Royal_New_Zealand_Air_Force_and_Royal_New_Zealand_Navy",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "500-lb (227-kg) Mark 82 bomb – Carried by the A-4G and A-4K Skyhawk",
+  "translation": "",
+  "note": "RNZAF guided missiles were AIM-9 and AGM-65 (from 1986) only; no Bullpup or Shrike."
+ },
+ "A-4K Kahu|agm-45": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Royal_New_Zealand_Air_Force_and_Royal_New_Zealand_Navy",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "500-lb (227-kg) Mark 82 bomb – Carried by the A-4G and A-4K Skyhawk",
+  "translation": "",
+  "note": "RNZAF guided missiles were AIM-9 and AGM-65 (from 1986) only; no Bullpup or Shrike."
+ },
+ "A-4K Kahu|mk-50": {
+  "never": true,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "1) MK-50 with MK-15 Parapack",
+  "translation": "",
+  "note": "Chart-to-family mismatch: the A-4 SAC lists the Mk 50 aircraft-laid MINE, but game family mk-50 is the Mk 50 torpedo (1992). No A-4 ever carried a lightweight torpedo, and the Mk 50 torpedo was never exported."
+ },
+ "A-4K Kahu|mk-81": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Royal_New_Zealand_Air_Force_and_Royal_New_Zealand_Navy",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "500-lb (227-kg) Mark 82 bomb – Carried by the A-4G and A-4K Skyhawk",
+  "translation": "",
+  "note": "RNZAF free-fall bombs listed: Mk 82 and Mk 83 only (Kahu loads also Mk 82/83, GBU-16). No Mk 81/Mk 84 found. Absence-based: moderate confidence."
+ },
+ "A-4K Kahu|mk-84": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Royal_New_Zealand_Air_Force_and_Royal_New_Zealand_Navy",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "500-lb (227-kg) Mark 82 bomb – Carried by the A-4G and A-4K Skyhawk",
+  "translation": "",
+  "note": "RNZAF free-fall bombs listed: Mk 82 and Mk 83 only (Kahu loads also Mk 82/83, GBU-16). No Mk 81/Mk 84 found. Absence-based: moderate confidence."
+ },
+ "A-4K Skyhawk|agm-12": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Royal_New_Zealand_Air_Force_and_Royal_New_Zealand_Navy",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "500-lb (227-kg) Mark 82 bomb – Carried by the A-4G and A-4K Skyhawk",
+  "translation": "",
+  "note": "RNZAF guided missiles were AIM-9 and AGM-65 (from 1986) only; no Bullpup or Shrike."
+ },
+ "A-4K Skyhawk|agm-45": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Royal_New_Zealand_Air_Force_and_Royal_New_Zealand_Navy",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "500-lb (227-kg) Mark 82 bomb – Carried by the A-4G and A-4K Skyhawk",
+  "translation": "",
+  "note": "RNZAF guided missiles were AIM-9 and AGM-65 (from 1986) only; no Bullpup or Shrike."
+ },
+ "A-4K Skyhawk|mk-50": {
+  "never": true,
+  "source": "https://www.generalstaff.org/CDA/Air/A-4/A-4F_Skyhawk_SAC-JUN-1971.pdf",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "1) MK-50 with MK-15 Parapack",
+  "translation": "",
+  "note": "Chart-to-family mismatch: the A-4 SAC lists the Mk 50 aircraft-laid MINE, but game family mk-50 is the Mk 50 torpedo (1992). No A-4 ever carried a lightweight torpedo, and the Mk 50 torpedo was never exported."
+ },
+ "A-4K Skyhawk|mk-81": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Royal_New_Zealand_Air_Force_and_Royal_New_Zealand_Navy",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "500-lb (227-kg) Mark 82 bomb – Carried by the A-4G and A-4K Skyhawk",
+  "translation": "",
+  "note": "RNZAF free-fall bombs listed: Mk 82 and Mk 83 only (Kahu loads also Mk 82/83, GBU-16). No Mk 81/Mk 84 found. Absence-based: moderate confidence."
+ },
+ "A-4K Skyhawk|mk-84": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Royal_New_Zealand_Air_Force_and_Royal_New_Zealand_Navy",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "500-lb (227-kg) Mark 82 bomb – Carried by the A-4G and A-4K Skyhawk",
+  "translation": "",
+  "note": "RNZAF free-fall bombs listed: Mk 82 and Mk 83 only (Kahu loads also Mk 82/83, GBU-16). No Mk 81/Mk 84 found. Absence-based: moderate confidence."
+ },
+ "A-4P (A-4B) Skyhawk|mk-81": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2017/05/02/malvinas-35-anos-por-que-as-bombas-nao-explodiram-2/",
+  "status": "sourced",
+  "operator": "Argentina (FAA)",
+  "quote": "A FAA possuía basicamente quatro tipos de bombas de emprego geral",
+  "translation": "The FAA basically had four types of general-purpose bombs",
+  "note": "FAA general-purpose bombs: British 1000 lb (Mk 17), Expal BR-250/125, plus 500 lb low-drag; Mk 82 Snakeye was a Navy (A-4Q) store (Wikipedia ORBAT). No Mk 81/83/84 found. Moderate confidence."
+ },
+ "A-4P (A-4B) Skyhawk|mk-83": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2017/05/02/malvinas-35-anos-por-que-as-bombas-nao-explodiram-2/",
+  "status": "sourced",
+  "operator": "Argentina (FAA)",
+  "quote": "A FAA possuía basicamente quatro tipos de bombas de emprego geral",
+  "translation": "The FAA basically had four types of general-purpose bombs",
+  "note": "FAA general-purpose bombs: British 1000 lb (Mk 17), Expal BR-250/125, plus 500 lb low-drag; Mk 82 Snakeye was a Navy (A-4Q) store (Wikipedia ORBAT). No Mk 81/83/84 found. Moderate confidence."
+ },
+ "A-4P (A-4B) Skyhawk|mk-84": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2017/05/02/malvinas-35-anos-por-que-as-bombas-nao-explodiram-2/",
+  "status": "sourced",
+  "operator": "Argentina (FAA)",
+  "quote": "A FAA possuía basicamente quatro tipos de bombas de emprego geral",
+  "translation": "The FAA basically had four types of general-purpose bombs",
+  "note": "FAA general-purpose bombs: British 1000 lb (Mk 17), Expal BR-250/125, plus 500 lb low-drag; Mk 82 Snakeye was a Navy (A-4Q) store (Wikipedia ORBAT). No Mk 81/83/84 found. Moderate confidence."
+ },
+ "A-4Q Skyhawk|mk-81": {
+  "cleared_from": 1972,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/serie-aeronaval-41-a-4q-e-skyhawk",
+  "status": "sourced",
+  "operator": "Argentina (COAN)",
+  "quote": "toda la serie de bombas Mk.80 de propósitos generales con cola cónica",
+  "translation": "the whole Mk 80 series of general-purpose bombs with conical tails",
+  "note": "Small correction (doc default 1970 from the A-4C SAC): A-4Qs began flying in Argentina in mid-March 1972, bought with the full Mk 81/82/83/84 set."
+ },
+ "A-4Q Skyhawk|mk-83": {
+  "cleared_from": 1972,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/serie-aeronaval-41-a-4q-e-skyhawk",
+  "status": "sourced",
+  "operator": "Argentina (COAN)",
+  "quote": "toda la serie de bombas Mk.80 de propósitos generales con cola cónica",
+  "translation": "the whole Mk 80 series of general-purpose bombs with conical tails",
+  "note": "Small correction (doc default 1970 from the A-4C SAC): A-4Qs began flying in Argentina in mid-March 1972, bought with the full Mk 81/82/83/84 set."
+ },
+ "A-4Q Skyhawk|mk-84": {
+  "cleared_from": 1972,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/serie-aeronaval-41-a-4q-e-skyhawk",
+  "status": "sourced",
+  "operator": "Argentina (COAN)",
+  "quote": "toda la serie de bombas Mk.80 de propósitos generales con cola cónica",
+  "translation": "the whole Mk 80 series of general-purpose bombs with conical tails",
+  "note": "Small correction (doc default 1970 from the A-4C SAC): A-4Qs began flying in Argentina in mid-March 1972, bought with the full Mk 81/82/83/84 set."
+ },
+ "A-6E TRAM Intruder|aim-9": {
+  "cleared_from": 1979,
+  "source": "https://www.generalstaff.org/CDA/Air/A-6/A-6E_Intruder_TRAM_SAC_NOV-1979.pdf",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "MISSILES AIM-9",
+  "translation": "",
+  "note": "Confirmed: A-6E TRAM SAC (Nov 1979) is the TRAM's own chart; TRAM entered fleet service c.1979-80. Mk 84 and AIM-9 were cleared on the A-6 long before; TRAM brought self-designated LGBs."
+ },
+ "A-6E TRAM Intruder|gbu-10": {
+  "cleared_from": 1979,
+  "source": "https://www.generalstaff.org/CDA/Air/A-6/A-6E_Intruder_TRAM_SAC_NOV-1979.pdf",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "MK 84, GBU-10 OR KMU-351/B LGB",
+  "translation": "",
+  "note": "Confirmed: A-6E TRAM SAC (Nov 1979) is the TRAM's own chart; TRAM entered fleet service c.1979-80. Mk 84 and AIM-9 were cleared on the A-6 long before; TRAM brought self-designated LGBs."
+ },
+ "A-6E TRAM Intruder|gbu-16": {
+  "cleared_from": 1979,
+  "source": "https://www.generalstaff.org/CDA/Air/A-6/A-6E_Intruder_TRAM_SAC_NOV-1979.pdf",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "MK 83, GBU-16 OR KMU-431/B LGB",
+  "translation": "",
+  "note": "Confirmed: A-6E TRAM SAC (Nov 1979) is the TRAM's own chart; TRAM entered fleet service c.1979-80. Mk 84 and AIM-9 were cleared on the A-6 long before; TRAM brought self-designated LGBs."
+ },
+ "A-6E TRAM Intruder|mk-84": {
+  "cleared_from": 1979,
+  "source": "https://www.generalstaff.org/CDA/Air/A-6/A-6E_Intruder_TRAM_SAC_NOV-1979.pdf",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "MK 84, GBU-10 OR KMU-351/B LGB",
+  "translation": "",
+  "note": "Confirmed: A-6E TRAM SAC (Nov 1979) is the TRAM's own chart; TRAM entered fleet service c.1979-80. Mk 84 and AIM-9 were cleared on the A-6 long before; TRAM brought self-designated LGBs."
+ },
+ "A-7E Corsair II|mk-84": {
+  "cleared_from": 1970,
+  "source": "https://archive.org/stream/a-7-corsair-ll-2/A-7%20Corsair%20ll%202_djvu.txt",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "with the occasional Mk 84 2000-lb bomb",
+  "translation": "",
+  "note": "A-7E first combat May 1970 (VA-146/147, America); Mk 84 in Corsair II loads in SEA."
+ },
+ "AH-1W SuperCobra|aim-9": {
+  "cleared_from": 1986,
+  "source": "https://www.usni.org/magazines/proceedings/1987/may/u-s-marine-corps-1986",
+  "status": "sourced",
+  "operator": "USMC",
+  "quote": "and the A1M-9L Sidewinder air-to-air, heat-seeking missile",
+  "translation": "",
+  "note": "First production AH-1W delivered 27 Mar 1986, Sidewinder-capable."
+ },
+ "AV-8B (EAV-8B) Harrier II|gbu-16": {
+  "cleared_from": 2001,
+  "source": "https://www.navair.navy.mil/node/2751",
+  "status": "sourced",
+  "operator": "Spain (Armada)",
+  "quote": "both the Italian and Spanish Navies have joined this development effort",
+  "translation": "",
+  "note": "Inference: Spanish Harrier LGB capability rests on Litening II, whose AV-8B integration (with Spanish participation) finished in 2001; Spanish first-drop date not found. Original EAV-8B (1987) not shown LGB-capable; 4 unconverted EAV-8B retired 2014."
+ },
+ "AV-8B Harrier II Plus|bme-330": {
+  "never": true,
+  "source": "https://www.aviation-report.com/harrier-force-gli-av-8bii-del-gruppo-aerei-imbarcati-della-marina-militare/",
+  "status": "sourced",
+  "operator": "Italy (Marina Militare)",
+  "quote": "GP BOMBS: Mk-82 (confin, BSU-86 or MK-15) e Mk-83",
+  "translation": "",
+  "note": "BME-330 is a Spanish (Expal) weapon; Italian Navy Harrier stores list Mk 82/83, GBU-12/16, JDAM, Maverick, Zuni only."
+ },
+ "AV-8B Harrier II Plus|gbu-12": {
+  "cleared_from": 2001,
+  "source": "https://www.navair.navy.mil/node/2751",
+  "status": "sourced",
+  "operator": "USMC",
+  "quote": "for the first time, the capability to autonomously deliver precision guided munitions",
+  "translation": "",
+  "note": "The Plus lacks the ARBS laser spot tracker; LGBs came with Litening II (first pod Aug 2000, fleet 2001). Italy dropped GBU-16 with Litening II on trial in Kosovo 1999 and LGBs in Afghanistan 2001-02."
+ },
+ "AV-8B Harrier II Plus|gbu-16": {
+  "cleared_from": 2001,
+  "source": "https://www.navair.navy.mil/node/2751",
+  "status": "sourced",
+  "operator": "USMC",
+  "quote": "for the first time, the capability to autonomously deliver precision guided munitions",
+  "translation": "",
+  "note": "USMC AV-8B+ LGBs with Litening II (integration testing complete Mar 2001)."
+ },
+ "AV-8B Harrier II Plus|mk-82": {
+  "cleared_from": 1993,
+  "source": "https://www.defensa.com/ayer-noticia/final-8a-escuadrilla-armada-espanola-alpha-bravo-plus",
+  "status": "sourced",
+  "operator": "USMC",
+  "quote": "entró en servicio con los Marines en octubre de 1993",
+  "translation": "entered service with the Marines in October 1993",
+  "note": "AV-8B+ USMC service Oct 1993; Italian MM first single-seaters Jan/Apr 1994; Mk 82 used by MM in Kosovo 1999."
+ },
+ "AV-8B Harrier II Plus|mk-83": {
+  "cleared_from": 1993,
+  "source": "https://www.defensa.com/ayer-noticia/final-8a-escuadrilla-armada-espanola-alpha-bravo-plus",
+  "status": "sourced",
+  "operator": "USMC",
+  "quote": "entró en servicio con los Marines en octubre de 1993",
+  "translation": "entered service with the Marines in October 1993",
+  "note": "As mk-82; MM lists Mk 83 (BSU-85) in 2014."
+ },
+ "AV-8B Harrier II Plus|usn_lau-10a": {
+  "cleared_from": 2014,
+  "source": "https://www.aviation-report.com/harrier-force-gli-av-8bii-del-gruppo-aerei-imbarcati-della-marina-militare/",
+  "status": "sourced",
+  "operator": "Italy (Marina Militare)",
+  "quote": "Lanciarazzi modello ZUNI da 5 inches",
+  "translation": "5-inch Zuni rocket launcher",
+  "note": "Earliest dated Italian Harrier Zuni listing found (Nov 2014); may be earlier."
+ },
+ "AV-8B+ Harrier II Plus|gbu-16": {
+  "cleared_from": 2001,
+  "source": "https://www.navair.navy.mil/node/2751",
+  "status": "sourced",
+  "operator": "Spain (Armada)",
+  "quote": "both the Italian and Spanish Navies have joined this development effort",
+  "translation": "",
+  "note": "Inference: Spanish Harrier LGB capability rests on Litening II, whose AV-8B integration (with Spanish participation) finished in 2001; Spanish first-drop date not found. Original EAV-8B (1987) not shown LGB-capable; 4 unconverted EAV-8B retired 2014."
+ },
+ "B-52G Stratofortress|mk-82": {
+  "cleared_from": 1990,
+  "source": "http://generalstaff.org/CDA/Air/B-52/B-52G_Stratofortress_SAC_MAR-1990.pdf",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "Mar 90 (AFG 2, Vol-1, Addn 60)",
+  "translation": "",
+  "note": "Confirmed: wing-pylon (W2S1/W2S2) 500/1000 lb class carriage per B-52G SAC Mar 1990; B-52Gs used external Mk 82 in Desert Storm (1991). External conventional carriage on the G came with 1980s conventional mods, so 1990 is conservative; not checked further."
+ },
+ "B-52G Stratofortress|mk-83": {
+  "cleared_from": 1990,
+  "source": "http://generalstaff.org/CDA/Air/B-52/B-52G_Stratofortress_SAC_MAR-1990.pdf",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "Mar 90 (AFG 2, Vol-1, Addn 60)",
+  "translation": "",
+  "note": "Confirmed: wing-pylon (W2S1/W2S2) 500/1000 lb class carriage per B-52G SAC Mar 1990; B-52Gs used external Mk 82 in Desert Storm (1991). External conventional carriage on the G came with 1980s conventional mods, so 1990 is conservative; not checked further."
+ },
+ "CF-18A Hornet|agm-65": {
+  "cleared_from": 2011,
+  "source": "https://www.cbc.ca/news/canada/cf-18-hornets-1.1003648",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "AGM-65 Maverick infrared-guided missile",
+  "translation": "",
+  "note": "Spot-check: stock default 1975 is earlier than any RCAF Maverick evidence; earliest dated RCAF listing found is CBC Mar 2011 (Wikipedia CF-18 lists AGM-65 too). Before 1997 the RCAF had no PGMs at all (Bergen). The year may be earlier than 2011 but not before 1997."
+ },
+ "CF-18A Hornet|agm-84": {
+  "never": true,
+  "source": "https://www.cbc.ca/news/canada/cf-18-hornets-1.1003648",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "Air-to-ground artillery: AGM-65 Maverick infrared-guided missile.",
+  "translation": "",
+  "note": "RCAF never acquired Harpoon or HARM for the CF-18: absent from the CBC 2011 weapon list, Wikipedia CF-18 armament and the RCAF centennial history (PGMs only from 1997, GBU-10/12/16/24, Maverick, JDAM)."
+ },
+ "CF-18A Hornet|agm-88": {
+  "never": true,
+  "source": "https://www.cbc.ca/news/canada/cf-18-hornets-1.1003648",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "Air-to-ground artillery: AGM-65 Maverick infrared-guided missile.",
+  "translation": "",
+  "note": "RCAF never acquired Harpoon or HARM for the CF-18: absent from the CBC 2011 weapon list, Wikipedia CF-18 armament and the RCAF centennial history (PGMs only from 1997, GBU-10/12/16/24, Maverick, JDAM)."
+ },
+ "CF-18A Hornet|gbu-10": {
+  "cleared_from": 1999,
+  "source": "https://ucp.manifoldapp.org/system/resource/6/b/d/6bde00da-d345-446f-be47-c10f9bda7a1b/attachment/d54f9c35f570376d0b673e3542d69e64.pdf",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "addition of a GBU-10 2,000-pound bomb to the inventory",
+  "translation": "",
+  "note": "GBU-10 added in May 1999 during Kosovo (CMJ Spring 2000 also describes the rushed clearance). First RCAF PGMs (GBU-12) only from 1997."
+ },
+ "CF-18A Hornet|mk-83": {
+  "cleared_from": 2011,
+  "source": "https://www.cbc.ca/news/canada/cf-18-hornets-1.1003648",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "Mark 80 series (No.'s 82, 83,84)",
+  "translation": "",
+  "note": "Earliest dated listing found (CBC Mar 2011). Mk 82 was the only standard RCAF bomb before 1999 (Bergen)."
+ },
+ "CF-18A Hornet|mk-84": {
+  "cleared_from": 1999,
+  "source": "https://www.journal.forces.gc.ca/vo1/no1/doc/55-61-eng.pdf",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "laser- guided five-hundred and two-thousand-pound variants",
+  "translation": "",
+  "note": "Mk 84 bodies entered RCAF use with GBU-10 (May 1999); before that Mk 82 was the standard bomb. Plain Mk 84 not separately dated; CBC 2011 lists Mk 82/83/84."
+ },
+ "CP-140 Aurora (AIMP)|agm-12": {
+  "never": true,
+  "source": "https://thecanadianencyclopedia.ca/en/article/cp-140-aurora",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "an internal bomb bay for carrying eight Mk 46 antisubmarine torpedoes",
+  "translation": "",
+  "note": "CP-140 armament: Mk 46 torpedoes; underwing hardpoints rarely used; no air-to-surface missile ever."
+ },
+ "CP-140 Aurora (AIMP)|mk-50": {
+  "never": true,
+  "source": "https://de.wikipedia.org/wiki/Mark-50-Torpedo",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "Anders als der Mark 46 oder Mark 54 wurde der Torpedo nie exportiert",
+  "translation": "Unlike the Mark 46 or Mark 54, the torpedo was never exported",
+  "note": "The Mk 50 torpedo was never exported (US Navy only). The P-3C SAC chart entry is the Mk 50 mine anyway. Canada went Mk 46 Mod 5 -> Mk 54."
+ },
+ "CP-140 Aurora|mk-50": {
+  "never": true,
+  "source": "https://de.wikipedia.org/wiki/Mark-50-Torpedo",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "Anders als der Mark 46 oder Mark 54 wurde der Torpedo nie exportiert",
+  "translation": "Unlike the Mark 46 or Mark 54, the torpedo was never exported",
+  "note": "The Mk 50 torpedo was never exported (US Navy only). The P-3C SAC chart entry is the Mk 50 mine anyway. Canada went Mk 46 Mod 5 -> Mk 54."
+ },
+ "EF-188B (CF-18B, fictional/ECM fit)|agm-65": {
+  "cleared_from": 2011,
+  "source": "https://www.cbc.ca/news/canada/cf-18-hornets-1.1003648",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "AGM-65 Maverick infrared-guided missile",
+  "translation": "",
+  "note": "Fictional airframe: CF-18 years used; earliest dated RCAF Maverick listing found (CBC 2011)."
+ },
+ "EF-188B (CF-18B, fictional/ECM fit)|agm-84": {
+  "never": true,
+  "source": "https://www.cbc.ca/news/canada/cf-18-hornets-1.1003648",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "Air-to-ground artillery: AGM-65 Maverick infrared-guided missile.",
+  "translation": "",
+  "note": "Fictional airframe, real-world RCAF rule applied: no Harpoon/HARM ever. If the what-if is meant to carry them, override with US Hornet years (HARM c.1983-86, Harpoon c.1985-87)."
+ },
+ "EF-188B (CF-18B, fictional/ECM fit)|agm-88": {
+  "never": true,
+  "source": "https://www.cbc.ca/news/canada/cf-18-hornets-1.1003648",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "Air-to-ground artillery: AGM-65 Maverick infrared-guided missile.",
+  "translation": "",
+  "note": "Fictional airframe, real-world RCAF rule applied: no Harpoon/HARM ever. If the what-if is meant to carry them, override with US Hornet years (HARM c.1983-86, Harpoon c.1985-87)."
+ },
+ "EF-188B (CF-18B, fictional/ECM fit)|aim-7": {
+  "cleared_from": 1982,
+  "source": "https://janes.migavia.com/usa/mdc/f-18.html",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "other weapons are AIM-7M and AIM-9L air-to-air missiles",
+  "translation": "",
+  "note": "Fictional airframe: CF-18 years used. CF-18 deliveries from 25 Oct 1982."
+ },
+ "EF-188B (CF-18B, fictional/ECM fit)|gbu-10": {
+  "cleared_from": 1999,
+  "source": "https://www.journal.forces.gc.ca/vo1/no1/doc/55-61-eng.pdf",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "laser- guided five-hundred and two-thousand-pound variants",
+  "translation": "",
+  "note": "Fictional airframe: CF-18 years used (GBU-10 from May 1999)."
+ },
+ "EF-188B (CF-18B, fictional/ECM fit)|mk-82": {
+  "cleared_from": 1982,
+  "source": "https://janes.migavia.com/usa/mdc/f-18.html",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "227 kg (500 lb) Mk 82 bombs and Hunting BL755 CBUs",
+  "translation": "",
+  "note": "Fictional airframe: CF-18 years used."
+ },
+ "EF-188B (CF-18B, fictional/ECM fit)|mk-83": {
+  "cleared_from": 2011,
+  "source": "https://www.cbc.ca/news/canada/cf-18-hornets-1.1003648",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "Mark 80 series (No.'s 82, 83,84)",
+  "translation": "",
+  "note": "Fictional airframe: CF-18 years used (earliest dated listing)."
+ },
+ "EF-188B (CF-18B, fictional/ECM fit)|mk-84": {
+  "cleared_from": 1999,
+  "source": "https://www.journal.forces.gc.ca/vo1/no1/doc/55-61-eng.pdf",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "laser- guided five-hundred and two-thousand-pound variants",
+  "translation": "",
+  "note": "Fictional airframe: CF-18 years used."
+ },
+ "EF-18A (C.15) Hornet|aim-7": {
+  "cleared_from": 1986,
+  "source": "https://ejercitodelaireydelespacio.defensa.gob.es/EA/ejercitodelaire/es/Aeronaves/Aeronave/33db3cef-6ccf-11ee-99f6-005056bf91c5",
+  "status": "sourced",
+  "operator": "Spain (Ejercito del Aire)",
+  "quote": "Entrada en servicio en España: 01/01/1986",
+  "translation": "Entry into service in Spain: 01/01/1986",
+  "note": "Official EdA page: armament 2 Sparrow, 2 Sidewinder; first jets arrived Zaragoza Jul 1986. EF-18M airframe year governs."
+ },
+ "EF-18A (C.15) Hornet|gbu-10": {
+  "cleared_from": 1993,
+  "source": "https://www.defensa.com/ayer-noticia/como-llegaron-f-18-ejercito-aire-espanol",
+  "status": "sourced",
+  "operator": "Spain (Ejercito del Aire)",
+  "quote": "porta bombas guiadas por láser GBU-10, de 910 kg., y GBU-16",
+  "translation": "carries GBU-10 (910 kg) and GBU-16 laser-guided bombs",
+  "note": "Listed Feb 1993 (Revista Defensa no.178); first combat use GBU-10/16 Aug-Sep 1995 (Deliberate Force)."
+ },
+ "EF-18A (C.15) Hornet|mk-82": {
+  "cleared_from": 1986,
+  "source": "https://www.defensa.com/ayer-noticia/como-llegaron-f-18-ejercito-aire-espanol",
+  "status": "sourced",
+  "operator": "Spain (Ejercito del Aire)",
+  "quote": "norteamericanas Mk.82 y Mk.83 (cola lisa o frenada tipo Snakeye)",
+  "translation": "American Mk 82 and Mk 83 (slick or Snakeye retarded)",
+  "note": "Revista Defensa Feb 1993 lists Mk 82/83; standard stores from 1986 delivery."
+ },
+ "EF-18A (C.15) Hornet|mk-83": {
+  "cleared_from": 1986,
+  "source": "https://www.defensa.com/ayer-noticia/como-llegaron-f-18-ejercito-aire-espanol",
+  "status": "sourced",
+  "operator": "Spain (Ejercito del Aire)",
+  "quote": "norteamericanas Mk.82 y Mk.83 (cola lisa o frenada tipo Snakeye)",
+  "translation": "American Mk 82 and Mk 83 (slick or Snakeye retarded)",
+  "note": "As mk-82."
+ },
+ "EF-18M (C.15M) Hornet|aim-7": {
+  "cleared_from": 1986,
+  "source": "https://ejercitodelaireydelespacio.defensa.gob.es/EA/ejercitodelaire/es/Aeronaves/Aeronave/33db3cef-6ccf-11ee-99f6-005056bf91c5",
+  "status": "sourced",
+  "operator": "Spain (Ejercito del Aire)",
+  "quote": "Entrada en servicio en España: 01/01/1986",
+  "translation": "Entry into service in Spain: 01/01/1986",
+  "note": "Official EdA page: armament 2 Sparrow, 2 Sidewinder; first jets arrived Zaragoza Jul 1986. EF-18M airframe year governs."
+ },
+ "EF-18M (C.15M) Hornet|gbu-10": {
+  "cleared_from": 1993,
+  "source": "https://www.defensa.com/ayer-noticia/como-llegaron-f-18-ejercito-aire-espanol",
+  "status": "sourced",
+  "operator": "Spain (Ejercito del Aire)",
+  "quote": "porta bombas guiadas por láser GBU-10, de 910 kg., y GBU-16",
+  "translation": "carries GBU-10 (910 kg) and GBU-16 laser-guided bombs",
+  "note": "Listed Feb 1993 (Revista Defensa no.178); first combat use GBU-10/16 Aug-Sep 1995 (Deliberate Force)."
+ },
+ "EF-18M (C.15M) Hornet|mk-82": {
+  "cleared_from": 1986,
+  "source": "https://www.defensa.com/ayer-noticia/como-llegaron-f-18-ejercito-aire-espanol",
+  "status": "sourced",
+  "operator": "Spain (Ejercito del Aire)",
+  "quote": "norteamericanas Mk.82 y Mk.83 (cola lisa o frenada tipo Snakeye)",
+  "translation": "American Mk 82 and Mk 83 (slick or Snakeye retarded)",
+  "note": "Revista Defensa Feb 1993 lists Mk 82/83; standard stores from 1986 delivery."
+ },
+ "EF-18M (C.15M) Hornet|mk-83": {
+  "cleared_from": 1986,
+  "source": "https://www.defensa.com/ayer-noticia/como-llegaron-f-18-ejercito-aire-espanol",
+  "status": "sourced",
+  "operator": "Spain (Ejercito del Aire)",
+  "quote": "norteamericanas Mk.82 y Mk.83 (cola lisa o frenada tipo Snakeye)",
+  "translation": "American Mk 82 and Mk 83 (slick or Snakeye retarded)",
+  "note": "As mk-82."
+ },
+ "EP-140B (fictional/what-if ECM Aurora)|agm-12": {
+  "never": true,
+  "source": "https://thecanadianencyclopedia.ca/en/article/cp-140-aurora",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "an internal bomb bay for carrying eight Mk 46 antisubmarine torpedoes",
+  "translation": "",
+  "note": "CP-140 armament: Mk 46 torpedoes; underwing hardpoints rarely used; no air-to-surface missile ever."
+ },
+ "EP-140B (fictional/what-if ECM Aurora)|mk-46": {
+  "cleared_from": 1980,
+  "source": "https://thecanadianencyclopedia.ca/en/article/cp-140-aurora",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "an internal bomb bay for carrying eight Mk 46 antisubmarine torpedoes",
+  "translation": "",
+  "note": "Fictional airframe: CP-140 years used. CP-140 entered service 1980 (first delivered 29 May 1980). CMJ 2021: CP-140M to be updated to the Mk 54."
+ },
+ "EP-140B (fictional/what-if ECM Aurora)|mk-50": {
+  "never": true,
+  "source": "https://de.wikipedia.org/wiki/Mark-50-Torpedo",
+  "status": "sourced",
+  "operator": "Canada (RCAF)",
+  "quote": "Anders als der Mark 46 oder Mark 54 wurde der Torpedo nie exportiert",
+  "translation": "Unlike the Mark 46 or Mark 54, the torpedo was never exported",
+  "note": "The Mk 50 torpedo was never exported (US Navy only). The P-3C SAC chart entry is the Mk 50 mine anyway. Canada went Mk 46 Mod 5 -> Mk 54."
+ },
+ "F-104G Starfighter|mk-84": {
+  "cleared_from": 1963,
+  "source": "https://www.aviation-report.com/f-104-italiani-prima-di-vederne-volare-uno-a-giugno-a-pratica-di-mare-ripercorriamo-storia-cacciatore-di-stelle",
+  "status": "sourced",
+  "operator": "Italy (AMI)",
+  "quote": "Bombe Mk82 da 500 lb, Mk83 da 1000 lb, Mk84 da 2000 lb",
+  "translation": "Mk 82 500 lb, Mk 83 1000 lb, Mk 84 2000 lb bombs",
+  "note": "AMI F-104G operational Mar 1963. Key also covers Spain (EdA C.8, 1965-72), used only as an interceptor (Wikipedia operators list): Spanish F-104G should not get Mk 84."
+ },
+ "F-104S ASA|mk-84": {
+  "cleared_from": 1969,
+  "source": "https://www.starfighters.it/gli-f-104-italiani",
+  "status": "sourced",
+  "operator": "Italy (AMI)",
+  "quote": "La nuova versione entrò in servizio a metà del 1969",
+  "translation": "The new version entered service in mid-1969",
+  "note": "F-104S (CB) from mid-1969; Mk 84 is listed for the AMI F-104G (aviation-report) and assumed carried over to the S; not separately confirmed for the S. ASA airframe year (1986+) governs."
+ },
+ "F-104S Starfighter|mk-84": {
+  "cleared_from": 1969,
+  "source": "https://www.starfighters.it/gli-f-104-italiani",
+  "status": "sourced",
+  "operator": "Italy (AMI)",
+  "quote": "La nuova versione entrò in servizio a metà del 1969",
+  "translation": "The new version entered service in mid-1969",
+  "note": "F-104S (CB) from mid-1969; Mk 84 is listed for the AMI F-104G (aviation-report) and assumed carried over to the S; not separately confirmed for the S. ASA airframe year (1986+) governs."
+ },
+ "F-111C (AUP)|m-117": {
+  "never": true,
+  "source": "https://www.airforce.gov.au/sites/default/files/2023-07/F111%20A8-142.pdf",
+  "status": "sourced",
+  "operator": "Australia (RAAF)",
+  "quote": "combinations of Mk.82 and Mk.84 bombs or Paveway II laser-guided bombs",
+  "translation": "",
+  "note": "RAAF F-111C bombs were Mk 82/Mk 84 (RAAF, Kopp 1984); after Vietnam the M117 became a B-52-only weapon (Osprey F-111). No RAAF M117 use found."
+ },
+ "F-111C|m-117": {
+  "never": true,
+  "source": "https://www.airforce.gov.au/sites/default/files/2023-07/F111%20A8-142.pdf",
+  "status": "sourced",
+  "operator": "Australia (RAAF)",
+  "quote": "combinations of Mk.82 and Mk.84 bombs or Paveway II laser-guided bombs",
+  "translation": "",
+  "note": "RAAF F-111C bombs were Mk 82/Mk 84 (RAAF, Kopp 1984); after Vietnam the M117 became a B-52-only weapon (Osprey F-111). No RAAF M117 use found."
+ },
+ "F-14A Tomcat|mk-82": {
+  "cleared_from": 1991,
+  "source": "https://www.history.navy.mil/content/dam/nhhc/research/archives/command-operation-reports/aviation-squadron-command-operation-reports/vfa/vfa-2/pdf/1991.pdf",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "first F-14 squadron ever to expend both air-to-air and air-to-ground ordnance",
+  "translation": "",
+  "note": "Bombcat. VF-2 F-14A first air-to-ground expenditure (Mk 83) in 1991 command history; first fleet F-14 drop was VF-24 (F-14A+) Aug 1990; Wikipedia gives formal iron-bomb clearance as 1992. The Mk 80 series (Mk 82/83/84) was cleared together. Key also covers IRIAF: Iranian F-14 bomb use is much later (2010s), not in the 1980s; 1991 keeps it out of the Iran-Iraq war era."
+ },
+ "F-14A Tomcat|mk-83": {
+  "cleared_from": 1991,
+  "source": "https://www.history.navy.mil/content/dam/nhhc/research/archives/command-operation-reports/aviation-squadron-command-operation-reports/vfa/vfa-2/pdf/1991.pdf",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "first F-14 squadron ever to expend both air-to-air and air-to-ground ordnance",
+  "translation": "",
+  "note": "VF-2 dropped Mk 83 in 1991 (multi-mission sortie). See F-14A|mk-82 note (IRIAF later)."
+ },
+ "F-14A Tomcat|mk-84": {
+  "cleared_from": 1991,
+  "source": "https://theaviationist.com/2020/12/26/how-the-f-14-tomcat-evolved-and-became-the-bombcat/",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "the equivalent 1,000lb (454kg) Mk-83 bomb and 2,000lb (907kg) Mk-84 bombs",
+  "translation": "",
+  "note": "Basic Bombcat cleared Mk 82/83/84 together; fleet F-14A drops from 1991 (VF-2 command history), formal clearance often given as 1992. IRIAF later."
+ },
+ "F-14B Tomcat|mk-82": {
+  "cleared_from": 1990,
+  "source": "http://www.anft.net/f-14/f14-squadron-vf024.htm",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "first Fleet F-14 squadron to drop air-to-ground ordnance",
+  "translation": "",
+  "note": "VF-24 (F-14A+/B) first fleet bomb drop Aug 1990 (Yuma), then Fallon strikes Sep 1990. Formal clearance often given as 1992."
+ },
+ "F-14B Tomcat|mk-83": {
+  "cleared_from": 1990,
+  "source": "http://www.anft.net/f-14/f14-squadron-vf024.htm",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "first Fleet F-14 squadron to drop air-to-ground ordnance",
+  "translation": "",
+  "note": "As F-14B|mk-82."
+ },
+ "F-15A Eagle|mk-82": {
+  "cleared_from": 1976,
+  "source": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS110549/pdf/GOVPUB-D301-PURL-LPS110549.pdf",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "over 1,000 bombs were dropped, demonstrating the secondary capability of the F-15A",
+  "translation": "",
+  "note": "FOT&E Mar 1975-Jul 1976 verified the secondary air-to-ground role; IOC Langley Oct 1976. USAF never used it operationally."
+ },
+ "F-15C Eagle|mk-82": {
+  "cleared_from": 1979,
+  "source": "http://www.usaf-sig.org/index.php/references/downloads/4-technical-orders/38-type-specific/102-f-15-eagle-strike-eagle?download=454:t-o-1f-15c-34-1-1-nonnuclear-weapon-delivery-manual-air-to-air-f-15c-f-15d-15-03-1981-pdf",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "This manual contains all air-to-ground (A/G) weapon delivery data.",
+  "translation": "",
+  "note": "TO 1F-15C-34-1-1 basic 1 Feb 1979 lists companion A/G manual TO 1F-15C-34-1-2; F-15C entered service 1979."
+ },
+ "F-15K Slam Eagle|mk-82": {
+  "cleared_from": 2005,
+  "source": "https://www.flightglobal.com/fixed-wing/2006/02/singapore-eyes-korean-f-15-progress",
+  "status": "sourced",
+  "operator": "South Korea (ROKAF)",
+  "quote": "entered service with the 11th Fighter Wing at Taegu",
+  "translation": "",
+  "note": "F-15K delivered Oct 2005, in ROKAF service 12 Dec 2005; Mk 82/Mk 84 in F-15K stores (Mk 82 JDAM integration 2006, Boeing)."
+ },
+ "F-15K Slam Eagle|mk-84": {
+  "cleared_from": 2005,
+  "source": "https://www.flightglobal.com/fixed-wing/2006/02/singapore-eyes-korean-f-15-progress",
+  "status": "sourced",
+  "operator": "South Korea (ROKAF)",
+  "quote": "entered service with the 11th Fighter Wing at Taegu",
+  "translation": "",
+  "note": "F-15K delivered Oct 2005, in ROKAF service 12 Dec 2005; Mk 82/Mk 84 in F-15K stores (Mk 82 JDAM integration 2006, Boeing)."
+ },
+ "F-16AM MLU|agm-65": {
+  "cleared_from": 2006,
+  "source": "https://www.defensa.com/chile/como-encontraba-fuerza-aerea-chilena-hace-decada",
+  "status": "sourced",
+  "operator": "Chile (FACh)",
+  "quote": "misiles AGM-65F/G Maverick",
+  "translation": "AGM-65F/G Maverick missiles",
+  "note": "FACh F-16 fleet air-to-ground list (2020 article); MLU arrived Sep 2006. Exact first Maverick year on the MLU not stated; 2006 is the delivery floor."
+ },
+ "F-16AM MLU|aim-9": {
+  "cleared_from": 2006,
+  "source": "https://www.defensa.com/chile/cumplen-20-anos-f-16-mlu-fuerza-aerea-chile-paso-estandarizo",
+  "status": "sourced",
+  "operator": "Chile (FACh)",
+  "quote": "El 7 de septiembre de 2006 aterrizaron en Cerro Moreno los primeros seis",
+  "translation": "On 7 September 2006 the first six landed at Cerro Moreno",
+  "note": "Ex-RNLAF MLU jets, delivered Aug 2006-2011; AIM-9 standard from delivery (defensa.com 2020 lists AIM-9P4/L/M)."
+ },
+ "F-16AM MLU|mk-82": {
+  "cleared_from": 2006,
+  "source": "https://www.defensa.com/chile/cumplen-20-anos-f-16-mlu-fuerza-aerea-chile-paso-estandarizo",
+  "status": "sourced",
+  "operator": "Chile (FACh)",
+  "quote": "El 7 de septiembre de 2006 aterrizaron en Cerro Moreno los primeros seis",
+  "translation": "On 7 September 2006 the first six landed at Cerro Moreno",
+  "note": "Delivery floor; Mk 80 series used by FACh F-16s (Block 50 article). MLU jets came RNLAF-cleared."
+ },
+ "F-16AM MLU|mk-83": {
+  "cleared_from": 2006,
+  "source": "https://www.defensa.com/chile/cumplen-20-anos-f-16-mlu-fuerza-aerea-chile-paso-estandarizo",
+  "status": "sourced",
+  "operator": "Chile (FACh)",
+  "quote": "El 7 de septiembre de 2006 aterrizaron en Cerro Moreno los primeros seis",
+  "translation": "On 7 September 2006 the first six landed at Cerro Moreno",
+  "note": "Delivery floor, as mk-82."
+ },
+ "F-16AM MLU|mk-84": {
+  "cleared_from": 2006,
+  "source": "https://www.defensa.com/chile/cumplen-20-anos-f-16-mlu-fuerza-aerea-chile-paso-estandarizo",
+  "status": "sourced",
+  "operator": "Chile (FACh)",
+  "quote": "El 7 de septiembre de 2006 aterrizaron en Cerro Moreno los primeros seis",
+  "translation": "On 7 September 2006 the first six landed at Cerro Moreno",
+  "note": "Delivery floor, as mk-82."
+ },
+ "F-16C/D Block 50|agm-65": {
+  "cleared_from": 2006,
+  "source": "https://www.infodefensa.com/texto-diario/mostrar/4715398/f-16-block-50-18-anos-resguardando-cielos-chile",
+  "status": "sourced",
+  "operator": "Chile (FACh)",
+  "quote": "los Block 50 emplean misiles AGM-65 Maverick",
+  "translation": "the Block 50s use AGM-65 Maverick missiles",
+  "note": "First FACh Block 50s arrived 31 Jan 2006 (Peace Puma). Code One 2007 lists AGM-65 in weapon capability."
+ },
+ "F-16C/D Block 50|mk-82": {
+  "cleared_from": 2006,
+  "source": "https://www.infodefensa.com/texto-diario/mostrar/4715398/f-16-block-50-18-anos-resguardando-cielos-chile",
+  "status": "sourced",
+  "operator": "Chile (FACh)",
+  "quote": "bombas MK-82, MK-83 y MK-84",
+  "translation": "Mk 82, Mk 83 and Mk 84 bombs",
+  "note": "Arrival Jan 2006."
+ },
+ "F-16C/D Block 50|mk-83": {
+  "cleared_from": 2006,
+  "source": "https://www.infodefensa.com/texto-diario/mostrar/4715398/f-16-block-50-18-anos-resguardando-cielos-chile",
+  "status": "sourced",
+  "operator": "Chile (FACh)",
+  "quote": "bombas MK-82, MK-83 y MK-84",
+  "translation": "Mk 82, Mk 83 and Mk 84 bombs",
+  "note": "Arrival Jan 2006."
+ },
+ "F-16C/D Block 50|mk-84": {
+  "cleared_from": 2006,
+  "source": "https://www.infodefensa.com/texto-diario/mostrar/4715398/f-16-block-50-18-anos-resguardando-cielos-chile",
+  "status": "sourced",
+  "operator": "Chile (FACh)",
+  "quote": "bombas MK-82, MK-83 y MK-84",
+  "translation": "Mk 82, Mk 83 and Mk 84 bombs",
+  "note": "Arrival Jan 2006."
+ },
+ "F-35A Lightning II|agm-158": {
+  "cleared_from": 2027,
+  "source": "https://www.dair.nps.edu/bitstream/123456789/5586/1/SYM-AM-26-142.pdf",
+  "status": "sourced",
+  "operator": "Australia (RAAF)",
+  "quote": "AGM-158B December 2024 February 2027 26",
+  "translation": "",
+  "note": "Not yet cleared: JASSM on F-35A/C estimated Feb 2027 (NPS 2026, from Ormaza 2026); LO pylon 2032. RAAF JASSM-ER/LRASM IOC Sep 2026 was on other platforms. ROKAF has no JASSM on F-35A (key also covers rok_f35a)."
+ },
+ "F-35A Lightning II|gbu-12": {
+  "cleared_from": 2019,
+  "source": "https://en.yna.co.kr/view/AEN20190329003253315",
+  "status": "sourced",
+  "operator": "South Korea (ROKAF)",
+  "quote": "received two U.S.-made F-35A fighter jets at a key base",
+  "translation": "",
+  "note": "Key covers rok_f35a only. First ROKAF F-35As arrived 29 Mar 2019 (Block 3F; laser-guided bombs listed by Korea Times)."
+ },
+ "F-35A Lightning II|usn_jsm": {
+  "cleared_from": 2027,
+  "source": "https://defenseandtech.com/what-missiles-can-the-f-35-fire/",
+  "status": "sourced",
+  "operator": "Australia (RAAF)",
+  "quote": "Target date for JSM, LRASM and AARGM-ER",
+  "translation": "",
+  "note": "Not yet cleared as of Dec 2026: JSM integration on F-35A slipped (NPS 2026 table: need date Jun 2023, estimate Aug 2026; F-35 MSAR FY27 sets Sep 2027). Japan JSM delivered Mar 2026 but F-35A software not ready (JASDF chief). RAAF bought JSM in 2024 for delivery from 2025. Use 2027 as planned clearance; revisit."
+ },
+ "F-35B Lightning II|gbu-31": {
+  "cleared_from": 2018,
+  "source": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/2247749/f-35-completes-comprehensive-flight-test-program",
+  "status": "sourced",
+  "operator": "USMC",
+  "quote": "carrying external 2,000-pound GBU-31 Joint Direct Attack Munitions (JDAM)",
+  "translation": "",
+  "note": "External GBU-31 (stations 3/9, not internal: the F-35B bay takes 1,000 lb class) came with Block 3F, whose SDD testing ended Apr 2018 (last flight on an F-35C). F-35B-specific external GBU-31 clearance date not found separately. JASDF F-35B (2025) and hypothetical RAN: airframe year governs."
+ },
+ "F-35B Lightning II|usn_jsm": {
+  "never": true,
+  "source": "https://defenseandtech.com/what-missiles-can-the-f-35-fire/",
+  "status": "sourced",
+  "operator": "Australia (hypothetical RAN)",
+  "quote": "Internal (F-35A and C)",
+  "translation": "",
+  "note": "JSM is planned for internal carriage on the F-35A and F-35C only; it does not fit the F-35B bay and no F-35B integration is planned."
+ },
+ "F-35C Block 4|gbu-12": {
+  "cleared_from": 2019,
+  "source": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/2239046/f-35c-achieves-initial-operational-capability/",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "the F-35C Lightning II, met all requirements and achieved Initial Operational Capability",
+  "translation": "",
+  "note": "F-35C IOC 28 Feb 2019 with Block 3F; Block 4 airframe year governs."
+ },
+ "F-35C Block 4|usn_jsm": {
+  "cleared_from": 2027,
+  "source": "https://defenseandtech.com/what-missiles-can-the-f-35-fire/",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Target date for JSM, LRASM and AARGM-ER",
+  "translation": "",
+  "note": "Spot-check: stock default 2025 too early; JSM internal on F-35A/C planned Sep 2027 (F-35 MSAR FY27)."
+ },
+ "F-35C Lightning II|agm-158": {
+  "cleared_from": 2027,
+  "source": "https://www.lockheedmartin.com/en-us/news/features/2026/Enhancing-Capability-and-Integration-First-Phase-LRASM-F-35C-Flight-Science-Program-Complete.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "First Phase of LRASM F-35C Flight Science Program Complete",
+  "translation": "",
+  "note": "LRASM/JASSM on F-35C still in test (first flight-science phase Sep 2024-Apr 2026); target date Sep 2027 (F-35 MSAR FY27 via defenseandtech)."
+ },
+ "F-4C Phantom II|agm-45": {
+  "never": true,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/mcdonnell-douglas-f-4c-el-phantom-ii-en-el-ejercito-del-aire",
+  "status": "sourced",
+  "operator": "Spain (EdA C.12)",
+  "quote": "El armamento utilizado por los F-4C eran los AIM-9B Sidewinder y los AIM-7E",
+  "translation": "The weapons used by the F-4Cs were the AIM-9B Sidewinder and the AIM-7E",
+  "note": "EdA F-4C (1971-1989) sources list only AIM-9B/AIM-7E, gun pod, bombs and rockets; no Shrike, Walleye, Maverick or laser-guided bombs found. Absence-based: moderate confidence."
+ },
+ "F-4C Phantom II|agm-62": {
+  "never": true,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/mcdonnell-douglas-f-4c-el-phantom-ii-en-el-ejercito-del-aire",
+  "status": "sourced",
+  "operator": "Spain (EdA C.12)",
+  "quote": "El armamento utilizado por los F-4C eran los AIM-9B Sidewinder y los AIM-7E",
+  "translation": "The weapons used by the F-4Cs were the AIM-9B Sidewinder and the AIM-7E",
+  "note": "EdA F-4C (1971-1989) sources list only AIM-9B/AIM-7E, gun pod, bombs and rockets; no Shrike, Walleye, Maverick or laser-guided bombs found. Absence-based: moderate confidence."
+ },
+ "F-4C Phantom II|agm-65": {
+  "never": true,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/mcdonnell-douglas-f-4c-el-phantom-ii-en-el-ejercito-del-aire",
+  "status": "sourced",
+  "operator": "Spain (EdA C.12)",
+  "quote": "El armamento utilizado por los F-4C eran los AIM-9B Sidewinder y los AIM-7E",
+  "translation": "The weapons used by the F-4Cs were the AIM-9B Sidewinder and the AIM-7E",
+  "note": "EdA F-4C (1971-1989) sources list only AIM-9B/AIM-7E, gun pod, bombs and rockets; no Shrike, Walleye, Maverick or laser-guided bombs found. Absence-based: moderate confidence."
+ },
+ "F-4C Phantom II|gbu-10": {
+  "never": true,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/mcdonnell-douglas-f-4c-el-phantom-ii-en-el-ejercito-del-aire",
+  "status": "sourced",
+  "operator": "Spain (EdA C.12)",
+  "quote": "El armamento utilizado por los F-4C eran los AIM-9B Sidewinder y los AIM-7E",
+  "translation": "The weapons used by the F-4Cs were the AIM-9B Sidewinder and the AIM-7E",
+  "note": "EdA F-4C (1971-1989) sources list only AIM-9B/AIM-7E, gun pod, bombs and rockets; no Shrike, Walleye, Maverick or laser-guided bombs found. Absence-based: moderate confidence."
+ },
+ "F-4C Phantom II|gbu-12": {
+  "never": true,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/mcdonnell-douglas-f-4c-el-phantom-ii-en-el-ejercito-del-aire",
+  "status": "sourced",
+  "operator": "Spain (EdA C.12)",
+  "quote": "El armamento utilizado por los F-4C eran los AIM-9B Sidewinder y los AIM-7E",
+  "translation": "The weapons used by the F-4Cs were the AIM-9B Sidewinder and the AIM-7E",
+  "note": "EdA F-4C (1971-1989) sources list only AIM-9B/AIM-7E, gun pod, bombs and rockets; no Shrike, Walleye, Maverick or laser-guided bombs found. Absence-based: moderate confidence."
+ },
+ "F-4C Phantom II|m-117": {
+  "cleared_from": 1971,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/mcdonnell-douglas-f-4c-el-phantom-ii-en-el-ejercito-del-aire",
+  "status": "sourced",
+  "operator": "Spain (EdA C.12)",
+  "quote": "soportes múltiples para diversas bombas y cohetes hasta 7.500 kg",
+  "translation": "multiple racks for various bombs and rockets up to 7,500 kg",
+  "note": "Ala 12 F-4C from Mar-Apr 1971 with 7 t air-to-ground capacity; specific bomb types not named in EdA sources."
+ },
+ "F-4C Phantom II|mk-82": {
+  "cleared_from": 1971,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/mcdonnell-douglas-f-4c-el-phantom-ii-en-el-ejercito-del-aire",
+  "status": "sourced",
+  "operator": "Spain (EdA C.12)",
+  "quote": "soportes múltiples para diversas bombas y cohetes hasta 7.500 kg",
+  "translation": "multiple racks for various bombs and rockets up to 7,500 kg",
+  "note": "Ala 12 F-4C from Mar-Apr 1971 with 7 t air-to-ground capacity; specific bomb types not named in EdA sources."
+ },
+ "F-4C Phantom II|mk-83": {
+  "cleared_from": 1971,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/mcdonnell-douglas-f-4c-el-phantom-ii-en-el-ejercito-del-aire",
+  "status": "sourced",
+  "operator": "Spain (EdA C.12)",
+  "quote": "soportes múltiples para diversas bombas y cohetes hasta 7.500 kg",
+  "translation": "multiple racks for various bombs and rockets up to 7,500 kg",
+  "note": "Ala 12 F-4C from Mar-Apr 1971 with 7 t air-to-ground capacity; specific bomb types not named in EdA sources."
+ },
+ "F-4C Phantom II|mk-84": {
+  "cleared_from": 1971,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/mcdonnell-douglas-f-4c-el-phantom-ii-en-el-ejercito-del-aire",
+  "status": "sourced",
+  "operator": "Spain (EdA C.12)",
+  "quote": "soportes múltiples para diversas bombas y cohetes hasta 7.500 kg",
+  "translation": "multiple racks for various bombs and rockets up to 7,500 kg",
+  "note": "Ala 12 F-4C from Mar-Apr 1971 with 7 t air-to-ground capacity; specific bomb types not named in EdA sources."
+ },
+ "F-4D Phantom II|agm-62": {
+  "cleared_from": 1972,
+  "source": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195858/getting-closer-precision-guided-weapons-in-the-southeast-asia-war/",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "the Martin Marietta AGM-62 Walleye",
+  "translation": "",
+  "note": "USAF Phantoms used Walleye in SEA (8th TFW, 1972). Store year 1975 governs. IRIAF Walleye not confirmed."
+ },
+ "F-4D Phantom II|agm-65": {
+  "cleared_from": 1972,
+  "source": "https://www.aircraftinformation.info/JB_AIF/usaf_fighters/f4_10.html",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "Pave Spike aircraft which had the capability of launching the AGM-65 Maverick",
+  "translation": "",
+  "note": "Maverick deployed Aug 1972 (USN fact file); store year 1975 governs. IRIAF used AGM-65 from F-4D/E (1970s)."
+ },
+ "F-4D Phantom II|gbu-10": {
+  "cleared_from": 1968,
+  "source": "https://www.joebaugher.com/usaf_fighters/f4_10.html",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "Combat missions with the Pave Knife began on May 23, 1968",
+  "translation": "",
+  "note": "Pave Knife F-4Ds with GBU-10/B from May 1968 (store year 1977 governs). IRIAF LGB use not confirmed."
+ },
+ "F-4D Phantom II|gbu-12": {
+  "cleared_from": 1972,
+  "source": "http://designation-systems.net/dusrm/app5/paveway-1.html",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "Paveway laser guidance kits were designed and produced for a variety of bombs",
+  "translation": "",
+  "note": "Paveway I GBU-12 (Mk 82) used by USAF F-4s by 1972 (store year 1977 governs)."
+ },
+ "F-4D Phantom II|mk-82": {
+  "cleared_from": 1967,
+  "source": "https://www.joebaugher.com/usaf_fighters/f4_10.html",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "the F-4D gradually began to replace the earlier F-4C in combat in Vietnam",
+  "translation": "",
+  "note": "F-4D in combat from spring 1967 (8th TFW) as a bomb carrier; IRIAF F-4D from 1968. Mk 83 was mainly a Navy bomb; USAF F-4 charts list it."
+ },
+ "F-4D Phantom II|mk-83": {
+  "cleared_from": 1967,
+  "source": "https://www.joebaugher.com/usaf_fighters/f4_10.html",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "the F-4D gradually began to replace the earlier F-4C in combat in Vietnam",
+  "translation": "",
+  "note": "F-4D in combat from spring 1967 (8th TFW) as a bomb carrier; IRIAF F-4D from 1968. Mk 83 was mainly a Navy bomb; USAF F-4 charts list it."
+ },
+ "F-4D Phantom II|mk-84": {
+  "cleared_from": 1967,
+  "source": "https://www.joebaugher.com/usaf_fighters/f4_10.html",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "the F-4D gradually began to replace the earlier F-4C in combat in Vietnam",
+  "translation": "",
+  "note": "F-4D in combat from spring 1967 (8th TFW) as a bomb carrier; IRIAF F-4D from 1968. Mk 83 was mainly a Navy bomb; USAF F-4 charts list it."
+ },
+ "F-4E Kurnass|agm-62": {
+  "cleared_from": 1973,
+  "source": "https://media.defense.gov/2019/Feb/28/2002094404/-1/-1/0/DP_31_DOYLE_THE_YOM_KIPPUR_WAR_AND_THE_SHAPING_OF_THE_USAF.PDF",
+  "status": "sourced",
+  "operator": "Israel (IAF)",
+  "quote": "success rates of 96 percent from 88 releases",
+  "translation": "",
+  "note": "Walleye used by IAF in Oct 1973 (A-4 and F-4). Store year 1975 governs."
+ },
+ "F-4E Kurnass|agm-65": {
+  "cleared_from": 1973,
+  "source": "https://media.defense.gov/2019/Feb/28/2002094404/-1/-1/0/DP_31_DOYLE_THE_YOM_KIPPUR_WAR_AND_THE_SHAPING_OF_THE_USAF.PDF",
+  "status": "sourced",
+  "operator": "Israel (IAF)",
+  "quote": "Fifty Mavericks were fired by the Israelis against vehicles and fortified positions",
+  "translation": "",
+  "note": "Oct 1973 war (Nickel Grass). Store year 1975 governs."
+ },
+ "F-4E Kurnass|gbu-10": {
+  "cleared_from": 1980,
+  "source": "https://epdf.tips/arab-israeli-air-wars-1947-1982.html",
+  "status": "sourced",
+  "operator": "Israel (IAF)",
+  "quote": "joined the initial cadre of IDF/AF LGB capable squadrons in 1980",
+  "translation": "",
+  "note": "IAF LGB capability from c.1980 (Aloni); F-4s used Mk 82/83 laser kits in 1982 Lebanon (Air Force Magazine 2002). Pre-1980 Kurnass must not get Paveways."
+ },
+ "F-4E Kurnass|gbu-12": {
+  "cleared_from": 1980,
+  "source": "https://epdf.tips/arab-israeli-air-wars-1947-1982.html",
+  "status": "sourced",
+  "operator": "Israel (IAF)",
+  "quote": "joined the initial cadre of IDF/AF LGB capable squadrons in 1980",
+  "translation": "",
+  "note": "IAF LGB capability from c.1980 (Aloni); F-4s used Mk 82/83 laser kits in 1982 Lebanon (Air Force Magazine 2002). Pre-1980 Kurnass must not get Paveways."
+ },
+ "F-4E Kurnass|m-117": {
+  "cleared_from": 1969,
+  "source": "https://en.wikipedia.org/wiki/F-4_Phantom",
+  "status": "sourced",
+  "operator": "Israel (IAF)",
+  "quote": "Israeli Air Force (F-4E 1969 to 2004",
+  "translation": "",
+  "note": "IAF Kurnass from Sep 1969 (War of Attrition depth strikes with US GP bombs)."
+ },
+ "F-4E Kurnass|mk-83": {
+  "cleared_from": 1969,
+  "source": "https://en.wikipedia.org/wiki/F-4_Phantom",
+  "status": "sourced",
+  "operator": "Israel (IAF)",
+  "quote": "Israeli Air Force (F-4E 1969 to 2004",
+  "translation": "",
+  "note": "IAF Kurnass from Sep 1969 (War of Attrition depth strikes with US GP bombs)."
+ },
+ "F-4E Kurnass|mk-84": {
+  "cleared_from": 1969,
+  "source": "https://en.wikipedia.org/wiki/F-4_Phantom",
+  "status": "sourced",
+  "operator": "Israel (IAF)",
+  "quote": "Israeli Air Force (F-4E 1969 to 2004",
+  "translation": "",
+  "note": "IAF Kurnass from Sep 1969 (War of Attrition depth strikes with US GP bombs)."
+ },
+ "F-4E Phantom II|agm-62": {
+  "cleared_from": 1972,
+  "source": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195858/getting-closer-precision-guided-weapons-in-the-southeast-asia-war/",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "the Martin Marietta AGM-62 Walleye",
+  "translation": "",
+  "note": "USAF Phantoms used Walleye in 1972; store year 1975 governs. Greek/ROK F-4E Walleye not confirmed (likely never)."
+ },
+ "F-4E Phantom II|gbu-12": {
+  "cleared_from": 1972,
+  "source": "http://designation-systems.net/dusrm/app5/paveway-1.html",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "Paveway laser guidance kits were designed and produced for a variety of bombs",
+  "translation": "",
+  "note": "USAF F-4 Paveway by 1972; store year 1977 governs. Foreign F-4E LGB dates vary (ROK/Greece later, with Pave Spike/Pave Tack)."
+ },
+ "F-4E Phantom II|m-117": {
+  "cleared_from": 1967,
+  "source": "https://en.wikipedia.org/wiki/F-4_Phantom",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "general-purpose bombs, cluster bombs, TV- and laser-guided bombs",
+  "translation": "",
+  "note": "F-4E entered USAF service 1967; GP bombs from service entry. Foreign users (Greece 1974, Iran 1971, ROK 1977) had GP bombs from delivery."
+ },
+ "F-4E Phantom II|mk-83": {
+  "cleared_from": 1967,
+  "source": "https://en.wikipedia.org/wiki/F-4_Phantom",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "general-purpose bombs, cluster bombs, TV- and laser-guided bombs",
+  "translation": "",
+  "note": "F-4E entered USAF service 1967; GP bombs from service entry. Foreign users (Greece 1974, Iran 1971, ROK 1977) had GP bombs from delivery."
+ },
+ "F-4E Phantom II|mk-84": {
+  "cleared_from": 1967,
+  "source": "https://en.wikipedia.org/wiki/F-4_Phantom",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "general-purpose bombs, cluster bombs, TV- and laser-guided bombs",
+  "translation": "",
+  "note": "F-4E entered USAF service 1967; GP bombs from service entry. Foreign users (Greece 1974, Iran 1971, ROK 1977) had GP bombs from delivery."
+ },
+ "F-4J Phantom II|mk-81": {
+  "cleared_from": 1967,
+  "source": "https://www.aahs-online.org/images/Navy_SAC/F-4J.pdf",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "Mk 81 LDGP / Snakeye",
+  "translation": "",
+  "note": "F-4J SAC (1973) lists Mk 81; F-4J fleet service from 1967. Store year 1960 is below the airframe year anyway."
+ },
+ "F-5A Freedom Fighter|agm-65": {
+  "never": true,
+  "source": "https://www.aircraftinformation.info/JB_AIF/usaf_fighters/f5_25.html",
+  "status": "sourced",
+  "operator": "USAF / MAP",
+  "quote": "The aircraft was also tested with the AGM-65 Maverick",
+  "translation": "",
+  "note": "Maverick was trialled on the F-5E (Tiger II), not the F-5A; no F-5A Maverick clearance found."
+ },
+ "F-5A Freedom Fighter|m-117": {
+  "cleared_from": 1965,
+  "source": "http://www.fiddlersgreen.net/models/Aircraft/Northrop-F-5.html",
+  "status": "sourced",
+  "operator": "USAF / MAP",
+  "quote": "Around 17,000 general-purpose bombs had been dropped",
+  "translation": "",
+  "note": "Skoshi Tiger combat evaluation Oct 1965-1967 (GP bombs incl. 750 lb class); MAP F-5A in service from 1964-65."
+ },
+ "F-5E Tiger II|aim-9": {
+  "cleared_from": 1973,
+  "source": "https://www.aircraftinformation.info/JB_AIF/usaf_fighters/f5_25.html",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "the first Tiger II reached the 425th Tactical Fighter Training Squadron",
+  "translation": "",
+  "note": "F-5E with USAF (MAP training) from 4 Apr 1973; AIM-9 wingtip rails standard. Key also covers ROKAF (1974/75) and FACh (1976)."
+ },
+ "F-5E Tiger II|mk-84": {
+  "cleared_from": 1973,
+  "source": "https://aeropedia.com.au/content/northrop-f-5-tiger-ii",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "one 907 kg (2,000 lb) Mk 84 bomb",
+  "translation": "",
+  "note": "Centerline Mk 84 in F-5E armament options; service from 1973."
+ },
+ "F/A-18A (AF-18A) Hornet|aim-7": {
+  "cleared_from": 1985,
+  "until": 2002,
+  "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet_in_Australian_service",
+  "status": "sourced",
+  "operator": "Australia (RAAF)",
+  "quote": "equipped with AIM-9M Sidewinder short-range air-to-air missiles and AIM-7M Sparrow",
+  "translation": "",
+  "note": "RAAF Hornets from May 1985; Sparrow replaced by AMRAAM in 2002 (HUG). Until 2002: RAAF Sparrows replaced by AIM-120 in 2002 (HUG phase 1); later only occasional training use."
+ },
+ "F/A-18A (AF-18A) Hornet|aim-9": {
+  "cleared_from": 1985,
+  "until": 2004,
+  "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet_in_Australian_service",
+  "status": "sourced",
+  "operator": "Australia (RAAF)",
+  "quote": "equipped with AIM-9M Sidewinder short-range air-to-air missiles and AIM-7M Sparrow",
+  "translation": "",
+  "note": "RAAF Hornets from May 1985. HUG airframe year governs (AIM-9 replaced by ASRAAM 2004). Until 2004: RAAF Sidewinders replaced by ASRAAM in 2004; later only occasional training use."
+ },
+ "F/A-18A HUG Hornet|aim-7": {
+  "cleared_from": 1985,
+  "until": 2002,
+  "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet_in_Australian_service",
+  "status": "sourced",
+  "operator": "Australia (RAAF)",
+  "quote": "equipped with AIM-9M Sidewinder short-range air-to-air missiles and AIM-7M Sparrow",
+  "translation": "",
+  "note": "RAAF Hornets from May 1985; Sparrow replaced by AMRAAM in 2002 (HUG). Until 2002: RAAF Sparrows replaced by AIM-120 in 2002 (HUG phase 1); later only occasional training use."
+ },
+ "F/A-18A HUG Hornet|aim-9": {
+  "cleared_from": 1985,
+  "until": 2004,
+  "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet_in_Australian_service",
+  "status": "sourced",
+  "operator": "Australia (RAAF)",
+  "quote": "equipped with AIM-9M Sidewinder short-range air-to-air missiles and AIM-7M Sparrow",
+  "translation": "",
+  "note": "RAAF Hornets from May 1985. HUG airframe year governs (AIM-9 replaced by ASRAAM 2004). Until 2004: RAAF Sidewinders replaced by ASRAAM in 2004; later only occasional training use."
+ },
+ "F/A-18A Hornet|agm-65": {
+  "cleared_from": 1991,
+  "source": "https://www.globalsecurity.org/military/library/policy/navy/ntsp/agm-65-d_2002.pdf",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "on the F/A- 18 in October 1991",
+  "translation": "",
+  "note": "AGM-65E Laser Maverick fleet introduction on F/A-18 Oct 1991 (AV-8B Aug 1990); AGM-65F IOC Jan 1991."
+ },
+ "F/A-18A Hornet|gbu-10": {
+  "cleared_from": 1985,
+  "source": "https://man.fas.org/dod-101/sys/smart/docs/p34-3.htm",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "designated by MULE, OV-10D and/or A-6E TRAM to deliver laser guided munitions",
+  "translation": "",
+  "note": "TRADOC Pam 34-3 (11 Dec 1985) lists F/A-18 laser spot tracker for LGB delivery with off-board designation. Self-designation (AAS-38A) only cleared Jan 1993."
+ },
+ "F/A-18A+ Hornet|agm-65": {
+  "cleared_from": 1991,
+  "source": "https://www.globalsecurity.org/military/library/policy/navy/ntsp/agm-65-d_2002.pdf",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "on the F/A- 18 in October 1991",
+  "translation": "",
+  "note": "Spot-check: stock default 1985 is too early; AGM-65E fleet introduction on F/A-18 Oct 1991."
+ },
+ "F/A-18A+ Hornet|gbu-10": {
+  "cleared_from": 1985,
+  "source": "https://man.fas.org/dod-101/sys/smart/docs/p34-3.htm",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "designated by MULE, OV-10D and/or A-6E TRAM to deliver laser guided munitions",
+  "translation": "",
+  "note": "Buddy-lased LGBs from 1985 (TRADOC Pam 34-3); A+ is a 1990s upgrade, so the airframe year governs. Self-designation from 1993."
+ },
+ "F/A-18A+ Hornet|mk-82": {
+  "cleared_from": 1983,
+  "source": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2383479/fa-18a-d-hornet-and-fa-18ef-super-hornet-strike-fighter/",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "Operational - October 1983 (A/B models)",
+  "translation": "",
+  "note": "Mk 82 standard Hornet store from A/B entry into service Oct 1983; A+ upgrade later, airframe year governs."
+ },
+ "F/A-18C (Night Attack) Hornet|gbu-10": {
+  "cleared_from": 1993,
+  "source": "https://man.fas.org/dod-101/sys/smart/aas-38.htm",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "cleared for Fleet service on Hornet-C/Ds in January 1993",
+  "translation": "",
+  "note": "AAS-38A laser designator fleet clearance Jan 1993 (Night Attack Hornet from 1989; buddy-lased LGBs possible earlier)."
+ },
+ "F/A-18D Hornet|agm-65": {
+  "cleared_from": 1991,
+  "source": "https://www.globalsecurity.org/military/library/policy/navy/ntsp/agm-65-d_2002.pdf",
+  "status": "sourced",
+  "operator": "USMC",
+  "quote": "on the F/A- 18 in October 1991",
+  "translation": "",
+  "note": "Spot-check: stock default 1985 too early; AGM-65E fleet introduction on F/A-18 Oct 1991."
+ },
+ "F/A-18D Hornet|agm-84": {
+  "cleared_from": 1990,
+  "source": "https://www.defensemedianetwork.com/stories/navair-fixed-wing-aircraft-programs/2",
+  "status": "sourced",
+  "operator": "USMC",
+  "quote": "AIM-120 AMRAAM, AGM-65 Maverick, and AGM-84 Harpoon",
+  "translation": "",
+  "note": "C/D models brought Harpoon integration (from 1987); F/A-18D entered USMC service 1990 (NHHC). USMC use of Harpoon is doubtful: airframe-level clearance only."
+ },
+ "F/A-18D Hornet|gbu-10": {
+  "cleared_from": 1991,
+  "source": "https://man.fas.org/dod-101/sys/smart/aas-38.htm",
+  "status": "sourced",
+  "operator": "USMC",
+  "quote": "Only four of these were available during the Gulf War",
+  "translation": "",
+  "note": "Four AAS-38 laser pods used by VMFA(AW)-121 (F/A-18D) in the 1991 Gulf War; fleet clearance Jan 1993."
+ },
+ "F/A-18E Block III|agm-154": {
+  "cleared_from": 2002,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "will support 1 st deployment with Operational Tests on Joint Standoff Weapon (JSOW)",
+  "translation": "",
+  "note": "OT-IIIA Sep 2001-Feb 2002 cleared JSOW/JDAM for first deployment (Jul 2002). Block III airframe year governs."
+ },
+ "F/A-18E Block III|gbu-16": {
+  "cleared_from": 2001,
+  "source": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2383479/fa-18a-d-hornet-and-fa-18ef-super-hornet-strike-fighter/",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Paveway Laser Guided Bomb; various general purpose bombs",
+  "translation": "",
+  "note": "Paveway LGBs at IOC Sep 2001; first combat Nov 2002. Block III airframe year governs."
+ },
+ "F/A-18E Block III|gbu-31": {
+  "cleared_from": 2002,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Joint Direct Attack Munition (JDAM)",
+  "translation": "",
+  "note": "OT-IIIA Sep 2001-Feb 2002 cleared JSOW/JDAM for first deployment (Jul 2002)."
+ },
+ "F/A-18E Block III|mk-82": {
+  "cleared_from": 2001,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "dropping a variety of weapons such as Mk 82 (500 lb.), Mk 83",
+  "translation": "",
+  "note": "OPEVAL 1999 drops; IOC Sep 2001 (VFA-115). Block III airframe year governs."
+ },
+ "F/A-18E Block III|mk-83": {
+  "cleared_from": 2001,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "dropping a variety of weapons such as Mk 82 (500 lb.), Mk 83",
+  "translation": "",
+  "note": "OPEVAL 1999 drops; IOC Sep 2001 (VFA-115). Block III airframe year governs."
+ },
+ "F/A-18E Block III|mk-84": {
+  "cleared_from": 2001,
+  "source": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2383479/fa-18a-d-hornet-and-fa-18ef-super-hornet-strike-fighter/",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Initial Operational Capability (IOC) in September 2001 with VFA-115",
+  "translation": "",
+  "note": "General-purpose bombs in Super Hornet armament at IOC Sep 2001. Block III airframe year governs."
+ },
+ "F/A-18E Super Hornet|aim-120": {
+  "cleared_from": 2001,
+  "source": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2383479/fa-18a-d-hornet-and-fa-18ef-super-hornet-strike-fighter/",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "AIM 7 Sparrow, AIM-120 AMRAAM, Harpoon, Harm",
+  "translation": "",
+  "note": "Spot-check: stock default 2023 is far too late for the Super Hornet airframe (IOC Sep 2001); possibly reflects the game's AIM-120 variant year, which max() keeps anyway."
+ },
+ "F/A-18E Super Hornet|gbu-16": {
+  "cleared_from": 2001,
+  "source": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2383479/fa-18a-d-hornet-and-fa-18ef-super-hornet-strike-fighter/",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Paveway Laser Guided Bomb; various general purpose bombs",
+  "translation": "",
+  "note": "Paveway LGBs at IOC Sep 2001; first combat Nov 2002. Block III airframe year governs."
+ },
+ "F/A-18E Super Hornet|gbu-24": {
+  "cleared_from": 2003,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "will test GBU-24B/B, MIDS and DCS to support the second deployment",
+  "translation": "",
+  "note": "Spot-check: stock default 1983 predates the airframe; GBU-24 cleared for second deployment (2003)."
+ },
+ "F/A-18E Super Hornet|mk-82": {
+  "cleared_from": 2001,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "dropping a variety of weapons such as Mk 82 (500 lb.), Mk 83",
+  "translation": "",
+  "note": "OPEVAL 1999 drops; IOC Sep 2001 (VFA-115). Block III airframe year governs."
+ },
+ "F/A-18E Super Hornet|mk-83": {
+  "cleared_from": 2001,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "dropping a variety of weapons such as Mk 82 (500 lb.), Mk 83",
+  "translation": "",
+  "note": "OPEVAL 1999 drops; IOC Sep 2001 (VFA-115). Block III airframe year governs."
+ },
+ "F/A-18E Super Hornet|mk-84": {
+  "cleared_from": 2001,
+  "source": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2383479/fa-18a-d-hornet-and-fa-18ef-super-hornet-strike-fighter/",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Initial Operational Capability (IOC) in September 2001 with VFA-115",
+  "translation": "",
+  "note": "General-purpose bombs in Super Hornet armament at IOC Sep 2001. Block III airframe year governs."
+ },
+ "F/A-18F Block III|agm-154": {
+  "cleared_from": 2002,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "will support 1 st deployment with Operational Tests on Joint Standoff Weapon (JSOW)",
+  "translation": "",
+  "note": "OT-IIIA Sep 2001-Feb 2002 cleared JSOW/JDAM for first deployment (Jul 2002). Block III airframe year governs."
+ },
+ "F/A-18F Block III|gbu-16": {
+  "cleared_from": 2001,
+  "source": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2383479/fa-18a-d-hornet-and-fa-18ef-super-hornet-strike-fighter/",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Paveway Laser Guided Bomb; various general purpose bombs",
+  "translation": "",
+  "note": "Paveway LGBs at IOC Sep 2001; first combat Nov 2002. Block III airframe year governs."
+ },
+ "F/A-18F Block III|gbu-31": {
+  "cleared_from": 2002,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Joint Direct Attack Munition (JDAM)",
+  "translation": "",
+  "note": "OT-IIIA Sep 2001-Feb 2002 cleared JSOW/JDAM for first deployment (Jul 2002)."
+ },
+ "F/A-18F Block III|mk-82": {
+  "cleared_from": 2001,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "dropping a variety of weapons such as Mk 82 (500 lb.), Mk 83",
+  "translation": "",
+  "note": "OPEVAL 1999 drops; IOC Sep 2001 (VFA-115). Block III airframe year governs."
+ },
+ "F/A-18F Block III|mk-83": {
+  "cleared_from": 2001,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "dropping a variety of weapons such as Mk 82 (500 lb.), Mk 83",
+  "translation": "",
+  "note": "OPEVAL 1999 drops; IOC Sep 2001 (VFA-115). Block III airframe year governs."
+ },
+ "F/A-18F Block III|mk-84": {
+  "cleared_from": 2001,
+  "source": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2383479/fa-18a-d-hornet-and-fa-18ef-super-hornet-strike-fighter/",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Initial Operational Capability (IOC) in September 2001 with VFA-115",
+  "translation": "",
+  "note": "General-purpose bombs in Super Hornet armament at IOC Sep 2001. Block III airframe year governs."
+ },
+ "F/A-18F Super Hornet|agm-154": {
+  "cleared_from": 2002,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "will support 1 st deployment with Operational Tests on Joint Standoff Weapon (JSOW)",
+  "translation": "",
+  "note": "OT-IIIA Sep 2001-Feb 2002 cleared JSOW/JDAM for first deployment (Jul 2002). Block III airframe year governs."
+ },
+ "F/A-18F Super Hornet|agm-88": {
+  "cleared_from": 2001,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "evaluated Air-to-Ground Weapons, Air-to-Ground Sensors, Air Combat Maneuvering, Defense Suppression",
+  "translation": "",
+  "note": "HARM in Super Hornet armament at IOC Sep 2001; OPEVAL covered defense suppression. RAAF F/A-18F from 2010."
+ },
+ "F/A-18F Super Hornet|gbu-16": {
+  "cleared_from": 2001,
+  "source": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2383479/fa-18a-d-hornet-and-fa-18ef-super-hornet-strike-fighter/",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Initial Operational Capability (IOC) in September 2001 with VFA-115",
+  "translation": "",
+  "note": "Spot-check: stock default 1977 predates the airframe; Paveway LGBs at Super Hornet IOC 2001. Key also covers RAAF F/A-18F (2010)."
+ },
+ "F/A-18F Super Hornet|gbu-24": {
+  "cleared_from": 2003,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "will test GBU-24B/B, MIDS and DCS to support the second deployment",
+  "translation": "",
+  "note": "FOT&E Nov 2002-Feb 2003. Key also covers RAAF (F/A-18F from 2010)."
+ },
+ "F/A-18F Super Hornet|gbu-31": {
+  "cleared_from": 2002,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Joint Direct Attack Munition (JDAM)",
+  "translation": "",
+  "note": "OT-IIIA Sep 2001-Feb 2002 cleared JSOW/JDAM for first deployment (Jul 2002)."
+ },
+ "F/A-18F Super Hornet|mk-82": {
+  "cleared_from": 2001,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "dropping a variety of weapons such as Mk 82 (500 lb.), Mk 83",
+  "translation": "",
+  "note": "Key also covers RAAF (from 2010)."
+ },
+ "F/A-18F Super Hornet|mk-83": {
+  "cleared_from": 2001,
+  "source": "https://www.globalsecurity.org/military/library/budget/fy2000/dot-e/navy/00fa18ef.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "dropping a variety of weapons such as Mk 82 (500 lb.), Mk 83",
+  "translation": "",
+  "note": "OPEVAL 1999 drops; IOC Sep 2001 (VFA-115). Block III airframe year governs."
+ },
+ "F/A-18F Super Hornet|mk-84": {
+  "cleared_from": 2001,
+  "source": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2383479/fa-18a-d-hornet-and-fa-18ef-super-hornet-strike-fighter/",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Initial Operational Capability (IOC) in September 2001 with VFA-115",
+  "translation": "",
+  "note": "General-purpose bombs in Super Hornet armament at IOC Sep 2001. Block III airframe year governs."
+ },
+ "HH-60H Rescue Hawk|mk-54:torpedo": {
+  "never": true,
+  "source": "https://www.airforce-technology.com/projects/s70b-seahawk-helicopter",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "It is not equipped for anti-surface ship or anti-submarine warfare.",
+  "translation": "",
+  "note": "CSAR/special-warfare helicopter derived from the SH-60F with ASW gear removed; later armed with Hellfire and guns only."
+ },
+ "MH-60R Seahawk|agm-119": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/Penguin_(missile)",
+  "status": "sourced",
+  "operator": "Australia (RAN)",
+  "quote": "",
+  "translation": "",
+  "note": "Penguin's current users are Brazil, Greece, New Zealand, Spain, Turkey and Ukraine (Wikipedia); RAN's Penguins were for the canceled SH-2G(A). RAN MH-60R carries Hellfire and Mk 54."
+ },
+ "MH-60R|mk-54:torpedo": {
+  "cleared_from": 2006,
+  "source": "https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/s/sh-60b-seahawk.html",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Offensive capabilities are improved by the addition of new Mk 54 air-launched torpedoes",
+  "translation": "",
+  "note": "Spot-check: stock default 2027 (sheet usn_mh-60r_p2) is far later than reality; MH-60R carried Mk 54 from fleet introduction (IOC 2006). If the p2 sheet is a 2027 variant its own year governs."
+ },
+ "P-3 Orion|agm-12": {
+  "never": true,
+  "source": "https://www.navalofficer.com.au/maverick",
+  "status": "sourced",
+  "operator": "Chile (Armada); Australia (RAAF)",
+  "quote": "The Maverick is the chosen anti-shipping and ground strike weapon",
+  "translation": "",
+  "note": "Inference: the RAAF AP-3C (2002) used Maverick, not Bullpup; Chile's P-3A came in 1993, long after Bullpup left service. No Bullpup use by either found."
+ },
+ "P-3 Orion|mk-50": {
+  "never": true,
+  "source": "https://de.wikipedia.org/wiki/Mark-50-Torpedo",
+  "status": "sourced",
+  "operator": "Chile (Armada); Australia (RAAF); South Korea (ROKN); Spain (EdA)",
+  "quote": "Anders als der Mark 46 oder Mark 54 wurde der Torpedo nie exportiert",
+  "translation": "Unlike the Mark 46 or Mark 54, the torpedo was never exported",
+  "note": "The Mk 50 torpedo was never exported (US Navy only). The P-3C SAC chart entry is the Mk 50 mine anyway. Canada went Mk 46 Mod 5 -> Mk 54."
+ },
+ "P-3B Orion|agm-12": {
+  "never": true,
+  "source": "https://www.navalofficer.com.au/maverick",
+  "status": "sourced",
+  "operator": "Argentina (COAN)",
+  "quote": "",
+  "translation": "",
+  "note": "Inference: Argentine ex-USN P-3Bs arrived in 1997, long after Bullpup left service; no Argentine P-3 Bullpup found."
+ },
+ "P-3B Orion|mk-50": {
+  "never": true,
+  "source": "https://de.wikipedia.org/wiki/Mark-50-Torpedo",
+  "status": "sourced",
+  "operator": "Argentina (COAN)",
+  "quote": "Anders als der Mark 46 oder Mark 54 wurde der Torpedo nie exportiert",
+  "translation": "Unlike the Mark 46 or Mark 54, the torpedo was never exported",
+  "note": "The Mk 50 torpedo was never exported (US Navy only). The P-3C SAC chart entry is the Mk 50 mine anyway. Canada went Mk 46 Mod 5 -> Mk 54."
+ },
+ "P-3C Orion|mk-50": {
+  "cleared_from": 1992,
+  "source": "https://de.wikipedia.org/wiki/Mark-50-Torpedo",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "Das 1992 in Dienst gestellte System",
+  "translation": "The system, put into service in 1992",
+  "note": "Mk 50 torpedo entered service Oct 1992 (IOC 1992), P-3 among launch platforms (FAS). Note: the P-3C SAC chart entry is the Mk 50 MINE, so this pairing is accidental but the year is right for the torpedo. Mk 50 was never exported."
+ },
+ "P-8A Poseidon|agm-158": {
+  "never": true,
+  "source": "https://www.defence.gov.au/news-events/releases/2026-09-11/air-force-modernises-air-launched-strike",
+  "status": "sourced",
+  "operator": "New Zealand (RNZAF)",
+  "quote": "",
+  "translation": "",
+  "note": "LRASM on the P-8A is an RAAF capability (IOC Sep 2026); RNZAF has not acquired LRASM/JASSM for its P-8As (as of Dec 2026). Revisit if NZ buys it."
+ },
+ "S-2E Tracker|mk-46": {
+  "cleared_from": 1966,
+  "source": "https://de.wikipedia.org/wiki/Mark-50-Torpedo",
+  "status": "sourced",
+  "operator": "US Navy",
+  "quote": "1966 der Mark 46 als Standardtorpedo für die U-Jagd eingeführt",
+  "translation": "in 1966 the Mark 46 was introduced as the standard ASW torpedo",
+  "note": "Mk 46 standard US ASW torpedo from 1966; Tracker torpedo list includes Mk 46 (Wikipedia S-2). Store year 1967 governs."
+ },
+ "S-70B-2 Seahawk|mk-54:torpedo": {
+  "never": true,
+  "source": "https://seapower.navy.gov.au/history/units/sikorsky-s-70b-2-seahawk",
+  "status": "sourced",
+  "operator": "Australia (RAN)",
+  "quote": "The Seahawk's main weapon was the Mk46 anti-submarine torpedo",
+  "translation": "",
+  "note": "RAN S-70B-2 (1989-2017) weapons: 2 x Mk 46; Mk 54 came with the MH-60R."
+ },
+ "SH-60B Block I|mk-54:torpedo": {
+  "never": true,
+  "source": "https://aeronavesmilitaresespanolas.com/sh-60/",
+  "status": "sourced",
+  "operator": "Spain (Armada)",
+  "quote": "Hasta 3 MK-46, 1 Penguin AGM-119 o 4 Hellfire AGM-114k/R",
+  "translation": "Up to 3 Mk 46, 1 Penguin AGM-119 or 4 Hellfire AGM-114K/R",
+  "note": "Spanish SH-60B torpedo is the Mk 46; Mk 54 arrives with the MH-60R (from 2026)."
+ },
+ "SH-60K|agm-119": {
+  "never": true,
+  "source": "https://en.digdb.net/mitsubishi-h-60k",
+  "status": "sourced",
+  "operator": "Japan (JMSDF)",
+  "quote": "Mk46/Type 97/Type 12 torpedoes, anti-ship missiles Hellfire II (Up to 4 shots)",
+  "translation": "",
+  "note": "SH-60K anti-ship missile is the Hellfire II (AGM-114M); Japan is not a Penguin user."
+ },
+ "gre_f-4e|agm-62": {
+  "never": true,
+  "source": "https://www.joebaugher.com/usaf_fighters/f4_45.html",
+  "status": "sourced",
+  "operator": "Greece (HAF)",
+  "quote": "the entire family of the Paveway (I, II and III) laser-guided bombs",
+  "translation": "",
+  "note": "Sheet override of F-4E Phantom II|agm-62 (USAF 1972). HAF F-4E guided stores: Maverick, HOBOS, Paveway (PI2000); no Walleye found. Absence-based: moderate confidence."
+ },
+ "gre_f-4e|gbu-12": {
+  "cleared_from": 2002,
+  "source": "https://www.redstar.gr/en/greek-aviation/hellenic-aerial-means-af/fighter-aircraft/f-4e-peace-icarus-2000-multipurpose-fighter.html",
+  "status": "sourced",
+  "operator": "Greece (HAF)",
+  "quote": "bombs of the LGM type (with a laser guidance system)",
+  "translation": "",
+  "note": "Sheet override of F-4E Phantom II|gbu-12 (USAF 1972). HAF laser-guided bombs came with the Peace Icarus 2000 upgrade and Litening II; first upgraded jet delivered Dec 2002 (Aviation Geek Club). No earlier HAF F-4E LGB use found."
+ },
+ "iriaf_f-14a|mk-82": {
+  "cleared_from": 1985,
+  "source": "https://nationalinterest.org/blog/buzz/1980s-iran-transformed-f-14-tomcats-heavy-bombers-49932",
+  "status": "sourced",
+  "operator": "Iran (IRIAF)",
+  "quote": "According to official records, the first F-14 bombing run took place in 1985.",
+  "translation": "",
+  "note": "Sheet override of F-14A Tomcat|mk-82 (USN 1991). IRIAF Bombcat: first bombing run 1985 per Iranian records (War is Boring 2014); Cooper & Bishop (Osprey) date Mk 83 trials on 3-6020 to 1986 and found no proof of combat use. Iranian F-14As were delivered with bomb shackles/CCIP (Cooper via Aviationist)."
+ },
+ "iriaf_f-14a|mk-83": {
+  "cleared_from": 1985,
+  "source": "https://nationalinterest.org/blog/buzz/1980s-iran-transformed-f-14-tomcats-heavy-bombers-49932",
+  "status": "sourced",
+  "operator": "Iran (IRIAF)",
+  "quote": "According to official records, the first F-14 bombing run took place in 1985.",
+  "translation": "",
+  "note": "Sheet override of F-14A Tomcat|mk-83 (USN 1991). IRIAF Bombcat: first bombing run 1985 per Iranian records (War is Boring 2014); Cooper & Bishop (Osprey) date Mk 83 trials on 3-6020 to 1986 and found no proof of combat use. Iranian F-14As were delivered with bomb shackles/CCIP (Cooper via Aviationist)."
+ },
+ "iriaf_f-14a|mk-84": {
+  "cleared_from": 1985,
+  "source": "https://nationalinterest.org/blog/buzz/1980s-iran-transformed-f-14-tomcats-heavy-bombers-49932",
+  "status": "sourced",
+  "operator": "Iran (IRIAF)",
+  "quote": "According to official records, the first F-14 bombing run took place in 1985.",
+  "translation": "",
+  "note": "Sheet override of F-14A Tomcat|mk-84 (USN 1991). IRIAF Bombcat: first bombing run 1985 per Iranian records (War is Boring 2014); Cooper & Bishop (Osprey) date Mk 83 trials on 3-6020 to 1986 and found no proof of combat use. Iranian F-14As were delivered with bomb shackles/CCIP (Cooper via Aviationist)."
+ },
+ "spa_f104g|mk-84": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_Lockheed_F-104_Starfighter_operators",
+  "status": "sourced",
+  "operator": "Spain (EdA C.8)",
+  "quote": "the aircraft was used only in its intended role of an interceptor",
+  "translation": "",
+  "note": "Sheet override of F-104G Starfighter|mk-84 (Italy 1963). Spanish F-104Gs (1965-72, Esc 161/104) were interceptors only."
+ },
+ "F-4D Phantom II|agm-45": {
+  "cleared_from": 1970,
+  "source": "https://archive.org/stream/f4cdennwdmanual/F-4C-D-E%20NNWD%20manual_djvu.txt",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "AGM-45 WEAPON SYSTEM, Refer to T.O. 1F-4C-34-1-1-1",
+  "translation": "",
+  "note": "RECHECK G1/G3 (Dec 2026). T.O. 1F-4C-34-1-1 (basic 15 Mar 1970, Change 9 Jan 1973) lists the AGM-45 weapon system in the F-4D chapter; the F-4D WRCS has an AGM-45 mode and AGM-45A is carried on the LAU-34/A wing-pylon launcher. 1970 = earliest dated document seen (capability may date from F-4D delivery 1966-67). The F-4D Wild Weasel conversion was not used operationally (Hewitt, Planting the Seeds of SEAD). IRIAF F-4D: Iran held AGM-45A (xairforces inventory) but no F-4D Shrike use found; year is for the USAF sheet."
+ },
+ "F-4E Phantom II|gbu-10": {
+  "cleared_from": 1972,
+  "source": "https://www.afhistory.org/airpowerhistory/Air_Power_History_2020_summer.pdf",
+  "status": "sourced",
+  "operator": "USAF",
+  "quote": "F–4Es of the 334th and 335th TFS ... were also to drop LGBs",
+  "translation": "",
+  "note": "RECHECK G1/G3 (Dec 2026). Linebacker 1972: 4th TFW F-4Es TDY at Ubon (attached to 8th TFW) dropped LGBs designated by Pave Knife F-4Ds (buddy lasing); the 2,000 lb GBU-10 was the standard Ubon LGB then. T.O. 1F-4C-34-1-1 (1970/73) covers MK 84 + KMU-351/B LGBs for F-4C/D/E; Pave Spike on F-4D/E from 1974 (NMUSAF). Store year 1977 governs, as for F-4E|gbu-12. Sheet overrides: gre_f-4e 2002, rok_f4e 1987. IRIAF: no F-4E LGB use found (IRIAF F-4Ds buddy-lased LGBs with AVQ-9 Pave Light in Sept 1981, IIAF/Farrokh); main key left to apply."
+ },
+ "gre_f-4e|gbu-10": {
+  "cleared_from": 2002,
+  "source": "https://www.joebaugher.com/usaf_fighters/f4_45.html",
+  "status": "sourced",
+  "operator": "Greece (HAF)",
+  "quote": "the entire family of the Paveway (I, II and III) laser-guided bombs",
+  "translation": "",
+  "note": "RECHECK G1/G3 (Dec 2026). Sheet override of F-4E Phantom II|gbu-10 (USAF 1972), mirroring gre_f-4e|gbu-12: HAF laser-guided bombs came with the Peace Icarus 2000 upgrade and LITENING pods; first upgraded jet delivered Dec 2002. No earlier HAF F-4E LGB use found."
+ },
+ "rok_f4e|gbu-10": {
+  "cleared_from": 1987,
+  "source": "https://en.wikipedia.org/wiki/Pave_Tack",
+  "status": "sourced",
+  "operator": "South Korea (ROKAF)",
+  "quote": "ordered an initial batch of eight pods in 1984 for delivery in 1987",
+  "translation": "",
+  "note": "RECHECK G1/G3 (Dec 2026). Sheet override of F-4E Phantom II|gbu-10 (USAF 1972). ROKAF uses Pave Tack on its F-4s; several F-4Es modified for AN/AVQ-26 (Joe Baugher f4_48). 24 Pave Spike F-4Ds delivered Dec 1987-Apr 1988 could also buddy-lase. No earlier ROKAF LGB capability found."
+ },
+ "F/A-18A (AF-18A) Hornet|agm-88": {
+  "never": true,
+  "source": "https://www.australiandefence.com.au/E8796E2C-65E2-11DE-A46B0050568C22C9",
+  "status": "sourced",
+  "operator": "Australia (RAAF)",
+  "quote": "It's not clear as yet whether or not the RAAF will order the AGM-88",
+  "translation": "",
+  "note": "RECHECK G1/G3 (Dec 2026). RAAF had no HARM by May 2009: the 1990s anti-radiation requirement (Project Air 5398) delivered only the AGM-142, and the late-1990s ALARM plan was never followed through (ADM May 2009). HARM was later bought for the EA-18G and F/A-18F only (Wikipedia RAAF weapons list). The Jane's 1991 HARM listing for the RAAF Hornet is not borne out."
+ },
+ "F/A-18A HUG Hornet|agm-88": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Royal_Australian_Air_Force",
+  "status": "sourced",
+  "operator": "Australia (RAAF)",
+  "quote": "Carried by the EA-18G Growler and F/A-18F Super Hornet.",
+  "translation": "",
+  "note": "RECHECK G1/G3 (Dec 2026). RAAF AGM-88 (AGM-88E/G) is listed for the Growler and Super Hornet only, not the classic Hornet. ADM May 2009: the RAAF had not yet ordered the AGM-88; HUG weapons (ASRAAM, AMRAAM, JDAM, JASSM) did not include HARM."
+ },
+ "SH-3D (Agusta)|mk-54:airdepthcharge": {
+  "cleared_from": 1969,
+  "source": "https://www.milavia.net/specials/italian-navy-sea-king",
+  "status": "user_ai",
+  "operator": "Italy (Marina Militare)",
+  "quote": "the first SH-3D delivered by Agusta (ASH-3D) back in December 1968",
+  "translation": "",
+  "note": "RECHECK G1/G3 (Dec 2026). Year = MM SH-3D service entry (first delivered Dec 1968, 3 GRUPELICOT). Depth-charge capability: Jane's 1979-80 lists 4 depth charges for the ASH-3D (via armedconflicts.com). The Mk 54 type is supported only by Google AI (non-leading Italian query: Mk 54 350 lb depth bombs, up to 4); no Italian document found naming the type. Covers sheets mm_sh-3 and mm_sh-3_91."
+ },
+ "usn_f4d-1|Aero 1A 150 US gal drop tank": {
+  "cleared_from": 1956,
+  "never": false,
+  "until": null,
+  "source": "https://aahs-online.org/images/Navy_SAC/F4D-1.pdf",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "2-150 GAL. DROP TANKS (D.A.C. STORE)",
+  "translation": "",
+  "note": "In the Feb 1954 SAC; fleet deliveries began 1956 (Ginter, archive.org).",
+  "store": "Aero 1A 150 US gal drop tank"
+ },
+ "usn_f4d-1|Aero 6 7-tube 2.75 in FFAR package": {
+  "cleared_from": 1956,
+  "never": false,
+  "until": null,
+  "source": "https://aahs-online.org/images/Navy_SAC/F4D-1.pdf",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "4-7-Shot Rocket Packages",
+  "translation": "",
+  "note": "Primary rocket store in the 1954 SAC; VF(AW)-3 flew four 7-shot pods (Ginter).",
+  "store": "Aero 6 7-tube 2.75 in FFAR package"
+ },
+ "usn_f4d-1|AAM-N-3 Sparrow II": {
+  "cleared_from": 1956,
+  "never": false,
+  "until": null,
+  "source": "https://archive.org/stream/douglas-f-4-d-skyray/Douglas%20F4D%20Skyray_djvu.txt",
+  "status": "sourced",
+  "operator": "US Navy (test)",
+  "quote": "two special Sparrow II missile racks mounted outboard of the drop tanks",
+  "translation": "",
+  "note": "Test programs ran Apr-Sep 1956; never in service. Year = first test, per the ALM never-in-service rule.",
+  "store": "AAM-N-3 Sparrow II"
+ },
+ "usn_f4d-1|2,000 lb GP bomb": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://en.wikipedia.org/wiki/F4D_Skyray",
+  "status": "ai_lead",
+  "operator": "US Navy / USMC",
+  "quote": "Bombs: 2 × 2,000 lb (907 kg) bombs",
+  "translation": "",
+  "note": "Unverified; no SAC or NATOPS confirmation found.",
+  "store": "2,000 lb GP bomb"
+ }
+}

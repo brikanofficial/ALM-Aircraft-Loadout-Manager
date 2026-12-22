@@ -1,0 +1,425 @@
+{
+ "CRT-1": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni broadband",
+  "introduced": 1942,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "CRT-1",
+  "catalog": {
+   "designation": "AN/CRT-1",
+   "nickname": null,
+   "first_test_year": 1942,
+   "service_year": 1942,
+   "replaced": null,
+   "replaced_by": "AN/SSQ-2",
+   "game_store": null,
+   "status": "sourced",
+   "notes": "World War II broadband buoy (details skipped per scope). Size: about 3 ft long, 5 in diameter (non-standard). Allied operators used it in WWII; first year of foreign use not stated."
+  },
+  "master_notes": "Sources disagree on several values. Life: 4 h continuous (Holler; 1953 Naval Sonar battery 'about 4 hours', operating life '2 to 4 hours after planting'); jproc says about 3 h; uboat.net says 6 h. Channels: 6 (Holler, uboat.net), 'one of four frequencies in 67-72 MHz' (jproc), receiver up to 12 (1953 manual). Size/mass: first air-droppable buoy ~15 lb (6.8 kg) in a ~3 ft x 5 in cylinder (Holler); 14 lb (6.4 kg) per jproc (shipping enclosure 6 x 6 x 48 in); CRT-1A 12.7 lb (5.8 kg) and 40 in (1,016 mm) overall, 4 in shorter than the earlier design, i.e. the CRT-1 was ~44 in (1,118 mm) overall (Holler); 1953 Naval Sonar gives the CRT-1A as about 30 x 4 in and about 12 lb (5.4 kg). Hydrophone: nickel magnetostriction, on a 24-ft (7.3 m) cable (Holler, 1953 manual); jproc says a 20-ft (6.1 m) line. Transmitter: 0.5 W FM, five tubes, ~90 dB audio gain, ~0.1 W effective radiated; 39-in quarter-wave antenna; powered by flashlight cells; scuttled by a soluble (carbowax) plug. History: 7 Mar 1942 blimp K-5 trial with two refurbished RCA buoys detected S-20 up to 3 mi (uboat.net says 3 NM); first operational issue Jun 1942; first air launch 25 Jul 1942 (B-18); operations from Aug 1942. Orders: AAF 6,410, Navy 1,800 (1942); Navy 59,700 CRT-1A by 1944 (Holler, Cote). POBRY pattern: purple buoy on datum plus four more 2 mi away, ~13 min to lay. ~70% reliability in good squadrons; extra battery containers strapped on for long-life barriers. Ranges in miles are converted as statute miles (sources do not say; 35 nmi would be ~65 km). The 1942 detection and reception ranges were with ship-type RCA buoys placed by a launch. UK/Canadian first-use years not found. DTIC ADA597432 is the same Holler paper as the navairdevcen PDF.",
+  "master_aka": "Expendable Radio Sono-Buoy (ERSB); AN/CRT-1A (improved; 6-channel, 1944 orders); AN/CRT-1B (62.9-66.9 MHz band per prc68)",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "SSQ-1": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive directional other",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-1",
+  "catalog": {
+   "designation": "AN/SSQ-1",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": "AN/CRT-4 (restarted as SSQ-1)",
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Passive directional buoy with a mechanically rotated hydrophone (pre-DIFAR). Plagued with problems; the Navy bought the SSQ-20 as an interim. No service year found."
+  },
+  "master_notes": "Holler: development delayed until 1954, when Magnavox began the design; 'plagued with continuing problems', so the Navy bought the SSQ-20 (Americanized British T-1946) in the interim. Concept: the cheaper omni SSQ-2 detects, the more expensive directional buoy gives a cross-fix. No service year found: jproc says it failed acceptance tests and was not deployed with the S2F (prc68's '1951' is unexplained). Corrections vs known values: rf_channels 16 and the 1954 'service year' were ai_lead values with no SSQ-1-specific source, so they are null here. Romanian rumaniamilitary.ro (translated) repeats Holler: 'a one-hour life at 15 m (50 ft), mechanically rotated hydrophone, 15-17 kHz, 27 kg (60 lb), B-size'. Conversions: 60 lb = 27.2 kg; 6.875 x 60 in = 175 x 1,524 mm; 50 ft = 15.2 m.",
+  "master_aka": "AN/SSQ-1A; post-war restart of the WWII AN/CRT-4 directional buoy",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "SSQ-2": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni broadband",
+  "introduced": 1950,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-2",
+  "catalog": {
+   "designation": "AN/SSQ-2",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": 1950,
+   "replaced": "AN/CRT-1A",
+   "replaced_by": "AN/SSQ-28",
+   "game_store": "alm_ssq-2",
+   "status": "sourced",
+   "notes": "Covers SSQ-2/2A/2B. Newport Papers give first deployment 1950; NRL gives first acceptable XN-2 delivery 1951. SSQ-2B was the first mass-produced model (year not stated); the improved SSQ-2 (XN-8) was delivered 1956 and was succeeded by SSQ-28. SSQ-2A not described in any source found. Canada: SSQ-2 carried over from the RCN Avenger to the Tracker; CS2F-1 entered RCN service February 1957 (same page)."
+  },
+  "master_notes": "This entry carries the SSQ-2 line and the improved SSQ-2 (XN-8) of 1956 (BTL/Magnavox): hydrophone preamplifier, compliant mass-terminated suspension, 1 W transmitter with 16 fixed channels, 80-ft (24.4 m) hydrophone, 3-h silver-chloride seawater battery, rotochute (Holler). It overlaps entry 'SSQ-2/2A/2B' (same game store alm_ssq-2), which holds the Nov 1951 SSQ-2 data (40 ft, 1.5 h); consider merging. Service year: Cote (Newport Paper 16) says the SSQ-2 first deployed in 1950 with serious reliability problems for several years; Holler says the first acceptable XN-2 was delivered in 1951 and the SSQ-2B was the first mass-produced sonobuoy (fleet personnel had to insert batteries and tune it). Successor: SSQ-28 (production 1960). The game values (5,400 s life, 12 m depth) match the 1951 SSQ-2 data, not the XN-8 (3 h, 24.4 m). Mass not found for the XN-8; the HNSA catalog page (cat-0390), the source of the 1951 data, could not be fetched: search failed after retries. Romanian rumaniamilitary.ro (translated) claims the SSQ-2 entered service in 1951 and was retired in 1955, weighed 7.25 kg (16 lb) and was used with AN/ARR-26 and AN/ARR-31 receivers; the 1955 retirement is contradicted by RCN Tracker use from 1957 and Julie use in 1956, so it is not used. Conversions: 80 ft = 24.4 m; 0.5-4 mi = 0.8-6.4 km.",
+  "master_aka": "AN/SSQ-2 (XN-2), first acceptable model, 1951; AN/SSQ-2A; AN/SSQ-2B (first mass-produced sonobuoy); improved AN/SSQ-2 (XN-8), 1956; MIL-S-5095 'Sonobuoy, Listening AN/SSQ-2()'",
+  "game_stores": {
+   "alm_ssq-2": {
+    "name": "AN/SSQ-2",
+    "nick": "Broadband",
+    "source": "ALM",
+    "file_year": 1950,
+    "mass_kg": 8.2,
+    "life_s": "10800",
+    "depth_ft": "80",
+    "sonar": "ALM_SSQ-2_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41"
+    ]
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "alm_ssq-2": [
+    "rcaf_cp-107_mk1 from 1957",
+    "rcaf_cp-107_mk1_early from 1957",
+    "rcaf_cp-107_mk1_late from 1957",
+    "rcaf_cp-107_mk2 from 1959",
+    "rcaf_cp-107_mk2_early from 1959",
+    "rcaf_cp-107_mk2_late from 1959",
+    "usn_p-2h from 1962",
+    "usn_s-2e from 1962"
+   ]
+  }
+ },
+ "SSQ-15": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "active range-only",
+  "introduced": 1961,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-15",
+  "catalog": {
+   "designation": "AN/SSQ-15",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": 1961,
+   "replaced": null,
+   "replaced_by": "AN/SSQ-47",
+   "game_store": null,
+   "status": "sourced",
+   "notes": "First production active buoy; CW 26-38 kHz, about 2,500-yard range."
+  },
+  "master_notes": "First production active sonobuoy (1961): free-running CW pings, the same buoy receiving the echo; unpopular at first because of its unwieldy size and weight, accepted later when Julie and CODAR had detection problems; 'reliable 2,500-yard range' (2.29 km) with Doppler (Holler). Pings every 5 s per prc68's notes on the Navy AN/AQA-1 training film (secondary). Replaced in the late 1960s by the lighter A-size SSQ-47 (13-19 kHz, ping every 10 s, 0.25 W, 60/800 ft, 30 min per FAS). The Navy 'Introduction to Sonar' course says echo-ranging sonobuoys operate down to 200 ft (61 m) and report range only; it does not name the SSQ-15, so depth is left null. rf_channels left null: the buoy worked with the 16-channel ARR-26, which implies the first-generation 16-channel plan, but no source states it for the SSQ-15. Corrections vs known values: mass 27 kg, depth 61 m and 16 channels were ai_lead values and are now null. A 2019 Chinese review says the SSQ-15 had a rotating directional hydrophone ('比如具有旋转定向水听器的 SSQ-15', 'e.g. the SSQ-15 with a rotating directional hydrophone'); this contradicts Holler and is probably a mix-up with the SSQ-1/SSQ-20.",
+  "master_aka": "range-only (RO) echo-ranging sonobuoy",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "SSQ-20": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive directional other",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-20",
+  "catalog": {
+   "designation": "AN/SSQ-20",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Interim directional buoy bought while SSQ-1 was delayed (1950s). Exact service year not found; the prc68 hobby table hints at use until 1954 (ai_lead only)."
+  },
+  "master_notes": "Holler: the Navy bought the SSQ-20, 'an Americanized version of the British T-1946 directional sonobuoy', as an interim while the SSQ-1 was delayed (after 1954); exact US service years not found. life_h 4 is the T1946 scuttle time ('soluble plugs ensure the devices sink after 4 hours', IWM film record), so it is an upper bound. The 32-ft (9.8 m) depth, 3 rpm and 30 deg cone come from prc68's notes on the Navy AN/AQA-1 film; prc68 attaches them to 'the SSQ-2 ... Directional Listening (DIFAR)', but the same film notes list the directional-listening buoy as the SSQ-20 ('SSQ-20 DIFAR'; 'RO/DL ... SSQ-15 & SSQ-20'), so they are taken to describe the SSQ-20 (secondary, verify). The Navy 'Introduction to Sonar' course describes the directional sonobuoy: submerged unit rotates slowly, bearing sent by keying the transmitting frequency to the compass heading. Corrections vs known values: mass 10 kg and service year 1956 were ai_lead values and are removed; size A is kept only as an inference. The Romanian rumaniamilitary.ro article states it found no online information on the SSQ-20. Conversions: 32 ft = 9.8 m.",
+  "master_aka": "Americanized British T.1946 (Type 1946) directional sonobuoy; 'British Directional Sonobuoy' (UK)",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "SSQ-23": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni LOFAR",
+  "introduced": 1957,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-23",
+  "catalog": {
+   "designation": "AN/SSQ-23",
+   "nickname": "Julie",
+   "first_test_year": null,
+   "service_year": 1957,
+   "replaced": null,
+   "replaced_by": "AN/SSQ-41",
+   "game_store": "alm_ssq-23",
+   "status": "sourced",
+   "notes": "Passive omni LF buoy used with explosive echo ranging (Julie) and Jezebel/CODAR processing. Size not stated in sources. Canada and Japan fitted Julie/Jezebel gear to Neptune/Tracker/Argus and P-2J, but no source names the buoy model they used."
+  },
+  "master_notes": "Holler: deployed 1957, 'the first low frequency modern sonobuoy', a narrowband buoy with a 60-ft (18.3 m) hydrophone, 100-3,000 Hz; AGC added because the explosive sources caused heavy reverberation; replaced in 1965 by the SSQ-41 (retired_year = that replacement year; stocks may have lasted longer). Cote: 'Jezebel applied LOFAR processing to the output of an SSQ-23'; CODAR used two precisely spaced SSQ-23s; Julie bombed each planted SSQ-23 with practice depth charges. Kind is LOFAR because of this Jezebel use and Holler's 'narrowband'; Holler reserves 'first true LOFAR sonobuoy' for the SSQ-28 (10-2,500 Hz). Romanian rumaniamilitary.ro (translated): 'this buoy is a development of the AN/SSQ-2B, used initially with the Julie system'. prc68 shows '19 Nov 1964' against the SSQ-23 (meaning unclear, perhaps a MIL-spec date). Canada and Japan used Julie/Jezebel, but no source names their buoy model. Corrections vs known values: size A dimensions, mass 8.2 kg, 16 RF channels and rotochute were ai_lead values; mass and channels are null, size A is kept only as an inference. life not found. Conversion: 60 ft = 18.3 m.",
+  "master_aka": "Julie buoy; AN/SSQ-23B (MIL-S-19763; MIL-S-22794)",
+  "game_stores": {
+   "alm_ssq-23": {
+    "name": "AN/SSQ-23",
+    "nick": "Julie",
+    "source": "ALM",
+    "file_year": 1957,
+    "mass_kg": 8.2,
+    "life_s": "3600",
+    "depth_ft": "60",
+    "sonar": "ALM_SSQ-23_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41"
+    ]
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "alm_ssq-23": [
+    "ch_shu_16b_albatros from 1963",
+    "usn_p-2h from 1962",
+    "usn_s-2e from 1962"
+   ]
+  }
+ },
+ "SSQ-28": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni LOFAR",
+  "introduced": 1960,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-28",
+  "catalog": {
+   "designation": "AN/SSQ-28",
+   "nickname": "Jezebel",
+   "first_test_year": null,
+   "service_year": 1960,
+   "replaced": "AN/SSQ-2 (XN-8)",
+   "replaced_by": "AN/SSQ-41",
+   "game_store": "alm_ssq-28",
+   "status": "sourced",
+   "notes": "First true LOFAR buoy (10-2500 Hz)."
+  },
+  "master_notes": "Holler: production began 1960; 'the first true LOFAR sonobuoy', 10-2,500 Hz; A-size, 18-20 lb (8.2-9.1 kg; 8.6 kg midpoint); piezoelectric ceramic hydrophone at 95 ft (29 m); first quartz-stabilized transmitter, 16 fixed RF channels; factory-installed water-activated batteries (a reliability breakthrough); elastic silicone-rubber suspension cable; half-wave coaxial aluminum rod antenna. Replaced in 1965 by the SSQ-41 (retired_year = replacement year). DTIC 1976 acquisition study: SSQ-28 procurement through a Design Disclosure Package failed because of manpower shortages and technical problems. The AN/AQA-3 is tied to Jezebel equipment of the period by the sources, not to the SSQ-28 by name. Romanian rumaniamilitary.ro (translated) repeats Holler ('A-size, 9 kg (18-20 pounds), ceramic piezoelectric hydrophone at 29 m (95 ft)'). Life and retardation not found; launcher not named. Conversions: 95 ft = 29.0 m.",
+  "master_aka": "Jezebel buoy; Jezebel-LOFAR sonobuoy; MIL-S-22485",
+  "game_stores": {
+   "alm_ssq-28": {
+    "name": "AN/SSQ-28",
+    "nick": "Jezebel LOFAR",
+    "source": "ALM",
+    "file_year": 1960,
+    "mass_kg": 8.6,
+    "life_s": "3600",
+    "depth_ft": "95",
+    "sonar": "ALM_SSQ-28_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41"
+    ]
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "alm_ssq-28": [
+    "usn_p-2h from 1962",
+    "usn_s-2e from 1962"
+   ]
+  }
+ },
+ "SSQ-38": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni LOFAR",
+  "introduced": 1964,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-38",
+  "catalog": {
+   "designation": "AN/SSQ-38",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": 1964,
+   "replaced": "AN/SSQ-28",
+   "replaced_by": null,
+   "game_store": null,
+   "status": "ai_lead",
+   "notes": "Only a hobbyist table describes it (a nearby 1964 date is unexplained). Not in the NRL history; existence and dates unconfirmed."
+  },
+  "master_notes": "Existence is now confirmed: military specification MIL-S-22906 'Sonobuoy AN/SSQ-38 (U)' was dated 1 June 1961 and cancelled by Notice 1 of 5 Jan 1981 with no superseding document (everyspec; emilspec). The '(U)' marks an unclassified title; the spec text was not found. prc68's '1 June 1961' matches this spec date. Everything else is from secondary sources and LOW confidence: prc68 '30 day omni-directional LOFAR (replaced SSQ-28) 10 to 6,000 Hz 31 chan' with '1964'; the 1976 NAVAIR 28-SSQ-500-1 channel table summarized by prc68 lists the SSQ-38 on channels 1-31. Romanian rumaniamilitary.ro (translated): 'a LOFAR buoy with a 72-hour life (other sources speak of a 30-day life?), entered service in 1964 replacing the AN/SSQ-28; received 10-6,000 Hz; 31-channel transmitter' (probably derived from prc68). life_h left null because the two life claims (72 h vs 30 days) conflict and neither is primary. Not mentioned by Holler, who names the SSQ-41 (1965, also 10-6,000 Hz) as the SSQ-28 replacement, so a mix-up with the SSQ-41 is possible. Corrections vs known values: size, dimensions, mass 9.0 kg and rotochute were ai_lead values and are removed.",
+  "master_aka": "MIL-S-22906 'Sonobuoy AN/SSQ-38 (U)'",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "SSQ-48": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-48",
+  "catalog": {
+   "designation": "AN/SSQ-48",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": "AN/SSQ-28 (successor)",
+   "replaced_by": "AN/SSQ-41B",
+   "game_store": "alm_ssq-48",
+   "status": "sourced",
+   "notes": "Jezebel buoy with 95-ft hydrophone. Developed early 1960s; handbook dated 1965; exact service year not found."
+  },
+  "master_notes": "Holler: 'a Jezebel buoy with a 95-foot-deep hydrophone', developed in the early 1960s as a successor to the SSQ-28 but replaced by the single-hydrophone SSQ-41B; handbook NAVWEPS 16-30SSQ25-2 dated 1965. Spec MIL-S-24020 (SSQ-48); MIL-S-24020A Notice 1 dated 26 Feb 1981 has no superseding document (spec cancelled; prc68's '26 Feb 1981' is this date). band_hz 10-2,500 Hz comes only from the Romanian rumaniamilitary.ro article (translated: 'hydrophone at 29 m (95 ft), receiving 10-2,500 Hz, RF transmitter of 1 W, developed in the '60s to replace the SSQ-28, replaced by the SSQ-41B'); LOW confidence, it may be copied from the SSQ-28. Corrections vs known values: the 1963 service year was ai_lead ('early 1960s' only) and is null; size, mass and retardation were ai_lead and are removed. The game's 1963 FOC is therefore unsourced. Conversion: 95 ft = 29.0 m.",
+  "master_aka": "Jezebel buoy; MIL-S-24020",
+  "game_stores": {
+   "alm_ssq-48": {
+    "name": "AN/SSQ-48",
+    "nick": "Jezebel LOFAR",
+    "source": "ALM",
+    "file_year": 1965,
+    "mass_kg": 8.6,
+    "life_s": "3600",
+    "depth_ft": "95",
+    "sonar": "ALM_SSQ-28_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41"
+    ]
+   }
+  },
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {
+   "alm_ssq-48": [
+    "usn_p-2h from 1965",
+    "usn_s-2e from 1965"
+   ]
+  }
+ },
+ "SSQ-530": {
+  "scheme": "SSQ",
+  "nation": "Canada",
+  "kind": "passive directional DIFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-530",
+  "catalog": {
+   "designation": "AN/SSQ-530",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Canadian-designated DIFAR (SSQ-530(3)) with four preset depths 30-300 m. Documented on the CP-140 from a 2004 photo; first year not found. Hobbyist-compiled page."
+  },
+  "master_notes": "Only source is a hobbyist-compiled CP-140 equipment table (jproc.ca): A-size, 31-channel 'Jezebel sonobuoy with Directional LOFAR (DIFAR) capability', made by Sparton, four preset depths 30-300 m, improved AN/SSQ-53A, battery life 1-4 h, documented from a 2004 photo. CAUTION (inference, unconfirmed): the four depths 30-300 m match Ultra's Canadian SSQ-53D(3) (30/60/120/300 m), the DIFAR RCAF Auroras were photographed using in 2018, so 'SSQ-530(3)' may be a misreading of 'SSQ-53D(3)' on the photo; no other source names an SSQ-530. Length/diameter are the A-size standard. Direct fetch of the jproc page failed after retries (bot check; further retry not permitted), so the row was read from a search excerpt. French-Canadian sources checked (DND 'Les ailes de la flotte'): no mention of SSQ-530.",
+  "master_aka": "AN/SSQ-530(3)",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "SSQ-536": {
+  "scheme": "SSQ",
+  "nation": "Canada",
+  "kind": "bathythermograph",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-536",
+  "catalog": {
+   "designation": "AN/SSQ-536",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Canadian-specification G-size BT buoy (536G), made in Dartmouth, Nova Scotia. Listed in the CP-140 equipment table on jproc.ca. Year not found."
+  },
+  "master_notes": "G-size BT buoy, functionally the same as the A-size SSQ-36B and the UK SSQ-937D; profiles 800 m within 12 min; scuttles within 30 h; Li-MnO2 battery. Dates disagree: DND's Sea King history (English and French editions) says the G-size Q-553G and Q536 were developed for Canadian helicopters and went into production in the early 1980s, while Ultra's datasheet says the SSQ-536G was qualified in 1999 (the 'G' suffix may mark a later variant). French-Canadian source (DND, translated): 'In Canada, the G-size Q-553G DIFAR and Q536 sonobuoys were designed specially for use aboard Canadian helicopters. Their production began in the early 1980s and continues today.' The 536G design became the basis of the UK SSQ-937D in 2007. France has received 536G from Ultra's Canadian site (Ultra, 2025). jproc's dedicated CP-140 SSQ-536 page: search failed after retries (bot check; fetch not permitted), so any year it gives was not used.",
+  "master_aka": "AN/SSQ-536G; Q-536G; Q536",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "SSQ-565": {
+  "scheme": "SSQ",
+  "nation": "Canada",
+  "kind": "active multistatic source",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-565",
+  "catalog": {
+   "designation": "AN/SSQ-565",
+   "nickname": "A-CASS",
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "LFA source with omni receive; ITAR-free Canadian design. Year not found."
+  },
+  "master_notes": "LFA coherent source with omni receiver (monostatic or multistatic); ping types CAS, CW (7 frequencies, 1-32 s) and FM (1-4 s, 100-400 Hz sweeps); >400 Hz transmit bandwidth; Li-SO2 battery; GPS (US and UK formats); 16.5 kg in launch container. Exact transmit band and source level not published (receiver band 1,600-2,000 Hz; SSQ-573 LFA receive band 1,411-2,188 Hz is matched to it). Ultra history: production of 573 and 565 began in Halifax in 2007, 'Canada's entry into multistatic expendable capability' - first service date not published, so service_year left null (2007 is the earliest possible). NSPA bought SSQ-565/573 from Ultra Electronics (Canada) in Q4 2019 for an unnamed NATO customer.",
+  "master_aka": "A-CASS; Q-565",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "SSQ-573": {
+  "scheme": "SSQ",
+  "nation": "Canada",
+  "kind": "passive directional DIFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-573",
+  "catalog": {
+   "designation": "AN/SSQ-573",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Multi-mode DIFAR / digital (HIDAR) / LFA receive buoy with GPS. Year not found."
+  },
+  "master_notes": "Multi-mode DIFAR: SSQ-53D(3) sensor with all-digital electronics; three modes - analog DIFAR, analog narrowband LFA receive (matched to SSQ-565) and digital high-dynamic-range GMSK (224 kbps); GPS in all modes; CFS/EFS; seawater battery; 9.2 kg in launch container; also a multistatic receiver. Production began in Halifax in 2007 (Ultra) - first service date not published, so service_year left null. NSPA bought SSQ-565/573 in Q4 2019 for an unnamed NATO customer.",
+  "master_aka": "Q-573",
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ },
+ "SSQ-61": {
+  "scheme": "SSQ",
+  "nation": "South Korea",
+  "kind": "bathythermograph",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-61",
+  "catalog": {
+   "nickname": null,
+   "first_test_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "designation": "AN/SSQ-61",
+   "service_year": null,
+   "game_store": null,
+   "status": "lead",
+   "notes": "Listed by the ROK Navy list as an underwater temperature (bathythermograph) buoy; not otherwise identified (may be a typo for SSQ-36). To check."
+  },
+  "master_notes": "Listed by the ROK Navy list as an underwater temperature (bathythermograph) buoy; not otherwise identified (may be a typo for SSQ-36). To check.",
+  "master_aka": null,
+  "game_stores": {},
+  "catalog_variants_already_known": {},
+  "aircraft_that_get_each_store": {}
+ }
+}

@@ -1,0 +1,3180 @@
+{
+ "airframes": {
+  "usn_s-2e": {
+   "airframe": "S-2E Tracker",
+   "operator": "US Navy",
+   "service_from": 1962,
+   "acoustic_system": "AN/AQA-3 Julie and AN/AQA-4 Jezebel (AN/AQA-5 also listed for S-2). S-2G conversion of S-2Es (first delivered Dec 1972): AN/AQA-7 DIFAR processor + AN/ARR-75 receiver",
+   "launcher": "Rear engine-nacelle chutes, 16 per nacelle (32 total), A-size; 60 Julie explosive charges dispensed ventrally from rear fuselage (removed with S-2G)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-2",
+     "basis": "certified",
+     "from": 1962,
+     "program": "Early Julie/Jezebel buoy (SSQ-2B)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "SSQ-2B Mod 9 sonobuoy, was used for both JEZEBEL and JULIE systems",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-23",
+     "basis": "certified",
+     "from": 1962,
+     "program": "Julie (AQA-3)",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "In 1957, the AN/SSQ-23 omnidirectional passive sonobuoy, the first low frequency modern sonobuoy",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-28",
+     "basis": "certified",
+     "from": 1962,
+     "program": "Jezebel LOFAR (AQA-4)",
+     "source": "https://archive.org/stream/DTIC_ADA597432/DTIC_ADA597432_djvu.txt",
+     "quote": "the AN/SSQ-28 passive omnidirectional Jezebel-LOFAR sonobuoy, the successor to the AN/SSQ-2",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-48",
+     "basis": "certified",
+     "from": 1962,
+     "program": "Jezebel successor to SSQ-28 (fielding uncertain)",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "The AN/SSQ-48, a Jezebel buoy with a 95-foot-deep hydrophone was also developed",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1965,
+     "program": "Jezebel/Julie LOFAR",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "replaced both the AN/SSQ-23 Julie sonobuoy and the AN/SSQ-28 Jezebel sonobuoy",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-41B",
+     "basis": "certified",
+     "from": 1970,
+     "program": "Single-hydrophone LOFAR (date approx)",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "it was replaced by the AN/SSQ-41B which had a single hydrophone",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "modernization",
+     "from": 1972,
+     "program": "S-2G conversion: active pinger buoys",
+     "source": "https://en.wikipedia.org/wiki/Grumman_S-2_Tracker",
+     "quote": "introduction of active sonobuoys (pingers) and AN/AQA-7 with the S-2G conversion",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "modernization",
+     "from": 1972,
+     "program": "S-2G conversion: AN/AQA-7 DIFAR",
+     "source": "https://en.wikipedia.org/wiki/Grumman_S-2_Tracker",
+     "quote": "S-2E conversions with updated electronics (primarily AN/AQA-7 DIFAR sonobuoy processor",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-50",
+     "basis": "modernization",
+     "from": 1973,
+     "program": "S-2G AQA-7 with CASS (early 1970s)",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1292",
+     "quote": "The ASA-76 CASS signal generator is an airborne signal source and control element",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "Chute count from Wikipedia ('16 in early marks, 32 in the S-2E/G'). No NATOPS/SAC buoy list found; all designations inferred from Julie/Jezebel processors and era (NRL history). S-2G conversion counted as S-2E modernization per the buoy rule; S-2G 'pingers' = A-size range-only active SSQ-47 of that era, DIFAR = SSQ-53 (designations inferred). Game check: SSQ-41 plausible; SSQ-47 only via the 1972 S-2G conversion."
+  },
+  "usn_p-2h": {
+   "airframe": "SP-2H (P2V-7S) Neptune",
+   "operator": "US Navy",
+   "service_from": 1962,
+   "acoustic_system": "Julie/Jezebel: AN/AQA-4 Jezebel recorder, AN/ASA-20 Julie chart recorder, AN/AQA-1 sonobuoy indicator for active range-only buoys, AN/ARR-52 receivers; Julie explosive charges",
+   "launcher": "Aft-fuselage sonobuoy launch station/chutes, A-size (count not found)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-2",
+     "basis": "certified",
+     "from": 1962,
+     "program": "Pre-Jezebel passive buoy (SSQ-2B)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "SSQ-2B Mod 9 sonobuoy, was used for both JEZEBEL and JULIE systems",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-23",
+     "basis": "certified",
+     "from": 1962,
+     "program": "Julie (P2V Julie/Jezebel update)",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "as part of the Julie/Jezebel ASW update to the P2V",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-28",
+     "basis": "certified",
+     "from": 1962,
+     "program": "Jezebel LOFAR",
+     "source": "https://archive.org/stream/DTIC_ADA597432/DTIC_ADA597432_djvu.txt",
+     "quote": "LOFAR was first introduced in the VP community, and the AN/SSQ-28",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-48",
+     "basis": "certified",
+     "from": 1962,
+     "program": "Jezebel successor to SSQ-28 (fielding uncertain)",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "The AN/SSQ-48, a Jezebel buoy with a 95-foot-deep hydrophone was also developed",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-15",
+     "basis": "certified",
+     "from": 1962,
+     "program": "B-size range-only active (AQA-1); chute fit unverified",
+     "source": "https://raafdocumentary.com/lockheed-p2v-neptune-a89",
+     "quote": "AN/AQA-1 for active range-only sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1965,
+     "program": "Jezebel/Julie LOFAR",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "replaced both the AN/SSQ-23 Julie sonobuoy and the AN/SSQ-28 Jezebel sonobuoy",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-41B",
+     "basis": "certified",
+     "from": 1970,
+     "program": "LOFAR (reserve squadrons to mid-1970s; date approx)",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "it was replaced by the AN/SSQ-41B which had a single hydrophone",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1968,
+     "program": "A-size range-only active (AQA-1)",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "B-size AN/SSQ-15 was replaced in the late 1960s by the lighter A-size AN/SSQ-47",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "NRL history ties the SSQ-23 Julie buoy (1957) and the AN/ASA-20 recorder to the P2V Julie/Jezebel update (same paragraph). NHHC: SP-2H was the only Neptune with Jezebel/Julie gear. Other designations inferred from AQA-4/AQA-1 processors and era; RAAF SP-2H source confirms AQA-1 for active range-only buoys. Game check: SSQ-41/SSQ-47 plausible (ai_lead)."
+  },
+  "usn_p-3c": {
+   "airframe": "P-3C Orion (Update I-IV, BMUP)",
+   "operator": "US Navy",
+   "service_from": 1969,
+   "acoustic_system": "AN/AQA-7(V) DIFAR (1969; DICASS/Triple Vernier improvement 1979-83; IPADS 32-buoy); Update III (1984-86): AN/UYS-1 Proteus SASP + AN/ARR-78 99-ch (CHEX doubled channels); AIP/BMUP: IEER (SSQ-110A + SSQ-101) and MAC Phase 1 (SSQ-125 + SSQ-101, IOT&E 2013); Update IV (Boeing, UYS-2) flight-tested 1991-92, not fielded",
+   "launcher": "48 external launch tubes (ground-loaded) + 36 stowed internally; cabin has 3 A-size pressurized launch tubes and 1 B-size free-fall tube",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1969,
+     "program": "AQA-7 LOFAR",
+     "source": "https://www.p3orion.nl/history.html",
+     "quote": "The main sonobuoys used in connection with this system are LOFAR buoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-41B",
+     "basis": "certified",
+     "from": 1970,
+     "program": "Standard P-3C LOFAR (date approx)",
+     "source": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+     "quote": "后续 AN/SSQ-41B 成为 P-3C 标配",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1969,
+     "program": "Range-only active (until CASS)",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "B-size AN/SSQ-15 was replaced in the late 1960s by the lighter A-size AN/SSQ-47",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-50",
+     "basis": "certified",
+     "from": 1972,
+     "program": "CASS via ASA-76 with AQA-7",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1292",
+     "quote": "The ASA-76 CASS signal generator is an airborne signal source and control element",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 1969,
+     "program": "AQA-7 DIFAR",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1292",
+     "quote": "used to process the information received from the SSQ-53 and the SSQ-77",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53B",
+     "basis": "certified",
+     "from": 1984,
+     "program": "AQA-7 / Update III",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1292",
+     "quote": "used in conjunction with the SSQ-53B DIFAR sonobuoy, as well as the SSQ-62B DICASS",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53D",
+     "basis": "certified",
+     "from": 1998,
+     "program": "Update III (NTSP 1998)",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53E",
+     "basis": "certified",
+     "from": 1998,
+     "program": "Update III (NTSP 1998, CFS)",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53F",
+     "basis": "certified",
+     "from": 2008,
+     "program": "MAC-era DIFAR (date approx)",
+     "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+     "quote": "designed to work with the AN/SSQ-53F, AN/SSQ-77C and AN/SSQ-101 (ADAR) sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-57",
+     "basis": "certified",
+     "from": 1972,
+     "program": "Calibrated LOFAR (NTSP names SSQ-57B; start date approx)",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 1980,
+     "program": "AQA-7 operational improvement program 1979-83",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1292",
+     "quote": "updated with a Triple Vernier, a DICASS system, an improved control panel",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62B",
+     "basis": "certified",
+     "from": 1983,
+     "program": "AQA-7 DICASS",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1292",
+     "quote": "used in conjunction with the SSQ-53B DIFAR sonobuoy, as well as the SSQ-62B DICASS",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62C",
+     "basis": "certified",
+     "from": 1998,
+     "program": "NTSP 1998",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62D",
+     "basis": "certified",
+     "from": 1998,
+     "program": "NTSP 1998",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62E",
+     "basis": "certified",
+     "from": 1998,
+     "program": "NTSP 1998 (CFS)",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-75",
+     "basis": "designed",
+     "from": 1985,
+     "program": "ERAPS: UYS-1 software FY85-86, OT-IIA 1986, terminated 1997",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1388",
+     "quote": "Platform. P-3C Orion and S-3B Viking ASW aircraft.",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "certified",
+     "from": 1980,
+     "program": "VLAD (ASU June 1980); AQA-7 compatible",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+     "quote": "P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-77B",
+     "basis": "certified",
+     "from": 1990,
+     "program": "VLAD B (production FY90)",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-77C",
+     "basis": "certified",
+     "from": 2008,
+     "program": "Possible MAC/EER receiver (date approx)",
+     "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+     "quote": "designed to work with the AN/SSQ-53F, AN/SSQ-77C and AN/SSQ-101 (ADAR) sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "proposed",
+     "from": 1998,
+     "program": "ADAR: IEER on P-3C AIP, later MAC receiver",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "The P-3C Update III, SH-60B Upgrade, SH-2G Upgrade and SH-60F Upgrade are potential",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-125",
+     "basis": "tested",
+     "from": 2013,
+     "program": "MAC Phase 1 IOT&E Oct 2013, then employed operationally",
+     "source": "https://www.dote.osd.mil/Portals/97/pub/reports/FY2013/navy/2013macsystem.pdf?ver=2019-08-22-111215-643",
+     "quote": "completed the initial operational testing of the Multi-Static Active Coherent (MAC) system on P-3C",
+     "status": "sourced"
+    }
+   ],
+   "notes": "Also used: SSQ-36 BT, SSQ-86 DLC, SSQ-110/110A EER source (not in the designation list). ADAR use is backed by Gailey thesis (IEER = SSQ-110 + SSQ-101) and DID ('improved software in the P-3C Orion AIP'). Update IV tested sonobuoys with UYS-2 (P-3 status report 1992), but no specific buoy types found. Variant start years are approximate. Game check: SSQ-41/53/62/77 all supported."
+  },
+  "usn_s-3a": {
+   "airframe": "S-3A Viking",
+   "operator": "US Navy",
+   "service_from": 1974,
+   "acoustic_system": "OL-82/AYS acoustic data processor (Sanders) with AN/AYK-10 computer (designation-systems also lists AN/AQA-7 for S-3A); S-3B conversion (from 1987): AN/UYS-1 + AN/ARR-78(V)2",
+   "launcher": "60 sonobuoy chutes, A-size, ground-loaded (USNI)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1974,
+     "program": "SSQ-41A LOFAR",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1021",
+     "quote": "SSQ-41A (LOFAR), SSQ-53 (DIFAR), SSQ-50 (CASS), SSQ-62 (DICASS), SSQ-74B, and SSQ-36 (BT)",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-41B",
+     "basis": "certified",
+     "from": 1974,
+     "program": "LOFAR B variant",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "it was replaced by the AN/SSQ-41B which had a single hydrophone",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1974,
+     "program": "Range-only active, being replaced by CASS",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "the AN/SSQ-50 Command Activated Sonobuoy System (CASS) was introduced to replace the AN/SSQ-47",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-50",
+     "basis": "certified",
+     "from": 1974,
+     "program": "CASS",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1021",
+     "quote": "SSQ-41A (LOFAR), SSQ-53 (DIFAR), SSQ-50 (CASS), SSQ-62 (DICASS), SSQ-74B, and SSQ-36 (BT)",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 1974,
+     "program": "DIFAR",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1021",
+     "quote": "SSQ-41A (LOFAR), SSQ-53 (DIFAR), SSQ-50 (CASS), SSQ-62 (DICASS), SSQ-74B, and SSQ-36 (BT)",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-57",
+     "basis": "certified",
+     "from": 1974,
+     "program": "Calibrated LOFAR",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "The AN/SSQ-57 calibrated LOFAR sonobuoy was introduced in the early 1970s.",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 1980,
+     "program": "DICASS (ASU June 1980)",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1021",
+     "quote": "SSQ-41A (LOFAR), SSQ-53 (DIFAR), SSQ-50 (CASS), SSQ-62 (DICASS), SSQ-74B, and SSQ-36 (BT)",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "certified",
+     "from": 1980,
+     "program": "VLAD",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+     "quote": "P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-75",
+     "basis": "modernization",
+     "from": 1987,
+     "program": "S-3B conversion; ERAPS designed for S-3B",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1388",
+     "quote": "Platform. P-3C Orion and S-3B Viking ASW aircraft.",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "modernization",
+     "from": 1997,
+     "program": "S-3B ADAR developmental tests FY97-98",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "S-3B aircraft (being the only aircraft capable for testing at this time)",
+     "status": "sourced"
+    }
+   ],
+   "notes": "S-3B conversion of S-3A airframes counted as modernization per the buoy rule. FI S-3 list also names 'SSQ-74B' (possibly a typo for SSQ-77B) and SSQ-36 BT. Game check: SSQ-41/53/62/77 supported; SSQ-47 only ai_lead."
+  },
+  "usn_s-3b": {
+   "airframe": "S-3B Viking",
+   "operator": "US Navy",
+   "service_from": 1987,
+   "acoustic_system": "AN/UYS-1 Proteus acoustic signal processor (replaced OL-82), AN/ARR-78(V)2 99-channel sonobuoy receiver",
+   "launcher": "60 sonobuoy chutes, A-size",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1987,
+     "program": "SSQ-41A LOFAR",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1021",
+     "quote": "SSQ-41A (LOFAR), SSQ-53 (DIFAR), SSQ-50 (CASS), SSQ-62 (DICASS), SSQ-74B, and SSQ-36 (BT)",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1987,
+     "program": "Largely superseded by SSQ-50 by then",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "the AN/SSQ-50 Command Activated Sonobuoy System (CASS) was introduced to replace the AN/SSQ-47",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-50",
+     "basis": "certified",
+     "from": 1987,
+     "program": "CASS",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1021",
+     "quote": "SSQ-41A (LOFAR), SSQ-53 (DIFAR), SSQ-50 (CASS), SSQ-62 (DICASS), SSQ-74B, and SSQ-36 (BT)",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 1987,
+     "program": "DIFAR",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1021",
+     "quote": "SSQ-41A (LOFAR), SSQ-53 (DIFAR), SSQ-50 (CASS), SSQ-62 (DICASS), SSQ-74B, and SSQ-36 (BT)",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-57",
+     "basis": "certified",
+     "from": 1987,
+     "program": "Calibrated LOFAR",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "The AN/SSQ-57 calibrated LOFAR sonobuoy was introduced in the early 1970s.",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 1987,
+     "program": "DICASS",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1021",
+     "quote": "SSQ-41A (LOFAR), SSQ-53 (DIFAR), SSQ-50 (CASS), SSQ-62 (DICASS), SSQ-74B, and SSQ-36 (BT)",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "certified",
+     "from": 1987,
+     "program": "VLAD",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+     "quote": "P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-75",
+     "basis": "designed",
+     "from": 1987,
+     "program": "ERAPS (terminated 1997)",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1388",
+     "quote": "Platform. P-3C Orion and S-3B Viking ASW aircraft.",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "tested",
+     "from": 1997,
+     "program": "ADAR DT-1/DT-II FY97-98",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "S-3B aircraft (being the only aircraft capable for testing at this time)",
+     "status": "sourced"
+    }
+   ],
+   "notes": "The S-3B was the only aircraft able to test ADAR in FY97-98 (NTSP). The later S-3B lost its ASW role (not recorded, per rule). Game check: SSQ-41/53/62/77 supported; SSQ-47 weak."
+  },
+  "usn_sh-2f": {
+   "airframe": "SH-2F Seasprite (LAMPS Mk I)",
+   "operator": "US Navy",
+   "service_from": 1973,
+   "acoustic_system": "LAMPS I: no onboard analysis; buoy audio relayed by AN/AKT-22 data link to the ship. SH-2G conversions (from 1991): AN/UYS-503 onboard processor + 99-channel receiver (ARR-84)",
+   "launcher": "15-tube A-size dispenser on left side of fuselage (USNI)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1973,
+     "program": "LAMPS I initial fit (SH-2D/F)",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=38",
+     "quote": "15 SSQ-47 active or SSQ-41 passive sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1973,
+     "program": "LAMPS I initial fit (SH-2D/F)",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=38",
+     "quote": "15 SSQ-47 active or SSQ-41 passive sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-50",
+     "basis": "certified",
+     "from": 1973,
+     "program": "CASS era (relay to ship)",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "the AN/SSQ-50 Command Activated Sonobuoy System (CASS) was introduced to replace the AN/SSQ-47",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 1973,
+     "program": "SH-2F DIFAR (start year uncertain)",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=38",
+     "quote": "15 DIFAR and DICASS sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 1980,
+     "program": "SH-2F DICASS",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=38",
+     "quote": "15 DIFAR and DICASS sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "certified",
+     "from": 1980,
+     "program": "VLAD (SH-2 LAMPS I listed)",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+     "quote": "P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-57",
+     "basis": "modernization",
+     "from": 1993,
+     "program": "SH-2G (onboard UYS-503)",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "proposed",
+     "from": 1998,
+     "program": "SH-2G Upgrade",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "SH-60B Upgrade, SH-2G Upgrade and SH-60F Upgrade are potential recipients of the ADAR sonobuoy",
+     "status": "sourced"
+    }
+   ],
+   "notes": "SH-2G was a conversion of SH-2F airframes, so it counts as modernization. Game check: SSQ-41/47/53/62/77 all supported."
+  },
+  "usn_sh-3h": {
+   "airframe": "SH-3H Sea King",
+   "operator": "US Navy",
+   "service_from": 1973,
+   "acoustic_system": "AN/AQS-13B, later AN/AQS-13E dipping sonar (FI: AQS-13E carried on SH-3H) with sonar data computer processing sonobuoys; AN/ARR-75 receiver; AN/AKT-22 data link",
+   "launcher": "Sonobuoy dispensers built into the floor of the aft fuselage (count not documented; JMSDF HSS-2B equivalent carried 12)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1973,
+     "program": "AQS-13 family sonobuoy capability",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631",
+     "quote": "AQS-13F can operate in conjunction with four SSQ-41s (LOFAR), four SSQ-47s (RO)",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-41B",
+     "basis": "certified",
+     "from": 1973,
+     "program": "LOFAR B variant",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "it was replaced by the AN/SSQ-41B which had a single hydrophone",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1973,
+     "program": "AQS-13 family sonobuoy capability",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631",
+     "quote": "AQS-13F can operate in conjunction with four SSQ-41s (LOFAR), four SSQ-47s (RO)",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-50",
+     "basis": "certified",
+     "from": 1973,
+     "program": "AQS-13 family sonobuoy capability",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631",
+     "quote": "four SSQ-50s (CASS), three SSQ-53s (DIFAR), two SSQ-62s (DICASS), or three SSQ-77s",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 1973,
+     "program": "AQS-13 family sonobuoy capability",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631",
+     "quote": "four SSQ-50s (CASS), three SSQ-53s (DIFAR), two SSQ-62s (DICASS), or three SSQ-77s",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 1980,
+     "program": "AQS-13 family sonobuoy capability",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631",
+     "quote": "four SSQ-50s (CASS), three SSQ-53s (DIFAR), two SSQ-62s (DICASS), or three SSQ-77s",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "certified",
+     "from": 1980,
+     "program": "VLAD (SH-3 Sea King listed)",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+     "quote": "P-3C Orion, S-3A/B Viking ASW aircraft; SH-2 Sea Sprite LAMPS I, SH-3 Sea King",
+     "status": "sourced"
+    }
+   ],
+   "notes": "Only SSQ-77 is documented for the SH-3. The other types are inferred from the FI list of buoys the AQS-13F (same family as the SH-3H's AQS-13E) can process. Floor dispensers per a Tailhook Topics blog; FAS H-3 page: 'various sonobuoys'. Game check: SSQ-41/47/53/62/77 plausible (mostly ai_lead)."
+  },
+  "usn_sh-60b": {
+   "airframe": "SH-60B Seahawk (LAMPS Mk III)",
+   "operator": "US Navy",
+   "service_from": 1984,
+   "acoustic_system": "AN/ARR-75 sonobuoy receivers; acoustic data relayed by AN/ARQ-44 Hawk Link to the ship's AN/SQQ-28 (UYS-1-based) for processing",
+   "launcher": "25-tube pneumatic launcher, port side, A-size, ground-loaded (NHHC, Sikorsky)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-41B",
+     "basis": "certified",
+     "from": 1984,
+     "program": "LOFAR at introduction",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "it was replaced by the AN/SSQ-41B which had a single hydrophone",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 1984,
+     "program": "DIFAR via SQQ-28 ship processing",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-57",
+     "basis": "certified",
+     "from": 1984,
+     "program": "Calibrated LOFAR (NTSP lists SSQ-57B)",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 1984,
+     "program": "DICASS",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "certified",
+     "from": 1984,
+     "program": "VLAD",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+     "quote": "SH-60B Seahawk LAMPS III, SH-60F ASW helicopters",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "proposed",
+     "from": 1998,
+     "program": "SH-60B Upgrade (LAMPS III Block II / SH-60R)",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "SH-60B Upgrade, SH-2G Upgrade and SH-60F Upgrade are potential recipients of the ADAR sonobuoy",
+     "status": "sourced"
+    }
+   ],
+   "notes": "NTSP 1998 lists BT, DIFAR, LOFAR, DICASS, VLAD and DLC buoys for the SH-60B; the 1984 start years assume the buoys LAMPS III was designed for. 'SH-60B Upgrade' (SH-60R remanufacture) counted as SH-60B modernization. Game check: SSQ-53/62/77 supported."
+  },
+  "usn_sh-60b_late": {
+   "airframe": "SH-60B Seahawk (late configuration)",
+   "operator": "US Navy",
+   "service_from": 1984,
+   "acoustic_system": "AN/ARR-75 sonobuoy receivers; acoustic data relayed by AN/ARQ-44 Hawk Link to the ship's AN/SQQ-28 (UYS-1-based) for processing",
+   "launcher": "25-tube pneumatic launcher, port side, A-size, ground-loaded (NHHC, Sikorsky)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-41B",
+     "basis": "certified",
+     "from": 1984,
+     "program": "LOFAR at introduction",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "it was replaced by the AN/SSQ-41B which had a single hydrophone",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 1984,
+     "program": "DIFAR via SQQ-28 ship processing",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-57",
+     "basis": "certified",
+     "from": 1984,
+     "program": "Calibrated LOFAR (NTSP lists SSQ-57B)",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 1984,
+     "program": "DICASS",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "certified",
+     "from": 1984,
+     "program": "VLAD",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+     "quote": "SH-60B Seahawk LAMPS III, SH-60F ASW helicopters",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "proposed",
+     "from": 1998,
+     "program": "SH-60B Upgrade (LAMPS III Block II / SH-60R)",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "SH-60B Upgrade, SH-2G Upgrade and SH-60F Upgrade are potential recipients of the ADAR sonobuoy",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53D",
+     "basis": "certified",
+     "from": 1998,
+     "program": "NTSP 1998",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53E",
+     "basis": "certified",
+     "from": 1998,
+     "program": "NTSP 1998 (CFS)",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53F",
+     "basis": "certified",
+     "from": 2008,
+     "program": "Late DIFAR (date approx)",
+     "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+     "quote": "designed to work with the AN/SSQ-53F, AN/SSQ-77C and AN/SSQ-101 (ADAR) sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-62C",
+     "basis": "certified",
+     "from": 1998,
+     "program": "NTSP 1998",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62D",
+     "basis": "certified",
+     "from": 1998,
+     "program": "NTSP 1998",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62E",
+     "basis": "certified",
+     "from": 1998,
+     "program": "NTSP 1998 (CFS)",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-77B",
+     "basis": "certified",
+     "from": 1990,
+     "program": "VLAD B",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    }
+   ],
+   "notes": "Game gives 53H/62G: not supported. These variants appear in 2026 Ultra datasheets, long after SH-60B retirement (c.2015), and no source links them to the SH-60B. Use 53D/E/F and 62C/D/E instead."
+  },
+  "usn_sh-60f": {
+   "airframe": "SH-60F Ocean Hawk",
+   "operator": "US Navy",
+   "service_from": 1989,
+   "acoustic_system": "AN/AQS-13F dipping sonar; CP-1323 sonar data computer also processes sonobuoys; AN/ARR-75 receiver; ASN-150 tactical nav",
+   "launcher": "Gravity launcher with six tubes (replaced SH-60B pneumatic 25-tube); spare buoys stowed in cabin",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1989,
+     "program": "AQS-13F sonobuoy capability",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631",
+     "quote": "AQS-13F can operate in conjunction with four SSQ-41s (LOFAR), four SSQ-47s (RO)",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1989,
+     "program": "AQS-13F sonobuoy capability",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631",
+     "quote": "AQS-13F can operate in conjunction with four SSQ-41s (LOFAR), four SSQ-47s (RO)",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-50",
+     "basis": "certified",
+     "from": 1989,
+     "program": "AQS-13F sonobuoy capability",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631",
+     "quote": "four SSQ-50s (CASS), three SSQ-53s (DIFAR), two SSQ-62s (DICASS), or three SSQ-77s",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 1989,
+     "program": "AQS-13F sonobuoy capability",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631",
+     "quote": "four SSQ-50s (CASS), three SSQ-53s (DIFAR), two SSQ-62s (DICASS), or three SSQ-77s",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53D",
+     "basis": "certified",
+     "from": 1998,
+     "program": "NTSP 1998",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-57",
+     "basis": "certified",
+     "from": 1989,
+     "program": "Calibrated LOFAR (NTSP lists SSQ-57B)",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 1989,
+     "program": "AQS-13F sonobuoy capability",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1631",
+     "quote": "four SSQ-50s (CASS), three SSQ-53s (DIFAR), two SSQ-62s (DICASS), or three SSQ-77s",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62C",
+     "basis": "certified",
+     "from": 1998,
+     "program": "NTSP 1998",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "used in conjunction with the on-board systems of the P-3C, SH-2G, and SH-60B/F aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "certified",
+     "from": 1989,
+     "program": "AQS-13F / VLAD platform list",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+     "quote": "SH-60B Seahawk LAMPS III, SH-60F ASW helicopters",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "proposed",
+     "from": 1998,
+     "program": "SH-60F Upgrade",
+     "source": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+     "quote": "SH-60B Upgrade, SH-2G Upgrade and SH-60F Upgrade are potential recipients of the ADAR sonobuoy",
+     "status": "sourced"
+    }
+   ],
+   "notes": "Confirmed buoy dropper: FAS says the SH-60F uses dipping sonar and sonobuoys, and Sikorsky Archives describes its six-buoy gravity launcher. Game check: SSQ-53/53D/62/62C all supported."
+  },
+  "usn_mh-60r": {
+   "airframe": "MH-60R Seahawk",
+   "operator": "US Navy",
+   "service_from": 2006,
+   "acoustic_system": "AN/AQS-22 ALFS integrated acoustics (processes dipping sonar and sonobuoy data); AN/ARQ-59 Hawklink",
+   "launcher": "25-tube pneumatic launcher, A-size, port side (count from training-sim docs; JA sources say carrier-based aircraft carry dipping sonar, ship-based carry buoys)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 2006,
+     "program": "SSQ-53D/E (GOA EIS 2011)",
+     "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+     "quote": "a passive sonobuoy deployed by MPA aircraft and MH-60R helicopters",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 2006,
+     "program": "SSQ-62C (GOA EIS 2011)",
+     "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+     "quote": "operates under direct command from ASW fixed-wing aircraft or MH-60R helicopters",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53F",
+     "basis": "certified",
+     "from": 2008,
+     "program": "DIFAR F (date approx)",
+     "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+     "quote": "designed to work with the AN/SSQ-53F, AN/SSQ-77C and AN/SSQ-101 (ADAR) sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-53G",
+     "basis": "certified",
+     "from": 2022,
+     "program": "Ultra: recommended for MH-60R (in Spain FMS 2022)",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-53G-DIFAR-Sonobuoy-Feb-2024.pdf",
+     "quote": "recommended DIFAR sonobuoy for international customers flying P-8A and MA-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53H",
+     "basis": "certified",
+     "from": 2026,
+     "program": "Ultra: recommended for MH-60R",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+     "quote": "the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62F",
+     "basis": "certified",
+     "from": 2022,
+     "program": "Ultra: recommended for MH-60R",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-62F-DICASS-Sonobuoy-Feb-2024.pdf",
+     "quote": "recommended DICASS sonobuoy for international customers flying P-8A and MH-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62G",
+     "basis": "certified",
+     "from": 2026,
+     "program": "GPS DICASS; platforms not named",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62G.pdf",
+     "quote": "the recommended DICASS sonobuoy for customers requiring GPS capability",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "certified",
+     "from": 2006,
+     "program": "VLAD uses DIFAR signal format (no MH-60R source)",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+     "quote": "The signal format of the SSQ-77 sonobuoy is identical to that for the SSQ-53",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "proposed",
+     "from": 2011,
+     "program": "AEER future system for P-3C/MH-60R",
+     "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+     "quote": "Used by P-3C P-3C (IOC) P-3C/MH-60R",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-125",
+     "basis": "proposed",
+     "from": 2011,
+     "program": "AEER future system for P-3C/MH-60R",
+     "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+     "quote": "Used by P-3C P-3C (IOC) P-3C/MH-60R",
+     "status": "sourced"
+    }
+   ],
+   "notes": "NAVAIR: SSQ-36/53/62/101/125 'currently support the MH-60R and P-8A'. The SSQ-101/125 link is proposal-level only (2011 EIS). Ultra recommends 53G/53H/62F for MH-60R. Game check: 53H supported (2026), 62G ai_lead, SSQ-77 unsupported by any source."
+  },
+  "usn_mh-60r_p2": {
+   "airframe": "MH-60R Seahawk",
+   "operator": "US Navy",
+   "service_from": 2006,
+   "acoustic_system": "AN/AQS-22 ALFS integrated acoustics (processes dipping sonar and sonobuoy data); AN/ARQ-59 Hawklink",
+   "launcher": "25-tube pneumatic launcher, A-size, port side (count from training-sim docs; JA sources say carrier-based aircraft carry dipping sonar, ship-based carry buoys)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 2006,
+     "program": "SSQ-53D/E (GOA EIS 2011)",
+     "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+     "quote": "a passive sonobuoy deployed by MPA aircraft and MH-60R helicopters",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 2006,
+     "program": "SSQ-62C (GOA EIS 2011)",
+     "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+     "quote": "operates under direct command from ASW fixed-wing aircraft or MH-60R helicopters",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53F",
+     "basis": "certified",
+     "from": 2008,
+     "program": "DIFAR F (date approx)",
+     "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+     "quote": "designed to work with the AN/SSQ-53F, AN/SSQ-77C and AN/SSQ-101 (ADAR) sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-53G",
+     "basis": "certified",
+     "from": 2022,
+     "program": "Ultra: recommended for MH-60R (in Spain FMS 2022)",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-53G-DIFAR-Sonobuoy-Feb-2024.pdf",
+     "quote": "recommended DIFAR sonobuoy for international customers flying P-8A and MA-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53H",
+     "basis": "certified",
+     "from": 2026,
+     "program": "Ultra: recommended for MH-60R",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+     "quote": "the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62F",
+     "basis": "certified",
+     "from": 2022,
+     "program": "Ultra: recommended for MH-60R",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-62F-DICASS-Sonobuoy-Feb-2024.pdf",
+     "quote": "recommended DICASS sonobuoy for international customers flying P-8A and MH-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62G",
+     "basis": "certified",
+     "from": 2026,
+     "program": "GPS DICASS; platforms not named",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62G.pdf",
+     "quote": "the recommended DICASS sonobuoy for customers requiring GPS capability",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "certified",
+     "from": 2006,
+     "program": "VLAD uses DIFAR signal format (no MH-60R source)",
+     "source": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+     "quote": "The signal format of the SSQ-77 sonobuoy is identical to that for the SSQ-53",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "proposed",
+     "from": 2011,
+     "program": "AEER future system for P-3C/MH-60R",
+     "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+     "quote": "Used by P-3C P-3C (IOC) P-3C/MH-60R",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-125",
+     "basis": "proposed",
+     "from": 2011,
+     "program": "AEER future system for P-3C/MH-60R",
+     "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+     "quote": "Used by P-3C P-3C (IOC) P-3C/MH-60R",
+     "status": "sourced"
+    }
+   ],
+   "notes": "NAVAIR: SSQ-36/53/62/101/125 'currently support the MH-60R and P-8A'. The SSQ-101/125 link is proposal-level only (2011 EIS). Ultra recommends 53G/53H/62F for MH-60R. Game check: 53H supported (2026), 62G ai_lead, SSQ-77 unsupported by any source. Sheet '_p2': meaning of p2 unknown; same list."
+  },
+  "usn_p-8a": {
+   "airframe": "P-8A Poseidon",
+   "operator": "US Navy",
+   "service_from": 2013,
+   "acoustic_system": "AN/AQQ-2(V)1 acoustic system (MAC, 64-buoy processing); MAC Phase 1 fielded 2015",
+   "launcher": "L3Harris pneumatic rotary launchers (10 A-size LAU-126/A canisters each, reloadable in flight) plus single launchers; 129 sonobuoys carried (RAAF figure)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 2013,
+     "program": "NAVAIR Air ASW",
+     "source": "https://www.navair.navy.mil/product/Air-ASW-Systems",
+     "quote": "(AN/SSQ-36, AN/SSQ-53, AN/SSQ-62, AN/SSQ-101, and AN/SSQ-125); currently support the MH-60R and P-8A platforms",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53F",
+     "basis": "certified",
+     "from": 2013,
+     "program": "MAC-compatible DIFAR",
+     "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+     "quote": "designed to work with the AN/SSQ-53F, AN/SSQ-77C and AN/SSQ-101 (ADAR) sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-53G",
+     "basis": "certified",
+     "from": 2022,
+     "program": "Ultra: recommended for P-8A",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-53G-DIFAR-Sonobuoy-Feb-2024.pdf",
+     "quote": "recommended DIFAR sonobuoy for international customers flying P-8A and MA-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53H",
+     "basis": "certified",
+     "from": 2026,
+     "program": "Ultra: recommended for P-8A",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+     "quote": "the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 2013,
+     "program": "NAVAIR Air ASW",
+     "source": "https://www.navair.navy.mil/product/Air-ASW-Systems",
+     "quote": "(AN/SSQ-36, AN/SSQ-53, AN/SSQ-62, AN/SSQ-101, and AN/SSQ-125); currently support the MH-60R and P-8A platforms",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62F",
+     "basis": "certified",
+     "from": 2022,
+     "program": "Ultra: recommended for P-8A",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-62F-DICASS-Sonobuoy-Feb-2024.pdf",
+     "quote": "recommended DICASS sonobuoy for international customers flying P-8A and MH-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62G",
+     "basis": "certified",
+     "from": 2026,
+     "program": "GPS DICASS; platforms not named",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62G.pdf",
+     "quote": "the recommended DICASS sonobuoy for customers requiring GPS capability",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "tested",
+     "from": 2014,
+     "program": "MAC receiver; installed on P-8A FY14",
+     "source": "https://www.dote.osd.mil/Portals/97/pub/reports/FY2014/navy/2014mac_system.pdf?ver=2019-08-22-110355-813",
+     "quote": "In FY14, the Navy installed the MAC system on the P-8A Poseidon",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-125",
+     "basis": "tested",
+     "from": 2014,
+     "program": "MAC coherent source; installed FY14",
+     "source": "https://www.dote.osd.mil/Portals/97/pub/reports/FY2014/navy/2014mac_system.pdf?ver=2019-08-22-110355-813",
+     "quote": "In FY14, the Navy installed the MAC system on the P-8A Poseidon",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-77C",
+     "basis": "certified",
+     "from": 2014,
+     "program": "Possible MAC receiver only",
+     "source": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+     "quote": "designed to work with the AN/SSQ-53F, AN/SSQ-77C and AN/SSQ-101 (ADAR) sonobuoys",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "DOT&E FY20 defines MAC as SSQ-125 source + SSQ-101 receiver buoys. SSQ-36 BT is also carried (not in the list). Game check: SSQ-101/125/53H supported; 62G ai_lead; SSQ-77C weak (absent from NAVAIR's current P-8A list)."
+  },
+  "usn_v-19a": {
+   "airframe": "V-19A (Sea Power / Flight Deck Ops)",
+   "operator": "US Navy (fictional)",
+   "service_from": null,
+   "acoustic_system": "None documented. The V-19A is a fictional designation for the Grumman Design 698 tilt-nacelle V/STOL, a real US Navy 'Type A' study (late 1970s) that never flew in production form",
+   "launcher": "Not documented; the comparable 1975 NASA/Navy multimission lift/cruise-fan V/STOL study (Rockwell) carried 50 mixed sonobuoys for ASW",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-41B",
+     "basis": "proposed",
+     "from": 1977,
+     "program": "Type A ASW variant (S-3 replacement)",
+     "source": "https://www.globalsecurity.org/military/systems/aircraft/vstol-1977-plan.htm",
+     "quote": "The Type A would replace the Lockheed S-3 Viking in the anti-submarine warfare role",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-50",
+     "basis": "proposed",
+     "from": 1977,
+     "program": "Type A ASW variant",
+     "source": "https://www.globalsecurity.org/military/systems/aircraft/vstol-1977-plan.htm",
+     "quote": "The Type A would replace the Lockheed S-3 Viking in the anti-submarine warfare role",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "proposed",
+     "from": 1977,
+     "program": "Type A ASW variant",
+     "source": "https://ntrs.nasa.gov/api/citations/19760005982/downloads/19760005982_Update.pdf",
+     "quote": "(2) MK-46 torpedoes plus 50 sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "proposed",
+     "from": 1980,
+     "program": "Type A ASW variant",
+     "source": "https://ntrs.nasa.gov/api/citations/19760005982/downloads/19760005982_Update.pdf",
+     "quote": "(2) MK-46 torpedoes plus 50 sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "proposed",
+     "from": 1980,
+     "program": "Type A ASW variant",
+     "source": "https://ntrs.nasa.gov/api/citations/19760005982/downloads/19760005982_Update.pdf",
+     "quote": "(2) MK-46 torpedoes plus 50 sonobuoys",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "Identification is forum-only: the Secret Projects forum (2026) says G-698 'was just added to sea power as the V-19'. A Steam kitbash (V-19B/EA) is tagged Fictional. An SAE paper confirms Design 698 was configured for ASW, AEW and Missileer roles. No real buoy fit exists. The entries are suggestions based on the S-3-class suite the Type A was to replace. Treat as what-if."
+  },
+  "rcaf_cp-107_mk1": {
+   "airframe": "CP-107 Argus Mk 1",
+   "operator": "RCAF / Canadian Forces",
+   "service_from": 1957,
+   "acoustic_system": "AN/AQA-5 Jezebel LOFAR analyzer/recorders (two; 8 buoys monitored), AN/AQA-3 and AN/AJH-501 Julie explosive echo ranging recorders, AN/AQA-10 4-track recorder; ARR-type receivers",
+   "launcher": "Sonobuoys stowed in and launched from rear-fuselage compartment (count and chute size not found)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-2",
+     "basis": "certified",
+     "from": 1957,
+     "program": "SSQ-2B Mod 9 for Jezebel and Julie (confirmed for 1963)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "SSQ-2B Mod 9 sonobuoy, was used for both JEZEBEL and JULIE systems",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-503",
+     "basis": "certified",
+     "from": 1965,
+     "program": "Canadian-made buoy, 'later fitting' (date approx)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-504",
+     "basis": "certified",
+     "from": 1965,
+     "program": "Canadian-made buoy, longer transmit time (date approx)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1965,
+     "program": "AQA-5 Jezebel LOFAR",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "replaced both the AN/SSQ-23 Julie sonobuoy and the AN/SSQ-28 Jezebel sonobuoy",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1968,
+     "program": "Active buoys introduced later",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "used the same sonobouys in the early years until Active Sonobuoys were introduced",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-522",
+     "basis": "certified",
+     "from": 1968,
+     "program": "Canadian designation for SSQ-47 'ranger buoy'",
+     "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+     "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "Sheet rcaf_cp-107_mk1. Processor list from CASPIR and jproc (Canadian veteran-compiled sources). The Argus never had a DIFAR/DICASS processor (AQA-5 Jezebel only), so the game's SSQ-53/62/77 are NOT supported; SSQ-41/47 plausible. Early/late sheets: use the 'from' years (SSQ-2B from service entry; SSQ-503/504, SSQ-41 and active buoys later). SSQ-23/28 not documented for Canada."
+  },
+  "rcaf_cp-107_mk1_early": {
+   "airframe": "CP-107 Argus Mk 1 (early)",
+   "operator": "RCAF / Canadian Forces",
+   "service_from": 1957,
+   "acoustic_system": "AN/AQA-5 Jezebel LOFAR analyzer/recorders (two; 8 buoys monitored), AN/AQA-3 and AN/AJH-501 Julie explosive echo ranging recorders, AN/AQA-10 4-track recorder; ARR-type receivers",
+   "launcher": "Sonobuoys stowed in and launched from rear-fuselage compartment (count and chute size not found)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-2",
+     "basis": "certified",
+     "from": 1957,
+     "program": "SSQ-2B Mod 9 for Jezebel and Julie (confirmed for 1963)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "SSQ-2B Mod 9 sonobuoy, was used for both JEZEBEL and JULIE systems",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-503",
+     "basis": "certified",
+     "from": 1965,
+     "program": "Canadian-made buoy, 'later fitting' (date approx)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-504",
+     "basis": "certified",
+     "from": 1965,
+     "program": "Canadian-made buoy, longer transmit time (date approx)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1965,
+     "program": "AQA-5 Jezebel LOFAR",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "replaced both the AN/SSQ-23 Julie sonobuoy and the AN/SSQ-28 Jezebel sonobuoy",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1968,
+     "program": "Active buoys introduced later",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "used the same sonobouys in the early years until Active Sonobuoys were introduced",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-522",
+     "basis": "certified",
+     "from": 1968,
+     "program": "Canadian designation for SSQ-47 'ranger buoy'",
+     "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+     "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "Sheet rcaf_cp-107_mk1_early. Processor list from CASPIR and jproc (Canadian veteran-compiled sources). The Argus never had a DIFAR/DICASS processor (AQA-5 Jezebel only), so the game's SSQ-53/62/77 are NOT supported; SSQ-41/47 plausible. Early/late sheets: use the 'from' years (SSQ-2B from service entry; SSQ-503/504, SSQ-41 and active buoys later). SSQ-23/28 not documented for Canada."
+  },
+  "rcaf_cp-107_mk1_late": {
+   "airframe": "CP-107 Argus Mk 1 (late)",
+   "operator": "RCAF / Canadian Forces",
+   "service_from": 1957,
+   "acoustic_system": "AN/AQA-5 Jezebel LOFAR analyzer/recorders (two; 8 buoys monitored), AN/AQA-3 and AN/AJH-501 Julie explosive echo ranging recorders, AN/AQA-10 4-track recorder; ARR-type receivers",
+   "launcher": "Sonobuoys stowed in and launched from rear-fuselage compartment (count and chute size not found)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-2",
+     "basis": "certified",
+     "from": 1957,
+     "program": "SSQ-2B Mod 9 for Jezebel and Julie (confirmed for 1963)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "SSQ-2B Mod 9 sonobuoy, was used for both JEZEBEL and JULIE systems",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-503",
+     "basis": "certified",
+     "from": 1965,
+     "program": "Canadian-made buoy, 'later fitting' (date approx)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-504",
+     "basis": "certified",
+     "from": 1965,
+     "program": "Canadian-made buoy, longer transmit time (date approx)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1965,
+     "program": "AQA-5 Jezebel LOFAR",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "replaced both the AN/SSQ-23 Julie sonobuoy and the AN/SSQ-28 Jezebel sonobuoy",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1968,
+     "program": "Active buoys introduced later",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "used the same sonobouys in the early years until Active Sonobuoys were introduced",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-522",
+     "basis": "certified",
+     "from": 1968,
+     "program": "Canadian designation for SSQ-47 'ranger buoy'",
+     "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+     "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "Sheet rcaf_cp-107_mk1_late. Processor list from CASPIR and jproc (Canadian veteran-compiled sources). The Argus never had a DIFAR/DICASS processor (AQA-5 Jezebel only), so the game's SSQ-53/62/77 are NOT supported; SSQ-41/47 plausible. Early/late sheets: use the 'from' years (SSQ-2B from service entry; SSQ-503/504, SSQ-41 and active buoys later). SSQ-23/28 not documented for Canada."
+  },
+  "rcaf_cp-107_mk2": {
+   "airframe": "CP-107 Argus Mk 2",
+   "operator": "RCAF / Canadian Forces",
+   "service_from": 1959,
+   "acoustic_system": "AN/AQA-5 Jezebel LOFAR analyzer/recorders (two; 8 buoys monitored), AN/AQA-3 and AN/AJH-501 Julie explosive echo ranging recorders, AN/AQA-10 4-track recorder; ARR-type receivers",
+   "launcher": "Sonobuoys stowed in and launched from rear-fuselage compartment (count and chute size not found)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-2",
+     "basis": "certified",
+     "from": 1959,
+     "program": "SSQ-2B Mod 9 for Jezebel and Julie (confirmed for 1963)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "SSQ-2B Mod 9 sonobuoy, was used for both JEZEBEL and JULIE systems",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-503",
+     "basis": "certified",
+     "from": 1965,
+     "program": "Canadian-made buoy, 'later fitting' (date approx)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-504",
+     "basis": "certified",
+     "from": 1965,
+     "program": "Canadian-made buoy, longer transmit time (date approx)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1965,
+     "program": "AQA-5 Jezebel LOFAR",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "replaced both the AN/SSQ-23 Julie sonobuoy and the AN/SSQ-28 Jezebel sonobuoy",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1968,
+     "program": "Active buoys introduced later",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "used the same sonobouys in the early years until Active Sonobuoys were introduced",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-522",
+     "basis": "certified",
+     "from": 1968,
+     "program": "Canadian designation for SSQ-47 'ranger buoy'",
+     "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+     "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "Sheet rcaf_cp-107_mk2. Processor list from CASPIR and jproc (Canadian veteran-compiled sources). The Argus never had a DIFAR/DICASS processor (AQA-5 Jezebel only), so the game's SSQ-53/62/77 are NOT supported; SSQ-41/47 plausible. Early/late sheets: use the 'from' years (SSQ-2B from service entry; SSQ-503/504, SSQ-41 and active buoys later). SSQ-23/28 not documented for Canada."
+  },
+  "rcaf_cp-107_mk2_early": {
+   "airframe": "CP-107 Argus Mk 2 (early)",
+   "operator": "RCAF / Canadian Forces",
+   "service_from": 1959,
+   "acoustic_system": "AN/AQA-5 Jezebel LOFAR analyzer/recorders (two; 8 buoys monitored), AN/AQA-3 and AN/AJH-501 Julie explosive echo ranging recorders, AN/AQA-10 4-track recorder; ARR-type receivers",
+   "launcher": "Sonobuoys stowed in and launched from rear-fuselage compartment (count and chute size not found)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-2",
+     "basis": "certified",
+     "from": 1959,
+     "program": "SSQ-2B Mod 9 for Jezebel and Julie (confirmed for 1963)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "SSQ-2B Mod 9 sonobuoy, was used for both JEZEBEL and JULIE systems",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-503",
+     "basis": "certified",
+     "from": 1965,
+     "program": "Canadian-made buoy, 'later fitting' (date approx)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-504",
+     "basis": "certified",
+     "from": 1965,
+     "program": "Canadian-made buoy, longer transmit time (date approx)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1965,
+     "program": "AQA-5 Jezebel LOFAR",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "replaced both the AN/SSQ-23 Julie sonobuoy and the AN/SSQ-28 Jezebel sonobuoy",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1968,
+     "program": "Active buoys introduced later",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "used the same sonobouys in the early years until Active Sonobuoys were introduced",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-522",
+     "basis": "certified",
+     "from": 1968,
+     "program": "Canadian designation for SSQ-47 'ranger buoy'",
+     "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+     "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "Sheet rcaf_cp-107_mk2_early. Processor list from CASPIR and jproc (Canadian veteran-compiled sources). The Argus never had a DIFAR/DICASS processor (AQA-5 Jezebel only), so the game's SSQ-53/62/77 are NOT supported; SSQ-41/47 plausible. Early/late sheets: use the 'from' years (SSQ-2B from service entry; SSQ-503/504, SSQ-41 and active buoys later). SSQ-23/28 not documented for Canada."
+  },
+  "rcaf_cp-107_mk2_late": {
+   "airframe": "CP-107 Argus Mk 2 (late)",
+   "operator": "RCAF / Canadian Forces",
+   "service_from": 1959,
+   "acoustic_system": "AN/AQA-5 Jezebel LOFAR analyzer/recorders (two; 8 buoys monitored), AN/AQA-3 and AN/AJH-501 Julie explosive echo ranging recorders, AN/AQA-10 4-track recorder; ARR-type receivers",
+   "launcher": "Sonobuoys stowed in and launched from rear-fuselage compartment (count and chute size not found)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-2",
+     "basis": "certified",
+     "from": 1959,
+     "program": "SSQ-2B Mod 9 for Jezebel and Julie (confirmed for 1963)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "SSQ-2B Mod 9 sonobuoy, was used for both JEZEBEL and JULIE systems",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-503",
+     "basis": "certified",
+     "from": 1965,
+     "program": "Canadian-made buoy, 'later fitting' (date approx)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-504",
+     "basis": "certified",
+     "from": 1965,
+     "program": "Canadian-made buoy, longer transmit time (date approx)",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "As a later fitting, Argus carried the AN/SSQ-503 and AN/SSQ-504 sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1965,
+     "program": "AQA-5 Jezebel LOFAR",
+     "source": "https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf",
+     "quote": "replaced both the AN/SSQ-23 Julie sonobuoy and the AN/SSQ-28 Jezebel sonobuoy",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1968,
+     "program": "Active buoys introduced later",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "used the same sonobouys in the early years until Active Sonobuoys were introduced",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-522",
+     "basis": "certified",
+     "from": 1968,
+     "program": "Canadian designation for SSQ-47 'ranger buoy'",
+     "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+     "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "Sheet rcaf_cp-107_mk2_late. Processor list from CASPIR and jproc (Canadian veteran-compiled sources). The Argus never had a DIFAR/DICASS processor (AQA-5 Jezebel only), so the game's SSQ-53/62/77 are NOT supported; SSQ-41/47 plausible. Early/late sheets: use the 'from' years (SSQ-2B from service entry; SSQ-503/504, SSQ-41 and active buoys later). SSQ-23/28 not documented for Canada."
+  },
+  "rcaf_cp-140_early": {
+   "airframe": "CP-140 Aurora (legacy)",
+   "operator": "RCAF / Canadian Forces",
+   "service_from": 1980,
+   "acoustic_system": "OL-5004/AYS acoustic data processor (S-3A-derived suite), R-1741 receivers, AN/ARS-501 sonobuoy reference system; AIMP Block I: AN/ARR-502B(V) receivers",
+   "launcher": "36 external sonobuoy launch tubes + 3 internal pressurized launch tubes + 1 general-purpose free-fall chute; 36-56 buoys stowed in cabin (jproc)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1980,
+     "program": "S-3A-derived processor (S-3 used SSQ-41A)",
+     "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+     "quote": "mission avionics suite derived from the Lockheed S-3A Viking",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-50",
+     "basis": "certified",
+     "from": 1980,
+     "program": "S-3A-derived processor (CASS)",
+     "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+     "quote": "mission avionics suite derived from the Lockheed S-3A Viking",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-523",
+     "basis": "certified",
+     "from": 1980,
+     "program": "Canadian CANCASS (SSQ-50 variant)",
+     "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+     "quote": "Variant of early-'70s Spartron AN/SSQ-50 CASS",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 1980,
+     "program": "DIFAR (1996 article; earlier use implied)",
+     "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+     "quote": "Size A sonobuoys (AN/SSQ-36, -53D, and -62) are carried in 36 unpressurized",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53D",
+     "basis": "certified",
+     "from": 1996,
+     "program": "Air Fan International, July 1996",
+     "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+     "quote": "Size A sonobuoys (AN/SSQ-36, -53D, and -62) are carried in 36 unpressurized",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 1980,
+     "program": "DICASS (1996 article; ASU 1980)",
+     "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+     "quote": "Size A sonobuoys (AN/SSQ-36, -53D, and -62) are carried in 36 unpressurized",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "certified",
+     "from": 1980,
+     "program": "VLAD used by DND",
+     "source": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+     "quote": "As sonobuoys evolved, DND included DIFAR (Directional Frequency Analysis and Recording sonobuoys) and VLAD",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-530",
+     "basis": "certified",
+     "from": 2004,
+     "program": "Canadian DIFAR (Sparton), improved SSQ-53A; seen in 2004 photo",
+     "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+     "quote": "An improved version of the AN/SSQ-53A.",
+     "status": "sourced"
+    }
+   ],
+   "notes": "jproc quotes Air Fan International (1996) for SSQ-36/53D/62. Canadian SSQ-5xx types per Secret Projects forum and Ultra. SSQ-36/536 BT also used (not in list)."
+  },
+  "rcaf_cp-140_late": {
+   "airframe": "CP-140M Aurora (AIMP Block III/IV)",
+   "operator": "RCAF",
+   "service_from": 2014,
+   "acoustic_system": "AN/UYS-504 MVASP (General Dynamics Canada): 32 buoys concurrently, passive/active, multistatic-capable; Block III IOC 31 Jan 2014",
+   "launcher": "36 external sonobuoy launch tubes + 3 internal pressurized launch tubes + 1 general-purpose free-fall chute; 36-56 buoys stowed in cabin (jproc)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-53D",
+     "basis": "certified",
+     "from": 2014,
+     "program": "RIMPAC 2018 photo caption",
+     "source": "https://www.dvidshub.net/image/4587003/canadian-cp-140-aurora-participates-submarine-hunting-scenario-during-rimpac-2018",
+     "quote": "launches a 53D Sonobouy as part of a submarine hunting scenario",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 2014,
+     "program": "Legacy fit (1996 source)",
+     "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+     "quote": "Size A sonobuoys (AN/SSQ-36, -53D, and -62) are carried in 36 unpressurized",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-530",
+     "basis": "certified",
+     "from": 2014,
+     "program": "Canadian DIFAR",
+     "source": "http://www.jproc.ca/rrp/rrp3/cp140_electronics.html",
+     "quote": "An improved version of the AN/SSQ-53A.",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53F",
+     "basis": "certified",
+     "from": 2014,
+     "program": "Canadian tender cites US PSS covering 53F/62E/77C/101A",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+     "quote": "compatible with both multistatic and monostatic active buoys and the usual passive buoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "certified",
+     "from": 2014,
+     "program": "VLAD (77C in Canadian PSS reference)",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+     "quote": "compatible with both multistatic and monostatic active buoys and the usual passive buoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-573",
+     "basis": "certified",
+     "from": 2014,
+     "program": "Canadian multi-mode DIFAR/HIDAR/LFA receiver",
+     "source": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+     "quote": "Standard (DIFAR), Digital (HIDAR) and LFA Rx (Analogue) modes, GPS",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-565",
+     "basis": "certified",
+     "from": 2014,
+     "program": "Canadian A-CASS coherent source",
+     "source": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+     "quote": "Coherent Electro-Acoustic Source with omni-directional receiver",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "certified",
+     "from": 2014,
+     "program": "UYS-504 multistatic-capable",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+     "quote": "compatible with both multistatic and monostatic active buoys and the usual passive buoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-125",
+     "basis": "certified",
+     "from": 2014,
+     "program": "UYS-504 multistatic-capable",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+     "quote": "compatible with both multistatic and monostatic active buoys and the usual passive buoys",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "GD Canada: MVASP 'can process information from any sonobuoy in fleet use today'. A Canadian SSQ-36B tender requires buoys 'flight qualified on either the P-3 Orion or CP-140 Aurora'. Multistatic buoy types are inferred from the processor."
+  },
+  "rcaf_ch-124": {
+   "airframe": "CH-124 Sea King",
+   "operator": "RCN / Canadian Forces",
+   "service_from": 1963,
+   "acoustic_system": "AN/AQS-10, then AN/AQS-502 dipping sonar; no sonobuoy processing until the 1981-84 SKUP (all CH-124s became CH-124As)",
+   "launcher": "SKUP: racks for up to 18 sonobuoys; sonobuoy chutes added late 1970s/early 1980s",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "modernization",
+     "from": 1981,
+     "program": "SKUP 1981-84: ARR-52A receivers + racks for 18 buoys; active 'ranger' buoys",
+     "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+     "quote": "including racks for carrying up to 18 sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-522",
+     "basis": "modernization",
+     "from": 1981,
+     "program": "Canadian designation for SSQ-47 (possible helicopter buoy)",
+     "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+     "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "modernization",
+     "from": 1992,
+     "program": "CH-124B HELTAS passive processing (UYS-503)",
+     "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+     "quote": "AN/UYS-503 acoustic processor / sonobouy command system, AN/ARR-75 sonobouy receiver system",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "modernization",
+     "from": 1992,
+     "program": "CH-124B HELTAS passive DIFAR (UYS-503)",
+     "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+     "quote": "AN/UYS-503 acoustic processor / sonobouy command system, AN/ARR-75 sonobouy receiver system",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-530",
+     "basis": "modernization",
+     "from": 1992,
+     "program": "Canadian DIFAR via UYS-503",
+     "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+     "quote": "AN/UYS-503 acoustic processor / sonobouy command system, AN/ARR-75 sonobouy receiver system",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "DND history: after 1970 'The Navy was left with only an active sonar capability'. All entries come via CH-124A/CH-124B upgrades of these airframes. Buoy types are not documented, so all are ai_lead."
+  },
+  "rcaf_ch-124a": {
+   "airframe": "CH-124A Sea King",
+   "operator": "Canadian Forces",
+   "service_from": 1972,
+   "acoustic_system": "AN/AQS-502 dipping sonar; SKUP 1981-84 AN/ARR-52A receivers; UYS-502 'Calypso' processor trial c.1980 (HOTEF); HAPS UYS-503 on one testbed 1986-89; CH-124B (converted A models) HELTAS 1992-95: AN/UYS-503 + AN/ARR-75",
+   "launcher": "Racks for up to 18 sonobuoys (SKUP)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "modernization",
+     "from": 1981,
+     "program": "SKUP 1981-84: ARR-52A receivers + racks for 18 buoys; active 'ranger' buoys",
+     "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+     "quote": "including racks for carrying up to 18 sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-522",
+     "basis": "modernization",
+     "from": 1981,
+     "program": "Canadian designation for SSQ-47 (possible helicopter buoy)",
+     "source": "https://www.secretprojects.co.uk/threads/canadian-an-xxx-5xx-equipment-designations-aircraft-related.39466",
+     "quote": "AN/SQS-522: DND designation for US AN/SSQ-47",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "modernization",
+     "from": 1992,
+     "program": "CH-124B HELTAS passive processing (UYS-503)",
+     "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+     "quote": "AN/UYS-503 acoustic processor / sonobouy command system, AN/ARR-75 sonobouy receiver system",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "modernization",
+     "from": 1992,
+     "program": "CH-124B HELTAS passive DIFAR (UYS-503)",
+     "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+     "quote": "AN/UYS-503 acoustic processor / sonobouy command system, AN/ARR-75 sonobouy receiver system",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-530",
+     "basis": "modernization",
+     "from": 1992,
+     "program": "Canadian DIFAR via UYS-503",
+     "source": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+     "quote": "AN/UYS-503 acoustic processor / sonobouy command system, AN/ARR-75 sonobouy receiver system",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "jproc: Alphas used active sonar (dipping or active buoys); Bravos used passive buoy processing. Passive types come only via the CH-124B conversion (modernization)."
+  },
+  "rn_nimrod_mr1": {
+   "airframe": "Nimrod MR1",
+   "operator": "RAF",
+   "service_from": 1969,
+   "acoustic_system": "Not identified (MR1 had a Marconi Elliott 920B central computer). MR2 conversion (35 aircraft, 1975-84): GEC-Marconi AQS-901 (Barra-capable); AQS-971 fleet-wide by July 2002 (32 buoys)",
+   "launcher": "MR2: two unpressurized 6-buoy rotary launchers + two pressurized single-shot launchers; 200+ buoys internal (MR1 layout not verified)",
+   "buoys": [
+    {
+     "designation": "Mk 1C",
+     "basis": "certified",
+     "from": 1969,
+     "program": "RAF passive buoy of the period (link unverified)",
+     "source": "https://www.baesystems.com/heritage/page/hawker-siddeley-nimrod",
+     "quote": "a lengthy sonobuoy and weapons bay",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1969,
+     "program": "Jezebel-era LOFAR",
+     "source": "https://www.baesystems.com/heritage/page/hawker-siddeley-nimrod",
+     "quote": "a lengthy sonobuoy and weapons bay",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1969,
+     "program": "Range-only active of the era",
+     "source": "https://www.baesystems.com/heritage/page/hawker-siddeley-nimrod",
+     "quote": "a lengthy sonobuoy and weapons bay",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-801",
+     "basis": "modernization",
+     "from": 1980,
+     "program": "MR2 AQS-901 Barra (first production Barra 1980)",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "In service with BAE Nimrod MR.2 and MRA.4 maritime patrol aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "SSQ-981",
+     "basis": "modernization",
+     "from": 1990,
+     "program": "UK Barra (SSQ-981 introduced 1990)",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "In service with BAE Nimrod MR.2 and MRA.4 maritime patrol aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "SSQ-906",
+     "basis": "modernization",
+     "from": 1980,
+     "program": "UK LOFAR via AQS-901/AQS-971",
+     "source": "https://s3-eu-west-1.amazonaws.com/s3.spanglefish.com/s/22631/documents/safety-documents/haddon-cave-report.pdf",
+     "quote": "the AQS-901 acoustics system compatible with the latest generation of sonobouys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-954",
+     "basis": "modernization",
+     "from": 1980,
+     "program": "UK DIFAR via AQS-901/AQS-971",
+     "source": "https://s3-eu-west-1.amazonaws.com/s3.spanglefish.com/s/22631/documents/safety-documents/haddon-cave-report.pdf",
+     "quote": "the AQS-901 acoustics system compatible with the latest generation of sonobouys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-963",
+     "basis": "modernization",
+     "from": 1980,
+     "program": "CAMBS active via AQS-901/AQS-971",
+     "source": "https://s3-eu-west-1.amazonaws.com/s3.spanglefish.com/s/22631/documents/safety-documents/haddon-cave-report.pdf",
+     "quote": "the AQS-901 acoustics system compatible with the latest generation of sonobouys",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "MR2 conversion counted as MR1 modernization. Barra on the MR2 is sourced (FI; DST: Barra was developed with the AQS901 processor). Other UK types are inferred from the processor. Game check: SSQ-41/47 plausible only as ai_lead; Barra is missing from the game."
+  },
+  "rn_nimrod_mr2": {
+   "airframe": "Nimrod MR2",
+   "operator": "RAF",
+   "service_from": 1979,
+   "acoustic_system": "GEC-Marconi AQS-901 (Barra side processing; CDC subsystems); Ultra Replacement Acoustic Processor 2001; AQS-971 on all MR2s by July 2002 (32 buoys)",
+   "launcher": "Two unpressurized 6-buoy rotary launchers + two pressurized single-shot launchers; 200+ buoys internal (RAF)",
+   "buoys": [
+    {
+     "designation": "SSQ-801",
+     "basis": "certified",
+     "from": 1980,
+     "program": "MR2 AQS-901 Barra (first production Barra 1980)",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "In service with BAE Nimrod MR.2 and MRA.4 maritime patrol aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "SSQ-981",
+     "basis": "certified",
+     "from": 1990,
+     "program": "UK Barra (SSQ-981 introduced 1990)",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "In service with BAE Nimrod MR.2 and MRA.4 maritime patrol aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "SSQ-906",
+     "basis": "certified",
+     "from": 1980,
+     "program": "UK LOFAR via AQS-901/AQS-971",
+     "source": "https://s3-eu-west-1.amazonaws.com/s3.spanglefish.com/s/22631/documents/safety-documents/haddon-cave-report.pdf",
+     "quote": "the AQS-901 acoustics system compatible with the latest generation of sonobouys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-954",
+     "basis": "certified",
+     "from": 1980,
+     "program": "UK DIFAR via AQS-901/AQS-971",
+     "source": "https://s3-eu-west-1.amazonaws.com/s3.spanglefish.com/s/22631/documents/safety-documents/haddon-cave-report.pdf",
+     "quote": "the AQS-901 acoustics system compatible with the latest generation of sonobouys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-963",
+     "basis": "certified",
+     "from": 1980,
+     "program": "CAMBS active via AQS-901/AQS-971",
+     "source": "https://s3-eu-west-1.amazonaws.com/s3.spanglefish.com/s/22631/documents/safety-documents/haddon-cave-report.pdf",
+     "quote": "the AQS-901 acoustics system compatible with the latest generation of sonobouys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1979,
+     "program": "LOFAR (US type)",
+     "source": "https://s3-eu-west-1.amazonaws.com/s3.spanglefish.com/s/22631/documents/safety-documents/haddon-cave-report.pdf",
+     "quote": "the AQS-901 acoustics system compatible with the latest generation of sonobouys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1979,
+     "program": "Range-only active",
+     "source": "https://s3-eu-west-1.amazonaws.com/s3.spanglefish.com/s/22631/documents/safety-documents/haddon-cave-report.pdf",
+     "quote": "the AQS-901 acoustics system compatible with the latest generation of sonobouys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 1979,
+     "program": "US DIFAR",
+     "source": "https://s3-eu-west-1.amazonaws.com/s3.spanglefish.com/s/22631/documents/safety-documents/haddon-cave-report.pdf",
+     "quote": "the AQS-901 acoustics system compatible with the latest generation of sonobouys",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "Haddon-Cave: AQS-901 is 'compatible with the latest generation of sonobouys'. Game check: SSQ-41/47 only ai_lead; add Barra (sourced)."
+  },
+  "rn_sea_king_has5": {
+   "airframe": "Sea King HAS.5",
+   "operator": "Royal Navy",
+   "service_from": 1981,
+   "acoustic_system": "GEC Avionics AQS-902 LAPADS (passive Jezebel buoy processing); HAS.6 (from c.1990): AQS-902G-DS integrating dipping sonar and buoys",
+   "launcher": "Not documented (internal launch; count not found)",
+   "buoys": [
+    {
+     "designation": "SSQ-904",
+     "basis": "certified",
+     "from": 1981,
+     "program": "UK 'Jezebel' passive buoy (designation mapping unverified)",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?ARC_ID=1053",
+     "quote": "JEZEBEL passive sonobuoys, associated GEC Avionics LAPADS data processing equipment",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1981,
+     "program": "Jezebel/LOFAR (US type)",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?ARC_ID=1053",
+     "quote": "JEZEBEL passive sonobuoys, associated GEC Avionics LAPADS data processing equipment",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-801",
+     "basis": "modernization",
+     "from": 1990,
+     "program": "HAS.6 conversion",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "Westland Sea King HAS.6 and Merlin HMA.1 ASW helicopters",
+     "status": "sourced"
+    },
+    {
+     "designation": "SSQ-981",
+     "basis": "modernization",
+     "from": 1990,
+     "program": "HAS.6 conversion (UK Barra)",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "Westland Sea King HAS.6 and Merlin HMA.1 ASW helicopters",
+     "status": "sourced"
+    },
+    {
+     "designation": "SSQ-954",
+     "basis": "modernization",
+     "from": 1990,
+     "program": "HAS.6 DIFAR via AQS-902G-DS",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?ARC_ID=1053",
+     "quote": "in addition to processing signals from sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-963",
+     "basis": "modernization",
+     "from": 1990,
+     "program": "HAS.6 CAMBS",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/963D.pdf",
+     "quote": "complements the low frequency active dipping sonars on Anti-Submarine Warfare (ASW)",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "Barra is documented for the HAS.6, counted here as HAS.5 modernization (Mk5s were retrofitted to Mk6 by 1991)."
+  },
+  "rn_sea_king_has6": {
+   "airframe": "Sea King HAS.6",
+   "operator": "Royal Navy",
+   "service_from": 1990,
+   "acoustic_system": "GEC AQS-902G-DS (LAPADS extended to dipping sonar plus sonobuoys); CAE ASQ-504 AIMS MAD",
+   "launcher": "Not documented",
+   "buoys": [
+    {
+     "designation": "SSQ-801",
+     "basis": "certified",
+     "from": 1990,
+     "program": "Barra",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "Westland Sea King HAS.6 and Merlin HMA.1 ASW helicopters",
+     "status": "sourced"
+    },
+    {
+     "designation": "SSQ-981",
+     "basis": "certified",
+     "from": 1990,
+     "program": "UK Barra",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "Westland Sea King HAS.6 and Merlin HMA.1 ASW helicopters",
+     "status": "sourced"
+    },
+    {
+     "designation": "SSQ-904",
+     "basis": "certified",
+     "from": 1990,
+     "program": "UK Jezebel (mapping unverified)",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?ARC_ID=1053",
+     "quote": "in addition to processing signals from sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-906",
+     "basis": "certified",
+     "from": 1990,
+     "program": "UK LOFAR",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?ARC_ID=1053",
+     "quote": "in addition to processing signals from sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-954",
+     "basis": "certified",
+     "from": 1990,
+     "program": "UK DIFAR",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?ARC_ID=1053",
+     "quote": "in addition to processing signals from sonobuoys",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-963",
+     "basis": "certified",
+     "from": 1990,
+     "program": "CAMBS",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/963D.pdf",
+     "quote": "complements the low frequency active dipping sonars on Anti-Submarine Warfare (ASW)",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "HAS.6 service year is approximate (upgrades completed 1991; 814 NAS from Oct 1992)."
+  },
+  "rn_sea_lynx_has3": {
+   "airframe": "Lynx HAS.3",
+   "operator": "Royal Navy",
+   "service_from": 1982,
+   "acoustic_system": "None. RN Lynx carried no dipping sonar and no sonobuoy processor; it was a weapons carrier cued by ship or Sea King sensors (HMA.8 added internal MAD and Sea Owl)",
+   "launcher": "None documented",
+   "buoys": [],
+   "notes": "No source shows an RN Lynx carrying or processing sonobuoys (export Lynx used AQS-18/HS-312 dipping sonar instead). Recommend no buoys."
+  },
+  "rn_sea_lynx_mk8": {
+   "airframe": "Lynx HMA.8",
+   "operator": "Royal Navy",
+   "service_from": 1995,
+   "acoustic_system": "None. RN Lynx carried no dipping sonar and no sonobuoy processor; it was a weapons carrier cued by ship or Sea King sensors (HMA.8 added internal MAD and Sea Owl)",
+   "launcher": "None documented",
+   "buoys": [],
+   "notes": "No source shows an RN Lynx carrying or processing sonobuoys (export Lynx used AQS-18/HS-312 dipping sonar instead). Recommend no buoys."
+  },
+  "rn_merlin_hm1": {
+   "airframe": "Merlin HM1",
+   "operator": "Royal Navy",
+   "service_from": 2001,
+   "acoustic_system": "GEC-Marconi/Ultra AQS-903 (8-32 buoys; LOFAR, DIFAR, HIDAR, Barra, DICASS, CAMBS) with Type 605 sonobuoy receiver; Sonar 2089 (FLASH) dipping sonar",
+   "launcher": "Internal sonobuoy launchers (count not documented)",
+   "buoys": [
+    {
+     "designation": "SSQ-801B",
+     "basis": "designed",
+     "from": 2001,
+     "program": "Barra 801B specified for Merlin 1994",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "1994 SSQ-801B Barra specified for Merlin HAS.1",
+     "status": "sourced"
+    },
+    {
+     "designation": "SSQ-981",
+     "basis": "certified",
+     "from": 2004,
+     "program": "SSQ-981E entered service Feb 2004 on Merlin HMA.1",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "This new system entered service in February 2004 on the Merlin HMA.1",
+     "status": "sourced"
+    },
+    {
+     "designation": "SSQ-906",
+     "basis": "certified",
+     "from": 2001,
+     "program": "AQS-903 LOFAR",
+     "source": "https://rochesteravionicarchives.co.uk/items/sonobuoy-receiver",
+     "quote": "The system can process data from LOFAR, DIFAR, HIDAR, Barra, DICASS and CAMBS buoys.",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-954",
+     "basis": "certified",
+     "from": 2001,
+     "program": "AQS-903 DIFAR",
+     "source": "https://rochesteravionicarchives.co.uk/items/sonobuoy-receiver",
+     "quote": "The system can process data from LOFAR, DIFAR, HIDAR, Barra, DICASS and CAMBS buoys.",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-955",
+     "basis": "certified",
+     "from": 2001,
+     "program": "AQS-903 HIDAR",
+     "source": "https://rochesteravionicarchives.co.uk/items/sonobuoy-receiver",
+     "quote": "The system can process data from LOFAR, DIFAR, HIDAR, Barra, DICASS and CAMBS buoys.",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-963",
+     "basis": "certified",
+     "from": 2001,
+     "program": "AQS-903 CAMBS",
+     "source": "https://rochesteravionicarchives.co.uk/items/sonobuoy-receiver",
+     "quote": "The system can process data from LOFAR, DIFAR, HIDAR, Barra, DICASS and CAMBS buoys.",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 2001,
+     "program": "AQS-903 DICASS",
+     "source": "https://rochesteravionicarchives.co.uk/items/sonobuoy-receiver",
+     "quote": "The system can process data from LOFAR, DIFAR, HIDAR, Barra, DICASS and CAMBS buoys.",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-926",
+     "basis": "modernization",
+     "from": 2014,
+     "program": "HM2 multistatic source",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-926-Active-Multi-static-Source-Sonobuoy-ALFEA-Feb-2024.pdf",
+     "quote": "In conjunction with High Instantaneous Dynamic range Analysis and Recording (HIDAR) passive receive sonobuoys",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "AQS-903 buoy classes come from a Rochester avionics archive item (Ultra Type 605 receiver for the Merlin AQS903). HM2 (30 HM1s converted) counted as modernization. Service year approximate (814 NAS Merlin HM1 from 2001)."
+  },
+  "rn_merlin_hm2": {
+   "airframe": "Merlin HM2",
+   "operator": "Royal Navy",
+   "service_from": 2014,
+   "acoustic_system": "New HM2 mission system with multi-static sonar processing (IOC 30 June 2014); ASW Spearhead acoustic enhancements IOC March 2024 (more buoy channels, multi-source fusion)",
+   "launcher": "Internal sonobuoy launchers (count not documented)",
+   "buoys": [
+    {
+     "designation": "SSQ-801B",
+     "basis": "designed",
+     "from": 2014,
+     "program": "Barra 801B specified for Merlin 1994",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "1994 SSQ-801B Barra specified for Merlin HAS.1",
+     "status": "sourced"
+    },
+    {
+     "designation": "SSQ-981",
+     "basis": "certified",
+     "from": 2014,
+     "program": "SSQ-981E entered service Feb 2004 on Merlin HMA.1",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "This new system entered service in February 2004 on the Merlin HMA.1",
+     "status": "sourced"
+    },
+    {
+     "designation": "SSQ-906",
+     "basis": "certified",
+     "from": 2014,
+     "program": "AQS-903 LOFAR",
+     "source": "https://rochesteravionicarchives.co.uk/items/sonobuoy-receiver",
+     "quote": "The system can process data from LOFAR, DIFAR, HIDAR, Barra, DICASS and CAMBS buoys.",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-954",
+     "basis": "certified",
+     "from": 2014,
+     "program": "AQS-903 DIFAR",
+     "source": "https://rochesteravionicarchives.co.uk/items/sonobuoy-receiver",
+     "quote": "The system can process data from LOFAR, DIFAR, HIDAR, Barra, DICASS and CAMBS buoys.",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-955",
+     "basis": "certified",
+     "from": 2014,
+     "program": "AQS-903 HIDAR",
+     "source": "https://rochesteravionicarchives.co.uk/items/sonobuoy-receiver",
+     "quote": "The system can process data from LOFAR, DIFAR, HIDAR, Barra, DICASS and CAMBS buoys.",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-963",
+     "basis": "certified",
+     "from": 2014,
+     "program": "AQS-903 CAMBS",
+     "source": "https://rochesteravionicarchives.co.uk/items/sonobuoy-receiver",
+     "quote": "The system can process data from LOFAR, DIFAR, HIDAR, Barra, DICASS and CAMBS buoys.",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 2014,
+     "program": "AQS-903 DICASS",
+     "source": "https://rochesteravionicarchives.co.uk/items/sonobuoy-receiver",
+     "quote": "The system can process data from LOFAR, DIFAR, HIDAR, Barra, DICASS and CAMBS buoys.",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "SSQ-926",
+     "basis": "certified",
+     "from": 2014,
+     "program": "ALFEA multistatic source with HIDAR receivers",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-926-Active-Multi-static-Source-Sonobuoy-ALFEA-Feb-2024.pdf",
+     "quote": "In conjunction with High Instantaneous Dynamic range Analysis and Recording (HIDAR) passive receive sonobuoys",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "seaforces (from Wikipedia): HM2 has 'multi-static processing for the sonar system'. A UK MoD/Ultra £40M Merlin sonobuoy contract (2026) did not name types."
+  },
+  "rn_wessex_has3": {
+   "airframe": "Wessex HAS.3",
+   "operator": "Royal Navy",
+   "service_from": 1967,
+   "acoustic_system": "Plessey Type 195 dipping sonar only; no sonobuoy receiver or processor documented",
+   "launcher": "None (the 'sonar buoy' in museum texts is the dipping-sonar body lowered through a floor hatch)",
+   "buoys": [],
+   "notes": "Helicopter Museum: HAS.3 carried 'two Mk.44 or Mk.46 homing torpedoes ... in addition to their Plessey dipping sonar'. Game check: SSQ-47 NOT supported; recommend no buoys."
+  },
+  "raaf_ap-3c": {
+   "airframe": "AP-3C Orion",
+   "operator": "RAAF",
+   "service_from": 2002,
+   "acoustic_system": "General Dynamics Canada UYS-503 acoustic system (Air 5276 Sea Sentinel, replaced AQS-901 of RAAF P-3C), Barra-capable",
+   "launcher": "P-3C standard: 48 external launch tubes + internal pressurized tubes and free-fall chute",
+   "buoys": [
+    {
+     "designation": "SSQ-801",
+     "basis": "certified",
+     "from": 2002,
+     "program": "Barra on RAAF P-3C since 1982",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "SSQ-801A has been in service with the RAAF Lockheed P-3C Orion",
+     "status": "sourced"
+    },
+    {
+     "designation": "SSQ-801B",
+     "basis": "certified",
+     "from": 2002,
+     "program": "Barra B, in Australian service Aug 1996",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "The sonobuoys entered service in Australia in August 1996.",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 2002,
+     "program": "UYS-503 DIFAR",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+     "quote": "four independent processors with eight-channel omni (4 DIFAR/DICASS) capability",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 2002,
+     "program": "UYS-503 DICASS",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+     "quote": "four independent processors with eight-channel omni (4 DIFAR/DICASS) capability",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "AP-3C upgrades ran 1997-2005; 2002 is an approximate service year. UYS-503 per key.aero/Australian Aviation. Game check: Barra plus DIFAR supported."
+  },
+  "ran_s-70b-2_seahawk": {
+   "airframe": "S-70B-2 Seahawk",
+   "operator": "RAN",
+   "service_from": 1988,
+   "acoustic_system": "CDC AN/UYS-503 with Barra Side Processor 1 (BSP 1), on a 1553B bus with CAE ASQ-504 IMADS (MAD)",
+   "launcher": "SH-60B-derived port-side launcher (count not verified)",
+   "buoys": [
+    {
+     "designation": "SSQ-801",
+     "basis": "certified",
+     "from": 1988,
+     "program": "Barra via BSP 1",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "and the Sikorsky Sea Hawk SH-70B since 1982",
+     "status": "sourced"
+    },
+    {
+     "designation": "SSQ-801B",
+     "basis": "certified",
+     "from": 1996,
+     "program": "Barra B (Aug 1996)",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=889",
+     "quote": "The sonobuoys entered service in Australia in August 1996.",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 1988,
+     "program": "UYS-503 DIFAR",
+     "source": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1672",
+     "quote": "four independent processors with eight-channel omni (4 DIFAR/DICASS) capability",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 1988,
+     "program": "Active buoy processing",
+     "source": "https://seapower.navy.gov.au/history/units/sikorsky-s-70b-2-seahawk",
+     "quote": "sonics processing for both active and passive sonobuoys",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "The FI '1982' date applies to the P-3C; the Seahawk link starts at its service entry (approx 1988). FI UYS-503: CDC developed BSP 1 for the RAN Seahawk's Barra."
+  },
+  "ran_sea_lynx_3": {
+   "airframe": "'Sea Lynx 3' (unidentified)",
+   "operator": "RAN (what-if)",
+   "service_from": null,
+   "acoustic_system": "None documented. The RAN never operated the Lynx. The RAN SH-2G(A) Super Seasprite (c.2003-08) was optimized for surface warfare",
+   "launcher": "None documented",
+   "buoys": [],
+   "notes": "Likely a what-if or mislabeled sheet. The Naval Officers Association says the SH-2G(A)'s 'primary role is to be Surface Warfare'; no SH-2G(A) sonobuoy fit was found. The game's SSQ-801/801B are unsupported for a real airframe. If kept as a what-if, mirror the S-70B-2 Barra set."
+  },
+  "ran_mh-60r": {
+   "airframe": "MH-60R Seahawk Romeo",
+   "operator": "RAN",
+   "service_from": 2013,
+   "acoustic_system": "As USN MH-60R (FMS): AN/AQS-22 ALFS integrated acoustics",
+   "launcher": "As USN MH-60R",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 2013,
+     "program": "Type-level (RAN aircraft bought via FMS)",
+     "source": "https://www.navair.navy.mil/product/Air-ASW-Systems",
+     "quote": "(AN/SSQ-36, AN/SSQ-53, AN/SSQ-62, AN/SSQ-101, and AN/SSQ-125); currently support the MH-60R and P-8A platforms",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 2013,
+     "program": "Type-level",
+     "source": "https://www.navair.navy.mil/product/Air-ASW-Systems",
+     "quote": "(AN/SSQ-36, AN/SSQ-53, AN/SSQ-62, AN/SSQ-101, and AN/SSQ-125); currently support the MH-60R and P-8A platforms",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53G",
+     "basis": "certified",
+     "from": 2022,
+     "program": "Ultra: international MH-60R customers",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-53G-DIFAR-Sonobuoy-Feb-2024.pdf",
+     "quote": "recommended DIFAR sonobuoy for international customers flying P-8A and MA-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53H",
+     "basis": "certified",
+     "from": 2026,
+     "program": "Ultra: international MH-60R customers",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+     "quote": "the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62F",
+     "basis": "certified",
+     "from": 2022,
+     "program": "Ultra: international MH-60R customers",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-62F-DICASS-Sonobuoy-Feb-2024.pdf",
+     "quote": "recommended DICASS sonobuoy for international customers flying P-8A and MH-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62G",
+     "basis": "certified",
+     "from": 2026,
+     "program": "Platforms not named",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62G.pdf",
+     "quote": "the recommended DICASS sonobuoy for customers requiring GPS capability",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "proposed",
+     "from": 2013,
+     "program": "AEER/MAC for MH-60R type (2011)",
+     "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+     "quote": "Used by P-3C P-3C (IOC) P-3C/MH-60R",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-125",
+     "basis": "proposed",
+     "from": 2013,
+     "program": "AEER/MAC for MH-60R type (2011)",
+     "source": "https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf",
+     "quote": "Used by P-3C P-3C (IOC) P-3C/MH-60R",
+     "status": "sourced"
+    }
+   ],
+   "notes": "Defence: entered service 2013, acquired from the US Navy through FMS. No RAN-specific buoy list found; no Barra link found."
+  },
+  "raaf_p8": {
+   "airframe": "P-8A Poseidon",
+   "operator": "RAAF",
+   "service_from": 2016,
+   "acoustic_system": "AN/AQQ-2(V)1 acoustics (4x AP-3C processing capacity); Increment 3 Block 2 with MAC enhancements (2026)",
+   "launcher": "129 sonobuoys carried and launched internally (RAAF); rotary launchers as USN",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 2016,
+     "program": "Type-level (NAVAIR)",
+     "source": "https://www.navair.navy.mil/product/Air-ASW-Systems",
+     "quote": "(AN/SSQ-36, AN/SSQ-53, AN/SSQ-62, AN/SSQ-101, and AN/SSQ-125); currently support the MH-60R and P-8A platforms",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 2016,
+     "program": "Type-level (NAVAIR)",
+     "source": "https://www.navair.navy.mil/product/Air-ASW-Systems",
+     "quote": "(AN/SSQ-36, AN/SSQ-53, AN/SSQ-62, AN/SSQ-101, and AN/SSQ-125); currently support the MH-60R and P-8A platforms",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53G",
+     "basis": "certified",
+     "from": 2022,
+     "program": "Ultra: international P-8A customers",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-53G-DIFAR-Sonobuoy-Feb-2024.pdf",
+     "quote": "recommended DIFAR sonobuoy for international customers flying P-8A and MA-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53H",
+     "basis": "certified",
+     "from": 2026,
+     "program": "Ultra: international P-8A customers",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+     "quote": "the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62F",
+     "basis": "certified",
+     "from": 2022,
+     "program": "Ultra: international P-8A customers",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-62F-DICASS-Sonobuoy-Feb-2024.pdf",
+     "quote": "recommended DICASS sonobuoy for international customers flying P-8A and MH-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62G",
+     "basis": "certified",
+     "from": 2026,
+     "program": "Platforms not named",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62G.pdf",
+     "quote": "the recommended DICASS sonobuoy for customers requiring GPS capability",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "certified",
+     "from": 2016,
+     "program": "MAC receiver (101C with I3B2)",
+     "source": "https://www.avianews.ch/post/les-p-8a-australiens-au-complet",
+     "quote": "bouées acoustiques AN/SSQ-101C et AN/SSQ-125B",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-125",
+     "basis": "certified",
+     "from": 2016,
+     "program": "MAC source (125B with I3B2)",
+     "source": "https://www.avianews.ch/post/les-p-8a-australiens-au-complet",
+     "quote": "bouées acoustiques AN/SSQ-101C et AN/SSQ-125B",
+     "status": "sourced"
+    }
+   ],
+   "notes": "RAAF: 'The RAAF aircraft is essentially identical to the USN P-8A'. The avianews (Swiss, 2026) article is RAAF-specific for SSQ-101C/125B under I3B2; the 2016 start assumes USN-standard MAC from delivery. Barra not supported on the P-8A (FI mentions a Sonix-processor plan only)."
+  },
+  "rnzaf_p8": {
+   "airframe": "P-8A Poseidon",
+   "operator": "RNZAF",
+   "service_from": 2023,
+   "acoustic_system": "AN/AQQ-2(V)1 acoustic system with MAC 64-buoy processing (DSCA 17-13)",
+   "launcher": "As USN P-8A",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 2023,
+     "program": "Type-level (NAVAIR)",
+     "source": "https://www.navair.navy.mil/product/Air-ASW-Systems",
+     "quote": "(AN/SSQ-36, AN/SSQ-53, AN/SSQ-62, AN/SSQ-101, and AN/SSQ-125); currently support the MH-60R and P-8A platforms",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 2023,
+     "program": "Type-level (NAVAIR)",
+     "source": "https://www.navair.navy.mil/product/Air-ASW-Systems",
+     "quote": "(AN/SSQ-36, AN/SSQ-53, AN/SSQ-62, AN/SSQ-101, and AN/SSQ-125); currently support the MH-60R and P-8A platforms",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53G",
+     "basis": "certified",
+     "from": 2023,
+     "program": "Ultra: international P-8A customers",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-53G-DIFAR-Sonobuoy-Feb-2024.pdf",
+     "quote": "recommended DIFAR sonobuoy for international customers flying P-8A and MA-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53H",
+     "basis": "certified",
+     "from": 2026,
+     "program": "Ultra: international P-8A customers",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+     "quote": "the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62F",
+     "basis": "certified",
+     "from": 2023,
+     "program": "Ultra: international P-8A customers",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-62F-DICASS-Sonobuoy-Feb-2024.pdf",
+     "quote": "recommended DICASS sonobuoy for international customers flying P-8A and MH-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62G",
+     "basis": "certified",
+     "from": 2026,
+     "program": "Platforms not named",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62G.pdf",
+     "quote": "the recommended DICASS sonobuoy for customers requiring GPS capability",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "certified",
+     "from": 2023,
+     "program": "MAC receiver (MAC = SSQ-125 + SSQ-101 per DOT&E)",
+     "source": "https://www.govinfo.gov/app/details/FR-2017-05-26/2017-09654",
+     "quote": "multi-static active coherent (MAC) 64 sonobuoy processing capability",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-125",
+     "basis": "certified",
+     "from": 2023,
+     "program": "MAC source",
+     "source": "https://www.govinfo.gov/app/details/FR-2017-05-26/2017-09654",
+     "quote": "multi-static active coherent (MAC) 64 sonobuoy processing capability",
+     "status": "sourced"
+    }
+   ],
+   "notes": "Service year approximate (first aircraft delivered late 2022). The DSCA notice names MAC, not buoy designations; SSQ-125/101 follow from DOT&E's definition of MAC."
+  },
+  "jmsdf_hss-2": {
+   "airframe": "HSS-2 / HSS-2A / HSS-2B Sea King",
+   "operator": "JMSDF",
+   "service_from": 1964,
+   "acoustic_system": "HSS-2/2A: dipping sonar only. HSS-2B (deployed Dec 1979): HQS-102 dipping sonar, sonobuoy receiver, AKT-22 relay to shipboard OQA-201 SDPS (UYK-20) on DDHs",
+   "launcher": "HSS-2B: sonobuoy launcher, 12 buoys (ship-based variant only)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1979,
+     "program": "HSS-2B only",
+     "source": "http://kwat01.web.fc2.com/list/jmsdf/hss-2.htm",
+     "quote": "ソノブイ投下装置とその受信アンテナ(艦載型のみ)などが増設されている",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-41B",
+     "basis": "certified",
+     "from": 1979,
+     "program": "HSS-2B only",
+     "source": "http://kwat01.web.fc2.com/list/jmsdf/hss-2.htm",
+     "quote": "ソノブイ投下装置とその受信アンテナ(艦載型のみ)などが増設されている",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1979,
+     "program": "HSS-2B only",
+     "source": "http://kwat01.web.fc2.com/list/jmsdf/hss-2.htm",
+     "quote": "ソノブイ投下装置とその受信アンテナ(艦載型のみ)などが増設されている",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-50",
+     "basis": "certified",
+     "from": 1982,
+     "program": "Japanese HQS-32 = SSQ-50 equivalent (1982-86)",
+     "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+     "quote": "CASSブイ。SSQ-50の同格品",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "Buoys apply to the HSS-2B only (1979+). JMSDF used domestic HQS-series buoys (HQS-31 active, HQS-32 CASS, HQS-13 DIFAR, HQS-33 DICASS), which map to US types; that mapping comes from a hobby blog only. Ship-side processing per pcpulab (OQA-201). Game check: SSQ-41 plausible only for HSS-2B."
+  },
+  "jmsdf_ps-1": {
+   "airframe": "Shin Meiwa PS-1",
+   "operator": "JMSDF",
+   "service_from": 1971,
+   "acoustic_system": "HQS-101 dipping sonar (used after landing on water); Jezebel passive LOFAR system and Julie explosive echo ranging (3rd Defense Buildup Plan)",
+   "launcher": "20 sonobuoys (Wikipedia/Goebel); Julie explosive charges",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-41",
+     "basis": "certified",
+     "from": 1971,
+     "program": "Jezebel system on the ASW flying boat",
+     "source": "https://www.nids.mod.go.jp/publication/senshi/pdf/202303/03-2.pdf",
+     "quote": "ジェジベル装置を大型対潜哨戒機（P-2J、耐用命数に余裕のある P2V-7 及び対潜飛行艇）に搭載する",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-41B",
+     "basis": "certified",
+     "from": 1971,
+     "program": "Jezebel LOFAR",
+     "source": "https://www.nids.mod.go.jp/publication/senshi/pdf/202303/03-2.pdf",
+     "quote": "ジェジベル装置を大型対潜哨戒機（P-2J、耐用命数に余裕のある P2V-7 及び対潜飛行艇）に搭載する",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-47",
+     "basis": "certified",
+     "from": 1973,
+     "program": "Range-only active (domestic HQS-31 produced 1973-77)",
+     "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+     "quote": "昭和 48 年度から昭和 52 年度まで生産",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "NIDS (MoD research institute) paper confirms Jezebel equipment for the ASW flying boat; buoy designations are inferred. Game check: SSQ-53/62 NOT supported (no DIFAR/DICASS processor documented; retired 1989)."
+  },
+  "jmsdf_sh-60j": {
+   "airframe": "SH-60J Seahawk",
+   "operator": "JMSDF",
+   "service_from": 1991,
+   "acoustic_system": "HQS-103 dipping sonar; AN/ARR-75 sonobuoy receiver; HCDS tactical system with ship data link (ORQ-1/HS-LINK); onboard buoy processing not documented",
+   "launcher": "25 sonobuoys (SH-60B-type launcher, fitted as needed)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-50",
+     "basis": "certified",
+     "from": 1991,
+     "program": "US export approved for SH-60J",
+     "source": "http://www.mdc.idv.tw/mdc/navy/jmsdf/sh60j-k.htm",
+     "quote": "美國還是准許輸出SSQ-50/53聲納浮標",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 1991,
+     "program": "US export approved for SH-60J",
+     "source": "http://www.mdc.idv.tw/mdc/navy/jmsdf/sh60j-k.htm",
+     "quote": "美國還是准許輸出SSQ-50/53聲納浮標",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 1991,
+     "program": "Japanese HQS-33 DICASS (from 1985)",
+     "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+     "quote": "昭和60年度(1985年)から調達を始めたようだ",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "certified",
+     "from": 1991,
+     "program": "Japanese HQS-41/42 VLAD-type",
+     "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+     "quote": "DIFARの中でも長距離探知を目的としたVLADブイ",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "Buoy count 25 (vs 12 on HSS-2B) per ja.wikipedia; ARR-75 per ANU Press. The SSQ-50/53 export source is a Taiwanese enthusiast site (secondary)."
+  },
+  "jmsdf_sh-60k": {
+   "airframe": "SH-60K Seahawk",
+   "operator": "JMSDF",
+   "service_from": 2005,
+   "acoustic_system": "HQS-104 dipping sonar; enhanced onboard sonobuoy acoustic analysis (processor designation not found)",
+   "launcher": "Sonobuoy launcher (count not documented; SH-60J carried 25)",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 2005,
+     "program": "Japanese HQS-13 DIFAR (SSQ-53 equivalent) seen on SH-60K",
+     "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+     "quote": "SH-60KとP-1で使用されているのが確認済み",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 2005,
+     "program": "Japanese HQS-33 DICASS",
+     "source": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+     "quote": "昭和60年度(1985年)から調達を始めたようだ",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "ja.wikipedia: onboard sonobuoy signal analysis was strengthened on the SH-60K. Designations are inferred."
+  },
+  "rok_p-3c": {
+   "airframe": "P-3C / P-3CK Orion",
+   "operator": "Republic of Korea Navy",
+   "service_from": 1995,
+   "acoustic_system": "P-3C (1995, Update III standard; UYS-1 assumed); P-3CK (ex-USN P-3B rebuilt; GD Canada processor, Lot II, delivered 2010); P-3C Lot I upgrade: GD Canada VENOM (UYS-505), contracted 2013",
+   "launcher": "P-3 standard: 48 external tubes + internal pressurized tubes",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 1995,
+     "program": "Processor-based",
+     "source": "http://www.wilkoaero.com/uploaded/product/1866/catalog_d7a3f32ff6990d755023ef85754d0a6e0.pdf",
+     "quote": "Processing of any passive or active sonobuoy in fleet use",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 1995,
+     "program": "Processor-based",
+     "source": "http://www.wilkoaero.com/uploaded/product/1866/catalog_d7a3f32ff6990d755023ef85754d0a6e0.pdf",
+     "quote": "Processing of any passive or active sonobuoy in fleet use",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-77",
+     "basis": "certified",
+     "from": 1995,
+     "program": "Update III-era VLAD",
+     "source": "http://www.wilkoaero.com/uploaded/product/1866/catalog_d7a3f32ff6990d755023ef85754d0a6e0.pdf",
+     "quote": "Processing of any passive or active sonobuoy in fleet use",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-101",
+     "basis": "certified",
+     "from": 2013,
+     "program": "VENOM multistatic",
+     "source": "https://gdmissionsystems.ca/articles/2013/08/02/general-dynamics-acoustic-processor-selected-for-republic-of-korea-p-3-aircraft-upgrade-program",
+     "quote": "acquire 10 Vpx ENhanced Open architecture Multi-static (VENOM) sonobuoy processors",
+     "status": "ai_lead"
+    },
+    {
+     "designation": "AN/SSQ-125",
+     "basis": "certified",
+     "from": 2013,
+     "program": "VENOM multistatic",
+     "source": "https://gdmissionsystems.ca/articles/2013/08/02/general-dynamics-acoustic-processor-selected-for-republic-of-korea-p-3-aircraft-upgrade-program",
+     "quote": "acquire 10 Vpx ENhanced Open architecture Multi-static (VENOM) sonobuoy processors",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "No ROK buoy list found; all entries are inferred from the processors."
+  },
+  "rok_mh60": {
+   "airframe": "MH-60R Seahawk",
+   "operator": "Republic of Korea Navy",
+   "service_from": 2024,
+   "acoustic_system": "As USN MH-60R (ALFS integrated acoustics), DSCA 19-43",
+   "launcher": "As USN MH-60R",
+   "buoys": [
+    {
+     "designation": "AN/SSQ-53",
+     "basis": "certified",
+     "from": 2024,
+     "program": "FMS package (1,000 SSQ-36/53/62)",
+     "source": "https://www.dsca.mil/sites/default/files/mas/korea_19-43_cn.pdf",
+     "quote": "one thousand (1,000) AN/SSQ-36/53/62 sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62",
+     "basis": "certified",
+     "from": 2024,
+     "program": "FMS package",
+     "source": "https://www.dsca.mil/sites/default/files/mas/korea_19-43_cn.pdf",
+     "quote": "one thousand (1,000) AN/SSQ-36/53/62 sonobuoys",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53G",
+     "basis": "certified",
+     "from": 2024,
+     "program": "Ultra: international MH-60R customers",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-53G-DIFAR-Sonobuoy-Feb-2024.pdf",
+     "quote": "recommended DIFAR sonobuoy for international customers flying P-8A and MA-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-53H",
+     "basis": "certified",
+     "from": 2026,
+     "program": "Ultra: international MH-60R customers",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+     "quote": "the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62F",
+     "basis": "certified",
+     "from": 2024,
+     "program": "Ultra: international MH-60R customers",
+     "source": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-62F-DICASS-Sonobuoy-Feb-2024.pdf",
+     "quote": "recommended DICASS sonobuoy for international customers flying P-8A and MH-60R aircraft",
+     "status": "sourced"
+    },
+    {
+     "designation": "AN/SSQ-62G",
+     "basis": "certified",
+     "from": 2026,
+     "program": "Platforms not named",
+     "source": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62G.pdf",
+     "quote": "the recommended DICASS sonobuoy for customers requiring GPS capability",
+     "status": "ai_lead"
+    }
+   ],
+   "notes": "DSCA notified 2019; service year approximate (deliveries mid-2020s)."
+  }
+ },
+ "searched": [
+  "S-2E Tracker Julie/Jezebel sonobuoys and nacelle chutes; S-2G AQA-7 conversion",
+  "SP-2H/P2V-7S Neptune Julie/Jezebel buoys and processors",
+  "P-3C AQA-7, Update III UYS-1, IEER/MAC, Update IV, ERAPS",
+  "S-3A/S-3B sonobuoy chutes, OL-82/UYS-1, FI S-3 search stores",
+  "Navy Training System Plan for Navy Consolidated Sonobuoys (1998)",
+  "SH-2F/SH-2G LAMPS I sonobuoys and UYS-503",
+  "SH-3H sonobuoy dispensers and AQS-13 sonobuoy processing",
+  "SH-60B/SH-60F launchers and buoy types",
+  "MH-60R and P-8A buoys: NAVAIR, DSCA/Federal Register, DOT&E MAC, Ultra datasheets (53G/53H/62F/62G)",
+  "V-19A identity in Sea Power / Flight Deck Ops; Grumman Design 698 Type A V/STOL",
+  "CP-107 Argus acoustic suite and buoys (jproc, CASPIR)",
+  "CP-140 Aurora OL-5004, AIMP UYS-504 and buoys",
+  "CH-124 Sea King SKUP/HAPS/HELTAS sonobuoy history (DND Sic Itur Ad Astra vol. 5)",
+  "Canadian AN/SSQ-5xx designations",
+  "Nimrod MR1/MR2 acoustic processors and Barra",
+  "Sea King HAS.5/HAS.6 LAPADS; Merlin HM1/HM2 AQS-903 and multistatic buoys",
+  "Wessex HAS.3 and RN Lynx sonobuoy capability",
+  "AP-3C, S-70B-2 UYS-503/Barra; RAN SH-2G(A); RAN MH-60R; RAAF/RNZAF P-8A",
+  "JMSDF HSS-2B, PS-1, SH-60J, SH-60K buoys (Japanese sources)",
+  "ROK P-3C/P-3CK processors and ROK MH-60R DSCA"
+ ],
+ "not_found": [
+  "NATOPS or Standard Aircraft Characteristics buoy lists for S-2E, SP-2H, SH-3H, P-3C",
+  "Nimrod MR1 acoustic processor and buoy types",
+  "UK designation of Sea King HAS.5 'Jezebel' buoys (SSQ-904 mapping unverified)",
+  "Any sonobuoy capability for RN Lynx HAS.3/HMA.8 or Wessex HAS.3 (none exists per sources)",
+  "Merlin HM1/HM2 and Sea King HAS.5/6 launcher counts",
+  "Argus launcher layout/count and the year SSQ-503/504 were fitted",
+  "CH-124 buoy designations (only 'racks for up to 18 sonobuoys' documented)",
+  "JMSDF buoy designations for HSS-2B, PS-1, SH-60K (domestic HQS-series buoys likely)",
+  "SH-60K acoustic processor designation",
+  "ROK P-3C/P-3CK buoy designations",
+  "Real identity of RAN 'Sea Lynx 3'; SH-2G(A) sonobuoy fit",
+  "Any real buoy fit for the fictional V-19A",
+  "Any source linking SSQ-53H/62G to the SH-60B (post-dates its service)",
+  "Official MH-60R and P-8A launcher counts",
+  "Exact introduction years of buoy sub-variants (years given are approximate)"
+ ]
+}

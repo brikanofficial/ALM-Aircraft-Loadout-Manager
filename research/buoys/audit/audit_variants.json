@@ -1,0 +1,4074 @@
+{
+ "SSQ-41": {
+  "family": "SSQ-41",
+  "nation": "US",
+  "designation": "AN/SSQ-41",
+  "service_year": 1965,
+  "end_year": null,
+  "what_differs": "Holler and the Chinese review date the original A-size LOFAR to 1965 (Russian Wikipedia: adopted 1964). It used a 4-element shaded line array at 60 or 300 ft with 31 fixed RF channels; a 1967 NADC report confirms the line hydrophone on the plain SSQ-41. It gave way to the single-hydrophone SSQ-41B (produced 1975-1982), so no end year is sourced for the original.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "In 1965, the A-size AN/SSQ-41, an improved passive, omnidirectional LOFAR (10-6000 hertz) sonobuoy replaced both the AN/SSQ-23 Julie sonobuoy",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+    "quote": "1965 年, AN/SSQ-41 开始生产,用于替代“茉莉”系列浮标及 AN/SSQ-28 ,后续 AN/SSQ-41B 成为 P-3C 标配。",
+    "language": "zh",
+    "translation": "In 1965 AN/SSQ-41 production began, replacing the Julie series and AN/SSQ-28; the later AN/SSQ-41B became standard on the P-3C."
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/AN/SSQ-41",
+    "quote": "Принят на вооружение в 1964 году. Модификация SSQ-41B производилась в 1975—1982 годах.",
+    "language": "ru",
+    "translation": "Adopted into service in 1964. The SSQ-41B modification was produced in 1975-1982."
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "The AN/SSQ-41 had a 4-element shaded line array placed at a depth of either 60 or 300 feet.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/html/tr/AD0646715/index.html",
+    "quote": "The response of the AN/SSQ-41 line hydrophone suspension to surface wave-induced and to flow-induced motions is reported",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-41A": {
+  "family": "SSQ-41",
+  "nation": "US",
+  "designation": "AN/SSQ-41A",
+  "service_year": 1971,
+  "end_year": null,
+  "what_differs": "Not described separately. Holler's line-array description is footnoted to the 41A specification, so the 41A kept the array. 1971 is the date of that specification (revision C), so it only shows the 41A existed by 1971.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "Military Specification Sonobuoy AN/SSQ-41A, MIL-S-22793C(AS), 1971.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-41B": {
+  "family": "SSQ-41",
+  "nation": "US",
+  "designation": "AN/SSQ-41B",
+  "service_year": 1975,
+  "end_year": null,
+  "what_differs": "Single hydrophone instead of the array; 10 Hz-10 kHz or 10 Hz-20 kHz; low-noise suspension; depth 60 to 1,000 ft (18.3-304.8 m); life 1, 3 or 8 h; 31 fixed channels at 1 W, optional EFS with 99 channels. Produced 1975-1982 (Russian Wikipedia, citing Zarubezhnoye Voyennoye Obozreniye 1993); standard P-3C buoy until the SSQ-53B took over as the mainstay. Spec notice still issued in 1987.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://ru.wikipedia.org/wiki/AN/SSQ-41",
+    "quote": "Принят на вооружение в 1964 году. Модификация SSQ-41B производилась в 1975—1982 годах.",
+    "language": "ru",
+    "translation": "Adopted into service in 1964. The SSQ-41B modification was produced in 1975-1982."
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "it was replaced by the AN/SSQ-41B which had a single hydrophone.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "AN/SSQ-41B sonobuoys operated in the 10 to 10,000 or 10 to 20,000 hertz band.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-41.htm",
+    "quote": "at depths between 60 to 1000 feet for periods of 1, 3, or 8 hours",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm",
+    "quote": "can be set to operate at depths from 60 to 1000 feet for periods of 1, 3, or 8 hours",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+    "quote": "1965 年, AN/SSQ-41 开始生产,用于替代“茉莉”系列浮标及 AN/SSQ-28 ,后续 AN/SSQ-41B 成为 P-3C 标配。",
+    "language": "zh",
+    "translation": "In 1965 AN/SSQ-41 production began, replacing the Julie series and AN/SSQ-28; the later AN/SSQ-41B became standard on the P-3C."
+   },
+   {
+    "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/anssq-41b-jezebel/overview/",
+    "quote": "The SSQ-41B was replaced as the U.S. Navy's mainstay sonobuoy by th e AN/SSQ-53B.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://everyspec.com/FSC-CODE/5845",
+    "quote": "MIL-S-22793E (NOTICE 1), MILITARY SPECIFICATION: SONOBUOY AN/SSQ-41B (15 JUN 1987)",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-41N": {
+  "family": "SSQ-41",
+  "nation": "US",
+  "designation": "AN/SSQ-41N",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "SSQ-41B with a calibrated hydrophone, 5 Hz-2.4 kHz (special purpose, like the SSQ-57). Year not found.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-41.htm",
+    "quote": "The AN/SSQ-41N used a calibrated hydrophone designed to operate from 5 Hz to 2.4 kHz.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-47": {
+  "family": "SSQ-47",
+  "nation": "US",
+  "designation": "AN/SSQ-47",
+  "service_year": 1968,
+  "end_year": null,
+  "what_differs": "Holler: the A-size range-only SSQ-47 replaced the B-size SSQ-15 'in the late 1960s' (free-running CW ping every 10 s, six fixed frequencies 13-19 kHz). The exact year 1968 is only from the hobbyist prc68 table (secondary), so the year is a lead; 'late 1960s' is sourced. Replaced by the SSQ-50 CASS from the early 1970s, but the 47B was still in the 1998 Sparton catalog.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "The B-size AN/SSQ-15 was replaced in the late 1960s by the lighter A-size AN/SSQ-47 range-only active sonobuoy",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "produced a free-running continuous wave pulse every ten seconds at one of six fixed sonar frequencies in the 13 kHz to19 kHz band.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+    "quote": "AN/SSQ-15 是第一型主动全向浮标,后续型号有 AN/SSQ-47 和 AN/SSQ-50",
+    "language": "zh",
+    "translation": "The AN/SSQ-15 was the first active omnidirectional buoy; later models were the AN/SSQ-47 and AN/SSQ-50."
+   },
+   {
+    "url": "https://prc68.com/I/Sonobuoy.shtml",
+    "quote": "SSQ-47 late 1960s ... (replaced SSQ-15 Julie explosive system) ... replaced by SSQ-50 ... 1968",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "In the early 1970s, the AN/SSQ-50 Command Activated Sonobuoy System (CASS) was introduced to replace the AN/SSQ-47.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-47A": {
+  "family": "SSQ-47",
+  "nation": "US",
+  "designation": "AN/SSQ-47A",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Only known from the 1976-era channel table (47A and 47B on fixed channels 1-12); no description or year found.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://prc68.com/I/Sonobuoy.shtml",
+    "quote": "This is the time frame of NAVAIR 28-SSQ-500-1 (1976). ... 47A, 47B ... 1 to 12",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-47B": {
+  "family": "SSQ-47",
+  "nation": "US",
+  "designation": "AN/SSQ-47B",
+  "service_year": 1975,
+  "end_year": null,
+  "what_differs": "Solid-state, deep-water 'second-generation' ranger buoy: pings on water entry, 1/4 W on fixed RF channels (12), depth 60 or 800 ft (18.3/243.8 m), six sonic frequencies 13-19 kHz, life 30 min. 1975 = date of its operating manual, so in use by 1975 (introduction year not found). ODIN WEG (via ARMSNET) gives 9.5 kg but also an implausible 1965 introduction.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "Tech Manual Operating Instructions Sonobuoy AN/SSQ-47B, NAVAIR 16-30SSQ47-100, 1975.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-47.htm",
+    "quote": "operates from fixed RF frequency channels at an RF power output of 1/4 Watt, depth settings being 60 or 800 feet.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-47.htm",
+    "quote": "The sonic transmissions operate on one of six sonic frequencies in the 13.0 to 19.0 kHz band with an expected life of 30 minutes.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm",
+    "quote": "This active buoy, frequently referred to as a ranger buoy is the predecessor of the Q62 family listed below.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/anssq-47b/overview/",
+    "quote": "The AN/SSQ-47B is a second-generation, active non-directional sonobuoy. The system is an upgraded, deep-water version of the AN/SSQ-15 sonobuoy.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.armsnet.app/equipment/06dbbf50-0387-496e-ed86-08de6e3c1543",
+    "quote": "Weight, Combat 9.5 kg",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-50": {
+  "family": "SSQ-50",
+  "nation": "US",
+  "designation": "AN/SSQ-50",
+  "service_year": 1969,
+  "end_year": null,
+  "what_differs": "Military Periscope: initial production 1969; Holler: introduced in the early 1970s to replace the SSQ-47. The unlettered SSQ-50 is a real buoy (the court record names it as the basis of the SSQ-62(XN-2) DICASS); lettered 50A (1-h life) and 50B (30-min life) configurations followed, years not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/anssq-50-cass/overview/",
+    "quote": "Initial production was in 1969.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "In the early 1970s, the AN/SSQ-50 Command Activated Sonobuoy System (CASS) was introduced to replace the AN/SSQ-47.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+    "quote": "DICASS Sonobuoy AN/SSQ-62(XN-2) is a development based on Sonobuoy AN/SSQ-50",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+    "quote": "后续型号有 AN/SSQ-47 和 AN/SSQ-50,到 AN/SSQ-50, 主动浮标已经发展为指令激发式。",
+    "language": "zh",
+    "translation": "Later models were the AN/SSQ-47 and AN/SSQ-50; by the AN/SSQ-50, active buoys had become command-activated."
+   }
+  ]
+ },
+ "SSQ-50A": {
+  "family": "SSQ-50",
+  "nation": "US",
+  "designation": "AN/SSQ-50A",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "1-hour operating life. Year not found.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/anssq-50-cass/overview/",
+    "quote": "The SSQ-50A configuration of the system has an operating lifetime of one hour",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-50B": {
+  "family": "SSQ-50",
+  "nation": "US",
+  "designation": "AN/SSQ-50B",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "30-minute operating life. Year not found.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/anssq-50-cass/overview/",
+    "quote": "SSQ-50B lifetime is 30 minutes.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-53": {
+  "family": "SSQ-53",
+  "nation": "US",
+  "designation": "AN/SSQ-53",
+  "service_year": 1968,
+  "end_year": null,
+  "what_differs": "Joint stipulation (US Government and Sparton): production first occurred in FY1968; FAS: 'introduced in 1968'; Holler and the Chinese review give 1969 production. Original: 31 RF channels, one depth (about 90 ft / 27.4 m), 10-2,400 Hz, rotochute. Superseded by the dual-depth 53A (pilot production FY74); no end year found for the original.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+    "quote": "The development of the original SSQ-53 spanned a 3-4 year time period, with production of the SSQ-53 sonobuoy first occurring in Fiscal Year 1968.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-62.htm",
+    "quote": "the first major improvements in the sonobuoy field since the AN/SSQ-53 DIFAR was introduced in 1968.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "Even after the DIFAR sonobuoy went into production in 1969, noise issues remained.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+    "quote": "AN/SSQ-53 浮标采用 A 尺寸,无线电通道31个,定深一档,声学工作频率为 10 ~ 2400 Hz,1969 年定型生产。",
+    "language": "zh",
+    "translation": "The AN/SSQ-53 is A-size, 31 radio channels, one depth setting, 10-2400 Hz; type-approved for production in 1969."
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D1%83%D0%B9",
+    "quote": "В 1969 году на смену системе «Джезебел» пришла система DIFAR с пассивными направленными буями AN/SSQ-53 и сигнальным процессором AN/AQA-7.",
+    "language": "ru",
+    "translation": "In 1969 the Jezebel system was replaced by the DIFAR system with passive directional AN/SSQ-53 buoys and the AN/AQA-7 signal processor."
+   },
+   {
+    "url": "https://www.courtlistener.com/opinion/6776275/sparton-corp-v-united-states",
+    "quote": "the hydrophone would then deploy to a depth of about ninety feet",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-53A": {
+  "family": "SSQ-53",
+  "nation": "US",
+  "designation": "AN/SSQ-53A",
+  "service_year": 1974,
+  "end_year": 1985,
+  "what_differs": "Dual depth about 90 or 1,000 ft (27.4/304.8 m) and two life settings (1 or 8 h per the hobbyist prc68 table). Sparton dual-depth ECP (300 test buoys delivered April-June 1972), renamed SSQ-53A, pilot production FY74-75; Magnavox deliveries about Sept 1980-Oct 1985. USNI 1981 cites it as the current DIFAR.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.courtlistener.com/opinion/6776275/sparton-corp-v-united-states",
+    "quote": "a deeper depth (about 1000 feet) or the standard shallower depth (about 90 feet)",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "Sparton delivered 100 dual depth sonobuoys to the Navy on April 25, 1972.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "a specification and nomenclature change (from SSQ-53 to SSQ-53A) and the commencement of pilot production in FY74",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "Limited production quantities were awarded solely to Sparton in FY74 and FY 75",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "The SSQ-53A infringing sonobuoy delivery market was a one party (Magnavox) market with the infringing period being from approximately September 1980 to October 1985",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "Tech Manual Operating Inst Sonobuoy AN/SSQ-53A, NAVAIR 16-30SSQ53A-100, Dec 1975.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+    "quote": "后来53A 增加了第 2 个定深以及两种工作时间。",
+    "language": "zh",
+    "translation": "Later the 53A added a second depth setting and two operating times."
+   },
+   {
+    "url": "https://prc68.com/I/Sonobuoy.shtml",
+    "quote": "SSQ-53A ... 90 or 1000' depth 1 or 8 hours",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.usni.org/magazines/proceedings/1981/september/us-navy-sonars-part-2",
+    "quote": "the SSQ-53A operates at depths of 90 to 1,000 feet",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-53B": {
+  "family": "SSQ-53",
+  "nation": "US",
+  "designation": "AN/SSQ-53B",
+  "service_year": 1981,
+  "end_year": 1989,
+  "what_differs": "Microprocessor EFS: 99 VHF channels, depths 100/400/1,000 ft (30.5/121.9/304.8 m), life 1/3/8 h. Hermes contract of 1976 (first for the 53A), Hermes deliveries from about Aug 1981; Hazeltine, Rockwell and Hermes to Dec 1989. Chinese review: equipped from 1984. Replaced the 41B as the mainstay.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "the SSQ-53B infringing sonobuoy delivery market was a one party (Hermes) market with the infringing period being from approximately August 1981",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "Hermes, had received a Navy contract in 1976 to qualify and produce the SSQ-53A sonobuoy.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-53.htm",
+    "quote": "three depth selections [100, 400 or 1000 feet], three operating time selections of 1, 3 or 8 hours, and is 99 vhf channel selectable",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+    "quote": "53B 于 1984 年开始装备 ,无线电通道增加到 99个,定深3 档,工作时间可选3 档。",
+    "language": "zh",
+    "translation": "The 53B entered service in 1984; radio channels rose to 99, with 3 depth settings and 3 selectable operating times."
+   },
+   {
+    "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/anssq-41b-jezebel/overview/",
+    "quote": "The SSQ-41B was replaced as the U.S. Navy's mainstay sonobuoy by th e AN/SSQ-53B.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-53C": {
+  "family": "SSQ-53",
+  "nation": "US",
+  "designation": "AN/SSQ-53C",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "53B in G-size (16.5 in housing). Year not found; no store and A-size launchers are the norm.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-53.htm",
+    "quote": "The AN/SSQ-53C has the same operating characteristics as the AN-SSQ-53B with a smaller housing length of 16.5 inches",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-53D": {
+  "family": "SSQ-53",
+  "nation": "US",
+  "designation": "AN/SSQ-53D",
+  "service_year": 1989,
+  "end_year": null,
+  "what_differs": "EFS life 0.5/1/2/4/8 h, depths 90/400/1,000 ft (27.4/121.9/304.8 m), low cut 5 Hz, improved suspension. Deliveries from about Nov 1989 (court record); 'produced since 1989' (Russian Wikipedia); Chinese review: in service 1991. Current Ultra 53D: 21 lb / 9.5 kg, 97 channels.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "the SSQ-53D infringing sonobuoy delivery market was a two party (Magnavox and Hermes) market with the infringing period being from approximately November 1989",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/AN/SSQ-53",
+    "quote": "С 1989 года производится новая модификация AN/SSQ-53D",
+    "language": "ru",
+    "translation": "Since 1989 the new AN/SSQ-53D modification has been produced."
+   },
+   {
+    "url": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+    "quote": "AN/SSQ-53D 于 1991 年服役并替代 53B",
+    "language": "zh",
+    "translation": "The AN/SSQ-53D entered service in 1991 and replaced the 53B."
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+    "quote": "sonobuoy life of one-half, one, two, four, or eight hours, and hydrophone depth of 90, 400, or 1000 feet.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-53.htm",
+    "quote": "This modification represents a significant improvement of the AN/SSQ-53B, with a lower acoustic cut-off frequency 5 Hz reduced from 10 Hz.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/53D-US.pdf",
+    "quote": "Weight 21 lbs / 9.5 kg",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-53E": {
+  "family": "SSQ-53",
+  "nation": "US",
+  "designation": "AN/SSQ-53E",
+  "service_year": 1998,
+  "end_year": null,
+  "what_differs": "53D plus CFS (UHF commands), Constant Shallow Omni at 45 ft (13.7 m), AGC and an extra 200-ft depth (90/200/400/1,000 ft). ECP FY97; FY97 contracts April-May 1997, first deliveries Sept 1998 (Hermes) to Jan 1999. The court record's 'SSQ-53E' deliveries from Dec 1992 conflict with the budget and are not used.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+    "quote": "The Engineering Change Proposal (ECP) was developed in FY97 and incorporates: (1) a Constant Shallow Omni (CSO) hydrophone, (2) Command Function Select (CFS)",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+    "quote": "FY97 contracts were awarded to Hermes (17,843), Sparton (6,556) and Raytheon (3,717) for a total quantity of 28,116 AN/SSQ-53E's.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+    "quote": "AN/SSQ-53 w/SLC 17,843 $380.83 NSWC CRANE 10/96 C/FFP HERMES, CAN 4/97 ***9/98",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+    "quote": "1997 年,53E在53D 的基础上增加1只固定浅水深度的全向水听器,定深4 档,增加 AGC 功能和 CFS 功能。",
+    "language": "zh",
+    "translation": "In 1997 the 53E added one fixed shallow-depth omni hydrophone to the 53D, four depth settings, and AGC and CFS functions."
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+    "quote": "The CSO is an omnidirectional hydrophone positioned at a depth setting of 45 feet.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+    "quote": "Also, the AN/SSQ-53E includes an additional 200 feet EFS depth setting.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "the SSQ-53E infringing sonobuoy delivery market was a two party (Magnavox and Hermes) market with the infringing period being from approximately December 1992",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-53F": {
+  "family": "SSQ-53",
+  "nation": "US",
+  "designation": "AN/SSQ-53F",
+  "service_year": 2000,
+  "end_year": null,
+  "what_differs": "53E plus a calibrated omni (5-20 kHz) taking over the SSQ-57 role. FY00 contract (FY2002 budget); Chinese review: 2000. Ultra 2026 sheet: 21 lb / 9.5 kg, depths 90/200/400/1,000 ft, life 0.5-8 h (the 2021 Ultra card listed 8.2 kg).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.globalsecurity.org/military/library/budget/fy2002/navy/opnba3_fy02pb.pdf",
+    "quote": "A new configuration combining the functions of the AN/SSQ-53 and AN/SSQ-57 was procured (AN/SSQ-53F).",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+    "quote": "2000 年,53F 在53E 的基础上又增加了1 只已校准的声压水听器",
+    "language": "zh",
+    "translation": "In 2000 the 53F added a calibrated pressure hydrophone to the 53E."
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "the calibrated omnidirectional AN/SSQ-57 was merged with DIFAR in the AN/SSQ-53F.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/53F-US.pdf",
+    "quote": "Weight 21 lbs / 9.5 kg",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/53F-US.pdf",
+    "quote": "D1: 90 ft / 27 meters D2: 200 ft / 61 meters D3: 400 ft / 122 meters D4: 1000 ft / 305 meters",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/53F-US.pdf",
+    "quote": "Operating Life 0.5, 1.0, 2.0, 4.0, or 8.0 hours",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://govtribe.com/file/government-file/n0042111r0022-key-performance-parameters-dot-docx",
+    "quote": "The Q-53F has a maximum RF transmitting life of 8 hours and 24 minutes.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-53G": {
+  "family": "SSQ-53",
+  "nation": "US",
+  "designation": "AN/SSQ-53G",
+  "service_year": 2017,
+  "end_year": null,
+  "what_differs": "Adds GPS position reporting and a 40-kHz extended calibrated omni (XCO). First order April 2015 (P-8A Increment 2 training buoys); first production delivery order April 2017 (USAspending, per the input catalog). 21 lb / 9.5 kg.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+    "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/53G-US.pdf",
+    "quote": "The AN/SSQ-53G has GPS location reporting capabilities following activation to transmit formatted messages",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/53G-US.pdf",
+    "quote": "Weight 21 lbs / 9.5 kg",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-53H": {
+  "family": "SSQ-53",
+  "nation": "US",
+  "designation": "AN/SSQ-53H",
+  "service_year": 2024,
+  "end_year": null,
+  "what_differs": "Newest DIFAR (Ultra: four sensor modes, GPS, 21 lb / 9.5 kg). LRIP awards Sept-Oct 2024; production order June 2025 (input catalog); first deliveries not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://umaritime.com/ultra-maritime-receives-99-million-other-transaction-agreement-from-u-s-navy-for-q53h-sonobuoys",
+    "quote": "for the AN/SSQ-53H Sonobuoy Low Rate Initial Production (LRIP)",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+    "quote": "Weight 21 lbs / 9.5 kg",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/53H-US.pdf",
+    "quote": "This is the recommended DIFAR sonobuoy for international customers flying P-8A and MH-60R aircraft.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-57": {
+  "family": "SSQ-57",
+  "nation": "US",
+  "designation": "AN/SSQ-57",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Holler: the calibrated LOFAR SSQ-57 (10-10,000 Hz, 20-dB pad) was 'introduced in the early 1970s'; the experimental SSQ-57(XN-3) handbook is dated 1969 (first test year, no later than). No exact service year found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "The AN/SSQ-57 calibrated LOFAR sonobuoy was introduced in the early 1970s.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "a selectable 20 dB attenuation pad was incorporated into the 10 to 10,000 Hz sonobuoys.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "Handbook Operating Instructions for Sonobuoy AN/SSQ-57(XN-3), NAVAIR 16-30SSQ57-2, 1969.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-57A": {
+  "family": "SSQ-57",
+  "nation": "US",
+  "designation": "AN/SSQ-57A",
+  "service_year": 1977,
+  "end_year": null,
+  "what_differs": "Band 10-20,000 Hz; parachute instead of rotochute; launch to 25,000 ft and 380 kt; CO2 bag float; built on the SSQ-41B platform, max depth 400 ft. XN-5 manual 1973, production manual 1977 (year = no later than).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "The AN/SSQ-57A extended the acoustic frequency band from 10 to 20,000 Hz.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "The maximum launch altitude was increased to 25,000 feet, and the maximum launch speed was increased to 380 knots",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "Tech Manual Operating Inst Sonobuoy AN/SSQ-57A(XN-5), NAVAIR 16-30SSQ57-101, 1973.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "Tech Manual Operating Instructions Sonobuoy AN/SSQ-57A, NAVAIR 16-30SSQ57-100, 1977.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm",
+    "quote": "The Q57A buoy uses the Q41B platform but uses a calibrated hydrophone for audio frequencies in the 10Hz to 20,000Hz range.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm",
+    "quote": "Another difference is the maximum depth for this buoy is 400 feet.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-57B": {
+  "family": "SSQ-57",
+  "nation": "US",
+  "designation": "AN/SSQ-57B",
+  "service_year": 1990,
+  "end_year": 1991,
+  "what_differs": "57A with band extended to 5 Hz-40 kHz and lower low-frequency noise (Sparton); NTSP: 31 preset RF channels, life 1/3/8 h, depth 90 or 400 ft (27.4/121.9 m). Magnavox deliveries about March 1990-June 1992; last order completed 1991 (year = no later than for the variant).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm",
+    "quote": "This variation of the Q57A has extended sonic frequency range (5Hz to 40kHz) and reduced noise at the low end sonic frequencies.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+    "quote": "There is a selectable operating life of one, three, or eight hours and selectable operating depth of 90 or 400 feet.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "the SSQ-57B infringing sonobuoy delivery market was a one party (Magnavox) market with the infringing period being from approximately March 1990 to June 1992",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=433",
+    "quote": "The last order for the SSQ-57B was completed in 1991, and no interest has been shown since that time.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-57M": {
+  "family": "SSQ-57",
+  "nation": "US",
+  "designation": "AN/SSQ-57M",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Moored (anchored) version of the 57A for shallow water 25-120 m deep; life 1, 4 or 12 h. Year not found.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm",
+    "quote": "The buoy is a moored version of the AN/SSQ-57A and utilizes the same omnidirectional hydrophone system.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm",
+    "quote": "Operating life can be set for 1, 4 or 12 hours.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-57 (SP)": {
+  "family": "SSQ-57",
+  "nation": "US",
+  "designation": "AN/SSQ-57 (SP)",
+  "service_year": 1999,
+  "end_year": null,
+  "what_differs": "Navy budget line 'AN/SSQ-57 (SP)': FY99 $2M ECP plus 679 buoys, FY00 2,523 buoys, after a FY98 study to modify SSQ-57s for changing threat signatures. Letter not stated; the role then passed to the 53F calibrated omni.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+    "quote": "The FY 99 program provides for a $2M ECP and for 679 AN/SSQ-57 (SP) Sonobuoys to be competed among qualified manufacturers.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "the calibrated omnidirectional AN/SSQ-57 was merged with DIFAR in the AN/SSQ-53F.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-62": {
+  "family": "SSQ-62",
+  "nation": "US",
+  "designation": "AN/SSQ-62",
+  "service_year": 1980,
+  "end_year": 1983,
+  "what_differs": "Approval for Service Use June 1980 (FAS; Chinese review: approved 1980); Holler: introduced in the late 1970s. Raytheon built the plain SSQ-62 (and 62B) under FY77/FY79/FY81 contracts, with SSQ-62 deliveries running to about January 1983; it grew out of the SSQ-62(XN-2), based on the SSQ-50 CASS. End year = last plain-62 deliveries in the court record.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-62.htm",
+    "quote": "In June 1980 the Navy granted Approval for Service Use (ASU) for two advanced sonobuoys.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "In the late 1970s, the AN/SSQ-62 Directional Command Activated Sonobuoy System (DICASS) was introduced.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+    "quote": "1980 年,美国海军批准了两项先进声呐浮标的研究计划:DICASS 和 VLAD 浮标",
+    "language": "zh",
+    "translation": "In 1980 the US Navy approved two advanced sonobuoy programs: the DICASS and VLAD buoys."
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+    "quote": "DICASS Sonobuoy AN/SSQ-62(XN-2) is a development based on Sonobuoy AN/SSQ-50",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/299/sparton-corporation-v-united-states",
+    "quote": "The Navy procured AN/SSQ-62 and AN/SSQ-62B sonobuoys during the relevant period from Raytheon Corporation (Raytheon) pursuant to three contracts: Nos. N00019-77-C-0224, N00019-79-C-0220, and N00019-81-C-0346.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "the SSQ-62 infringing sonobuoy delivery market was a one party (Raytheon) market with the infringing period being from approximately September 1980 to January 1983",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-62A": {
+  "family": "SSQ-62",
+  "nation": "US",
+  "designation": "AN/SSQ-62A",
+  "service_year": 1981,
+  "end_year": 1993,
+  "what_differs": "Magnavox-built early DICASS, deliveries about Aug 1981-July 1993. Holler shows one deployment figure for the '62/62A', so it deployed like the 62; no spec differences published.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "the SSQ-62A infringing sonobuoy delivery market was a one party (Magnavox) market with the infringing period being from approximately August 1981 to July 1993",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "Figure 62A-1. AN/SSQ-62/62A Deployment.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D1%83%D0%B9",
+    "quote": "AN/SSQ-62 AN/SSQ-62 A AN/SSQ-62 B |1–31",
+    "language": "ru",
+    "translation": "Russian Wikipedia channel table (from a 2002 NPS report): the SSQ-62, 62A and 62B use RF channels 1-31."
+   }
+  ]
+ },
+ "SSQ-62B": {
+  "family": "SSQ-62",
+  "nation": "US",
+  "designation": "AN/SSQ-62B",
+  "service_year": 1981,
+  "end_year": 1993,
+  "what_differs": "Commandable depth change (deploys to 90 ft, then 400 or 1,500 ft on command: 27.4/121.9/457.2 m), sonar on command and scuttle; four preset sonar channels and 31 preset RF channels set at the factory; no EFS. Raytheon about 1981-82, Magnavox about April 1982-Oct 1993.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "was essentially a one party (Raytheon) market with the infringing period being from approximately 1981-82",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "the SSQ-62B infringing sonobuoy delivery market was a one party (Magnavox) market with the infringing period being from approximately April 1982 to October 1993",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+    "quote": "The AN/SSQ-62B DICASS operates on one of four preset sonar channels and one of 31 preset RF channels.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+    "quote": "the AN/SSQ-62B DICASS will initially deploy to a depth of 90 feet.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+    "quote": "Upon receipt of a command signal, the transducer will deploy to a depth of 400 or 1500 feet.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm",
+    "quote": "The three depths that the buoy operates at are 90, 400 and 1500 feet. Although this buoy does not have EFS capabilities",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/AN/SSQ-62",
+    "quote": "При попадании буя в воду излучатель/гидрофон опускается на глубину 27 м. По команде глубину погружения можно увеличить до 120 или 450 м.",
+    "language": "ru",
+    "translation": "On water entry the transducer/hydrophone descends to 27 m; on command the depth can be increased to 120 or 450 m (said of the 62B)."
+   }
+  ]
+ },
+ "SSQ-62C": {
+  "family": "SSQ-62",
+  "nation": "US",
+  "designation": "AN/SSQ-62C",
+  "service_year": 1995,
+  "end_year": null,
+  "what_differs": "EFS with 86 preset sonar/RF channel pairs, 1 W transmitter, deep option to 2,500 ft (depths 90, then 400 and 1,500 or 2,500 ft). Development contracts late 1991 (Magnavox, Sparton), completed 1994, in service 1995 (FI); Magnavox deliveries from about Feb 1992 per the court record (probably development/qualification units).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=433",
+    "quote": "This version completed development in 1994 and entered service in 1995.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=433",
+    "quote": "In late 1991, the Navy awarded two contracts to Magnavox and Sparton to develop the SSQ-62C for the service.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+    "quote": "The AN/SSQ-62C DICASS also operates on one of 86 preset sonar channels.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+    "quote": "Upon receipt of a command signal, the transducer will deploy to a depth of 400 feet or 1500/2500 feet.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "sonobuoy delivery market was a one party (Magnavox) market with the infringing period being from approximately February 1992 to May 1994",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-62D": {
+  "family": "SSQ-62",
+  "nation": "US",
+  "designation": "AN/SSQ-62D",
+  "service_year": 1997,
+  "end_year": null,
+  "what_differs": "Thermal battery instead of lithium; EFS depth families: shallow 50/150/300 ft or deep 90/400/1,500 ft; built on the 62B platform with a 1-W transmitter. FY94 lot: Sparton contract Aug 1996, first delivery May 1997.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+    "quote": "AN/SSQ-62D w/SLC 13,296 $938.69 NSWC CRANE 6/95 C/FFP SPARTON, FL 8/96 5/97",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+    "quote": "The AN/SSQ-62D DICASS has been improved with the replacement of the lithium chemistry battery with a thermal battery.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+    "quote": "If the shallow family is selected, depth settings of 50, 150, or 300 feet are available.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+    "quote": "If the deep family is selected, depth settings of 90, 400, and 1500 are available.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm",
+    "quote": "This buoy utilizes a Q62B platform. EFS has been added with a 1 Watt transmitter.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-62E": {
+  "family": "SSQ-62",
+  "nation": "US",
+  "designation": "AN/SSQ-62E",
+  "service_year": 1999,
+  "end_year": null,
+  "what_differs": "62D plus CFS and all four sonar channels in one buoy. FY98 contracts Feb 1998, first deliveries June (Sparton) and Aug (Raytheon) 1999. Ultra: 36 lb / 16.3 kg, 97 channels, '100 ping seconds / 4 hour minimum'; Navy 2011 KPP: maximum RF transmitting life 1 h 20 min.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+    "quote": "AN/SSQ-62E w/SLC* 21,461 $918.06 NSWC CRANE 10/97 C/FFP RAYTHEON, IN 2/98 * 8/99",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+    "quote": "3,000 $1,448.06 NSWC CRANE 10/97 C/FFP SPARTON, FL 2/98 * 6/99",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+    "quote": "(1) Command Function Select (CFS), and (2) all four sonar channels in one sonobuoy.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62E.pdf",
+    "quote": "The AN/SSQ-62E is a fifth-generation, Directional Command Active Sonobuoy System (DICASS) sonobuoy",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62E.pdf",
+    "quote": "Weight 36 lbs / 16.3 kg",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62E.pdf",
+    "quote": "Operating Life 100 ping seconds / 4 hour minimum",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://govtribe.com/file/government-file/n0042111r0022-key-performance-parameters-dot-docx",
+    "quote": "The Q-62E has a maximum RF transmitting life of 1 hour and 20 minutes.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62E.pdf",
+    "quote": "D1 (Shallow): 50 ft / 15m D2 (Deep): 90 ft / 27m 150 ft / 46m 400 ft / 122m",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-62F": {
+  "family": "SSQ-62",
+  "nation": "US",
+  "designation": "AN/SSQ-62F",
+  "service_year": 2016,
+  "end_year": null,
+  "what_differs": "GPS-capable 62E successor. First order April 2015 (P-8A Increment 2 training buoys); first production delivery order Nov 2016 (input catalog). Ultra 2024/2026 sheets: 36 lb / 16.3 kg; the 2021 Ultra card listed 15.9 kg (35 lb).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+    "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62F.pdf",
+    "quote": "Weight 36 lbs / 16.3 kg",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+    "quote": "AN/SSQ 62F A 15.9kg (35 lb)... USA Monostatic + GPS",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-62G": {
+  "family": "SSQ-62",
+  "nation": "US",
+  "designation": "AN/SSQ-62G",
+  "service_year": 2024,
+  "end_year": null,
+  "what_differs": "Adds a commandable D3 depth of 800 ft (243.8 m) to the 62E/F depth families; 36 lb / 16.3 kg. LRIP contract 29 July 2024; production order Oct 2025 (input catalog).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://umaritime.com/next-generation-sonobuoys-ordered-by-us-navy",
+    "quote": "awarded a Sole Sourced Firm Fixed Priced contract in the amount of $49,000,000.00 for the AN/SSQ-62G Sonobuoy Low Rate Initial Production (LRIP)",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62G.pdf",
+    "quote": "D1 (Shallow): 50 ft / 15m D2 (Deep): 90 ft / 27m *D3: 800 ft / 244m",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62G.pdf",
+    "quote": "Weight 36 lbs / 16.3 kg",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-75": {
+  "family": "SSQ-75",
+  "nation": "US",
+  "designation": "AN/SSQ-75",
+  "service_year": null,
+  "end_year": 1999,
+  "what_differs": "ERAPS never entered full production: engineering development models air-drop tested in FY81, low-rate preproduction only (about 900 by end 1995, about 1,305 by 2001), development terminated 1997, last LRIP contract completed 1999. Forecast International (2001): no variants or upgrades identified. Per ALM's rule for never-fielded weapons, the date is the first test year, 1981.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1388",
+    "quote": "The SSQ-75 Expendable Reliable Acoustic Path Sonobuoy (ERAPS) is an expendable command-activated long-range active sonobuoy.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1388",
+    "quote": "In FY81, air drop tests were conducted on the EDMs",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1388",
+    "quote": "Program development terminated in 1997; initial-low-rate production contract completed in 1999.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1388",
+    "quote": "No variants or upgrades have been identified.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=433",
+    "quote": "Approximately 900 preproduction units will have been produced by the end of 1995.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-77": {
+  "family": "SSQ-77",
+  "nation": "US",
+  "designation": "AN/SSQ-77",
+  "service_year": 1980,
+  "end_year": 1987,
+  "what_differs": "About 2,000 SSQ-77 Service Test Models were bought with FY76 funds for OPEVAL (FY78-79); Approval for Service Use June 1980; Hazeltine's FY80 contract for 615 SSQ-77s, with Hazeltine 'VLAD' deliveries about Sept 1980-May 1987 (court record, listed apart from the 77A). The main production model was the SSQ-77A from 1981.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+    "quote": "The Navy received US$4.8 million in FY76 for the procurement of nearly 2,000 Service Test Models (STMs) of the SSQ-77 for OPEVAL in FY78.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-77.htm",
+    "quote": "In June 1980 the Navy granted Approval for Service Use (ASU) for two advanced sonobuoys.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+    "quote": "In FY80, Hazeltine was awarded a US$3.5 million fixed-price contract to produce 615 SSQ-77s.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "the VLAD infringing sonobuoy delivery market was a one party (Hazeltine) market with the infringing period being from approximately September 1980 to May 1987",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+    "quote": "1980 年,美国海军批准了两项先进声呐浮标的研究计划:DICASS 和 VLAD 浮标",
+    "language": "zh",
+    "translation": "In 1980 the US Navy approved two advanced sonobuoy programs: the DICASS and VLAD buoys."
+   }
+  ]
+ },
+ "SSQ-77A": {
+  "family": "SSQ-77",
+  "nation": "US",
+  "designation": "AN/SSQ-77A",
+  "service_year": 1981,
+  "end_year": 1993,
+  "what_differs": "Production VLAD: 23 lb (10.4 kg); EFS 99 VHF channels, life 4 or 8 h, single classified depth; steerable CZ beam. Magnavox and Sippican deliveries from about Dec 1980, Magnavox and Hermes to about July 1993.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "VLAD was produced as the AN/SSQ-77A in 1981 and improved in the AN/SSQ-77B with additional hydrophones, selectable depths, and selectable beam patterns",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "SSQ-77A infringing sonobuoy delivery market was a two party (Magnavox and Sippican) market ... from approximately December 1980 to June 1987",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+    "quote": "SSQ-77A Weight: 23 lb (10.4 kg)",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm",
+    "quote": "EFS is included for selection of 99 vhf channels, 4 or 8 hour operating life. The buoy operates from a single depth (classified).",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "Technical Manual Operation and Installation Instruction Sonobuoy AN/SSQ-77A, 1982.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-77B": {
+  "family": "SSQ-77",
+  "nation": "US",
+  "designation": "AN/SSQ-77B",
+  "service_year": 1989,
+  "end_year": 1995,
+  "what_differs": "25 lb (11.3 kg); two arrays of eight omni hydrophones; life 1/4/8 h; two depths, 500 and 1,000 ft (152.4/304.8 m) per the NTSP (Sparton: classified); adds the bottom-bounce beam. Magnavox deliveries from about Sept 1989; FI: entered production FY90; about 199,595 built through June 1995.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "the SSQ-77B infringing sonobuoy delivery market was a one party (Magnavox) market with the infringing period being from approximately September 1989 to June 1994",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+    "quote": "FY90 SSQ-77B entered production",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888",
+    "quote": "SSQ-77B Weight: 25 lb (11.3 kg)",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf",
+    "quote": "two operating depths of 500 and 1000 feet, and selectable life settings of one, four, or eight hours.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm",
+    "quote": "There are 3 different operating life selections (1, 4 or 8 hours) and dual depths (classified).",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-77.htm",
+    "quote": "a special purpose sonobuoy based on the AN/SSQ-53 sensor in conjunction with two arrays of eight omni hydrophones each",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-77C": {
+  "family": "SSQ-77",
+  "nation": "US",
+  "designation": "AN/SSQ-77C",
+  "service_year": 2004,
+  "end_year": null,
+  "what_differs": "Earlier ALM research (FY2002 Navy budget) found an FY01 parts-obsolescence redesign and FY02 buys with first delivery planned Jan 2003, probably the 77C but not named so; hobbyist prc68 says it adds RF command function selection. First explicit award March 2004; in the Navy production spec of Oct 2008. Mass and depths not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.fbodaily.com/archive/2004/03-March/11-Mar-2004/FBO-00540479.htm",
+    "quote": "AWARD ... AN/SSQ-77C Sonobuoy | 11-Mar-04",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/7996/en-acan_w8485-247632---an-ssq-36b-bathy-sonbuoys-procurement.pdf",
+    "quote": "Sonobuoys AN/SSQ-53F, 62E, 77C and 101A (PSS) dated 1 October 2008",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://prc68.com/I/Sonobuoy.shtml",
+    "quote": "SSQ-77C ... adds RF command function selection",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-101": {
+  "family": "SSQ-101",
+  "nation": "US",
+  "designation": "AN/SSQ-101",
+  "service_year": 2000,
+  "end_year": null,
+  "what_differs": "Demonstrations 1997-98, Milestone III March 1999; the FY99 production contract (3,764 'AN/SSQ-101', ERAPSCO) was awarded 1/99 with first delivery planned 1/00 (Navy budget, Feb 1999); FY00 contract 2,483. IOC was scheduled for late FY2001. Budgets of 1999-2001 name the buoy plain 'AN/SSQ-101'; the 101A appears by the October 2008 production spec and the 101B from 2015.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-101.htm",
+    "quote": "The AN/SSQ-101 Air Deployable Active Receiver (ADAR) sonobuoy is an A-size, expendable, non-repairable sonobuoy.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1435",
+    "quote": "The first demonstration test was conducted in 1997, followed by a second successful demonstration in 1998.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.globalsecurity.org/military/library/policy/navy/ntsp/bouy.htm",
+    "quote": "successfully achieved Milestone III in March 1999",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+    "quote": "AN/SSQ-101 3,764 $3,908.89 NSWC CRANE 10/98 SS/FFPI ERAPSCO, IN 1/99 1/00",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.globalsecurity.org/military/library/budget/fy2002/navy/opnba3_fy02pb.pdf",
+    "quote": "The FY00 contract has been awarded to Erapsco for a total quantity of 2,483.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.globalsecurity.org/military/library/policy/navy/ntsp/bouy.htm",
+    "quote": "Initial Operating Capability for the ADAR Sonobuoy is scheduled for late Fiscal Year 2001.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-101A": {
+  "family": "SSQ-101",
+  "nation": "US",
+  "designation": "AN/SSQ-101A",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "ADAR with digital signal processing and a Sparton digital compass for bearing (Sparton 2010). In the Navy production spec dated 1 Oct 2008 and bought in 2010-2012 (7,500 in March 2010; 4,999 in Nov 2010). Introduction year not found; 2008 is a no-later-than date.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/7996/en-acan_w8485-247632---an-ssq-36b-bathy-sonbuoys-procurement.pdf",
+    "quote": "Sonobuoys AN/SSQ-53F, 62E, 77C and 101A (PSS) dated 1 October 2008",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.defenseindustrydaily.com/listening-sticks-us-navy-sonobuoy-contracts-02982",
+    "quote": "ERAPSCO in Columbia City, IN received a $34 million firm-fixed-price, indefinite-delivery/ indefinite-quantity contract for 7,500 AN/SSQ-101A sonobuoys.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.sparton.com/news-page/news/sparton-awarded-10-million-adar-sonobuoy-subcontract",
+    "quote": "With digital signal processing and a Sparton Digital Compass for bearing determination, target localization and tracking by Navy Maritime Patrol Aircraft is achieved.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-101B": {
+  "family": "SSQ-101",
+  "nation": "US",
+  "designation": "AN/SSQ-101B",
+  "service_year": 2018,
+  "end_year": null,
+  "what_differs": "Replaces the 101A; 14.1 kg (31 lb); depths 20/50/90/150 m; 47 or 94 RF channels at 5 W; life 4.5-6 h (Ultra card). First buys April 2015 (P-8A Increment 2 training buoys); first production order found March 2018 (FY18); full-rate production FY19-23.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042111d0029-0013",
+    "quote": "delivery of an/SSQ-101B, an/SSQ-62F, and an/SSQ-53G sonobuoys to support the P-8A INC 2",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://govtribe.com/award/federal-contract-award/delivery-order-n0042114d0025-n0001918f2549",
+    "quote": "An/SSQ-101B (FY18) and an/SSQ-125 (FY18) (N0001918F2549) – Delivery Order to Erapsco",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+    "quote": "Multistatic receiver for use with AN/SSQ 125. Replaces SSQ-101A",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+    "quote": "14.1kg (31 lb) 20, 50, 90, 150 47/94 4.5 - 6 5W",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.26defensemaritime.com/products/an-ssq-101b",
+    "quote": "14.1 kg (31 lbs)",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-101C": {
+  "family": "SSQ-101",
+  "nation": "US",
+  "designation": "AN/SSQ-101C",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Named with the AN/SSQ-125B for RAAF P-8A Increment 3 Block 2 (Swiss aviation news, 2026). No US source or details found.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://www.avianews.ch/post/les-p-8a-australiens-au-complet",
+    "quote": "bouées acoustiques AN/SSQ-101C et AN/SSQ-125B",
+    "language": "fr",
+    "translation": "AN/SSQ-101C and AN/SSQ-125B sonobuoys (RAAF P-8A, Increment 3 Block 2 context)."
+   }
+  ]
+ },
+ "SSQ-125": {
+  "family": "SSQ-125",
+  "nation": "US",
+  "designation": "AN/SSQ-125",
+  "service_year": 2015,
+  "end_year": null,
+  "what_differs": "Coherent multistatic source for the MAC system: operational test events on P-3C in spring 2012, IOT&E completed Oct 2013, MAC Phase 1 fielded 2015 (DOT&E). Production buys of 'SSQ-125' from at least March 2015 (FI). The FY2011 first buy and April 2012 first delivery in the input catalog were not re-checked here (no quote).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.dote.osd.mil/Portals/97/pub/reports/FY2013/navy/2013macsystem.pdf?ver=2019-08-22-111215-643",
+    "quote": "in the deep-water operating area off the coast of Jacksonville, Florida, in the spring of 2012",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.dote.osd.mil/Portals/97/pub/reports/FY2013/navy/2013macsystem.pdf?ver=2019-08-22-111215-643",
+    "quote": "Multi-Static Active Coherent (MAC) system on P-3C aircraft in October 2013",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.dote.osd.mil/Portals/97/pub/reports/FY2020/navy/2020mac.pdf?ver=7FCvfkAoPPFQjti0Dh-uCA%3D%3D",
+    "quote": "Since fielding the MAC Phase 1 system in 2015",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1435",
+    "quote": "3/9/15 20.4 N00421-14-D-0025 PROCUREMENT OF UP TO 5,000 SSQ-125 SONOBUOYS. AWARDED TO ERAPSCO.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-125A": {
+  "family": "SSQ-125",
+  "nation": "US",
+  "designation": "AN/SSQ-125A",
+  "service_year": 2018,
+  "end_year": null,
+  "what_differs": "'SSQ-125A series' bought from Dec 2018 (up to 18,000, ERAPSCO); second source Lockheed Martin in the FY24-26 plan. Differences from the 125 not published; the input notes a Sparton qualification in 2022. Year = first contract found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1435",
+    "quote": "12/20/18 220.8 N00019-D0-0-12 PROCUREMENT OF UP TO 18,000 SSQ-125A SERIES SONOBUOYS. AWARDED TO ERAPSCO.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://sam.gov/opp/340c5fe4b945a4ab6d065895139088ba/view",
+    "quote": "AN/SSQ-125A (190 PVV, 8,400 LQP, 18,000 Max Qty per year)",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-125B": {
+  "family": "SSQ-125",
+  "nation": "US",
+  "designation": "AN/SSQ-125B",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Ultra Maritime model: 38 lb (17.2 kg), 97 channels, duty cycle 8.3 % max; tied to P-8A Increment 3 Block 2 by a 2026 Swiss report. Year not found.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-125B.pdf",
+    "quote": "38 lbs / 17.2 kg",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-125B.pdf",
+    "quote": "Duty Cycle 8.3% maximum",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.avianews.ch/post/les-p-8a-australiens-au-complet",
+    "quote": "bouées acoustiques AN/SSQ-101C et AN/SSQ-125B",
+    "language": "fr",
+    "translation": "AN/SSQ-101C and AN/SSQ-125B sonobuoys (RAAF P-8A, Increment 3 Block 2 context)."
+   }
+  ]
+ },
+ "SSQ-125 MODIFIED HIGH DUTY CYCLE": {
+  "family": "SSQ-125",
+  "nation": "US",
+  "designation": "AN/SSQ-125 Modified High Duty Cycle",
+  "service_year": 2024,
+  "end_year": null,
+  "what_differs": "Higher duty-cycle version; Sparton IDIQ for up to 20,000 (2024 per the input notes; the AFCEA article date was not re-checked).",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://www.afcea.org/signal-media/navy-purchases-sonobuoys",
+    "quote": "a maximum of 20,000 AN/SSQ-125 Modified High Duty Cycle Sonobuoys for the Navy",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-36": {
+  "family": "SSQ-36",
+  "nation": "US",
+  "designation": "AN/SSQ-36",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Bathythermograph Transmitting Set to MIL-B-22356 (revision F of Feb 1985 still describes the unlettered buoy, probe to 305 m). In the 1976-era channel table on three fixed channels (12, 14, 16). Sippican 'SSQ-36 BTS' deliveries 1980. Introduction year not found (in use by about 1976).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-B/MIL-B-22356F_24754",
+    "quote": "The BTS is an aircraft launched, expendable, floating device used for detecting thermal gradients in sea water to depths of 305 meters (M).",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-B/MIL-B-22356F_24754",
+    "quote": "MIL-B-22356F, MILITARY SPECIFICATION: BATHYTHERMOGRAPH TRANSMITTING SET, AN/SSQ-36 (20 FEB 1985)",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://prc68.com/I/Sonobuoy.shtml",
+    "quote": "This is the time frame of NAVAIR 28-SSQ-500-1 (1976). ... 36 ... 12, 14, 16",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.courtlistener.com/docket/17269820/318/sparton-corporation-v-united-states",
+    "quote": "the SSQ-36BTS infringing sonobuoy delivery market was a one party (Sippican) market with the infringing period being from approximately August 1980 to December 1980",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-36 (2,000-FT MODEL)": {
+  "family": "SSQ-36",
+  "nation": "US",
+  "designation": "AN/SSQ-36 (2,000-ft model)",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "FAS/NTSP list probe depths of 1,000, 2,000 or 2,625 ft 'depending upon the sonobuoy selected'; the 2,000-ft model's designation (possibly an SSQ-36A) was not found.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-ssq-36.htm",
+    "quote": "The thermistor temperature probe will descend to 1000, 2000, or 2625 feet, depending upon the sonobuoy selected.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-36B": {
+  "family": "SSQ-36",
+  "nation": "US",
+  "designation": "AN/SSQ-36B",
+  "service_year": 1994,
+  "end_year": null,
+  "what_differs": "EXBT: probe to 2,625 ft (800 m) in about 12 min, 99 selectable channels, 0.25 W; 17 lb (7.7 kg) per Ultra (Sparton 2024 sheet: 8.53 kg; KPP: 11-20 lb). Bought from Hermes and Sparton in the FY94 lot (deliveries 1997-99 after a reprocurement); 1994 = contract year, not first delivery.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+    "quote": "AN/SSQ-36B HERMES, CANADA* 0.25 12 12 K AN/SSQ-36B SPARTON, FL",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.secnav.navy.mil/fmc/fmb/Documents/00pres/proc/opn_ba_3_BOOK.pdf",
+    "quote": "FY 94 AN/SSQ-36 w/SLC 3,300 238.40 NSWC CRANE C/FFP HERMES, CANADA",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "http://web.archive.org/web/19981206101342/http://www.sparton.com:80/buoys.htm",
+    "quote": "This buoy has an operating time of approximately 12 minutes at which time it is at a depth of 800 meters.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-36B-EXBT-Sonobuoy-Feb-2024.pdf",
+    "quote": "Weight 17 lbs / 7.7 kg",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://govtribe.com/file/government-file/n0042111r0022-key-performance-parameters-dot-docx",
+    "quote": "AN/SSQ-36B: This sonobuoy shall weigh between 11 and 20 pounds.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-2": {
+  "family": "SSQ-2",
+  "nation": "US",
+  "designation": "AN/SSQ-2",
+  "service_year": 1950,
+  "end_year": null,
+  "what_differs": "First deployed 1950 (Newport Paper 16; ru.wikipedia agrees); the first acceptable AN/SSQ-2 (XN-2) was delivered in 1951 (Holler). MIL-S-5095 'Sonobuoy, Listening AN/SSQ-2()' covers the whole series, so the bare name also works as the family name.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.usni.org/sites/default/files/inline-files/newportpaper16.pdf",
+    "quote": "the omnidirectional SSQ-2, which first deployed in 1950, but which suffered through serious reliability problems for several years",
+    "language": "en"
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "The first acceptable AN/SSQ-2 (XN-2) sonobuoy was delivered in 1951",
+    "language": "en"
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/AN/SSQ-2",
+    "quote": "поступивший на вооружение ВМС США в 1950 году",
+    "language": "ru",
+    "translation": "which entered US Navy service in 1950"
+   },
+   {
+    "url": "https://underwatersoundequipment.emilspec.com/",
+    "quote": "MIL-S-5095 - Sonobuoy, Listening An/Ssq-2()",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-2A": {
+  "family": "SSQ-2",
+  "nation": "US",
+  "designation": "AN/SSQ-2A",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Not described by any source found; the designation is implied only by the SSQ-2B suffix.",
+  "status": "lead",
+  "sources": []
+ },
+ "SSQ-2B": {
+  "family": "SSQ-2",
+  "nation": "US",
+  "designation": "AN/SSQ-2B",
+  "service_year": 1956,
+  "end_year": null,
+  "what_differs": "First mass-produced sonobuoy (Holler). Four-blade rotating cap (rotochute), 40-ft (12.2 m) hydrophone, at least 1.5 h life, 0.25 W FM transmitter 162-174 MHz, X/S-band radar beacon receiver, dye markers and lamps; fleet had to insert batteries (reliability problems). 16-channel system; the 'SSQ-2B Mod 9' was the RCAF Argus buoy for both Jezebel and Julie in 1963. Year conflict: the current jproc page says first produced in quantity 1956 (prc68 also lists SSQ-2B at 1956), but the 2012 copy of the same jproc page said 1951 (ru.wikipedia repeats 1951). Holler's sequence (SSQ-2B existed before BTL's 1954 improvement work) favors the early 1950s.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "the AN/SSQ-2B became the first mass-produced sonobuoy",
+    "language": "en"
+   },
+   {
+    "url": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+    "quote": "The SSQ-2B was first produced in quantity in 1956.",
+    "language": "en"
+   },
+   {
+    "url": "https://web.archive.org/web/20120730162341/http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+    "quote": "The SSQ-2B was first produced in quantity in 1951.",
+    "language": "en"
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/AN/SSQ-2",
+    "quote": "Модификация AN/SSQ-2B производилась начиная с 1951 года",
+    "language": "ru",
+    "translation": "The AN/SSQ-2B modification was produced from 1951 on"
+   },
+   {
+    "url": "https://prc68.com/I/Sonobuoy.shtml",
+    "quote": "SSQ-2B | Julie explosive | 1956",
+    "language": "en"
+   },
+   {
+    "url": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+    "quote": "the SSQ-2B Mod 9 sonobuoy, was used for both JEZEBEL and JULIE systems in the 1963 time frame",
+    "language": "en"
+   },
+   {
+    "url": "http://jproc.ca/rrp/rrp3/argus_equipment_details.html",
+    "quote": "only so far as the 16 sonobuoy channels of the SSQ-2B system would provide",
+    "language": "en"
+   },
+   {
+    "url": "https://archive.org/stream/fire-control-equipment-manuals/Aviation_Electronics_Technician_3_2_djvu.txt",
+    "quote": "Test Set AN/TSM-6 has been made specifically for testing the SSQ-2B listening sonobuoy.",
+    "language": "en"
+   },
+   {
+    "url": "https://archive.org/stream/fire-control-equipment-manuals/Aviation_Electronics_Technician_3_2_djvu.txt",
+    "quote": "The hydrophone, which is a listening device, is connected to one end of a 40-foot cable.",
+    "language": "en"
+   },
+   {
+    "url": "http://jproc.ca/rrp/rrp3/neptune_ssq2.html",
+    "quote": "Hydrophone Depth: Maximum 40 feet.",
+    "language": "en"
+   },
+   {
+    "url": "http://jproc.ca/rrp/rrp3/neptune_ssq2.html",
+    "quote": "Operating Life: At least 1.5 hours in sea water at 0 to 30C",
+    "language": "en"
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/AN/SSQ-2",
+    "quote": "Вес — 7,3 кг",
+    "language": "ru",
+    "translation": "Weight - 7.3 kg (cited to the NavShips 900,116 catalog of 1 Oct 1952)"
+   }
+  ]
+ },
+ "SSQ-2 (XN-8)": {
+  "family": "SSQ-2",
+  "nation": "US",
+  "designation": "AN/SSQ-2 (XN-8)",
+  "service_year": 1956,
+  "end_year": 1960,
+  "what_differs": "Improved SSQ-2B (BTL/Magnavox), delivered 1956: hydrophone preamplifier, compliant mass-terminated suspension, 1 W transmitter with 16 fixed channels, 80-ft (24.4 m) hydrophone, 3-h silver-chloride seawater battery, rotochute. Succeeded by the SSQ-28 (production 1960). XN-8 is an experimental model number; no source gives its production designation.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "Designated the AN/SSQ-2 (XN-8), the sonobuoy was delivered in 1956.",
+    "language": "en"
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "hydrophone depth of 80 feet, a 3-hour life provided by a silver-chloride seawater-activated battery",
+    "language": "en"
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "the AN/SSQ-28 ... the successor to the AN/SSQ-2 (XN-8), began production in 1960",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-23": {
+  "family": "SSQ-23",
+  "nation": "US",
+  "designation": "AN/SSQ-23",
+  "service_year": 1957,
+  "end_year": 1965,
+  "what_differs": "Deployed 1957 as the Julie buoy (Holler, Newport Paper 16); replaced the SSQ-2B in Julie in 1957 (ru.wikipedia); replaced by the SSQ-41 in 1965 (Holler). Lettered SSQ-23A and SSQ-23B followed, so the bare name is both the first model and the family.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "In 1957, the AN/SSQ-23 omnidirectional passive sonobuoy, the first low frequency modern sonobuoy, was deployed and used for Julie.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.usni.org/sites/default/files/inline-files/newportpaper16.pdf",
+    "quote": "The first LF sonobuoy was the omnidirectional SSQ-23 deployed in 1957.",
+    "language": "en"
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/Julie_(%D0%B3%D0%B8%D0%B4%D1%80%D0%BE%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)",
+    "quote": "поступила на вооружение ВМС США в 1956 году со штатным буём AN/SSQ-2B. В 1957 году буй был заменён на AN/SSQ-23",
+    "language": "ru",
+    "translation": "[Julie] entered US Navy service in 1956 with the standard AN/SSQ-2B buoy. In 1957 the buoy was replaced by the AN/SSQ-23"
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "In 1965, the A-size AN/SSQ-41 ... replaced both the AN/SSQ-23 Julie sonobuoy and the AN/SSQ-28 Jezebel sonobuoy",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-23A": {
+  "family": "SSQ-23",
+  "nation": "US",
+  "designation": "AN/SSQ-23A",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Exists: US stock numbers list AN/SSQ-23 and AN/SSQ-23A under the same NSNs (one per RF channel), i.e. interchangeable in supply. Stock data for that NSN: 0.25 W FM transmitter (ch 1 = 162.25 MHz), nondirectional, X/S-band (9400/2880 MHz) radar beacon receiver, water-activated battery installed; makers include Magnavox (CAGE 37695), GE, Motorola, Sparton. Year and differences from the SSQ-23 not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.wbparts.com/rfq/5845-00-543-1863.html",
+    "quote": "NSN 5845-00-543-1863 ANSSQ23, ANSSQ23A, B18703P1",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wbparts.com/rfq/5845-00-543-1863.html",
+    "quote": "FURNISHED W/WATER ACTIVATED BATTERY INSTALLED",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wbparts.com/rfq/5845-00-543-1863.html",
+    "quote": "ELECTROMAGNETIC WAVE RECEIVING FREQUENCY | 2880.0 MEGAHERTZ NOMINAL AND 9400.0 MEGAHERTZ NOMINAL",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-23B": {
+  "family": "SSQ-23",
+  "nation": "US",
+  "designation": "AN/SSQ-23B",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Exists: two military specifications carry its title (MIL-S-19763 and MIL-S-22794 'Sonobuoy AN/SSQ-23B'). No date, specs or differences found. Lead only: MIL-S-22794 is numbered next to MIL-S-22793 (SSQ-41 series) and below MIL-S-22906 (SSQ-38, dated 1 June 1961), which suggests a spec of about 1960-61 (inference, not a source).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://underwatersoundequipment.emilspec.com/",
+    "quote": "MIL-S-19763 - Sonobuoy An/Ssq-23B",
+    "language": "en"
+   },
+   {
+    "url": "https://underwatersoundequipment.emilspec.com/",
+    "quote": "MIL-S-22794 - Sonobuoy An/Ssq-23B",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-23 (XN-8)": {
+  "family": "SSQ-23",
+  "nation": "US",
+  "designation": "AN/SSQ-23 (XN-8)",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Experimental model in the stock system (Magnavox part 708355-2-100). Not a service variant.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.wbparts.com/rfq/5845-00-754-7208.html",
+    "quote": "JOINT ELECTRONICS TYPE DESIGNATION SYSTEM ITEM TYPE NUMBER | AN/SSQ23XN8",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-23 (XN-18)": {
+  "family": "SSQ-23",
+  "nation": "US",
+  "designation": "AN/SSQ-23 (XN-18)",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Experimental model by General Electric (part 224E423G1): 50-2,500 Hz nondirectional, 0.25 W, radar beacon receiver. Not a service variant.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.wbparts.com/rfq/5845-00-839-7949.html",
+    "quote": "UNDERWATER SOUND WAVE RECEIVING FREQUENCY | 50.0 HERTZ MINIMUM AND 2500.0 HERTZ MAXIMUM",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-28": {
+  "family": "SSQ-28",
+  "nation": "US",
+  "designation": "AN/SSQ-28",
+  "service_year": 1960,
+  "end_year": 1965,
+  "what_differs": "Production began 1960 (Holler); replaced by the SSQ-41 in 1965 (Holler). Military specification MIL-S-22485 'Sonobuoy AN/SSQ-28'. The Magnavox operating handbook NAVAIR 16-30SSQ25-15 is dated Nov 1964 (Holler ref. 43; prc68's '19 Nov 1964').",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "the AN/SSQ-28 passive omnidirectional Jezebel-LOFAR sonobuoy, the successor to the AN/SSQ-2 (XN-8), began production in 1960",
+    "language": "en"
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "The AN/SSQ-28 was an A-size sonobuoy weighing 18 to 20 pounds with a piezoelectric ceramic hydrophone at a depth of 95 feet.",
+    "language": "en"
+   },
+   {
+    "url": "https://underwatersoundequipment.emilspec.com/",
+    "quote": "MIL-S-22485 - Sonobuoy An/Ssq-28",
+    "language": "en"
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "Handbook Operation Instructions Sonobuoy AN/SSQ-28, NAVAIR 16-30SSQ25-15, Contract Now 64-0290f, Mfg 37695 (Magnavox), Nov 1964.",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-48": {
+  "family": "SSQ-48",
+  "nation": "US",
+  "designation": "AN/SSQ-48",
+  "service_year": 1965,
+  "end_year": null,
+  "what_differs": "Holler: developed in the early 1960s as the SSQ-28 successor, with an operating handbook (NAVWEPS 16-30SSQ25-2) dated 1965; replaced by the single-hydrophone SSQ-41B. 1965 is the handbook year, not a proven first-delivery year. Spec MIL-S-24020 (revision A cancelled by Notice 1 of 26 Feb 1981). Stock records show at least two makers (Magnavox and Sparton) and a 1 W transmitter.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "The AN/SSQ-48, a Jezebel buoy with a 95-foot-deep hydrophone was also developed in the early 1960s as a successor to the AN/SSQ-28",
+    "language": "en"
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "Handbook Operation Instructions Sonobuoy AN/SSQ-48, NAVWEPS 16-30SSQ25-2, 1965.",
+    "language": "en"
+   },
+   {
+    "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-S/MIL-S-24020A_NOTICE-1_3241/",
+    "quote": "MIL-S-24020A (NOTICE 1), MILITARY SPECIFICATION: SONOBUOY AN/SSQ-48 (26-FEB-1981) [NO S/S DOCUMENT]",
+    "language": "en"
+   },
+   {
+    "url": "https://wbparts.com/rfq/5845-00-054-4838.html",
+    "quote": "ELECTROMAGNETIC WAVE TRANSMITTING POWER OUTPUT IN WATTS | 1.000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wbparts.com/rfq/5845-00-952-8453.html",
+    "quote": "100-4012-011 | 82268 | SPARTON CORPORATION DIV SPARTON ELECTRONICS",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-61": {
+  "family": "SSQ-61",
+  "nation": "South Korea",
+  "designation": "AN/SSQ-61",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Real designation, not a typo for SSQ-36. Sippican shipboard bathythermograph set: RO-326B/SSQ-56 recorder plus MX-8577/SSQ-61 through-hull launcher, firing T-4 type XBT probes from surface ships. It followed the 1960s AN/SSQ-56/56A and the AN/SSQ-60; the AN/BQH-7A began replacing it on new surface ships in the 1980s, but the 'AN/SSQ-61/61A Bathythermograph Set' was still a managed Navy program in 2017. Exact first year not found. The ROK Navy list's 'underwater temperature' label fits this shipboard set.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://meteorologytraining.tpub.com/14270/css/14270_51.htm",
+    "quote": "The AN/SSQ-61A bathythermograph system is the latest modification, which consists of an RO-326B/ SSQ-56 or a RO-326C/SSQ-56 bathythermograph data recorder",
+    "language": "en"
+   },
+   {
+    "url": "https://meteorologytraining.tpub.com/14270/css/14270_50.htm",
+    "quote": "In the 1960's, the electronic bathythermograph recorder AN/SSQ-56 system, using expendable bathythermograph probes, was introduced.",
+    "language": "en"
+   },
+   {
+    "url": "http://www.prc68.com/I/Bathythermographs.html",
+    "quote": "SSQ-61 | RO-326B | Minor mechanical and electrical changes. Added power switch and servo muting. | MX-8577",
+    "language": "en"
+   },
+   {
+    "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/e24f0230-b500-40f4-8bd8-0d5af8783b69/content",
+    "quote": "The AN/SSQ-61 recorder was replaced with the AN/BQH-7 (Submarine) Recording System in 1978 and with the AN/BQH-7A (Surface Ship) Recording System in 1980.",
+    "language": "en"
+   },
+   {
+    "url": "https://govtribe.com/file/government-file/n6660415r3315-iws5b-surface-ship-usw-combat-systems-configuration-management-plan-dot-pdf",
+    "quote": "AN/SSQ-61/61A Bathythermograph Set",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-61A": {
+  "family": "SSQ-61",
+  "nation": "South Korea",
+  "designation": "AN/SSQ-61A",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Latest modification of the shipboard set: RO-326B or RO-326C recorder (the C adds an output to a remote recorder or acoustic data processor) with the MX-8577/SSQ-61 through-hull launcher. Year not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://meteorologytraining.tpub.com/14270/css/14270_51.htm",
+    "quote": "The \"C\" model recorder has an additional output circuit that allows for a direct connection to a remote recorder or an onboard acoustic data processor.",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-530": {
+  "family": "SSQ-530",
+  "nation": "Canada",
+  "designation": "AN/SSQ-530",
+  "service_year": null,
+  "end_year": 1992,
+  "what_differs": "Canadian 31-channel A-size DIFAR built by Sparton of Canada (London, Ontario); used by the Canadian forces until replaced by the SSQ-53D(2) in 1992 (Military Periscope historical record). First year not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.militaryperiscope.com/weapons/sensorselectronics/sonobuoys/anssq-530/overview",
+    "quote": "The AN/SSQ-530 was a 31-channel DIFAR buoy similar to the SSQ-31B sonobuoy.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.militaryperiscope.com/weapons/sensorselectronics/sonobuoys/anssq-530/overview",
+    "quote": "It was used by the Canadian navy until replaced by the SSQ-53D(2) in 1992.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.militaryperiscope.com/weapons/sensorselectronics/sonobuoys/anssq-530/overview",
+    "quote": "Sparton of Canada Ltd., London, Ontario, Canada",
+    "language": "en"
+   },
+   {
+    "url": "https://www.militaryperiscope.com/weapons/sensorselectronics/sonobuoys/anssq-530/overview",
+    "quote": "WEIGHT 23 lb (10.2 kg) ... Operational life 1 or 4 hrs (selectable)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.militaryperiscope.com/weapons/sensorselectronics/sonobuoys/anssq-530/overview",
+    "quote": "Operating depth 100, 400 or 1,000 ft (30, 122 or 305 m)",
+    "language": "en"
+   },
+   {
+    "url": "http://jproc.ca/rrp/rrp3/cp140_electronics.html",
+    "quote": "An \"A\" size, 31 channel Jezebel Sonobuoy with Directional LOFAR (DIFAR) capability. Made by Sparton.",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-536G": {
+  "family": "SSQ-536",
+  "nation": "Canada",
+  "designation": "AN/SSQ-536G",
+  "service_year": 1999,
+  "end_year": null,
+  "what_differs": "Ultra: designed for Canada's helicopter program and qualified in 1999. Conflict: DND's Sea King history (English and French editions) says the G-size Q-553G and Q536 went into production in the early 1980s. Either the 1980s Q536 is an earlier design that the 1999-qualified 536G replaced, or one source is wrong; no source names a separate earlier model.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-536G-Bathythermograph-Buoy-Feb-2024.pdf",
+    "quote": "The SSQ-536G was originally designed for Canada's helicopter program and was qualified in 1999.",
+    "language": "en"
+   },
+   {
+    "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-eng.pdf",
+    "quote": "In Canada, the G-size Q-553G DIFAR and Q536 sonobuoys were specifically developed for Canadian helicopter use. They went into production in the early 1980s",
+    "language": "en"
+   },
+   {
+    "url": "https://publications.gc.ca/collections/collection_2015/mdn-dnd/D4-7-5-2015-fra.pdf",
+    "quote": "les bouées acoustiques DIFAR Q-553G taille G et Q536 ... Leur production commence au début des années 1980",
+    "language": "fr",
+    "translation": "the G-size Q-553G and Q536 DIFAR sonobuoys ... Their production begins in the early 1980s"
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-536G-Bathythermograph-Buoy-Feb-2024.pdf",
+    "quote": "Mass: 4.0 kg (8.81 lbs)",
+    "language": "en"
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-536G-Bathythermograph-Buoy-Feb-2024.pdf",
+    "quote": "Operation Depth: Continuous 0 to 800 m ... Operating Life: 12 minutes maximum",
+    "language": "en"
+   },
+   {
+    "url": "http://jproc.ca/rrp/rrp3/cp140_electronics.html",
+    "quote": "AN/SSQ-536G | Bathythermograph",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-565": {
+  "family": "SSQ-565",
+  "nation": "Canada",
+  "designation": "AN/SSQ-565",
+  "service_year": 2007,
+  "end_year": null,
+  "what_differs": "Production began in Halifax in 2007 (Ultra company history); 2007 is a production year, not a proven Canadian service date. Canadian-specification buoy ('A-CASS'), Canadian NATO stock number (5845-20-...).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.ultra.group/our-global-footprint/100-years-of-ultra",
+    "quote": "In 2007, production of 573 and 565 sonobuoys begins in Halifax, Nova Scotia, marking Canada's entry into multi static expendable capability.",
+    "language": "en"
+   },
+   {
+    "url": "https://umaritime.com/sonobuoys",
+    "quote": "Canadian Spec Buoys | Q-53D(3) Q-553G(B) Q-573 Q-536G Q-565",
+    "language": "en"
+   },
+   {
+    "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+    "quote": "A-CASS AN/SSQ 565 A 14.4kg 31.8 lb) 30, 60, 120, 250 97* 8hr/200 pingsec 1W CAN",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ultra.group/media/2663/anssq-565-datasheet_final.pdf",
+    "quote": "NATO STOCK NUMBER SSQ-565: 5845-20-003-7763",
+    "language": "en"
+   },
+   {
+    "url": "https://jkimst.org/journal/view.php?number=1911",
+    "quote": "미국 Sparton사의 AN/SSQ-62F(GPS)와 영국 Ultra사의 AN/SSQ-565가 세계 최고 성능의 저주파 능동형 소노부이로 평가되고 있으며",
+    "language": "ko",
+    "translation": "Sparton's AN/SSQ-62F (GPS) and Ultra's AN/SSQ-565 are rated the best-performing low-frequency active sonobuoys in the world"
+   }
+  ]
+ },
+ "SSQ-573": {
+  "family": "SSQ-573",
+  "nation": "Canada",
+  "designation": "AN/SSQ-573",
+  "service_year": 2007,
+  "end_year": null,
+  "what_differs": "Production began in Halifax in 2007 (Ultra company history), together with the SSQ-565; first Canadian service date not published. SSQ-53D(3) sensor with all-digital electronics: analog DIFAR, LFA receive (matched to the SSQ-565) and digital high-dynamic-range modes, GPS.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.ultra.group/our-global-footprint/100-years-of-ultra",
+    "quote": "In 2007, production of 573 and 565 sonobuoys begins in Halifax, Nova Scotia, marking Canada's entry into multi static expendable capability.",
+    "language": "en"
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/573.pdf",
+    "quote": "combines the proven passive acoustic performance of the SSQ-53D(3) DIFAR sonobuoy with an all-digital electronics design",
+    "language": "en"
+   },
+   {
+    "url": "https://umaritime.com/sonobuoys",
+    "quote": "Canadian Spec Buoys | Q-53D(3) Q-553G(B) Q-573 Q-536G Q-565",
+    "language": "en"
+   },
+   {
+    "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+    "quote": "Multi-Mode AN/SSQ 573 A 7.1kg (15.6 lb) 30, 60, 120, 300 97* 0.5, 1, 2, 4, 8 1W CAN",
+    "language": "en"
+   },
+   {
+    "url": "https://jkimst.org/journal/view.php?number=1911",
+    "quote": "수동 소노부이 / AN/SSQ-573 ... 제작사 (국가) ... UEMS (캐나다)",
+    "language": "ko",
+    "translation": "passive sonobuoy AN/SSQ-573 ... maker (country) ... UEMS (Canada)"
+   }
+  ]
+ },
+ "CRT-1": {
+  "family": "CRT-1",
+  "nation": "US",
+  "designation": "AN/CRT-1",
+  "service_year": 1942,
+  "end_year": null,
+  "what_differs": "First operational US sonobuoy, issued June 1942 (Holler); operations began August 1942 (uboat.net). prc68 says March 1942, but that was the blimp K-5 trial with RCA buoys. Superseded by the CRT-1A (ordered in quantity by 1944).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "In June 1942, the first operational passive broadband AN/CRT-1 sonobuoy, shown in Fig. 2, was issued.",
+    "language": "en"
+   },
+   {
+    "url": "https://uboat.net/allies/technical/sonobuoys.htm",
+    "quote": "The first operational sonobuoy was the AN/CRT-1 first ordered in June 1942. Operational use began in August of that year.",
+    "language": "en"
+   },
+   {
+    "url": "https://jkimst.org/journal/view.php?number=1911",
+    "quote": "1942년 최초의 수동 음탐부표(AN/CRT-1)가 개발된지 약 20년이 경과된 1961년 최초의 능동 소노부이(AN/SSQ-15)가 개발되었고",
+    "language": "ko",
+    "translation": "about 20 years after the first passive sonobuoy (AN/CRT-1) was developed in 1942, the first active sonobuoy (AN/SSQ-15) was developed in 1961"
+   }
+  ]
+ },
+ "CRT-1A": {
+  "family": "CRT-1",
+  "nation": "US",
+  "designation": "AN/CRT-1A",
+  "service_year": 1944,
+  "end_year": null,
+  "what_differs": "Improved 'Expendable Radio SonoBuoy' (ERSB): 100 Hz-10 kHz instead of 300 Hz-8 kHz, lighter (12.7 lb / 5.8 kg), 40 in overall (cable stored inside the shell, 4 in shorter); six color-coded channels, 67.7-71.7 MHz; maintenance handbook dated 1 May 1944. 1944 = the year by which the Navy had ordered 59,700 (first delivery date not found).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "The AN/CRT-1A, an improved version ... had an increased frequency band of 100 Hz to 10 kHz and lighter weight (12.7 pounds).",
+    "language": "en"
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "by 1944, the Navy had ordered 59,700 AN/CRT-1A sonobuoys",
+    "language": "en"
+   },
+   {
+    "url": "https://www.prc68.com/I/CRT-1BSonobuoy.html",
+    "quote": "Handbook of, Maintenance Instructions, for, Radio Transmitting, Equipment AN/CRT-1A CONFIDENTIAL 1 May 1944",
+    "language": "en"
+   },
+   {
+    "url": "https://prc68.com/I/Sonobuoy.shtml",
+    "quote": "AN/CRT-1A | 6 channels | 1944",
+    "language": "en"
+   }
+  ]
+ },
+ "CRT-1B": {
+  "family": "CRT-1",
+  "nation": "US",
+  "designation": "AN/CRT-1B",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "CRT-1A-based buoy (surviving example still carries MX-211/CRT-1A and M-7/CRT-1A parts) on the adjacent 62.9-66.9 MHz band; Navy equipment description says it was preset to one of twelve frequencies (CRT-1/1A: six); used with the AN/ARR-3B or ARR-16 receivers. Year not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.prc68.com/I/CRT-1BSonobuoy.html",
+    "quote": "The AN/CRT-1 and AN/CRT-1A are preset to operate on one of six frequencies and the AN/CRT-1B is preset to operate on one of twelve frequencies",
+    "language": "en"
+   },
+   {
+    "url": "https://www.prc68.com/I/CRT-1BSonobuoy.html",
+    "quote": "CRT-1B: 62.9 to 66.9 MHz (note this sonobuoy has a RED band)",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-1": {
+  "family": "SSQ-1",
+  "nation": "US",
+  "designation": "AN/SSQ-1",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Post-war restart of the WWII AN/CRT-4 rotating-hydrophone directional buoy. Magnavox began the design in 1954 (B-size, 60 lb, 1-h life, 50-ft hydrophone, 15-17 kHz); 'plagued with continuing problems', so the Navy bought the SSQ-20 instead (Holler). jproc says it failed acceptance tests and was not deployed with the S2F. No service year exists; prc68's 1951/1954 entries are unexplained.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "The AN/CRT-4 directional sonobuoy was restarted as the AN/SSQ-1.",
+    "language": "en"
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "until 1954, when Magnavox began working on the design of a one-hour-life sonobuoy with a 50-foot deep mechanically rotated hydrophone",
+    "language": "en"
+   },
+   {
+    "url": "http://jproc.ca/rrp/rrp3/tracker_exterior_features.html",
+    "quote": "It failed acceptable tests so it wasn't deployed with the S2F",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-1A": {
+  "family": "SSQ-1",
+  "nation": "US",
+  "designation": "AN/SSQ-1A",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Named only in Holler's photo caption beside the SSQ-1; differences and year not given.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "Fig. 7 - AN/SSQ-1 and 1A Sonobuoys Showing the Rotating Directional Hydrophone",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-15": {
+  "family": "SSQ-15",
+  "nation": "US",
+  "designation": "AN/SSQ-15",
+  "service_year": 1961,
+  "end_year": null,
+  "what_differs": "First production active buoy, B-size, range-only CW 26-38 kHz, introduced 1961 (Holler; the 2021 Korean KIMST paper repeats 1961); replaced by the A-size SSQ-47 in the late 1960s (Holler).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "Introduced in 1961, the AN/SSQ-15 was unpopular at first because of its unwieldy size and weight.",
+    "language": "en"
+   },
+   {
+    "url": "https://jkimst.org/journal/view.php?number=1911",
+    "quote": "1961년 최초의 능동 소노부이(AN/SSQ-15)가 개발되었고",
+    "language": "ko",
+    "translation": "in 1961 the first active sonobuoy (AN/SSQ-15) was developed"
+   },
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "The B-size AN/SSQ-15 was replaced in the late 1960s by the lighter A-size AN/SSQ-47 range-only active sonobuoy",
+    "language": "en"
+   },
+   {
+    "url": "https://wbparts.com/rfq/5845-00-577-0028.html",
+    "quote": "NSN 5845-00-577-0028 ANSSQ15, ANSSQ15CH 12, ANSSQ15CH12",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-15A": {
+  "family": "SSQ-15",
+  "nation": "US",
+  "designation": "AN/SSQ-15A",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Sparton-built version (parts 100-2396-2-1 and 100-3850-2-1): 26-38 kHz transmit and receive, nondirectional, 0.25 W VHF (167.5 MHz on this channel), 13 V battery. Year and differences from the SSQ-15 not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.wbparts.com/rfq/5845-00-891-8063.html",
+    "quote": "NSN 5845-00-891-8063 ANSSQ15A, 100-2396-2-1, 100-3850-2-1",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wbparts.com/rfq/5845-00-891-8063.html",
+    "quote": "UNDERWATER SOUND WAVE TRANSMITTING FREQUENCY | 26.0 KILOHERTZ MINIMUM AND 38.0 KILOHERTZ MAXIMUM",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-20": {
+  "family": "SSQ-20",
+  "nation": "US",
+  "designation": "AN/SSQ-20",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "'An Americanized version of the British T-1946 directional sonobuoy', bought as an interim while the SSQ-1 was delayed (Holler, after 1954). prc68 gives conflicting dates (start 1951; 'until 1954'). Still listed as the directional-listening buoy in the ~1961 AQA-1 training film notes (prc68). RCN Trackers carried the British T.1946 itself (jproc).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA597432.pdf",
+    "quote": "the U.S. Navy purchased, in the interim, the AN/SSQ-20, an Americanized version of the British T-1946 directional sonobuoy",
+    "language": "en"
+   },
+   {
+    "url": "https://prc68.com/I/Sonobuoy.shtml",
+    "quote": "works with SSQ-15 Range-only (RO) Echo-ranging, SSQ-20 Directional Listening (DL) or SSQ-2B Non-directional Listening",
+    "language": "en"
+   },
+   {
+    "url": "http://jproc.ca/rrp/rrp3/tracker_exterior_features.html",
+    "quote": "RCN Trackers carried a total of 16 air-dropped T.1946 sonobuoys.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.iwm.org.uk/collections/item/object/1060013591",
+    "quote": "this type uses a rotating hydrophone with a narrow beam to locate a target",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-38": {
+  "family": "SSQ-38",
+  "nation": "US",
+  "designation": "AN/SSQ-38",
+  "service_year": 1964,
+  "end_year": null,
+  "what_differs": "Existence certain: military specification MIL-S-22906 'Sonobuoy AN/SSQ-38 (U)' (prc68 gives 1 June 1961, likely the spec date), cancelled by Notice 1 of 5 Jan 1981. The 1964 service year and '30-day omni LOFAR, 10-6,000 Hz, 31 channels, replaced SSQ-28' come only from the prc68 hobby table: low confidence. Holler does not mention it.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://underwatersoundequipment.emilspec.com/",
+    "quote": "MIL-S-22906 - Sonobuoy An/Ssq-38 (U)",
+    "language": "en"
+   },
+   {
+    "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-S/MIL-S-22906_NOTICE-1_24741/",
+    "quote": "MIL-S-22906 (NOTICE 1), MILITARY SPECIFICATION: SONOBUOY AN/SSQ-38 (U) (05 JAN 1981) [NO S/S DOCUMENT]",
+    "language": "en"
+   },
+   {
+    "url": "https://prc68.com/I/Sonobuoy.shtml",
+    "quote": "SSQ-38 | 30 day omni-directional LOFAR (replaced SSQ-28) 10 to 6,000 Hz 31 chan | 1964 | 1 June 1961",
+    "language": "en"
+   }
+  ]
+ },
+ "SSQ-904": {
+  "family": "SSQ-904",
+  "nation": "UK",
+  "designation": "SSQ-904",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "No lettered SSQ-904 (904A, 904B ...) found in any source searched (Military Periscope, Ultra datasheets and 2021 reference card, NSN lists, Flight archive). Military Periscope describes SSQ-904/905 as F-size buoys with the original Jezebel's characteristics at one-third the length and half the weight; Flight International (26 Nov 1977) advertises the 'new UEL Mini-Jezebel' in the same words, so SSQ-904 is very probably the Mini-Jezebel, but no source states the name and number together. Service year not found; 1977 is only the year it was announced as new.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-904-lofar/overview/",
+    "quote": "The SSQ-904 and SSQ-905 LOFAR ... sonobuoys are F-size sonobuoys that have the same operating characteristics as the original Jezebel, but are one-third as long",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://web.archive.org/web/2016id_/http://www.flightglobal.com/FlightPDFArchive/1977/1977%20-%203595.PDF",
+    "quote": "the new UEL Mini-Jezebel Sonobuoy ... One-third the size and half the weight of conventional sonobuoys",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-906 (PRE-G MODEL, LETTER NOT FOUND)": {
+  "family": "SSQ-906",
+  "nation": "UK",
+  "designation": "SSQ-906 (pre-G model, letter not found)",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Ultra calls today's buoy the 'SSQ-906G variant' and lists 'Variants: SSQ 906G ... SSQ 906H', so SSQ-906 is the family. Military Periscope describes an older 'Ultra SSQ-906 LOFAR' covering 4 Hz-3 kHz (the 906G covers 10 Hz-20 kHz), so a pre-G model existed; its letter, size, mass and year were not found. Letters G and H suggest earlier letters, none found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-906-lofar/overview/",
+    "quote": "The Ultra SSQ-906 LOFAR is an omni-directional passive sonobuoy that covers an acoustic range of 4Hz to 3,000Hz.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/906G.pdf",
+    "quote": "Variants SSQ 906G: High performance, omni-directional SSQ 906H: Shallow water, low salinity variant",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-906 (PRE-G, LETTER UNKNOWN)": {
+  "family": "SSQ-906",
+  "nation": "UK",
+  "designation": "SSQ-906 (pre-G, letter unknown)",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Older analog omni LOFAR, 4 Hz-3 kHz, low self-noise. Size, mass, depths, letter and year not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-906-lofar/overview/",
+    "quote": "covers an acoustic range of 4Hz to 3,000Hz ... The Ultra SSQ-906 is fully compatible with all known processors in production",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.researching.cn/ArticlePdf/m00052/2019/26/8/2019-08-0067.pdf",
+    "quote": "英国 Ultra Electronic 公司的 LOFAR 浮标 SSQ-906,HIDAR 浮标 SSQ-955",
+    "language": "zh",
+    "translation": "the UK Ultra Electronics company's LOFAR buoy SSQ-906, HIDAR buoy SSQ-955 (listed among NATO-standard digital buoys developed after the 1990s)"
+   }
+  ]
+ },
+ "SSQ-906G": {
+  "family": "SSQ-906",
+  "nation": "UK",
+  "designation": "SSQ-906G",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "G-size (419 mm) with the digital in-buoy electronics of the SSQ-955 HIDAR; 10 Hz-20 kHz; 5.6 kg; depths 30/140/300 m; life 1-7 h (datasheet) or 1-6 h (2021 reference card); 99 RF channels; AFS. Introduction year not found; earliest dated records: French DGA order Dec 2015, UK MoD contract HELSME/0001 Annex B (2019).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/906G.pdf",
+    "quote": "SSQ-906G variant ... combines a high-performance, wide frequency band omni-directional sensor with the proven in-buoy digital electronics of the Ultra Maritime SSQ-955 HIDAR sonobuoy",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/906G.pdf",
+    "quote": "Weight: 5.6 kg (12.3 lbs) ... Operating Depth AFS programmable settings: SSQ 906G 30 m 140 m 300 m",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/906G.pdf",
+    "quote": "Operating Life AFS programmable 1 to 7 hours in 1 hour increments (Automatic Scuttle)",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+    "quote": "ANNEX B - SONOBUOY SPECIFICATION & RANGE CRITERIA ... LOFAR SSQ 906G",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://fr.openprocurements.com/buyer/dga-sca/",
+    "quote": "2015-12-17 Fourniture de bouées acoustiques de type OTAN «Lofar SSQ 906g» et «Hidar SSQ 955»",
+    "language": "fr",
+    "translation": "17 Dec 2015: supply of NATO-type sonobuoys 'Lofar SSQ 906g' and 'Hidar SSQ 955' (French DGA, for Atlantique 2 aircraft and ASW helicopters)."
+   }
+  ]
+ },
+ "SSQ-906H": {
+  "family": "SSQ-906",
+  "nation": "UK",
+  "designation": "SSQ-906H",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Shallow-water, low-salinity version of the 906G (fresh water to 3.6% salinity); depths 15/30/60 m; 5.1 kg on the 2021 reference card (the datasheet gives 5.6 kg for both); optional GPS.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/906G.pdf",
+    "quote": "The SSQ-906H variant is designed primarily for shallow water operations close to the shoreline, or in the fresh water run-off environment of river estuaries.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+    "quote": "AN/SSQ 906H G 5.1kg (11.2 lb) 15, 30, 60 99 1, 2, 3, 4, 5, 6 1W GBR Wideband shallow water and low salinity",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-908": {
+  "family": "SSQ-908",
+  "nation": "UK",
+  "designation": "SSQ-908",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Only Ultra's 2021 reference card gives data. No lettered SSQ-908 found. Year and users not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+    "quote": "AN/SSQ 908 2/3A 8.1kg (17.8 lb) 15, 30, 60 99 1, 4, 12 or max 1W GBR Wideband anchored (25 to 120m) and low salinity",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-926": {
+  "family": "SSQ-926",
+  "nation": "UK",
+  "designation": "SSQ-926",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Ultra's ALFEA has no lettered variants in any source. A G-size 'G-ALFEA' exists only as a test item (2 buoys bought in 2022) and has no confirmed SSQ number. First service year not found: it was 'originally targeted at the NIMROD MRA4' (canceled 2010); earliest dated RN use is the 2019 Merlin list (earlier ALM research); a Feb 2025 Merlin order included SSQ-926.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-926-Active-Multi-static-Source-Sonobuoy-ALFEA-Feb-2024.pdf",
+    "quote": "designed specifically for use as a high power, low frequency electro-acoustic source in Multistatic buoy fields",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://fw-mag.com/shownews/476/ultra-maritime-announces-the-progress-of-its-g-size-multistatic-active-receive-sonobuoy-msars-for-the-royal-navy",
+    "quote": "It was originally targeted at the NIMROD MRA4 patrol aircraft.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+    "quote": "ALFEA SSQ 926",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://battle-updates.com/update/contract-news-in-brief-1088",
+    "quote": "Janes understands that the order includes both SSQ-926 Active Low Frequency Electro-Acoustic (ALFEA) and SSQ-955 ... sonobuoys.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "G-ALFEA (SSQ NUMBER NOT CONFIRMED)": {
+  "family": "SSQ-926",
+  "nation": "UK",
+  "designation": "G-ALFEA (SSQ number not confirmed)",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "G-size development of ALFEA; 2 buoys bought for modification, calibration and testing (contract Nov 2022, research program). Possibly the 'AN/SSQ 92X' G-size active buoy 'in development' on the 2021 card (7.8 kg, 20/60/250 m, 1-8 h) - not confirmed.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "http://bidstats.uk/tenders/2022/W45/786563581",
+    "quote": "intends to award a contract to Ultra Electronics Ltd for the purchase, modification, calibration and testing of 2 off G-ALFEA sonobuoys.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf",
+    "quote": "AN/SSQ 92X G 7.8kg (17.2 lb) 20, 60, 250 99 1 - 8 1W GBR G-Size active buoy compatible with HIDAR and variants (in development)",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-937A": {
+  "family": "SSQ-937",
+  "nation": "UK",
+  "designation": "SSQ-937A",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "No unlettered SSQ-937 model is described anywhere; the earliest letter found is 937A (F-size BT), then 937B and 937C (names only), then the current G-size 937D. Years of A-C not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-937/overview/",
+    "quote": "The SSQ-937A is the F-size version of the AN/SSQ-36 bathythermograph (water-temperature profile) sonobuoy",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-937B": {
+  "family": "SSQ-937",
+  "nation": "UK",
+  "designation": "SSQ-937B",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Name only (a section heading on a hobbyist page); no details.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://prc68.com/I/Sonobuoy.shtml",
+    "quote": "SSQ-937B",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-937C": {
+  "family": "SSQ-937",
+  "nation": "UK",
+  "designation": "SSQ-937C",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Name only (hobbyist table: BT); no details.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://prc68.com/I/Sonobuoy.shtml",
+    "quote": "SSQ-937C BT",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-937D": {
+  "family": "SSQ-937",
+  "nation": "UK",
+  "designation": "SSQ-937D",
+  "service_year": 2007,
+  "end_year": null,
+  "what_differs": "G-size (419 mm) Canadian-made BT buoy qualified for the UK MoD, based on the SSQ-536G design (2007); profiles 0-800 m within 10 min; 12 min max life; 4.0 kg (datasheet; 3.9 kg on the 2021 card). 2007 is the design year, not a delivery date.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2024/02/SSQ-536G-Bathythermograph-Buoy-Feb-2024.pdf",
+    "quote": "The SSQ-536G design became the basis for the UK's G-size SSQ-937D in 2007.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/937D.pdf",
+    "quote": "The Ultra Maritime SSQ-937D bathythermograph buoy has been designed, built, and qualified for use by the UK MoD.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://umaritime.com/wp-content/uploads/2026/03/937D.pdf",
+    "quote": "Mass: 4.0 kg (8.81 lbs) ... Operation Depth: Continuous 0 to 800 m ... Operating Life: 12 minutes maximum",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "http://www.wilkoaero.com/uploaded/product/1866/catalog_d7a3f32ff6990d755023ef85754d0a6e0.pdf",
+    "quote": "AN/SSQ-937D BATHYTHERMOGRAPH BUOY 5845-99-497-9138",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8006293-ccb5-43b4-8007-68abf9364ce8",
+    "quote": "Bathy SSQ 937D",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "UNKNOWN (ONLY SSQ-954D FOUND)": {
+  "family": "SSQ-954",
+  "nation": "UK",
+  "designation": "unknown (only SSQ-954D found)",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Military Periscope uses 'SSQ-954' for the G-size miniature DIFAR type and describes the specific SSQ-954D. The letter D implies earlier models, but no 954A/B/C was found in any source. Maker, mass and years not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-954d-difar/overview/",
+    "quote": "The SSQ-954 is a G-size miniature passive DIFAR (direction finding and ranging) sonobuoy.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "SSQ-954D": {
+  "family": "SSQ-954",
+  "nation": "UK",
+  "designation": "SSQ-954D",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "G-size miniature passive DIFAR; depth, life and RF channel can be selected remotely; 'capabilities of the SSQ-904 plus passive echo ranging'.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-954d-difar/overview/",
+    "quote": "The SSQ-954D has the capabilities of the SSQ-904 passive sonobuoy plus passive echo ranging to pinpoint the bearing of the target.",
+    "language": "en",
+    "translation": null
+   },
+   {
+    "url": "https://www.militaryperiscope.com/weapons/electronics/sonobuoys/ssq-954d-difar/overview/",
+    "quote": "The depth, lifespan and radio frequency channel of the sonobuoy can be selected remotely.",
+    "language": "en",
+    "translation": null
+   }
+  ]
+ },
+ "HQS-6": {
+  "family": "HQS-6",
+  "nation": "Japan",
+  "designation": "HQS-6",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "The Kanoya Air Base museum shows HQS-6 and a later HQS-6B side by side, the B changing the rotor retarder to a parachute, so HQS-6 is the first model of a two-model family. Year not found for either (HQS-6 is listed in The March No. 39, 1987).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+    "quote": "ＨＱＳ－６ パッシブタイプソノブイ。ＨＱＳ－３とＨＱＳー４の両方の機能を併せ持つソノブイです。",
+    "language": "ja",
+    "translation": "HQS-6 passive-type sonobuoy: a sonobuoy that combines the functions of both the HQS-3 and the HQS-4."
+   },
+   {
+    "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "海上自衛隊のAN/APR-58ジュリー／AN/AQA-3ジェゼベル用ソノブイ。",
+    "language": "ja",
+    "translation": "JMSDF sonobuoy for the AN/APR-58 Julie / AN/AQA-3 Jezebel gear."
+   }
+  ]
+ },
+ "HQS-6B": {
+  "family": "HQS-6",
+  "nation": "Japan",
+  "designation": "HQS-6B",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Parachute instead of the auto-rotating rotor; sea-surface dye (green marker) deleted. Mass and year not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+    "quote": "ＨＱＳ－６Ｂ パッシブタイプソノブイ。落下方式が自動回転翼からパラシュートに変更され、海面着色剤、グリーンマーカが廃止されました。",
+    "language": "ja",
+    "translation": "HQS-6B passive-type sonobuoy: the descent method was changed from an auto-rotating rotor to a parachute, and the sea dye (green marker) was deleted."
+   }
+  ]
+ },
+ "HQS-7": {
+  "family": "HQS-7",
+  "nation": "Japan",
+  "designation": "HQS-7",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Long-life Jezebel LOFAR buoy. No lettered HQS-7 appears in aobamil, the kc45-jp list (which shows HQS-6, 7, 8, 9 with no letters) or the Kanoya museum. Year not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "HQS-6 HQS-7 HQS-8 HQS-9",
+    "language": "ja",
+    "translation": "The blog's list of passive HQS buoys shows HQS-6 to HQS-9 with no lettered versions."
+   }
+  ]
+ },
+ "HQS-8": {
+  "family": "HQS-8",
+  "nation": "Japan",
+  "designation": "HQS-8",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Long-life Jezebel LOFAR buoy. No lettered HQS-8 appears in aobamil, the kc45-jp list (which shows HQS-6, 7, 8, 9 with no letters) or the Kanoya museum. Year not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "HQS-6 HQS-7 HQS-8 HQS-9",
+    "language": "ja",
+    "translation": "The blog's list of passive HQS buoys shows HQS-6 to HQS-9 with no lettered versions."
+   }
+  ]
+ },
+ "HQS-9": {
+  "family": "HQS-9",
+  "nation": "Japan",
+  "designation": "HQS-9",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Long-life Jezebel LOFAR buoy. No lettered HQS-9 appears in aobamil, the kc45-jp list (which shows HQS-6, 7, 8, 9 with no letters) or the Kanoya museum. Year not found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "HQS-6 HQS-7 HQS-8 HQS-9",
+    "language": "ja",
+    "translation": "The blog's list of passive HQS buoys shows HQS-6 to HQS-9 with no lettered versions."
+   }
+  ]
+ },
+ "HQS-12": {
+  "family": "HQS-12",
+  "nation": "Japan",
+  "designation": "HQS-12",
+  "service_year": 1983,
+  "end_year": null,
+  "what_differs": "Standardized in 1983 and carried on the HSS-2B (aobamil, citing Sekai no Kansen 7/2023); Oki prototype FY1980, tests FY1981, mass production from FY1982 (kc45-jp, citing official histories). No lettered HQS-12 found. Passive, A-size, about 10 kg; LOFAR or DIFAR not stated.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "海上自衛隊のパッシブ・ソノブイ。1983年に制式化され、HSS-2B対潜ヘリに搭載された。",
+    "language": "ja",
+    "translation": "JMSDF passive sonobuoy. Standardized in 1983 and carried on the HSS-2B ASW helicopter."
+   },
+   {
+    "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "沖電気製。55年度試作、56年度試験、57年度量産開始。",
+    "language": "ja",
+    "translation": "Made by Oki. FY1980 prototype, FY1981 tests, FY1982 start of mass production."
+   }
+  ]
+ },
+ "HQS-15": {
+  "family": "HQS-15",
+  "nation": "Japan",
+  "designation": "HQS-15",
+  "service_year": 2011,
+  "end_year": null,
+  "what_differs": "All procurement records found use plain 'HQS-15' (first notice 28 Oct 2011, 100 buoys, Oki, contract 18 Jan 2012; still bought in FY2024). 2011 = first procurement, not a squadron date. The FY2024 plan adds an 'initial cost' lot with a revised spec, which may mean a new sub-version (lead only).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www2.njss.info/offers/view/1535015",
+    "quote": "ソノブイ HQS-15 100EA - 2011年10月28日登録",
+    "language": "ja",
+    "translation": "Sonobuoy HQS-15, 100 each - registered 28 Oct 2011 (awarded to Oki Electric, 18 Jan 2012)."
+   },
+   {
+    "url": "https://orca-oruka.hatenablog.com/entry/2025/09/25/235121",
+    "quote": "HQS-15の調達について、確認できた中でもっとも古いものは2011年10月のものでした",
+    "language": "ja",
+    "translation": "Of the HQS-15 procurements found, the oldest was in October 2011."
+   }
+  ]
+ },
+ "HQS-31": {
+  "family": "HQS-31",
+  "nation": "Japan",
+  "designation": "HQS-31",
+  "service_year": 1973,
+  "end_year": null,
+  "what_differs": "Produced FY1973-FY1977 (about 3,600), followed by HQS-31B and HQS-31C (kc45-jp, citing the Defense Agency central procurement history). service_year = first production year; production end years are in what_differs (ALM sets no buoy end dates).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "防衛庁の中央調達史によると昭和 48 年度から昭和 52 年度まで生産。総生産数約 3,600 本ほど。",
+    "language": "ja",
+    "translation": "Per the Defense Agency central procurement history, produced from FY1973 to FY1977; about 3,600 in total."
+   }
+  ]
+ },
+ "HQS-31B": {
+  "family": "HQS-31",
+  "nation": "Japan",
+  "designation": "HQS-31B",
+  "service_year": 1978,
+  "end_year": null,
+  "what_differs": "Second production model; differences not stated. Produced FY1978-FY1981 (about 4,200).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "防衛庁の中央調達史によると昭和 53 年度から昭和 56 年度まで生産。総生産数約 4,200 本ほど。",
+    "language": "ja",
+    "translation": "Per the central procurement history, produced FY1978-FY1981; about 4,200 in total."
+   }
+  ]
+ },
+ "HQS-31C": {
+  "family": "HQS-31",
+  "nation": "Japan",
+  "designation": "HQS-31C",
+  "service_year": 1980,
+  "end_year": null,
+  "what_differs": "Third production model; differences not stated. Produced FY1980-FY1990 (Heisei 2; the blog writes 1991), about 10,000.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "防衛庁の中央調達史によると昭和 55 年度(1980年)から平成 2 年度(1991年)。総生産数約 10,000 本ほど",
+    "language": "ja",
+    "translation": "Per the central procurement history, from FY1980 to Heisei 2 [FY1990; blog writes 1991]; about 10,000 in total."
+   }
+  ]
+ },
+ "HQS-31CB": {
+  "family": "HQS-31",
+  "nation": "Japan",
+  "designation": "HQS-31CB",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Museum label only (active buoy that emits its own pings); may be a sub-version of 31C or a label error.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+    "quote": "ＨＱＳ－３１ＣＢ アクティブタイプソノブイ。自ら探信音を発するアクティブソナーです。",
+    "language": "ja",
+    "translation": "HQS-31CB active-type sonobuoy: an active sonar that emits its own pings."
+   }
+  ]
+ },
+ "HQS-32": {
+  "family": "HQS-32",
+  "nation": "Japan",
+  "designation": "HQS-32",
+  "service_year": 1983,
+  "end_year": null,
+  "what_differs": "Procured FY1982-FY1986 only (about 3,500; kc45-jp citing the central procurement history), standardized 1983 for the HSS-2B (aobamil). No lettered HQS-32 found. Last procurement FY1986 (end_year left empty: ALM sets no buoy end dates).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "重量17.7kg。使用深度18-457m。作動時間30分または60分。1983年に制式化され、HSS-2B対潜ヘリに搭載された。",
+    "language": "ja",
+    "translation": "Weight 17.7 kg. Depth 18-457 m. Operating time 30 or 60 min. Standardized in 1983 and carried on the HSS-2B ASW helicopter."
+   },
+   {
+    "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "CASSブイ。SSQ-50の同格品。…昭和57年度(1986年)から昭和61年度(1986年)まで調達をしていたようだ。",
+    "language": "ja",
+    "translation": "CASS buoy, SSQ-50 equivalent. Per the central procurement history, procured from Showa 57 [FY1982; the blog misprints 1986] to Showa 61 (FY1986)."
+   }
+  ]
+ },
+ "HQS-33": {
+  "family": "HQS-33",
+  "nation": "Japan",
+  "designation": "HQS-33",
+  "service_year": 1985,
+  "end_year": null,
+  "what_differs": "DICASS procurement began FY1985 (kc45-jp citing the central procurement history); The March No. 39 (1987) lists a plain HQS-33 with its own figures, so the first model was unlettered. Later 33B, 33C and 33D follow.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "DICASSブイ。防衛庁の中央調達史によると昭和60年度(1985年)から調達を始めたようだ。",
+    "language": "ja",
+    "translation": "DICASS buoy. Per the Defense Agency central procurement history, procurement seems to have begun in FY1985."
+   },
+   {
+    "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "＜ＨＱＳ−３３＞：重量16.3kg。パルス連続波またはリニアFM波のアクティブ発振で、作動時間30分。",
+    "language": "ja",
+    "translation": "HQS-33: weight 16.3 kg. Active transmission of pulsed CW or linear FM; operating time 30 min. (Cites The March No. 39.)"
+   }
+  ]
+ },
+ "HQS-33B": {
+  "family": "HQS-33",
+  "nation": "Japan",
+  "designation": "HQS-33B",
+  "service_year": 1999,
+  "end_year": null,
+  "what_differs": "Special transceiver and magnetic compass; modes switched by aircraft command; P-3C fit. 1999 = earliest record (1999 equipment yearbook).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "DICASSブイ。1999年の自衛隊装備年鑑で確認できる。",
+    "language": "ja",
+    "translation": "DICASS buoy; confirmed in the 1999 SDF equipment yearbook."
+   },
+   {
+    "url": "http://usi.kir.jp/CIA/KanoyaAB_Museum/USI_cia_JMSDF.html",
+    "quote": "ＨＱＳ－３３Ｂ アクティブタイプソノブイ。特殊な送受信機と磁気コンパスを備え、哨戒機からの制御によってモードを切り替えることが出来ます。",
+    "language": "ja",
+    "translation": "HQS-33B active-type sonobuoy: has a special transceiver and magnetic compass; its mode can be switched by control from the patrol aircraft."
+   },
+   {
+    "url": "https://aobamil.sakura.ne.jp/mil-dic/P.html",
+    "quote": "ソノブイ・システムはHQS-13Dパッシブ・ダイファー・ソノブイ、HQS-33Bアクティブ・ダイキャス・ソノブイ",
+    "language": "ja",
+    "translation": "[P-3C] The sonobuoy system consists of the HQS-13D passive DIFAR sonobuoy, the HQS-33B active DICASS sonobuoy ..."
+   }
+  ]
+ },
+ "HQS-33C": {
+  "family": "HQS-33",
+  "nation": "Japan",
+  "designation": "HQS-33C",
+  "service_year": 2003,
+  "end_year": null,
+  "what_differs": "Made by NEC; NEC sole-source contracts 26 Feb and 1 Mar 2007 (JPY 2,048 million); P-1 fit. 2003 = earliest record (2003 yearbook).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://ameblo.jp/kc45-jp/entry-12754533368.html",
+    "quote": "DICASSブイ。2003年の自衛隊装備年鑑では既にこれ。",
+    "language": "ja",
+    "translation": "DICASS buoy; already this model in the 2003 SDF equipment yearbook."
+   },
+   {
+    "url": "http://archive.dpj.or.jp/special/yobicyousa_h20/pdf/02/18_06.pdf",
+    "quote": "日本電気（株） H19. 3. 1 ソノブイＨＱＳ－３３Ｃ 2, 048",
+    "language": "ja",
+    "translation": "NEC, 1 Mar 2007, sonobuoy HQS-33C, JPY 2,048 million (FY2006 MoD sole-source list)."
+   },
+   {
+    "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "＜ＨＱＳ−３３Ｃ＞：日本電気製。",
+    "language": "ja",
+    "translation": "HQS-33C: made by NEC."
+   }
+  ]
+ },
+ "HQS-33D": {
+  "family": "HQS-33",
+  "nation": "Japan",
+  "designation": "HQS-33D",
+  "service_year": 2009,
+  "end_year": null,
+  "what_differs": "Made by NEC; procured from Jan 2009 and still in the FY2024 plan (two lots).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www2.njss.info/offers/view/42396",
+    "quote": "ソノブイ(HQS-33D・DICASS用) - 2009年01月21日登録",
+    "language": "ja",
+    "translation": "Sonobuoy (HQS-33D, for DICASS) - registered 21 Jan 2009."
+   },
+   {
+    "url": "https://web.archive.org/web/20240527104552id_/https://www.mod.go.jp/atla/souhon/pdf_choutatsuyotei/05_denon_r06.pdf",
+    "quote": "ダイキャスブイ ＨＱＳ－３３Ｄ 海自 1 R8.5 旧",
+    "language": "ja",
+    "translation": "DICASS buoy HQS-33D, JMSDF, 1 lot, due May 2026 (FY2024 ATLA plan)."
+   },
+   {
+    "url": "https://aobamil.sakura.ne.jp/mil-dic/H.html",
+    "quote": "＜ＨＱＳ−３３Ｄ＞：日本電気製。",
+    "language": "ja",
+    "translation": "HQS-33D: made by NEC."
+   }
+  ]
+ },
+ "RGB-1": {
+  "family": "RGB-1",
+  "nation": "USSR",
+  "designation": "RGB-1",
+  "service_year": 1969,
+  "end_year": null,
+  "what_differs": "Buoy of the Berkut search-and-targeting system, accepted into Soviet Naval Aviation service with the Il-38 on 17 January 1969; RGB-1A is a later improved version.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://www.airwar.ru/enc/sea/il38.html",
+    "quote": "с поисково-прицельной системой \"Беркут\" был принят на вооружение авиации ВМФ 17 января 1969 г.",
+    "language": "ru",
+    "translation": "with the Berkut search-and-targeting system it was accepted into naval aviation service on 17 January 1969"
+   },
+   {
+    "url": "https://military.wikireading.ru/33957",
+    "quote": "Для поиска ПА предназначены три типа различных по назначению буев: пассивные ненаправленные – РГБ-1; пассивные направленные – РГБ-2; пассивно-активные направленные – РГБ-3.",
+    "language": "ru",
+    "translation": "Three buoy types are intended for submarine search: passive non-directional RGB-1, passive directional RGB-2, passive-active directional RGB-3."
+   }
+  ]
+ },
+ "RGB-1A": {
+  "family": "RGB-1",
+  "nation": "USSR",
+  "designation": "RGB-1A",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Improved RGB-1 (difference not described in any source found). 2012 display plate: 15 kg (vs 14), cable 35-70 m, 2.5 h continuous work, 45 min transmitting, scuttles at 3 h, 40 km link, set of 24. Shown with both the Tu-142M3 and the Il-38; a 2025 find off Wales was attributed to RGB-1A by an analyst. Russian Il-38s carry RGB-1A in containers of 18, typically eight containers (Air International 2014).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.airwar.ru/enc/sea/tu142m.html",
+    "quote": "Кроме того, могут применяться буи РГБ-1А, РГБ-2, РГБ-3 системы \"Беркут\".",
+    "language": "ru",
+    "translation": "In addition, the RGB-1A, RGB-2 and RGB-3 buoys of the Berkut system can be used [by Korshun]."
+   },
+   {
+    "url": "https://www.metaljournal.com.ua/tu-142-avia",
+    "quote": "стало возможным применение серийных буев РГБ-1А и РГБ-2 системы “Беркут”, РГБ-16 и 26 системы \"Нашатырь-Нефрит\". Самолет стал называться Ту-142МЗ",
+    "language": "ru",
+    "translation": "it became possible to use serial RGB-1A and RGB-2 buoys of the Berkut system and RGB-16 and 26 of Nashatyr-Nefrit. The aircraft became the Tu-142MZ"
+   },
+   {
+    "url": "https://bulat-dragon.livejournal.com/75551.html",
+    "quote": "РГБ-1А ... длина кабеля = 35-70 м, ... время непрерывной работы = 2,5 ч, время работы на излучение = 45 мин.",
+    "language": "ru",
+    "translation": "RGB-1A ... cable 35-70 m, ... continuous work 2.5 h, transmitting time 45 min (Pacific Fleet aviation exhibition plate, Knevichi, 9 Apr 2012; repost at avsem.livejournal.com/3790.html)"
+   },
+   {
+    "url": "https://bulat-dragon.livejournal.com/75551.html",
+    "quote": "время самоликвидации = 3 ч, дальность связи = 40 км, высота сброса = 200-2000 м, масса = 15 кг",
+    "language": "ru",
+    "translation": "self-scuttling time 3 h, link range 40 km, drop altitude 200-2000 m, mass 15 kg"
+   },
+   {
+    "url": "https://tsn.ua/svit/dayvery-znayshly-rosiyskyy-shpyhunskyy-prystriy-bilia-uzberezzia-velsu-shcho-vidomo-2963771.html",
+    "quote": "підірваний російський гідроакустичний буй РГБ-1А. Це модель, яку зазвичай скидають з патрульних літаків Ту-142М.",
+    "language": "uk",
+    "translation": "a blown-up Russian RGB-1A sonobuoy. This model is usually dropped from Tu-142M patrol aircraft (analyst attribution, BBC via TSN, Nov 2025)."
+   },
+   {
+    "url": "https://aviadejavu.ru/Site/Arts/Art10200.htm",
+    "quote": "An Il-38 from Russian Naval Aviation's Ostrov evaluation and crew conversion centre with 18 RGB-1A sonobuoys beside it. Typically, the airplane takes eight such containers.",
+    "language": "en",
+    "translation": "(Air International, Sept 2014, Butowski, photo caption)"
+   }
+  ]
+ },
+ "RGB-2": {
+  "family": "RGB-2",
+  "nation": "USSR",
+  "designation": "RGB-2",
+  "service_year": 1969,
+  "end_year": null,
+  "what_differs": "Directional buoy of the Berkut system, accepted with the Il-38 on 17 January 1969. Searches for RGB-2A / RGB-2M found nothing; later Soviet directional buoys (RGB-25 etc.) are separate designations.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://www.airwar.ru/enc/sea/il38.html",
+    "quote": "с поисково-прицельной системой \"Беркут\" был принят на вооружение авиации ВМФ 17 января 1969 г.",
+    "language": "ru",
+    "translation": "with the Berkut search-and-targeting system it was accepted into naval aviation service on 17 January 1969"
+   },
+   {
+    "url": "https://military.wikireading.ru/33957",
+    "quote": "Буи РГБ-2 – это первые отечественные пассивные буи направленного действия, впоследствии на их основе разработаны более совершенные устройства аналогичного назначения",
+    "language": "ru",
+    "translation": "The RGB-2 were the first Soviet passive directional buoys; more advanced devices of similar purpose were later developed from them"
+   }
+  ]
+ },
+ "RGB-3": {
+  "family": "RGB-3",
+  "nation": "USSR",
+  "designation": "RGB-3",
+  "service_year": 1969,
+  "end_year": null,
+  "what_differs": "Passive-active buoy of the Berkut system, accepted with the Il-38 on 17 January 1969. No lettered variant found; the Korshun system replaced it with the RGB-55A ranging buoy.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://www.airwar.ru/enc/sea/il38.html",
+    "quote": "с поисково-прицельной системой \"Беркут\" был принят на вооружение авиации ВМФ 17 января 1969 г.",
+    "language": "ru",
+    "translation": "with the Berkut search-and-targeting system it was accepted into naval aviation service on 17 January 1969"
+   },
+   {
+    "url": "https://www.airwar.ru/enc/sea/tu142m.html",
+    "quote": "исключение громоздкого буя РГБ-3 и переход к дальномерному бую РГБ-55А",
+    "language": "ru",
+    "translation": "[Korshun's features include] dropping the bulky RGB-3 buoy and moving to the RGB-55A ranging buoy"
+   }
+  ]
+ },
+ "RGB-15": {
+  "family": "RGB-15",
+  "nation": "USSR",
+  "designation": "RGB-15",
+  "service_year": 1980,
+  "end_year": null,
+  "what_differs": "Search buoy of the Korshun-K system, in service with the Tu-142M (accepted 6 Dec 1980). No lettered RGB-15 found; replacement by the unified RGB-16 was ordered by VPK decision 574-87 (9 Dec 1987).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://www.airwar.ru/enc/sea/tu142m.html",
+    "quote": "6 декабря 1980 г. состоялся приказ Министра обороны о принятии на вооружение самолёта Ту-142М.",
+    "language": "ru",
+    "translation": "On 6 December 1980 the Minister of Defense ordered the Tu-142M accepted into service."
+   },
+   {
+    "url": "http://airwar.ru/enc/sea/tu142m.html",
+    "quote": "необходимо подготовить ТТЗ на замену РГБ-75, РГБ-15 и модернизацию РГБ-25.",
+    "language": "ru",
+    "translation": "[VPK decision 574-87 of 9 Dec 1987:] a specification must be prepared to replace the RGB-75 and RGB-15 and to modernize the RGB-25."
+   }
+  ]
+ },
+ "RGB-16": {
+  "family": "RGB-16",
+  "nation": "USSR",
+  "designation": "RGB-16",
+  "service_year": 1993,
+  "end_year": null,
+  "what_differs": "The original RGB-16 (2-5000 Hz, 64 channels, 9.5 kg) finished flight-sea trials in 1984 and served the Il-38 'Izumrud' upgrade (decided in the 1980s, about 12 aircraft) and the Tu-142MZ 'Zarechye' (production from 1988, complex formally adopted 1993). 1993 is the first formal adoption date found; earlier Izumrud/Tu-142MZ use (1988 or before) is a lead. Later variants carry suffixes -1, -2, M, MK (Russia) and V (Ukraine).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://xn--80aafy5bs.xn--p1ai/aviamuseum/aviatsiya/sssr/morskaya-aviatsiya-2/morskaya-aviatsiya-1950-g-1991-g/patrulnyj-protivolodochnyj-samolet-il-38",
+    "quote": "Работы над буями РГБ-16 велись достаточно долго, их летно-морские испытания завершились еще в 1984 году",
+    "language": "ru",
+    "translation": "Work on the RGB-16 buoys took a long time; their flight-sea trials were completed back in 1984"
+   },
+   {
+    "url": "https://www.globalsecurity.org/military/world/russia/tu-142-var.htm",
+    "quote": "The modernized weapons complex was officially adopted in 1993.",
+    "language": "en",
+    "translation": ""
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-38",
+    "quote": "В 1980-х годах, в связи с моральным старением ППК «Беркут», всё же было решено доработать самолёт под применение новых буёв типа РГБ-16",
+    "language": "ru",
+    "translation": "In the 1980s, as the Berkut system aged, it was decided to modify the aircraft to use the new RGB-16 buoys"
+   },
+   {
+    "url": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/a-n-tupolev/tu-142mz-bear-f-mod-4",
+    "quote": "Produkce letounu typu Tu-142MZ ( Bear F mod.4 ) se rozeběhla v roce 1988.",
+    "language": "cs",
+    "translation": "Production of the Tu-142MZ began in 1988."
+   }
+  ]
+ },
+ "RGB-16-1": {
+  "family": "RGB-16",
+  "nation": "USSR",
+  "designation": "RGB-16-1",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Display plate: 300 m cable, 5 h continuous work, scuttles within 40 h, 10 kg, release speed up to 600 km/h, water entry under 18 m/s, set of 64; also relays the carrier's radar signals.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://bulat-dragon.livejournal.com/75551.html",
+    "quote": "Радиогидроакустический буй РГБ-16-1 ... ТХ: длина кабеля = 300 м, чувствительность гидрофона = 4200-7800 мкВ*Па, время непрерывной работы = 5 ч",
+    "language": "ru",
+    "translation": "RGB-16-1 sonobuoy ... specs: cable 300 m, hydrophone sensitivity 4200-7800 uV/Pa, continuous work 5 h (Pacific Fleet aviation exhibition plate, 9 Apr 2012)"
+   },
+   {
+    "url": "https://bulat-dragon.livejournal.com/75551.html",
+    "quote": "время самоликвидации = не позднее 40 ч, высота сброса = 200-2000 м, масса = 10 кг, скорость сброса с носителя = до 600 км/ч",
+    "language": "ru",
+    "translation": "self-scuttling no later than 40 h, drop altitude 200-2000 m, mass 10 kg, release speed up to 600 km/h"
+   },
+   {
+    "url": "http://kit-dn.ru/index.php?product_id=123&route=product/product",
+    "quote": "РГБ-1А, РГБ-2, РГБ-15, РГБ-16, РГБ-16-1,РГБ-16М, РГБ-16МК, РГБ-27-1, РГБ-25, РГБ-25Б",
+    "language": "ru",
+    "translation": "RGB-1A, RGB-2, RGB-15, RGB-16, RGB-16-1, RGB-16M, RGB-16MK, RGB-27-1, RGB-25, RGB-25B (buoys a vendor's 'Feniks' system can use; vendor page, low weight)"
+   }
+  ]
+ },
+ "RGB-16-2": {
+  "family": "RGB-16",
+  "nation": "USSR",
+  "designation": "RGB-16-2",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Not described; only the designation is listed for the Tu-142MZ.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+    "quote": "радиогидроакустический буи РГБ-16-2, РГБ-25, РГБ-55А",
+    "language": "ru",
+    "translation": "sonobuoys RGB-16-2, RGB-25, RGB-55A [Tu-142MZ armament line]"
+   }
+  ]
+ },
+ "RGB-16M": {
+  "family": "RGB-16",
+  "nation": "USSR",
+  "designation": "RGB-16M",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Modernized RGB-16 (details not published).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://tass.ru/armiya-i-opk/5913575",
+    "quote": "извещает о проведении закрытого аукциона на поставку радиогидроакустических, радиотелеметрических буев РГБ-16М, РГБ-16МК, РТБ-93К",
+    "language": "ru",
+    "translation": "announces a closed auction for the supply of RGB-16M and RGB-16MK sonobuoys and RTB-93K telemetry buoys (TASS, 14 Dec 2018)"
+   }
+  ]
+ },
+ "RGB-16MK": {
+  "family": "RGB-16",
+  "nation": "USSR",
+  "designation": "RGB-16MK",
+  "service_year": 2016,
+  "end_year": null,
+  "what_differs": "Version for the Ka-27M helicopter's Kema radio-sonobuoy system (32 carried, per revistaejercitos in earlier research).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/n-i-kamov/ka-27m",
+    "quote": "instalace hydroakustické stanice typu Kema, která využívá akustické bóje typu RGB-16MK",
+    "language": "cs",
+    "translation": "installation of the Kema hydroacoustic station, which uses RGB-16MK acoustic buoys"
+   },
+   {
+    "url": "https://www.russiadefence.net/t8063-ka-27-29-31-naval-helicopters",
+    "quote": "the new Kema radio sonobuoy system with RGB-16MK buoys",
+    "language": "en",
+    "translation": "(Janes text quoted on the forum, Dec 2016)"
+   },
+   {
+    "url": "https://www.russiadefence.net/t8063-ka-27-29-31-naval-helicopters",
+    "quote": "The first upgraded Ka-27M 'Helix' anti-submarine warfare was delivered to the Russian Navy by KumAPP in mid-December.",
+    "language": "en",
+    "translation": "(forum post dated 20 Dec 2016 quoting Janes)"
+   },
+   {
+    "url": "https://tass.ru/armiya-i-opk/5913575",
+    "quote": "буев РГБ-16М, РГБ-16МК, РТБ-93К",
+    "language": "ru",
+    "translation": "RGB-16M, RGB-16MK, RTB-93K buoys (2018 MoD auction)"
+   }
+  ]
+ },
+ "RGB-16V": {
+  "family": "RGB-16",
+  "nation": "USSR",
+  "designation": "RGB-16V",
+  "service_year": 2019,
+  "end_year": null,
+  "what_differs": "Ukrainian KNII Gidropriborov derivative for the Yatran system: 2-5000 Hz, 20/150/300 m, 24 programmable channels, 4 h relay, 9 +/- 0.5 kg, 120 x 1000 mm. Adopted by the Armed Forces of Ukraine on 6 June 2019 (order No. 297).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.ukrmilitary.com/2018/10/asw-radiohydroacoustic-system-yatran.html",
+    "quote": "РГАС «Ятрань» складається зі пасивних ненаправлених радіогідроакустичних буїв (РГБ-16В)",
+    "language": "uk",
+    "translation": "The Yatran system consists of passive non-directional sonobuoys (RGB-16V)"
+   },
+   {
+    "url": "https://www.ukrmilitary.com/2018/10/asw-radiohydroacoustic-system-yatran.html",
+    "quote": "06 червня 2019 року радіогідроакустична система «Ятрань» прийнята на озброєння Збройних Сил України наказом міністра оборони",
+    "language": "uk",
+    "translation": "On 6 June 2019 the Yatran system was adopted by the Armed Forces of Ukraine by order of the Minister of Defense"
+   },
+   {
+    "url": "https://www.ukrmilitary.com/2018/10/asw-radiohydroacoustic-system-yatran.html",
+    "quote": "Глибина занурення гідроакустичної антени – 20, 150, 300 м ... Час роботи в режимі ретрансляції – 4 год ... Маса – 9 ± 0,5 кг",
+    "language": "uk",
+    "translation": "Antenna depth 20, 150, 300 m ... relay time 4 h ... mass 9 +/- 0.5 kg"
+   }
+  ]
+ },
+ "RGB-25": {
+  "family": "RGB-25",
+  "nation": "USSR",
+  "designation": "RGB-25",
+  "service_year": 1980,
+  "end_year": null,
+  "what_differs": "Directional buoy of the Korshun-K system (Tu-142M accepted 6 Dec 1980). airwar names it 'RGB-25 (RGB-25K)', so RGB-25K is an alternative/variant of the same period; RGB-25 itself was still shown with the Tu-142M3 in 2012 and is listed in airwar's Tu-142MZ armament line. A 1987 VPK decision ordered RGB-25 modernized; RGB-25B appears only on a vendor list.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.airwar.ru/enc/sea/tu142m.html",
+    "quote": "В качестве средств поиска в ППС \"Коршун\" применяются четыре типа буев: РГБ-75, РГБ-15, РГБ-25(РГБ-25К), РГБ-55А.",
+    "language": "ru",
+    "translation": "The Korshun system uses four buoy types: RGB-75, RGB-15, RGB-25 (RGB-25K), RGB-55A."
+   },
+   {
+    "url": "http://www.airwar.ru/enc/sea/tu142m.html",
+    "quote": "6 декабря 1980 г. состоялся приказ Министра обороны о принятии на вооружение самолёта Ту-142М.",
+    "language": "ru",
+    "translation": "On 6 December 1980 the Minister of Defense ordered the Tu-142M accepted into service."
+   }
+  ]
+ },
+ "RGB-25K": {
+  "family": "RGB-25",
+  "nation": "USSR",
+  "designation": "RGB-25K",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Not described in any source found.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://www.airwar.ru/enc/sea/tu142m.html",
+    "quote": "Пассивные направленные буи звукового диапазона частот РГБ-25 (25К) как и буи РГБ-2 системы \"Беркут-95\" измеряют магнитные пеленги",
+    "language": "ru",
+    "translation": "Passive directional audio-band buoys RGB-25 (25K), like the RGB-2 of Berkut-95, measure magnetic bearings"
+   }
+  ]
+ },
+ "RGB-25B": {
+  "family": "RGB-25",
+  "nation": "USSR",
+  "designation": "RGB-25B",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Not described.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "http://kit-dn.ru/index.php?product_id=123&route=product/product",
+    "quote": "РГБ-27-1, РГБ-25, РГБ-25Б, РГБ-27-2, РГБ-48М, РГБ-55А",
+    "language": "ru",
+    "translation": "RGB-27-1, RGB-25, RGB-25B, RGB-27-2, RGB-48M, RGB-55A (vendor list of usable buoys)"
+   },
+   {
+    "url": "http://airwar.ru/enc/sea/tu142m.html",
+    "quote": "необходимо подготовить ТТЗ на замену РГБ-75, РГБ-15 и модернизацию РГБ-25.",
+    "language": "ru",
+    "translation": "a specification must be prepared to replace RGB-75 and RGB-15 and to modernize RGB-25 (VPK decision 574-87, Dec 1987)"
+   }
+  ]
+ },
+ "RGB-26": {
+  "family": "RGB-26",
+  "nation": "USSR",
+  "designation": "RGB-26",
+  "service_year": 1993,
+  "end_year": null,
+  "what_differs": "Low-frequency directional buoy of the Zarechye system (Tu-142MZ). Joint state trials began April 1985, the RGB-26 failed to take bearings, and it was tested in a second stage 13 Nov 1987 - 30 Nov 1988; the complex was formally adopted in 1993. No lettered variant found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://xn--80aafy5bs.xn--p1ai/aviamuseum/aviatsiya/sssr/morskaya-aviatsiya-2/morskaya-aviatsiya-1950-g-1991-g/protivolodochnyj-samolet-tu-142/protivolodochnyj-samolet-tu-142m3",
+    "quote": "Всё получилось как нельзя лучше, но пассивные направленные буи РГБ-26 упорно не измеряли пеленг на объект шума.",
+    "language": "ru",
+    "translation": "Everything went very well, but the passive directional RGB-26 buoys stubbornly would not measure the bearing to the noise source."
+   },
+   {
+    "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+    "quote": "Второй этап испытаний, начатых 13 ноября 1987 г. завершился 30 ноября 1988 г.",
+    "language": "ru",
+    "translation": "The second trial stage, begun 13 November 1987, ended 30 November 1988."
+   },
+   {
+    "url": "https://www.globalsecurity.org/military/world/russia/tu-142-var.htm",
+    "quote": "The modernized weapons complex was officially adopted in 1993.",
+    "language": "en",
+    "translation": ""
+   }
+  ]
+ },
+ "RGB-36": {
+  "family": "RGB-36",
+  "nation": "USSR",
+  "designation": "RGB-36",
+  "service_year": 1993,
+  "end_year": null,
+  "what_differs": "Active directional buoy of the Zarechye system, Tu-142MZ only; tested in the trials begun April 1985 (first stage, which excluded only RGB-26); complex formally adopted 1993. No lettered variant found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.airwar.ru/enc/sea/tu142m3.html",
+    "quote": "активный буй направленного действия РГБ-36, обеспечивающий одновременное определение радиальной скорости ПЛ, дальности и пеленга до неё",
+    "language": "ru",
+    "translation": "the active directional RGB-36 buoy, giving the submarine's radial speed, range and bearing simultaneously"
+   },
+   {
+    "url": "https://www.globalsecurity.org/military/world/russia/tu-142-var.htm",
+    "quote": "The modernized weapons complex was officially adopted in 1993.",
+    "language": "en",
+    "translation": ""
+   }
+  ]
+ },
+ "RGB-41": {
+  "family": "RGB-41",
+  "nation": "Russia",
+  "designation": "RGB-41",
+  "service_year": 2006,
+  "end_year": null,
+  "what_differs": "Passive non-directional buoy of the Novella / Sea Dragon (2SD2) system; Butowski (2000) calls it earlier than RGB-48. No own date found; 2006 is the service entry of the first Indian Il-38SD (system date, not buoy-specific). No lettered variant found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://ruslet.webnode.cz/technika/ruska-technika/letecka-technika/s-v-iljusin/il-38n",
+    "quote": "digitální radio-akustický systém typu 2SD2 spolupracující s pasivními akustickými bójemi typu RGB-41 a RGB-48",
+    "language": "cs",
+    "translation": "digital radio-acoustic system 2SD2 working with passive acoustic buoys RGB-41 and RGB-48"
+   },
+   {
+    "url": "https://www.aviacionline.com/indian-navy-withdraws-its-last-il-38-sea-dragon-maritime-patrol-aircraft-from-service",
+    "quote": "On January 15, 2006, the first modernized Il-38 SD joined the squadron.",
+    "language": "en",
+    "translation": ""
+   }
+  ]
+ },
+ "RGB-48": {
+  "family": "RGB-48",
+  "nation": "Russia",
+  "designation": "RGB-48",
+  "service_year": 2006,
+  "end_year": null,
+  "what_differs": "Passive directional buoy developed by Leninets for Novella / Sea Dragon, shown at Gelendzhik in September 2000; 2006 is the first Il-38SD service entry (system date). RGB-48M appears only on a vendor list.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://aviadejavu.ru/Site/Arts/Art10200.htm",
+    "quote": "New buoys developed by Leninets for the Sea Dragon and Novella systems ... RGB-48 passive directional sonobuoy",
+    "language": "en",
+    "translation": "(Air International, Sept 2014, Butowski, photo caption)"
+   },
+   {
+    "url": "https://www.aviacionline.com/indian-navy-withdraws-its-last-il-38-sea-dragon-maritime-patrol-aircraft-from-service",
+    "quote": "On January 15, 2006, the first modernized Il-38 SD joined the squadron.",
+    "language": "en",
+    "translation": ""
+   }
+  ]
+ },
+ "RGB-48M": {
+  "family": "RGB-48",
+  "nation": "Russia",
+  "designation": "RGB-48M",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Not described.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "http://kit-dn.ru/index.php?product_id=123&route=product/product",
+    "quote": "РГБ-25Б, РГБ-27-2, РГБ-48М, РГБ-55А",
+    "language": "ru",
+    "translation": "RGB-25B, RGB-27-2, RGB-48M, RGB-55A (vendor list of usable buoys)"
+   }
+  ]
+ },
+ "RGB-75": {
+  "family": "RGB-75",
+  "nation": "USSR",
+  "designation": "RGB-75",
+  "service_year": 1980,
+  "end_year": null,
+  "what_differs": "Infrasonic search buoy of the Korshun-K system, in service with the Tu-142M (accepted 6 Dec 1980); replacement by RGB-16 ordered in 1987. No lettered RGB-75 found.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://www.airwar.ru/enc/sea/tu142m.html",
+    "quote": "6 декабря 1980 г. состоялся приказ Министра обороны о принятии на вооружение самолёта Ту-142М.",
+    "language": "ru",
+    "translation": "On 6 December 1980 the Minister of Defense ordered the Tu-142M accepted into service."
+   },
+   {
+    "url": "https://www.airwar.ru/enc/sea/tu142m.html",
+    "quote": "В качестве средств поиска в ППС \"Коршун\" применяются четыре типа буев: РГБ-75, РГБ-15, РГБ-25(РГБ-25К), РГБ-55А.",
+    "language": "ru",
+    "translation": "The Korshun system uses four buoy types: RGB-75, RGB-15, RGB-25 (RGB-25K), RGB-55A."
+   }
+  ]
+ },
+ "UNNAMED FIRST-GENERATION CHINESE PASSIVE OMNI SONOBUOY": {
+  "family": "SKF-1",
+  "nation": "China",
+  "designation": "unnamed first-generation Chinese passive omni sonobuoy",
+  "service_year": 1970,
+  "end_year": null,
+  "what_differs": "Developed in the 1960s by the 705 and 613 institutes for the Qing-6 (Be-6 conversion); the four Qing-6 conversions of 1970 added about 60 sonobuoys and a launcher. An improved version with longer acoustic and radio range was developed in the 1970s for the SH-5 (no date or designation).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://mil.news.sina.com.cn/jssd/2016-07-26/doc-ifxuhukv7504194.shtml?from=wap",
+    "quote": "首先是在1970年挑选状态较好的4架飞机进行了改进……机舱内增加了60个航空声呐浮标及投放机构",
+    "language": "zh",
+    "translation": "First, in 1970, four aircraft in good condition were selected and modified ... 60 airborne sonobuoys and a launching mechanism were added inside the cabin (Qing-6)"
+   },
+   {
+    "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+    "quote": "705所、613所等单位联合研制了第一代国产声呐标浮标、投放架和音响处理系统",
+    "language": "zh",
+    "translation": "the 705 Institute, 613 Institute and others jointly developed the first-generation domestic sonobuoy, launch rack and acoustic processing system"
+   }
+  ]
+ },
+ "FIRST-GENERATION PASSIVE OMNI (DESIGNATION UNPUBLISHED)": {
+  "family": "SKF-1",
+  "nation": "China",
+  "designation": "first-generation passive omni (designation unpublished)",
+  "service_year": 1970,
+  "end_year": null,
+  "what_differs": "Simplest passive omni buoy; several buoys needed to fix a target; operator judged buoy/target status only by lights or sound. Carried by the Qing-6 (about 60).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+    "quote": "只有最简单的被动全向声呐浮标……需要多枚浮标才能确定目标的方位",
+    "language": "zh",
+    "translation": "only the simplest passive omnidirectional sonobuoys ... several buoys were needed to determine the target's bearing"
+   }
+  ]
+ },
+ "IMPROVED FIRST-GENERATION PASSIVE OMNI (DESIGNATION UNPUBLISHED)": {
+  "family": "SKF-1",
+  "nation": "China",
+  "designation": "improved first-generation passive omni (designation unpublished)",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Higher sensitivity, longer working range and longer radio data-link range; better reliability.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+    "quote": "研制成功第一代国产声呐浮标的改进型，它提高了工作距离、增加无线电数据传输距离",
+    "language": "zh",
+    "translation": "successfully developed an improved version of the first-generation domestic sonobuoy, with longer working range and longer radio data-transmission range"
+   }
+  ]
+ },
+ "UNNAMED FIRST CHINESE PASSIVE DIRECTIONAL SONOBUOY": {
+  "family": "SKF-2",
+  "nation": "China",
+  "designation": "unnamed first Chinese passive directional sonobuoy",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Developed for the SH-5 program; 'in the mid-1970s' the passive directional buoy system was successfully developed and began sea trials. Service date unknown (SH-5 in service 1986).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+    "quote": "在70年代中期，国产机载声呐浮标获得第一个重大突破，被动定向浮标系统研制成功，并且开始海试",
+    "language": "zh",
+    "translation": "in the mid-1970s domestic airborne sonobuoys made their first major breakthrough: the passive directional buoy system was successfully developed and began sea trials"
+   }
+  ]
+ },
+ "FIRST PASSIVE DIRECTIONAL BUOY (DESIGNATION UNPUBLISHED)": {
+  "family": "SKF-2",
+  "nation": "China",
+  "designation": "first passive directional buoy (designation unpublished)",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Hydrophone rotating at constant speed plus a magnetic compass with oscillator; the signal peaks when the hydrophone points at the submarine, giving its bearing (an RGB-2-like method, not DIFAR).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+    "quote": "还有带有振荡器的磁罗盘，当匀速旋转的水听器处于潜艇所在的方向时，信号增强，这样就可以获得潜艇的方位",
+    "language": "zh",
+    "translation": "it also has a magnetic compass with an oscillator; when the uniformly rotating hydrophone points toward the submarine the signal strengthens, giving the submarine's bearing"
+   }
+  ]
+ },
+ "UNNAMED REAL COUNTERPART: CHINESE VERTICAL LINE-ARRAY SONOBUOY": {
+  "family": "SKF-12",
+  "nation": "China",
+  "designation": "unnamed real counterpart: Chinese vertical line-array sonobuoy",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "No Chinese or English publication uses 'SKF'; the real buoys of this kind have no published designation or service year.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+    "quote": "国产声呐浮标一直在进行频率上的扩展，先后发展了垂直线阵声呐浮标系统和可收放阵声呐浮标系统",
+    "language": "zh",
+    "translation": "Chinese sonobuoys have kept extending in frequency, successively developing a vertical line-array sonobuoy system and a deployable/retractable-array sonobuoy system (no dates or designations)"
+   }
+  ]
+ },
+ "UNNAMED CHINESE VERTICAL LINE-ARRAY SONOBUOY": {
+  "family": "SKF-12",
+  "nation": "China",
+  "designation": "unnamed Chinese vertical line-array sonobuoy",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Vertical line-array (VLA) passive buoy, per the mod's Chinese text.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+    "quote": "国产声呐浮标一直在进行频率上的扩展，先后发展了垂直线阵声呐浮标系统和可收放阵声呐浮标系统",
+    "language": "zh",
+    "translation": "Chinese sonobuoys have kept extending in frequency, successively developing a vertical line-array sonobuoy system and a deployable/retractable-array sonobuoy system (no dates or designations)"
+   }
+  ]
+ },
+ "UNNAMED REAL COUNTERPART: CHINESE PASSIVE DIRECTIONAL SONOBUOY CARRIED BY THE Y-8Q/KQ-200": {
+  "family": "SKF-14",
+  "nation": "China",
+  "designation": "unnamed real counterpart: Chinese passive directional sonobuoy carried by the Y-8Q/KQ-200",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "No Chinese or English publication uses 'SKF'; the real buoys of this kind have no published designation or service year.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://user.guancha.cn/main/content?id=1335772",
+    "quote": "运-8Q也能搭载被动全向声呐浮标、被动定向声呐浮标，主动定向声呐浮标等，至于具体型号目前还不得而知。",
+    "language": "zh",
+    "translation": "The Y-8Q can also carry passive omnidirectional, passive directional and active directional sonobuoys, whose specific designations are not yet known (2024)."
+   }
+  ]
+ },
+ "UNNAMED CHINESE PASSIVE DIRECTIONAL SONOBUOY CARRIED BY THE Y-8Q/KQ-200": {
+  "family": "SKF-14",
+  "nation": "China",
+  "designation": "unnamed Chinese passive directional sonobuoy carried by the Y-8Q/KQ-200",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Passive directional (DIFAR-type per the mod's own 'fictional designation' text).",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://user.guancha.cn/main/content?id=1335772",
+    "quote": "运-8Q也能搭载被动全向声呐浮标、被动定向声呐浮标，主动定向声呐浮标等，至于具体型号目前还不得而知。",
+    "language": "zh",
+    "translation": "The Y-8Q can also carry passive omnidirectional, passive directional and active directional sonobuoys, whose specific designations are not yet known (2024)."
+   }
+  ]
+ },
+ "UNNAMED REAL COUNTERPART: CHINESE ACTIVE DIRECTIONAL SONOBUOY CARRIED BY THE Y-8Q/KQ-200": {
+  "family": "SKF-15",
+  "nation": "China",
+  "designation": "unnamed real counterpart: Chinese active directional sonobuoy carried by the Y-8Q/KQ-200",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "No Chinese or English publication uses 'SKF'; the real buoys of this kind have no published designation or service year.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://user.guancha.cn/main/content?id=1335772",
+    "quote": "运-8Q也能搭载被动全向声呐浮标、被动定向声呐浮标，主动定向声呐浮标等，至于具体型号目前还不得而知。",
+    "language": "zh",
+    "translation": "The Y-8Q can also carry passive omnidirectional, passive directional and active directional sonobuoys, whose specific designations are not yet known (2024)."
+   },
+   {
+    "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+    "quote": "此后国内相关厂所又研制了主动全向声呐浮标、主动定向声呐浮标",
+    "language": "zh",
+    "translation": "afterwards [after the mid-1970s] domestic plants and institutes developed active omnidirectional and active directional sonobuoys (no dates or designations)"
+   }
+  ]
+ },
+ "UNNAMED CHINESE ACTIVE DIRECTIONAL SONOBUOY CARRIED BY THE Y-8Q/KQ-200": {
+  "family": "SKF-15",
+  "nation": "China",
+  "designation": "unnamed Chinese active directional sonobuoy carried by the Y-8Q/KQ-200",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Active directional (DICASS-type per the mod's English text; its Chinese text says active omni).",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://user.guancha.cn/main/content?id=1335772",
+    "quote": "运-8Q也能搭载被动全向声呐浮标、被动定向声呐浮标，主动定向声呐浮标等，至于具体型号目前还不得而知。",
+    "language": "zh",
+    "translation": "The Y-8Q can also carry passive omnidirectional, passive directional and active directional sonobuoys, whose specific designations are not yet known (2024)."
+   },
+   {
+    "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+    "quote": "此后国内相关厂所又研制了主动全向声呐浮标、主动定向声呐浮标",
+    "language": "zh",
+    "translation": "afterwards [after the mid-1970s] domestic plants and institutes developed active omnidirectional and active directional sonobuoys (no dates or designations)"
+   }
+  ]
+ },
+ "UNNAMED REAL COUNTERPART: PASSIVE DIRECTIONAL BUOY AMONG THE Y-9 ASW AIRCRAFT'S 'FOUR LATEST TYPES'": {
+  "family": "SKF-16",
+  "nation": "China",
+  "designation": "unnamed real counterpart: passive directional buoy among the Y-9 ASW aircraft's 'four latest types'",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "No Chinese or English publication uses 'SKF'; the real buoys of this kind have no published designation or service year.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.thepaper.cn/newsDetail_forward_34652217",
+    "quote": "配套了最新的四型声呐浮标，以及鱼-12鱼雷等探测和打击手段",
+    "language": "zh",
+    "translation": "[the Y-9 ASW aircraft] is fitted with the four latest types of sonobuoys, plus Yu-12 torpedoes and other detection and strike means (PLA Navy spokesman, Airshow China, Dec 2026; buoys unnamed)"
+   }
+  ]
+ },
+ "UNNAMED PASSIVE DIRECTIONAL BUOY AMONG THE Y-9 ASW AIRCRAFT'S 'FOUR LATEST TYPES'": {
+  "family": "SKF-16",
+  "nation": "China",
+  "designation": "unnamed passive directional buoy among the Y-9 ASW aircraft's 'four latest types'",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Passive directional, 'in the 2020s' per the mod.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "https://www.thepaper.cn/newsDetail_forward_34652217",
+    "quote": "配套了最新的四型声呐浮标，以及鱼-12鱼雷等探测和打击手段",
+    "language": "zh",
+    "translation": "[the Y-9 ASW aircraft] is fitted with the four latest types of sonobuoys, plus Yu-12 torpedoes and other detection and strike means (PLA Navy spokesman, Airshow China, Dec 2026; buoys unnamed)"
+   }
+  ]
+ },
+ "UNNAMED REAL COUNTERPART: CHINESE VERTICAL LINE-ARRAY SONOBUOY (POSSIBLY AMONG THE Y-9'S FOUR LATEST TYPES)": {
+  "family": "SKF-18",
+  "nation": "China",
+  "designation": "unnamed real counterpart: Chinese vertical line-array sonobuoy (possibly among the Y-9's four latest types)",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "No Chinese or English publication uses 'SKF'; the real buoys of this kind have no published designation or service year.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+    "quote": "国产声呐浮标一直在进行频率上的扩展，先后发展了垂直线阵声呐浮标系统和可收放阵声呐浮标系统",
+    "language": "zh",
+    "translation": "Chinese sonobuoys have kept extending in frequency, successively developing a vertical line-array sonobuoy system and a deployable/retractable-array sonobuoy system (no dates or designations)"
+   },
+   {
+    "url": "https://www.thepaper.cn/newsDetail_forward_34652217",
+    "quote": "配套了最新的四型声呐浮标，以及鱼-12鱼雷等探测和打击手段",
+    "language": "zh",
+    "translation": "[the Y-9 ASW aircraft] is fitted with the four latest types of sonobuoys, plus Yu-12 torpedoes and other detection and strike means (PLA Navy spokesman, Airshow China, Dec 2026; buoys unnamed)"
+   }
+  ]
+ },
+ "UNNAMED CHINESE VERTICAL LINE-ARRAY SONOBUOY (POSSIBLY AMONG THE Y-9'S FOUR LATEST TYPES)": {
+  "family": "SKF-18",
+  "nation": "China",
+  "designation": "unnamed Chinese vertical line-array sonobuoy (possibly among the Y-9's four latest types)",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Vertical line-array, per the mod's Chinese text.",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+    "quote": "国产声呐浮标一直在进行频率上的扩展，先后发展了垂直线阵声呐浮标系统和可收放阵声呐浮标系统",
+    "language": "zh",
+    "translation": "Chinese sonobuoys have kept extending in frequency, successively developing a vertical line-array sonobuoy system and a deployable/retractable-array sonobuoy system (no dates or designations)"
+   },
+   {
+    "url": "https://www.thepaper.cn/newsDetail_forward_34652217",
+    "quote": "配套了最新的四型声呐浮标，以及鱼-12鱼雷等探测和打击手段",
+    "language": "zh",
+    "translation": "[the Y-9 ASW aircraft] is fitted with the four latest types of sonobuoys, plus Yu-12 torpedoes and other detection and strike means (PLA Navy spokesman, Airshow China, Dec 2026; buoys unnamed)"
+   }
+  ]
+ },
+ "UNNAMED REAL COUNTERPART: CHINESE ACTIVE OMNIDIRECTIONAL SONOBUOY": {
+  "family": "SKF-20",
+  "nation": "China",
+  "designation": "unnamed real counterpart: Chinese active omnidirectional sonobuoy",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "No Chinese or English publication uses 'SKF'; the real buoys of this kind have no published designation or service year.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+    "quote": "此后国内相关厂所又研制了主动全向声呐浮标、主动定向声呐浮标",
+    "language": "zh",
+    "translation": "afterwards [after the mid-1970s] domestic plants and institutes developed active omnidirectional and active directional sonobuoys (no dates or designations)"
+   },
+   {
+    "url": "https://www.thepaper.cn/newsDetail_forward_34652217",
+    "quote": "配套了最新的四型声呐浮标，以及鱼-12鱼雷等探测和打击手段",
+    "language": "zh",
+    "translation": "[the Y-9 ASW aircraft] is fitted with the four latest types of sonobuoys, plus Yu-12 torpedoes and other detection and strike means (PLA Navy spokesman, Airshow China, Dec 2026; buoys unnamed)"
+   }
+  ]
+ },
+ "UNNAMED CHINESE ACTIVE OMNIDIRECTIONAL SONOBUOY": {
+  "family": "SKF-20",
+  "nation": "China",
+  "designation": "unnamed Chinese active omnidirectional sonobuoy",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Active omnidirectional ('2020 Active Omni Sonobuoy' per the mod).",
+  "status": "lead",
+  "sources": [
+   {
+    "url": "http://mil.news.sina.com.cn/2015-07-21/1131835503.html",
+    "quote": "此后国内相关厂所又研制了主动全向声呐浮标、主动定向声呐浮标",
+    "language": "zh",
+    "translation": "afterwards [after the mid-1970s] domestic plants and institutes developed active omnidirectional and active directional sonobuoys (no dates or designations)"
+   },
+   {
+    "url": "https://www.thepaper.cn/newsDetail_forward_34652217",
+    "quote": "配套了最新的四型声呐浮标，以及鱼-12鱼雷等探测和打击手段",
+    "language": "zh",
+    "translation": "[the Y-9 ASW aircraft] is fitted with the four latest types of sonobuoys, plus Yu-12 torpedoes and other detection and strike means (PLA Navy spokesman, Airshow China, Dec 2026; buoys unnamed)"
+   }
+  ]
+ },
+ "SQ-4": {
+  "family": "SQ-4",
+  "nation": "China",
+  "designation": "SQ-4",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "One of the only two publicly named PLAN sonobuoys; carried by the KQ-200/Y-8Q (in service from 2015 per zh.wikipedia citing Rupprecht 2018). Its role is unpublished: a Chinese commentator (2024) notes it is smaller than the SQ-5 but looks almost the same and believes it is likewise an auxiliary buoy (communications or environmental measurement), not a search buoy.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://zh.wikipedia.org/wiki/%E7%A9%BA%E6%BD%9B-200",
+    "quote": "具有四個用於部署聲納浮標（SQ-4和SQ-5）的開口",
+    "language": "zh",
+    "translation": "[the KQ-200's sonobuoy bay] has four openings for deploying sonobuoys (SQ-4 and SQ-5)"
+   },
+   {
+    "url": "https://user.guancha.cn/main/content?id=1335772",
+    "quote": "外界认为其应与SQ-5型一样，同属于辅助性声呐浮标（通信、环境测量）",
+    "language": "zh",
+    "translation": "observers think that, like the SQ-5, it [the SQ-4] is an auxiliary sonobuoy (communications, environmental measurement)"
+   },
+   {
+    "url": "https://user.guancha.cn/main/content?id=1335772",
+    "quote": "SQ-4型在个头上要小于SQ-5型温度深度测量浮标",
+    "language": "zh",
+    "translation": "the SQ-4 is smaller than the SQ-5 temperature-depth measuring buoy"
+   }
+  ]
+ },
+ "SQ-5": {
+  "family": "SQ-5",
+  "nation": "China",
+  "designation": "SQ-5",
+  "service_year": null,
+  "end_year": null,
+  "what_differs": "Temperature-depth buoy used to measure the ocean background before laying active/passive patterns; functionally equivalent to the US AN/SSQ-36B; carried by the KQ-200/Y-8Q. No buoy-specific year (photo published by Sina in 2016-2017).",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://mil.news.sina.com.cn/jssd/2016-07-26/doc-ifxuhukv7504194.shtml?from=wap",
+    "quote": "国产SQ-5型温度深度声呐浮标，主要用于布设主被动航空反潜声呐浮标阵位前的海洋背景测量。",
+    "language": "zh",
+    "translation": "Domestic SQ-5 temperature-depth sonobuoy, mainly used to measure the ocean background before laying active/passive airborne ASW sonobuoy patterns (photo caption, July 2016)."
+   },
+   {
+    "url": "https://user.guancha.cn/main/content?id=1335772",
+    "quote": "SQ-5型温度深度测量浮标，在作用上等同于美制AN/SSQ-36B",
+    "language": "zh",
+    "translation": "the SQ-5 temperature-depth measuring buoy, equivalent in function to the US AN/SSQ-36B"
+   }
+  ]
+ },
+ "RGB-55A": {
+  "family": "RGB-55A",
+  "nation": "USSR",
+  "designation": "RGB-55A",
+  "service_year": 1980,
+  "end_year": null,
+  "what_differs": "Command-activated active omni ranging buoy of the Korshun-K system (Tu-142M accepted 6 Dec 1980), replacing the bulky RGB-3; still shown with the Tu-142M3 in 2012 and listed in airwar's Tu-142MZ armament line.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "https://www.airwar.ru/enc/sea/tu142m.html",
+    "quote": "Применяемый в ППС буй РГБ-55А является активным, ненаправленным.",
+    "language": "ru",
+    "translation": "The RGB-55A used in the system is active and non-directional."
+   },
+   {
+    "url": "http://www.airwar.ru/enc/sea/tu142m.html",
+    "quote": "6 декабря 1980 г. состоялся приказ Министра обороны о принятии на вооружение самолёта Ту-142М.",
+    "language": "ru",
+    "translation": "On 6 December 1980 the Minister of Defense ordered the Tu-142M accepted into service."
+   }
+  ]
+ },
+ "RGB-NM-1": {
+  "family": "RGB-NM-1",
+  "nation": "USSR",
+  "designation": "RGB-NM-1",
+  "service_year": 1973,
+  "end_year": null,
+  "what_differs": "Last Soviet auto-start buoy, entered service in 1973; lower-frequency hydrophone and deeper cable than RGB-NM. Used on Be-12, Be-12N, Ka-25PL, Mi-14PL and Ka-27PL/Ka-28; shown with the Ka-27PL in 2012.",
+  "status": "sourced",
+  "sources": [
+   {
+    "url": "http://www.airwar.ru/enc/sea/be12.html",
+    "quote": "только в 1973 г. поступил на вооружение последний буй с автопуском - РГБ-НМ-1 \"Жетон\".",
+    "language": "ru",
+    "translation": "only in 1973 did the last auto-start buoy, RGB-NM-1 Zheton, enter service."
+   },
+   {
+    "url": "https://otvaga2004.mybb.ru/viewtopic.php?id=2247",
+    "quote": "РГБ-НМ-1 («Жетон»)1973 г. Сдвинули частоты в НЧ диапазон,возросла дальность. Глубина гидрофона регулируемая 20,40,100 м.",
+    "language": "ru",
+    "translation": "RGB-NM-1 (Zheton) 1973. Frequencies moved to the low-frequency band, range increased. Adjustable hydrophone depth 20, 40, 100 m (veteran)."
+   }
+  ]
+ }
+}

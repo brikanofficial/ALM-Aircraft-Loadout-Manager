@@ -1,0 +1,763 @@
+{
+ "_doc": "Operator rows the sheet threads added to the Google main sheets on Dec 19 after the eligible_drop_review check. Applied on top of reference.json by apply_patch.py until the sheets are read afresh.",
+ "rows": [
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-120",
+   "block": "AIM-120B",
+   "code": "AUS",
+   "ioc": 2001,
+   "foc": 2003,
+   "confidence": "High",
+   "stores": [
+    "usn_aim-120b"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-120",
+   "block": "AIM-120B",
+   "code": "JPN",
+   "ioc": 2001,
+   "foc": 2003,
+   "confidence": "Low",
+   "stores": [
+    "usn_aim-120b"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: trial stock only"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-120",
+   "block": "AIM-120B",
+   "code": "KOR",
+   "ioc": 1997,
+   "foc": 1999,
+   "confidence": "Low",
+   "stores": [
+    "usn_aim-120b"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-120",
+   "block": "AIM-120C7",
+   "code": "ESP",
+   "ioc": 2019,
+   "foc": 2021,
+   "confidence": "Low",
+   "stores": [
+    "usn_aim-120c7"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-120",
+   "block": "AIM-120D3",
+   "code": "AUS",
+   "ioc": 2025,
+   "foc": 2027,
+   "confidence": "Medium",
+   "stores": [
+    "usn_aim-120d3"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: ordered/approved, delivery not confirmed"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-7",
+   "block": "AIM-7E-2",
+   "code": "GBR",
+   "ioc": 1971,
+   "foc": 1973,
+   "confidence": "Medium",
+   "stores": [
+    "usn_aim-7e2"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-7",
+   "block": "AIM-7E-2",
+   "code": "IRN",
+   "ioc": 1971,
+   "foc": 1973,
+   "confidence": "Medium",
+   "stores": [
+    "usn_aim-7e2"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9B",
+   "code": "CHL",
+   "ioc": 1978,
+   "foc": 1980,
+   "confidence": "Medium",
+   "stores": [
+    "usn_aim-9b"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9B",
+   "code": "ESP",
+   "ioc": 1960,
+   "foc": 1962,
+   "confidence": "High",
+   "stores": [
+    "usn_aim-9b"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9B",
+   "code": "ISR",
+   "ioc": 1970,
+   "foc": 1972,
+   "confidence": "Medium",
+   "stores": [
+    "usn_aim-9b"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9J",
+   "code": "CHL",
+   "ioc": 1978,
+   "foc": 1980,
+   "confidence": "High",
+   "stores": [
+    "usaf_aim-9j"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9L",
+   "code": "ESP",
+   "ioc": 1986,
+   "foc": 1988,
+   "confidence": "Medium",
+   "stores": [
+    "usn_aim-9l"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9L",
+   "code": "NZL",
+   "ioc": 1986,
+   "foc": 1988,
+   "confidence": "Medium",
+   "stores": [
+    "usn_aim-9l"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9M",
+   "code": "ARG",
+   "ioc": 2002,
+   "foc": 2004,
+   "confidence": "Low",
+   "stores": [
+    "usn_aim-9m"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9M",
+   "code": "AUS",
+   "ioc": 1985,
+   "foc": 1987,
+   "confidence": "Medium",
+   "stores": [
+    "usn_aim-9m"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9M",
+   "code": "CHL",
+   "ioc": 2006,
+   "foc": 2008,
+   "confidence": "Medium",
+   "stores": [
+    "usn_aim-9m"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9M",
+   "code": "GRC",
+   "ioc": 1989,
+   "foc": 1991,
+   "confidence": "Low",
+   "stores": [
+    "usn_aim-9m"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9P",
+   "code": "ESP",
+   "ioc": 1980,
+   "foc": 1982,
+   "confidence": "Low",
+   "stores": [
+    "usaf_aim-9p"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9P",
+   "code": "GRC",
+   "ioc": 1978,
+   "foc": 1980,
+   "confidence": "Low",
+   "stores": [
+    "usaf_aim-9p"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9P",
+   "code": "IRN",
+   "ioc": 1978,
+   "foc": 1980,
+   "confidence": "Low",
+   "stores": [
+    "usaf_aim-9p"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9P",
+   "code": "SGP",
+   "ioc": 1979,
+   "foc": 1981,
+   "confidence": "High",
+   "stores": [
+    "usaf_aim-9p"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "AIM-9",
+   "block": "AIM-9X",
+   "code": "PHL",
+   "ioc": 2021,
+   "foc": 2023,
+   "confidence": "Low",
+   "stores": [
+    "usn_aim-9x"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: requested only, not delivered"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "R-3",
+   "block": "R-3R",
+   "code": "FIN",
+   "ioc": 1980,
+   "foc": 1982,
+   "confidence": "Low",
+   "stores": [
+    "wp_aa-2c"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "R-60",
+   "block": "R-60M",
+   "code": "DDR",
+   "ioc": 1988,
+   "foc": 1990,
+   "confidence": "Medium",
+   "stores": [
+    "wp_aa-8"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "R.550",
+   "block": "R.550 Magic",
+   "code": "ESP",
+   "ioc": 1975,
+   "foc": 1977,
+   "confidence": "Medium",
+   "stores": [
+    "fr_r550"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "R.550",
+   "block": "R.550 Magic",
+   "code": "PER",
+   "ioc": 1986,
+   "foc": 1988,
+   "confidence": "Medium",
+   "stores": [
+    "fr_r550"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-air missiles",
+   "page": "R.550",
+   "block": "R.550 Magic",
+   "code": "QAT",
+   "ioc": 1983,
+   "foc": 1985,
+   "confidence": "Low",
+   "stores": [
+    "fr_r550"
+   ],
+   "basis": "added Dec 19 by the Air-to-air thread: in service"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-114",
+   "block": "AGM-114K",
+   "code": "AUS",
+   "ioc": 2006,
+   "foc": 2008,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: Tiger ARH carries Hellfire II in the K1A version (defense-zone); Hellfire qualified on the Tiger ARH 2006 (Lockheed Martin), first Australian Hellfire delivery 2006 (SIPRI row in the variant-not-stated block); FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-114",
+   "block": "AGM-114M",
+   "code": "AUS",
+   "ioc": 2006,
+   "foc": 2008,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: aeropedia says the Army Tiger ARH uses the AGM-114M (defense-zone says K1A, so both are listed at Low); Hellfire qualified on the Tiger ARH 2006; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-114",
+   "block": "AGM-114R",
+   "code": "AUS",
+   "ioc": 2021,
+   "foc": 2023,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: DSCA 3 Jun 2021 approved 85 AGM-114R with the AH-64E buy; delivery year not found, dated like the AUS AGM-114R2 row (2021); FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-114",
+   "block": "AGM-114K",
+   "code": "FRA",
+   "ioc": 2011,
+   "foc": 2013,
+   "confidence": "Medium",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: Tigre HAD carries Hellfire II K1A and N1 (defense-zone); FMS LOA Feb 2008; SIPRI first delivery 2011 (variant-not-stated row); first HAD trials 2014, Mali 2014-15; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-114",
+   "block": "AGM-114K",
+   "code": "GBR",
+   "ioc": 2001,
+   "foc": 2003,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: UK is a laser Hellfire II customer (FMS and direct commercial sale, US Army Weapon Systems 2012) for the Apache AH Mk1 (Lockheed Martin 2007); the SAL Hellfire II of that era is the K; Apache AH1 entered service Jan 2001; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-114",
+   "block": "AGM-114K",
+   "code": "JPN",
+   "ioc": 2006,
+   "foc": 2008,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: Japan is a laser Hellfire FMS customer (US Army Weapon Systems 2012); AH-64D in Japanese service carries AGM-114K/L (ja.wikipedia); first AH-64DJP delivered 2006; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-114",
+   "block": "AGM-114L",
+   "code": "JPN",
+   "ioc": 2006,
+   "foc": 2008,
+   "confidence": "Medium",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: Japan is a Longbow Hellfire FMS customer (US Army Weapon Systems 2012); JGSDF AH-64D has the Longbow radar (GSDF); first AH-64DJP delivered 2006; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-114",
+   "block": "AGM-114R",
+   "code": "KOR",
+   "ioc": 2016,
+   "foc": 2018,
+   "confidence": "Medium",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: ROK Army AH-64E use AGM-114R (2012 request listed 400 AGM-114R1; 2021 DSCA 288 more to supplement); first Korean Hellfire delivery 2016 (SIPRI row in variant-not-stated block); FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-114",
+   "block": "AGM-114K",
+   "code": "NLD",
+   "ioc": 1998,
+   "foc": 2000,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: Netherlands is a laser Hellfire customer (FMS and direct commercial sale, US Army Weapon Systems 2012); Dutch AH-64D have no Longbow radar (so no AGM-114L); SAL Hellfire II of that era is the K; first Dutch AH-64D May 1998, SIPRI first Hellfire delivery 1996; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-114",
+   "block": "AGM-114R",
+   "code": "NLD",
+   "ioc": 2017,
+   "foc": 2019,
+   "confidence": "Medium",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: in use by Jul 2017 (upper bound): DSCA 12 Jul 2017 added 70 AGM-114R to an earlier case of 180 AGM-114R for the Dutch AH-64D; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-114",
+   "block": "AGM-114R",
+   "code": "ESP",
+   "ioc": 2025,
+   "foc": 2027,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: planned with the Spanish Navy MH-60R: DSCA 15 Mar 2022 approved 32 AGM-114R(N); delivery year not found, 2025 assumed (MH-60R deliveries); FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-65",
+   "block": "AGM-65A",
+   "code": "IRN",
+   "ioc": 1973,
+   "foc": 1975,
+   "confidence": "High",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: SIPRI first delivery 1973; Iran received about 2,500 AGM-65A only (de.wikipedia, SIPRI data); FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-65",
+   "block": "AGM-65B",
+   "code": "CHE",
+   "ioc": 1982,
+   "foc": 1984,
+   "confidence": "Medium",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: SIPRI first delivery 1982 (variant-not-stated row); Swiss Hunter and F-5F carried Maverick, de.wikipedia lists AGM-65B/D for Switzerland; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-65",
+   "block": "AGM-65B",
+   "code": "GRC",
+   "ioc": 1982,
+   "foc": 1984,
+   "confidence": "Medium",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: SIPRI first delivery 1982 (variant-not-stated row); Greece received 200 AGM-65B and 203 AGM-65G (de.wikipedia, SIPRI data); FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-65",
+   "block": "AGM-65B",
+   "code": "ISR",
+   "ioc": 1975,
+   "foc": 1977,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: de.wikipedia lists AGM-65A/B/D/E for Israel; no B delivery year found, so dated at the B's own US IOC (Israel had Maverick from 1973); FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-65",
+   "block": "AGM-65B",
+   "code": "NZL",
+   "ioc": 1986,
+   "foc": 1988,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: SIPRI first delivery 1986 (variant-not-stated row), for the A-4K Kahu; the TV-guided B is inferred, not stated; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-65",
+   "block": "AGM-65B",
+   "code": "SAU",
+   "ioc": 1976,
+   "foc": 1978,
+   "confidence": "High",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: Maverick A and B introduced into the RSAF in 1976 for the F-5 (US State Dept fact sheet, 1987); SIPRI row says 1975; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-65",
+   "block": "AGM-65D",
+   "code": "KOR",
+   "ioc": 2010,
+   "foc": 2012,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: Raytheon FMS contract Sep 2009 for AGM-65D and AGM-65G2 for Korea and Taiwan (Taiwan's were G2); delivery year not found, 2010 assumed; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-65",
+   "block": "AGM-65D",
+   "code": "SAU",
+   "ioc": 1988,
+   "foc": 1990,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: 1,600 AGM-65D for the RSAF F-5 notified to Congress 29 May 1987 (replacing an unproduced B order); delivery year not found, 1988 assumed; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-65",
+   "block": "AGM-65F",
+   "code": "CHL",
+   "ioc": 2007,
+   "foc": 2009,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: SIPRI first delivery 2007 (variant-not-stated row); de.wikipedia lists 14 AGM-65F/G for Chile (F-16); FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-65",
+   "block": "AGM-65F",
+   "code": "ITA",
+   "ioc": 1996,
+   "foc": 1998,
+   "confidence": "Medium",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: SIPRI first delivery 1996 (variant-not-stated row); Italy received 42 AGM-65F (de.wikipedia, SIPRI data) for the Navy AV-8B Plus; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-65",
+   "block": "AGM-65G",
+   "code": "CAN",
+   "ioc": 2002,
+   "foc": 2004,
+   "confidence": "Medium",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: SIPRI first delivery 2002 (variant-not-stated row); Canada received 60 AGM-65G for the CF-18 (de.wikipedia, SIPRI data); FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-88",
+   "block": "AGM-88B Block II",
+   "code": "ESP",
+   "ioc": 1994,
+   "foc": 1996,
+   "confidence": "Medium",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: SIPRI first delivery 1994 (AGM-88B, variant-not-stated block) for the EF-18; Block IIIA software only from 1999, so these were Block II; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-88",
+   "block": "AGM-88B Block II",
+   "code": "ITA",
+   "ioc": 1992,
+   "foc": 1994,
+   "confidence": "Medium",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: SIPRI first delivery 1992 (AGM-88B, variant-not-stated block); Italian Tornado ECR/ETS armed with AGM-88B (RAF Air Power Review); Block IIIA only from 1999; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-88",
+   "block": "AGM-88B Block IIIA",
+   "code": "AUS",
+   "ioc": 2017,
+   "foc": 2019,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: DSCA 28 Apr 2017: 70 AGM-88B (with 40 AGM-88E) for the EA-18G; block not stated, IIIA was the B software standard by then; EA-18G first delivered 2017; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-88",
+   "block": "AGM-88G",
+   "code": "AUS",
+   "ioc": 2027,
+   "foc": 2029,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: planned: DSCA Feb 2023 (63) and Sep 2024 (100) AGM-88G, funded Aug 2023 and Jan 2025; no delivery found; US IOC planned 1Q FY2027 (DOT&E), so 2027; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-88",
+   "block": "AGM-88G",
+   "code": "ITA",
+   "ioc": 2027,
+   "foc": 2029,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: planned: US-Italy AARGM-ER production Project Agreement Oct 2024 (MSAR), Italian Air Force AGM-88G on order (Wikipedia); US IOC planned 1Q FY2027; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-84",
+   "block": "AGM-84D",
+   "code": "AUS",
+   "ioc": 2016,
+   "foc": 2018,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: RAAF P-8A carries the AGM-84D Block 1C (RAAF aircraft history); dated by the first RAAF P-8A delivery (2016); earlier Block 1C use on F/A-18 or AP-3C not dated; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-84",
+   "block": "AGM-84D",
+   "code": "NZL",
+   "ioc": 2026,
+   "foc": 2028,
+   "confidence": "Medium",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: first RNZAF Harpoon firing: P-8A fired two AGM-84 supplied by the ADF at Valiant Shield, Jul 2026 (RAAF P-8A Harpoon is the AGM-84D Block 1C); New Zealand owns none; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AM-39",
+   "block": "AM-39 B1",
+   "code": "ARE",
+   "ioc": 1983,
+   "foc": 1985,
+   "confidence": "High",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: SIPRI first delivery 1983 (variant-not-stated row); Block 2 did not exist until 1992, so Block 1; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AM-39",
+   "block": "AM-39 B1",
+   "code": "ARG",
+   "ioc": 1982,
+   "foc": 1984,
+   "confidence": "High",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: SIPRI first delivery 1982 (variant-not-stated row); bought with the Super Etendard 1981-82 and used in combat 1982 (Block 1); Sea King launch trial 2003 used the same stock; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AM-39",
+   "block": "AM-39 B1",
+   "code": "EGY",
+   "ioc": 1982,
+   "foc": 1984,
+   "confidence": "High",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: SIPRI first delivery 1982 (variant-not-stated row); Block 2 did not exist until 1992, so Block 1; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AM-39",
+   "block": "AM-39 B1",
+   "code": "QAT",
+   "ioc": 1984,
+   "foc": 1986,
+   "confidence": "High",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: SIPRI first delivery 1984 (variant-not-stated row); Block 2 did not exist until 1992, so Block 1; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AM-39",
+   "block": "AM-39 B2M1",
+   "code": "GRC",
+   "ioc": 1998,
+   "foc": 2000,
+   "confidence": "Medium",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: Hellenic Air Force AM39 Block 2 for the Mirage 2000EGM and -5 Mk2, delivered 1998-2003 (omnirole-rafale; Wikipedia; airwar.ru); SIPRI row 1998; FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "AGM-158",
+   "block": "AGM-158B-2",
+   "code": "AUS",
+   "ioc": 2026,
+   "foc": 2028,
+   "confidence": "Medium",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: RAAF declared JASSM-ER IOC 11 Sep 2026 on the F/A-18F; Lockheed Martin contract May 2023 for AGM-158B-2 for Australia (DSCA 22-49 covered AGM-158B and B-2); FOC = IOC + 2"
+  },
+  {
+   "workbook": "Air-to-surface missiles",
+   "page": "BGM-71",
+   "block": "BGM-71D",
+   "code": "GBR",
+   "ioc": 1983,
+   "foc": 1985,
+   "confidence": "Low",
+   "stores": [],
+   "basis": "added Dec 19 by the Air-to-surface thread: SIPRI: 34,000 TOW ordered 1978, delivered 1982-96, BGM-71C ITOW and BGM-71D, for Army Lynx; year of the first D not given, dated at the D's US IOC (not before); FOC = IOC + 2"
+  },
+  {
+   "workbook": "Torpedoes",
+   "page": "MK 54",
+   "block": "MK 54 M0",
+   "code": "DNK",
+   "ioc": 2025,
+   "foc": 2027,
+   "confidence": "Medium",
+   "stores": [],
+   "basis": "added Dec 19 by the Torpedoes thread: DSCA 24-0W, 12 MK 54 Mod 0 for Denmark's MH-60R"
+  }
+ ]
+}

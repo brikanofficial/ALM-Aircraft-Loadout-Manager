@@ -1,0 +1,3554 @@
+{
+"header": [
+"Kind",
+"Aircraft",
+"Operator",
+"Buoy",
+"From",
+"Status",
+"Lettered variants in service by then",
+"Lettered variants (all)"
+],
+"rows": [
+[
+"research link",
+"usn_s-2e",
+"US Navy",
+"AN/SSQ-41",
+1965,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"usn_s-2e",
+"US Navy",
+"AN/SSQ-47",
+1972,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"usn_s-2e",
+"US Navy",
+"AN/SSQ-53",
+1972,
+"user_ai",
+"-",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"usn_p-2h",
+"US Navy",
+"AN/SSQ-41",
+1965,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"usn_p-2h",
+"US Navy",
+"AN/SSQ-47",
+1968,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"usn_p-3c",
+"US Navy",
+"AN/SSQ-41",
+1969,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"usn_p-3c",
+"US Navy",
+"AN/SSQ-47",
+1969,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"usn_p-3c",
+"US Navy",
+"AN/SSQ-53",
+1969,
+"sourced",
+"-",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"usn_p-3c",
+"US Navy",
+"AN/SSQ-62",
+1980,
+"sourced",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"usn_p-3c",
+"US Navy",
+"AN/SSQ-77",
+1980,
+"sourced",
+"-",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"usn_s-3a",
+"US Navy",
+"AN/SSQ-41",
+1974,
+"sourced",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"usn_s-3a",
+"US Navy",
+"AN/SSQ-47",
+1974,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"usn_s-3a",
+"US Navy",
+"AN/SSQ-53",
+1974,
+"sourced",
+"-",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"usn_s-3a",
+"US Navy",
+"AN/SSQ-62",
+1980,
+"sourced",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"usn_s-3a",
+"US Navy",
+"AN/SSQ-77",
+1980,
+"sourced",
+"-",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"usn_s-3b",
+"US Navy",
+"AN/SSQ-41",
+1987,
+"sourced",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"usn_s-3b",
+"US Navy",
+"AN/SSQ-47",
+1987,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"usn_s-3b",
+"US Navy",
+"AN/SSQ-53",
+1987,
+"sourced",
+"SSQ-53B",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"usn_s-3b",
+"US Navy",
+"AN/SSQ-62",
+1987,
+"sourced",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"usn_s-3b",
+"US Navy",
+"AN/SSQ-77",
+1987,
+"sourced",
+"SSQ-77A",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"usn_sh-2f",
+"US Navy",
+"AN/SSQ-41",
+1973,
+"sourced",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"usn_sh-2f",
+"US Navy",
+"AN/SSQ-47",
+1973,
+"sourced",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"usn_sh-2f",
+"US Navy",
+"AN/SSQ-53",
+1973,
+"sourced",
+"-",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"usn_sh-2f",
+"US Navy",
+"AN/SSQ-62",
+1980,
+"sourced",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"usn_sh-2f",
+"US Navy",
+"AN/SSQ-77",
+1980,
+"sourced",
+"-",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"usn_sh-3h",
+"US Navy",
+"AN/SSQ-41",
+1973,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"usn_sh-3h",
+"US Navy",
+"AN/SSQ-47",
+1973,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"usn_sh-3h",
+"US Navy",
+"AN/SSQ-53",
+1973,
+"ai_lead",
+"-",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"usn_sh-3h",
+"US Navy",
+"AN/SSQ-62",
+1980,
+"ai_lead",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"usn_sh-3h",
+"US Navy",
+"AN/SSQ-77",
+1980,
+"sourced",
+"-",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"usn_sh-60b",
+"US Navy",
+"AN/SSQ-53",
+1984,
+"sourced",
+"SSQ-53B",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"usn_sh-60b",
+"US Navy",
+"AN/SSQ-62",
+1984,
+"sourced",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"usn_sh-60b",
+"US Navy",
+"AN/SSQ-77",
+1984,
+"sourced",
+"SSQ-77A",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"usn_sh-60b_late",
+"US Navy",
+"AN/SSQ-53",
+1984,
+"sourced",
+"SSQ-53B",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"usn_sh-60b_late",
+"US Navy",
+"AN/SSQ-62",
+1984,
+"sourced",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"usn_sh-60b_late",
+"US Navy",
+"AN/SSQ-77",
+1984,
+"sourced",
+"SSQ-77A",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"usn_sh-60f",
+"US Navy",
+"AN/SSQ-41",
+1989,
+"sourced",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"usn_sh-60f",
+"US Navy",
+"AN/SSQ-47",
+1989,
+"sourced",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"usn_sh-60f",
+"US Navy",
+"AN/SSQ-53",
+1989,
+"sourced",
+"SSQ-53B",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"usn_sh-60f",
+"US Navy",
+"AN/SSQ-62",
+1989,
+"sourced",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"usn_sh-60f",
+"US Navy",
+"AN/SSQ-77",
+1989,
+"sourced",
+"SSQ-77A",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"usn_mh-60r",
+"US Navy",
+"AN/SSQ-53",
+2006,
+"sourced",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"usn_mh-60r",
+"US Navy",
+"AN/SSQ-62",
+2006,
+"sourced",
+"SSQ-62C, SSQ-62D, SSQ-62E",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"usn_mh-60r",
+"US Navy",
+"AN/SSQ-77",
+2006,
+"ai_lead",
+"SSQ-77A, SSQ-77B",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"usn_mh-60r_p2",
+"US Navy",
+"AN/SSQ-53",
+2006,
+"sourced",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"usn_mh-60r_p2",
+"US Navy",
+"AN/SSQ-62",
+2006,
+"sourced",
+"SSQ-62C, SSQ-62D, SSQ-62E",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"usn_mh-60r_p2",
+"US Navy",
+"AN/SSQ-77",
+2006,
+"ai_lead",
+"SSQ-77A, SSQ-77B",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"usn_p-8a",
+"US Navy",
+"AN/SSQ-53",
+2013,
+"sourced",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"usn_p-8a",
+"US Navy",
+"AN/SSQ-62",
+2013,
+"sourced",
+"SSQ-62C, SSQ-62D, SSQ-62E",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"usn_v-19a",
+"US Navy (fictional)",
+"AN/SSQ-53",
+1977,
+"ai_lead",
+"-",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"usn_v-19a",
+"US Navy (fictional)",
+"AN/SSQ-62",
+1980,
+"ai_lead",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"usn_v-19a",
+"US Navy (fictional)",
+"AN/SSQ-77",
+1980,
+"ai_lead",
+"-",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"rcaf_cp-107_mk1",
+"RCAF / Canadian Forces",
+"AN/SSQ-41",
+1965,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"rcaf_cp-107_mk1",
+"RCAF / Canadian Forces",
+"AN/SSQ-47",
+1968,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"rcaf_cp-107_mk1_early",
+"RCAF / Canadian Forces",
+"AN/SSQ-41",
+1965,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"rcaf_cp-107_mk1_early",
+"RCAF / Canadian Forces",
+"AN/SSQ-47",
+1968,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"rcaf_cp-107_mk1_late",
+"RCAF / Canadian Forces",
+"AN/SSQ-41",
+1965,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"rcaf_cp-107_mk1_late",
+"RCAF / Canadian Forces",
+"AN/SSQ-47",
+1968,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"rcaf_cp-107_mk2",
+"RCAF / Canadian Forces",
+"AN/SSQ-41",
+1965,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"rcaf_cp-107_mk2",
+"RCAF / Canadian Forces",
+"AN/SSQ-47",
+1968,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"rcaf_cp-107_mk2_early",
+"RCAF / Canadian Forces",
+"AN/SSQ-41",
+1965,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"rcaf_cp-107_mk2_early",
+"RCAF / Canadian Forces",
+"AN/SSQ-47",
+1968,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"rcaf_cp-107_mk2_late",
+"RCAF / Canadian Forces",
+"AN/SSQ-41",
+1965,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"rcaf_cp-107_mk2_late",
+"RCAF / Canadian Forces",
+"AN/SSQ-47",
+1968,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"rcaf_cp-140_early",
+"RCAF / Canadian Forces",
+"AN/SSQ-41",
+1980,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"rcaf_cp-140_early",
+"RCAF / Canadian Forces",
+"AN/SSQ-53",
+1980,
+"sourced",
+"-",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"rcaf_cp-140_early",
+"RCAF / Canadian Forces",
+"AN/SSQ-62",
+1980,
+"sourced",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"rcaf_cp-140_early",
+"RCAF / Canadian Forces",
+"AN/SSQ-77",
+1980,
+"user_ai",
+"-",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"rcaf_cp-140_late",
+"RCAF",
+"AN/SSQ-62",
+2014,
+"sourced",
+"SSQ-62C, SSQ-62D, SSQ-62E",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"rcaf_cp-140_late",
+"RCAF",
+"AN/SSQ-77",
+1980,
+"user_ai",
+"-",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"rcaf_ch-124",
+"RCN / Canadian Forces",
+"AN/SSQ-47",
+1981,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"rcaf_ch-124",
+"RCN / Canadian Forces",
+"AN/SSQ-41",
+1989,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"rcaf_ch-124",
+"RCN / Canadian Forces",
+"AN/SSQ-53",
+1986,
+"user_ai",
+"SSQ-53B",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"rcaf_ch-124a",
+"Canadian Forces",
+"AN/SSQ-47",
+1981,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"rcaf_ch-124a",
+"Canadian Forces",
+"AN/SSQ-41",
+1989,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"rcaf_ch-124a",
+"Canadian Forces",
+"AN/SSQ-53",
+1986,
+"user_ai",
+"SSQ-53B",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"rn_nimrod_mr1",
+"RAF",
+"AN/SSQ-41",
+1969,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"rn_nimrod_mr1",
+"RAF",
+"AN/SSQ-47",
+1969,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"rn_nimrod_mr1",
+"RAF",
+"SSQ-801",
+1980,
+"sourced",
+"-",
+"SSQ-801B"
+],
+[
+"research link",
+"rn_nimrod_mr1",
+"RAF",
+"SSQ-981",
+1990,
+"sourced",
+"SSQ-981A",
+"SSQ-981A, SSQ-981B, SSQ-981E"
+],
+[
+"research link",
+"rn_nimrod_mr1",
+"RAF",
+"SSQ-906",
+1980,
+"ai_lead",
+"-",
+"SSQ-906G"
+],
+[
+"research link",
+"rn_nimrod_mr2",
+"RAF",
+"SSQ-801",
+1980,
+"sourced",
+"-",
+"SSQ-801B"
+],
+[
+"research link",
+"rn_nimrod_mr2",
+"RAF",
+"SSQ-981",
+1990,
+"sourced",
+"SSQ-981A",
+"SSQ-981A, SSQ-981B, SSQ-981E"
+],
+[
+"research link",
+"rn_nimrod_mr2",
+"RAF",
+"SSQ-906",
+1980,
+"ai_lead",
+"-",
+"SSQ-906G"
+],
+[
+"research link",
+"rn_nimrod_mr2",
+"RAF",
+"AN/SSQ-41",
+1979,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"rn_nimrod_mr2",
+"RAF",
+"AN/SSQ-47",
+1979,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"rn_nimrod_mr2",
+"RAF",
+"AN/SSQ-53",
+1979,
+"ai_lead",
+"-",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"rn_sea_king_has5",
+"Royal Navy",
+"AN/SSQ-41",
+1981,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"rn_sea_king_has5",
+"Royal Navy",
+"SSQ-801",
+1990,
+"sourced",
+"-",
+"SSQ-801B"
+],
+[
+"research link",
+"rn_sea_king_has5",
+"Royal Navy",
+"SSQ-981",
+1990,
+"sourced",
+"SSQ-981A",
+"SSQ-981A, SSQ-981B, SSQ-981E"
+],
+[
+"research link",
+"rn_sea_king_has6",
+"Royal Navy",
+"SSQ-801",
+1990,
+"sourced",
+"-",
+"SSQ-801B"
+],
+[
+"research link",
+"rn_sea_king_has6",
+"Royal Navy",
+"SSQ-981",
+1990,
+"sourced",
+"SSQ-981A",
+"SSQ-981A, SSQ-981B, SSQ-981E"
+],
+[
+"research link",
+"rn_sea_king_has6",
+"Royal Navy",
+"SSQ-906",
+1990,
+"ai_lead",
+"-",
+"SSQ-906G"
+],
+[
+"research link",
+"rn_merlin_hm1",
+"Royal Navy",
+"SSQ-981",
+2004,
+"sourced",
+"SSQ-981A, SSQ-981B, SSQ-981E",
+"SSQ-981A, SSQ-981B, SSQ-981E"
+],
+[
+"research link",
+"rn_merlin_hm1",
+"Royal Navy",
+"SSQ-906",
+2019,
+"user_ai",
+"-",
+"SSQ-906G"
+],
+[
+"research link",
+"rn_merlin_hm1",
+"Royal Navy",
+"SSQ-955",
+2001,
+"user_ai",
+"-",
+"SSQ-955B"
+],
+[
+"research link",
+"rn_merlin_hm1",
+"Royal Navy",
+"AN/SSQ-62",
+2001,
+"ai_lead",
+"SSQ-62C, SSQ-62D, SSQ-62E",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"rn_merlin_hm2",
+"Royal Navy",
+"SSQ-981",
+2014,
+"sourced",
+"SSQ-981A, SSQ-981B, SSQ-981E",
+"SSQ-981A, SSQ-981B, SSQ-981E"
+],
+[
+"research link",
+"rn_merlin_hm2",
+"Royal Navy",
+"SSQ-906",
+2019,
+"user_ai",
+"-",
+"SSQ-906G"
+],
+[
+"research link",
+"rn_merlin_hm2",
+"Royal Navy",
+"SSQ-955",
+2019,
+"user_ai",
+"-",
+"SSQ-955B"
+],
+[
+"research link",
+"rn_merlin_hm2",
+"Royal Navy",
+"AN/SSQ-62",
+2014,
+"ai_lead",
+"SSQ-62C, SSQ-62D, SSQ-62E",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"raaf_ap-3c",
+"RAAF",
+"SSQ-801",
+2002,
+"sourced",
+"SSQ-801B",
+"SSQ-801B"
+],
+[
+"research link",
+"raaf_ap-3c",
+"RAAF",
+"AN/SSQ-53",
+2002,
+"user_ai",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"raaf_ap-3c",
+"RAAF",
+"AN/SSQ-62",
+2002,
+"user_ai",
+"SSQ-62C, SSQ-62D, SSQ-62E",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"ran_s-70b-2_seahawk",
+"RAN",
+"SSQ-801",
+1988,
+"sourced",
+"-",
+"SSQ-801B"
+],
+[
+"research link",
+"ran_s-70b-2_seahawk",
+"RAN",
+"AN/SSQ-53",
+1988,
+"user_ai",
+"SSQ-53B",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"ran_s-70b-2_seahawk",
+"RAN",
+"AN/SSQ-62",
+1988,
+"user_ai",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"ran_mh-60r",
+"RAN",
+"AN/SSQ-53",
+2013,
+"sourced",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"ran_mh-60r",
+"RAN",
+"AN/SSQ-62",
+2013,
+"sourced",
+"SSQ-62C, SSQ-62D, SSQ-62E",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"raaf_p8",
+"RAAF",
+"AN/SSQ-53",
+2016,
+"sourced",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"raaf_p8",
+"RAAF",
+"AN/SSQ-62",
+2016,
+"sourced",
+"SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"rnzaf_p8",
+"RNZAF",
+"AN/SSQ-53",
+2023,
+"sourced",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"rnzaf_p8",
+"RNZAF",
+"AN/SSQ-62",
+2023,
+"sourced",
+"SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"jmsdf_hss-2",
+"JMSDF",
+"AN/SSQ-41",
+1979,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"jmsdf_hss-2",
+"JMSDF",
+"AN/SSQ-47",
+1979,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"jmsdf_ps-1",
+"JMSDF",
+"AN/SSQ-41",
+1971,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"jmsdf_ps-1",
+"JMSDF",
+"AN/SSQ-47",
+1973,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"jmsdf_sh-60j",
+"JMSDF",
+"AN/SSQ-53",
+1991,
+"sourced",
+"SSQ-53B, SSQ-53D",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"jmsdf_sh-60j",
+"JMSDF",
+"AN/SSQ-62",
+1991,
+"ai_lead",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"jmsdf_sh-60j",
+"JMSDF",
+"AN/SSQ-77",
+1991,
+"ai_lead",
+"SSQ-77A, SSQ-77B",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"jmsdf_sh-60k",
+"JMSDF",
+"AN/SSQ-62",
+2005,
+"ai_lead",
+"SSQ-62C, SSQ-62D, SSQ-62E",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"rok_p-3c",
+"Republic of Korea Navy",
+"AN/SSQ-53",
+1995,
+"user_ai",
+"SSQ-53B, SSQ-53D",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"rok_p-3c",
+"Republic of Korea Navy",
+"AN/SSQ-62",
+1995,
+"user_ai",
+"SSQ-62C",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"rok_p-3c",
+"Republic of Korea Navy",
+"AN/SSQ-77",
+1995,
+"user_ai",
+"SSQ-77A, SSQ-77B",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"rok_mh60",
+"Republic of Korea Navy",
+"AN/SSQ-53",
+2024,
+"sourced",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"rok_mh60",
+"Republic of Korea Navy",
+"AN/SSQ-62",
+2024,
+"sourced",
+"SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"mm_s-2f_tracker",
+"Italian Air Force (Aeronautica Militare), Aviazione Antisom (86, 87, 88 Gruppo)",
+"AN/SSQ-41",
+1965,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"mm_br1150",
+"Italian Air Force (41 and 30 Stormo), mixed Air Force/Navy crews",
+"AN/SSQ-41",
+1972,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"mm_br1150",
+"Italian Air Force (41 and 30 Stormo), mixed Air Force/Navy crews",
+"AN/SSQ-47",
+1972,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"mm_sh-3",
+"Italian Navy (Marina Militare)",
+"AN/SSQ-41",
+1969,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"mm_sh-3",
+"Italian Navy (Marina Militare)",
+"AN/SSQ-47",
+1969,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"mm_sh-3_91",
+"Italian Navy (Marina Militare)",
+"AN/SSQ-41",
+1991,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"mm_sh-3_91",
+"Italian Navy (Marina Militare)",
+"AN/SSQ-47",
+1991,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"mm_sh-3_91",
+"Italian Navy (Marina Militare)",
+"AN/SSQ-53",
+1991,
+"ai_lead",
+"SSQ-53B, SSQ-53D",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"mm_sh-3_91",
+"Italian Navy (Marina Militare)",
+"AN/SSQ-62",
+1991,
+"ai_lead",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"mm_sh-3_91",
+"Italian Navy (Marina Militare)",
+"AN/SSQ-77",
+1991,
+"ai_lead",
+"SSQ-77A, SSQ-77B",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"de_nh90",
+"German Navy (Marineflieger, MFG 5)",
+"AN/SSQ-53",
+2025,
+"ai_lead",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"de_nh90",
+"German Navy (Marineflieger, MFG 5)",
+"AN/SSQ-62",
+2025,
+"ai_lead",
+"SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"ger_nh90",
+"German Navy (Marineflieger, MFG 5)",
+"AN/SSQ-53",
+2025,
+"ai_lead",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"ger_nh90",
+"German Navy (Marineflieger, MFG 5)",
+"AN/SSQ-62",
+2025,
+"ai_lead",
+"SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"nl_nh90",
+"Royal Netherlands Navy / Defence Helicopter Command (860 Squadron)",
+"AN/SSQ-53",
+2010,
+"ai_lead",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"nl_nh90",
+"Royal Netherlands Navy / Defence Helicopter Command (860 Squadron)",
+"AN/SSQ-62",
+2010,
+"ai_lead",
+"SSQ-62C, SSQ-62D, SSQ-62E",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"be_nh90",
+"Belgian Navy (Naval Component), flown by 40 Squadron, Belgian Air Component",
+"AN/SSQ-53",
+2026,
+"ai_lead",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"be_nh90",
+"Belgian Navy (Naval Component), flown by 40 Squadron, Belgian Air Component",
+"AN/SSQ-62",
+2026,
+"ai_lead",
+"SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"dk_mh-60r",
+"Royal Danish Navy (723 Squadron)",
+"AN/SSQ-53",
+2023,
+"sourced",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"dk_mh-60r",
+"Royal Danish Navy (723 Squadron)",
+"AN/SSQ-62",
+2023,
+"sourced",
+"SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"hn_mh-60r",
+"Hellenic Navy",
+"AN/SSQ-53",
+2024,
+"sourced",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"hn_mh-60r",
+"Hellenic Navy",
+"AN/SSQ-62",
+2024,
+"sourced",
+"SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"gre_hu_16b",
+"Hellenic Air Force, 353 Naval Cooperation Squadron (mixed Air Force/Navy crews)",
+"AN/SSQ-41",
+1969,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"ch_shu_16b_albatros",
+"Chilean Air Force (FACh), Grupo de Aviación N° 2, Quintero",
+"AN/SSQ-41",
+1965,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"fr_ec_725",
+"No fielded ASW operator; proposed by Eurocopter and in Poland's 2015 selection (8 ASW Caracals, never contracted)",
+"AN/SSQ-53",
+2013,
+"ai_lead",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"fr_ec_725",
+"No fielded ASW operator; proposed by Eurocopter and in Poland's 2015 selection (8 ASW Caracals, never contracted)",
+"AN/SSQ-62",
+2015,
+"ai_lead",
+"SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"spa_p-3a",
+"Spanish Air Force (Ejército del Aire), Grupo 22 / Ala 11",
+"AN/SSQ-41",
+1973,
+"user_ai",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"spa_p-3a",
+"Spanish Air Force (Ejército del Aire), Grupo 22 / Ala 11",
+"AN/SSQ-62",
+1998,
+"user_ai",
+"SSQ-62C, SSQ-62D",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"spa_sh-60b",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"AN/SSQ-53",
+1988,
+"sourced",
+"SSQ-53B",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"spa_sh-60b",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"AN/SSQ-62",
+1988,
+"sourced",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"spa_sh-60b",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"AN/SSQ-77",
+1988,
+"sourced",
+"SSQ-77A",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"spa_sh-60b_block1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"AN/SSQ-53",
+2002,
+"sourced",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"spa_sh-60b_block1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"AN/SSQ-62",
+2002,
+"sourced",
+"SSQ-62C, SSQ-62D, SSQ-62E",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"spa_sh-60b_block1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"AN/SSQ-77",
+2002,
+"sourced",
+"SSQ-77A, SSQ-77B",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"spa_sh-60bv1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"AN/SSQ-53",
+1988,
+"sourced",
+"SSQ-53B",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"spa_sh-60bv1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"AN/SSQ-62",
+1988,
+"sourced",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"spa_sh-60bv1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"AN/SSQ-77",
+1988,
+"sourced",
+"SSQ-77A",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"spa_sh-60bv1_block1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"AN/SSQ-53",
+2002,
+"sourced",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"spa_sh-60bv1_block1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"AN/SSQ-62",
+2002,
+"sourced",
+"SSQ-62C, SSQ-62D, SSQ-62E",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"spa_sh-60bv1_block1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"AN/SSQ-77",
+2002,
+"sourced",
+"SSQ-77A, SSQ-77B",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"ch_p-3a",
+"Chilean Navy (Armada de Chile), VP-1",
+"AN/SSQ-41",
+1993,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"ch_p-3ach",
+"Chilean Navy (Armada de Chile), VP-1",
+"AN/SSQ-41",
+1993,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"ch_p-3ach",
+"Chilean Navy (Armada de Chile), VP-1",
+"AN/SSQ-53",
+2025,
+"ai_lead",
+"SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"ch_p-3ach",
+"Chilean Navy (Armada de Chile), VP-1",
+"AN/SSQ-62",
+2025,
+"ai_lead",
+"SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"ara_p-3b",
+"Argentine Navy (Comando de Aviación Naval)",
+"AN/SSQ-41",
+1997,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"ara_p-3b",
+"Argentine Navy (Comando de Aviación Naval)",
+"AN/SSQ-53",
+1997,
+"ai_lead",
+"SSQ-53B, SSQ-53D",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"ara_p-3b",
+"Argentine Navy (Comando de Aviación Naval)",
+"AN/SSQ-62",
+1997,
+"ai_lead",
+"SSQ-62C, SSQ-62D",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"ara_p-3b",
+"Argentine Navy (Comando de Aviación Naval)",
+"AN/SSQ-77",
+1997,
+"ai_lead",
+"SSQ-77A, SSQ-77B",
+"SSQ-77A, SSQ-77B, SSQ-77C"
+],
+[
+"research link",
+"ara_s-61d",
+"Argentine Navy (2a Escuadrilla Aeronaval de Helicópteros)",
+"AN/SSQ-41",
+1972,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"ara_s-61d",
+"Argentine Navy (2a Escuadrilla Aeronaval de Helicópteros)",
+"AN/SSQ-47",
+1972,
+"ai_lead",
+"-",
+"SSQ-47B"
+],
+[
+"research link",
+"ara_s-61d-4",
+"Argentine Navy (2a Escuadrilla Aeronaval de Helicópteros)",
+"AN/SSQ-53",
+1987,
+"ai_lead",
+"SSQ-53B",
+"SSQ-53A, SSQ-53B, SSQ-53D, SSQ-53E, SSQ-53F, SSQ-53G, SSQ-53H"
+],
+[
+"research link",
+"ara_s-61d-4",
+"Argentine Navy (2a Escuadrilla Aeronaval de Helicópteros)",
+"AN/SSQ-62",
+1987,
+"ai_lead",
+"-",
+"SSQ-62B, SSQ-62C, SSQ-62D, SSQ-62E, SSQ-62F, SSQ-62G"
+],
+[
+"research link",
+"mgp_ash-3d",
+"Peruvian Navy (Aviación Naval, Escuadrón Aeronaval 22)",
+"AN/SSQ-41",
+1978,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"irina_sh-3d",
+"Islamic Republic of Iran Navy Aviation (IRINA), Bandar Abbas",
+"AN/SSQ-41",
+1974,
+"ai_lead",
+"-",
+"SSQ-41A, SSQ-41B"
+],
+[
+"research link",
+"sov_be12",
+"Soviet Naval Aviation",
+"RGB-N",
+1965,
+"sourced",
+"RGB-NM",
+"RGB-NM, RGB-NM-1"
+],
+[
+"research link",
+"wp_mi-14",
+"Soviet Naval Aviation",
+"RGB-N",
+1976,
+"sourced",
+"RGB-NM, RGB-NM-1",
+"RGB-NM, RGB-NM-1"
+],
+[
+"research link",
+"wp_ka-27",
+"Soviet Naval Aviation",
+"RGB-N",
+1981,
+"sourced",
+"RGB-NM, RGB-NM-1",
+"RGB-NM, RGB-NM-1"
+],
+[
+"offered (stock)",
+"ara_p-3b",
+"Argentine Navy (Comando de Aviación Naval)",
+"usn_ssq-53",
+"store year",
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"ara_p-3b",
+"Argentine Navy (Comando de Aviación Naval)",
+"usn_ssq-62",
+"store year",
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"ara_s-61d-4",
+"Argentine Navy (2a Escuadrilla Aeronaval de Helicópteros)",
+"usn_ssq-53",
+"store year",
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"ara_s-61d-4",
+"Argentine Navy (2a Escuadrilla Aeronaval de Helicópteros)",
+"usn_ssq-62",
+"store year",
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"ara_s-61d",
+"Argentine Navy (2a Escuadrilla Aeronaval de Helicópteros)",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"ch_p-3a",
+"Chilean Navy (Armada de Chile), VP-1",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"ch_p-3a",
+"Chilean Navy (Armada de Chile), VP-1",
+"usn_ssq-53",
+"store year",
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"ch_p-3a",
+"Chilean Navy (Armada de Chile), VP-1",
+"usn_ssq-62",
+"store year",
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"ch_p-3ach",
+"Chilean Navy (Armada de Chile), VP-1",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"ch_p-3ach",
+"Chilean Navy (Armada de Chile), VP-1",
+"usn_ssq-53",
+"store year",
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"ch_p-3ach",
+"Chilean Navy (Armada de Chile), VP-1",
+"usn_ssq-62",
+"store year",
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"ch_shu_16b_albatros",
+"Chilean Air Force (FACh), Grupo de Aviación N° 2, Quintero",
+"usn_ssq-41",
+1965,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"ch_shu_16b_albatros",
+"Chilean Air Force (FACh), Grupo de Aviación N° 2, Quintero",
+"usn_ssq-53",
+"store year",
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"dk_mh-60r",
+"Royal Danish Navy (723 Squadron)",
+"usn_ssq-53",
+2023,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"dk_mh-60r",
+"Royal Danish Navy (723 Squadron)",
+"usn_ssq-62",
+2023,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"dk_mh-60r",
+"Royal Danish Navy (723 Squadron)",
+"usn_ssq-77",
+"store year",
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (stock)",
+"fr_as_332f",
+"Export naval operators (e.g., Chilean Navy 'AS332F1' SH-32, delivered 1991-1994)",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"fr_as_532sc",
+"Export naval operators (Chilean Navy SH-32; UAE/Abu Dhabi Navy with FLASH dipping sonar)",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"fr_ec_725",
+"No fielded ASW operator; proposed by Eurocopter and in Poland's 2015 selection (8 ASW Caracals, never contracted)",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"gre_hu_16b",
+"Hellenic Air Force, 353 Naval Cooperation Squadron (mixed Air Force/Navy crews)",
+"usn_ssq-53",
+"store year",
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"hn_mh-60r",
+"Hellenic Navy",
+"usn_ssq-53",
+2024,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"hn_mh-60r",
+"Hellenic Navy",
+"usn_ssq-62",
+2024,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"irina_sh-3d",
+"Islamic Republic of Iran Navy Aviation (IRINA), Bandar Abbas",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"jmsdf_hss-2",
+"JMSDF",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (researched)",
+"jmsdf_ps-1",
+"JMSDF",
+"usn_ssq-41",
+1971,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"jmsdf_ps-1",
+"JMSDF",
+"usn_ssq-53",
+"store year",
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"jmsdf_ps-1",
+"JMSDF",
+"usn_ssq-62",
+"store year",
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"mgp_ash-3d",
+"Peruvian Navy (Aviación Naval, Escuadrón Aeronaval 22)",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"mgp_ash-3d",
+"Peruvian Navy (Aviación Naval, Escuadrón Aeronaval 22)",
+"usn_ssq-53",
+1980,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"mgp_ash-3d",
+"Peruvian Navy (Aviación Naval, Escuadrón Aeronaval 22)",
+"usn_ssq-62",
+1982,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"mm_br1150",
+"Italian Air Force (41 and 30 Stormo), mixed Air Force/Navy crews",
+"usn_ssq-41",
+1972,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"mm_br1150",
+"Italian Air Force (41 and 30 Stormo), mixed Air Force/Navy crews",
+"usn_ssq-53",
+1980,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"mm_br1150",
+"Italian Air Force (41 and 30 Stormo), mixed Air Force/Navy crews",
+"usn_ssq-62",
+1982,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"mm_s-2f_tracker",
+"Italian Air Force (Aeronautica Militare), Aviazione Antisom (86, 87, 88 Gruppo)",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"mm_sh-3",
+"Italian Navy (Marina Militare)",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"mm_sh-3",
+"Italian Navy (Marina Militare)",
+"usn_ssq-53",
+1980,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"mm_sh-3",
+"Italian Navy (Marina Militare)",
+"usn_ssq-62",
+1982,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"raaf_ap-3c",
+"RAAF",
+"ran_ssq-801",
+2002,
+"",
+"",
+"ran_ssq-801b"
+],
+[
+"offered (researched)",
+"raaf_ap-3c",
+"RAAF",
+"usn_ssq-53",
+2002,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"raaf_ap-3c",
+"RAAF",
+"usn_ssq-62",
+2002,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"raaf_p8",
+"RAAF",
+"usn_ssq-53",
+2016,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"raaf_p8",
+"RAAF",
+"usn_ssq-62",
+2016,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"ran_mh-60r",
+"RAN",
+"usn_ssq-53",
+2013,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"ran_mh-60r",
+"RAN",
+"usn_ssq-62",
+2013,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"ran_mh-60r",
+"RAN",
+"usn_ssq-77",
+"store year",
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"ran_s-70b-2_seahawk",
+"RAN",
+"ran_ssq-801",
+1988,
+"",
+"",
+"ran_ssq-801b"
+],
+[
+"offered (researched)",
+"ran_s-70b-2_seahawk",
+"RAN",
+"usn_ssq-53",
+1988,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"ran_s-70b-2_seahawk",
+"RAN",
+"usn_ssq-62",
+1988,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"ran_sea_lynx_3",
+"RAN (what-if)",
+"ran_ssq-801",
+"store year",
+"",
+"",
+"ran_ssq-801b"
+],
+[
+"offered (researched)",
+"rcaf_ch-124",
+"RCN / Canadian Forces",
+"usn_ssq-41",
+1989,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (researched)",
+"rcaf_ch-124",
+"RCN / Canadian Forces",
+"usn_ssq-53",
+1986,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"rcaf_ch-124",
+"RCN / Canadian Forces",
+"usn_ssq-62",
+1983,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"rcaf_ch-124",
+"RCN / Canadian Forces",
+"usn_ssq-77",
+1987,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"rcaf_ch-124a",
+"Canadian Forces",
+"usn_ssq-41",
+1989,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (researched)",
+"rcaf_ch-124a",
+"Canadian Forces",
+"usn_ssq-53",
+1986,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"rcaf_ch-124a",
+"Canadian Forces",
+"usn_ssq-62",
+1983,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"rcaf_ch-124a",
+"Canadian Forces",
+"usn_ssq-77",
+1987,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"rcaf_cp-107_mk1",
+"RCAF / Canadian Forces",
+"usn_ssq-41",
+1965,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk1",
+"RCAF / Canadian Forces",
+"usn_ssq-53",
+1983,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk1",
+"RCAF / Canadian Forces",
+"usn_ssq-62",
+1983,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk1",
+"RCAF / Canadian Forces",
+"usn_ssq-77",
+1990,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"rcaf_cp-107_mk1_early",
+"RCAF / Canadian Forces",
+"usn_ssq-41",
+1965,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk1_early",
+"RCAF / Canadian Forces",
+"usn_ssq-53",
+1983,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk1_early",
+"RCAF / Canadian Forces",
+"usn_ssq-62",
+1983,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk1_early",
+"RCAF / Canadian Forces",
+"usn_ssq-77",
+1990,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"rcaf_cp-107_mk1_late",
+"RCAF / Canadian Forces",
+"usn_ssq-41",
+1965,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk1_late",
+"RCAF / Canadian Forces",
+"usn_ssq-53",
+1983,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk1_late",
+"RCAF / Canadian Forces",
+"usn_ssq-62",
+1983,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk1_late",
+"RCAF / Canadian Forces",
+"usn_ssq-77",
+1990,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"rcaf_cp-107_mk2",
+"RCAF / Canadian Forces",
+"usn_ssq-41",
+1965,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk2",
+"RCAF / Canadian Forces",
+"usn_ssq-53",
+1983,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk2",
+"RCAF / Canadian Forces",
+"usn_ssq-62",
+1983,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk2",
+"RCAF / Canadian Forces",
+"usn_ssq-77",
+1990,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"rcaf_cp-107_mk2_early",
+"RCAF / Canadian Forces",
+"usn_ssq-41",
+1965,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk2_early",
+"RCAF / Canadian Forces",
+"usn_ssq-53",
+1983,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk2_early",
+"RCAF / Canadian Forces",
+"usn_ssq-62",
+1983,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk2_early",
+"RCAF / Canadian Forces",
+"usn_ssq-77",
+1990,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"rcaf_cp-107_mk2_late",
+"RCAF / Canadian Forces",
+"usn_ssq-41",
+1965,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk2_late",
+"RCAF / Canadian Forces",
+"usn_ssq-53",
+1983,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk2_late",
+"RCAF / Canadian Forces",
+"usn_ssq-62",
+1983,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"rcaf_cp-107_mk2_late",
+"RCAF / Canadian Forces",
+"usn_ssq-77",
+1990,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"rcaf_cp-140_early",
+"RCAF / Canadian Forces",
+"usn_ssq-41",
+1980,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (researched)",
+"rcaf_cp-140_early",
+"RCAF / Canadian Forces",
+"usn_ssq-53",
+1980,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"rcaf_cp-140_early",
+"RCAF / Canadian Forces",
+"usn_ssq-62",
+1980,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"rcaf_cp-140_early",
+"RCAF / Canadian Forces",
+"usn_ssq-77",
+1980,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (stock)",
+"rcaf_cp-140_late",
+"RCAF",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"rcaf_cp-140_late",
+"RCAF",
+"usn_ssq-53",
+"store year",
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"rcaf_cp-140_late",
+"RCAF",
+"usn_ssq-62",
+2014,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"rcaf_cp-140_late",
+"RCAF",
+"usn_ssq-77",
+1980,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"rn_merlin_hm1",
+"Royal Navy",
+"rn_ssq-906",
+2019,
+"",
+"",
+"rn_ssq-906g"
+],
+[
+"offered (researched)",
+"rn_merlin_hm1",
+"Royal Navy",
+"rn_ssq-955",
+2004,
+"",
+"",
+"rn_ssq-955b"
+],
+[
+"offered (researched)",
+"rn_merlin_hm2",
+"Royal Navy",
+"rn_ssq-906",
+2019,
+"",
+"",
+"rn_ssq-906g"
+],
+[
+"offered (researched)",
+"rn_merlin_hm2",
+"Royal Navy",
+"rn_ssq-955",
+2019,
+"",
+"",
+"rn_ssq-955b"
+],
+[
+"offered (stock)",
+"rn_nimrod_mr1",
+"RAF",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"rn_nimrod_mr2",
+"RAF",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"rn_sea_king_has5",
+"Royal Navy",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"rn_sea_king_has6",
+"Royal Navy",
+"rn_ssq-906",
+1989,
+"",
+"",
+"rn_ssq-906g"
+],
+[
+"offered (stock)",
+"rn_sea_lynx_has3",
+"Royal Navy",
+"rn_ssq-906",
+1989,
+"",
+"",
+"rn_ssq-906g"
+],
+[
+"offered (stock)",
+"rn_sea_lynx_mk8",
+"Royal Navy",
+"rn_ssq-906",
+"store year",
+"",
+"",
+"rn_ssq-906g"
+],
+[
+"offered (stock)",
+"rn_sea_lynx_mk8",
+"Royal Navy",
+"rn_ssq-955",
+2004,
+"",
+"",
+"rn_ssq-955b"
+],
+[
+"offered (researched)",
+"rnzaf_p8",
+"RNZAF",
+"usn_ssq-53",
+2023,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"rnzaf_p8",
+"RNZAF",
+"usn_ssq-62",
+2023,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"rok_mh60",
+"Republic of Korea Navy",
+"usn_ssq-53",
+2024,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"rok_mh60",
+"Republic of Korea Navy",
+"usn_ssq-62",
+2024,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"rok_mh60",
+"Republic of Korea Navy",
+"usn_ssq-77",
+"store year",
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (stock)",
+"rok_p-3c",
+"Republic of Korea Navy",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (researched)",
+"rok_p-3c",
+"Republic of Korea Navy",
+"usn_ssq-53",
+1995,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"rok_p-3c",
+"Republic of Korea Navy",
+"usn_ssq-62",
+1995,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"rok_p-3c",
+"Republic of Korea Navy",
+"usn_ssq-77",
+1995,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"sov_be12",
+"Soviet Naval Aviation",
+"alm_rgb-n",
+1965,
+"",
+"",
+"alm_rgb-nm"
+],
+[
+"offered (researched)",
+"spa_p-3a",
+"Spanish Air Force (Ejército del Aire), Grupo 22 / Ala 11",
+"usn_ssq-41",
+1973,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"spa_p-3a",
+"Spanish Air Force (Ejército del Aire), Grupo 22 / Ala 11",
+"usn_ssq-53",
+"store year",
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"spa_p-3a",
+"Spanish Air Force (Ejército del Aire), Grupo 22 / Ala 11",
+"usn_ssq-62",
+1998,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"spa_p-3a",
+"Spanish Air Force (Ejército del Aire), Grupo 22 / Ala 11",
+"usn_ssq-77",
+1988,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"spa_sh-60b",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"usn_ssq-53",
+1988,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"spa_sh-60b",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"usn_ssq-62",
+1988,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"spa_sh-60b",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"usn_ssq-77",
+1988,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"spa_sh-60b_block1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"usn_ssq-53",
+2002,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"spa_sh-60b_block1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"usn_ssq-62",
+2002,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"spa_sh-60b_block1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"usn_ssq-77",
+2002,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"spa_sh-60bv1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"usn_ssq-53",
+1988,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"spa_sh-60bv1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"usn_ssq-62",
+1988,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"spa_sh-60bv1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"usn_ssq-77",
+1988,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"spa_sh-60bv1_block1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"usn_ssq-53",
+2002,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"spa_sh-60bv1_block1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"usn_ssq-62",
+2002,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"spa_sh-60bv1_block1",
+"Spanish Navy (Armada), 10a Escuadrilla",
+"usn_ssq-77",
+2002,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"usn_mh-60r",
+"US Navy",
+"usn_ssq-53",
+2006,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"usn_mh-60r",
+"US Navy",
+"usn_ssq-62",
+2006,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"usn_mh-60r",
+"US Navy",
+"usn_ssq-77",
+"store year",
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"usn_mh-60r_p2",
+"US Navy",
+"usn_ssq-53",
+2006,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"usn_mh-60r_p2",
+"US Navy",
+"usn_ssq-62",
+2006,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"usn_p-2h",
+"US Navy",
+"usn_ssq-41",
+1965,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"usn_p-3c",
+"US Navy",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (researched)",
+"usn_p-3c",
+"US Navy",
+"usn_ssq-53",
+1972,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"usn_p-3c",
+"US Navy",
+"usn_ssq-62",
+1980,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"usn_p-3c",
+"US Navy",
+"usn_ssq-77",
+1980,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"usn_p-8a",
+"US Navy",
+"usn_ssq-53",
+2013,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"usn_p-8a",
+"US Navy",
+"usn_ssq-62",
+2013,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"usn_s-2e",
+"US Navy",
+"usn_ssq-41",
+1965,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (researched)",
+"usn_s-2e",
+"US Navy",
+"usn_ssq-53",
+1972,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"usn_s-3a",
+"US Navy",
+"usn_ssq-41",
+1974,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (researched)",
+"usn_s-3a",
+"US Navy",
+"usn_ssq-53",
+1974,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"usn_s-3a",
+"US Navy",
+"usn_ssq-62",
+1980,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"usn_s-3a",
+"US Navy",
+"usn_ssq-77",
+1980,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"usn_s-3b",
+"US Navy",
+"usn_ssq-41",
+1987,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (researched)",
+"usn_s-3b",
+"US Navy",
+"usn_ssq-53",
+1987,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"usn_s-3b",
+"US Navy",
+"usn_ssq-62",
+1987,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"usn_s-3b",
+"US Navy",
+"usn_ssq-77",
+1987,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"usn_sh-2f",
+"US Navy",
+"usn_ssq-41",
+1973,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (researched)",
+"usn_sh-2f",
+"US Navy",
+"usn_ssq-53",
+1973,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"usn_sh-2f",
+"US Navy",
+"usn_ssq-62",
+1980,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"usn_sh-2f",
+"US Navy",
+"usn_ssq-77",
+1980,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (stock)",
+"usn_sh-3h",
+"US Navy",
+"usn_ssq-41",
+"store year",
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (stock)",
+"usn_sh-3h",
+"US Navy",
+"usn_ssq-53",
+1972,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"usn_sh-3h",
+"US Navy",
+"usn_ssq-62",
+1982,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"usn_sh-3h",
+"US Navy",
+"usn_ssq-77",
+1980,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"usn_sh-60b",
+"US Navy",
+"usn_ssq-53",
+1984,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"usn_sh-60b",
+"US Navy",
+"usn_ssq-62",
+1984,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"usn_sh-60b",
+"US Navy",
+"usn_ssq-77",
+1984,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"usn_sh-60b_late",
+"US Navy",
+"usn_ssq-53",
+1984,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"usn_sh-60b_late",
+"US Navy",
+"usn_ssq-62",
+1984,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"usn_sh-60b_late",
+"US Navy",
+"usn_ssq-77",
+1984,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"usn_sh-60f",
+"US Navy",
+"usn_ssq-41",
+1989,
+"",
+"",
+"usn_ssq-41b"
+],
+[
+"offered (researched)",
+"usn_sh-60f",
+"US Navy",
+"usn_ssq-53",
+1989,
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (researched)",
+"usn_sh-60f",
+"US Navy",
+"usn_ssq-62",
+1989,
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (researched)",
+"usn_sh-60f",
+"US Navy",
+"usn_ssq-77",
+1989,
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (stock)",
+"usn_v-19a",
+"US Navy (fictional)",
+"usn_ssq-53",
+"store year",
+"",
+"",
+"usn_ssq-53b, usn_ssq-53d, usn_ssq-53f, usn_ssq-53g, usn_ssq-53h"
+],
+[
+"offered (stock)",
+"usn_v-19a",
+"US Navy (fictional)",
+"usn_ssq-62",
+"store year",
+"",
+"",
+"usn_ssq-62b, usn_ssq-62c, usn_ssq-62d, usn_ssq-62e, usn_ssq-62f, usn_ssq-62g"
+],
+[
+"offered (stock)",
+"usn_v-19a",
+"US Navy (fictional)",
+"usn_ssq-77",
+"store year",
+"",
+"",
+"usn_ssq-77b, usn_ssq-77c"
+],
+[
+"offered (researched)",
+"wp_ka-27",
+"Soviet Naval Aviation",
+"alm_rgb-n",
+1981,
+"",
+"",
+"alm_rgb-nm"
+],
+[
+"offered (researched)",
+"wp_mi-14",
+"Soviet Naval Aviation",
+"alm_rgb-n",
+1976,
+"",
+"",
+"alm_rgb-nm"
+]
+]
+}

@@ -1,0 +1,78 @@
+{
+ "name": "ofab_250_270",
+ "vertices": 3835,
+ "triangles": 4316,
+ "bbox_mm": {
+  "min": [
+   -205.0,
+   -213.3,
+   -925.0
+  ],
+  "max": [
+   205.0,
+   213.3,
+   531.0
+  ],
+  "size": [
+   410.0,
+   426.6,
+   1456.0
+  ]
+ },
+ "bbox_game_units": {
+  "min": [
+   -0.0030506,
+   -0.003174,
+   -0.0137649
+  ],
+  "max": [
+   0.0030506,
+   0.003174,
+   0.0079018
+  ]
+ },
+ "length_mm": 1456.0,
+ "body_diameter_mm": 325.0,
+ "fin_span_mm": 410.0,
+ "pivot": "store axis at the suspension point (mid-lug, 531 mm behind the nose apex); nose +z",
+ "nose_apex_z_mm": 531.0,
+ "tail_end_z_mm": -925.0,
+ "unit": "game units, 1 unit = 67.2 m (1 mm = 1/67200 unit)",
+ "triangles_by_part": {
+  "body": 1280,
+  "cone": 320,
+  "fin_big": 88,
+  "fin_rib": 432,
+  "fin_small": 88,
+  "lug_arch": 960,
+  "lug_pad": 60,
+  "nose_face": 800,
+  "ring_inner": 128,
+  "ring_outer": 128,
+  "tail_end": 32
+ },
+ "min_triangle_area_mm2": 3.5506,
+ "max_normal_length_error": 0.0,
+ "uv_range": [
+  [
+   0.0,
+   0.16
+  ],
+  [
+   0.9457,
+   0.9969
+  ]
+ ],
+ "texture_size": [
+  2048,
+  2048
+ ],
+ "objcheck": "ofab_250_270.obj             ofab_250_270                   OK       faces  4316  vn-agree 100.0%  closed   6 (vol<0   0, flat  0)  zero-vn   0",
+ "base_wp_fab-250": {
+  "fab250_z_mm": [
+   -1126.4,
+   790.3
+  ],
+  "fab250_diameter_mm": 269.1
+ }
+}

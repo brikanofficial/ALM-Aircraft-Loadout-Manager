@@ -1,0 +1,19 @@
+kind	category	family	designation	country	stores	workbook
+operators	Pods and racks	Bomb rack (Sweden)	Bomb rack	Sweden	swe_lp_a_strikelongrange_1, swe_lp_a_strikelongrange_5	08
+operators	Pods and racks	Brimstone launcher	Brimstone launcher	United Kingdom	mr_gripen_brimstone_rail	08
+operators	Pods and racks	HF-14	HF-14	China	plaaf_hf-14	08
+operators	Pods and racks	HF-20	HF-20 (HS-90)	China	plaaf_hf-20_hs-90	08
+operators	Pods and racks	HF-20	plaaf_hf-20	China	plaaf_hf-20	08
+operators	Pods and racks	HF-6	HF-6	China	plaaf_hf-6	08
+operators	Pods and racks	HMP-250	bel_hmp-250	Belgium	bel_hmp-250	08
+operators	Pods and racks	HVAR rails	HVAR rails	Greece	gre_hvar_rack	08
+operators	Pods and racks	KKR recon pod	KKR recon pod	Soviet Union / Russia	wp_pod_kkrm_vrecon	08
+operators	Pods and racks	LAU-3	LAU-3/A	United States	usn_lau-3a, usn_lau-3a_apache, usa_lau-3a_apache	08
+operators	Pods and racks	M260	M260	United States	usn_pod_m260	08
+operators	Pods and racks	M260	M260 (APKWS II)	United States	usn_agr-20b_apache	08
+operators	Pods and racks	M261	M261 (APKWS II)	United States	usn_lau-3a_apkws	08
+operators	Pods and racks	Matra Type 155	Matra Type 155	France	fr_type155_sneb	08
+operators	Pods and racks	MER (China)	MER	China	plaaf_mer_ls-6_250_6	08
+operators	Pods and racks	MER (China)	MER	China	plaaf_mer_ls-6_500_4l, plaaf_mer_ls-6_500_4r	08
+operators	Pods and racks	MER (China)	MER	China	plaaf_mer_type-3-250_6	08
+operators	Pods and racks	MER (United States)	MER	United States	usn_mer_mk82_6	08

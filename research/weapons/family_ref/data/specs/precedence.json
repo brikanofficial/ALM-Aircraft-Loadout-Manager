@@ -1,0 +1,5 @@
+{
+ "active_list": 1,
+ "rule": null,
+ "evidence": "usersettings.ini: [LoadOrder] (list 1, 121 entries) is the game's load order; the second list (116 entries) sits in [LoadOrderProfile_Main], a saved profile. Player.log (2026-12-12): \"STARTING 28/58: Aircraft Loadout Manager 3.8.2 (Aircraft Loadout Manager (Workshop 3853685923))\" and \"459 station sheets in D:\\SteamLibrary\\steamapps\\workshop\\content\\1286220\\3853685923\\stations\": the Workshop ALM, enabled in [LoadOrder], ran. Both ALM copies' stations folders are identical. Owner (2026-12-14 cards): active list \"Not sure\"; duplicated store files \"Leave unconfirmed for now\". No decompiled game loader was available, so which copy of a duplicated store file the game keeps is unknown (rule null)."
+}

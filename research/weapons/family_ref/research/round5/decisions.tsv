@@ -1,0 +1,18 @@
+decision	title	file	designation	operator_code
+1	SIPRI duplicate pairs: the researched row takes the SIPRI-only row's source line; the SIPRI-only row goes			
+2	BRU-61/A: the three identical SWE rows become one (stores and sources kept; every master link kept)			
+3	US TER Snakeye row: the other US TER row's 1967/1969, Low, A-4E basis and sources; FOC 1966 dropped			
+4	A.244/S: a Nigeria row 1982/1984, High, from the SIPRI register's A244S record			
+5	AIM-9P-4: split; the designer row keeps 1986/1988 with no code; the USA own row 1994/1996, Low			
+6	Derby: ISR 2002/2004 stays (code kept); the basis notes that IAF use is not confirmed			
+7	A.244 and A.244/S M1: the ITA rows stay; their bases note the conflicting Italian sources			
+8	No lines for HQS-7/8/9, SKF, SSQ-955B, KSB-2 or JSM USA; SKF/KSB-2, JSM (Japan) and Derby queued			
+9	Alternate names in column D of the designer rows (r5_02); YJ-98's AKF98A dropped			
+10	Nigeria: the row under A.244 (variant not stated) goes; the variant is stated (A244S), so it is the A.244/S row			
+11	Derby: designer use not established (the ISR code stays)			
+12	Round 3's lines again for Type 500-3 and the US MER rows, filling each store's own page row			
+9		r5_02.tsv	BRM-90A	CHN
+9		r5_02.tsv	KD-63C	CHN
+9		r5_02.tsv	CJ-20	CHN
+9		r5_02.tsv	YJ-1	CHN
+9		r5_02.tsv	R-37	SUN

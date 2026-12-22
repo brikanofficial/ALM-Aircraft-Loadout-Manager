@@ -1,0 +1,320 @@
+{
+ "_doc": "Known false alarms of the geometry check, reviewed by a person (or, where 'reviewed' says so, from a render). kind 'conflict': a/b = sheet station ids (or \"\" for any), a_store/b_store = ammunition file names (or \"\"); kind 'airframe': station, store. aircraft = ini name or \"*\". A matching finding keeps its measurement, gets the reason in 'override'; a conflict is then not enforced. Applied by `python3 -m alm2 check` on every run. kind 'part' (TASK_349c, applied by `python3 -m alm2 build` when it merges build/contacts): a store's contact with an optional sub-model that another station shows; part = sub-model name, stations = sheet stations whose stores touch it, shown_by = stations whose option shows it, store = ammunition file name (\"\" / [] = any). The contact stays in build/contacts and, where no check row exists, in the sheet with enforce false and the reason in 'override'; it no longer blocks. kind 'part_rule' (TASK_350, applied by `python3 -m alm2 build` when it derives the part rules): the options of `stations` ([] = any) whose stores include `store` (\"\" = any) do not show sub-model `part` - for stock evidence that is false (a loadout that hides no rack at all); a store that would then float is still given its carrier by the floating sweep. kind 'mirror_exclude' (TASK_354, applied by `python3 -m alm2 build` in mirror completion): {aircraft, kind, target: \"k.j\", reason, reviewed} - the game station `target` does not get its mirror station's options (listed in build/mirror_completion.json as skipped with the reason). kind 'unarmed' (TASK_356, applied by `python3 -m alm2 build`): {aircraft, kind, reason, reviewed, preset?} - the sheet keeps its pylon / bay stations with only \"empty\", drops buoy stations and the buoy pool, every conflict / block / geometry row / part condition naming a removed option and every preset that carries anything (a plain `preset`, default \"Unarmed (SAR)\", is added when none is left); a note `unarmed` says why; mirror completion adds nothing; fuel and weights unchanged. kind 'exclude' (TASK_356, applied by `python3 -m alm2 build`): {aircraft, kind, reason, reviewed} - no sheet is written for the aircraft (an old sheet is moved from build/stations to build/excluded/; stations_index.json lists it with `excluded`). kind 'bay_conflict' (TASK_352 step 0, applied by `python3 -m alm2 build` when it merges build/bays): {aircraft, kind, a, a_option, b, b_option, bay, group, reason, reviewed} - the clash row between the bay options a/a_option and b/b_option (sheet station ids and option ids, either order) is written with enforce false and the reason in 'override'; mirror completion (layout.fix_blocking) never adds it back as the mirror of the other side. List both sides' rows when both are meant (the review's groups do).",
+ "overrides": [
+  {
+   "aircraft": "iaf_md500",
+   "kind": "airframe",
+   "station": "",
+   "store": "usa_bgm-71a",
+   "reason": "TOW sits inside its twin launcher tube, which this model has as fixed airframe (not a hideable sub-model)",
+   "reviewed": "render build/report/looked_at/hit_iaf_md500.png, 2026-12-02"
+  },
+  {
+   "aircraft": "iriaf_f-4e",
+   "kind": "part",
+   "part": "MAU-12_Adapter",
+   "stations": [
+    "W1S10",
+    "W1S11",
+    "W1S12",
+    "W1S13"
+   ],
+   "shown_by": [],
+   "store": "",
+   "reason": "model artifact: oversized rail pieces in the IRIAF MAU-12_Adapter mesh (user)",
+   "reviewed": "user, 2026-12-05: the mesh spans x -2.30..-1.84 m (USAF F-4E -2.13..-2.01 m); AIM-9 stations L5 / R5 / L3 / R3"
+  },
+  {
+   "aircraft": "usmc_av-8b+",
+   "kind": "part_rule",
+   "part": "Ter2",
+   "stations": [
+    "W1S13",
+    "W1S14"
+   ],
+   "store": "usmc_tank_230_av-8b",
+   "reason": "the outer 230 gal tanks hang on the fixed mid pylon (1.1 cm); the only evidence for showing the outer TER with them is the Ferry loadout, which hides no TER at all (the inner tanks do not show the inner TER either)",
+   "reviewed": "agent TASK_350, 2026-12-05, from build/parts facts (tank 1.13: fixed airframe 0.011 m, Ter2 0.002 m); to be confirmed by the user"
+  },
+  {
+   "aircraft": "mm_av-8b_plus",
+   "kind": "part_rule",
+   "part": "Ter2",
+   "stations": [
+    "W1S13",
+    "W1S14"
+   ],
+   "store": "usmc_tank_230_av-8b",
+   "reason": "the outer 230 gal tanks hang on the fixed mid pylon (1.1 cm); the only evidence for showing the outer TER with them is the Ferry loadout, which hides no TER at all (the inner tanks do not show the inner TER either)",
+   "reviewed": "agent TASK_350, 2026-12-05, from build/parts facts (tank 1.13: fixed airframe 0.011 m, Ter2 0.002 m); to be confirmed by the user"
+  },
+  {
+   "aircraft": "ara_s-61t",
+   "kind": "unarmed",
+   "reason": "user: treat as an unarmed SAR helicopter (the real Argentine S-61Ts are Carson-rebuilt SH-3Hs stripped of sensors and armament)",
+   "reviewed": "user, 2026-12-05 14:00 (TASK_356); supersedes the TASK_354 mirror_exclude of target 1.2 (removed)"
+  },
+  {
+   "aircraft": "usaf_f-16c_blk40",
+   "kind": "exclude",
+   "reason": "user: dropped, model missing in every mod",
+   "reviewed": "user, 2026-12-05 14:00 (TASK_356); REPORT_354: f-16c_blk40.obj is in no enabled layer"
+  },
+  {
+   "aircraft": "plan_j-35",
+   "kind": "bay_conflict",
+   "a": "W1S9",
+   "a_option": "1.9:plaaf_ls-6_250",
+   "b": "W1S2",
+   "b_option": "1.2:plaaf_pl-15_s",
+   "bay": "B1 x B9",
+   "group": "G5",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays plan_j-35 G5: model simplification (wing-kit / fin tips touch, 2 cm))"
+  },
+  {
+   "aircraft": "plan_j-35",
+   "kind": "bay_conflict",
+   "a": "W1S5",
+   "a_option": "1.5:plaaf_pl-15_s",
+   "b": "W1S13",
+   "b_option": "1.13:plaaf_ls-6_250",
+   "bay": "B10 x B4",
+   "group": "G5",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays plan_j-35 G5: model simplification (wing-kit / fin tips touch, 2 cm))"
+  },
+  {
+   "aircraft": "plan_j-35",
+   "kind": "bay_conflict",
+   "a": "W1S11",
+   "a_option": "1.11:plaaf_ls-6_250",
+   "b": "W1S5",
+   "b_option": "1.5:plaaf_pl-15_s",
+   "bay": "B3 x B10",
+   "group": "G5",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays plan_j-35 G5: model simplification (wing-kit / fin tips touch, 2 cm))"
+  },
+  {
+   "aircraft": "plan_j-35",
+   "kind": "bay_conflict",
+   "a": "W1S2",
+   "a_option": "1.2:plaaf_pl-15_s",
+   "b": "W1S7",
+   "b_option": "1.7:plaaf_ls-6_250",
+   "bay": "B9 x B2",
+   "group": "G5",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays plan_j-35 G5: model simplification (wing-kit / fin tips touch, 2 cm))"
+  },
+  {
+   "aircraft": "rcaf_cp-140_late",
+   "kind": "bay_conflict",
+   "a": "W1S7",
+   "a_option": "1.13:usn_gbu-16",
+   "b": "W1S5",
+   "b_option": "1.5:DateBased_500pdr",
+   "bay": "B10 x B12",
+   "group": "C3",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays rcaf_cp-140_late C3: model simplification (lateral spacing, fins))"
+  },
+  {
+   "aircraft": "rcaf_cp-140_late",
+   "kind": "bay_conflict",
+   "a": "W1S7",
+   "a_option": "1.7:DateBased_500pdr",
+   "b": "W1S5",
+   "b_option": "1.11:usn_gbu-16",
+   "bay": "B10 x B12",
+   "group": "C3",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays rcaf_cp-140_late C3: model simplification (lateral spacing, fins))"
+  },
+  {
+   "aircraft": "rcaf_cp-140_late",
+   "kind": "bay_conflict",
+   "a": "W1S6",
+   "a_option": "1.12:usn_gbu-16",
+   "b": "W1S8",
+   "b_option": "1.8:DateBased_500pdr",
+   "bay": "B6 x B8",
+   "group": "C3",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays rcaf_cp-140_late C3: model simplification (lateral spacing, fins))"
+  },
+  {
+   "aircraft": "rcaf_cp-140_late",
+   "kind": "bay_conflict",
+   "a": "W1S6",
+   "a_option": "1.6:DateBased_500pdr",
+   "b": "W1S8",
+   "b_option": "1.14:usn_gbu-16",
+   "bay": "B6 x B8",
+   "group": "C3",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays rcaf_cp-140_late C3: model simplification (lateral spacing, fins))"
+  },
+  {
+   "aircraft": "rcaf_cp-140_late",
+   "kind": "bay_conflict",
+   "a": "W1S8",
+   "a_option": "1.14:usn_gbu-16",
+   "b": "W1S7",
+   "b_option": "1.7:DateBased_500pdr",
+   "bay": "B8 x B10",
+   "group": "C3",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays rcaf_cp-140_late C3: model simplification (lateral spacing, fins))"
+  },
+  {
+   "aircraft": "rcaf_cp-140_late",
+   "kind": "bay_conflict",
+   "a": "W1S8",
+   "a_option": "1.8:DateBased_500pdr",
+   "b": "W1S7",
+   "b_option": "1.13:usn_gbu-16",
+   "bay": "B8 x B10",
+   "group": "C3",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays rcaf_cp-140_late C3: model simplification (lateral spacing, fins))"
+  },
+  {
+   "aircraft": "wp_su-27km",
+   "kind": "bay_conflict",
+   "a": "W2S2",
+   "a_option": "2.2:wp_aa-13|AA-13",
+   "b": "W2S1",
+   "b_option": "2.1:wp_as-12|AS-20",
+   "bay": "B3 x B4",
+   "group": "S2",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays wp_su-27km S2: model simplification (positions 0.48 m apart, fins))"
+  },
+  {
+   "aircraft": "wp_su-27km",
+   "kind": "bay_conflict",
+   "a": "W2S2",
+   "a_option": "2.2:wp_as-12|AS-20",
+   "b": "W2S1",
+   "b_option": "2.1:wp_aa-13|AA-13",
+   "bay": "B3 x B4",
+   "group": "S2",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays wp_su-27km S2: model simplification (positions 0.48 m apart, fins))"
+  },
+  {
+   "aircraft": "wp_su-27km",
+   "kind": "bay_conflict",
+   "a": "W1S2",
+   "a_option": "1.2:wp_aa-13|AA-13",
+   "b": "W1S1",
+   "b_option": "1.1:wp_as-12|AS-20",
+   "bay": "B5 x B6",
+   "group": "S2",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays wp_su-27km S2: model simplification (positions 0.48 m apart, fins))"
+  },
+  {
+   "aircraft": "wp_su-27km",
+   "kind": "bay_conflict",
+   "a": "W1S2",
+   "a_option": "1.2:wp_as-12|AS-20",
+   "b": "W1S1",
+   "b_option": "1.1:wp_aa-13|AA-13",
+   "bay": "B5 x B6",
+   "group": "S2",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays wp_su-27km S2: model simplification (positions 0.48 m apart, fins))"
+  },
+  {
+   "aircraft": "usn_f-35c",
+   "kind": "bay_conflict",
+   "a": "W1S2",
+   "a_option": "1.2:usn_aim-120d3",
+   "b": "W1S6",
+   "b_option": "1.8:usn_gbu-31v1",
+   "bay": "B4 x B6",
+   "group": "F3",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays usn_f-35c F3: model simplification (mirror of a stock-carried pair))"
+  },
+  {
+   "aircraft": "usn_p-8a",
+   "kind": "bay_conflict",
+   "a": "W1S5",
+   "a_option": "1.5:usn_mk54_air",
+   "b": "W1S4",
+   "b_option": "1.4:usn_haawc_p8",
+   "bay": "B1 x B2",
+   "group": "P1",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays usn_p-8a P1: model simplification (oversized store model: HAAWC drawn with its tail kit spread, 2-7 cm))"
+  },
+  {
+   "aircraft": "usn_p-8a",
+   "kind": "bay_conflict",
+   "a": "W1S2",
+   "a_option": "1.2:usn_haawc_p8",
+   "b": "W1S1",
+   "b_option": "1.1:usn_mk54_air",
+   "bay": "B4 x B5",
+   "group": "P1",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays usn_p-8a P1: model simplification (oversized store model: HAAWC drawn with its tail kit spread, 2-7 cm))"
+  },
+  {
+   "aircraft": "raaf_p8",
+   "kind": "bay_conflict",
+   "a": "W1S5",
+   "a_option": "1.5:usn_mk54_air",
+   "b": "W1S4",
+   "b_option": "1.4:DateBased_LRLWT",
+   "bay": "B1 x B2",
+   "group": "P1",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays raaf_p8 P1: model simplification (oversized store model: HAAWC drawn with its tail kit spread, 2-7 cm))"
+  },
+  {
+   "aircraft": "raaf_p8",
+   "kind": "bay_conflict",
+   "a": "W1S2",
+   "a_option": "1.2:DateBased_LRLWT",
+   "b": "W1S1",
+   "b_option": "1.1:usn_mk54_air",
+   "bay": "B4 x B5",
+   "group": "P1",
+   "reason": "user: lifted in the bomb bay clash review, 2026-12-05",
+   "reviewed": "user, 2026-12-05 (review/bays raaf_p8 P1: model simplification (oversized store model: HAAWC drawn with its tail kit spread, 2-7 cm))"
+  },
+  {
+   "aircraft": "wp_taifun",
+   "kind": "part_rule",
+   "part": "TwinRackLeftWing",
+   "stations": [
+    "W2S5"
+   ],
+   "store": "wp_b8m-1",
+   "reason": "the B-8M1 pod sits on the pylon itself (0.6 cm, seated 1.9 cm) and the twin bomb beam passes 15 cm through it; the only evidence for showing the beam with it is the CAS loadout, which has no SubModelsToHide key at all (Recon, equally key-less, shows the beam inside the 800 l tank)",
+   "reviewed": "generator agent 3.7.19, 2026-12-10, exact triangle test (477 pairs, 0.152 m deep; pylon gap 0.006 m); applied on the coordinator's decision of 2026-12-10 (ALM 3.7.19)"
+  },
+  {
+   "aircraft": "wp_taifun",
+   "kind": "part_rule",
+   "part": "TwinRackRightWing",
+   "stations": [
+    "W2S6"
+   ],
+   "store": "wp_b8m-1",
+   "reason": "the B-8M1 pod sits on the pylon itself (0.3 cm, seated 2.1 cm) and the twin bomb beam passes 15 cm through it; the only evidence for showing the beam with it is the CAS loadout, which has no SubModelsToHide key at all (Recon, equally key-less, shows the beam inside the 800 l tank)",
+   "reviewed": "generator agent 3.7.19, 2026-12-10, exact triangle test (477 pairs, 0.152 m deep; pylon gap 0.003 m); applied on the coordinator's decision of 2026-12-10 (ALM 3.7.19)"
+  },
+  {
+   "aircraft": "profile_",
+   "kind": "exclude",
+   "reason": "the PLAAF Aircraft Pack's hidden helper unit that renders ammunition side views (aircraft/profile_.ini: HideIn=Encyclopedia,Signatures), not an aircraft",
+   "reviewed": "Brikan 2026-12-12 03:01 local: 'remove the hidden unit loadout sheet' (also removed from the mod folder with 2.0.3)"
+  }
+ ]
+}

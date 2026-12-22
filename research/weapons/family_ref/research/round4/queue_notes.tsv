@@ -1,0 +1,10 @@
+kind	family	designation	country	question
+designer_dates	HQS-7	HQS-7	Japan	HQS-7/8/9: leads not yet searched: TRDI 25-year history (技術研究本部二十五年史), Japan Ordnance Association 30-year history, Oki Electric company history, Central Procurement History (ruling 11).
+check	SKF-1	SKF-1	China	SKF series: no real-world source; possibly game-invented designations (ruling 11).
+designer_dates	SSQ-50	AN/SSQ-50A	United States	SSQ-50A/SSQ-48: DTIC ADA033812 'The Acquisition of Sonobuoys for the U.S. Navy' (May 1976), https://apps.dtic.mil/sti/tr/pdf/ADA033812.pdf, blocked to agents; the owner could open it (ruling 13).
+designer_dates	SSQ-955	SSQ-955B	United Kingdom	SSQ-955B: Forecast International 2004 lists SSQ-955 HIDAR for RN/RAF/French Navy (family-level only) (ruling 13).
+check	hpsrak m/49B	hpsrak m/49B	Sweden	Swedish 18 cm rocket: sources call it halvpansarraket m/49B (hprak); the store name 'hpsrak' matches no source (ruling 14).
+operators	A.244	A.244/S	Nigeria	A.244/S: SIPRI's first A244S delivery is Nigeria 1982 (NGA not on the page) (ruling 17).
+check	A.244	A.244	Italy	A.244/A.244/S M1: r4_06 cites Italian sources saying the A244 never equipped the Italian fleet, which conflicts with the existing ITA rows (A.244 1975, A.244/S M1 1987); re-check (ruling 17).
+check	KSB-2	KSB-2	China	KSB-2: no real-world source found; possibly a game-invented designation (ruling 18).
+operators	JSM	JSM	United States	JSM: re-add USA when the USAF's first delivery (contracted for 2026) is confirmed (ruling 24).

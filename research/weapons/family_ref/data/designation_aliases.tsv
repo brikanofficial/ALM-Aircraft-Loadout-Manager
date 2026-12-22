@@ -1,0 +1,11 @@
+family	designation	target	kind	reason
+GBU-12	GBU-12	GBU-12/B	variant	hidden-sheet GBU-12 is the GBU-12/B the master lists (same bomb, US spelling without /B)
+GBU-39	GBU-39/B	GBU-39	variant	hidden-sheet Swedish row: GBU-39/B is the GBU-39 SDB the master lists
+Penguin	Penguin-2	Penguin Mk 2	variant	SIPRI spelling of Penguin Mk 2 (its air deliveries are mostly the Mk 2 Mod 7 helicopter version)
+Marte	Marte-ER	MBDA Marte ER	variant	SIPRI spelling of the master's MBDA Marte ER
+LAU-68	adf_lau-68	usn_lau-68	variant	unnamed hidden-sheet Australian LAU-68 pod: the same LAU-68 as the unnamed master row usn_lau-68
+LAU-5003	rnzaf_lau-5003	LAU-5003	group	unnamed hidden-sheet New Zealand CRV7 pod: LAU-5003, warhead variant not stated
+R-27	R-27R/T	R-27R/T	group	SIPRI lumps R-27R and R-27T deliveries together
+KAB-500	KAB-500/1500	KAB-500/1500	group	SIPRI lumps KAB-500 and KAB-1500 variants together
+Aspide	Aspide-1A	Aspide Mk. 1A	variant	hidden-sheet Chinese row: Aspide-1A is the master's Aspide Mk. 1A
+CLDP	fr_tv-ct_cldp	CLDP	variant	round 2 (Brikan, Dec 14): the unnamed French hidden-sheet row is the master's CLDP

@@ -1,0 +1,15 @@
+kind	category	family	designation	country	stores	workbook
+designer_dates	Air-to-surface missiles	AGM-142	Popeye (AGM-142 Have Nap; Raptor = Rafael/Lockheed Martin US version)	Israel	raaf_agm-142e	02
+designer_dates	Air-to-surface missiles	AGM-154	AGM-154C-1 (JSOW Block III)	United States	raaf_agm-154c-1	02
+designer_dates	Air-to-surface missiles	AGM-158	AGM-158A (JASSM)	United States	raaf_agm-158a	02
+designer_dates	Air-to-surface missiles	AGM-65	AGM-65A Maverick	United States	mr_gripen_rb75	02
+designer_dates	Air-to-surface missiles	AGM-65	AGM-65A Maverick with Maverick Alternate Warhead (Swedish conversion)	United States	mr_viggen_rb75t	02
+designer_dates	Air-to-surface missiles	Brimstone	Brimstone	United Kingdom	mr_gripen_brimstone	02
+designer_dates	Air-to-surface missiles	KEPD-350	Taurus KEPD 350	Germany	mr_gripen_kepd350 | spa_kepd-350	02
+designer_dates	Air-to-surface missiles	Kh-29	Kh-29TE	Soviet Union / Russia	plaaf_kh-29te	02
+designer_dates	Air-to-surface missiles	Penguin	Penguin Mk 2 Mod 7 (US designation AGM-119B)	Norway	spa_agm-119b	02
+operators	Air-to-surface missiles	AGM-154	AGM-154C-1	United States	raaf_agm-154c-1	02
+operators	Air-to-surface missiles	AGM-45	AGM-45B	United States	usn_agm-45	02
+operators	Air-to-surface missiles	AGM-65	AGM-65D-2	United States	usaf_agm-65d2	02
+operators	Air-to-surface missiles	AKF-98	AKF-98	China	plaaf_akf-98	02
+operators	Air-to-surface missiles	AKF-98	AKF-98A	China	plaaf_akf-98a	02

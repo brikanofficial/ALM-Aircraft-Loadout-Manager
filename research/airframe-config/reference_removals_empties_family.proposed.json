@@ -1,0 +1,250 @@
+{
+ "_doc": "APPROVED by Brikan (card Dec 19 09:11 UTC, 'Drop them'). 23 ruled-out versions on 15 aircraft where the removal leaves the station family with no version, so the whole family (an ALM-added one, id with ~year) leaves those stations. aircraft -> station family id -> versions to stop offering. No stock store is listed.",
+ "aircraft": {
+  "fap_m2kdp": {
+   "super-530~2000": [
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "fr_super-530f",
+     "variant": "Super 530F"
+    }
+   ]
+  },
+  "fap_m2kp": {
+   "super-530~2000": [
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "fr_super-530f",
+     "variant": "Super 530F"
+    }
+   ]
+  },
+  "iaf_m2kh": {
+   "am-39~2000": [
+    {
+     "stations": [
+      "W1S5"
+     ],
+     "store": "fr_am-39",
+     "variant": "AM-39 B1"
+    },
+    {
+     "stations": [
+      "W1S5"
+     ],
+     "store": "fr_am-39_blk2_mod1",
+     "variant": "AM-39 B2M1"
+    }
+   ]
+  },
+  "iaf_m2ki": {
+   "super-530~2000": [
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "fr_super-530f",
+     "variant": "Super 530F"
+    }
+   ]
+  },
+  "iaf_m2kth": {
+   "am-39~2000": [
+    {
+     "stations": [
+      "W1S5"
+     ],
+     "store": "fr_am-39",
+     "variant": "AM-39 B1"
+    },
+    {
+     "stations": [
+      "W1S5"
+     ],
+     "store": "fr_am-39_blk2_mod1",
+     "variant": "AM-39 B2M1"
+    }
+   ]
+  },
+  "iaf_m2kti": {
+   "super-530~2000": [
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "fr_super-530f",
+     "variant": "Super 530F"
+    }
+   ]
+  },
+  "idn_a-4e": {
+   "agm-12~1971": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usn_agm-12b",
+     "variant": "AGM-12B"
+    }
+   ],
+   "agm-45~1971": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usn_agm-45",
+     "variant": "AGM-45A"
+    }
+   ]
+  },
+  "rok_f35a": {
+   "agm-158~2027": [
+    {
+     "stations": [
+      "W2S3",
+      "W2S4"
+     ],
+     "store": "usn_agm-158b-2",
+     "variant": "AGM-158B-2"
+    },
+    {
+     "stations": [
+      "W2S3",
+      "W2S4"
+     ],
+     "store": "usn_agm-158c-3",
+     "variant": "AGM-158C-3"
+    }
+   ]
+  },
+  "rsaf_tsr2_gr51": {
+   "agm-45~1974": [
+    {
+     "stations": [
+      "W2S1",
+      "W2S2",
+      "W2S3",
+      "W2S4"
+     ],
+     "store": "usn_agm-45",
+     "variant": "AGM-45A"
+    }
+   ]
+  },
+  "spa_f1c": {
+   "am-39~1999": [
+    {
+     "stations": [
+      "W1S4"
+     ],
+     "store": "fr_am-39",
+     "variant": "AM-39 B1"
+    },
+    {
+     "stations": [
+      "W1S4"
+     ],
+     "store": "fr_am-39_blk2_mod1",
+     "variant": "AM-39 B2M1"
+    }
+   ]
+  },
+  "spa_f1e": {
+   "am-39~1999": [
+    {
+     "stations": [
+      "W1S4"
+     ],
+     "store": "fr_am-39",
+     "variant": "AM-39 B1"
+    },
+    {
+     "stations": [
+      "W1S4"
+     ],
+     "store": "fr_am-39_blk2_mod1",
+     "variant": "AM-39 B2M1"
+    }
+   ]
+  },
+  "uae_m2k-9": {
+   "super-530~2000": [
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "fr_super-530f",
+     "variant": "Super 530F"
+    }
+   ]
+  },
+  "uae_m2k-9_dad": {
+   "super-530~2000": [
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "fr_super-530f",
+     "variant": "Super 530F"
+    }
+   ]
+  },
+  "uae_m2k_rad": {
+   "super-530~2000": [
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "fr_super-530f",
+     "variant": "Super 530F"
+    }
+   ]
+  },
+  "ukr_m2k-5f": {
+   "am-39~2000": [
+    {
+     "stations": [
+      "W1S5"
+     ],
+     "store": "fr_am-39",
+     "variant": "AM-39 B1"
+    },
+    {
+     "stations": [
+      "W1S5"
+     ],
+     "store": "fr_am-39_blk2_mod1",
+     "variant": "AM-39 B2M1"
+    }
+   ],
+   "super-530~2000": [
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "fr_super-530f",
+     "variant": "Super 530F"
+    }
+   ]
+  }
+ }
+}

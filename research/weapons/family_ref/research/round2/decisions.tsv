@@ -1,0 +1,31 @@
+decision	title	file	designation	operator_code
+1	RB24J stays AIM-9P-3 with Sweden 1977: no change			
+2	LAU-68: the US row becomes LAU-68D/A (its own heading, 1985/1987, r2_03 sources); Australia's 1969 row under plain LAU-68 (no master Name change: decision 16)			
+3	Penguin Mk 2 Mod 7: the two USA rows merged (their dates, basis and sources: decision 14)			
+4	GBU-49: one France row 2007/2009 (French Navy first; Air Force 2009); the US designer row 2007/2009, first delivery anywhere, and its master row mr_gripen_gbu49			
+5	Meteor Spain: IOC 2014 kept, FOC 2020, operational on Eurofighter Jan 2022			
+6	Marte ER: the designer row Italy, designer used: no (ITA out of G); the Qatar row. Its dates are ruling 17's, so its lines are under decision 17			
+7	AIM-9L/I 1989/1991 Low (designer used: yes, DEU in G); the AIM-9JULI part is dropped (ruling 21)			
+8	Litening (Israel designer) 1994/1996 Medium from r2_05 (r2_02's 1995 line dropped)			
+9	HMP-250: KOR operator row (Medium, no dates) from r2_05			
+10	LS-6/500: PAK operator row 2010 High (SIPRI, LS-6-500 for JF-17)			
+11	Phase-A decisions as built (AS.11/AS.12 and CLDP to France, AIM-9L/I designer Germany)			
+12	CLDP: Italy's operator row 1997/1998 High from the SIPRI delivery record; France's designer row keeps 1993			
+13	lgt_rocket_pack: GBR out of master G and the page (the UK designer never fielded it; the UK stays the designer)			
+14	Penguin Mk 2 Mod 7: the earlier date stands, 1991/1993 Medium (SIPRI 64 delivered 1991-1993), on the USA row, the designer row (Norway, designer used: no) and master spa_agm-119b			
+15	RB 75T (High) and Kh-29TE (Low): r2_04's confidence, date basis and sources; IOC and FOC stay			
+16	"LAU-68: no master Name change (C is ALM's display name); the master Date basis starts ""Dates are the LAU-68D/A's (the only dated variant)""; AUS stays in G"			
+17	Marte ER by aircraft use only (replaces decision 6's dates); its dates are ruling 23's, so its lines are under decision 23			
+18	move_row keeps a designer row on every heading: plain LAU-68 gets a USA research-pending designer row above the AUS row (shown under decision 2's move lines)			
+19	Kept as built: a designer line fills every pending moved row under its heading, and G takes the designer's own code when designer used: yes (master Pods rows 28 and 29 under decision 8)			
+20	LAU-68D/A: the US row's confidence Medium, from r2_03			
+21	AIM-9JULI held for the owner (replaced by ruling 22)			
+22	AIM-9JULI 1996/1998 Low, an estimate (owner's card): the designer row (no code), master row 11 (spa_aim-9juli) and Spain's own row, over r2_06's 1998/2000 lines			
+23	Marte ER from SIPRI's NH-90 NFH record (amends ruling 17): the Qatar row 2023/2025 High and the Italy designer row 2023/2025 (first test 2018); master it_marte_mk2 N/O/P 2018/2023/2025			
+24	AIM-9B, AIM-9L and AIM-9M notes from a page of the 1987 DoD milestone data base (owner's card; replaced by ruling 26)			
+25	AIM-9JULI: Spain's two rows merged (re-review item 3): the master-backed row (1996/1998, Low, AIM-9JULI) takes code ESP and the round-1 ESP row's sources; the ESP row is deleted			
+26	AIM-9B, AIM-9L and AIM-9M Date basis, the final text (replaces ruling 24's text and undoes its add_source lines; Date sources stay live): master AAM rows 36 and 51, 42 and 53, and 43, and the USA designer rows on workbook 01's AIM-9 sheet; dates unchanged			
+8		r2_05.tsv	AN/AAQ-28 Litening	ISR
+9		r2_05.tsv	bel_hmp-250	KOR
+22		r2_06_juli.tsv	AIM-9JULI	DEU
+22		r2_06_juli.tsv	AIM-9JULI	ESP

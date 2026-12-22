@@ -1,0 +1,446 @@
+{
+ "usn_mh-60r": {
+  "proposal": "SSQ-53 until 2005, then: SSQ-53D 2006 (sourced), SSQ-53E 2006 (sourced, no store), SSQ-53F 2006 (sourced), SSQ-53G 2017 (sourced), SSQ-53H 2024 (sourced)\nSSQ-62 until 2005, then: SSQ-62C 2006 (sourced), SSQ-62D 2006 (lead), SSQ-62E 2006 (sourced), SSQ-62F 2016 (sourced), SSQ-62G 2024 (lead)\nSSQ-77: keep as is; leads only: SSQ-77C 2006 (lead)\nusn_ssq-77 (stock store): keep as is; leads only: SSQ-77C 2006 (lead)",
+  "evidence": "8 sourced, 4 leads",
+  "notes": "DIFAR/DICASS fully sourced: GOA EIS 2011 (53D/E, 62C with MH-60R), DPA SOO 2020 + production spec (53F, 62E; P-3C/P-8A/MH-60R), Ultra datasheets (53G, 53H, 62F for P-8A and MH-60R). 62D and 62G are leads. The stock usn_ssq-77 has no MH-60R source for any VLAD variant.",
+  "file": "out_V1_us.json"
+ },
+ "usn_mh-60r_p2": {
+  "proposal": "SSQ-53 until 2005, then: SSQ-53D 2006 (sourced), SSQ-53E 2006 (sourced, no store), SSQ-53F 2006 (sourced), SSQ-53G 2017 (sourced), SSQ-53H 2024 (sourced)\nSSQ-62 until 2005, then: SSQ-62C 2006 (sourced), SSQ-62D 2006 (lead), SSQ-62E 2006 (sourced), SSQ-62F 2016 (sourced), SSQ-62G 2024 (lead)\nSSQ-77: keep as is; leads only: SSQ-77C 2006 (lead)",
+  "evidence": "8 sourced, 3 leads",
+  "notes": "Same evidence as usn_mh-60r (same airframe and acoustic system); no stock store to replace.",
+  "file": "out_V1_us.json"
+ },
+ "usn_p-2h": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41A 1971 (lead, no store), SSQ-41B 1975 (lead)\nSSQ-47: keep as is; leads only: SSQ-47B 1975 (lead, no store)",
+  "evidence": "0 sourced, 3 leads",
+  "notes": "No SP-2H source names any lettered variant; all proposals are leads. 41A and 47B share the original stores (usn_ssq-41, usn_ssq-47), so only the 41B (usn_ssq-41b) changes the loadout.",
+  "file": "out_V1_us.json"
+ },
+ "usn_p-3c": {
+  "proposal": "SSQ-41 until 1970, then: SSQ-41A 1971 (lead, no store), SSQ-41B 1975 (sourced)\nusn_ssq-41 (stock store) until 1974, then: SSQ-41B 1975 (sourced)\nSSQ-47 until 1974, then: SSQ-47B 1975 (sourced, no store)\nSSQ-53 until 1973, then: SSQ-53A 1974 (sourced, no store), SSQ-53B 1981 (sourced), SSQ-53D 1989 (sourced), SSQ-53E 1998 (sourced, no store), SSQ-53F 2000 (sourced), SSQ-53G 2017 (lead)\nSSQ-62 until 1980, then: SSQ-62B 1981 (sourced), SSQ-62C 1995 (sourced), SSQ-62D 1997 (sourced), SSQ-62E 1999 (sourced), SSQ-62F 2016 (lead)\nSSQ-77 until 1980, then: SSQ-77A 1981 (sourced, no store), SSQ-77B 1990 (sourced), SSQ-77C 2004 (sourced)",
+  "evidence": "15 sourced, 3 leads",
+  "notes": "Best-documented aircraft. Not sourced: 41A (P-3C not named), 53G and 62F (Ultra names only P-8A/MH-60R). The stock usn_ssq-41 should be joined by usn_ssq-41b from 1975. Variants 41A, 47B, 53A and 77A share the original stores.",
+  "file": "out_V1_us.json"
+ },
+ "usn_p-8a": {
+  "proposal": "SSQ-53 until 2012, then: SSQ-53F 2013 (sourced), SSQ-53G 2015 (sourced), SSQ-53H 2024 (sourced)\nSSQ-62 until 2012, then: SSQ-62E 2013 (sourced), SSQ-62F 2015 (sourced), SSQ-62G 2024 (lead)",
+  "evidence": "5 sourced, 1 leads",
+  "notes": "All proposals sourced except 62G. Note the 53G/62F dates for P-8A (2015) are earlier than for other aircraft (2017/2016) because the first buys were made specifically for P-8A Increment 2.",
+  "file": "out_V1_us.json"
+ },
+ "usn_s-2e": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41A 1971 (lead, no store), SSQ-41B 1975 (lead)\nSSQ-47 until 1974, then: SSQ-47B 1975 (sourced, no store)\nSSQ-53: keep as is; leads only: SSQ-53A 1974 (lead, no store)",
+  "evidence": "1 sourced, 3 leads",
+  "notes": "Only the 47B is sourced (via its stated AQA-7 compatibility). 53B and later are not proposed: no source says they were certified or tested for the S-2G. 41A/47B/53A share the original stores.",
+  "file": "out_V1_us.json"
+ },
+ "usn_s-3a": {
+  "proposal": "SSQ-41 until 1973, then: SSQ-41A 1974 (sourced, no store), SSQ-41B 1975 (lead)\nSSQ-47 until 1974, then: SSQ-47B 1975 (sourced, no store)\nSSQ-53 until 1973, then: SSQ-53A 1974 (sourced, no store), SSQ-53B 1981 (lead)\nSSQ-62: keep as is; leads only: SSQ-62B 1981 (lead)\nSSQ-77 until 1980, then: SSQ-77A 1981 (sourced, no store), SSQ-77B 1990 (sourced)",
+  "evidence": "5 sourced, 3 leads",
+  "notes": "Sourced: 41A, 47B, 53A, 77A, 77B. Leads: 41B, 53B, 62B. S-3A airframes were converted to S-3B by 1994 (FI), so later variants are proposed only under usn_s-3b.",
+  "file": "out_V1_us.json"
+ },
+ "usn_s-3b": {
+  "proposal": "SSQ-41 until 1986, then: SSQ-41A 1987 (sourced, no store), SSQ-41B 1987 (lead)\nSSQ-47: keep as is; leads only: SSQ-47B 1987 (lead, no store)\nSSQ-53: keep as is; leads only: SSQ-53A 1987 (lead, no store), SSQ-53B 1987 (lead), SSQ-53D 1989 (lead)\nSSQ-62: keep as is; leads only: SSQ-62B 1987 (lead), SSQ-62C 1995 (lead)\nSSQ-77 until 1986, then: SSQ-77A 1987 (sourced, no store), SSQ-77B 1990 (sourced)",
+  "evidence": "3 sourced, 7 leads",
+  "notes": "keep_original_until = 1986 for every family: the S-3B (1987) never had a year before lettered variants existed. Sourced: 41A, 77A, 77B. Everything else is a lead (FI lists unlettered SSQ-53/62 for the S-3).",
+  "file": "out_V1_us.json"
+ },
+ "usn_sh-2f": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41A 1973 (lead, no store), SSQ-41B 1975 (lead)\nSSQ-47: keep as is; leads only: SSQ-47B 1975 (lead, no store)\nSSQ-53 until 1973, then: SSQ-53A 1974 (sourced, no store), SSQ-53B 1981 (lead), SSQ-53D 1989 (lead)\nSSQ-62: keep as is; leads only: SSQ-62B 1981 (lead)\nSSQ-77 until 1980, then: SSQ-77A 1981 (sourced, no store), SSQ-77B 1990 (sourced)",
+  "evidence": "3 sourced, 6 leads",
+  "notes": "LAMPS Mk I: buoy audio relayed to the ship by AKT-22, so the limit is the ship's receiver/processor. Sourced: 53A, 77A, 77B. The 1998 NTSP names the SH-2G, not the SH-2F.",
+  "file": "out_V1_us.json"
+ },
+ "usn_sh-3h": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41A 1973 (lead, no store), SSQ-41B 1975 (lead)\nusn_ssq-41 (stock store): keep as is; leads only: SSQ-41B 1975 (lead)\nSSQ-47: keep as is; leads only: SSQ-47B 1975 (lead, no store)\nSSQ-53: keep as is; leads only: SSQ-53A 1974 (lead, no store), SSQ-53B 1981 (lead), SSQ-53D 1989 (lead)\nusn_ssq-53 (stock store): keep as is; leads only: SSQ-53B 1981 (lead), SSQ-53D 1989 (lead)\nSSQ-62: keep as is; leads only: SSQ-62B 1981 (lead)\nusn_ssq-62 (stock store): keep as is; leads only: SSQ-62B 1981 (lead)\nSSQ-77 until 1980, then: SSQ-77A 1981 (sourced, no store), SSQ-77B 1990 (sourced)",
+  "evidence": "2 sourced, 11 leads",
+  "notes": "Only 77A/77B are sourced (FI lists the 'SH-3 Sea King'). The SH-3H's sonobuoy processing is documented only from the 1976 Bendix processor (GAO) and the AQS-13E (1981, FI); no source names its LOFAR, DIFAR or DICASS variants. All three stock stores get lead proposals only.",
+  "file": "out_V1_us.json"
+ },
+ "usn_sh-60b": {
+  "proposal": "SSQ-53 until 1983, then: SSQ-53A 1984 (lead, no store), SSQ-53B 1984 (lead), SSQ-53D 1989 (sourced), SSQ-53E 1998 (sourced, no store), SSQ-53F 2000 (sourced)\nSSQ-62 until 1983, then: SSQ-62B 1984 (sourced), SSQ-62C 1995 (sourced), SSQ-62D 1997 (sourced), SSQ-62E 1999 (sourced)\nSSQ-77 until 1983, then: SSQ-77A 1984 (sourced, no store), SSQ-77B 1990 (sourced)",
+  "evidence": "9 sourced, 2 leads",
+  "notes": "LAMPS Mk III: buoy data processed on the helicopter (UYS-1) and/or relayed to the ship's SQQ-28. Sourced via the 1998 NTSP (53D/E, 62B-E, 77B), FI SSQ-77(V) (77A) and a 2013 article (53F). Leads: 53A, 53B. 53G/62F not proposed: the SH-60B left service before they were produced (no source).",
+  "file": "out_V1_us.json"
+ },
+ "usn_sh-60b_late": {
+  "proposal": "SSQ-53 until 1983, then: SSQ-53A 1984 (lead, no store), SSQ-53B 1984 (lead), SSQ-53D 1989 (sourced), SSQ-53E 1998 (sourced, no store), SSQ-53F 2000 (sourced)\nSSQ-62 until 1983, then: SSQ-62B 1984 (sourced), SSQ-62C 1995 (sourced), SSQ-62D 1997 (sourced), SSQ-62E 1999 (sourced)\nSSQ-77 until 1983, then: SSQ-77A 1984 (sourced, no store), SSQ-77B 1990 (sourced)",
+  "evidence": "9 sourced, 2 leads",
+  "notes": "Same airframe and acoustic chain as usn_sh-60b; same proposals. If this entry represents only the late (1990s-2000s) aircraft, the early leads (53A, 53B) matter less.",
+  "file": "out_V1_us.json"
+ },
+ "usn_sh-60f": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41B 1989 (lead)\nSSQ-47: keep as is; leads only: SSQ-47B 1989 (lead, no store)\nSSQ-53 until 1988, then: SSQ-53B 1989 (lead), SSQ-53D 1989 (sourced), SSQ-53E 1998 (sourced, no store), SSQ-53F 2000 (lead)\nSSQ-62 until 1988, then: SSQ-62B 1989 (sourced), SSQ-62C 1995 (sourced), SSQ-62D 1997 (sourced), SSQ-62E 1999 (sourced)\nSSQ-77 until 1988, then: SSQ-77A 1989 (sourced, no store), SSQ-77B 1990 (sourced)",
+  "evidence": "8 sourced, 4 leads",
+  "notes": "All five generic links start 1989, after lettered variants existed, so originals are not offered. Sourced: 53D/E, 62B-E (1998 NTSP), 77A/77B (FI). Leads: 41B, 47B, 53B, 53F.",
+  "file": "out_V1_us.json"
+ },
+ "usn_v-19a": {
+  "proposal": "SSQ-53: keep as is; leads only: SSQ-53A 1977 (lead, no store), SSQ-53B 1981 (lead), SSQ-53D 1989 (lead)\nusn_ssq-53 (stock store): keep as is; leads only: SSQ-53B 1981 (lead), SSQ-53D 1989 (lead)\nSSQ-62: keep as is; leads only: SSQ-62B 1981 (lead)\nusn_ssq-62 (stock store): keep as is; leads only: SSQ-62B 1981 (lead)\nSSQ-77: keep as is; leads only: SSQ-77A 1981 (lead, no store), SSQ-77B 1990 (lead)\nusn_ssq-77 (stock store): keep as is; leads only: SSQ-77B 1990 (lead)",
+  "evidence": "0 sourced, 10 leads",
+  "notes": "All leads by design: no real acoustic system exists for this airframe. Variants mirror what the US bought in the years the proposal covers; later variants (53E/F, 62C-E) could be added the same way.",
+  "file": "out_V1_us.json"
+ },
+ "rcaf_ch-124": {
+  "proposal": "SSQ-47: keep as is; leads only: SSQ-47B 1981 (lead, no store)\nSSQ-41: keep as is; leads only: SSQ-41B 1989 (lead)\nSSQ-53 until 1995, then: SSQ-53B 1986 (lead), SSQ-53D 1996 (sourced), SSQ-53F 2013 (lead)\nusn_ssq-62: keep as is; leads only: SSQ-62B (year not found) (lead), SSQ-62E 2012 (lead)\nusn_ssq-77: keep as is; leads only: SSQ-77B 1992 (lead)",
+  "evidence": "1 sourced, 7 leads",
+  "notes": "Sea King buoy use comes only via SKUP (1981-84), the HAPS UYS-503 testbed (1986-89) and the CH124B HELTAS conversion (1992-95). Canada's helicopter DIFAR/BT were the G-size Q-553G and Q-536 (DND), not in the catalog.",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rcaf_ch-124a": {
+  "proposal": "SSQ-47: keep as is; leads only: SSQ-47B 1981 (lead, no store)\nSSQ-41: keep as is; leads only: SSQ-41B 1989 (lead)\nSSQ-53 until 1995, then: SSQ-53B 1986 (lead), SSQ-53D 1996 (sourced), SSQ-53F 2013 (lead)\nusn_ssq-62: keep as is; leads only: SSQ-62B (year not found) (lead), SSQ-62E 2012 (lead)\nusn_ssq-77: keep as is; leads only: SSQ-77B 1992 (lead)",
+  "evidence": "1 sourced, 7 leads",
+  "notes": "Sea King buoy use comes only via SKUP (1981-84), the HAPS UYS-503 testbed (1986-89) and the CH124B HELTAS conversion (1992-95). Canada's helicopter DIFAR/BT were the G-size Q-553G and Q-536 (DND), not in the catalog.",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rcaf_cp-107_mk1": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41A 1971 (lead, no store), SSQ-41B (year not found) (lead)\nSSQ-47: keep as is; leads only: SSQ-47B 1975 (lead, no store)\nusn_ssq-53: keep as is (nothing found)\nusn_ssq-62: keep as is (nothing found)\nusn_ssq-77: keep as is (nothing found)",
+  "evidence": "0 sourced, 3 leads",
+  "notes": "Argus (1957-81/82) buoys documented: SSQ-2B Mod 9 (1963), SSQ-36B BT and Canadian-made SSQ-503/504 ('later fitting'). No Canadian SSQ-41 or SSQ-47 purchase found, so all variants are leads. The stock SSQ-53/62/77 have no processor support; the author decides whether that counts as 'ruled out'.",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rcaf_cp-107_mk1_early": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41A 1971 (lead, no store), SSQ-41B (year not found) (lead)\nSSQ-47: keep as is; leads only: SSQ-47B 1975 (lead, no store)\nusn_ssq-53: keep as is (nothing found)\nusn_ssq-62: keep as is (nothing found)\nusn_ssq-77: keep as is (nothing found)",
+  "evidence": "0 sourced, 3 leads",
+  "notes": "Argus (1957-81/82) buoys documented: SSQ-2B Mod 9 (1963), SSQ-36B BT and Canadian-made SSQ-503/504 ('later fitting'). No Canadian SSQ-41 or SSQ-47 purchase found, so all variants are leads. The stock SSQ-53/62/77 have no processor support; the author decides whether that counts as 'ruled out'.",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rcaf_cp-107_mk1_late": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41A 1971 (lead, no store), SSQ-41B (year not found) (lead)\nSSQ-47: keep as is; leads only: SSQ-47B 1975 (lead, no store)\nusn_ssq-53: keep as is (nothing found)\nusn_ssq-62: keep as is (nothing found)\nusn_ssq-77: keep as is (nothing found)",
+  "evidence": "0 sourced, 3 leads",
+  "notes": "Argus (1957-81/82) buoys documented: SSQ-2B Mod 9 (1963), SSQ-36B BT and Canadian-made SSQ-503/504 ('later fitting'). No Canadian SSQ-41 or SSQ-47 purchase found, so all variants are leads. The stock SSQ-53/62/77 have no processor support; the author decides whether that counts as 'ruled out'.",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rcaf_cp-107_mk2": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41A 1971 (lead, no store), SSQ-41B (year not found) (lead)\nSSQ-47: keep as is; leads only: SSQ-47B 1975 (lead, no store)\nusn_ssq-53: keep as is (nothing found)\nusn_ssq-62: keep as is (nothing found)\nusn_ssq-77: keep as is (nothing found)",
+  "evidence": "0 sourced, 3 leads",
+  "notes": "Argus (1957-81/82) buoys documented: SSQ-2B Mod 9 (1963), SSQ-36B BT and Canadian-made SSQ-503/504 ('later fitting'). No Canadian SSQ-41 or SSQ-47 purchase found, so all variants are leads. The stock SSQ-53/62/77 have no processor support; the author decides whether that counts as 'ruled out'.",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rcaf_cp-107_mk2_early": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41A 1971 (lead, no store), SSQ-41B (year not found) (lead)\nSSQ-47: keep as is; leads only: SSQ-47B 1975 (lead, no store)\nusn_ssq-53: keep as is (nothing found)\nusn_ssq-62: keep as is (nothing found)\nusn_ssq-77: keep as is (nothing found)",
+  "evidence": "0 sourced, 3 leads",
+  "notes": "Argus (1957-81/82) buoys documented: SSQ-2B Mod 9 (1963), SSQ-36B BT and Canadian-made SSQ-503/504 ('later fitting'). No Canadian SSQ-41 or SSQ-47 purchase found, so all variants are leads. The stock SSQ-53/62/77 have no processor support; the author decides whether that counts as 'ruled out'.",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rcaf_cp-107_mk2_late": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41A 1971 (lead, no store), SSQ-41B (year not found) (lead)\nSSQ-47: keep as is; leads only: SSQ-47B 1975 (lead, no store)\nusn_ssq-53: keep as is (nothing found)\nusn_ssq-62: keep as is (nothing found)\nusn_ssq-77: keep as is (nothing found)",
+  "evidence": "0 sourced, 3 leads",
+  "notes": "Argus (1957-81/82) buoys documented: SSQ-2B Mod 9 (1963), SSQ-36B BT and Canadian-made SSQ-503/504 ('later fitting'). No Canadian SSQ-41 or SSQ-47 purchase found, so all variants are leads. The stock SSQ-53/62/77 have no processor support; the author decides whether that counts as 'ruled out'.",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rcaf_cp-140_early": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41A 1980 (lead, no store), SSQ-41B 1980 (lead)\nSSQ-53 until 1995, then: SSQ-53A 1980 (lead, no store), SSQ-53B 1984 (lead), SSQ-53D 1996 (sourced), SSQ-53F 2013 (sourced), SSQ-53G 2023 (sourced)\nSSQ-62 until 2011, then: SSQ-62B (year not found) (lead), SSQ-62E 2012 (sourced), SSQ-62F 2022 (sourced)\nSSQ-77: keep as is; leads only: SSQ-77A 1981 (lead, no store), SSQ-77B 1990 (lead), SSQ-77C (year not found) (lead)",
+  "evidence": "5 sourced, 8 leads",
+  "notes": "Post-2004 variants (53F, 53G, 62E, 62F) reach the legacy entry through the AIMP/ASLEP modernization of the same airframes, following the input's pattern (SSQ-530 from 2004). Canadian-built buoys came from Hermes (Dartmouth) and Sparton of Canada (London, Ont.) under DND/US Navy contracts; no licence agreement or date found.",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rcaf_cp-140_late": {
+  "proposal": "SSQ-62 until 2011, then: SSQ-62E 2014 (sourced), SSQ-62F 2022 (sourced)\nSSQ-77: keep as is; leads only: SSQ-77A 2014 (lead, no store), SSQ-77B 2014 (lead), SSQ-77C 2014 (lead)\nusn_ssq-41: keep as is; leads only: SSQ-41B 2014 (lead)\nusn_ssq-53 stays; add: SSQ-53D 2014 (sourced), SSQ-53F 2014 (sourced), SSQ-53G 2023 (sourced)",
+  "evidence": "5 sourced, 4 leads",
+  "notes": "CP-140M (UYS-504 MVASP). SSQ-573/565 production in Halifax began 2007 (Ultra history), but no DND buy of either was found; outside this task's families.",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rn_merlin_hm1": {
+  "proposal": "SSQ-981 until 2003, then: SSQ-981E 2004 (sourced, no store), SSQ-981F 2019 (sourced, no store), SSQ-981A 2001 (lead, no store), SSQ-981B 2001 (lead, no store)\nSSQ-906 until 2018, then: SSQ-906G 2019 (sourced)\nSSQ-955 stays; add: SSQ-955A 2019 (sourced, no store), SSQ-955B 2019 (sourced)\nSSQ-62: keep as is; leads only: SSQ-62F 2021 (lead)",
+  "evidence": "5 sourced, 3 leads",
+  "notes": "2019 items come from the Merlin Mk2 support contract HELSME/0001 (awarded Dec 2018) and reach HM1 via the HM2 conversion, as in the input. SSQ-955 unlettered kept from the input's 2001 (AQS-903 HIDAR class); its own service year was not found.",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rn_merlin_hm2": {
+  "proposal": "SSQ-981 until 2013, then: SSQ-981E 2014 (sourced, no store), SSQ-981F 2019 (sourced, no store)\nSSQ-906 until 2018, then: SSQ-906G 2019 (sourced)\nSSQ-955 stays; add: SSQ-955A 2019 (sourced, no store), SSQ-955B 2019 (sourced)\nSSQ-62: keep as is; leads only: SSQ-62F 2021 (lead)",
+  "evidence": "5 sourced, 1 leads",
+  "notes": "Merlin Mk2 lists (2019): SSQ-926, 937D, 955/955A/955B, 963D, 906G and Barra 981E/981F; no US buoys. The Ultra contracts of Feb 2025 (GBP 18M) and Feb 2026 (GBP 40M) name no types.",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rn_nimrod_mr1": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41A 1971 (lead, no store), SSQ-41B (year not found) (lead)\nSSQ-47: keep as is (nothing found)\nSSQ-801: keep as is (nothing found)\nSSQ-981 until 1989, then: SSQ-981A 1990 (sourced, no store), SSQ-981B 1996 (lead, no store), SSQ-981E 2004 (lead, no store)\nSSQ-906: keep as is (nothing found)\nusn_ssq-41: keep as is; leads only: SSQ-41A 1971 (lead, no store), SSQ-41B (year not found) (lead)",
+  "evidence": "1 sourced, 6 leads",
+  "notes": "The MR1 never had the AQS-901: Barra and SSQ-906 reach it only through the MR2 conversion, which the game also models as rn_nimrod_mr2. Consider limiting the MR1 to AQA-5-era buoys (Mk 1C, UK Jezebel).",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rn_nimrod_mr2": {
+  "proposal": "SSQ-801: keep as is (nothing found)\nSSQ-981 until 1989, then: SSQ-981A 1990 (sourced, no store), SSQ-981B 1996 (lead, no store), SSQ-981E 2004 (lead, no store)\nSSQ-906: keep as is (nothing found)\nSSQ-41: keep as is; leads only: SSQ-41B 1979 (lead)\nSSQ-47: keep as is (nothing found)\nSSQ-53: keep as is; leads only: SSQ-53B 1984 (lead), SSQ-53D 1991 (lead)\nusn_ssq-41: keep as is; leads only: SSQ-41B 1979 (lead)",
+  "evidence": "1 sourced, 6 leads",
+  "notes": "RAF HS Journal 64: the MR2 brought 'several new types' of mostly smaller UK buoys with 99 RF channels. The AQS-971 (2002) derives from CDC's UYS-503 (forum), which accepts US-inventory buoys, but no UK purchase of US buoys before the P-8 era was found (Hansard 2001 only mentions US Navy sonobuoy prices).",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rn_sea_king_has5": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41B 1981 (lead)\nSSQ-801: keep as is (nothing found)\nSSQ-981 until 1989, then: SSQ-981A 1990 (sourced, no store), SSQ-981B 1996 (lead, no store), SSQ-981E 2004 (lead, no store)\nusn_ssq-41: keep as is; leads only: SSQ-41B 1981 (lead)",
+  "evidence": "1 sourced, 4 leads",
+  "notes": "Barra (1990) comes via the HAS.6 conversion (Mk 6 upgrades completed 1991, FI).",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rn_sea_king_has6": {
+  "proposal": "SSQ-801: keep as is (nothing found)\nSSQ-981 until 1989, then: SSQ-981A 1990 (sourced, no store), SSQ-981B 1996 (lead, no store), SSQ-981E 2004 (lead, no store)\nSSQ-906: keep as is (nothing found)\nrn_ssq-906: keep as is (nothing found)",
+  "evidence": "1 sourced, 2 leads",
+  "notes": "LAPADS AQS-902G-DS processed sonobuoys plus the Type 195M/2069 dipper; buoy types beyond Barra are not documented.",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rn_sea_lynx_has3": {
+  "proposal": "rn_ssq-906: keep as is (nothing found)",
+  "evidence": "0 sourced, 0 leads",
+  "notes": "Role source: https://forums.matrixgames.com/viewtopic.php?t=260090",
+  "file": "out_V2_ca_uk.json"
+ },
+ "rn_sea_lynx_mk8": {
+  "proposal": "rn_ssq-906: keep as is (nothing found)\nrn_ssq-955: keep as is (nothing found)",
+  "evidence": "0 sourced, 0 leads",
+  "notes": "Role source: https://forums.matrixgames.com/viewtopic.php?t=260090",
+  "file": "out_V2_ca_uk.json"
+ },
+ "jmsdf_hss-2": {
+  "proposal": "SSQ-41 (generic link 1979) and stock usn_ssq-41 until 1982, then: HQS-12 1983 (sourced, no store), HQS-41 1983 (sourced, no store), HQS-6 (year not found) (lead, no store)\nSSQ-47 (generic link 1979): keep as is; leads only: HQS-31B 1979 (lead, no store), HQS-31C 1980 (lead, no store)\nSSQ-50 (other link, ai_lead 1982) stays; add: HQS-32 1983 (sourced, no store)",
+  "evidence": "3 sourced, 3 leads",
+  "notes": "Only the HSS-2B (first delivered 25 Dec 1979) carried buoys: 12 chutes, data relayed by AKT-22 to the DDH's OQA-201 SDPS. HSS-2/2A had dipping sonar only. HQS-12, HQS-41 and HQS-32 were standardized in 1983 for the HSS-2B (aobamil citing Sekai no Kansen 7/2023). 1979-1982 buoy not named, so the generic SSQ-41 store is kept until 1982 as a stand-in. Japanese buoys had a 3-year storage life (Board of Audit 2006).",
+  "file": "out_V3_au_nz_jp_kr.json"
+ },
+ "jmsdf_ps-1": {
+  "proposal": "SSQ-41 (generic link 1971) stays; add: HQS-6 (year not found) (sourced, no store), HQS-6B (year not found) (lead, no store), HQS-7 (year not found) (sourced, no store), HQS-8 (year not found) (sourced, no store), HQS-9 (year not found) (sourced, no store)\nSSQ-47 (generic link 1973, ai_lead): keep as is; leads only: HQS-31 1973 (lead, no store), HQS-31B 1978 (lead, no store), HQS-31C 1980 (lead, no store)\nstock usn_ssq-62: keep as is; leads only: HQS-33 1985 (lead, no store)",
+  "evidence": "4 sourced, 5 leads",
+  "notes": "PS-1: AN/AQA-3 Jezebel + AN/APR-58 Julie, 20 buoys; unit service from 1 Mar 1973, last retired 17 Mar 1989 (aobamil). HQS-6 is the buoy 'for AN/APR-58 Julie / AN/AQA-3 Jezebel' and HQS-7/8/9 are AQA-3 Jezebel buoys, so the processor chain is sourced but their years are not found: if they cannot be dated, keep the generic SSQ-41 link as a stand-in. Stock usn_ssq-53 is in the SSQ-53 line (not remapped); pre-1986 Japanese DIFAR candidates are HQS-11/HQS-12 (no PS-1 tie).",
+  "file": "out_V3_au_nz_jp_kr.json"
+ },
+ "jmsdf_sh-60j": {
+  "proposal": "SSQ-62 (generic link 1991, ai_lead): keep as is; leads only: HQS-33 1991 (lead, no store), HQS-33B 1999 (lead, no store), HQS-33C 2003 (lead, no store), HQS-33D 2009 (lead, no store)\nSSQ-77 (generic link 1991, ai_lead): keep as is; leads only: HQS-42 (year not found) (lead, no store), HQS-42B 2008 (lead, no store), HQS-43 2015 (lead, no store)",
+  "evidence": "0 sourced, 7 leads",
+  "notes": "SSQ-53 line already mapped (not redone). Japanese sources (ja.wikipedia, aobamil) give only buoy count (25), ARR-75 receiver and ship data link; no buoy types. Board of Audit 2006: helicopter buoys are used jointly with escort ships and some types serve both helicopters and fixed-wing (types not named). HQS-32 (SSQ-50 class) was procured only FY1982-86, so with a 3-year storage life it is unlikely for the SH-60J; the US SSQ-50/53 export approval (Taiwanese source) is left as is.",
+  "file": "out_V3_au_nz_jp_kr.json"
+ },
+ "jmsdf_sh-60k": {
+  "proposal": "SSQ-62 (generic link 2005, ai_lead): keep as is; leads only: HQS-33C 2005 (lead, no store), HQS-33D 2009 (lead, no store), HQS-35 2011 (lead, no store)",
+  "evidence": "0 sourced, 3 leads",
+  "notes": "New support for the existing HQS-13D link: aobamil SH-60K entry 'ソノブイはHSD-13D' (typo for HQS-13D), launched from a 5x5 launcher, with onboard as well as shipboard analysis (ja.wikipedia: onboard buoy analysis strengthened). No source ties DICASS (HQS-33/35) or VLAD to the SH-60K.",
+  "file": "out_V3_au_nz_jp_kr.json"
+ },
+ "raaf_ap-3c": {
+  "proposal": "SSQ-801 (link 2002) stays; add: SSQ-801B 2002 (sourced), SSQ-981E 2012 (lead, no store)\nSSQ-53 (generic link 2002, user_ai) stays; add: SSQ-53D 2008 (sourced), SSQ-53F 2011 (sourced), SSQ-53G 2018 (sourced)\nSSQ-62 (generic link 2002, user_ai) stays; add: SSQ-62E 2011 (sourced)",
+  "evidence": "5 sourced, 1 leads",
+  "notes": "AP-3C: UYS-503 (accepts any US inventory buoy) plus Barra side processing; Sonix variants were also fitted. The original SSQ-801/801A ended production mid-1994 and had a 5-year shelf life, so it is not proposed for 2002+. AusTender records start FY2007/08: 2002-2007 US-buoy variants are not found (leads only).",
+  "file": "out_V3_au_nz_jp_kr.json"
+ },
+ "raaf_p8": {
+  "proposal": "SSQ-53 (generic link 2016) stays; add: SSQ-53F 2016 (sourced), SSQ-53G 2018 (sourced), SSQ-53H 2026 (lead)\nSSQ-62 (generic link 2016) stays; add: SSQ-62E 2016 (sourced), SSQ-62F 2016 (lead), SSQ-62G 2026 (lead)",
+  "evidence": "3 sourced, 3 leads",
+  "notes": "Corrects the input's 53G/62F 'sourced 2022' (that date came from Ultra's datasheet, not an Australian buy): Australia's 53G is the FY18 cooperative lot (Apr 2018); no Australian 62F, 53H or 62G found. 53F/62E stocks were bought 2011-2012 and the US P-8A uses both (aobamil). Barra is not supported on the P-8A.",
+  "file": "out_V3_au_nz_jp_kr.json"
+ },
+ "ran_mh-60r": {
+  "proposal": "SSQ-53 (generic link 2013) stays; add: SSQ-53D 2013 (sourced), SSQ-53F 2013 (sourced), SSQ-53G 2018 (sourced), SSQ-53H 2026 (lead)\nSSQ-62 (generic link 2013) stays; add: SSQ-62E 2013 (sourced), SSQ-62F 2013 (lead), SSQ-62G 2026 (lead)\nstock usn_ssq-77: keep as is (nothing found)",
+  "evidence": "4 sourced, 3 leads",
+  "notes": "No Australian VLAD (SSQ-77) buy found; FI (1997): 'The US Navy is the only know user of the SSQ-77A/Bs.' No variant proposed for the stock usn_ssq-77 (leave stock as is or drop). 53G date corrected from 2022 to the Apr 2018 Australian cooperative lot. No Barra link.",
+  "file": "out_V3_au_nz_jp_kr.json"
+ },
+ "ran_s-70b-2_seahawk": {
+  "proposal": "SSQ-801 (link 1988) stays; add: SSQ-801A 1988 (sourced, no store), SSQ-801B 1996 (sourced), SSQ-981E 2012 (lead, no store)\nSSQ-53 (generic link 1988, user_ai) stays; add: SSQ-53D 2008 (sourced), SSQ-53F 2011 (sourced), SSQ-53B 1988 (lead)\nSSQ-62 (generic link 1988, user_ai) stays; add: SSQ-62E 2011 (sourced)",
+  "evidence": "5 sourced, 2 leads",
+  "notes": "UYS-503 with Barra Side Processor 1 (RAN contract Feb 1986); Sonix variants later fitted (FI). Gap: 1988-2007 DIFAR and 1988-2010 DICASS variants not found for Australia; if the generic usn_ssq-53/usn_ssq-62 links are dropped, the S-70B-2 has no US-type buoys before 2008/2011. 801B entered service with the RAAF and RAN in 1996.",
+  "file": "out_V3_au_nz_jp_kr.json"
+ },
+ "ran_sea_lynx_3": {
+  "proposal": "stock ran_ssq-801: keep as is; leads only: SSQ-801A 1982 (lead, no store), SSQ-801B 1996 (lead)",
+  "evidence": "0 sourced, 2 leads",
+  "notes": "Unidentified what-if sheet: no real acoustic system, so everything is a lead. If kept, use the S-70B-2's Barra dates.",
+  "file": "out_V3_au_nz_jp_kr.json"
+ },
+ "rnzaf_p8": {
+  "proposal": "SSQ-53 (generic link 2023): keep as is; leads only: SSQ-53G 2023 (lead), SSQ-53H 2026 (lead)\nSSQ-62 (generic link 2023): keep as is; leads only: SSQ-62F 2023 (lead), SSQ-62G 2026 (lead)",
+  "evidence": "0 sourced, 4 leads",
+  "notes": "Downgrades the input's 53G/62F 'sourced 2023' to lead: only the airframe step is sourced. NZ bought the P-8A by FMS (LOA accepted 9 Jul 2018; DSCA 17-13 names the AQQ-2 acoustic system, no buoys). Only NZ buoy plan found is generic SSQ-36/53/62 for the RNZN MH-60R (DSCA 26-37, 2026).",
+  "file": "out_V3_au_nz_jp_kr.json"
+ },
+ "rok_mh60": {
+  "proposal": "SSQ-53 (generic link 2024) stays; add: SSQ-53G 2024 (sourced), KAN/SSQ-53D 2024 (lead, no store), SSQ-53H 2026 (lead)\nSSQ-62 (generic link 2024) stays; add: SSQ-62F 2024 (sourced), SSQ-62E 2024 (lead), SSQ-62G 2026 (lead)\nstock usn_ssq-77: keep as is (nothing found)",
+  "evidence": "2 sourced, 4 leads",
+  "notes": "FY23 US Navy order (29 Mar 2023) includes 53G and 62F lots for the ROK; DSCA 19-43 (2019) covered 1,000 generic SSQ-36/53/62. No ROK VLAD buy found (FI 1997: US Navy only known user of 77A/B), so no variant for the stock usn_ssq-77. 53H downgraded from the input's 'sourced 2026' to lead.",
+  "file": "out_V3_au_nz_jp_kr.json"
+ },
+ "rok_p-3c": {
+  "proposal": "SSQ-41 and stock usn_ssq-41 stays; add: SSQ-41B 1995 (sourced)\nSSQ-53 (generic link 1995, user_ai) stays; add: SSQ-53D 2007 (lead), KAN/SSQ-53D 2015 (sourced, no store), SSQ-53F 2017 (sourced), SSQ-53G 2023 (sourced)\nSSQ-62 (generic link 1995, user_ai) stays; add: SSQ-62A 1995 (sourced, no store), SSQ-62E 1999 (sourced), SSQ-62F 2023 (lead)\nSSQ-77 (generic link 1995, user_ai): keep as is (nothing found)",
+  "evidence": "6 sourced, 2 leads",
+  "notes": "ROKN buoy list (Naver 'About Military', 2024): KAN/SSQ-53D mod IIIA1, SSQ-53F, SSQ-62A/E, SSQ-41B, no VLAD. 1995-2006 DIFAR variant not found. No variant for SSQ-77: no ROK VLAD buy found and FI (1997) names the US Navy as the only known SSQ-77A/B user, so the generic SSQ-77 link should be downgraded to lead. Licence: no licence agreement date found; MND approval Jul 2007, production approval May 2012, DAPA contract Sep 2014, first production article accepted Dec 2015 (Meta Networks).",
+  "file": "out_V3_au_nz_jp_kr.json"
+ },
+ "be_nh90": {
+  "proposal": "SSQ-53: keep as is; leads only: SSQ-53G 2026 (lead)\nSSQ-62: keep as is; leads only: SSQ-62F 2026 (lead)",
+  "evidence": "0 sourced, 2 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). Belgian NFH had no ASW kit 2013-2025. Dec 2024 Council of Ministers approved NH-90 sonobuoys via BMSO; Apr 2026 two sonobuoy VHF receivers via NSPA. No Belgian document names a variant (FR/NL searches). If types surface, the buy year is 2024, earlier than the 2026 link.",
+  "file": "out_V4_europe.json"
+ },
+ "de_nh90": {
+  "proposal": "SSQ-53: keep as is; leads only: SSQ-53G 2025 (lead)\nSSQ-62: keep as is; leads only: SSQ-62F 2025 (lead), SSQ-62E 2025 (lead)",
+  "evidence": "0 sourced, 3 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No German source names a sonobuoy variant: Bundeswehr/Marineflieger only say active and passive buoys; German P-8A DSCA notices (2021, 2023, 2026) list no sonobuoys; the Dec 2026 Bundestag 25-Mio-Vorlage 'Beschaffung von Sonarbojen' is VS-NfD. 53G/62F = US FMS production; 62E = French FLASH SONICS practice. SonoFlash link unaffected. NTH Sea Lion: no buoys.",
+  "file": "out_V4_europe.json"
+ },
+ "ger_nh90": {
+  "proposal": "SSQ-53: keep as is; leads only: SSQ-53G 2025 (lead)\nSSQ-62: keep as is; leads only: SSQ-62F 2025 (lead), SSQ-62E 2025 (lead)",
+  "evidence": "0 sourced, 3 leads",
+  "notes": "Same as de_nh90. KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No German source names a sonobuoy variant: Bundeswehr/Marineflieger only say active and passive buoys; German P-8A DSCA notices (2021, 2023, 2026) list no sonobuoys; the Dec 2026 Bundestag 25-Mio-Vorlage 'Beschaffung von Sonarbojen' is VS-NfD. 53G/62F = US FMS production; 62E = French FLASH SONICS practice. SonoFlash link unaffected. NTH Sea Lion: no buoys.",
+  "file": "out_V4_europe.json"
+ },
+ "dk_mh-60r": {
+  "proposal": "SSQ-53: keep as is; leads only: SSQ-53G 2023 (lead)\nSSQ-62: keep as is; leads only: SSQ-62F 2023 (lead)\nusn_ssq-77: keep as is (nothing found)",
+  "evidence": "0 sourced, 2 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). DSCA 19-44 and Danish FMI (2020: 'sonarer, sonarbøjer og torpedoer', FMS case, deliveries 2023-2026, https://www.fmi.dk/da/nyheder/2020/sonarer-og-torpedoer-til-seahawk-helikopterne) give the family only. 53G/62F were the only 53/62 variants in US production 2019-2023 (https://govtribe.com/award/federal-idv-award/indefinite-delivery-contract-n0001919d0032), so near-certain, but variant not named = lead under rule 3. If KOU is applied without the leads the aircraft has no DIFAR/DICASS; author's call. 2025 DSCA (3 more MH-60R) and Dec 2025 P-8A notices list no sonobuoys. usn_ssq-77: no Danish VLAD buy (not in DSCA list); FI 1997: 'The US Navy is the only know user of the SSQ-77A/Bs' (https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888); rule 4 also ends the 1980 original before 2016.",
+  "file": "out_V4_europe.json"
+ },
+ "fr_as_332f": {
+  "proposal": "usn_ssq-41: keep as is (nothing found)",
+  "evidence": "0 sourced, 0 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No variant proposed: no operator dropped or processed sonobuoys from the AS 332F (Chile: HELRAS dipping sonar + torpedoes). No French purchase of any SSQ-41 variant found; stock SSQ-41 store has no airframe support.",
+  "file": "out_V4_europe.json"
+ },
+ "fr_as_532sc": {
+  "proposal": "usn_ssq-41: keep as is (nothing found)",
+  "evidence": "0 sourced, 0 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No variant proposed: Eurocopter ASW package = dipping sonar + torpedoes (UAE FLASH, Chile HELRAS); no sonobuoy processing found. No French SSQ-41-family purchase found.",
+  "file": "out_V4_europe.json"
+ },
+ "fr_ec_725": {
+  "proposal": "SSQ-53: keep as is; leads only: SSQ-53D 2024 (lead), SSQ-53G 2025 (lead)\nSSQ-62: keep as is; leads only: SSQ-62E 2015 (lead)\nusn_ssq-41: keep as is (nothing found)",
+  "evidence": "0 sourced, 3 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). Nation taken as France (fr_ sheet); Poland, the only planned ASW customer (2015, never contracted), not researched for buoys. France bought 62E from 2015 (2017 spec 'dicass ssq 62e FR Mod1'); its passive buoys 2017-2018 were UK SSQ-906 LOFAR / SSQ-955 HIDAR (https://fr.openprocurements.com/tender/2018-fourniture-de-bouees-acoustiques-actives-et-passives-aerolargables-referencees-otan-notamment-d/), so a French US-type DIFAR appears only 2024-2025: gap 2013-2023. Stock SSQ-41: no link to this airframe.",
+  "file": "out_V4_europe.json"
+ },
+ "gre_hu_16b": {
+  "proposal": "SSQ-41: keep as is (nothing found)\nusn_ssq-53: keep as is (nothing found)",
+  "evidence": "0 sourced, 0 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No Greek source names any sonobuoy for the HU-16B (Greek HAF/Ptisi/el.wikipedia searched in prior pass; no Greek MAP/procurement record found). SSQ-41A (spec MIL-S-22793C 1971) and 41B (intro year not found) have no Greek link, so the unlettered SSQ-41 stays. usn_ssq-53: rule 4 ends the original at 1983 (53B 1984; 53A shares the store); no DIFAR processor known on the HU-16B, so no variant.",
+  "file": "out_V4_europe.json"
+ },
+ "hn_mh-60r": {
+  "proposal": "SSQ-53: keep as is; leads only: SSQ-53G 2024 (lead)\nSSQ-62: keep as is; leads only: SSQ-62F 2024 (lead)",
+  "evidence": "0 sourced, 2 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). DSCA 19-39 names the family only; no Greek-language source (ΓΕΝ, press, 'ηχοσημαντήρες') names a variant. 53G/62F were the only 53/62 variants in US production 2019-2023 (https://govtribe.com/award/federal-idv-award/indefinite-delivery-contract-n0001919d0032); lead under rule 3. Older MH-60R-capable variants (53D/E, 62C per US Navy GoA EIS 2011, https://www.nepa.navy.mil/Portals/20/Documents/Pacific%20Fleet/GOA/files/EIS/Final_EIS_2011/sections/GOA_FEIS_Appendix_H.pdf) have no Greek purchase record.",
+  "file": "out_V4_europe.json"
+ },
+ "mm_br1150": {
+  "proposal": "SSQ-41: keep as is (nothing found)\nSSQ-47: keep as is (nothing found)\nusn_ssq-53: keep as is; leads only: SSQ-53F 2017 (lead)\nusn_ssq-62: keep as is; leads only: SSQ-62E 2018 (lead)",
+  "evidence": "0 sourced, 2 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No Italian purchase of SSQ-41A/41B or 47B found (Italian-language searches: difesa.it, Navarm, Gazzetta, Atlantic pages), so the unlettered 41/47 stay (47B shares usn_ssq-47). Stock 53/62: rule 4 ends the originals at 1983 (53B 1984; 53A shares usn_ssq-53) and 1994 (62C; 62B year not found). Italy's first documented lettered DIFAR/DICASS are 53F (2017) / 62E (2018), bought for helicopters, after the Atlantic retired (Nov 2017): leads only.",
+  "file": "out_V4_europe.json"
+ },
+ "mm_s-2f_tracker": {
+  "proposal": "SSQ-41: keep as is (nothing found)\nusn_ssq-41: keep as is (nothing found)",
+  "evidence": "0 sourced, 0 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No variant proposed. No Italian SSQ-41A/41B purchase found, and an Italian S2F/Atlantic pilot says Jezebel (LOFAR) equipment was new on the Atlantic and absent on the S2F (https://www.giorgiociarini.it/index.php/reports-summary.html?catid=8:portfolio&id=229:atlantic-aeronautica-militare-farewell&view=article), so no LOFAR processor supports any SSQ-41 variant on Italian Trackers.",
+  "file": "out_V4_europe.json"
+ },
+ "mm_sh-3": {
+  "proposal": "SSQ-41: keep as is (nothing found)\nSSQ-47: keep as is (nothing found)\nusn_ssq-41: keep as is (nothing found)\nusn_ssq-53: keep as is (nothing found)\nusn_ssq-62: keep as is (nothing found)",
+  "evidence": "0 sourced, 0 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No variant proposed: no Italian source names a sonobuoy, receiver or processor for the 1969 ASH-3D, and no Italian purchase of any SSQ-41/47/53/62 variant before 2017 was found. Stock 53/62 KOU follow rule 4 only (53B 1984, 53A shares usn_ssq-53; 62C 1995).",
+  "file": "out_V4_europe.json"
+ },
+ "mm_sh-3_91": {
+  "proposal": "SSQ-41: keep as is (nothing found)\nSSQ-47: keep as is (nothing found)\nSSQ-53: keep as is; leads only: SSQ-53F 2017 (lead)\nSSQ-62: keep as is; leads only: SSQ-62E 2018 (lead)\nSSQ-77: keep as is (nothing found)",
+  "evidence": "0 sourced, 2 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). No Italian buy of 53B/D/E, 62B/C/D or 77A/B found for 1991-2016. SSQ-77: FI (Nov 1997) says 'The US Navy is the only know user of the SSQ-77A/Bs' (https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888), so rule 1 fails for Italy. 53 KOU 1990 = never offered (53B existed 1984); 62 kept to 1994 (62C 1995; 62B year not found).",
+  "file": "out_V4_europe.json"
+ },
+ "nl_nh90": {
+  "proposal": "SSQ-53: keep as is; leads only: SSQ-53F 2010 (lead)\nSSQ-62 until 2009, then: SSQ-62E 2010 (sourced)",
+  "evidence": "1 sourced, 1 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). 62E: Dutch purchase year not found (DID list c.2015; may date from P-3C era); 'from' = Dutch NFH service start. Airframe step is a two-source chain (shared OTS-90 + Italian NH-90 qualification). 53F stays a lead: Italy qualified it for the same system, but no Dutch buy found.",
+  "file": "out_V4_europe.json"
+ },
+ "spa_p-3a": {
+  "proposal": "SSQ-41 until 1972, then: SSQ-41B 1973 (sourced)\nSSQ-62 until 1997, then: SSQ-62E 1999 (sourced)\nusn_ssq-53 until 1972, then: SSQ-53B 1988 (lead), SSQ-53D 1997 (sourced), SSQ-53F 2003 (sourced)",
+  "evidence": "4 sourced, 1 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). Buyer of 53D/47B (1997) and 53F (2003) was the Ejército del Aire, whose only sonobuoy user was the P-3; 2000-2006 buys of 'diversos tipos' (Ultra/Sparton) name no types. 41B 'from' 1973 = P-3A start; the source dates it only to the P-3A era (strict: 1979, LOFAR batch). The same source puts SSQ-47B in P-3A use, earlier than the 1997 link. Conflicts: Revista says the P-3B's AQA-7(V)2 'carecía de la funcionalidad de generar órdenes para ... AN/SSQ-62 DICASS', contradicting the 62B-from-1988 link; FI 1997 says the USN is the only SSQ-77A/B user, contradicting the 77A link. 62E year: Spanish buy year not found, uses 62E's own 1999; 1998 has no sourced DICASS.",
+  "file": "out_V4_europe.json"
+ },
+ "spa_sh-60b": {
+  "proposal": "SSQ-53 until 1987, then: SSQ-53B 1988 (lead), SSQ-53D 1997 (sourced), SSQ-53F 2003 (sourced)\nSSQ-62 until 1994, then: SSQ-62E 1999 (sourced)\nSSQ-77: keep as is (nothing found)",
+  "evidence": "3 sourced, 1 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). Processor UYS-1 (Revista Ejércitos). NTSP 1998 lists DIFAR as 53D/E and DICASS as 62B/C/D/E for SH-60B/F. Nation basis for 53D/53F is the Air Force BOE buys (nation level); the 53F airframe quote is a 2013 statement about the 'SH-60 Seahawk' family. 62E caveat: El Confidencial (2020) says 'los nuevos modelos de sonoboyas digitales activas (DICASS) no se pueden controlar con los procesadores de los Bravo' and 62E is 'all-digital' (https://www.militaryaerospace.com/sensors/article/14210969/anti-submarine-warfare-sonobuoys-sonar), though 'factory-configurable to AN/SSQ-62D or 62B standards'. 62 kept to 1994 (62C 1995; 62B year not found); no Spanish 62B/C/D buy found. SSQ-77: FI 1997 'US Navy is the only know user of the SSQ-77A/Bs' (https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888): rule 1 fails, recommend dropping. 62F/53G (DSCA 2022, for MH-60R) not proposed: no SH-60B support, 62F matches the El Confidencial warning.",
+  "file": "out_V4_europe.json"
+ },
+ "spa_sh-60bv1": {
+  "proposal": "SSQ-53 until 1987, then: SSQ-53B 1988 (lead), SSQ-53D 1997 (sourced), SSQ-53F 2003 (sourced)\nSSQ-62 until 1994, then: SSQ-62E 1999 (sourced)\nSSQ-77: keep as is (nothing found)",
+  "evidence": "3 sourced, 1 leads",
+  "notes": "Treated as identical to spa_sh-60b. KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). Processor UYS-1 (Revista Ejércitos). NTSP 1998 lists DIFAR as 53D/E and DICASS as 62B/C/D/E for SH-60B/F. Nation basis for 53D/53F is the Air Force BOE buys (nation level); the 53F airframe quote is a 2013 statement about the 'SH-60 Seahawk' family. 62E caveat: El Confidencial (2020) says 'los nuevos modelos de sonoboyas digitales activas (DICASS) no se pueden controlar con los procesadores de los Bravo' and 62E is 'all-digital' (https://www.militaryaerospace.com/sensors/article/14210969/anti-submarine-warfare-sonobuoys-sonar), though 'factory-configurable to AN/SSQ-62D or 62B standards'. 62 kept to 1994 (62C 1995; 62B year not found); no Spanish 62B/C/D buy found. SSQ-77: FI 1997 'US Navy is the only know user of the SSQ-77A/Bs' (https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=888): rule 1 fails, recommend dropping. 62F/53G (DSCA 2022, for MH-60R) not proposed: no SH-60B support, 62F matches the El Confidencial warning.",
+  "file": "out_V4_europe.json"
+ },
+ "spa_sh-60b_block1": {
+  "proposal": "SSQ-53 until 2001, then: SSQ-53D 2002 (sourced), SSQ-53F 2003 (sourced)\nSSQ-62: keep as is; leads only: SSQ-62E 2002 (lead)\nSSQ-77: keep as is (nothing found)",
+  "evidence": "2 sourced, 1 leads",
+  "notes": "KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). Second-series SH-60B (Oct 2002) got SAES SPAS-8B; SAES confirms SPAS on Armada SH-60B LAMPS (https://www.infodefensa.com/texto-diario/mostrar/3146159/saes-suministra-subsistemas-acusticos-nuevos-c-295-armada-chile). 53D/53F airframe step = SPAS-8B emulates UYS-1, whose DIFAR use is in NTSP 1998 (53D/E) and MilAero 2013 ('SH-60 Seahawk ... carry the AN/SSQ-53F'); weaker chain than Block 0. No Spanish buy of 62B/C/D found, so no sourced DICASS for this sheet. SSQ-77: rule 1 fails (FI 1997: USN only known VLAD user); recommend dropping. 53G/62F (DSCA 2022, MH-60R) not proposed.",
+  "file": "out_V4_europe.json"
+ },
+ "spa_sh-60bv1_block1": {
+  "proposal": "SSQ-53 until 2001, then: SSQ-53D 2002 (sourced), SSQ-53F 2003 (sourced)\nSSQ-62: keep as is; leads only: SSQ-62E 2002 (lead)\nSSQ-77: keep as is (nothing found)",
+  "evidence": "2 sourced, 1 leads",
+  "notes": "Treated as identical to spa_sh-60b_block1. KOU = keep_original_until: last year the generic/unlettered store stays offered; a year before service_from = never offered; null = no end (no lettered variant applies). Second-series SH-60B (Oct 2002) got SAES SPAS-8B; SAES confirms SPAS on Armada SH-60B LAMPS (https://www.infodefensa.com/texto-diario/mostrar/3146159/saes-suministra-subsistemas-acusticos-nuevos-c-295-armada-chile). 53D/53F airframe step = SPAS-8B emulates UYS-1, whose DIFAR use is in NTSP 1998 (53D/E) and MilAero 2013 ('SH-60 Seahawk ... carry the AN/SSQ-53F'); weaker chain than Block 0. No Spanish buy of 62B/C/D found, so no sourced DICASS for this sheet. SSQ-77: rule 1 fails (FI 1997: USN only known VLAD user); recommend dropping. 53G/62F (DSCA 2022, MH-60R) not proposed.",
+  "file": "out_V4_europe.json"
+ },
+ "ara_p-3b": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41B 1997 (lead)\nSSQ-53 (also stock usn_ssq-53): keep as is; leads only: SSQ-53B 1997 (lead)\nSSQ-62 (also stock usn_ssq-62): keep as is; leads only: SSQ-62B 1997 (lead)\nSSQ-77: keep as is; leads only: SSQ-77A 1997 (lead, no store)",
+  "evidence": "0 sourced, 4 leads",
+  "notes": "keep_original_until null = the original link stays, because there is no sourced replacement. Nation step: the only Argentine buoys named anywhere are 'Sonoboyas SSQ-41/47B' on the S-2T (Gaceta Aeronáutica 2025). No Argentine SSQ-53/62/77 buy was found. DSCA 19-58 (Dec 2019, support for EDA P-3Cs) lists comms, radar, EO/IR, spares and training but no sonobuoys. The Oct 2023 Norway P-3C/N contract names none either, and Boletín Oficial/COMPR.AR searches found no buoy tender. Context: in mid-1986 Argentina asked to replace the S-2E's AN/AQA-4 with an AN/AQA-7(V) (Gaceta). That was a planned DIFAR processor, not a buoy purchase. Airframe step: Zona Militar calls the fleet 'P-3B TACNAVMOD Super Bees', but no source gives its acoustic fit. A 2020 aviacionargentina.net forum post claims the acoustic gear arrived disabled. If DIFAR buoys had been bought around 1997, US production then was SSQ-53D/E; there is no evidence. All entries are leads and should stay notes until an Argentine buy is found. The P-3Bs were grounded by 2019.",
+  "file": "out_V5_latam_iran_soviet.json"
+ },
+ "ara_s-61d": {
+  "proposal": "SSQ-41: keep as is (nothing found)\nSSQ-47: keep as is; leads only: SSQ-47B (year not found) (lead, no store)",
+  "evidence": "0 sourced, 1 leads",
+  "notes": "keep_original_until null = the original link stays. Nation: Argentina held SSQ-41 (variant not stated; '41/47B' may mean 41B) and SSQ-47B, both from the S-2T fit (Gaceta). In 1982 its S-2E Trackers dropped 'Jezebel sonobuoys ... to the operators of the S-2E's AQA-4A system' (National Interest, citing Sciaroni). In the same account the Sea Kings used dipping sonar while the Trackers laid buoys. Argentine adoption year of SSQ-47B: not found. The variant existed by 1975 (NAVAIR manual cited by Holler), and the only dated Argentine tie is the S-2T conversion (from 1991, Pucará). SSQ-41 variant cannot be resolved, so no change is proposed. The airframe step is unsupported for every buoy, so any accepted variant stays a lead.",
+  "file": "out_V5_latam_iran_soviet.json"
+ },
+ "ara_s-61d-4": {
+  "proposal": "SSQ-53 (also stock usn_ssq-53): keep as is (nothing found)\nSSQ-62 (also stock usn_ssq-62): keep as is (nothing found)",
+  "evidence": "0 sourced, 0 leads",
+  "notes": "Neither step was found. No Argentine SSQ-53/62 purchase exists in any source (see ara_p-3b notes). Gaceta Aeronáutica classes the 1987 Agusta pair 0796/0797 (incl. the single ASH-3H) as PH-3 exploration helicopters with the APS-705 radar. It names no sonobuoy receiver or processor, so the SH-3H-standard (ARR-75) assumption is still unsupported. No variant proposed; the originals stay unverified.",
+  "file": "out_V5_latam_iran_soviet.json"
+ },
+ "ch_p-3a": {
+  "proposal": "SSQ-41: keep as is (nothing found)",
+  "evidence": "0 sourced, 0 leads",
+  "notes": "No Chilean buoy model found anywhere: armada.cl, Infodefensa, Zona Militar, Defensa.com yearbooks (Anuario) and US contract records. As delivered, Infodefensa says two were ASW P-3As and six UP-3As, while p3orion.nl says all weapons systems were removed. No variant can be proposed.",
+  "file": "out_V5_latam_iran_soviet.json"
+ },
+ "ch_p-3ach": {
+  "proposal": "SSQ-41: keep as is (nothing found)\nSSQ-53: keep as is (nothing found)\nSSQ-62: keep as is (nothing found)",
+  "evidence": "0 sourced, 0 leads",
+  "notes": "Chile has buoy processors, but no source names its buoys. (1) SISDEF 'Vigía' sonobuoy set on the modernized P-3ACH (Zona Militar 2019; buoy types unpublished). (2) SAES SPAS-16 (16 channels) on the C295 Persuader since 2010 (SAES 2022; Defensa.com Anuario 2022/2026). (3) An unnamed new P-3 sonobuoy processor reported in 2025 (Defensa.com). Ultra Maritime's distributor Blue Aerospace briefed the Navy in Aug 2026 after a May 2026 Chilean visit to Ultra (Defensa.com, 6 Sep 2026). That was an offer, not a purchase. No DSCA notice or FMS contract line for Chilean sonobuoys found. No variant proposed.",
+  "file": "out_V5_latam_iran_soviet.json"
+ },
+ "ch_shu_16b_albatros": {
+  "proposal": "SSQ-41: keep as is; leads only: SSQ-41A 1971 (lead, no store)",
+  "evidence": "0 sourced, 1 leads",
+  "notes": "Keep the unlettered SSQ-41 from 1965 (keep_original_until null). No Chilean purchase of any SSQ-41 variant found. SSQ-41A is offered only as a lead for the 1970s. SSQ-41B also existed (it replaced SSQ-48 per Holler), but its year was not found, so it is not proposed.",
+  "file": "out_V5_latam_iran_soviet.json"
+ },
+ "irina_sh-3d": {
+  "proposal": "SSQ-41: keep as is (nothing found)",
+  "evidence": "0 sourced, 0 leads",
+  "notes": "No Iranian buoy model found, in this pass or in earlier English and Persian passes. Before 1979 Iran flew six P-3F Orions (simplified P-3C export, first handed over July 1974, p3orion.nl), so it surely held US buoys, but no source names a variant. Airframe: SH-3D-type with dipping sonar. The SH-3D's AQS-13 had no sonobuoy processing (added with AQS-13C/E). ONI 2017 mentions only new sonars and torpedoes after the overhauls. No variant proposed.",
+  "file": "out_V5_latam_iran_soviet.json"
+ },
+ "mgp_ash-3d": {
+  "proposal": "SSQ-41: keep as is (nothing found)\nusn_ssq-53 (stock store): keep as is; leads only: SSQ-53F 2019 (lead)\nusn_ssq-62 (stock store): keep as is; leads only: SSQ-62F 2019 (lead)",
+  "evidence": "0 sourced, 2 leads",
+  "notes": "Nation step sourced: Peru bought AN/SSQ-36B, AN/SSQ-53F and AN/SSQ-62F in 2019 (90 units, USD 181,262, Sonobuoy Tech Systems; Defensa.com Anuario Latinoamericano 2020). The buying platform is not named. Likely users are the Fokker 60 MPA (sonobuoy launch tubes, Defensa.com 2022) or the SH-2G(P) Seasprites delivered from 2021-22, not the ASH-3D. Airframe step not sourced, so both are leads. The stock stores stay (keep_original_until null). SSQ-41 variant: Peru's 1970s buys (9 S-2E + 3 S-2G Trackers, 1974-75) are not documented by model.",
+  "file": "out_V5_latam_iran_soviet.json"
+ },
+ "sov_be12": {
+  "proposal": "RGB-N stays; add: RGB-NM 1965 (sourced), RGB-NM-1 1973 (sourced)",
+  "evidence": "2 sourced, 0 leads",
+  "notes": "The RGB-N link is the real RGB-N 'Iva' (Baku system, 1955): keep it with no end year. The Be-12 (PPS-12, SPARU-55 receiver) really carried all three: RGB-N, RGB-NM 'Chinara' and RGB-NM-1 'Zheton' (airwar.ru; ruslet code table: Crow Egg = RGB-N on Be-12, Rook Egg = RGB-NM on Be-12/Be-12N). The Be-12N (approved April 1976, 27 converted) replaced SPARU-55 with the 10-channel 'Nara' receiver. It used RGB-NM/RGB-NM-1 plus 10 RGB-2 'Berkut' directional buoys (ruslet Be-12N). RGB-2 is an addition (existing other link); RGB-N is not listed for the Be-12N. Later buoys do not replace the RGB-N link. RGB-15/16/25/26/36/55A/75 belong to the Tu-142M 'Korshun'/'Zarechye' systems (airwar.ru Tu-142M3; ruwiki Tu-142), and RGB-16 also went to about 12 Il-38s via 'Izumrud' (hydrodevices.kiev.ua). None was fitted to the Be-12. The 1955/1961/1973 years come from a veteran's post on otvaga2004 and match the catalog.",
+  "file": "out_V5_latam_iran_soviet.json"
+ },
+ "wp_ka-27": {
+  "proposal": "RGB-N stays; add: RGB-NM 1981 (sourced), RGB-NM-1 1981 (sourced)",
+  "evidence": "2 sourced, 0 leads",
+  "notes": "The Ka-27PL really carried 36 RGB-NM or RGB-NM-1 (airwar.ru, helicopter.su); it was adopted 14 April 1981. The A-100 'Pakhra' receiver 'обеспечивает панорамный автоматический обзор выставленных буёв РГБ-Н и РГБ-НМ-1' (ru.wikipedia Ka-27; same in helicopter.su). So RGB-N stays valid by receiver design (keep_original_until null). But no primary load list names the 45-kg 'Iva' for the Ka-27; only aviaros.narod.ru writes 'РГБ-Н и РГБ-НМ (РГБ-НМ1)', and 'РГБ-Н' there may be class shorthand. Recommendation: RGB-NM and RGB-NM-1 are the Ka-27's buoys; drop RGB-N if only carried buoys are wanted. Later buoys: the Ka-27M (first 8 delivered Dec 2016; state-test report signed summer 2017, ruslet) adds the 'Kema' system that 'spolupracuje s akustickými bójemi typu RGB-16MK' (ruslet; Navy Recognition 2018). NVO 2018 calls them RGB-16K. That is an addition (existing other link), not a replacement; the input's source still gives the Ka-27M 36 RGB-NM-1. RGB-15/25/26 are Tu-142M buoys and were never Ka-27 stores.",
+  "file": "out_V5_latam_iran_soviet.json"
+ },
+ "wp_mi-14": {
+  "proposal": "RGB-N stays; add: RGB-NM 1976 (sourced), RGB-NM-1 1976 (sourced)",
+  "evidence": "2 sourced, 0 leads",
+  "notes": "The Mi-14PL ('Kalmar', Baku/SPARU-55) really carried 16 RGB-N 'Iva', or 36 RGB-NM 'Chinara' or RGB-NM-1 'Zheton' (ruslet). helicopter.su names 'Чинара' or 'РГБ-Н «Ива»'. Keep RGB-N with no end year (keep_original_until null). Adopted by decree of 11 May 1976 (helicopter.su). The Mi-14PLM (Osminog; tested 1975-79, not series-built) carried 36 RGB-NM or RGB-NM-1 (ruslet). Later buoys: RGB-15/16/26 were never Mi-14 stores. The existing 'RGB-1 (1999)' other link matches only a post-Soviet export upgrade (ruslet 'Mi-14E modernized', KRAB subsystem with Polish MAD and radio). That was not a Soviet/Russian buy, so under the nation rule it should not sit on the Soviet Mi-14. The two RGB-NM-1 other links (1975/1976) can merge at 1976.",
+  "file": "out_V5_latam_iran_soviet.json"
+ }
+}

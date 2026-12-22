@@ -1,0 +1,32 @@
+tab	row	store	old_country	new_country	base_designation	confidence	source_url	note
+Air-to-air missiles	4	pla_pl-2, plaaf_pl-2	China	Soviet Union / Russia	R-3S (K-13, AA-2 Atoll)	Medium	https://www.airuniversity.af.edu/Portals/10/CASI/documents/Research/Infrastructure/2020-11-%2030%20Air-to-Air%20Missiles%20and%20Guidance%20Systems.pdf	
+Air-to-air missiles	29	spa_aim-9juli	Spain	Germany	AIM-9J/N/P (seeker section replaced with AIM-9L DSQ-29)	High	https://www.secretprojects.co.uk/threads/the-aim-9-sidewinder-family.33436	
+Air-to-air missiles	31	swe_rb28	Sweden	United States	AIM-4C Falcon (GAR-2 body with GAR-4 seeker, Hughes HM-58)	High	https://robotmuseum.se/robotar/jaktrobot-rb27-och-rb28-falcon	
+Air-to-air missiles	32	mr_gripen_rb98	Sweden	Germany	IRIS-T	High	https://en.wikipedia.org/wiki/Swedish_Air_Force_weapons	
+Air-to-air missiles	33	swe_rb24	Sweden	United States	AIM-9B	High	https://en.wikipedia.org/wiki/Swedish_Air_Force_weapons	
+Air-to-air missiles	34	swe_rb24j, mr_viggen_rb24j	Sweden	United States	AIM-9P-3 (SIPRI lists it as AIM-9J / AIM-9P version)	Medium	https://en.wikipedia.org/wiki/Swedish_Air_Force_weapons	
+Air-to-air missiles	35	swe_rb24l, mr_viggen_rb74, mr_gripen_rb74	Sweden	United States	AIM-9L	High	https://en.wikipedia.org/wiki/Swedish_Air_Force_weapons	
+Air-to-air missiles	67	swe_rb27	Sweden	United States	AIM-26B Falcon (Hughes GAR-11 / HM-55)	High	https://robotmuseum.se/robotar/jaktrobot-rb27-och-rb28-falcon	
+Air-to-air missiles	68	swe_rb71, mr_viggen_rb71	Sweden	United Kingdom	Skyflash	High	https://en.wikipedia.org/wiki/Swedish_Air_Force_weapons	
+Air-to-air missiles	88	mr_gripen_rb99	Sweden	United States	AIM-120B	High	https://robotmuseum.se/robotar/rb-99-amraam	
+Air-to-surface missiles	8	mr_gripen_kepd350	Sweden	Germany	Taurus KEPD 350	High	https://defence-industry.eu/sweden-receives-taurus-cruise-missiles-from-germany-ahead-of-planned-2028-gripen-c-d-upgrade/	
+Air-to-surface missiles	26	raaf_agm-154c-1	Australia	United States	AGM-154C-1 (JSOW Block III)	High	https://www.navair.navy.mil/node/25936	
+Air-to-surface missiles	27	raaf_agm-158a	Australia	United States	AGM-158A (JASSM)	High	https://www.minister.defence.gov.au/media-releases/2014-05-28/minister-defence-jassm-achieves-final-operational-capability	
+Air-to-surface missiles	32	spa_agm-119b	Spain	Norway	Penguin Mk 2 Mod 7 (US designation AGM-119B)	High	https://de.wikipedia.org/wiki/AGM-119_Penguin	
+Air-to-surface missiles	33	spa_kepd-350	Spain	Germany	Taurus KEPD 350	High	https://www.defencetalk.com/first-delivery-of-taurus-kept-350-to-spain-14115	
+Air-to-surface missiles	125	raaf_agm-142e	Australia	Israel	Popeye (AGM-142 Have Nap; Raptor = Rafael/Lockheed Martin US version)	Medium	http://www.ausairpower.net/TE-AGM-142-SOW.html	
+Air-to-surface missiles	128	plaaf_kh-29te	China	Soviet Union / Russia	Kh-29TE	High	https://bigenc.ru/c/aviatsionnaia-raketa-kh-29te-7d327e	
+Air-to-surface missiles	132	mr_gripen_rb75	Sweden	United States	AGM-65A Maverick	High	https://robotmuseum.se/wp-content/uploads/Flygvapnets_Robotar.pdf	
+Air-to-surface missiles	133	mr_viggen_rb75t	Sweden	United States	AGM-65A Maverick with Maverick Alternate Warhead (Swedish conversion)	Medium	https://robotmuseum.se/wp-content/uploads/Flygvapnets_Robotar.pdf	
+Bombs	69	mr_gripen_gbu49	Sweden	United States	GBU-49 (Enhanced Paveway II)	High		
+Torpedoes	6	rcn_mk43_air	Canada	United States	Mk 43 Mod 3 (Mod label in row says Mod 2)	High	https://en.wikipedia.org/wiki/Mark_43_torpedo	
+Torpedoes	11	spa_mk43_mod3_air	Spain	United States	Mk 43 Mod 3	High	https://archive.navalsubleague.org/1997/u-s-navy-torpedoes-part-five-mr-fred-milford	
+Torpedoes	14	rcn_mk30_air	Canada	United Kingdom	18-inch Mark 30 (project Dealer B)	High	https://en.wikipedia.org/wiki/18-inch_Mark_30_torpedo	
+Sonobuoys	66	alm_kan-ssq-53d	South Korea	United States	AN/SSQ-53D	Medium	https://navairdevcen.org/PDF/THE%20EVOLUTION%20OF%20THE%20SONOBUOY.pdf	
+Pods and racks	51	spa_litening	Spain	Israel	AN/AAQ-28 Litening (Litening II)	High	https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104571/litening-advance-targeting	
+Pods and racks	63	mr_gripen_litening	Sweden	Israel	AN/AAQ-28 Litening (Litening III / G-3 per SIPRI)	High	https://www.rafael.co.il/system/litening	
+Pods and racks	78	usaf_aaq-28_litening, usn_aaq-28_litening	United States	Israel	AN/AAQ-28 Litening	Medium	https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104571/litening-advance-targeting	
+Air-to-surface missiles	115	mr_gripen_brimstone	Sweden	United Kingdom	Brimstone	High	https://www.army-technology.com/projects/brimstone	
+Pods and racks	62	mr_gripen_brimstone_rail	Sweden	United Kingdom	Brimstone triple launcher	Medium	https://www.army-technology.com/projects/brimstone	
+Air-to-air missiles	30	spa_iris-t	Spain	Germany	IRIS-T	High		approved by Brikan Dec 14; designer per IRIS-T/Skyflash family
+Air-to-air missiles	58	am_slyflash	Italy	United Kingdom	Skyflash	High		approved by Brikan Dec 14; designer per IRIS-T/Skyflash family

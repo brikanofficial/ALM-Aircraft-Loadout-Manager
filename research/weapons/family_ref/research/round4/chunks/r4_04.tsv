@@ -1,0 +1,14 @@
+kind	category	family	designation	country	stores	workbook	sheet	page_row	round1	basis	question
+designer_dates	Sonobuoys	SSQ-48	AN/SSQ-48	United States	alm_ssq-48	07	SSQ-48	3	yes	sonobuoy research: SSQ-48 (research sheet Sonobuoys row 145); ALM store alm_ssq-48: IOC 1965 / FOC 1967	page operators: GBR, USA
+designer_dates	Sonobuoys	SSQ-50	AN/SSQ-50A	United States	alm_ssq-50	07	SSQ-50	3	yes	sonobuoy research: SSQ-50A (research sheet Sonobuoys row 93); ALM store alm_ssq-50: IOC 1969 / FOC 1971	page operators: USA
+designer_dates	Sonobuoys	SSQ-530	AN/SSQ-530	Canada	alm_ssq-530	07	SSQ-530	3	yes	sonobuoy research: SSQ-530 (research sheet Sonobuoys row 6); ALM store alm_ssq-530: IOC 1980 / FOC 1982	page operators: CAN
+designer_dates	Sonobuoys	SSQ-75	AN/SSQ-75	United States	alm_ssq-75	07	SSQ-75	3	yes	sonobuoy research: SSQ-75 (research sheet Sonobuoys row 117); ALM store alm_ssq-75: IOC 1993 / FOC 1995	page operators: USA
+designer_dates	Sonobuoys	SSQ-904	SSQ-904	United Kingdom	alm_ssq-904	07	SSQ-904	3	no	sonobuoy research: SSQ-904 (research sheet Sonobuoys row 66); ALM store alm_ssq-904: IOC 1982 / FOC 1984	
+designer_dates	Sonobuoys	SSQ-906	SSQ-906G	United Kingdom	alm_ssq-906g	07	SSQ-906	3	no	sonobuoy research: SSQ-906G (research sheet Sonobuoys row 68); ALM store alm_ssq-906g: IOC 2010 / FOC 2012	
+designer_dates	Sonobuoys	SSQ-926	SSQ-926	United Kingdom	alm_ssq-926	07	SSQ-926	3	no	sonobuoy research: SSQ-926 (research sheet Sonobuoys row 53); ALM store alm_ssq-926: IOC 2019 / FOC 2021	
+designer_dates	Sonobuoys	SSQ-954	SSQ-954	United Kingdom	rn_ssq-954	07	SSQ-954	3	no	not in the sonobuoy research master list	
+designer_dates	Sonobuoys	SSQ-955	SSQ-955B	United Kingdom	alm_ssq-955b	07	SSQ-955	6	no	sonobuoy research: SSQ-955B (research sheet Sonobuoys row 61); ALM store alm_ssq-955b: IOC 2012 / FOC 2014	page operators: GBR
+designer_dates	Sonobuoys	SSQ-963	SSQ-963A	United Kingdom	alm_ssq-963a	07	SSQ-963	3	no	sonobuoy research: SSQ-963A (research sheet Sonobuoys row 48); ALM store alm_ssq-963a: IOC 1979 / FOC 1981	
+designer_dates	Sonobuoys	SSQ-963	SSQ-963B	United Kingdom	alm_ssq-963b	07	SSQ-963	5	no	sonobuoy research: SSQ-963B (research sheet Sonobuoys row 49); ALM store alm_ssq-963b: IOC 1984 / FOC 1986	
+designer_dates	Sonobuoys	SSQ-963	SSQ-963C	United Kingdom	alm_ssq-963c	07	SSQ-963	7	no	sonobuoy research: SSQ-963C (research sheet Sonobuoys row 50); ALM store alm_ssq-963c: IOC 1997 / FOC 1999	
+designer_dates	Sonobuoys	SSQ-963	SSQ-963D	United Kingdom	alm_ssq-963d	07	SSQ-963	9	no	sonobuoy research: SSQ-963D (research sheet Sonobuoys row 51); ALM store alm_ssq-963d: IOC 2004 / FOC 2006	

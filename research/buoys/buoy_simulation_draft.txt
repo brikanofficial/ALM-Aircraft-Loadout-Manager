@@ -1,0 +1,88 @@
+ara_p-3b               keep stock (4 leads)
+ara_s-61d              keep stock (2 leads)
+ara_s-61d-4            keep stock (2 leads)
+be_nh90                keep stock (2 leads)
+ch_p-3a                keep stock (1 leads)
+ch_p-3ach              keep stock (3 leads)
+ch_shu_16b_albatros    keep stock (2 leads)
+de_nh90                USE - | WITHDRAW 53h,62g | NO STORE SonoFlash (Thales active sonobuoy)
+dk_mh-60r              USE 53@2023, 62@2023 | WITHDRAW 53h,62g,77 | NO STORE -
+fr_as_332f             keep stock (0 leads)
+fr_as_532sc            keep stock (0 leads)
+fr_ec_725              keep stock (2 leads)
+ger_nh90               USE - | WITHDRAW 53h,62g | NO STORE SonoFlash (Thales active sonobuoy)
+gre_hu_16b             keep stock (1 leads)
+hn_mh-60r              USE 53@2024, 62@2024 | WITHDRAW 53f | NO STORE -
+irina_sh-3d            keep stock (1 leads)
+ita_sh-101a            keep stock (2 leads)
+ita_sh90               USE 53f@2011, 62e@2011 | WITHDRAW 53h,62g | NO STORE -
+jmsdf_hss-2            keep stock (4 leads)
+jmsdf_ps-1             keep stock (3 leads)
+jmsdf_sh-60j           USE 53@1991 | WITHDRAW 53d,62c,77b | NO STORE SSQ-50
+jmsdf_sh-60k           keep stock (2 leads)
+mgp_ash-3d             keep stock (1 leads)
+mm_br1150              keep stock (2 leads)
+mm_s-2f_tracker        keep stock (4 leads)
+mm_sh-3                keep stock (2 leads)
+mm_sh-3_91             keep stock (6 leads)
+nl_nh90                keep stock (2 leads)
+nl_nh90_tth            keep stock (0 leads)
+plan_ka-28             USE rgbnm1@1998 | WITHDRAW - | NO STORE RGB-16,RGB-NM
+plan_sh-5              keep stock (2 leads)
+plan_y-8fq             USE - | WITHDRAW plan_skf-12,plan_skf-14,plan_skf-15 | NO STORE SQ-4,SQ-5
+plan_y-9fq             USE - | WITHDRAW plan_skf-16,plan_skf-18,plan_skf-20 | NO STORE four unnamed buoy types
+plan_z-18fa            USE - | WITHDRAW plan_skf-16,plan_skf-20 | NO STORE SQ-4,SQ-5
+plan_z-20f             USE - | WITHDRAW plan_skf-16,plan_skf-18,plan_skf-20 | NO STORE 25 buoys of unknown type
+raaf_ap-3c             USE ran801@2002, ran801b@2002 | WITHDRAW 53d,53f,62d | NO STORE -
+raaf_p8                USE 101@2016, 53@2016, 53g@2022, 53h@2026, 62@2016, 62f@2022 | WITHDRAW 62g,77c | NO STORE SSQ-125
+ran_mh-60r             USE 101@2013, 53@2013, 53g@2022, 53h@2026, 62@2013, 62f@2022 | WITHDRAW 53f,62e,77 | NO STORE SSQ-125
+ran_s-70b-2_seahawk    USE ran801@1988, ran801b@1996 | WITHDRAW - | NO STORE -
+ran_sea_lynx_3         keep stock (0 leads)
+rcaf_ch-124            keep stock (5 leads)
+rcaf_ch-124a           keep stock (5 leads)
+rcaf_cp-107_mk1        USE - | WITHDRAW 41,47,53,62,77 | NO STORE SSQ-2,SSQ-503,SSQ-504
+rcaf_cp-107_mk1_early  USE - | WITHDRAW 41,47,53,62,77 | NO STORE SSQ-2,SSQ-503,SSQ-504
+rcaf_cp-107_mk1_late   USE - | WITHDRAW 41,47,53,62,77 | NO STORE SSQ-2,SSQ-503,SSQ-504
+rcaf_cp-107_mk2        USE - | WITHDRAW 41,47,53,62,77 | NO STORE SSQ-2,SSQ-503,SSQ-504
+rcaf_cp-107_mk2_early  USE - | WITHDRAW 41,47,53,62,77 | NO STORE SSQ-2,SSQ-503,SSQ-504
+rcaf_cp-107_mk2_late   USE - | WITHDRAW 41,47,53,62,77 | NO STORE SSQ-2,SSQ-503,SSQ-504
+rcaf_cp-140_early      USE 53@1980, 53d@1996, 62@1980 | WITHDRAW 41,47,77 | NO STORE SSQ-530
+rcaf_cp-140_late       USE 53d@2014, 62@2014 | WITHDRAW 41,47,53,77 | NO STORE SSQ-530
+rn_merlin_hm1          USE - | WITHDRAW rn906,rn906g,rn926,rn955,rn955b,rn963c,rn963d | NO STORE SSQ-801B,SSQ-981
+rn_merlin_hm2          USE - | WITHDRAW rn906g,rn926,rn955b,rn963d | NO STORE SSQ-801B,SSQ-981
+rn_nimrod_mr1          USE - | WITHDRAW 41,47 | NO STORE SSQ-801,SSQ-981
+rn_nimrod_mr2          USE - | WITHDRAW 41,47 | NO STORE SSQ-801,SSQ-981
+rn_sea_king_has5       USE - | WITHDRAW 41,47 | NO STORE SSQ-801,SSQ-981
+rn_sea_king_has6       USE - | WITHDRAW rn904,rn906,rn963b,rn963c | NO STORE SSQ-801,SSQ-981
+rn_sea_lynx_has3       keep stock (0 leads)
+rn_sea_lynx_mk8        keep stock (0 leads)
+rn_wessex_has3         keep stock (0 leads)
+rnzaf_p8               USE 101@2023, 53@2023, 53g@2023, 53h@2026, 62@2023, 62f@2023 | WITHDRAW 62g,77c | NO STORE SSQ-125
+rok_mh60               USE 53@2024, 53g@2024, 53h@2026, 62@2024, 62f@2024 | WITHDRAW 53f,62e,77 | NO STORE -
+rok_p-3c               keep stock (5 leads)
+sov_be12               USE rgb2@1976, rgbnm1@1973 | WITHDRAW rgb1 | NO STORE RGB-N,RGB-NM
+sov_be12n              USE rgb2@1976, rgbnm1@1976 | WITHDRAW - | NO STORE RGB-NM
+spa_p-3a               USE 47@1997, 53b@1988, 53d@1997, 53f@2003, 62b@1988, 77@1988 | WITHDRAW 41,53,62 | NO STORE -
+spa_sh-60b             USE 53@1988, 62@1988, 77@1988 | WITHDRAW spa_ssq-53,spa_ssq-62 | NO STORE -
+spa_sh-60b_block1      USE 53@2002, 62@2002, 77@2002 | WITHDRAW spa_ssq-53,spa_ssq-62 | NO STORE -
+spa_sh-60bv1           USE 53@1988, 62@1988, 77@1988 | WITHDRAW spa_ssq-53,spa_ssq-62 | NO STORE -
+spa_sh-60bv1_block1    USE 53@2002, 62@2002, 77@2002 | WITHDRAW spa_ssq-53,spa_ssq-62 | NO STORE -
+usn_mh-60r             USE 101@2011, 53@2006, 53g@2022, 53h@2026, 62@2006, 62f@2022 | WITHDRAW 62g,77 | NO STORE SSQ-125
+usn_mh-60r_p2          USE 101@2011, 53@2006, 53g@2022, 53h@2026, 62@2006, 62f@2022 | WITHDRAW 62g | NO STORE SSQ-125
+usn_p-2h               USE - | WITHDRAW 41,47 | NO STORE SSQ-23
+usn_p-3c               USE 101@1999, 41b@1970, 53@1972, 53b@1984, 53d@1998, 62@1980, 62b@1983, 62c@1998, 62e@1998, 75@1985, 77@1980, 77b@1990 | WITHDRAW 41 | NO STORE SSQ-125,SSQ-50,SSQ-53E,SSQ-57,SSQ-62D
+usn_p-8a               USE 101@2014, 53@2013, 53g@2022, 53h@2026, 62@2013, 62f@2022 | WITHDRAW 62g,77c | NO STORE SSQ-125
+usn_s-2e               keep stock (9 leads)
+usn_s-3a               USE 101@1999, 41@1974, 53@1974, 62@1980, 75@1987, 77@1980 | WITHDRAW 47 | NO STORE SSQ-50
+usn_s-3b               USE 101@1999, 41@1987, 53@1987, 62@1987, 75@1987, 77@1987 | WITHDRAW 47 | NO STORE SSQ-50
+usn_sh-2f              USE 101@1999, 41@1973, 47@1973, 53@1973, 62@1980, 77@1980 | WITHDRAW - | NO STORE SSQ-57
+usn_sh-3h              USE 77@1980 | WITHDRAW 41,47,53,62 | NO STORE -
+usn_sh-60b             USE 101@1999, 53@1984, 62@1984, 77@1984 | WITHDRAW - | NO STORE SSQ-57
+usn_sh-60b_late        USE 101@1999, 53@1984, 53d@1998, 62@1984, 62c@1998, 62e@1998, 77@1984, 77b@1990 | WITHDRAW 53h,62g | NO STORE SSQ-53E,SSQ-57,SSQ-62D
+usn_sh-60f             USE 101@1999, 41@1989, 47@1989, 53@1989, 53d@1998, 62@1989, 62c@1998, 77@1989 | WITHDRAW - | NO STORE SSQ-50,SSQ-57
+usn_v-19a              keep stock (5 leads)
+wp_il-38               USE rgb1@1969, rgb2@1969, rgb3@1969, rgb75@1969 | WITHDRAW - | NO STORE RGB-16,RGB-41,RGB-48
+wp_ka-27               USE rgbnm1@1981 | WITHDRAW - | NO STORE RGB-16MK,RGB-41,RGB-48,RGB-N,RGB-NM
+wp_mi-14               USE rgb1@1999, rgbnm1@1975 | WITHDRAW rgb3 | NO STORE RGB-N,RGB-NM
+wp_p-42                USE - | WITHDRAW rgb15,rgb25,rgb55,rgb75 | NO STORE unspecified hydroacoustic buoys
+wp_tu-142m             USE rgb1@1980, rgb15@1980, rgb2@1980, rgb25@1980, rgb3@1980, rgb55@1980, rgb75@1980 | WITHDRAW - | NO STORE MGAB-LZ,MGAB-OZ,MGAB-SZ,RGB-16,RGB-26,RGB-36

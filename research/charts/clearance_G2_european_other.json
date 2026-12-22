@@ -1,0 +1,3308 @@
+{
+ "Dassault Mirage 2000-5BG|as-30": {
+  "never": true,
+  "source": "https://master194.com/en/2026/06/24/greek-mirage-2000s-from-the-talos-program-to-the-5-mk2-standard",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "The older Super 530s were phased out in favor of MICA EM",
+  "translation": "",
+  "note": "Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018)."
+ },
+ "Dassault Mirage 2000-5BG|gbu-49": {
+  "never": true,
+  "source": "https://master194.com/en/2026/06/24/greek-mirage-2000s-from-the-talos-program-to-the-5-mk2-standard",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "The older Super 530s were phased out in favor of MICA EM",
+  "translation": "",
+  "note": "Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018)."
+ },
+ "Dassault Mirage 2000-5BG|r-550": {
+  "cleared_from": 2007,
+  "source": "https://www.blogbeforeflight.net/2018/03/hellenic-air-force-mirage-2000.html",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "While it is compatible with the M2000-5 Mk.2, the Magic II missile",
+  "translation": "",
+  "note": "First -5 Mk2 landed Tanagra 3 May 2007. Magic II is cleared but in practice only carried by the older EGM/BGM (the -5 uses MICA)."
+ },
+ "Dassault Mirage 2000-5BG|super-530": {
+  "never": true,
+  "source": "https://master194.com/en/2026/06/24/greek-mirage-2000s-from-the-talos-program-to-the-5-mk2-standard",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "The older Super 530s were phased out in favor of MICA EM",
+  "translation": "",
+  "note": "Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018)."
+ },
+ "Dassault Mirage 2000-5DDA (late)|as-30": {
+  "cleared_from": 1997,
+  "source": "https://aresdifesa.it/qatar-emiri-air-force/",
+  "status": "ai_lead",
+  "operator": "Qatar Emiri AF",
+  "quote": "agli AS-30L per attacchi di precisione a breve raggio",
+  "translation": "to the AS-30L for short-range precision attacks",
+  "note": "Italian defense press says the -5EDA/DDA came with MICA, Magic 2 and AS-30L; year = delivery (Dec 1997). Not confirmed by a primary source."
+ },
+ "Dassault Mirage 2000-5DDA (late)|r-550": {
+  "cleared_from": 1997,
+  "source": "https://www.janes.migavia.com/fra/dassault/mirage-2000.html",
+  "status": "sourced",
+  "operator": "Qatar Emiri AF",
+  "quote": "together with MICA and Magic 2 AAMs",
+  "translation": "",
+  "note": "Ordered 1994 with Magic 2; first aircraft to Qatar 18 Dec 1997. Default 2000 -> 1997."
+ },
+ "Dassault Mirage 2000-5DDA (late)|super-530": {
+  "never": true,
+  "source": "https://www.defensa.com/ayer-noticia/verano-94-llegan-manises-nuevos-mirage",
+  "status": "sourced",
+  "operator": "Qatar Emiri AF",
+  "quote": "los misiles Matra Super 530F-1 llegaron al puerto autónomo de Valencia",
+  "translation": "the Matra Super 530F-1 missiles arrived at the port of Valencia",
+  "note": "Qatar ordered the -5EDA/DDA with MICA and Magic 2 only (Jane's); its Super 530F-1 stock belonged to the F1EDA and went to Spain with them in 1994 (defensa.com)."
+ },
+ "Dassault Mirage 2000-5DDA|as-30": {
+  "cleared_from": 1997,
+  "source": "https://aresdifesa.it/qatar-emiri-air-force/",
+  "status": "ai_lead",
+  "operator": "Qatar Emiri AF",
+  "quote": "agli AS-30L per attacchi di precisione a breve raggio",
+  "translation": "to the AS-30L for short-range precision attacks",
+  "note": "Italian defense press says the -5EDA/DDA came with MICA, Magic 2 and AS-30L; year = delivery (Dec 1997). Not confirmed by a primary source."
+ },
+ "Dassault Mirage 2000-5DDA|r-550": {
+  "cleared_from": 1997,
+  "source": "https://www.janes.migavia.com/fra/dassault/mirage-2000.html",
+  "status": "sourced",
+  "operator": "Qatar Emiri AF",
+  "quote": "together with MICA and Magic 2 AAMs",
+  "translation": "",
+  "note": "Ordered 1994 with Magic 2; first aircraft to Qatar 18 Dec 1997. Default 2000 -> 1997."
+ },
+ "Dassault Mirage 2000-5DDA|super-530": {
+  "never": true,
+  "source": "https://www.defensa.com/ayer-noticia/verano-94-llegan-manises-nuevos-mirage",
+  "status": "sourced",
+  "operator": "Qatar Emiri AF",
+  "quote": "los misiles Matra Super 530F-1 llegaron al puerto autónomo de Valencia",
+  "translation": "the Matra Super 530F-1 missiles arrived at the port of Valencia",
+  "note": "Qatar ordered the -5EDA/DDA with MICA and Magic 2 only (Jane's); its Super 530F-1 stock belonged to the F1EDA and went to Spain with them in 1994 (defensa.com)."
+ },
+ "Dassault Mirage 2000-5Di|am-39": {
+  "never": true,
+  "source": "https://www.hyperdouraku.com/military/taiwan_mirage2000",
+  "status": "sourced",
+  "operator": "ROC AF",
+  "quote": "フランス政府は台湾への輸出にあたり対地攻撃機能は持たせていない",
+  "translation": "the French government gave the Taiwan export version no ground-attack capability",
+  "note": "ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023)."
+ },
+ "Dassault Mirage 2000-5Di|as-30": {
+  "never": true,
+  "source": "https://www.hyperdouraku.com/military/taiwan_mirage2000",
+  "status": "sourced",
+  "operator": "ROC AF",
+  "quote": "フランス政府は台湾への輸出にあたり対地攻撃機能は持たせていない",
+  "translation": "the French government gave the Taiwan export version no ground-attack capability",
+  "note": "ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023)."
+ },
+ "Dassault Mirage 2000-5Di|gbu-12": {
+  "never": true,
+  "source": "https://www.hyperdouraku.com/military/taiwan_mirage2000",
+  "status": "sourced",
+  "operator": "ROC AF",
+  "quote": "フランス政府は台湾への輸出にあたり対地攻撃機能は持たせていない",
+  "translation": "the French government gave the Taiwan export version no ground-attack capability",
+  "note": "ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023)."
+ },
+ "Dassault Mirage 2000-5Di|gbu-24": {
+  "never": true,
+  "source": "https://www.hyperdouraku.com/military/taiwan_mirage2000",
+  "status": "sourced",
+  "operator": "ROC AF",
+  "quote": "フランス政府は台湾への輸出にあたり対地攻撃機能は持たせていない",
+  "translation": "the French government gave the Taiwan export version no ground-attack capability",
+  "note": "ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023)."
+ },
+ "Dassault Mirage 2000-5Di|gbu-49": {
+  "never": true,
+  "source": "https://www.hyperdouraku.com/military/taiwan_mirage2000",
+  "status": "sourced",
+  "operator": "ROC AF",
+  "quote": "フランス政府は台湾への輸出にあたり対地攻撃機能は持たせていない",
+  "translation": "the French government gave the Taiwan export version no ground-attack capability",
+  "note": "ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023)."
+ },
+ "Dassault Mirage 2000-5Di|r-550": {
+  "cleared_from": 1997,
+  "source": "https://www.taiwanairpower.org/af/mirage.html",
+  "status": "sourced",
+  "operator": "ROC AF",
+  "quote": "480 Magic II short-range air-to-air missiles from Matra",
+  "translation": "",
+  "note": "Magic II bought with the aircraft; first 5 jets arrived May 1997, 41st TFS commissioned 1 Dec 1997. Default 2000 (doc year) -> 1997."
+ },
+ "Dassault Mirage 2000-5Di|super-530": {
+  "never": true,
+  "source": "https://www.hyperdouraku.com/military/taiwan_mirage2000",
+  "status": "sourced",
+  "operator": "ROC AF",
+  "quote": "フランス政府は台湾への輸出にあたり対地攻撃機能は持たせていない",
+  "translation": "the French government gave the Taiwan export version no ground-attack capability",
+  "note": "ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023)."
+ },
+ "Dassault Mirage 2000-5EDA (late)|as-30": {
+  "cleared_from": 1997,
+  "source": "https://aresdifesa.it/qatar-emiri-air-force/",
+  "status": "ai_lead",
+  "operator": "Qatar Emiri AF",
+  "quote": "agli AS-30L per attacchi di precisione a breve raggio",
+  "translation": "to the AS-30L for short-range precision attacks",
+  "note": "Italian defense press says the -5EDA/DDA came with MICA, Magic 2 and AS-30L; year = delivery (Dec 1997). Not confirmed by a primary source."
+ },
+ "Dassault Mirage 2000-5EDA (late)|r-550": {
+  "cleared_from": 1997,
+  "source": "https://www.janes.migavia.com/fra/dassault/mirage-2000.html",
+  "status": "sourced",
+  "operator": "Qatar Emiri AF",
+  "quote": "together with MICA and Magic 2 AAMs",
+  "translation": "",
+  "note": "Ordered 1994 with Magic 2; first aircraft to Qatar 18 Dec 1997. Default 2000 -> 1997."
+ },
+ "Dassault Mirage 2000-5EDA (late)|super-530": {
+  "never": true,
+  "source": "https://www.defensa.com/ayer-noticia/verano-94-llegan-manises-nuevos-mirage",
+  "status": "sourced",
+  "operator": "Qatar Emiri AF",
+  "quote": "los misiles Matra Super 530F-1 llegaron al puerto autónomo de Valencia",
+  "translation": "the Matra Super 530F-1 missiles arrived at the port of Valencia",
+  "note": "Qatar ordered the -5EDA/DDA with MICA and Magic 2 only (Jane's); its Super 530F-1 stock belonged to the F1EDA and went to Spain with them in 1994 (defensa.com)."
+ },
+ "Dassault Mirage 2000-5EDA|as-30": {
+  "cleared_from": 1997,
+  "source": "https://aresdifesa.it/qatar-emiri-air-force/",
+  "status": "ai_lead",
+  "operator": "Qatar Emiri AF",
+  "quote": "agli AS-30L per attacchi di precisione a breve raggio",
+  "translation": "to the AS-30L for short-range precision attacks",
+  "note": "Italian defense press says the -5EDA/DDA came with MICA, Magic 2 and AS-30L; year = delivery (Dec 1997). Not confirmed by a primary source."
+ },
+ "Dassault Mirage 2000-5EDA|r-550": {
+  "cleared_from": 1997,
+  "source": "https://www.janes.migavia.com/fra/dassault/mirage-2000.html",
+  "status": "sourced",
+  "operator": "Qatar Emiri AF",
+  "quote": "together with MICA and Magic 2 AAMs",
+  "translation": "",
+  "note": "Ordered 1994 with Magic 2; first aircraft to Qatar 18 Dec 1997. Default 2000 -> 1997."
+ },
+ "Dassault Mirage 2000-5EDA|super-530": {
+  "never": true,
+  "source": "https://www.defensa.com/ayer-noticia/verano-94-llegan-manises-nuevos-mirage",
+  "status": "sourced",
+  "operator": "Qatar Emiri AF",
+  "quote": "los misiles Matra Super 530F-1 llegaron al puerto autónomo de Valencia",
+  "translation": "the Matra Super 530F-1 missiles arrived at the port of Valencia",
+  "note": "Qatar ordered the -5EDA/DDA with MICA and Magic 2 only (Jane's); its Super 530F-1 stock belonged to the F1EDA and went to Spain with them in 1994 (defensa.com)."
+ },
+ "Dassault Mirage 2000-5EG Mk2 (late, SCALP)|as-30": {
+  "never": true,
+  "source": "https://master194.com/en/2026/06/24/greek-mirage-2000s-from-the-talos-program-to-the-5-mk2-standard",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "The older Super 530s were phased out in favor of MICA EM",
+  "translation": "",
+  "note": "Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018)."
+ },
+ "Dassault Mirage 2000-5EG Mk2 (late, SCALP)|gbu-49": {
+  "never": true,
+  "source": "https://master194.com/en/2026/06/24/greek-mirage-2000s-from-the-talos-program-to-the-5-mk2-standard",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "The older Super 530s were phased out in favor of MICA EM",
+  "translation": "",
+  "note": "Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018)."
+ },
+ "Dassault Mirage 2000-5EG Mk2 (late, SCALP)|r-550": {
+  "cleared_from": 2007,
+  "source": "https://www.blogbeforeflight.net/2018/03/hellenic-air-force-mirage-2000.html",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "While it is compatible with the M2000-5 Mk.2, the Magic II missile",
+  "translation": "",
+  "note": "First -5 Mk2 landed Tanagra 3 May 2007. Magic II is cleared but in practice only carried by the older EGM/BGM (the -5 uses MICA)."
+ },
+ "Dassault Mirage 2000-5EG Mk2 (late, SCALP)|super-530": {
+  "never": true,
+  "source": "https://master194.com/en/2026/06/24/greek-mirage-2000s-from-the-talos-program-to-the-5-mk2-standard",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "The older Super 530s were phased out in favor of MICA EM",
+  "translation": "",
+  "note": "Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018)."
+ },
+ "Dassault Mirage 2000-5EG Mk2|as-30": {
+  "never": true,
+  "source": "https://master194.com/en/2026/06/24/greek-mirage-2000s-from-the-talos-program-to-the-5-mk2-standard",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "The older Super 530s were phased out in favor of MICA EM",
+  "translation": "",
+  "note": "Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018)."
+ },
+ "Dassault Mirage 2000-5EG Mk2|fr_mica-ir": {
+  "cleared_from": 2008,
+  "source": "https://www.haf.gr/en/structure/htaf/114-combat-wing/331-all-weather-squadron/",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "upgraded with even more modern weapons such as the MICA EM/IR missiles",
+  "translation": "",
+  "note": "HAF: first -5 Mk2 May 2007, squadron evaluation May 2008, then MICA EM/IR and SCALP added. Some press says MICA came with the jets (2007). Default 1996 -> 2008."
+ },
+ "Dassault Mirage 2000-5EG Mk2|gbu-49": {
+  "never": true,
+  "source": "https://master194.com/en/2026/06/24/greek-mirage-2000s-from-the-talos-program-to-the-5-mk2-standard",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "The older Super 530s were phased out in favor of MICA EM",
+  "translation": "",
+  "note": "Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018)."
+ },
+ "Dassault Mirage 2000-5EG Mk2|r-550": {
+  "cleared_from": 2007,
+  "source": "https://www.blogbeforeflight.net/2018/03/hellenic-air-force-mirage-2000.html",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "While it is compatible with the M2000-5 Mk.2, the Magic II missile",
+  "translation": "",
+  "note": "First -5 Mk2 landed Tanagra 3 May 2007. Magic II is cleared but in practice only carried by the older EGM/BGM (the -5 uses MICA)."
+ },
+ "Dassault Mirage 2000-5EG Mk2|super-530": {
+  "never": true,
+  "source": "https://master194.com/en/2026/06/24/greek-mirage-2000s-from-the-talos-program-to-the-5-mk2-standard",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "The older Super 530s were phased out in favor of MICA EM",
+  "translation": "",
+  "note": "Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018)."
+ },
+ "Dassault Mirage 2000-5Ei|am-39": {
+  "never": true,
+  "source": "https://www.hyperdouraku.com/military/taiwan_mirage2000",
+  "status": "sourced",
+  "operator": "ROC AF",
+  "quote": "フランス政府は台湾への輸出にあたり対地攻撃機能は持たせていない",
+  "translation": "the French government gave the Taiwan export version no ground-attack capability",
+  "note": "ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023)."
+ },
+ "Dassault Mirage 2000-5Ei|as-30": {
+  "never": true,
+  "source": "https://www.hyperdouraku.com/military/taiwan_mirage2000",
+  "status": "sourced",
+  "operator": "ROC AF",
+  "quote": "フランス政府は台湾への輸出にあたり対地攻撃機能は持たせていない",
+  "translation": "the French government gave the Taiwan export version no ground-attack capability",
+  "note": "ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023)."
+ },
+ "Dassault Mirage 2000-5Ei|gbu-12": {
+  "never": true,
+  "source": "https://www.hyperdouraku.com/military/taiwan_mirage2000",
+  "status": "sourced",
+  "operator": "ROC AF",
+  "quote": "フランス政府は台湾への輸出にあたり対地攻撃機能は持たせていない",
+  "translation": "the French government gave the Taiwan export version no ground-attack capability",
+  "note": "ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023)."
+ },
+ "Dassault Mirage 2000-5Ei|gbu-24": {
+  "never": true,
+  "source": "https://www.hyperdouraku.com/military/taiwan_mirage2000",
+  "status": "sourced",
+  "operator": "ROC AF",
+  "quote": "フランス政府は台湾への輸出にあたり対地攻撃機能は持たせていない",
+  "translation": "the French government gave the Taiwan export version no ground-attack capability",
+  "note": "ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023)."
+ },
+ "Dassault Mirage 2000-5Ei|gbu-49": {
+  "never": true,
+  "source": "https://www.hyperdouraku.com/military/taiwan_mirage2000",
+  "status": "sourced",
+  "operator": "ROC AF",
+  "quote": "フランス政府は台湾への輸出にあたり対地攻撃機能は持たせていない",
+  "translation": "the French government gave the Taiwan export version no ground-attack capability",
+  "note": "ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023)."
+ },
+ "Dassault Mirage 2000-5Ei|r-550": {
+  "cleared_from": 1997,
+  "source": "https://www.taiwanairpower.org/af/mirage.html",
+  "status": "sourced",
+  "operator": "ROC AF",
+  "quote": "480 Magic II short-range air-to-air missiles from Matra",
+  "translation": "",
+  "note": "Magic II bought with the aircraft; first 5 jets arrived May 1997, 41st TFS commissioned 1 Dec 1997. Default 2000 (doc year) -> 1997."
+ },
+ "Dassault Mirage 2000-5Ei|super-530": {
+  "never": true,
+  "source": "https://www.hyperdouraku.com/military/taiwan_mirage2000",
+  "status": "sourced",
+  "operator": "ROC AF",
+  "quote": "フランス政府は台湾への輸出にあたり対地攻撃機能は持たせていない",
+  "translation": "the French government gave the Taiwan export version no ground-attack capability",
+  "note": "ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023)."
+ },
+ "Dassault Mirage 2000-5F (Ukraine)|am-39": {
+  "never": true,
+  "source": "https://theaviationist.com/2025/02/06/mirage-2000-delivered-ukraine/",
+  "status": "ai_lead",
+  "operator": "Ukrainian AF",
+  "quote": "armed with MICA air-to-air missiles, SCALP-EG air-launched cruise missiles, AASM Hammer guided bombs",
+  "translation": "",
+  "note": "Ukrainian 2000-5F (from Feb 2025): MICA, Magic II, plus France-integrated AASM Hammer and SCALP-EG; no GBU/AS-30L/AM39/Super 530 found."
+ },
+ "Dassault Mirage 2000-5F (Ukraine)|as-30": {
+  "never": true,
+  "source": "https://theaviationist.com/2025/02/06/mirage-2000-delivered-ukraine/",
+  "status": "ai_lead",
+  "operator": "Ukrainian AF",
+  "quote": "armed with MICA air-to-air missiles, SCALP-EG air-launched cruise missiles, AASM Hammer guided bombs",
+  "translation": "",
+  "note": "Ukrainian 2000-5F (from Feb 2025): MICA, Magic II, plus France-integrated AASM Hammer and SCALP-EG; no GBU/AS-30L/AM39/Super 530 found."
+ },
+ "Dassault Mirage 2000-5F (Ukraine)|gbu-12": {
+  "never": true,
+  "source": "https://theaviationist.com/2025/02/06/mirage-2000-delivered-ukraine/",
+  "status": "user_ai",
+  "operator": "Ukrainian AF",
+  "quote": "armed with MICA air-to-air missiles, SCALP-EG air-launched cruise missiles, AASM Hammer guided bombs",
+  "translation": "",
+  "note": "user decision 2026-12-06. Buddy-lase check 2026-12-06: Ukrainian 2000-5F strike stores are AASM Hammer (only GPS/INS version seen) and SCALP-EG (TWZ Jun 2026); RUSI (Jul 2026) lists GBU-39, GBU-62 JDAM-ER and AASM for UAF fighters; no Paveway/GBU-49 supplied and no laser pod on the -5F. Never. Earlier: Ukrainian 2000-5F (from Feb 2025): MICA, Magic II, plus France-integrated AASM Hammer and SCALP-EG; no GBU/AS-30L/AM39/Super 530 found."
+ },
+ "Dassault Mirage 2000-5F (Ukraine)|gbu-24": {
+  "never": true,
+  "source": "https://theaviationist.com/2025/02/06/mirage-2000-delivered-ukraine/",
+  "status": "ai_lead",
+  "operator": "Ukrainian AF",
+  "quote": "armed with MICA air-to-air missiles, SCALP-EG air-launched cruise missiles, AASM Hammer guided bombs",
+  "translation": "",
+  "note": "Ukrainian 2000-5F (from Feb 2025): MICA, Magic II, plus France-integrated AASM Hammer and SCALP-EG; no GBU/AS-30L/AM39/Super 530 found."
+ },
+ "Dassault Mirage 2000-5F (Ukraine)|gbu-49": {
+  "never": true,
+  "source": "https://theaviationist.com/2025/02/06/mirage-2000-delivered-ukraine/",
+  "status": "user_ai",
+  "operator": "Ukrainian AF",
+  "quote": "armed with MICA air-to-air missiles, SCALP-EG air-launched cruise missiles, AASM Hammer guided bombs",
+  "translation": "",
+  "note": "user decision 2026-12-06. Buddy-lase check 2026-12-06: Ukrainian 2000-5F strike stores are AASM Hammer (only GPS/INS version seen) and SCALP-EG (TWZ Jun 2026); RUSI (Jul 2026) lists GBU-39, GBU-62 JDAM-ER and AASM for UAF fighters; no Paveway/GBU-49 supplied and no laser pod on the -5F. Never. Earlier: Ukrainian 2000-5F (from Feb 2025): MICA, Magic II, plus France-integrated AASM Hammer and SCALP-EG; no GBU/AS-30L/AM39/Super 530 found."
+ },
+ "Dassault Mirage 2000-5F (Ukraine)|r-550": {
+  "cleared_from": 2025,
+  "source": "https://air-cosmos.latribune.fr/article/defense/armees-operations/7109786087174/les-mirage-2000-5f-ukrainiens-desormais-equipes-de-missiles-mica",
+  "status": "sourced",
+  "operator": "Ukrainian AF",
+  "quote": "des missiles Magic II précédemment aperçus",
+  "translation": "the Magic II missiles previously seen",
+  "note": "First Ukrainian Mirage 2000-5F arrived 6 Feb 2025; Magic II seen in service from 2025. Default 2000 -> 2025."
+ },
+ "Dassault Mirage 2000-5F (Ukraine)|super-530": {
+  "never": true,
+  "source": "https://theaviationist.com/2025/02/06/mirage-2000-delivered-ukraine/",
+  "status": "ai_lead",
+  "operator": "Ukrainian AF",
+  "quote": "armed with MICA air-to-air missiles, SCALP-EG air-launched cruise missiles, AASM Hammer guided bombs",
+  "translation": "",
+  "note": "Ukrainian 2000-5F (from Feb 2025): MICA, Magic II, plus France-integrated AASM Hammer and SCALP-EG; no GBU/AS-30L/AM39/Super 530 found."
+ },
+ "Dassault Mirage 2000-5F|am-39": {
+  "never": true,
+  "source": "https://www.twz.com/air/first-mirage-2000-fighter-has-arrived-in-ukraine",
+  "status": "sourced",
+  "operator": "Armee de l'air et de l'espace",
+  "quote": "almost entirely restricted to air-to-air operations",
+  "translation": "",
+  "note": "French 2000-5F was an air-defense conversion (MICA EM/IR + Magic II); no air-to-ground or Super 530D use found (twz.com 2025: 'almost entirely restricted to air-to-air')."
+ },
+ "Dassault Mirage 2000-5F|as-30": {
+  "never": true,
+  "source": "https://www.twz.com/air/first-mirage-2000-fighter-has-arrived-in-ukraine",
+  "status": "sourced",
+  "operator": "Armee de l'air et de l'espace",
+  "quote": "almost entirely restricted to air-to-air operations",
+  "translation": "",
+  "note": "French 2000-5F was an air-defense conversion (MICA EM/IR + Magic II); no air-to-ground or Super 530D use found (twz.com 2025: 'almost entirely restricted to air-to-air')."
+ },
+ "Dassault Mirage 2000-5F|gbu-12": {
+  "never": true,
+  "source": "https://www.twz.com/air/first-mirage-2000-fighter-has-arrived-in-ukraine",
+  "status": "sourced",
+  "operator": "Armee de l'air et de l'espace",
+  "quote": "almost entirely restricted to air-to-air operations",
+  "translation": "",
+  "note": "French 2000-5F was an air-defense conversion (MICA EM/IR + Magic II); no air-to-ground or Super 530D use found (twz.com 2025: 'almost entirely restricted to air-to-air')."
+ },
+ "Dassault Mirage 2000-5F|gbu-24": {
+  "never": true,
+  "source": "https://www.twz.com/air/first-mirage-2000-fighter-has-arrived-in-ukraine",
+  "status": "sourced",
+  "operator": "Armee de l'air et de l'espace",
+  "quote": "almost entirely restricted to air-to-air operations",
+  "translation": "",
+  "note": "French 2000-5F was an air-defense conversion (MICA EM/IR + Magic II); no air-to-ground or Super 530D use found (twz.com 2025: 'almost entirely restricted to air-to-air')."
+ },
+ "Dassault Mirage 2000-5F|gbu-49": {
+  "never": true,
+  "source": "https://www.twz.com/air/first-mirage-2000-fighter-has-arrived-in-ukraine",
+  "status": "sourced",
+  "operator": "Armee de l'air et de l'espace",
+  "quote": "almost entirely restricted to air-to-air operations",
+  "translation": "",
+  "note": "French 2000-5F was an air-defense conversion (MICA EM/IR + Magic II); no air-to-ground or Super 530D use found (twz.com 2025: 'almost entirely restricted to air-to-air')."
+ },
+ "Dassault Mirage 2000-5F|r-550": {
+  "cleared_from": 2000,
+  "source": "https://aviationweek.com/defense/one-careful-owner-why-mirage-sale-might-be-no-illusion",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "upgraded to 2000-5F standards, becoming operational in 2000",
+  "translation": "",
+  "note": "Confirms default. Normal 2000-5F fit 2 MICA + 2 Magic (Jane's)."
+ },
+ "Dassault Mirage 2000-5F|super-530": {
+  "never": true,
+  "source": "https://www.twz.com/air/first-mirage-2000-fighter-has-arrived-in-ukraine",
+  "status": "sourced",
+  "operator": "Armee de l'air et de l'espace",
+  "quote": "almost entirely restricted to air-to-air operations",
+  "translation": "",
+  "note": "French 2000-5F was an air-defense conversion (MICA EM/IR + Magic II); no air-to-ground or Super 530D use found (twz.com 2025: 'almost entirely restricted to air-to-air')."
+ },
+ "Dassault Mirage 2000-9DAD|gbu-12": {
+  "cleared_from": 2003,
+  "source": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2012/08/Mirage_2000-9_special_issue1.pdf",
+  "status": "sourced",
+  "operator": "UAE AF",
+  "quote": "Conventional bombs, video and laser-guided bombs",
+  "translation": "",
+  "note": "Spot-check: new 2000-9 deliveries began end April 2003 with Shehab laser pod. Default 1977 -> 2003."
+ },
+ "Dassault Mirage 2000-9|gbu-12": {
+  "cleared_from": 2003,
+  "source": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2012/08/Mirage_2000-9_special_issue1.pdf",
+  "status": "sourced",
+  "operator": "UAE AF",
+  "quote": "Conventional bombs, video and laser-guided bombs",
+  "translation": "",
+  "note": "Spot-check: new 2000-9 deliveries began end April 2003 with Shehab laser pod. Default 1977 -> 2003."
+ },
+ "Dassault Mirage 2000B (F-2000B)|am-39": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2008/08/24/f-2000-o-gap-filler-da-defesa-aerea-do-brasil",
+  "status": "sourced",
+  "operator": "Forca Aerea Brasileira",
+  "quote": "O armamento incluído no pacote são 10 mísseis Matra Super 530D",
+  "translation": "The weapons in the package are 10 Matra Super 530D missiles",
+  "note": "Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br)."
+ },
+ "Dassault Mirage 2000B (F-2000B)|as-30": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2008/08/24/f-2000-o-gap-filler-da-defesa-aerea-do-brasil",
+  "status": "sourced",
+  "operator": "Forca Aerea Brasileira",
+  "quote": "O armamento incluído no pacote são 10 mísseis Matra Super 530D",
+  "translation": "The weapons in the package are 10 Matra Super 530D missiles",
+  "note": "Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br)."
+ },
+ "Dassault Mirage 2000B (F-2000B)|fr_mica-ir": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2008/08/24/f-2000-o-gap-filler-da-defesa-aerea-do-brasil",
+  "status": "sourced",
+  "operator": "Forca Aerea Brasileira",
+  "quote": "O armamento incluído no pacote são 10 mísseis Matra Super 530D",
+  "translation": "The weapons in the package are 10 Matra Super 530D missiles",
+  "note": "Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br)."
+ },
+ "Dassault Mirage 2000B (F-2000B)|gbu-12": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2008/08/24/f-2000-o-gap-filler-da-defesa-aerea-do-brasil",
+  "status": "sourced",
+  "operator": "Forca Aerea Brasileira",
+  "quote": "O armamento incluído no pacote são 10 mísseis Matra Super 530D",
+  "translation": "The weapons in the package are 10 Matra Super 530D missiles",
+  "note": "Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br)."
+ },
+ "Dassault Mirage 2000B (F-2000B)|gbu-24": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2008/08/24/f-2000-o-gap-filler-da-defesa-aerea-do-brasil",
+  "status": "sourced",
+  "operator": "Forca Aerea Brasileira",
+  "quote": "O armamento incluído no pacote são 10 mísseis Matra Super 530D",
+  "translation": "The weapons in the package are 10 Matra Super 530D missiles",
+  "note": "Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br)."
+ },
+ "Dassault Mirage 2000B (F-2000B)|gbu-49": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2008/08/24/f-2000-o-gap-filler-da-defesa-aerea-do-brasil",
+  "status": "sourced",
+  "operator": "Forca Aerea Brasileira",
+  "quote": "O armamento incluído no pacote são 10 mísseis Matra Super 530D",
+  "translation": "The weapons in the package are 10 Matra Super 530D missiles",
+  "note": "Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br)."
+ },
+ "Dassault Mirage 2000B (F-2000B)|r-550": {
+  "cleared_from": 2006,
+  "source": "https://www.aeroflap.com.br/ha-10-anos-o-mirage-2000-voava-pela-ultima-vez-na-fab",
+  "status": "sourced",
+  "operator": "Forca Aerea Brasileira",
+  "quote": "mísseis Matra R.550 Magic II, guiados por infravermelho",
+  "translation": "infrared-guided Matra R.550 Magic II missiles",
+  "note": "Ex-AAE 2000C/B transferred with Super 530D and Magic II; first two arrived Anapolis 4 Sep 2006. Default 2000 -> 2006."
+ },
+ "Dassault Mirage 2000BG|as-30": {
+  "never": true,
+  "source": "https://www.haf.gr/en/structure/htaf/114-combat-wing/331-all-weather-squadron/",
+  "status": "sourced",
+  "operator": "Hellenic Air Force",
+  "quote": "it has in its arsenal Magic II missiles, along with S-530D",
+  "translation": "",
+  "note": "Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest)."
+ },
+ "Dassault Mirage 2000BG|fr_mica-ir": {
+  "never": true,
+  "source": "https://www.haf.gr/en/structure/htaf/114-combat-wing/331-all-weather-squadron/",
+  "status": "sourced",
+  "operator": "Hellenic Air Force",
+  "quote": "it has in its arsenal Magic II missiles, along with S-530D",
+  "translation": "",
+  "note": "Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest)."
+ },
+ "Dassault Mirage 2000BG|gbu-12": {
+  "never": true,
+  "source": "https://www.haf.gr/en/structure/htaf/114-combat-wing/331-all-weather-squadron/",
+  "status": "sourced",
+  "operator": "Hellenic Air Force",
+  "quote": "it has in its arsenal Magic II missiles, along with S-530D",
+  "translation": "",
+  "note": "Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest)."
+ },
+ "Dassault Mirage 2000BG|gbu-24": {
+  "never": true,
+  "source": "https://www.haf.gr/en/structure/htaf/114-combat-wing/331-all-weather-squadron/",
+  "status": "sourced",
+  "operator": "Hellenic Air Force",
+  "quote": "it has in its arsenal Magic II missiles, along with S-530D",
+  "translation": "",
+  "note": "Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest)."
+ },
+ "Dassault Mirage 2000BG|gbu-49": {
+  "never": true,
+  "source": "https://www.haf.gr/en/structure/htaf/114-combat-wing/331-all-weather-squadron/",
+  "status": "sourced",
+  "operator": "Hellenic Air Force",
+  "quote": "it has in its arsenal Magic II missiles, along with S-530D",
+  "translation": "",
+  "note": "Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest)."
+ },
+ "Dassault Mirage 2000BG|r-550": {
+  "cleared_from": 1988,
+  "source": "https://www.haf.gr/structure/ata/114pm/331mpk",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "διαθέτει στο οπλοστάσιό της βλήματα Magic II καθώς και S-530D",
+  "translation": "has in its arsenal Magic II missiles as well as S-530D",
+  "note": "331 Sqn formed 18 Apr 1988, first aircraft landed Tanagra 27 Apr 1988; Magic II from the start (Super 530D added 1996). Default 2000 -> 1988."
+ },
+ "Dassault Mirage 2000BM|fr_mica-ir": {
+  "never": true,
+  "source": "https://www.key.aero/forum/modern-military-aviation/5814-egyptian-mirage-2000",
+  "status": "user_ai",
+  "operator": "Egyptian Air Force",
+  "quote": "the EAF uses its Mirage 2000s foremost as interceptors",
+  "translation": "",
+  "note": "user decision 2026-12-06. Earlier: Egyptian 2000EM/BM (RDM, 1986) used mainly as interceptors with Super 530F/Magic; MICA came to Egypt only with Rafale (2015); no GBU-49 in EAF inventory found."
+ },
+ "Dassault Mirage 2000BM|gbu-49": {
+  "never": true,
+  "source": "https://www.key.aero/forum/modern-military-aviation/5814-egyptian-mirage-2000",
+  "status": "user_ai",
+  "operator": "Egyptian Air Force",
+  "quote": "the EAF uses its Mirage 2000s foremost as interceptors",
+  "translation": "",
+  "note": "user decision 2026-12-06. Buddy-lase check 2026-12-06: EAF bought ATLIS II and AS-30L with its Mirage 2000s (Goebel, faqs.org) and since 2021 fits Al Tariq GNSS/laser kits (defenceWeb Oct 2021); EAF holds GBU-12/16/24 but no GBU-49 purchase found. Never. Earlier: Egyptian 2000EM/BM (RDM, 1986) used mainly as interceptors with Super 530F/Magic; MICA came to Egypt only with Rafale (2015); no GBU-49 in EAF inventory found."
+ },
+ "Dassault Mirage 2000BM|r-550": {
+  "cleared_from": 1986,
+  "source": "https://www.key.aero/forum/modern-military-aviation/5814-egyptian-mirage-2000",
+  "status": "ai_lead",
+  "operator": "Egyptian AF",
+  "quote": "Matra Super 530F and R.550 Magic missiles",
+  "translation": "",
+  "note": "Forum post (2001): first EM/BM arrived Cairo West June 1986. Default 2000 -> 1986."
+ },
+ "Dassault Mirage 2000C (F-2000C)|am-39": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2008/08/24/f-2000-o-gap-filler-da-defesa-aerea-do-brasil",
+  "status": "sourced",
+  "operator": "Forca Aerea Brasileira",
+  "quote": "O armamento incluído no pacote são 10 mísseis Matra Super 530D",
+  "translation": "The weapons in the package are 10 Matra Super 530D missiles",
+  "note": "Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br)."
+ },
+ "Dassault Mirage 2000C (F-2000C)|as-30": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2008/08/24/f-2000-o-gap-filler-da-defesa-aerea-do-brasil",
+  "status": "sourced",
+  "operator": "Forca Aerea Brasileira",
+  "quote": "O armamento incluído no pacote são 10 mísseis Matra Super 530D",
+  "translation": "The weapons in the package are 10 Matra Super 530D missiles",
+  "note": "Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br)."
+ },
+ "Dassault Mirage 2000C (F-2000C)|fr_mica-ir": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2008/08/24/f-2000-o-gap-filler-da-defesa-aerea-do-brasil",
+  "status": "sourced",
+  "operator": "Forca Aerea Brasileira",
+  "quote": "O armamento incluído no pacote são 10 mísseis Matra Super 530D",
+  "translation": "The weapons in the package are 10 Matra Super 530D missiles",
+  "note": "Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br)."
+ },
+ "Dassault Mirage 2000C (F-2000C)|gbu-12": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2008/08/24/f-2000-o-gap-filler-da-defesa-aerea-do-brasil",
+  "status": "sourced",
+  "operator": "Forca Aerea Brasileira",
+  "quote": "O armamento incluído no pacote são 10 mísseis Matra Super 530D",
+  "translation": "The weapons in the package are 10 Matra Super 530D missiles",
+  "note": "Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br)."
+ },
+ "Dassault Mirage 2000C (F-2000C)|gbu-24": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2008/08/24/f-2000-o-gap-filler-da-defesa-aerea-do-brasil",
+  "status": "sourced",
+  "operator": "Forca Aerea Brasileira",
+  "quote": "O armamento incluído no pacote são 10 mísseis Matra Super 530D",
+  "translation": "The weapons in the package are 10 Matra Super 530D missiles",
+  "note": "Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br)."
+ },
+ "Dassault Mirage 2000C (F-2000C)|gbu-49": {
+  "never": true,
+  "source": "https://www.aereo.jor.br/2008/08/24/f-2000-o-gap-filler-da-defesa-aerea-do-brasil",
+  "status": "sourced",
+  "operator": "Forca Aerea Brasileira",
+  "quote": "O armamento incluído no pacote são 10 mísseis Matra Super 530D",
+  "translation": "The weapons in the package are 10 Matra Super 530D missiles",
+  "note": "Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br)."
+ },
+ "Dassault Mirage 2000C (F-2000C)|r-550": {
+  "cleared_from": 2006,
+  "source": "https://www.aeroflap.com.br/ha-10-anos-o-mirage-2000-voava-pela-ultima-vez-na-fab",
+  "status": "sourced",
+  "operator": "Forca Aerea Brasileira",
+  "quote": "mísseis Matra R.550 Magic II, guiados por infravermelho",
+  "translation": "infrared-guided Matra R.550 Magic II missiles",
+  "note": "Ex-AAE 2000C/B transferred with Super 530D and Magic II; first two arrived Anapolis 4 Sep 2006. Default 2000 -> 2006."
+ },
+ "Dassault Mirage 2000C RDI|am-39": {
+  "never": true,
+  "source": "https://www.opex360.com/2015/05/06/maintenus-en-service-plus-longtemps-que-prevu-les-mirage-2000c-pourraient-effectuer-des-frappes-au-sol",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "La mission première du Mirage 2000C/RDI n’est pas l’appui au sol",
+  "translation": "The primary mission of the Mirage 2000C/RDI is not ground support",
+  "note": "French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found."
+ },
+ "Dassault Mirage 2000C RDI|as-30": {
+  "never": true,
+  "source": "https://www.opex360.com/2015/05/06/maintenus-en-service-plus-longtemps-que-prevu-les-mirage-2000c-pourraient-effectuer-des-frappes-au-sol",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "La mission première du Mirage 2000C/RDI n’est pas l’appui au sol",
+  "translation": "The primary mission of the Mirage 2000C/RDI is not ground support",
+  "note": "French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found."
+ },
+ "Dassault Mirage 2000C RDI|fr_mica-ir": {
+  "never": true,
+  "source": "https://www.opex360.com/2015/05/06/maintenus-en-service-plus-longtemps-que-prevu-les-mirage-2000c-pourraient-effectuer-des-frappes-au-sol",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "La mission première du Mirage 2000C/RDI n’est pas l’appui au sol",
+  "translation": "The primary mission of the Mirage 2000C/RDI is not ground support",
+  "note": "French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found."
+ },
+ "Dassault Mirage 2000C RDI|gbu-12": {
+  "cleared_from": 2015,
+  "source": "https://www.opex360.com/2015/07/17/barkhane-deux-mirage-2000c-ont-ete-engages-dans-la-bande-sahelo-saharienne",
+  "status": "sourced",
+  "operator": "Armee de l'air (EC 2/5)",
+  "quote": "lesquels peuvent emporter des bombes GBU-12 et MK-82",
+  "translation": "which can carry GBU-12 and Mk-82 bombs",
+  "note": "2000C RDI only got an air-to-ground role in 2015 (Barkhane from 3 Jul 2015, no pod, buddy/Reaper lasing). Default 1986 -> 2015."
+ },
+ "Dassault Mirage 2000C RDI|gbu-24": {
+  "never": true,
+  "source": "https://www.opex360.com/2015/05/06/maintenus-en-service-plus-longtemps-que-prevu-les-mirage-2000c-pourraient-effectuer-des-frappes-au-sol",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "La mission première du Mirage 2000C/RDI n’est pas l’appui au sol",
+  "translation": "The primary mission of the Mirage 2000C/RDI is not ground support",
+  "note": "French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found."
+ },
+ "Dassault Mirage 2000C RDI|gbu-49": {
+  "never": true,
+  "source": "https://www.opex360.com/2015/05/06/maintenus-en-service-plus-longtemps-que-prevu-les-mirage-2000c-pourraient-effectuer-des-frappes-au-sol",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "La mission première du Mirage 2000C/RDI n’est pas l’appui au sol",
+  "translation": "The primary mission of the Mirage 2000C/RDI is not ground support",
+  "note": "French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found."
+ },
+ "Dassault Mirage 2000C RDI|r-550": {
+  "cleared_from": 1987,
+  "source": "https://historiadafab.rudnei.cunha.nom.br/2021/01/11/dassault-mirage-2000",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "Os primeiros Mirage 2000C, de interceptação, foram declarados operacionais em 1984",
+  "translation": "The first Mirage 2000C interceptors were declared operational in 1984",
+  "note": "Same source: RDI-radar aircraft (S4/S5) delivered from 1987, with Magic 2 + Super 530D. Default 2000 -> 1987."
+ },
+ "Dassault Mirage 2000C RDM|am-39": {
+  "never": true,
+  "source": "https://www.opex360.com/2015/05/06/maintenus-en-service-plus-longtemps-que-prevu-les-mirage-2000c-pourraient-effectuer-des-frappes-au-sol",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "La mission première du Mirage 2000C/RDI n’est pas l’appui au sol",
+  "translation": "The primary mission of the Mirage 2000C/RDI is not ground support",
+  "note": "French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found. RDM airframes (S1-S3) never took part."
+ },
+ "Dassault Mirage 2000C RDM|as-30": {
+  "never": true,
+  "source": "https://www.opex360.com/2015/05/06/maintenus-en-service-plus-longtemps-que-prevu-les-mirage-2000c-pourraient-effectuer-des-frappes-au-sol",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "La mission première du Mirage 2000C/RDI n’est pas l’appui au sol",
+  "translation": "The primary mission of the Mirage 2000C/RDI is not ground support",
+  "note": "French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found. RDM airframes (S1-S3) never took part."
+ },
+ "Dassault Mirage 2000C RDM|fr_mica-ir": {
+  "never": true,
+  "source": "https://www.opex360.com/2015/05/06/maintenus-en-service-plus-longtemps-que-prevu-les-mirage-2000c-pourraient-effectuer-des-frappes-au-sol",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "La mission première du Mirage 2000C/RDI n’est pas l’appui au sol",
+  "translation": "The primary mission of the Mirage 2000C/RDI is not ground support",
+  "note": "French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found. RDM airframes (S1-S3) never took part."
+ },
+ "Dassault Mirage 2000C RDM|gbu-12": {
+  "never": true,
+  "source": "https://www.opex360.com/2015/05/06/maintenus-en-service-plus-longtemps-que-prevu-les-mirage-2000c-pourraient-effectuer-des-frappes-au-sol",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "La mission première du Mirage 2000C/RDI n’est pas l’appui au sol",
+  "translation": "The primary mission of the Mirage 2000C/RDI is not ground support",
+  "note": "French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found. RDM airframes (S1-S3) never took part."
+ },
+ "Dassault Mirage 2000C RDM|gbu-24": {
+  "never": true,
+  "source": "https://www.opex360.com/2015/05/06/maintenus-en-service-plus-longtemps-que-prevu-les-mirage-2000c-pourraient-effectuer-des-frappes-au-sol",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "La mission première du Mirage 2000C/RDI n’est pas l’appui au sol",
+  "translation": "The primary mission of the Mirage 2000C/RDI is not ground support",
+  "note": "French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found. RDM airframes (S1-S3) never took part."
+ },
+ "Dassault Mirage 2000C RDM|gbu-49": {
+  "never": true,
+  "source": "https://www.opex360.com/2015/05/06/maintenus-en-service-plus-longtemps-que-prevu-les-mirage-2000c-pourraient-effectuer-des-frappes-au-sol",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "La mission première du Mirage 2000C/RDI n’est pas l’appui au sol",
+  "translation": "The primary mission of the Mirage 2000C/RDI is not ground support",
+  "note": "French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found. RDM airframes (S1-S3) never took part."
+ },
+ "Dassault Mirage 2000C RDM|r-550": {
+  "cleared_from": 1984,
+  "source": "https://historiadafab.rudnei.cunha.nom.br/2021/01/11/dassault-mirage-2000",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "Os primeiros Mirage 2000C, de interceptação, foram declarados operacionais em 1984",
+  "translation": "The first Mirage 2000C interceptors were declared operational in 1984",
+  "note": "RDM-radar 2000C (EC 1/2, July 1984) armed with Magic from service entry. Default 2000 -> 1984."
+ },
+ "Dassault Mirage 2000D RMV|as-30": {
+  "never": true,
+  "source": "https://fr.wikipedia.org/wiki/AS-30L",
+  "status": "sourced",
+  "operator": "Armee de l'air et de l'espace",
+  "quote": "il a été retiré du service auparavant dans l'armée de l’air",
+  "translation": "it had already been withdrawn from Air Force service",
+  "note": "AS-30L not in RMV weapon fit (GBU-12/16/22/24/48/49/50, AASM, SCALP, MICA IR); no RMV AS-30L clearance found."
+ },
+ "Dassault Mirage 2000D RMV|fr_scalp-eg": {
+  "cleared_from": 2003,
+  "source": "https://www.airforce-technology.com/projects/mirage/",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "Scalp EG entered service on French AF Mirage 2000D in December 2003",
+  "translation": "",
+  "note": "Spot-check: confirms default 2003; RMV operational 9 Apr 2025."
+ },
+ "Dassault Mirage 2000D RMV|gbu-12": {
+  "cleared_from": 1993,
+  "source": "https://www.defense.gouv.fr/sites/default/files/air/Fiche%20technique%20Mirage%202000D.pdf",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "Mis en service en 1993",
+  "translation": "Entered service in 1993",
+  "note": "Spot-check: GBU-12 on 2000D since 1993; RMV standard itself declared operational 9 Apr 2025 (airframe year governs)."
+ },
+ "Dassault Mirage 2000D RMV|gbu-24": {
+  "cleared_from": 2001,
+  "source": "https://www.defense.gouv.fr/sites/default/files/air/Fiche%20technique%20Mirage%202000D.pdf",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "Mis en service en 1993",
+  "translation": "Entered service in 1993",
+  "note": "Spot-check: GBU-24 on 2000D since R2 2001; RMV standard itself declared operational 9 Apr 2025 (airframe year governs)."
+ },
+ "Dassault Mirage 2000D RMV|mk-82": {
+  "cleared_from": 1993,
+  "source": "https://www.defense.gouv.fr/sites/default/files/air/Fiche%20technique%20Mirage%202000D.pdf",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "Mis en service en 1993",
+  "translation": "Entered service in 1993",
+  "note": "Spot-check: Mk 82 on 2000D since 1993; RMV standard itself declared operational 9 Apr 2025 (airframe year governs)."
+ },
+ "Dassault Mirage 2000D RMV|r-550": {
+  "never": true,
+  "source": "https://www.defense.gouv.fr/air/actualites/mirage-2000-renove-combattre-cest-sadapter",
+  "status": "sourced",
+  "operator": "Armee de l'air et de l'espace",
+  "quote": "missiles de combat MICA IR (en remplacement des Magic 2)",
+  "translation": "MICA IR combat missiles (replacing the Magic 2)",
+  "note": "RMV replaced Magic II with MICA IR (defense.gouv.fr 2025, Janes 2025)."
+ },
+ "Dassault Mirage 2000DAD|fr_mica-ir": {
+  "cleared_from": 2002,
+  "source": "https://www.janes.migavia.com/fra/dassault/mirage-2000.html",
+  "status": "sourced",
+  "operator": "UAE AF",
+  "quote": "upgrades of existing fleet to Standard AD91 with MICA AAM capability",
+  "translation": "",
+  "note": "Only after the mid-2002+ AD91 (-9 standard) retrofit; original SAD-8 jets (1989) had no MICA. Default 1996 -> 2002."
+ },
+ "Dassault Mirage 2000DAD|r-550": {
+  "cleared_from": 1989,
+  "source": "https://www.janes.migavia.com/fra/dassault/mirage-2000.html",
+  "status": "ai_lead",
+  "operator": "UAE AF",
+  "quote": "Deliveries 7 November 1989 to November 1990",
+  "translation": "",
+  "note": "Magic is the standard 2000E short-range AAM; UAE-specific Magic purchase not itemised in opened sources. Default 2000 -> 1989."
+ },
+ "Dassault Mirage 2000DP|as-30": {
+  "cleared_from": 1987,
+  "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+  "status": "ai_lead",
+  "operator": "Fuerza Aerea del Peru",
+  "quote": "ordered a set of munitions similar to that ordered by Egypt",
+  "translation": "",
+  "note": "Peru bought ATLIS II pods with the 2000P package; AS-30L is in the FAP inventory (es.wikipedia armament annex). Purchase year not found; set to service entry 1987."
+ },
+ "Dassault Mirage 2000DP|fr_mica-ir": {
+  "never": true,
+  "source": "https://es.wikipedia.org/wiki/Fuerza_A%C3%A9rea_Peruana",
+  "status": "user_ai",
+  "operator": "Fuerza Aerea del Peru",
+  "quote": "Bomba guiada aire tierra",
+  "translation": "Air-to-ground guided bomb (the Lizard 4 entry; no Paveway or MICA listed)",
+  "note": "user decision 2026-12-06. Earlier: FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found."
+ },
+ "Dassault Mirage 2000DP|gbu-12": {
+  "never": true,
+  "source": "https://es.wikipedia.org/wiki/Fuerza_A%C3%A9rea_Peruana",
+  "status": "user_ai",
+  "operator": "Fuerza Aerea del Peru",
+  "quote": "Bomba guiada aire tierra",
+  "translation": "Air-to-ground guided bomb (the Lizard 4 entry; no Paveway or MICA listed)",
+  "note": "user decision 2026-12-06. Buddy-lase check 2026-12-06: FAP Mirage 2000P came with ATLIS II pods (Goebel); FAP laser stores are AS-30L, Matra BGL 250/400 and Israeli Lizard 4 (es.wikipedia FAP armament annex); no Paveway/GBU-12 or GBU-49 in FAP inventory found. Never. Earlier: FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found."
+ },
+ "Dassault Mirage 2000DP|gbu-24": {
+  "never": true,
+  "source": "https://es.wikipedia.org/wiki/Fuerza_A%C3%A9rea_Peruana",
+  "status": "ai_lead",
+  "operator": "Fuerza Aerea del Peru",
+  "quote": "Bomba guiada aire tierra",
+  "translation": "Air-to-ground guided bomb (the Lizard 4 entry; no Paveway or MICA listed)",
+  "note": "FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found."
+ },
+ "Dassault Mirage 2000DP|gbu-49": {
+  "never": true,
+  "source": "https://es.wikipedia.org/wiki/Fuerza_A%C3%A9rea_Peruana",
+  "status": "user_ai",
+  "operator": "Fuerza Aerea del Peru",
+  "quote": "Bomba guiada aire tierra",
+  "translation": "Air-to-ground guided bomb (the Lizard 4 entry; no Paveway or MICA listed)",
+  "note": "user decision 2026-12-06. Buddy-lase check 2026-12-06: FAP Mirage 2000P came with ATLIS II pods (Goebel); FAP laser stores are AS-30L, Matra BGL 250/400 and Israeli Lizard 4 (es.wikipedia FAP armament annex); no Paveway/GBU-12 or GBU-49 in FAP inventory found. Never. Earlier: FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found."
+ },
+ "Dassault Mirage 2000DP|r-550": {
+  "cleared_from": 1987,
+  "source": "https://fr.wikipedia.org/wiki/Mirage_2000-5",
+  "status": "sourced",
+  "operator": "Fuerza Aerea del Peru",
+  "quote": "les Mirage 2000 ne sont équipés que de Magic 1",
+  "translation": "the Mirage 2000s are only armed with Magic 1",
+  "note": "Deliveries from Dec 1986, Esc. 412 inaugurated 14 Aug 1987 (Jane's); Magic 1 only until Magic 2 acquired later. Default 2000 -> 1987."
+ },
+ "Dassault Mirage 2000DP|super-530": {
+  "cleared_from": 1987,
+  "source": "https://www.infobae.com/peru/2025/08/05/mirage-2000-de-peru-vs-los-iai-kfir-de-colombia-dos-aviones-de-combate-comprados-hace-40-anos-cual-tiene-mas-poder",
+  "status": "ai_lead",
+  "operator": "Fuerza Aerea del Peru",
+  "quote": "emplea misiles Magic II (infrarrojos) y Super 530F (semiactivos)",
+  "translation": "uses Magic II (IR) and Super 530F (semi-active) missiles",
+  "note": "Peru has Super 530F (not D, per fr.wikipedia could not buy 530D in 1995); purchase year not found, set to service entry 1987."
+ },
+ "Dassault Mirage 2000D|fr_mica-ir": {
+  "never": true,
+  "source": "https://www.defense.gouv.fr/sites/default/files/air/Fiche%20technique%20Mirage%202000D.pdf",
+  "status": "sourced",
+  "operator": "Armee de l'air et de l'espace",
+  "quote": "remplacer les missiles air-air Magic II par des Mica IR",
+  "translation": "replace the Magic II air-to-air missiles with MICA IR",
+  "note": "MICA IR only with the RMV upgrade (RMV MSO 9 Apr 2025); plain 2000D kept Magic II (defense.gouv fiche technique 2021). If the 2000D airframe represents post-2025 jets, 2025 would apply."
+ },
+ "Dassault Mirage 2000D|gbu-12": {
+  "cleared_from": 1993,
+  "source": "https://www.defense.gouv.fr/sites/default/files/air/Fiche%20technique%20Mirage%202000D.pdf",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "Mis en service en 1993",
+  "translation": "Entered service in 1993",
+  "note": "Spot-check: R1N1L interim 2000D could already launch laser-guided weapons (Jane's). Default 1977 -> 1993."
+ },
+ "Dassault Mirage 2000D|gbu-24": {
+  "cleared_from": 2001,
+  "source": "https://janes.migavia.com/?id=458%3Amirage-2000&view=article",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "for use with Paveway II and III bombs",
+  "translation": "",
+  "note": "Spot-check: R2 standard (operational July 2001) introduced ATLIS II pods for Paveway II and III; France ordered GBU-24 1999-2000. Default 1983 -> 2001."
+ },
+ "Dassault Mirage 2000D|mk-82": {
+  "cleared_from": 1993,
+  "source": "https://www.defense.gouv.fr/sites/default/files/air/Fiche%20technique%20Mirage%202000D.pdf",
+  "status": "ai_lead",
+  "operator": "AAE",
+  "quote": "Mis en service en 1993",
+  "translation": "Entered service in 1993",
+  "note": "Spot-check: Mk 82 / GBU-12 body on 2000D from service entry (Jane's lists GBU-12 (Mk 82)); plain Mk 82 date not separately sourced."
+ },
+ "Dassault Mirage 2000D|r-550": {
+  "cleared_from": 1993,
+  "source": "https://www.defense.gouv.fr/sites/default/files/air/Fiche%20technique%20Mirage%202000D.pdf",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "Mis en service en 1993",
+  "translation": "Entered service in 1993",
+  "note": "Magic II self-defense AAM on 2000D from service entry until RMV. Default 2000 -> 1993. Until: Magic II replaced by MICA IR with the RMV, declared operational 9 Apr 2025 (Janes 2025: 'the retired MBDA R550 Magic 2').",
+  "until": 2025
+ },
+ "Dassault Mirage 2000EAD|fr_mica-ir": {
+  "cleared_from": 2002,
+  "source": "https://www.janes.migavia.com/fra/dassault/mirage-2000.html",
+  "status": "sourced",
+  "operator": "UAE AF",
+  "quote": "upgrades of existing fleet to Standard AD91 with MICA AAM capability",
+  "translation": "",
+  "note": "Only after the mid-2002+ AD91 (-9 standard) retrofit; original SAD-8 jets (1989) had no MICA. Default 1996 -> 2002."
+ },
+ "Dassault Mirage 2000EAD|r-550": {
+  "cleared_from": 1989,
+  "source": "https://www.janes.migavia.com/fra/dassault/mirage-2000.html",
+  "status": "ai_lead",
+  "operator": "UAE AF",
+  "quote": "Deliveries 7 November 1989 to November 1990",
+  "translation": "",
+  "note": "Magic is the standard 2000E short-range AAM; UAE-specific Magic purchase not itemised in opened sources. Default 2000 -> 1989."
+ },
+ "Dassault Mirage 2000EG|as-30": {
+  "never": true,
+  "source": "https://www.haf.gr/en/structure/htaf/114-combat-wing/331-all-weather-squadron/",
+  "status": "sourced",
+  "operator": "Hellenic Air Force",
+  "quote": "it has in its arsenal Magic II missiles, along with S-530D",
+  "translation": "",
+  "note": "Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest)."
+ },
+ "Dassault Mirage 2000EG|fr_mica-ir": {
+  "never": true,
+  "source": "https://www.haf.gr/en/structure/htaf/114-combat-wing/331-all-weather-squadron/",
+  "status": "sourced",
+  "operator": "Hellenic Air Force",
+  "quote": "it has in its arsenal Magic II missiles, along with S-530D",
+  "translation": "",
+  "note": "Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest)."
+ },
+ "Dassault Mirage 2000EG|gbu-12": {
+  "never": true,
+  "source": "https://www.haf.gr/en/structure/htaf/114-combat-wing/331-all-weather-squadron/",
+  "status": "sourced",
+  "operator": "Hellenic Air Force",
+  "quote": "it has in its arsenal Magic II missiles, along with S-530D",
+  "translation": "",
+  "note": "Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest)."
+ },
+ "Dassault Mirage 2000EG|gbu-24": {
+  "never": true,
+  "source": "https://www.haf.gr/en/structure/htaf/114-combat-wing/331-all-weather-squadron/",
+  "status": "sourced",
+  "operator": "Hellenic Air Force",
+  "quote": "it has in its arsenal Magic II missiles, along with S-530D",
+  "translation": "",
+  "note": "Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest)."
+ },
+ "Dassault Mirage 2000EG|gbu-49": {
+  "never": true,
+  "source": "https://www.haf.gr/en/structure/htaf/114-combat-wing/331-all-weather-squadron/",
+  "status": "sourced",
+  "operator": "Hellenic Air Force",
+  "quote": "it has in its arsenal Magic II missiles, along with S-530D",
+  "translation": "",
+  "note": "Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest)."
+ },
+ "Dassault Mirage 2000EG|r-550": {
+  "cleared_from": 1988,
+  "source": "https://www.haf.gr/structure/ata/114pm/331mpk",
+  "status": "sourced",
+  "operator": "Hellenic AF",
+  "quote": "διαθέτει στο οπλοστάσιό της βλήματα Magic II καθώς και S-530D",
+  "translation": "has in its arsenal Magic II missiles as well as S-530D",
+  "note": "331 Sqn formed 18 Apr 1988, first aircraft landed Tanagra 27 Apr 1988; Magic II from the start (Super 530D added 1996). Default 2000 -> 1988."
+ },
+ "Dassault Mirage 2000EM|fr_mica-ir": {
+  "never": true,
+  "source": "https://www.key.aero/forum/modern-military-aviation/5814-egyptian-mirage-2000",
+  "status": "user_ai",
+  "operator": "Egyptian Air Force",
+  "quote": "the EAF uses its Mirage 2000s foremost as interceptors",
+  "translation": "",
+  "note": "user decision 2026-12-06. Earlier: Egyptian 2000EM/BM (RDM, 1986) used mainly as interceptors with Super 530F/Magic; MICA came to Egypt only with Rafale (2015); no GBU-49 in EAF inventory found."
+ },
+ "Dassault Mirage 2000EM|gbu-49": {
+  "never": true,
+  "source": "https://www.key.aero/forum/modern-military-aviation/5814-egyptian-mirage-2000",
+  "status": "user_ai",
+  "operator": "Egyptian Air Force",
+  "quote": "the EAF uses its Mirage 2000s foremost as interceptors",
+  "translation": "",
+  "note": "user decision 2026-12-06. Buddy-lase check 2026-12-06: EAF bought ATLIS II and AS-30L with its Mirage 2000s (Goebel, faqs.org) and since 2021 fits Al Tariq GNSS/laser kits (defenceWeb Oct 2021); EAF holds GBU-12/16/24 but no GBU-49 purchase found. Never. Earlier: Egyptian 2000EM/BM (RDM, 1986) used mainly as interceptors with Super 530F/Magic; MICA came to Egypt only with Rafale (2015); no GBU-49 in EAF inventory found."
+ },
+ "Dassault Mirage 2000EM|r-550": {
+  "cleared_from": 1986,
+  "source": "https://www.key.aero/forum/modern-military-aviation/5814-egyptian-mirage-2000",
+  "status": "ai_lead",
+  "operator": "Egyptian AF",
+  "quote": "Matra Super 530F and R.550 Magic missiles",
+  "translation": "",
+  "note": "Forum post (2001): first EM/BM arrived Cairo West June 1986. Default 2000 -> 1986."
+ },
+ "Dassault Mirage 2000H|am-39": {
+  "never": true,
+  "source": "https://www.bharat-rakshak.com/iaf/history/kargil/mirage2000-operations",
+  "status": "ai_lead",
+  "operator": "Indian Air Force",
+  "quote": "capable of delivery of Matra 1000 kg LGBs",
+  "translation": "",
+  "note": "IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found."
+ },
+ "Dassault Mirage 2000H|as-30": {
+  "never": true,
+  "source": "https://www.bharat-rakshak.com/iaf/history/kargil/mirage2000-operations",
+  "status": "ai_lead",
+  "operator": "Indian Air Force",
+  "quote": "capable of delivery of Matra 1000 kg LGBs",
+  "translation": "",
+  "note": "IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found."
+ },
+ "Dassault Mirage 2000H|fr_mica-ir": {
+  "never": true,
+  "source": "https://www.bharat-rakshak.com/iaf/history/kargil/mirage2000-operations",
+  "status": "user_ai",
+  "operator": "Indian Air Force",
+  "quote": "capable of delivery of Matra 1000 kg LGBs",
+  "translation": "",
+  "note": "user decision 2026-12-06. Earlier: IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found."
+ },
+ "Dassault Mirage 2000H|gbu-12": {
+  "cleared_from": 1999,
+  "source": "https://assets.carnegieendowment.org/static/files/kargil.pdf",
+  "status": "sourced",
+  "operator": "Indian AF",
+  "quote": "1,000-pound U.S.-made Paveway II laser-guided bombs",
+  "translation": "",
+  "note": "Spot-check: first IAF LGB use 24 Jun 1999 (Kargil) with Litening + Paveway II kits on 1,000-lb bombs (not 500-lb GBU-12). Before 1999 only ATLIS + BGL 1000. Default 1977 -> 1999."
+ },
+ "Dassault Mirage 2000H|gbu-24": {
+  "never": true,
+  "source": "https://www.bharat-rakshak.com/iaf/history/kargil/mirage2000-operations",
+  "status": "ai_lead",
+  "operator": "Indian Air Force",
+  "quote": "capable of delivery of Matra 1000 kg LGBs",
+  "translation": "",
+  "note": "IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found."
+ },
+ "Dassault Mirage 2000H|r-550": {
+  "cleared_from": 1985,
+  "source": "https://www.bharat-rakshak.com/iaf/history/kargil/mirage2000-operations",
+  "status": "ai_lead",
+  "operator": "Indian AF",
+  "quote": "that were delivered starting in 1985",
+  "translation": "",
+  "note": "Magic (later Magic II) + Super 530D were the 2000H/TH AAMs from delivery (2000E baseline). Year = delivery start. Default 2000 -> 1985."
+ },
+ "Dassault Mirage 2000I|as-30": {
+  "never": true,
+  "source": "https://www.flying-tigers.co.uk/2018/dassault-mirage-2000-hobbymaster-new-announcements-and-updates-oxford-diecast-arrivals",
+  "status": "ai_lead",
+  "operator": "Indian AF",
+  "quote": "Super 530D and Magic II missiles would be replaced by MICA",
+  "translation": "",
+  "note": "IAF Mirage 2000I/TI upgrade (from 2015) replaced the Super 530D/Magic II inventory with MICA; no AS-30L in IAF service found."
+ },
+ "Dassault Mirage 2000I|r-550": {
+  "never": true,
+  "source": "https://www.flying-tigers.co.uk/2018/dassault-mirage-2000-hobbymaster-new-announcements-and-updates-oxford-diecast-arrivals",
+  "status": "ai_lead",
+  "operator": "Indian AF",
+  "quote": "Super 530D and Magic II missiles would be replaced by MICA",
+  "translation": "",
+  "note": "IAF Mirage 2000I/TI upgrade (from 2015) replaced the Super 530D/Magic II inventory with MICA; no AS-30L in IAF service found."
+ },
+ "Dassault Mirage 2000I|super-530": {
+  "never": true,
+  "source": "https://www.flying-tigers.co.uk/2018/dassault-mirage-2000-hobbymaster-new-announcements-and-updates-oxford-diecast-arrivals",
+  "status": "ai_lead",
+  "operator": "Indian AF",
+  "quote": "Super 530D and Magic II missiles would be replaced by MICA",
+  "translation": "",
+  "note": "IAF Mirage 2000I/TI upgrade (from 2015) replaced the Super 530D/Magic II inventory with MICA; no AS-30L in IAF service found."
+ },
+ "Dassault Mirage 2000P|as-30": {
+  "cleared_from": 1987,
+  "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+  "status": "ai_lead",
+  "operator": "Fuerza Aerea del Peru",
+  "quote": "ordered a set of munitions similar to that ordered by Egypt",
+  "translation": "",
+  "note": "Peru bought ATLIS II pods with the 2000P package; AS-30L is in the FAP inventory (es.wikipedia armament annex). Purchase year not found; set to service entry 1987."
+ },
+ "Dassault Mirage 2000P|fr_mica-ir": {
+  "never": true,
+  "source": "https://es.wikipedia.org/wiki/Fuerza_A%C3%A9rea_Peruana",
+  "status": "user_ai",
+  "operator": "Fuerza Aerea del Peru",
+  "quote": "Bomba guiada aire tierra",
+  "translation": "Air-to-ground guided bomb (the Lizard 4 entry; no Paveway or MICA listed)",
+  "note": "user decision 2026-12-06. Earlier: FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found."
+ },
+ "Dassault Mirage 2000P|gbu-12": {
+  "never": true,
+  "source": "https://es.wikipedia.org/wiki/Fuerza_A%C3%A9rea_Peruana",
+  "status": "user_ai",
+  "operator": "Fuerza Aerea del Peru",
+  "quote": "Bomba guiada aire tierra",
+  "translation": "Air-to-ground guided bomb (the Lizard 4 entry; no Paveway or MICA listed)",
+  "note": "user decision 2026-12-06. Buddy-lase check 2026-12-06: FAP Mirage 2000P came with ATLIS II pods (Goebel); FAP laser stores are AS-30L, Matra BGL 250/400 and Israeli Lizard 4 (es.wikipedia FAP armament annex); no Paveway/GBU-12 or GBU-49 in FAP inventory found. Never. Earlier: FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found."
+ },
+ "Dassault Mirage 2000P|gbu-24": {
+  "never": true,
+  "source": "https://es.wikipedia.org/wiki/Fuerza_A%C3%A9rea_Peruana",
+  "status": "ai_lead",
+  "operator": "Fuerza Aerea del Peru",
+  "quote": "Bomba guiada aire tierra",
+  "translation": "Air-to-ground guided bomb (the Lizard 4 entry; no Paveway or MICA listed)",
+  "note": "FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found."
+ },
+ "Dassault Mirage 2000P|gbu-49": {
+  "never": true,
+  "source": "https://es.wikipedia.org/wiki/Fuerza_A%C3%A9rea_Peruana",
+  "status": "user_ai",
+  "operator": "Fuerza Aerea del Peru",
+  "quote": "Bomba guiada aire tierra",
+  "translation": "Air-to-ground guided bomb (the Lizard 4 entry; no Paveway or MICA listed)",
+  "note": "user decision 2026-12-06. Buddy-lase check 2026-12-06: FAP Mirage 2000P came with ATLIS II pods (Goebel); FAP laser stores are AS-30L, Matra BGL 250/400 and Israeli Lizard 4 (es.wikipedia FAP armament annex); no Paveway/GBU-12 or GBU-49 in FAP inventory found. Never. Earlier: FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found."
+ },
+ "Dassault Mirage 2000P|r-550": {
+  "cleared_from": 1987,
+  "source": "https://fr.wikipedia.org/wiki/Mirage_2000-5",
+  "status": "sourced",
+  "operator": "Fuerza Aerea del Peru",
+  "quote": "les Mirage 2000 ne sont équipés que de Magic 1",
+  "translation": "the Mirage 2000s are only armed with Magic 1",
+  "note": "Deliveries from Dec 1986, Esc. 412 inaugurated 14 Aug 1987 (Jane's); Magic 1 only until Magic 2 acquired later. Default 2000 -> 1987."
+ },
+ "Dassault Mirage 2000P|super-530": {
+  "cleared_from": 1987,
+  "source": "https://www.infobae.com/peru/2025/08/05/mirage-2000-de-peru-vs-los-iai-kfir-de-colombia-dos-aviones-de-combate-comprados-hace-40-anos-cual-tiene-mas-poder",
+  "status": "ai_lead",
+  "operator": "Fuerza Aerea del Peru",
+  "quote": "emplea misiles Magic II (infrarrojos) y Super 530F (semiactivos)",
+  "translation": "uses Magic II (IR) and Super 530F (semi-active) missiles",
+  "note": "Peru has Super 530F (not D, per fr.wikipedia could not buy 530D in 1995); purchase year not found, set to service entry 1987."
+ },
+ "Dassault Mirage 2000RAD|fr_mica-ir": {
+  "cleared_from": 2002,
+  "source": "https://www.janes.migavia.com/fra/dassault/mirage-2000.html",
+  "status": "sourced",
+  "operator": "UAE AF",
+  "quote": "upgrades of existing fleet to Standard AD91 with MICA AAM capability",
+  "translation": "",
+  "note": "Only after the mid-2002+ AD91 (-9 standard) retrofit; original SAD-8 jets (1989) had no MICA. Default 1996 -> 2002."
+ },
+ "Dassault Mirage 2000RAD|r-550": {
+  "cleared_from": 1989,
+  "source": "https://www.janes.migavia.com/fra/dassault/mirage-2000.html",
+  "status": "ai_lead",
+  "operator": "UAE AF",
+  "quote": "Deliveries 7 November 1989 to November 1990",
+  "translation": "",
+  "note": "Magic is the standard 2000E short-range AAM; UAE-specific Magic purchase not itemised in opened sources. Default 2000 -> 1989."
+ },
+ "Dassault Mirage 2000TH|am-39": {
+  "never": true,
+  "source": "https://www.bharat-rakshak.com/iaf/history/kargil/mirage2000-operations",
+  "status": "ai_lead",
+  "operator": "Indian Air Force",
+  "quote": "capable of delivery of Matra 1000 kg LGBs",
+  "translation": "",
+  "note": "IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found."
+ },
+ "Dassault Mirage 2000TH|as-30": {
+  "never": true,
+  "source": "https://www.bharat-rakshak.com/iaf/history/kargil/mirage2000-operations",
+  "status": "ai_lead",
+  "operator": "Indian Air Force",
+  "quote": "capable of delivery of Matra 1000 kg LGBs",
+  "translation": "",
+  "note": "IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found."
+ },
+ "Dassault Mirage 2000TH|fr_mica-ir": {
+  "never": true,
+  "source": "https://www.bharat-rakshak.com/iaf/history/kargil/mirage2000-operations",
+  "status": "user_ai",
+  "operator": "Indian Air Force",
+  "quote": "capable of delivery of Matra 1000 kg LGBs",
+  "translation": "",
+  "note": "user decision 2026-12-06. Earlier: IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found."
+ },
+ "Dassault Mirage 2000TH|gbu-12": {
+  "cleared_from": 1999,
+  "source": "https://assets.carnegieendowment.org/static/files/kargil.pdf",
+  "status": "sourced",
+  "operator": "Indian AF",
+  "quote": "1,000-pound U.S.-made Paveway II laser-guided bombs",
+  "translation": "",
+  "note": "Spot-check: first IAF LGB use 24 Jun 1999 (Kargil) with Litening + Paveway II kits on 1,000-lb bombs (not 500-lb GBU-12). Before 1999 only ATLIS + BGL 1000. Default 1977 -> 1999."
+ },
+ "Dassault Mirage 2000TH|gbu-24": {
+  "never": true,
+  "source": "https://www.bharat-rakshak.com/iaf/history/kargil/mirage2000-operations",
+  "status": "ai_lead",
+  "operator": "Indian Air Force",
+  "quote": "capable of delivery of Matra 1000 kg LGBs",
+  "translation": "",
+  "note": "IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found."
+ },
+ "Dassault Mirage 2000TH|r-550": {
+  "cleared_from": 1985,
+  "source": "https://www.bharat-rakshak.com/iaf/history/kargil/mirage2000-operations",
+  "status": "ai_lead",
+  "operator": "Indian AF",
+  "quote": "that were delivered starting in 1985",
+  "translation": "",
+  "note": "Magic (later Magic II) + Super 530D were the 2000H/TH AAMs from delivery (2000E baseline). Year = delivery start. Default 2000 -> 1985."
+ },
+ "Dassault Mirage 2000TI|as-30": {
+  "never": true,
+  "source": "https://www.flying-tigers.co.uk/2018/dassault-mirage-2000-hobbymaster-new-announcements-and-updates-oxford-diecast-arrivals",
+  "status": "ai_lead",
+  "operator": "Indian AF",
+  "quote": "Super 530D and Magic II missiles would be replaced by MICA",
+  "translation": "",
+  "note": "IAF Mirage 2000I/TI upgrade (from 2015) replaced the Super 530D/Magic II inventory with MICA; no AS-30L in IAF service found."
+ },
+ "Dassault Mirage 2000TI|r-550": {
+  "never": true,
+  "source": "https://www.flying-tigers.co.uk/2018/dassault-mirage-2000-hobbymaster-new-announcements-and-updates-oxford-diecast-arrivals",
+  "status": "ai_lead",
+  "operator": "Indian AF",
+  "quote": "Super 530D and Magic II missiles would be replaced by MICA",
+  "translation": "",
+  "note": "IAF Mirage 2000I/TI upgrade (from 2015) replaced the Super 530D/Magic II inventory with MICA; no AS-30L in IAF service found."
+ },
+ "Dassault Mirage 2000TI|super-530": {
+  "never": true,
+  "source": "https://www.flying-tigers.co.uk/2018/dassault-mirage-2000-hobbymaster-new-announcements-and-updates-oxford-diecast-arrivals",
+  "status": "ai_lead",
+  "operator": "Indian AF",
+  "quote": "Super 530D and Magic II missiles would be replaced by MICA",
+  "translation": "",
+  "note": "IAF Mirage 2000I/TI upgrade (from 2015) replaced the Super 530D/Magic II inventory with MICA; no AS-30L in IAF service found."
+ },
+ "Dassault Mirage 5 (Chile)|as-30": {
+  "never": true,
+  "source": "https://www.xairforces.net/airforces.asp?id=97",
+  "status": "user_ai",
+  "operator": "Fuerza Aerea de Chile",
+  "quote": "150 AS-12, 14 AGM-65F/G Maverick",
+  "translation": "",
+  "note": "user decision 2026-12-06. Buddy-lase check 2026-12-06: FACh never bought AS-30/AS-30L (ASMs AS-12, AGM-65F/G); its Mirage laser weapons were Israeli Griffin LGB kits from 1995 on Pantera and Elkan (zona-militar 2019, defensa.com 1995). Never. Earlier: No AS-30 in FACh inventory found (ASMs: AS-12, AGM-65F/G); Pantera got Israeli LGBs instead."
+ },
+ "Dassault Mirage 50 Pantera|as-30": {
+  "never": true,
+  "source": "https://www.xairforces.net/airforces.asp?id=97",
+  "status": "user_ai",
+  "operator": "Fuerza Aerea de Chile",
+  "quote": "150 AS-12, 14 AGM-65F/G Maverick",
+  "translation": "",
+  "note": "user decision 2026-12-06. Buddy-lase check 2026-12-06: FACh never bought AS-30/AS-30L (ASMs AS-12, AGM-65F/G); its Mirage laser weapons were Israeli Griffin LGB kits from 1995 on Pantera and Elkan (zona-militar 2019, defensa.com 1995). Never. Earlier: No AS-30 in FACh inventory found (ASMs: AS-12, AGM-65F/G); Pantera got Israeli LGBs instead."
+ },
+ "Dassault Mirage 50FC (Chile)|as-30": {
+  "never": true,
+  "source": "https://www.xairforces.net/airforces.asp?id=97",
+  "status": "user_ai",
+  "operator": "Fuerza Aerea de Chile",
+  "quote": "150 AS-12, 14 AGM-65F/G Maverick",
+  "translation": "",
+  "note": "user decision 2026-12-06. Buddy-lase check 2026-12-06: FACh never bought AS-30/AS-30L (ASMs AS-12, AGM-65F/G); its Mirage laser weapons were Israeli Griffin LGB kits from 1995 on Pantera and Elkan (zona-militar 2019, defensa.com 1995). Never. Earlier: No AS-30 in FACh inventory found (ASMs: AS-12, AGM-65F/G); Pantera got Israeli LGBs instead."
+ },
+ "Dassault Mirage F1A|am-39": {
+  "never": true,
+  "source": "http://www.aviastar.org/air/france/dassault_mirage_f-1.php",
+  "status": "user_ai",
+  "operator": "export",
+  "quote": "the F1A with simplified avionics for operation under VFR conditions",
+  "translation": "",
+  "note": "user decision 2026-12-06. Earlier: F1A is the radarless (Aida ranging only) ground-attack export version (F1AZ/AD/JA); cannot guide Super 530 or target AM39; no clearance found."
+ },
+ "Dassault Mirage F1A|super-530": {
+  "never": true,
+  "source": "http://www.aviastar.org/air/france/dassault_mirage_f-1.php",
+  "status": "user_ai",
+  "operator": "export",
+  "quote": "the F1A with simplified avionics for operation under VFR conditions",
+  "translation": "",
+  "note": "user decision 2026-12-06. Earlier: F1A is the radarless (Aida ranging only) ground-attack export version (F1AZ/AD/JA); cannot guide Super 530 or target AM39; no clearance found."
+ },
+ "Dassault Mirage F1CE (C.14A)|am-39": {
+  "cleared_from": 1999,
+  "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_F1",
+  "status": "user_ai",
+  "operator": "Ejercito del Aire",
+  "quote": "added anti-shipping capability with a modernised Cyrano IVM radar and Exocet compatibility",
+  "translation": "",
+  "note": "Only F1M standard (contract Oct 1996, deliveries Mar 1999 - Mar 2001); compatibility only, no EdA AM39 purchase found. Default 1979 -> 1999. Checked 2026-12-06: es.wikipedia (F1M upgrade gave AM-39 Exocet compatibility) and EdA Ala 14 history (first modernised F-1 at Albacete 1999, last 27 Feb 2001) do not contradict."
+ },
+ "Dassault Mirage F1CE (C.14A)|r-550": {
+  "cleared_from": 1977,
+  "source": "https://www.targeta.co.uk/albacete.htm",
+  "status": "user_ai",
+  "operator": "Ejercito del Aire",
+  "quote": "They were initially armed with the Matra 550 Magic",
+  "translation": "",
+  "note": "EdA F1 had Magic from early service until retired 1987 (then AIM-9 only). F1CE deliveries from June 1975; Magic released for F1 in 1977 (Wikipedia). Year inferred. Until: Magic retired from EdA service in 1987 (targeta.co.uk). Checked 2026-12-06: targeta.co.uk confirms initial Magic armament retired in 1987; gacetaeronautica (2009) lists Magic among EdA-cleared F1 AAMs (undated). Not contradicted.",
+  "until": 1987
+ },
+ "Dassault Mirage F1CE (C.14A)|super-530": {
+  "cleared_from": 1994,
+  "source": "https://www.defensa.com/ayer-noticia/verano-94-llegan-manises-nuevos-mirage",
+  "status": "sourced",
+  "operator": "Ejercito del Aire",
+  "quote": "los misiles Matra Super 530F-1 llegaron al puerto autónomo de Valencia",
+  "translation": "the Matra Super 530F-1 missiles arrived at the port of Valencia",
+  "note": "Earliest confirmed EdA Super 530F-1 stock: 40 rounds from Qatar, late 1994 (homologated on EdA F1 per Gaceta Aeronautica). F1CE originally used R530. Default 1975 -> 1994."
+ },
+ "Dassault Mirage F1EE (C.14)|am-39": {
+  "cleared_from": 1999,
+  "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_F1",
+  "status": "user_ai",
+  "operator": "Ejercito del Aire",
+  "quote": "added anti-shipping capability with a modernised Cyrano IVM radar and Exocet compatibility",
+  "translation": "",
+  "note": "Only F1M standard (contract Oct 1996, deliveries Mar 1999 - Mar 2001); compatibility only, no EdA AM39 purchase found. Default 1979 -> 1999. Checked 2026-12-06: es.wikipedia (F1M upgrade gave AM-39 Exocet compatibility) and EdA Ala 14 history (first modernised F-1 at Albacete 1999, last 27 Feb 2001) do not contradict."
+ },
+ "Dassault Mirage F1EE (C.14)|r-550": {
+  "cleared_from": 1980,
+  "source": "https://www.targeta.co.uk/albacete.htm",
+  "status": "user_ai",
+  "operator": "Ejercito del Aire",
+  "quote": "They were initially armed with the Matra 550 Magic",
+  "translation": "",
+  "note": "F1EE deliveries 1980 (142 Sqn formed 1 Apr 1980); Magic retired from EdA 1987. Until: Magic retired from EdA service in 1987 (targeta.co.uk). Checked 2026-12-06: targeta.co.uk confirms initial Magic armament retired in 1987; gacetaeronautica (2009) lists Magic among EdA-cleared F1 AAMs (undated). Not contradicted.",
+  "until": 1987
+ },
+ "Dassault Mirage IIIE / IIIC|aim-9": {
+  "cleared_from": 1965,
+  "source": "https://www.traditions-air.fr/texte/documents_pdf/CP_MirageIIIE.pdf",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "Missiles Sidewinder AIM 9 B ou Matra R550 Magic",
+  "translation": "Sidewinder AIM-9B or Matra R550 Magic missiles",
+  "note": "Mirage IIIE in service 1965 with AIM-9B on outer wing points (Magic from 1980); IIIC (1961/62) likely carried AIM-9B a little earlier, not dated in opened sources."
+ },
+ "Dassault Mirage IIIE / IIIC|as-30": {
+  "never": true,
+  "source": "https://fr.wikipedia.org/wiki/AS-30L",
+  "status": "sourced",
+  "operator": "Armee de l'air",
+  "quote": "Les premiers tirs d’AS30L à télémesure, à partir du Mirage III E",
+  "translation": "The first instrumented AS30L firings, from the Mirage IIIE",
+  "note": "Game store is the AS-30L (store year 1988); the AS-30L was only trial-fired from a Mirage IIIE (no.605, from March 1980), never operational on Mirage III (radio-command AS-30 was, from 1965)."
+ },
+ "Dassault Mirage IIIEE (C.11)|as-30": {
+  "never": true,
+  "source": "https://www.aire.org/mirage-3-3a",
+  "status": "sourced",
+  "operator": "Ejercito del Aire",
+  "quote": "en ningún caso fue armamento “inteligente”",
+  "translation": "in no case was it 'smart' weaponry",
+  "note": "Spanish C.11 used only unguided air-to-ground weapons ('en ningún caso fue armamento inteligente', aire.org); planned upgrade with Maverick/HARM canceled."
+ },
+ "Dassault Mirage IIIEE (C.11)|br-250": {
+  "cleared_from": 1970,
+  "source": "https://www.aire.org/mirage-3-3a",
+  "status": "sourced",
+  "operator": "Ejercito del Aire",
+  "quote": "incluidas las fabricadas por Expal en España BR-250",
+  "translation": "including those made by Expal in Spain, BR-250",
+  "note": "C.11 delivered June 1970, first air-to-surface firing Aug 1970 (FACV bulletin). Default 1955 -> 1970."
+ },
+ "Dassault Rafale B (FAS, ASMP-A)|am-39": {
+  "cleared_from": 2012,
+  "source": "https://rafalefan.e-monsite.com/medias/files/fox3-16-3.pdf",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "Air Force two-seat and single-seat Rafale variants will be fully capable",
+  "translation": "",
+  "note": "AM39 Block 2 Mod 2 qualified on Rafale F3 (test firing 2007) but upgraded missiles arrived only 2011; final operational evaluation firing 20 Sep 2012 opened operational use (MN lead). Default 2000/1979 too early. Fox Three 16 (2011): MN operational mid-2012, AAE variants equally capable; AAE never used it operationally."
+ },
+ "Dassault Rafale B (FAS, ASMP-A)|fr_mica-ir": {
+  "cleared_from": 2006,
+  "source": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2015/02/Rafale-file_UK.pdf",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "entered service in the French Air Force and in the French Navy in 2006",
+  "translation": "",
+  "note": "Rafale F2 standard (2006) added MICA IR (Fox Three no.9, Dassault 2006: F2 carries 'infrared-guided Mica IR'). "
+ },
+ "Dassault Rafale B (FAS, ASMP-A)|fr_scalp-eg": {
+  "cleared_from": 2006,
+  "source": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2015/02/Rafale-file_UK.pdf",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "entered service in the French Air Force and in the French Navy in 2006",
+  "translation": "",
+  "note": "SCALP-EG qualified on Rafale Dec 2004 but entered service with standard F2 in 2006 (Fox Three 9: F2 adds 'Scalp long-range cruise missiles'); first combat use Libya 2011. Default 2003 (store year) too early."
+ },
+ "Dassault Rafale B (FAS, ASMP-A)|gbu-12": {
+  "cleared_from": 2007,
+  "source": "https://omnirole-rafale.com/les-opex",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "première opération extérieure avec tir de GBU-12 en Afghanistan",
+  "translation": "first overseas operation with GBU-12 drops in Afghanistan",
+  "note": "Crash program 'Echo' 2006 to adapt GBU-12; first combat GBU-12 drops by Rafale (M, F2) March 2007 Afghanistan; the March 2007 detachment had 3 AAE + 3 MN Rafales. Damocles autonomous lasing only from F3.2."
+ },
+ "Dassault Rafale B (FAS, ASMP-A)|gbu-24": {
+  "cleared_from": 2013,
+  "source": "https://www.journal-aviation.com/actualites-defense-espace/le-rafale-au-standard-f3-3-mis-en-service-au-second-trimestre-2013-20130111.html",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "introduction d’un domaine de tir pour GBU12/22/24",
+  "translation": "introduction of a firing envelope for GBU-12/22/24",
+  "note": "Rafale standard F3.3 (MSO Q2 2013) introduced the GBU-12/22/24 firing envelope; Fox Three 17 (June 2013) confirms GBU-24 cleared; first combat GBU-24 drop Sept 2015 (Chammal). Default 2000 predates any air-to-ground Rafale (F2 2006)."
+ },
+ "Dassault Rafale B (export)|am-39": {
+  "cleared_from": 2015,
+  "source": "https://middleeasttransparent.com/egypt-receives-first-rafale-fighters",
+  "status": "sourced",
+  "operator": "export (Egypt first)",
+  "quote": "MBDA’s Exocet AM39 anti-ship missile",
+  "translation": "",
+  "note": "First export Rafale (Egypt, F3 standard) delivered 20 July 2015; Egypt package included MICA EM/IR, AM39, SCALP, AASM. 'export' composite operator: earliest export user taken."
+ },
+ "Dassault Rafale B (export)|fr_asmp-a": {
+  "never": true,
+  "source": "https://www.france24.com/fr/20150720-dassault-aviation-france-istres-livraison-trois-premiers-rafale-avion-combat-egypte",
+  "status": "sourced",
+  "operator": "export",
+  "quote": "le système d’armement nucléaire a donc été retiré",
+  "translation": "so the nuclear weapon system was removed",
+  "note": "ASMP-A is a French nuclear missile, never exported."
+ },
+ "Dassault Rafale B (export)|fr_scalp-eg": {
+  "cleared_from": 2015,
+  "source": "https://defenceweb.co.za/aerospace/aerospace-aerospace/egypt-receives-first-three-rafale-fighters",
+  "status": "sourced",
+  "operator": "export (Egypt first)",
+  "quote": "Egyptian Rafales will be armed with Mica air-to-air missiles and Scalp cruise missiles",
+  "translation": "",
+  "note": "First export Rafale (Egypt, F3 standard) delivered 20 July 2015; Egypt package included MICA EM/IR, AM39, SCALP, AASM. 'export' composite operator: earliest export user taken."
+ },
+ "Dassault Rafale B (export)|gbu-12": {
+  "cleared_from": 2015,
+  "source": "https://middleeasttransparent.com/egypt-receives-first-rafale-fighters",
+  "status": "user_ai",
+  "operator": "export (Egypt first)",
+  "quote": "",
+  "translation": "",
+  "note": "First export Rafale (Egypt, F3 standard) delivered 20 July 2015; Egypt package included MICA EM/IR, AM39, SCALP, AASM. 'export' composite operator: earliest export user taken. LGB capability is in the F3/F3.3 export baseline but no export LGB order confirmed in opened sources; year = first export delivery. Checked 2026-12-06: haf.gr lists GBU-12/16/24 on Greek Rafale F3R (from 2021); Egyptian Rafales carry Damocles pods (Aviation Week 2024), Egypt GBU-12 use itself not shown. Not contradicted; 2015 kept."
+ },
+ "Dassault Rafale B (export)|gbu-24": {
+  "cleared_from": 2015,
+  "source": "https://middleeasttransparent.com/egypt-receives-first-rafale-fighters",
+  "status": "ai_lead",
+  "operator": "export (Egypt first)",
+  "quote": "",
+  "translation": "",
+  "note": "First export Rafale (Egypt, F3 standard) delivered 20 July 2015; Egypt package included MICA EM/IR, AM39, SCALP, AASM. 'export' composite operator: earliest export user taken. LGB capability is in the F3/F3.3 export baseline but no export LGB order confirmed in opened sources; year = first export delivery."
+ },
+ "Dassault Rafale B (export, late)|fr_mica-ir": {
+  "cleared_from": 2015,
+  "source": "https://middleeasttransparent.com/egypt-receives-first-rafale-fighters",
+  "status": "sourced",
+  "operator": "export (Egypt first)",
+  "quote": "MICA IR featuring a dual waveband imaging infrared seeker",
+  "translation": "",
+  "note": "First export Rafale (Egypt, F3 standard) delivered 20 July 2015; Egypt package included MICA EM/IR, AM39, SCALP, AASM. 'export' composite operator: earliest export user taken."
+ },
+ "Dassault Rafale B (export, late)|gbu-12": {
+  "cleared_from": 2015,
+  "source": "https://middleeasttransparent.com/egypt-receives-first-rafale-fighters",
+  "status": "user_ai",
+  "operator": "export (Egypt first)",
+  "quote": "",
+  "translation": "",
+  "note": "First export Rafale (Egypt, F3 standard) delivered 20 July 2015; Egypt package included MICA EM/IR, AM39, SCALP, AASM. 'export' composite operator: earliest export user taken. LGB capability is in the F3/F3.3 export baseline but no export LGB order confirmed in opened sources; year = first export delivery. Checked 2026-12-06: haf.gr lists GBU-12/16/24 on Greek Rafale F3R (from 2021); Egyptian Rafales carry Damocles pods (Aviation Week 2024), Egypt GBU-12 use itself not shown. Not contradicted; 2015 kept."
+ },
+ "Dassault Rafale B (late)|fr_mica-ir": {
+  "cleared_from": 2006,
+  "source": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2015/02/Rafale-file_UK.pdf",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "entered service in the French Air Force and in the French Navy in 2006",
+  "translation": "",
+  "note": "Rafale F2 standard (2006) added MICA IR (Fox Three no.9, Dassault 2006: F2 carries 'infrared-guided Mica IR'). "
+ },
+ "Dassault Rafale B|am-39": {
+  "cleared_from": 2012,
+  "source": "https://rafalefan.e-monsite.com/medias/files/fox3-16-3.pdf",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "Air Force two-seat and single-seat Rafale variants will be fully capable",
+  "translation": "",
+  "note": "AM39 Block 2 Mod 2 qualified on Rafale F3 (test firing 2007) but upgraded missiles arrived only 2011; final operational evaluation firing 20 Sep 2012 opened operational use (MN lead). Default 2000/1979 too early. Fox Three 16 (2011): MN operational mid-2012, AAE variants equally capable; AAE never used it operationally."
+ },
+ "Dassault Rafale B|fr_asmp-a": {
+  "cleared_from": 2010,
+  "source": "https://www.escadrilles.org/reportages/rafale-armee-de-l-air",
+  "status": "sourced",
+  "operator": "AAE (FAS, EC 1/91 Gascogne)",
+  "quote": "devient opérationnel (avec le missile ASMP-A) le 1er juillet 2010",
+  "translation": "becomes operational (with the ASMP-A missile) on 1 July 2010",
+  "note": "Standard F3 (2008/09) gave the capability; nuclear alert with ASMP-A from July 2010. Default 2009 -> 2010."
+ },
+ "Dassault Rafale B|fr_scalp-eg": {
+  "cleared_from": 2006,
+  "source": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2015/02/Rafale-file_UK.pdf",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "entered service in the French Air Force and in the French Navy in 2006",
+  "translation": "",
+  "note": "SCALP-EG qualified on Rafale Dec 2004 but entered service with standard F2 in 2006 (Fox Three 9: F2 adds 'Scalp long-range cruise missiles'); first combat use Libya 2011. Default 2003 (store year) too early."
+ },
+ "Dassault Rafale B|gbu-12": {
+  "cleared_from": 2007,
+  "source": "https://omnirole-rafale.com/les-opex",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "première opération extérieure avec tir de GBU-12 en Afghanistan",
+  "translation": "first overseas operation with GBU-12 drops in Afghanistan",
+  "note": "Crash program 'Echo' 2006 to adapt GBU-12; first combat GBU-12 drops by Rafale (M, F2) March 2007 Afghanistan; the March 2007 detachment had 3 AAE + 3 MN Rafales. Damocles autonomous lasing only from F3.2."
+ },
+ "Dassault Rafale B|gbu-24": {
+  "cleared_from": 2013,
+  "source": "https://www.journal-aviation.com/actualites-defense-espace/le-rafale-au-standard-f3-3-mis-en-service-au-second-trimestre-2013-20130111.html",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "introduction d’un domaine de tir pour GBU12/22/24",
+  "translation": "introduction of a firing envelope for GBU-12/22/24",
+  "note": "Rafale standard F3.3 (MSO Q2 2013) introduced the GBU-12/22/24 firing envelope; Fox Three 17 (June 2013) confirms GBU-24 cleared; first combat GBU-24 drop Sept 2015 (Chammal). Default 2000 predates any air-to-ground Rafale (F2 2006)."
+ },
+ "Dassault Rafale C (export)|am-39": {
+  "cleared_from": 2015,
+  "source": "https://middleeasttransparent.com/egypt-receives-first-rafale-fighters",
+  "status": "sourced",
+  "operator": "export (Egypt first)",
+  "quote": "MBDA’s Exocet AM39 anti-ship missile",
+  "translation": "",
+  "note": "First export Rafale (Egypt, F3 standard) delivered 20 July 2015; Egypt package included MICA EM/IR, AM39, SCALP, AASM. 'export' composite operator: earliest export user taken."
+ },
+ "Dassault Rafale C (export)|fr_asmp-a": {
+  "never": true,
+  "source": "https://www.france24.com/fr/20150720-dassault-aviation-france-istres-livraison-trois-premiers-rafale-avion-combat-egypte",
+  "status": "sourced",
+  "operator": "export",
+  "quote": "le système d’armement nucléaire a donc été retiré",
+  "translation": "so the nuclear weapon system was removed",
+  "note": "ASMP-A is a French nuclear missile, never exported."
+ },
+ "Dassault Rafale C (export)|fr_scalp-eg": {
+  "cleared_from": 2015,
+  "source": "https://defenceweb.co.za/aerospace/aerospace-aerospace/egypt-receives-first-three-rafale-fighters",
+  "status": "sourced",
+  "operator": "export (Egypt first)",
+  "quote": "Egyptian Rafales will be armed with Mica air-to-air missiles and Scalp cruise missiles",
+  "translation": "",
+  "note": "First export Rafale (Egypt, F3 standard) delivered 20 July 2015; Egypt package included MICA EM/IR, AM39, SCALP, AASM. 'export' composite operator: earliest export user taken."
+ },
+ "Dassault Rafale C (export)|gbu-12": {
+  "cleared_from": 2015,
+  "source": "https://middleeasttransparent.com/egypt-receives-first-rafale-fighters",
+  "status": "user_ai",
+  "operator": "export (Egypt first)",
+  "quote": "",
+  "translation": "",
+  "note": "First export Rafale (Egypt, F3 standard) delivered 20 July 2015; Egypt package included MICA EM/IR, AM39, SCALP, AASM. 'export' composite operator: earliest export user taken. LGB capability is in the F3/F3.3 export baseline but no export LGB order confirmed in opened sources; year = first export delivery. Checked 2026-12-06: haf.gr lists GBU-12/16/24 on Greek Rafale F3R (from 2021); Egyptian Rafales carry Damocles pods (Aviation Week 2024), Egypt GBU-12 use itself not shown. Not contradicted; 2015 kept."
+ },
+ "Dassault Rafale C (export)|gbu-24": {
+  "cleared_from": 2015,
+  "source": "https://middleeasttransparent.com/egypt-receives-first-rafale-fighters",
+  "status": "ai_lead",
+  "operator": "export (Egypt first)",
+  "quote": "",
+  "translation": "",
+  "note": "First export Rafale (Egypt, F3 standard) delivered 20 July 2015; Egypt package included MICA EM/IR, AM39, SCALP, AASM. 'export' composite operator: earliest export user taken. LGB capability is in the F3/F3.3 export baseline but no export LGB order confirmed in opened sources; year = first export delivery."
+ },
+ "Dassault Rafale C (export, late)|fr_mica-ir": {
+  "cleared_from": 2015,
+  "source": "https://middleeasttransparent.com/egypt-receives-first-rafale-fighters",
+  "status": "sourced",
+  "operator": "export (Egypt first)",
+  "quote": "MICA IR featuring a dual waveband imaging infrared seeker",
+  "translation": "",
+  "note": "First export Rafale (Egypt, F3 standard) delivered 20 July 2015; Egypt package included MICA EM/IR, AM39, SCALP, AASM. 'export' composite operator: earliest export user taken."
+ },
+ "Dassault Rafale C (export, late)|gbu-12": {
+  "cleared_from": 2015,
+  "source": "https://middleeasttransparent.com/egypt-receives-first-rafale-fighters",
+  "status": "user_ai",
+  "operator": "export (Egypt first)",
+  "quote": "",
+  "translation": "",
+  "note": "First export Rafale (Egypt, F3 standard) delivered 20 July 2015; Egypt package included MICA EM/IR, AM39, SCALP, AASM. 'export' composite operator: earliest export user taken. LGB capability is in the F3/F3.3 export baseline but no export LGB order confirmed in opened sources; year = first export delivery. Checked 2026-12-06: haf.gr lists GBU-12/16/24 on Greek Rafale F3R (from 2021); Egyptian Rafales carry Damocles pods (Aviation Week 2024), Egypt GBU-12 use itself not shown. Not contradicted; 2015 kept."
+ },
+ "Dassault Rafale C (late)|fr_mica-ir": {
+  "cleared_from": 2006,
+  "source": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2015/02/Rafale-file_UK.pdf",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "entered service in the French Air Force and in the French Navy in 2006",
+  "translation": "",
+  "note": "Rafale F2 standard (2006) added MICA IR (Fox Three no.9, Dassault 2006: F2 carries 'infrared-guided Mica IR'). "
+ },
+ "Dassault Rafale C|am-39": {
+  "cleared_from": 2012,
+  "source": "https://rafalefan.e-monsite.com/medias/files/fox3-16-3.pdf",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "Air Force two-seat and single-seat Rafale variants will be fully capable",
+  "translation": "",
+  "note": "AM39 Block 2 Mod 2 qualified on Rafale F3 (test firing 2007) but upgraded missiles arrived only 2011; final operational evaluation firing 20 Sep 2012 opened operational use (MN lead). Default 2000/1979 too early. Fox Three 16 (2011): MN operational mid-2012, AAE variants equally capable; AAE never used it operationally."
+ },
+ "Dassault Rafale C|fr_asmp-a": {
+  "never": true,
+  "source": "https://www.escadrilles.org/reportages/rafale-armee-de-l-air",
+  "status": "ai_lead",
+  "operator": "Armee de l'air et de l'espace",
+  "quote": "Il est actuellement doté d’une vingtaine de Rafale B et dépend du COFAS",
+  "translation": "It currently has about twenty Rafale B and reports to COFAS (nuclear forces)",
+  "note": "FAS nuclear role on Rafale B (EC 1/91, 2010) and FANu on Rafale M only; no operational ASMP-A clearance found for Rafale C (technically F3-capable: if accepted use 2010)."
+ },
+ "Dassault Rafale C|fr_scalp-eg": {
+  "cleared_from": 2006,
+  "source": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2015/02/Rafale-file_UK.pdf",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "entered service in the French Air Force and in the French Navy in 2006",
+  "translation": "",
+  "note": "SCALP-EG qualified on Rafale Dec 2004 but entered service with standard F2 in 2006 (Fox Three 9: F2 adds 'Scalp long-range cruise missiles'); first combat use Libya 2011. Default 2003 (store year) too early."
+ },
+ "Dassault Rafale C|gbu-12": {
+  "cleared_from": 2007,
+  "source": "https://omnirole-rafale.com/les-opex",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "première opération extérieure avec tir de GBU-12 en Afghanistan",
+  "translation": "first overseas operation with GBU-12 drops in Afghanistan",
+  "note": "Crash program 'Echo' 2006 to adapt GBU-12; first combat GBU-12 drops by Rafale (M, F2) March 2007 Afghanistan; the March 2007 detachment had 3 AAE + 3 MN Rafales. Damocles autonomous lasing only from F3.2."
+ },
+ "Dassault Rafale C|gbu-24": {
+  "cleared_from": 2013,
+  "source": "https://www.journal-aviation.com/actualites-defense-espace/le-rafale-au-standard-f3-3-mis-en-service-au-second-trimestre-2013-20130111.html",
+  "status": "sourced",
+  "operator": "AAE",
+  "quote": "introduction d’un domaine de tir pour GBU12/22/24",
+  "translation": "introduction of a firing envelope for GBU-12/22/24",
+  "note": "Rafale standard F3.3 (MSO Q2 2013) introduced the GBU-12/22/24 firing envelope; Fox Three 17 (June 2013) confirms GBU-24 cleared; first combat GBU-24 drop Sept 2015 (Chammal). Default 2000 predates any air-to-ground Rafale (F2 2006)."
+ },
+ "Dassault Rafale M (FANu, ASMP-A)|am-39": {
+  "cleared_from": 2012,
+  "source": "https://www.opex360.com/2012/09/28/premier-tir-technico-operationnel-dun-missile-exocet-par-un-rafale-de-la-marine",
+  "status": "sourced",
+  "operator": "Marine nationale",
+  "quote": "ouvre la voie à la capacité d’emploi du missile",
+  "translation": "opens the way to operational use of the missile",
+  "note": "AM39 Block 2 Mod 2 qualified on Rafale F3 (test firing 2007) but upgraded missiles arrived only 2011; final operational evaluation firing 20 Sep 2012 opened operational use (MN lead). Default 2000/1979 too early."
+ },
+ "Dassault Rafale M (FANu, ASMP-A)|fr_mica-ir": {
+  "cleared_from": 2006,
+  "source": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2015/02/Rafale-file_UK.pdf",
+  "status": "sourced",
+  "operator": "Marine nationale",
+  "quote": "entered service in the French Air Force and in the French Navy in 2006",
+  "translation": "",
+  "note": "Rafale F2 standard (2006) added MICA IR (Fox Three no.9, Dassault 2006: F2 carries 'infrared-guided Mica IR'). 12F received its first F2 jets 2007 per omnirole chronology; Dassault gives 2006 for both services."
+ },
+ "Dassault Rafale M (FANu, ASMP-A)|fr_scalp-eg": {
+  "cleared_from": 2006,
+  "source": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2015/02/Rafale-file_UK.pdf",
+  "status": "sourced",
+  "operator": "Marine nationale",
+  "quote": "entered service in the French Air Force and in the French Navy in 2006",
+  "translation": "",
+  "note": "SCALP-EG qualified on Rafale Dec 2004 but entered service with standard F2 in 2006 (Fox Three 9: F2 adds 'Scalp long-range cruise missiles'); first combat use Libya 2011. Default 2003 (store year) too early."
+ },
+ "Dassault Rafale M (FANu, ASMP-A)|gbu-12": {
+  "cleared_from": 2007,
+  "source": "https://omnirole-rafale.com/des-annees-80-a-nos-jours/2000-a-2010",
+  "status": "sourced",
+  "operator": "Marine nationale",
+  "quote": "un Rafale M tire sa première GBU-12",
+  "translation": "a Rafale M drops its first GBU-12",
+  "note": "Crash program 'Echo' 2006 to adapt GBU-12; first combat GBU-12 drops by Rafale (M, F2) March 2007 Afghanistan; the March 2007 detachment had 3 AAE + 3 MN Rafales. Damocles autonomous lasing only from F3.2. Default 1979/1996/2009 replaced."
+ },
+ "Dassault Rafale M (FANu, ASMP-A)|gbu-24": {
+  "cleared_from": 2013,
+  "source": "https://omnirole-rafale.com/wp-content/uploads/2018/05/Fox-3-17.pdf",
+  "status": "sourced",
+  "operator": "Marine nationale",
+  "quote": "GBU-24 Paveway III laser-guided bombs have all been cleared for use",
+  "translation": "",
+  "note": "Rafale standard F3.3 (MSO Q2 2013) introduced the GBU-12/22/24 firing envelope; Fox Three 17 (June 2013) confirms GBU-24 cleared; first combat GBU-24 drop Sept 2015 (Chammal). Default 2000 predates any air-to-ground Rafale (F2 2006)."
+ },
+ "Dassault Rafale M (export)|fr_scalp-eg": {
+  "cleared_from": 2028,
+  "source": "https://www.thehindu.com/news/national/india-france-conclude-inter-governmental-agreement-for-26-rafale-m-jets-for-navy/article69500725.ece",
+  "status": "ai_lead",
+  "operator": "export (Indian Navy)",
+  "quote": "Deliveries are set to begin from mid-2028",
+  "translation": "",
+  "note": "Only export Rafale M customer is India (26, IGA 28 Apr 2025); first deliveries mid/Q2 2028. Weapons package not itemised in opened sources."
+ },
+ "Dassault Rafale M (export)|gbu-12": {
+  "cleared_from": 2028,
+  "source": "https://www.thehindu.com/news/national/india-france-conclude-inter-governmental-agreement-for-26-rafale-m-jets-for-navy/article69500725.ece",
+  "status": "user_ai",
+  "operator": "export (Indian Navy)",
+  "quote": "Deliveries are set to begin from mid-2028",
+  "translation": "",
+  "note": "Only export Rafale M customer is India (26, IGA 28 Apr 2025); first deliveries mid/Q2 2028. Weapons package not itemised in opened sources. Checked 2026-12-06: PIB (29 Apr 2025) lists MICA, Meteor, SCALP-EG and Exocet for Rafale-M; deliveries from Q2 2028 (The Hindu); GBU-12 not itemised (IAF Rafales carry Sniper/Pantera pods, omnirole-rafale). Not contradicted."
+ },
+ "Dassault Rafale M (export, late)|fr_mica-ir": {
+  "cleared_from": 2028,
+  "source": "https://www.thehindu.com/news/national/india-france-conclude-inter-governmental-agreement-for-26-rafale-m-jets-for-navy/article69500725.ece",
+  "status": "user_ai",
+  "operator": "export (Indian Navy)",
+  "quote": "Deliveries are set to begin from mid-2028",
+  "translation": "",
+  "note": "Only export Rafale M customer is India (26, IGA 28 Apr 2025); first deliveries mid/Q2 2028. Weapons package not itemised in opened sources. Checked 2026-12-06: PIB (29 Apr 2025) lists MICA, Meteor, SCALP-EG and Exocet for Rafale-M; deliveries from Q2 2028 (The Hindu); GBU-12 not itemised (IAF Rafales carry Sniper/Pantera pods, omnirole-rafale). Not contradicted."
+ },
+ "Dassault Rafale M (export, late)|fr_scalp-eg": {
+  "cleared_from": 2028,
+  "source": "https://www.thehindu.com/news/national/india-france-conclude-inter-governmental-agreement-for-26-rafale-m-jets-for-navy/article69500725.ece",
+  "status": "ai_lead",
+  "operator": "export (Indian Navy)",
+  "quote": "Deliveries are set to begin from mid-2028",
+  "translation": "",
+  "note": "Only export Rafale M customer is India (26, IGA 28 Apr 2025); first deliveries mid/Q2 2028. Weapons package not itemised in opened sources."
+ },
+ "Dassault Rafale M (export, late)|gbu-12": {
+  "cleared_from": 2028,
+  "source": "https://www.thehindu.com/news/national/india-france-conclude-inter-governmental-agreement-for-26-rafale-m-jets-for-navy/article69500725.ece",
+  "status": "user_ai",
+  "operator": "export (Indian Navy)",
+  "quote": "Deliveries are set to begin from mid-2028",
+  "translation": "",
+  "note": "Only export Rafale M customer is India (26, IGA 28 Apr 2025); first deliveries mid/Q2 2028. Weapons package not itemised in opened sources. Checked 2026-12-06: PIB (29 Apr 2025) lists MICA, Meteor, SCALP-EG and Exocet for Rafale-M; deliveries from Q2 2028 (The Hindu); GBU-12 not itemised (IAF Rafales carry Sniper/Pantera pods, omnirole-rafale). Not contradicted."
+ },
+ "Dassault Rafale M (late)|fr_mica-ir": {
+  "cleared_from": 2006,
+  "source": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2015/02/Rafale-file_UK.pdf",
+  "status": "sourced",
+  "operator": "Marine nationale",
+  "quote": "entered service in the French Air Force and in the French Navy in 2006",
+  "translation": "",
+  "note": "Rafale F2 standard (2006) added MICA IR (Fox Three no.9, Dassault 2006: F2 carries 'infrared-guided Mica IR'). 12F received its first F2 jets 2007 per omnirole chronology; Dassault gives 2006 for both services."
+ },
+ "Dassault Rafale M (late)|fr_scalp-eg": {
+  "cleared_from": 2006,
+  "source": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2015/02/Rafale-file_UK.pdf",
+  "status": "sourced",
+  "operator": "Marine nationale",
+  "quote": "entered service in the French Air Force and in the French Navy in 2006",
+  "translation": "",
+  "note": "SCALP-EG qualified on Rafale Dec 2004 but entered service with standard F2 in 2006 (Fox Three 9: F2 adds 'Scalp long-range cruise missiles'); first combat use Libya 2011. Default 2003 (store year) too early."
+ },
+ "Dassault Rafale M (super nounou)|fr_scalp-eg": {
+  "cleared_from": 2006,
+  "source": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2015/02/Rafale-file_UK.pdf",
+  "status": "sourced",
+  "operator": "Marine nationale",
+  "quote": "entered service in the French Air Force and in the French Navy in 2006",
+  "translation": "",
+  "note": "SCALP-EG qualified on Rafale Dec 2004 but entered service with standard F2 in 2006 (Fox Three 9: F2 adds 'Scalp long-range cruise missiles'); first combat use Libya 2011. Default 2003 (store year) too early."
+ },
+ "Dassault Rafale M (super nounou)|gbu-12": {
+  "cleared_from": 2007,
+  "source": "https://omnirole-rafale.com/des-annees-80-a-nos-jours/2000-a-2010",
+  "status": "sourced",
+  "operator": "Marine nationale",
+  "quote": "un Rafale M tire sa première GBU-12",
+  "translation": "a Rafale M drops its first GBU-12",
+  "note": "Crash program 'Echo' 2006 to adapt GBU-12; first combat GBU-12 drops by Rafale (M, F2) March 2007 Afghanistan; the March 2007 detachment had 3 AAE + 3 MN Rafales. Damocles autonomous lasing only from F3.2. Default 1979/1996/2009 replaced."
+ },
+ "Dassault Rafale M|fr_scalp-eg": {
+  "cleared_from": 2006,
+  "source": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2015/02/Rafale-file_UK.pdf",
+  "status": "sourced",
+  "operator": "Marine nationale",
+  "quote": "entered service in the French Air Force and in the French Navy in 2006",
+  "translation": "",
+  "note": "SCALP-EG qualified on Rafale Dec 2004 but entered service with standard F2 in 2006 (Fox Three 9: F2 adds 'Scalp long-range cruise missiles'); first combat use Libya 2011. Default 2003 (store year) too early."
+ },
+ "Dassault Rafale M|gbu-12": {
+  "cleared_from": 2007,
+  "source": "https://omnirole-rafale.com/des-annees-80-a-nos-jours/2000-a-2010",
+  "status": "sourced",
+  "operator": "Marine nationale",
+  "quote": "un Rafale M tire sa première GBU-12",
+  "translation": "a Rafale M drops its first GBU-12",
+  "note": "Crash program 'Echo' 2006 to adapt GBU-12; first combat GBU-12 drops by Rafale (M, F2) March 2007 Afghanistan; the March 2007 detachment had 3 AAE + 3 MN Rafales. Damocles autonomous lasing only from F3.2. Default 1979/1996/2009 replaced."
+ },
+ "Dassault Super Etendard (SEM)|as-30": {
+  "cleared_from": 1997,
+  "source": "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+  "status": "sourced",
+  "operator": "Aeronavale",
+  "quote": "En service : 1997",
+  "translation": "In service: 1997",
+  "note": "SEM Standard 3 (ATLIS II + AS-30L + GBU-12); S3 development firing 2 Jul 1996, first S3 jet Apr 1997, AS-30L declared fully operational Feb 1998 (Foch), combat use 11 May 1999 Kosovo. Default 1988 -> 1997."
+ },
+ "Eurofighter Typhoon (C.16)|agm-88": {
+  "never": true,
+  "source": "https://www.defensa.com/reportajes/futuro-eurofighter-ejercito-aire",
+  "status": "user_ai",
+  "operator": "Ejercito del Aire",
+  "quote": "el aire-suelo GBU-16E (Enhanced) o GBU-48",
+  "translation": "the air-to-ground GBU-16E (Enhanced) or GBU-48",
+  "note": "user decision 2026-12-06. Earlier: AGM-88 never integrated on Typhoon (Spain uses HARM on EF-18); no clearance found."
+ },
+ "Eurofighter Typhoon (C.16)|gbu-10": {
+  "cleared_from": 2016,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/espaa-ejercicio-tormenta-2016",
+  "status": "ai_lead",
+  "operator": "Ejercito del Aire",
+  "quote": "Se lanzaron 26 bombas guiadas por láser Paveway II y III",
+  "translation": "26 Paveway II and III laser-guided bombs were dropped",
+  "note": "Tormenta 2016 (C.16 of Ala 11/14 present): GBU-12/16/10 dropped; Ala 14 C.16 dropped GBU-10 in June 2022 (La Razon/Infodefensa) - confirmed C.16 date. Default 2000 predates C.16 (2004)."
+ },
+ "Eurofighter Typhoon (C.16)|gbu-16": {
+  "cleared_from": 2016,
+  "source": "https://www.defensa.com/espana/primer-lanzamiento-bomba-egbu-16-desde-eurofighter-ejercito-aire",
+  "status": "sourced",
+  "operator": "Ejercito del Aire",
+  "quote": "el primer lanzamiento de una bomba EGBU-16 (GBU-48) desde un C.16",
+  "translation": "the first release of an EGBU-16 (GBU-48) from a C.16",
+  "note": "Spanish C.16 air-to-surface capability certified June 2016 (P1E in service 2014); C.16 dropped GBU-10/GBU-16 in exercises 2016/2022. Default 1981 -> 2016."
+ },
+ "Eurofighter Typhoon (C.16)|mk-82": {
+  "cleared_from": 2016,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/espaa-ejercicio-tormenta-2016",
+  "status": "user_ai",
+  "operator": "Ejercito del Aire",
+  "quote": "Se lanzaron 26 bombas guiadas por láser Paveway II y III",
+  "translation": "26 Paveway II and III laser-guided bombs were dropped",
+  "note": "Tormenta 2016 photo: GBU-12 (Mk 82) bombs with an Ala 11 Eurofighter; plain Mk 82 on C.16 not separately confirmed. Default 1981 -> 2016. Checked 2026-12-06: gacetaeronautica Tormenta 2016 (C.16 of Alas 11 and 14 flew; GBU-12 and plain BRP/Mk 82 bombs dropped); first C.16 EGBU-16 drop June 2016 (defensa.com). Not contradicted."
+ },
+ "Eurofighter Typhoon (C.16)|mk-84": {
+  "cleared_from": 2016,
+  "source": "https://www.gacetaeronautica.com/gaceta/wp-101/espaa-ejercicio-tormenta-2016",
+  "status": "ai_lead",
+  "operator": "Ejercito del Aire",
+  "quote": "Se lanzaron 26 bombas guiadas por láser Paveway II y III",
+  "translation": "26 Paveway II and III laser-guided bombs were dropped",
+  "note": "Mk 84 bodies used for C.16 GBU-10 (2016/2022); unguided Mk 84 on C.16 not confirmed. Default 2000 predates C.16 (service Oct 2004)."
+ },
+ "Hawker Hunter FGA.71|agm-65": {
+  "never": true,
+  "source": "https://www.defensa.com/ayer-noticia/hawker-hunter-ultimo-vuelo-cazador",
+  "status": "user_ai",
+  "operator": "FACh",
+  "quote": "cableado para lanzar dos misiles aire-aire Rafael Shafrir II",
+  "translation": "wired to launch two Rafael Shafrir II air-to-air missiles",
+  "note": "user decision 2026-12-06. Earlier: FACh Hunters (ENAER Aguila upgrade, to 1985) wired for Shafrir II, bombs, rockets; FACh Mavericks belong to the F-16 era (Hunter retired 1995)."
+ },
+ "Hawker Siddeley Harrier GR1|aim-9": {
+  "never": true,
+  "source": "https://www.rafmuseum.org.uk/documents/Research/RAF-Historical-Society-Journals/Journal-30-Seminar-The-Falklands-Campaign.pdf",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "bought as an attack aircraft, with only integral guns for self-defence",
+  "translation": "",
+  "note": "RAF Harrier had guns only for self-defense until the 1982 Falklands mod gave GR3s AIM-9G/L (RAF Historical Society Journal 30); GR1s had all been converted to GR3 in the 1970s."
+ },
+ "Mitsubishi T-2|aim-9": {
+  "cleared_from": 1975,
+  "source": "https://www.avionslegendaires.net/avion-militaire/mitsubishi-t-2",
+  "status": "sourced",
+  "operator": "JASDF",
+  "quote": "deux missiles air-air AIM-9B Sidewinder",
+  "translation": "two AIM-9B Sidewinder air-to-air missiles",
+  "note": "Spot-check: T-2 entered service 1975 (first production jet delivered 26 Mar 1975); AIM-9 on wingtip rails for weapons training. Default 1972 -> 1975."
+ },
+ "Mitsubishi T-2|asm-1": {
+  "never": true,
+  "source": "https://gvgoebel.nekoweb.org/av/avt2_f1.html",
+  "status": "user_ai",
+  "operator": "JASDF",
+  "quote": "The F-1's primary role was anti-ship strike",
+  "translation": "",
+  "note": "user decision 2026-12-06. Earlier: ASM-1 (Type 80) is the F-1 support fighter's anti-ship missile; T-2 trainer never cleared (F-1 normal fit 2 x ASM-1)."
+ },
+ "Mitsubishi T-2|m-117": {
+  "cleared_from": 1975,
+  "source": "https://www.avionslegendaires.net/avion-militaire/mitsubishi-t-2",
+  "status": "user_ai",
+  "operator": "JASDF",
+  "quote": "Des bombes lisses et des paniers à roquettes complétaient cet arsenal",
+  "translation": "Unguided bombs and rocket pods completed this arsenal",
+  "note": "T-2(K) armed trainer could carry general-purpose bombs; Mk 82 / M117 specifically not confirmed. Year = service entry. Checked 2026-12-06: avionslegendaires (unguided bombs, rocket pods) and combataircraft.com (free-fall bombs on 5 hardpoints) do not contradict; Mk 82/M117 by name still unconfirmed."
+ },
+ "Mitsubishi T-2|mk-82": {
+  "cleared_from": 1975,
+  "source": "https://www.avionslegendaires.net/avion-militaire/mitsubishi-t-2",
+  "status": "user_ai",
+  "operator": "JASDF",
+  "quote": "Des bombes lisses et des paniers à roquettes complétaient cet arsenal",
+  "translation": "Unguided bombs and rocket pods completed this arsenal",
+  "note": "T-2(K) armed trainer could carry general-purpose bombs; Mk 82 / M117 specifically not confirmed. Year = service entry. Checked 2026-12-06: avionslegendaires (unguided bombs, rocket pods) and combataircraft.com (free-fall bombs on 5 hardpoints) do not contradict; Mk 82/M117 by name still unconfirmed."
+ },
+ "Panavia Tornado IDS (A-200A)|agm-88": {
+  "never": true,
+  "source": "https://www.aeronautica.difesa.it/home/noi-siamo-l-am/personale-e-mezzi",
+  "status": "sourced",
+  "operator": "Aeronautica Militare",
+  "quote": "specializzato nella soppressione delle difese aeree avversarie",
+  "translation": "specialized in suppressing enemy air defences (said of the IT-ECR)",
+  "note": "Italian HARM carrier is the IT-ECR (EA-200B) only (Aeronautica Militare); ECRs fired 115 HARM in 1999. No IDS (A-200A) HARM clearance found."
+ },
+ "Panavia Tornado IDS (A-200A)|gbu-16": {
+  "cleared_from": 2011,
+  "source": "https://theaviationist.com/2011/06/07/operation-unified-protector-was-odyssey-dawn-explained-day-68-80",
+  "status": "sourced",
+  "operator": "Aeronautica Militare",
+  "quote": "carry the CLDP pod and one GBU-16 with Mk-83 warhead",
+  "translation": "",
+  "note": "First confirmed Italian Tornado IDS self-designated LGB use: Unified Protector 2011 (RET-6 jets, CLDP). CLDP came with MET-27/upgrade work; no earlier Italian IDS LGB use found. Default 1977 -> 2011."
+ },
+ "Panavia Tornado IDS (A-200A)|gbu-24": {
+  "cleared_from": 2011,
+  "source": "https://theaviationist.com/2011/06/07/operation-unified-protector-was-odyssey-dawn-explained-day-68-80",
+  "status": "sourced",
+  "operator": "Aeronautica Militare",
+  "quote": "GBU-24 – PAVEWAY III- EGBU-24",
+  "translation": "",
+  "note": "ItAF Tornado weapons listed for Unified Protector 2011 (GBU-24/EGBU-24). Earlier Italian GBU-24 use not found. Default 1983 -> 2011."
+ },
+ "Panavia Tornado IDS (A-200A)|mk-82": {
+  "cleared_from": 1982,
+  "source": "https://www.aeronautica.difesa.it/home/noi-siamo-l-am/personale-e-mezzi",
+  "status": "sourced",
+  "operator": "Aeronautica Militare",
+  "quote": "entrato in linea con l’Aeronautica Militare dal 1982",
+  "translation": "in front-line service with the AM since 1982",
+  "note": "Mk 82/83 free-fall bombs standard Italian Tornado stores (Key Aero 2019). Default 1960 -> 1982."
+ },
+ "Panavia Tornado IDS (A-200A)|mk-83": {
+  "cleared_from": 1982,
+  "source": "https://www.aeronautica.difesa.it/home/noi-siamo-l-am/personale-e-mezzi",
+  "status": "sourced",
+  "operator": "Aeronautica Militare",
+  "quote": "entrato in linea con l’Aeronautica Militare dal 1982",
+  "translation": "in front-line service with the AM since 1982",
+  "note": "Mk 82/83 free-fall bombs standard Italian Tornado stores (Key Aero 2019). Spot-check."
+ },
+ "Panavia Tornado IDS (A-200A, 1990s / MLU)|gbu-24": {
+  "cleared_from": 2011,
+  "source": "https://theaviationist.com/2011/06/07/operation-unified-protector-was-odyssey-dawn-explained-day-68-80",
+  "status": "sourced",
+  "operator": "Aeronautica Militare",
+  "quote": "GBU-24 – PAVEWAY III- EGBU-24",
+  "translation": "",
+  "note": "ItAF Tornado weapons listed for Unified Protector 2011 (GBU-24/EGBU-24). Earlier Italian GBU-24 use not found. Default 1983 -> 2011."
+ },
+ "Panavia Tornado IDS (A-200A, 1990s / MLU)|mk-82": {
+  "cleared_from": 1982,
+  "source": "https://www.aeronautica.difesa.it/home/noi-siamo-l-am/personale-e-mezzi",
+  "status": "sourced",
+  "operator": "Aeronautica Militare",
+  "quote": "entrato in linea con l’Aeronautica Militare dal 1982",
+  "translation": "in front-line service with the AM since 1982",
+  "note": "Mk 82/83 free-fall bombs standard Italian Tornado stores (Key Aero 2019). Spot-check."
+ },
+ "Panavia Tornado IDS (A-200A, 1990s / MLU)|mk-83": {
+  "cleared_from": 1982,
+  "source": "https://www.aeronautica.difesa.it/home/noi-siamo-l-am/personale-e-mezzi",
+  "status": "sourced",
+  "operator": "Aeronautica Militare",
+  "quote": "entrato in linea con l’Aeronautica Militare dal 1982",
+  "translation": "in front-line service with the AM since 1982",
+  "note": "Mk 82/83 free-fall bombs standard Italian Tornado stores (Key Aero 2019). Spot-check."
+ },
+ "Panavia Tornado IT-ECR (EA-200B)|mk-83": {
+  "cleared_from": 1998,
+  "source": "https://www.panavia.de/aircraft/overview/variants",
+  "status": "ai_lead",
+  "operator": "Aeronautica Militare",
+  "quote": "whilst retaining all the capabilities of the Tornado IDS",
+  "translation": "",
+  "note": "First Italian ECR delivered 7 Apr 1998; doc year 2024 is just the manual date. Mk 83 on ECR assumed from IDS commonality."
+ },
+ "Saab JAS 39C Gripen|gbu-16": {
+  "cleared_from": 2004,
+  "source": "https://www.milavia.net/aircraft/gripen/gripen_chronology.htm",
+  "status": "user_ai",
+  "operator": "Flygvapnet (export C/D standard)",
+  "quote": "First guided releases of GBU-12 and GBU-16 weapons",
+  "translation": "",
+  "note": "GBU-16 cleared on export-standard Gripen C/D 2003-04; used by Czech (MS20, ~2018) and Hungarian Gripens; Swedish operational use not confirmed. Checked 2026-12-06: milavia chronology confirms first guided GBU-12/GBU-16 releases with Litening in May 2004 (export standard). Confirmed."
+ },
+ "Saab JAS 39C Gripen|mk-82": {
+  "cleared_from": 2004,
+  "source": "https://www.milavia.net/aircraft/gripen/gripen_chronology.htm",
+  "status": "ai_lead",
+  "operator": "Flygvapnet (export C/D standard)",
+  "quote": "Seperation trials of MK.82/83/84 and GBU-10/12/16 bombs",
+  "translation": "",
+  "note": "Mk 82 cleared on export-standard Gripen C/D 2003-04; used by Czech (MS20, ~2018) and Hungarian Gripens; Swedish operational use not confirmed."
+ },
+ "Saab JAS 39C Gripen|mk-84": {
+  "cleared_from": 2013,
+  "source": "https://real-j.mtak.hu/11406/5/HT_2013-5_teljes_red.pdf",
+  "status": "sourced",
+  "operator": "Gripen C/D (Hungary doc)",
+  "quote": "A nagyobb tömegű 907 kg-os Mk.84-ből és GBU–10-ből maximum hármat",
+  "translation": "Of the heavier 907 kg Mk.84 and GBU-10, at most three",
+  "note": "Confirms doc year 2013; Mk 84 separation trials already June 2003 (milavia)."
+ },
+ "Saab JAS 39E Gripen|gbu-16": {
+  "cleared_from": 2022,
+  "source": "https://www.saab.com/newsroom/press-releases/2022/gripen-e-now-in-operation-with-brazilian-air-force",
+  "status": "user_ai",
+  "operator": "FAB (first Gripen E operator)",
+  "quote": "marking the beginning of operational activities of the Gripen E",
+  "translation": "",
+  "note": "Gripen E operational with FAB 19 Dec 2022 (Sweden later); Mk82/83/84 + GBU-12/16 on Saab's Gripen E/F integrated list (czechairforce.com 2019). Default 1976/1977 -> 2022. Checked 2026-12-06: Saab press confirms FAB operations from 19 Dec 2022; Saab LAAD 2023 brief says weapon integration was still continuing, so A/G clearance may be later. Not contradicted."
+ },
+ "Saab JAS 39E Gripen|mk-82": {
+  "cleared_from": 2022,
+  "source": "https://www.saab.com/newsroom/press-releases/2022/gripen-e-now-in-operation-with-brazilian-air-force",
+  "status": "user_ai",
+  "operator": "FAB (first Gripen E operator)",
+  "quote": "marking the beginning of operational activities of the Gripen E",
+  "translation": "",
+  "note": "Gripen E operational with FAB 19 Dec 2022 (Sweden later); Mk82/83/84 + GBU-12/16 on Saab's Gripen E/F integrated list (czechairforce.com 2019). Default 1976/1977 -> 2022. Checked 2026-12-06: Saab press confirms FAB operations from 19 Dec 2022; Saab LAAD 2023 brief says weapon integration was still continuing, so A/G clearance may be later. Not contradicted."
+ },
+ "Saab JAS 39E Gripen|mk-84": {
+  "cleared_from": 2022,
+  "source": "https://www.saab.com/newsroom/press-releases/2022/gripen-e-now-in-operation-with-brazilian-air-force",
+  "status": "sourced",
+  "operator": "FAB (first Gripen E operator)",
+  "quote": "marking the beginning of operational activities of the Gripen E",
+  "translation": "",
+  "note": "Gripen E operational with FAB 19 Dec 2022 (Sweden later); Mk82/83/84 + GBU-12/16 on Saab's Gripen E/F integrated list (czechairforce.com 2019). Doc year 2013 refers to Gripen C/D."
+ },
+ "Sud Aviation Alouette III|mk-46": {
+  "cleared_from": 1974,
+  "source": "https://www.meretmarine.com/fr/defense/alouette-iii-apres-60-ans-de-carriere-le-mythique-helicoptere-fait-ses-adieux-a-la-marine",
+  "status": "sourced",
+  "operator": "Aeronavale (SA319B only)",
+  "quote": "peuvent emporter une torpille légère Mk46",
+  "translation": "can carry a Mk46 light torpedo",
+  "note": "ASW SA319B delivered from 1974 for Tourville-class frigates (34F); role ended 1980 with Lynx. ALAT Alouette III never carried torpedoes. Default 1967 -> 1974."
+ },
+ "Sud Aviation SA321 Super Frelon|mk-54:airdepthcharge": {
+  "never": true,
+  "source": "https://www.caea.fr/avions/super-frelon-2",
+  "status": "user_ai",
+  "operator": "Aeronavale",
+  "quote": "4 torpilles US Aerojet Mark 44 de 230 kg",
+  "translation": "4 US Aerojet Mark 44 torpedoes of 230 kg",
+  "note": "user decision 2026-12-06. Earlier: Aeronavale Super Frelon ASW armament was 4 x Mk 44 torpedoes (later Mk 46) or 2 x AM39 (CAEA museum data); no depth-charge clearance found."
+ },
+ "Sud Aviation SA321G Super Frelon|mk-54:airdepthcharge": {
+  "never": true,
+  "source": "https://www.caea.fr/avions/super-frelon-2",
+  "status": "user_ai",
+  "operator": "Aeronavale",
+  "quote": "4 torpilles US Aerojet Mark 44 de 230 kg",
+  "translation": "4 US Aerojet Mark 44 torpedoes of 230 kg",
+  "note": "user decision 2026-12-06. Earlier: Aeronavale Super Frelon ASW armament was 4 x Mk 44 torpedoes (later Mk 46) or 2 x AM39 (CAEA museum data); no depth-charge clearance found."
+ },
+ "Dassault Mirage 2000-9|gbu-49": {
+  "cleared_from": 2014,
+  "source": "https://cdn.prod.website-files.com/621cfefe2b950d85b2a1e2d1/647439f58f23ce7174fcf18f_Day-of-Judgment.pdf",
+  "status": "sourced",
+  "operator": "UAE Air Force",
+  "quote": "Enhanced Paveway II ... for use on the ... Mirage 2000",
+  "translation": "",
+  "note": "DDTC 14-055 (notified 6 Aug 2014, 80 FR 52832): US licence to integrate and operate Paveway II and Enhanced Paveway II on UAE Mirage 2000 (repeated 24 May 2019, winwithoutwar.org letter). GBU-12 = Paveway II on Mk 82; GBU-49 = 500 lb Enhanced Paveway II (GPS and/or laser, so GPS-only drops possible). The -9 self-designates with the Shehab (Damocles) pod (Aviation Week 2010)."
+ },
+ "Dassault Mirage 2000-9DAD|gbu-49": {
+  "cleared_from": 2014,
+  "source": "https://cdn.prod.website-files.com/621cfefe2b950d85b2a1e2d1/647439f58f23ce7174fcf18f_Day-of-Judgment.pdf",
+  "status": "sourced",
+  "operator": "UAE Air Force",
+  "quote": "Enhanced Paveway II ... for use on the ... Mirage 2000",
+  "translation": "",
+  "note": "DDTC 14-055 (notified 6 Aug 2014, 80 FR 52832): US licence to integrate and operate Paveway II and Enhanced Paveway II on UAE Mirage 2000 (repeated 24 May 2019, winwithoutwar.org letter). GBU-12 = Paveway II on Mk 82; GBU-49 = 500 lb Enhanced Paveway II (GPS and/or laser, so GPS-only drops possible). The -9 self-designates with the Shehab (Damocles) pod (Aviation Week 2010)."
+ },
+ "Dassault Mirage 2000DAD|gbu-12": {
+  "cleared_from": 2014,
+  "source": "https://cdn.prod.website-files.com/621cfefe2b950d85b2a1e2d1/647439f58f23ce7174fcf18f_Day-of-Judgment.pdf",
+  "status": "sourced",
+  "operator": "UAE Air Force",
+  "quote": "Enhanced Paveway II ... for use on the ... Mirage 2000",
+  "translation": "",
+  "note": "DDTC 14-055 (notified 6 Aug 2014, 80 FR 52832): US licence to integrate and operate Paveway II and Enhanced Paveway II on UAE Mirage 2000 (repeated 24 May 2019, winwithoutwar.org letter). GBU-12 = Paveway II on Mk 82; GBU-49 = 500 lb Enhanced Paveway II (GPS and/or laser, so GPS-only drops possible). EAD/RAD/DAD airframes had all been retrofitted to -9 standard by 2007 (Aviation Week 2010); pre-upgrade (ATLIS II) Paveway use not dated."
+ },
+ "Dassault Mirage 2000DAD|gbu-49": {
+  "cleared_from": 2014,
+  "source": "https://cdn.prod.website-files.com/621cfefe2b950d85b2a1e2d1/647439f58f23ce7174fcf18f_Day-of-Judgment.pdf",
+  "status": "sourced",
+  "operator": "UAE Air Force",
+  "quote": "Enhanced Paveway II ... for use on the ... Mirage 2000",
+  "translation": "",
+  "note": "DDTC 14-055 (notified 6 Aug 2014, 80 FR 52832): US licence to integrate and operate Paveway II and Enhanced Paveway II on UAE Mirage 2000 (repeated 24 May 2019, winwithoutwar.org letter). GBU-12 = Paveway II on Mk 82; GBU-49 = 500 lb Enhanced Paveway II (GPS and/or laser, so GPS-only drops possible). EAD/RAD/DAD airframes had all been retrofitted to -9 standard by 2007 (Aviation Week 2010); pre-upgrade (ATLIS II) Paveway use not dated."
+ },
+ "Dassault Mirage 2000EAD|gbu-49": {
+  "cleared_from": 2014,
+  "source": "https://cdn.prod.website-files.com/621cfefe2b950d85b2a1e2d1/647439f58f23ce7174fcf18f_Day-of-Judgment.pdf",
+  "status": "sourced",
+  "operator": "UAE Air Force",
+  "quote": "Enhanced Paveway II ... for use on the ... Mirage 2000",
+  "translation": "",
+  "note": "DDTC 14-055 (notified 6 Aug 2014, 80 FR 52832): US licence to integrate and operate Paveway II and Enhanced Paveway II on UAE Mirage 2000 (repeated 24 May 2019, winwithoutwar.org letter). GBU-12 = Paveway II on Mk 82; GBU-49 = 500 lb Enhanced Paveway II (GPS and/or laser, so GPS-only drops possible). EAD/RAD/DAD airframes had all been retrofitted to -9 standard by 2007 (Aviation Week 2010); pre-upgrade (ATLIS II) Paveway use not dated."
+ },
+ "Dassault Mirage 2000RAD|gbu-12": {
+  "cleared_from": 2014,
+  "source": "https://cdn.prod.website-files.com/621cfefe2b950d85b2a1e2d1/647439f58f23ce7174fcf18f_Day-of-Judgment.pdf",
+  "status": "sourced",
+  "operator": "UAE Air Force",
+  "quote": "Enhanced Paveway II ... for use on the ... Mirage 2000",
+  "translation": "",
+  "note": "DDTC 14-055 (notified 6 Aug 2014, 80 FR 52832): US licence to integrate and operate Paveway II and Enhanced Paveway II on UAE Mirage 2000 (repeated 24 May 2019, winwithoutwar.org letter). GBU-12 = Paveway II on Mk 82; GBU-49 = 500 lb Enhanced Paveway II (GPS and/or laser, so GPS-only drops possible). EAD/RAD/DAD airframes had all been retrofitted to -9 standard by 2007 (Aviation Week 2010); pre-upgrade (ATLIS II) Paveway use not dated."
+ },
+ "Dassault Mirage 2000RAD|gbu-49": {
+  "cleared_from": 2014,
+  "source": "https://cdn.prod.website-files.com/621cfefe2b950d85b2a1e2d1/647439f58f23ce7174fcf18f_Day-of-Judgment.pdf",
+  "status": "sourced",
+  "operator": "UAE Air Force",
+  "quote": "Enhanced Paveway II ... for use on the ... Mirage 2000",
+  "translation": "",
+  "note": "DDTC 14-055 (notified 6 Aug 2014, 80 FR 52832): US licence to integrate and operate Paveway II and Enhanced Paveway II on UAE Mirage 2000 (repeated 24 May 2019, winwithoutwar.org letter). GBU-12 = Paveway II on Mk 82; GBU-49 = 500 lb Enhanced Paveway II (GPS and/or laser, so GPS-only drops possible). EAD/RAD/DAD airframes had all been retrofitted to -9 standard by 2007 (Aviation Week 2010); pre-upgrade (ATLIS II) Paveway use not dated."
+ },
+ "Dassault Mirage 5 (Chile)|aim-9": {
+  "cleared_from": 1995,
+  "source": "https://www.defensa.com/ayer-noticia/elkan-nuevo-caza-para-fuerza-aerea-chilena",
+  "status": "sourced",
+  "operator": "Fuerza Aerea de Chile",
+  "quote": "que están cableados para el AIM-9L Sidewinder, misil aire-aire estándar en Bélgica",
+  "translation": "which are wired for the AIM-9L Sidewinder, the standard air-to-air missile in Belgium",
+  "note": "Assumes 'Mirage 5 (Chile)' = ex-Belgian MirSIP Elkan, Grupo 8 from Apr 1995 to Dec 2006 (fach.mil.cl). Revista Defensa no. 206 (June 1995). Elkans shown in Chile with AIM-9P3 in 1996 (Rivas/Cicalesi via War Thunder forum, weak)."
+ },
+ "Dassault Mirage 50 Pantera|aim-9": {
+  "cleared_from": 1988,
+  "source": "https://fach.mil.cl/ceea/documentos/efemerides/EFEMERIDES_OCTUBRE_2024.pdf",
+  "status": "sourced",
+  "operator": "Fuerza Aerea de Chile",
+  "quote": "Radar Elta EL/M2001B, con posibilidad de operar misiles Sidewinder, Shafrir 2 o Python.",
+  "translation": "Elta EL/M2001B radar, able to operate Sidewinder, Shafrir 2 or Python missiles.",
+  "note": "FACh CEEA efemérides (Oct 2024): Pantera first flight 14 Oct 1988. Capability statement; actual Pantera AIM-9 carriage not shown (Shafrir II, then Python III from 1993)."
+ },
+ "Panavia Tornado IDS (A-200A, 1990s / MLU)|agm-88": {
+  "cleared_from": 1993,
+  "source": "https://theaviationist.com/2022/06/22/magnum/",
+  "status": "sourced",
+  "operator": "Aeronautica Militare",
+  "quote": "Designated IDS-HARM, those aircraft were fitted with avionics for integrating the AGM-88B HARM.",
+  "translation": "",
+  "note": "155 Gruppo (50 Stormo) received IDS-HARM Tornados for SEAD in 1993; these IDS were later converted to ECR (ECR deliveries from 1998). MET-27 MLU integrated AGM-88B/E (Leonardo); aeronautica.difesa.it lists AGM-88 HARM in the MLU (A-200C) armament. Conflicts with the existing never on 'Panavia Tornado IDS (A-200A)|agm-88' (not in this recheck)."
+ },
+ "Panavia Tornado IT-ECR (EA-200B)|gbu-16": {
+  "cleared_from": 2013,
+  "source": "https://www.leonardo.com/en/news-and-stories-detail/-/detail/ecr-a-technological-and-operative-success-in-the-italian-story-of-the-tornado",
+  "status": "sourced",
+  "operator": "Aeronautica Militare",
+  "quote": "the Tornado's arsenal was expanded with the addition of ... laser-guided GBU-16",
+  "translation": "",
+  "note": "Leonardo ECR history: RET8 MLU rewired all hardpoints except the two outermost and added GBU-16/24, EGBU-24, JDAM, Storm Shadow and SDB alongside AGM-88B/E (wording says 'the Tornado's arsenal'). First ECR RET8 delivered 6 Jun 2013 (aeronautica.difesa.it); 15 ECR upgraded 2013-2018. ECR crews mainly train GPS weapons (Key.Aero 2018): medium confidence."
+ },
+ "Westland Wasp HAS.1|mk-46": {
+  "cleared_from": 1972,
+  "source": "https://hansard.parliament.uk/Commons/1972-02-17/debates/92705a01-33ab-430c-8182-0aed19e465d1/Torpedoes",
+  "status": "sourced",
+  "operator": "Royal Navy",
+  "quote": "a limited purchase of the American Mark 46 Mod 2 torpedo",
+  "translation": "",
+  "note": "UK Mk 46 purchase arranged 1971-72 (Hansard written answer 17 Feb 1972; Commons debate 10 Apr 1972). Wasp could carry Mk 44 or Mk 46 (Helicopter Museum). Exact RN service entry not found; 1972 = purchase announcement."
+ },
+ "Dassault Mirage 2000-5DDA|fr_mica-ir": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/MICA_(missile)",
+  "status": "sourced",
+  "operator": "Qatar Emiri AF",
+  "quote": "100 MICA-EM ordered in 1994, 150 MICA-IR + 150 MICA-EM ordered in 2015.",
+  "translation": "",
+  "note": "Mirage 2000-5 package (July 1994, Jane's: MICA and Magic 2) was MICA-EM only; MICA-IR came with the 2015 Rafale order; xairforces lists Mica-EM/RF for the Mirage 2000-5. No Qatari Mirage MICA-IR found."
+ },
+ "Dassault Mirage 2000-5EDA|fr_mica-ir": {
+  "never": true,
+  "source": "https://en.wikipedia.org/wiki/MICA_(missile)",
+  "status": "sourced",
+  "operator": "Qatar Emiri AF",
+  "quote": "100 MICA-EM ordered in 1994, 150 MICA-IR + 150 MICA-EM ordered in 2015.",
+  "translation": "",
+  "note": "Mirage 2000-5 package (July 1994, Jane's: MICA and Magic 2) was MICA-EM only; MICA-IR came with the 2015 Rafale order; xairforces lists Mica-EM/RF for the Mirage 2000-5. No Qatari Mirage MICA-IR found."
+ },
+ "mgp_ab212|mk-44": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+  "status": "sourced",
+  "operator": "Peruvian Navy",
+  "quote": "van dotados en configuración antisubmarina de un par de torpedos MK-44",
+  "translation": "in anti-submarine configuration they are fitted with a pair of Mk-44 torpedoes",
+  "note": "First documented 2009. The AB-212ASW was delivered in 1978 (defensa.com 2020), so 1978 is the earliest possible year.",
+  "store": "Mk 44 torpedo"
+ },
+ "mgp_ab212|LAU-68A rocket launcher": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+  "status": "sourced",
+  "operator": "Peruvian Navy",
+  "quote": "dos lanzacohetes LAU-68A (M-261) de 70 mm",
+  "translation": "two LAU-68A (M-261) 70 mm rocket launchers",
+  "note": "First documented 2009; start year not found.",
+  "store": "LAU-68A rocket launcher"
+ },
+ "mgp_ab212|mk-46": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+  "status": "ai_lead",
+  "operator": "Peruvian Navy",
+  "quote": "cuatro torpedos MK-44/MK-46",
+  "translation": "four Mk-44/Mk-46 torpedoes",
+  "note": "The quote is about the Sea Kings. No source puts the Mk 46 on Peru's AB-212ASW.",
+  "store": "Mk 46 torpedo"
+ },
+ "mgp_ash-3d|mk-44": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://www.defensa.com/ayer-noticia/comandancia-aviacion-naval-peru-revista-defensa-no-371-marzo",
+  "status": "sourced",
+  "operator": "Peruvian Navy",
+  "quote": "o cuatro torpedos MK-44/MK-46 en las antisubmarinas",
+  "translation": "or four Mk-44/Mk-46 torpedoes in anti-submarine tasks",
+  "note": "Covers W1S1 and W1S8. ASH-3Ds were delivered in March 1978 (Pucará 2022), so that is the earliest possible year; first documented 2009.",
+  "store": "Mk 44 torpedo"
+ },
+ "mgp_ash-3d|mk-46": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://www.pucara.org/post/los-sea-king-ex-espa%C3%B1oles-ya-son-oficialmente-de-la-aviaci%C3%B3n-naval-peruana",
+  "status": "sourced",
+  "operator": "Peruvian Navy",
+  "quote": "armados con los misiles antibuque Aerospatiale AM-39 Exocet y los torpedos MK-44/MK-46",
+  "translation": "armed with Aerospatiale AM-39 Exocet anti-ship missiles and Mk-44/Mk-46 torpedoes",
+  "note": "Covers W1S1 and W1S8. Documented 2009 and 2023; acquisition year not found.",
+  "store": "Mk 46 torpedo"
+ },
+ "mgp_ash-3d|a-244": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://en.wikipedia.org/wiki/Peruvian_Navy",
+  "status": "sourced",
+  "operator": "Peruvian Navy",
+  "quote": "324 mm lightweight torpedo A244/S Lupo-class AB-212ASW ASH-3D",
+  "translation": "",
+  "note": "Needed for W1S8 only; the stock already offers it on W1S1. Peru's purchase year not found; the helicopter-launch A244/S Mod 1 was ready in 1987 (Wikipedia A244 page).",
+  "store": "A244/S torpedo"
+ },
+ "mgp_mirage_5p|R-3S (AA-2 Atoll)": {
+  "cleared_from": 1979,
+  "never": false,
+  "until": null,
+  "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+  "status": "sourced",
+  "operator": "Peruvian Air Force (FAP)",
+  "quote": "a project undertaken between 1977 and 1979",
+  "translation": "",
+  "note": "SEMAN integration project (Tincopa 2016, quoted on the forum). defensa.com (2011) says Atolls came to the Mirage V after the Su-22's 1977 debut.",
+  "store": "R-3S (AA-2 Atoll)"
+ },
+ "mgp_mirage_5p|R-13M (AA-2 Advanced Atoll)": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+  "status": "sourced",
+  "operator": "Peruvian Air Force (FAP)",
+  "quote": "monter sur ses Mirage 5 l'engin air-air Vympel R-13M (AA-2 Atoll",
+  "translation": "fit its Mirage 5s with the Vympel R-13M air-to-air missile (AA-2 Atoll",
+  "note": "Year not given; after the Su-22 entered service in 1977.",
+  "store": "R-13M (AA-2 Advanced Atoll)"
+ },
+ "mgp_mirage_5p|as-30": {
+  "cleared_from": 1968,
+  "never": false,
+  "until": null,
+  "source": "https://www.defensa.com/reportajes/misiles-latinos-amplio-espectro",
+  "status": "sourced",
+  "operator": "Peruvian Air Force (FAP)",
+  "quote": "AS30 de los Mirage V adquiridos por la FAP (Fuerza Aérea del Perú) en 1968",
+  "translation": "AS30s of the Mirage Vs acquired by the FAP (Peruvian Air Force) in 1968",
+  "note": "Ties the AS30 to the 1968 purchase. About 30 rounds went to Argentina in 1982; whether any stayed in Peru is unknown.",
+  "store": "AS-30"
+ },
+ "mgp_mirage_5p|aim-9": {
+  "cleared_from": null,
+  "never": true,
+  "until": null,
+  "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+  "status": "sourced",
+  "operator": "Peruvian Air Force (FAP)",
+  "quote": "the purchase of French or US missiles was out of the question",
+  "translation": "",
+  "note": "Stock store, listed for the 'bought, tested or planned' check: Peru never had the AIM-9 for the Mirage 5P (Tincopa 2016). The R-3S copy replaced it in 1977-79.",
+  "store": "AIM-9B"
+ },
+ "mgp_mirage_5p|JL-100": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+  "status": "ai_lead",
+  "operator": "Peruvian Air Force (FAP)",
+  "quote": "fully armed either with Matra JL-100 68mm SNEB rocket launcher/fuel tank combinations",
+  "translation": "",
+  "note": "Documented only on 5P4s (1995).",
+  "store": "JL-100"
+ },
+ "mgp_mirage_5p|RPK-10": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+  "status": "ai_lead",
+  "operator": "Peruvian Air Force (FAP)",
+  "quote": "or with RPK-10 bomb rack/fuel tank containers",
+  "translation": "",
+  "note": "Documented only on 5P4s (1995).",
+  "store": "RPK-10"
+ },
+ "mgp_mirage_5p|1,700 L drop tank": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+  "status": "ai_lead",
+  "operator": "Peruvian Air Force (FAP)",
+  "quote": "l'avion emporte deux réservoirs largables du 1700 l et deux Magic",
+  "translation": "the aircraft carries two 1,700 L drop tanks and two Magic",
+  "note": "Tested only on the 5P4 prototype (1985-86).",
+  "store": "1,700 L drop tank"
+ },
+ "mgp_mirage_5p4|R-3S (AA-2 Atoll)": {
+  "cleared_from": 1979,
+  "never": false,
+  "until": null,
+  "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+  "status": "sourced",
+  "operator": "Peruvian Air Force (FAP)",
+  "quote": "a project undertaken between 1977 and 1979",
+  "translation": "",
+  "note": "Carried over from the 5P; 5P4 conversions ran 1985-1990. Seen on 5P4s in 1985 and 1995.",
+  "store": "R-3S (AA-2 Atoll)"
+ },
+ "mgp_mirage_5p4|R-13M (AA-2 Advanced Atoll)": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+  "status": "sourced",
+  "operator": "Peruvian Air Force (FAP)",
+  "quote": "monter sur ses Mirage 5 l'engin air-air Vympel R-13M (AA-2 Atoll",
+  "translation": "fit its Mirage 5s with the Vympel R-13M air-to-air missile (AA-2 Atoll",
+  "note": "Year not given.",
+  "store": "R-13M (AA-2 Advanced Atoll)"
+ },
+ "mgp_mirage_5p4|r-550": {
+  "cleared_from": null,
+  "never": true,
+  "until": null,
+  "source": "https://acig.org/artman/publish/article_164.shtml",
+  "status": "sourced",
+  "operator": "Peruvian Air Force (FAP)",
+  "quote": "acquisition of Matra R.550 Magic Mk.I and Mk.II air-to-air missiles – were given up",
+  "translation": "",
+  "note": "Stock store. Planned for the 5P-4 upgrade (late 1970s), then dropped. Peru bought Mk.II only in 1998, for the Mirage 2000P. Under the mod's 'planned' rule it may stay; no planned service year is given.",
+  "store": "R.550 Magic 2"
+ },
+ "mgp_mirage_5p4|1,700 L drop tank": {
+  "cleared_from": 1985,
+  "never": false,
+  "until": null,
+  "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+  "status": "sourced",
+  "operator": "Peruvian Air Force (FAP)",
+  "quote": "l'avion emporte deux réservoirs largables du 1700 l et deux Magic",
+  "translation": "the aircraft carries two 1,700 L drop tanks and two Magic",
+  "note": "5P4 prototype trials at Istres, Sep 1985-Mar 1986.",
+  "store": "1,700 L drop tank"
+ },
+ "mgp_mirage_5p4|JL-100": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+  "status": "sourced",
+  "operator": "Peruvian Air Force (FAP)",
+  "quote": "fully armed either with Matra JL-100 68mm SNEB rocket launcher/fuel tank combinations",
+  "translation": "",
+  "note": "First documented in 1995 (Cenepa alert); start year unknown.",
+  "store": "JL-100"
+ },
+ "mgp_mirage_5p4|RPK-10": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+  "status": "sourced",
+  "operator": "Peruvian Air Force (FAP)",
+  "quote": "or with RPK-10 bomb rack/fuel tank containers",
+  "translation": "",
+  "note": "First documented in 1995 (Cenepa alert); start year unknown.",
+  "store": "RPK-10"
+ },
+ "mgp_mirage_5p4|as-30": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://observatoriomalvinas.legisrn.gov.ar/malvinas-el-apoyo-de-peru-a-argentina-contado-por-protagonistas-de-ese-pais/",
+  "status": "ai_lead",
+  "operator": "Peruvian Air Force (FAP)",
+  "quote": "Nosotros hemos ido con los misiles AS-30",
+  "translation": "We went [to Argentina] with the AS-30 missiles",
+  "note": "Documented only before 1982 on 5Ps; no 5P4 evidence.",
+  "store": "AS-30"
+ },
+ "kaf_lightning_f53k|540 lb retarded bomb": {
+  "cleared_from": 1975,
+  "never": false,
+  "until": 1977,
+  "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53k/6/bac53k6-p2.pdf",
+  "status": "sourced",
+  "operator": "Kuwait Air Force",
+  "quote": "2 x 1000 lb ballistic bombs/540 lb retarded bombs",
+  "translation": "",
+  "note": "On the A.L.5 (Mar 1975) page of the F.53K Pilot's Notes; the clearance may be earlier. KAF flew Lightnings until 1977 (Wikipedia).",
+  "store": "540 lb retarded bomb"
+ },
+ "kaf_lightning_f53k|Matra JL-100 SNEB rocket/fuel pod (18 x 68 mm + 50 imp gal)": {
+  "cleared_from": null,
+  "never": true,
+  "until": null,
+  "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53k/6/bac53k6-p2.pdf",
+  "status": "sourced",
+  "operator": "Kuwait Air Force",
+  "quote": "",
+  "translation": "",
+  "note": "Absent from the Pilot's Notes cleared take-off configurations (A.L.5, Mar 1975); BAC proposal only.",
+  "store": "Matra JL-100 SNEB rocket/fuel pod (18 x 68 mm + 50 imp gal)"
+ },
+ "kaf_lightning_f53k|1,000 lb MC bomb (overwing, cartridge-ejected)": {
+  "cleared_from": null,
+  "never": true,
+  "until": null,
+  "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53k/6/bac53k6-p2.pdf",
+  "status": "sourced",
+  "operator": "Kuwait Air Force",
+  "quote": "",
+  "translation": "",
+  "note": "Overwing carriage never listed; underwing carriage of the 1,000 lb Mk 10 is cleared.",
+  "store": "1,000 lb MC bomb (overwing, cartridge-ejected)"
+ },
+ "rsaf_lightning_f53|Reconnaissance pack (5 x Vinten Type 360 70 mm cameras)": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+  "status": "sourced",
+  "operator": "Royal Saudi Air Force",
+  "quote": "Aircraft with reconnaissance pack.",
+  "translation": "",
+  "note": "In Pilot's Notes Issue 2 (Dec 1983); offered by BAC in 1968 (Flight). First-use year not found.",
+  "store": "Reconnaissance pack (5 x Vinten Type 360 70 mm cameras)"
+ },
+ "rsaf_lightning_f53|Matra JL-100 SNEB rocket/fuel pod (18 x 68 mm + 50 imp gal)": {
+  "cleared_from": null,
+  "never": true,
+  "until": null,
+  "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+  "status": "sourced",
+  "operator": "Royal Saudi Air Force",
+  "quote": "",
+  "translation": "",
+  "note": "Absent from cleared take-off configurations (Dec 1983); BAC proposal only.",
+  "store": "Matra JL-100 SNEB rocket/fuel pod (18 x 68 mm + 50 imp gal)"
+ },
+ "rsaf_lightning_f53|1,000 lb MC bomb (overwing, cartridge-ejected)": {
+  "cleared_from": null,
+  "never": true,
+  "until": null,
+  "source": "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+  "status": "sourced",
+  "operator": "Royal Saudi Air Force",
+  "quote": "",
+  "translation": "",
+  "note": "Overwing carriage never listed; underwing carriage is cleared.",
+  "store": "1,000 lb MC bomb (overwing, cartridge-ejected)"
+ },
+ "raf_lightning_f2a|ADEN 30 mm gun pack (2 guns, replaces missile pack)": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://www.lightningassociation.co.uk/f-2",
+  "status": "sourced",
+  "operator": "Royal Air Force",
+  "quote": "Two 30mm cannon plus two Firestreak AAMs or four 30mm cannon",
+  "translation": "",
+  "note": "Option documented for the F.2A; first-use year not found.",
+  "store": "ADEN 30 mm gun pack (2 guns, replaces missile pack)"
+ },
+ "raf_tsr2_gr1|as-30": {
+  "cleared_from": null,
+  "never": true,
+  "until": null,
+  "source": "https://forum.warthunder.com/t/british-aircraft-corporation-tsr-2-the-bomber-that-never-was/261396",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "the requirement for AS.30 was also eventually dropped",
+  "translation": "",
+  "store": "AS.30",
+  "note": "Planned from 1962, then dropped for Martel before the TSR-2 could enter service, as the RAF's AS.30 stocks (Canberra, from 1965) would have expired (forum citing TSR2 Britain's Lost Bomber; Wikipedia gives the same order). The game's only AS.30 store is the AS.30L (1988), which the RAF never had. No new option."
+ },
+ "raf_tsr2_gr1|agm-12": {
+  "cleared_from": null,
+  "never": true,
+  "until": null,
+  "source": "https://forum.warthunder.com/t/british-aircraft-corporation-tsr-2-the-bomber-that-never-was/261396",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "following an RAF decision that the Bullpup was not suitable for their needs",
+  "translation": "",
+  "store": "AGM-12B Bullpup",
+  "note": "Planned first, then dropped from the TSR-2 requirement in 1962 for AS.30, later Martel (forum citing TSR2 Britain's Lost Bomber; Wikipedia BAC TSR-2, citing Taylor 1963, gives the same order). Dropped before the aircraft flew, so no new option."
+ },
+ "raf_tsr2_gr1|2-in RP rocket pod (36-tube)": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://en.wikipedia.org/wiki/SNEB",
+  "status": "ai_lead",
+  "operator": "UK",
+  "quote": "",
+  "translation": "",
+  "note": "UK 2-in RP year not found",
+  "store": "2-in RP rocket pod (36-tube)"
+ },
+ "raf_tsr2_gr1|Tychon": {
+  "cleared_from": null,
+  "never": true,
+  "until": null,
+  "source": "https://www.faaaa.asn.au/wp-content/uploads/2016/06/TSR-2-AEROplane-Sep-2018.pdf",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "",
+  "translation": "",
+  "note": "proposal only",
+  "store": "Tychon"
+ },
+ "raf_tsr2_gr1|Martel AJ.168": {
+  "cleared_from": 1972,
+  "never": false,
+  "until": null,
+  "source": "https://en.wikipedia.org/wiki/Sea_Eagle_(missile)",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "entered service with the RAF in October 1972 and the Royal Navy one year later",
+  "translation": "",
+  "note": "",
+  "store": "Martel AJ.168"
+ },
+ "raf_tsr2_gr1|we-177": {
+  "cleared_from": 1970,
+  "never": false,
+  "until": 1998,
+  "source": "https://airsciences.org.uk/aircraft-on-display-we177-a-and-b-free-fall-nuclear-weapons",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "finally the ‘C’ variant for the RAF in 1970",
+  "translation": "",
+  "note": "Wikipedia table says about 1980",
+  "store": "WE.177C"
+ },
+ "raf_tsr2_gr1|B43 (Project E)": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://www.faaaa.asn.au/wp-content/uploads/2016/06/TSR-2-AEROplane-Sep-2018.pdf",
+  "status": "ai_lead",
+  "operator": "RAF",
+  "quote": "",
+  "translation": "",
+  "note": "Project E dates not found",
+  "store": "B43 (Project E)"
+ },
+ "raf_tsr2_gr1|bl-755": {
+  "cleared_from": 1973,
+  "never": false,
+  "until": null,
+  "source": "https://en.wikipedia.org/wiki/BL755",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "It entered service with the Royal Air Force (RAF) in 1973.",
+  "translation": "",
+  "note": "",
+  "store": "BL755"
+ },
+ "raf_tsr2_gr1|gbu-16": {
+  "cleared_from": 1978,
+  "never": false,
+  "until": null,
+  "source": "https://collections.rafmuseum.org.uk/collection/object/object-47537",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "Date in use 1978-1995",
+  "translation": "",
+  "note": "first combat use 1982",
+  "store": "Paveway II (1,000 lb LGB)"
+ },
+ "raf_tsr2_gr1|Sea Eagle": {
+  "cleared_from": 1985,
+  "never": false,
+  "until": 2000,
+  "source": "https://en.wikipedia.org/wiki/Sea_Eagle_(missile)",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "In service 1985-present",
+  "translation": "",
+  "note": "withdrawn from UK service by 2000",
+  "store": "Sea Eagle"
+ },
+ "raf_tsr2_gr1|ALARM": {
+  "cleared_from": 1990,
+  "never": false,
+  "until": 2013,
+  "source": "https://en.wikipedia.org/wiki/ALARM",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "In service 1990-2013",
+  "translation": "",
+  "note": "",
+  "store": "ALARM"
+ },
+ "raaf_tsr2_gr52|mk-82": {
+  "cleared_from": 1973,
+  "never": false,
+  "until": null,
+  "source": "https://ausairpower.net/82WG-Ops-1983.html",
+  "status": "ai_lead",
+  "operator": "RAAF",
+  "quote": "",
+  "translation": "",
+  "note": "year = F-111C service entry",
+  "store": "Mk 82 (500 lb)"
+ },
+ "raaf_tsr2_gr52|mk-84": {
+  "cleared_from": 1973,
+  "never": false,
+  "until": null,
+  "source": "https://ausairpower.net/82WG-Ops-1983.html",
+  "status": "ai_lead",
+  "operator": "RAAF",
+  "quote": "",
+  "translation": "",
+  "note": "year = F-111C service entry",
+  "store": "Mk 84 (2,000 lb)"
+ },
+ "raaf_tsr2_gr52|m-117": {
+  "cleared_from": 1967,
+  "never": false,
+  "until": null,
+  "source": "https://www.radschool.org.au/Books/Dreadful%20lady%20over%20the%20mekong%20delta.pdf",
+  "status": "sourced",
+  "operator": "RAAF",
+  "quote": "standard 750 lb (M.117) bombs from USAF sources",
+  "translation": "",
+  "note": "Vietnam, after the old stocks ran out",
+  "store": "M117 (750 lb)"
+ },
+ "raaf_tsr2_gr52|1,000 lb GP Mk I (British)": {
+  "cleared_from": null,
+  "never": false,
+  "until": 1967,
+  "source": "https://www.radschool.org.au/Books/Dreadful%20lady%20over%20the%20mekong%20delta.pdf",
+  "status": "sourced",
+  "operator": "RAAF",
+  "quote": "old Australian stocks were used up after about 7 months",
+  "translation": "",
+  "note": "stock family, recorded for the 'until' year",
+  "store": "1,000 lb GP Mk I (British)"
+ },
+ "raaf_tsr2_gr52|Martel AJ.168": {
+  "cleared_from": 1972,
+  "never": false,
+  "until": null,
+  "source": "https://airpower.airforce.gov.au/sites/default/files/2021-08/HIST02%20Power%20Plus%20Attitude_0.pdf",
+  "status": "sourced",
+  "operator": "RAAF",
+  "quote": "",
+  "translation": "",
+  "note": "considered, not bought; year = Martel's own service entry",
+  "store": "Martel AJ.168"
+ },
+ "raaf_tsr2_gr52|gbu-10": {
+  "cleared_from": 1985,
+  "never": false,
+  "until": null,
+  "source": "http://adf-serials.com.au/newsletter/ADF%20Telegraph%20Vol%2010%20Issue%201%20Autumn%202020%20Final.pdf",
+  "status": "sourced",
+  "operator": "RAAF",
+  "quote": "the first locally modified aircraft was officially rolled out on 24 September 1985",
+  "translation": "",
+  "note": "Pave Tack, which the RAAF's Paveway II (GBU-10/12) needs, came to the F-111C in 1985 (also: RAAF F-111 Story, pigzbum.com)",
+  "store": "GBU-10/GBU-12 Paveway II"
+ },
+ "raaf_tsr2_gr52|as-30": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://forum.warthunder.com/t/british-aircraft-corporation-tsr-2-the-bomber-that-never-was/261396",
+  "status": "ai_lead",
+  "operator": "RAAF",
+  "quote": "",
+  "translation": "",
+  "note": "named in the 1963 evaluation only",
+  "store": "AS.30"
+ },
+ "rsaf_tsr2_gr51|agm-45": {
+  "cleared_from": 1974,
+  "never": false,
+  "until": null,
+  "source": "https://www.aircraftinformation.info/JB_AIF/usaf_fighters/f5_33.html",
+  "status": "sourced",
+  "operator": "RSAF",
+  "quote": "The first F-5Es were delivered to Saudi Arabia in 1974",
+  "translation": "",
+  "note": "Saudi F-5E/F weapons (same page: Shrike, GBU-10/12, Maverick A/B); dated by the first F-5E delivery",
+  "store": "AGM-45 Shrike"
+ },
+ "rsaf_tsr2_gr51|agm-65": {
+  "cleared_from": 1974,
+  "never": false,
+  "until": null,
+  "source": "https://www.aircraftinformation.info/JB_AIF/usaf_fighters/f5_33.html",
+  "status": "sourced",
+  "operator": "RSAF",
+  "quote": "The first F-5Es were delivered to Saudi Arabia in 1974",
+  "translation": "",
+  "note": "Saudi F-5E/F weapons (same page: Shrike, GBU-10/12, Maverick A/B); dated by the first F-5E delivery",
+  "store": "AGM-65A/B Maverick"
+ },
+ "rsaf_tsr2_gr51|Sea Eagle": {
+  "cleared_from": 1986,
+  "never": false,
+  "until": null,
+  "source": "https://www.key.aero/article/royal-saudi-air-force-tornado-ids-fleet-all-you-need-know",
+  "status": "ai_lead",
+  "operator": "RSAF",
+  "quote": "",
+  "translation": "",
+  "note": "came with the Tornado (from 1986); later retired",
+  "store": "Sea Eagle"
+ },
+ "rsaf_tsr2_gr51|ALARM": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://www.key.aero/article/royal-saudi-air-force-tornado-ids-fleet-all-you-need-know",
+  "status": "ai_lead",
+  "operator": "RSAF",
+  "quote": "",
+  "translation": "",
+  "note": "supply initially denied; year not found",
+  "store": "ALARM"
+ },
+ "rsaf_tsr2_gr51|bl-755": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://en.wikipedia.org/wiki/BL755",
+  "status": "ai_lead",
+  "operator": "RSAF",
+  "quote": "",
+  "translation": "",
+  "note": "Tornado era",
+  "store": "BL755"
+ },
+ "rsaf_tsr2_gr51|gbu-10": {
+  "cleared_from": 1974,
+  "never": false,
+  "until": null,
+  "source": "https://www.aircraftinformation.info/JB_AIF/usaf_fighters/f5_33.html",
+  "status": "sourced",
+  "operator": "RSAF",
+  "quote": "The first F-5Es were delivered to Saudi Arabia in 1974",
+  "translation": "",
+  "note": "Saudi F-5E/F weapons (same page: Shrike, GBU-10/12, Maverick A/B); dated by the first F-5E delivery",
+  "store": "GBU-10/12 Paveway II"
+ },
+ "iiaf_tsr2_gr50|mk-83": {
+  "cleared_from": 1968,
+  "never": false,
+  "until": null,
+  "source": "http://www.iiaf.net/f4",
+  "status": "sourced",
+  "operator": "IIAF",
+  "quote": "The first batch of F-4Ds arrived in Iran on September 8, 1968",
+  "translation": "",
+  "note": "IIAF F-4 bomb loads on the same page (500 lb Snakeye, 750 lb and 1,000 lb GP); dated by the first F-4D delivery",
+  "store": "Mk 83 (1,000 lb)"
+ },
+ "iiaf_tsr2_gr50|m-117": {
+  "cleared_from": 1968,
+  "never": false,
+  "until": null,
+  "source": "http://www.iiaf.net/f4",
+  "status": "sourced",
+  "operator": "IIAF",
+  "quote": "The first batch of F-4Ds arrived in Iran on September 8, 1968",
+  "translation": "",
+  "note": "IIAF F-4 bomb loads on the same page (500 lb Snakeye, 750 lb and 1,000 lb GP); dated by the first F-4D delivery",
+  "store": "M117 (750 lb)"
+ },
+ "iiaf_tsr2_gr50|mk-82": {
+  "cleared_from": 1968,
+  "never": false,
+  "until": null,
+  "source": "http://www.iiaf.net/f4",
+  "status": "sourced",
+  "operator": "IIAF",
+  "quote": "The first batch of F-4Ds arrived in Iran on September 8, 1968",
+  "translation": "",
+  "note": "IIAF F-4 bomb loads on the same page (500 lb Snakeye, 750 lb and 1,000 lb GP); dated by the first F-4D delivery",
+  "store": "Mk 82 (500 lb)"
+ },
+ "iiaf_tsr2_gr50|bl-755": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "http://www.iiaf.net/f4",
+  "status": "ai_lead",
+  "operator": "IIAF",
+  "quote": "",
+  "translation": "",
+  "note": "in stock before Sept 1980; purchase year not found",
+  "store": "BL755"
+ },
+ "iiaf_tsr2_gr50|agm-45": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://www.xairforces.net/airforces.asp?id=50",
+  "status": "ai_lead",
+  "operator": "Iran",
+  "quote": "",
+  "translation": "",
+  "note": "outer pylon; unverified",
+  "store": "AGM-45 Shrike"
+ },
+ "rn_tsr2_s1|500 lb MC bomb": {
+  "cleared_from": 1959,
+  "never": false,
+  "until": null,
+  "source": "https://thunder-and-lightnings.co.uk/seavixen/history.php",
+  "status": "sourced",
+  "operator": "RN",
+  "quote": "Two Microcell 2-inch rocket packs, four Firestreak IR AAMs, four 500 lb bombs.",
+  "translation": "",
+  "note": "Sea Vixen FAW.1 (in service July 1959, Wikipedia)",
+  "store": "500 lb MC bomb"
+ },
+ "rn_tsr2_s1|2-in RP rocket pod (36-tube)": {
+  "cleared_from": 1961,
+  "never": false,
+  "until": null,
+  "source": "https://en.wikipedia.org/wiki/2-inch_RP",
+  "status": "sourced",
+  "operator": "RN",
+  "quote": "the 2-inch entered service on the Sea Vixen and Scimitar in 1961",
+  "translation": "",
+  "note": "the source sentence is marked citation needed; T&L already lists Microcell packs for the Sea Vixen FAW.1",
+  "store": "2-in RP rocket pod (36-tube)"
+ },
+ "rn_tsr2_s1|agm-12": {
+  "cleared_from": 1963,
+  "never": false,
+  "until": null,
+  "source": "http://www.radfanhunters.co.uk/FAA.htm",
+  "status": "sourced",
+  "operator": "RN",
+  "quote": "Fitted to some the Mark 1s in 1963, the Bullpup air-to-surface missile",
+  "translation": "",
+  "note": "Sea Vixen; also on the Scimitar and Buccaneer S.2",
+  "store": "AGM-12B Bullpup"
+ },
+ "rn_tsr2_s1|Martel AJ.168": {
+  "cleared_from": 1973,
+  "never": false,
+  "until": null,
+  "source": "https://en.wikipedia.org/wiki/Sea_Eagle_(missile)",
+  "status": "sourced",
+  "operator": "RN",
+  "quote": "entered service with the RAF in October 1972 and the Royal Navy one year later",
+  "translation": "",
+  "note": "first Martel Buccaneers reached the RN in Oct 1972 (Goebel); the S.2D was operational with Martels from 1975 (Wikipedia Buccaneer)",
+  "store": "Martel AJ.168"
+ },
+ "rn_tsr2_s1|Martel AS.37": {
+  "cleared_from": 1973,
+  "never": false,
+  "until": null,
+  "source": "https://gvgoebel.nekoweb.org/av/avbucc.html",
+  "status": "ai_lead",
+  "operator": "RN",
+  "quote": "",
+  "translation": "",
+  "note": "stock item; the RN Martel update covered both versions; no RN date for AS.37 alone found",
+  "store": "Martel AS.37"
+ },
+ "rn_tsr2_s1|we-177": {
+  "cleared_from": 1969,
+  "never": false,
+  "until": 1992,
+  "source": "https://airsciences.org.uk/aircraft-on-display-we177-a-and-b-free-fall-nuclear-weapons",
+  "status": "sourced",
+  "operator": "RN",
+  "quote": "The smaller ‘A’ variant entered service with the Royal Navy in 1969",
+  "translation": "",
+  "note": "naval version retired 1992 (same source)",
+  "store": "WE.177A"
+ },
+ "rn_tsr2_s1|tsr_red_beard": {
+  "cleared_from": null,
+  "never": false,
+  "until": 1971,
+  "source": "https://en.wikipedia.org/wiki/Supermarine_Scimitar",
+  "status": "ai_lead",
+  "operator": "RN",
+  "quote": "",
+  "translation": "",
+  "note": "RN Scimitar and Sea Vixen; Buccaneer nuclear clearance 1965 (Wikipedia Buccaneer); Red Beard retired 1971 (airsciences, RAF)",
+  "store": "Red Beard"
+ },
+ "rn_tsr2_s1|bl-755": {
+  "cleared_from": 1982,
+  "never": false,
+  "until": null,
+  "source": "https://en.wikipedia.org/wiki/BL755",
+  "status": "sourced",
+  "operator": "RN",
+  "quote": "used in combat by the Royal Navy and the RAF during the Falklands War",
+  "translation": "",
+  "note": "first dated RN use; an earlier adoption date was not found",
+  "store": "BL755"
+ },
+ "rn_tsr2_s1|aim-9": {
+  "cleared_from": 1982,
+  "never": false,
+  "until": null,
+  "source": "https://www.iwm.org.uk/history/cold-war-and-late-20th-century-conflict/the-falklands/how-sea-harriers-defied-the-odds-in-the-falklands-conflict",
+  "status": "ai_lead",
+  "operator": "RN",
+  "quote": "They had few AIM-9Gs and even fewer of the latest AIM-9Ls.",
+  "translation": "",
+  "note": "earliest dated RN use found; the Scimitar (1958-69) spec lists AIM-9, so adoption was probably earlier",
+  "store": "AIM-9G/L Sidewinder"
+ },
+ "rn_tsr2_s1|Sea Eagle": {
+  "cleared_from": 1987,
+  "never": false,
+  "until": null,
+  "source": "https://dunsfoldairfield.org/harrier-part-2-of-3",
+  "status": "sourced",
+  "operator": "RN",
+  "quote": "The Sea Eagle went into service in 1987.",
+  "translation": "",
+  "note": "a Navy League dossier says the Sea Harrier was wired for it from 1985",
+  "store": "Sea Eagle"
+ },
+ "rn_tsr2_s1|Matra 155 SNEB pod": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://en.wikipedia.org/wiki/2-inch_RP",
+  "status": "ai_lead",
+  "operator": "RN",
+  "quote": "The SNEB had not been cleared for carriage on ships",
+  "translation": "",
+  "note": "stock item; RN use is doubtful; replace with the 2-in RP pod",
+  "store": "Matra 155 SNEB pod"
+ },
+ "rn_tsr2_s1|agm-84": {
+  "cleared_from": null,
+  "never": true,
+  "until": null,
+  "source": "https://www.thinkdefence.co.uk/2022/11/harpoon-missile/",
+  "status": "sourced",
+  "operator": "RN",
+  "quote": "some RAF Nimrod MR.2 aircraft were fitted with air-launched Harpoon missiles",
+  "translation": "",
+  "note": "stock item; the RN had only submarine- and ship-launched Harpoon; air-launched Harpoon was RAF only",
+  "store": "AGM-84 Harpoon"
+ },
+ "raf_tsr2_gr2|as-30": {
+  "cleared_from": null,
+  "never": true,
+  "until": null,
+  "source": "https://forum.warthunder.com/t/british-aircraft-corporation-tsr-2-the-bomber-that-never-was/261396",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "the requirement for AS.30 was also eventually dropped",
+  "translation": "",
+  "store": "AS.30",
+  "note": "Planned from 1962, then dropped for Martel before the TSR-2 could enter service, as the RAF's AS.30 stocks (Canberra, from 1965) would have expired (forum citing TSR2 Britain's Lost Bomber; Wikipedia gives the same order). The game's only AS.30 store is the AS.30L (1988), which the RAF never had. No new option."
+ },
+ "raf_tsr2_gr2|agm-12": {
+  "cleared_from": null,
+  "never": true,
+  "until": null,
+  "source": "https://forum.warthunder.com/t/british-aircraft-corporation-tsr-2-the-bomber-that-never-was/261396",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "following an RAF decision that the Bullpup was not suitable for their needs",
+  "translation": "",
+  "store": "AGM-12B Bullpup",
+  "note": "Planned first, then dropped from the TSR-2 requirement in 1962 for AS.30, later Martel (forum citing TSR2 Britain's Lost Bomber; Wikipedia BAC TSR-2, citing Taylor 1963, gives the same order). Dropped before the aircraft flew, so no new option."
+ },
+ "raf_tsr2_gr2|2-in RP rocket pod (36-tube)": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://en.wikipedia.org/wiki/SNEB",
+  "status": "ai_lead",
+  "operator": "UK",
+  "quote": "",
+  "translation": "",
+  "note": "UK 2-in RP year not found (same as raf_tsr2_gr1)",
+  "store": "2-in RP rocket pod (36-tube)"
+ },
+ "raf_tsr2_gr2|Tychon": {
+  "cleared_from": null,
+  "never": true,
+  "until": null,
+  "source": "https://www.faaaa.asn.au/wp-content/uploads/2016/06/TSR-2-AEROplane-Sep-2018.pdf",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "",
+  "translation": "",
+  "note": "proposal only (same as raf_tsr2_gr1)",
+  "store": "Tychon"
+ },
+ "raf_tsr2_gr2|Martel AJ.168": {
+  "cleared_from": 1972,
+  "never": false,
+  "until": null,
+  "source": "https://en.wikipedia.org/wiki/Sea_Eagle_(missile)",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "entered service with the RAF in October 1972 and the Royal Navy one year later",
+  "translation": "",
+  "note": " (same as raf_tsr2_gr1)",
+  "store": "Martel AJ.168"
+ },
+ "raf_tsr2_gr2|we-177": {
+  "cleared_from": 1970,
+  "never": false,
+  "until": 1998,
+  "source": "https://airsciences.org.uk/aircraft-on-display-we177-a-and-b-free-fall-nuclear-weapons",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "finally the ‘C’ variant for the RAF in 1970",
+  "translation": "",
+  "note": "Wikipedia table says about 1980 (same as raf_tsr2_gr1)",
+  "store": "WE.177C"
+ },
+ "raf_tsr2_gr2|B43 (Project E)": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://www.faaaa.asn.au/wp-content/uploads/2016/06/TSR-2-AEROplane-Sep-2018.pdf",
+  "status": "ai_lead",
+  "operator": "RAF",
+  "quote": "",
+  "translation": "",
+  "note": "Project E dates not found (same as raf_tsr2_gr1)",
+  "store": "B43 (Project E)"
+ },
+ "raf_tsr2_gr2|bl-755": {
+  "cleared_from": 1973,
+  "never": false,
+  "until": null,
+  "source": "https://en.wikipedia.org/wiki/BL755",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "It entered service with the Royal Air Force (RAF) in 1973.",
+  "translation": "",
+  "note": " (same as raf_tsr2_gr1)",
+  "store": "BL755"
+ },
+ "raf_tsr2_gr2|gbu-16": {
+  "cleared_from": 1978,
+  "never": false,
+  "until": null,
+  "source": "https://collections.rafmuseum.org.uk/collection/object/object-47537",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "Date in use 1978-1995",
+  "translation": "",
+  "note": "first combat use 1982 (same as raf_tsr2_gr1)",
+  "store": "Paveway II (1,000 lb LGB)"
+ },
+ "raf_tsr2_gr2|Sea Eagle": {
+  "cleared_from": 1985,
+  "never": false,
+  "until": 2000,
+  "source": "https://en.wikipedia.org/wiki/Sea_Eagle_(missile)",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "In service 1985-present",
+  "translation": "",
+  "note": "withdrawn from UK service by 2000 (same as raf_tsr2_gr1)",
+  "store": "Sea Eagle"
+ },
+ "raf_tsr2_gr2|ALARM": {
+  "cleared_from": 1990,
+  "never": false,
+  "until": 2013,
+  "source": "https://en.wikipedia.org/wiki/ALARM",
+  "status": "sourced",
+  "operator": "RAF",
+  "quote": "In service 1990-2013",
+  "translation": "",
+  "note": " (same as raf_tsr2_gr1)",
+  "store": "ALARM"
+ },
+ "iriaf_tsr2_gr50|mk-83": {
+  "cleared_from": 1968,
+  "never": false,
+  "until": null,
+  "source": "http://www.iiaf.net/f4",
+  "status": "sourced",
+  "operator": "IIAF",
+  "quote": "The first batch of F-4Ds arrived in Iran on September 8, 1968",
+  "translation": "",
+  "note": "IIAF F-4 bomb loads on the same page (500 lb Snakeye, 750 lb and 1,000 lb GP); dated by the first F-4D delivery (same as iiaf_tsr2_gr50)",
+  "store": "Mk 83 (1,000 lb)"
+ },
+ "iriaf_tsr2_gr50|m-117": {
+  "cleared_from": 1968,
+  "never": false,
+  "until": null,
+  "source": "http://www.iiaf.net/f4",
+  "status": "sourced",
+  "operator": "IIAF",
+  "quote": "The first batch of F-4Ds arrived in Iran on September 8, 1968",
+  "translation": "",
+  "note": "IIAF F-4 bomb loads on the same page (500 lb Snakeye, 750 lb and 1,000 lb GP); dated by the first F-4D delivery (same as iiaf_tsr2_gr50)",
+  "store": "M117 (750 lb)"
+ },
+ "iriaf_tsr2_gr50|mk-82": {
+  "cleared_from": 1968,
+  "never": false,
+  "until": null,
+  "source": "http://www.iiaf.net/f4",
+  "status": "sourced",
+  "operator": "IIAF",
+  "quote": "The first batch of F-4Ds arrived in Iran on September 8, 1968",
+  "translation": "",
+  "note": "IIAF F-4 bomb loads on the same page (500 lb Snakeye, 750 lb and 1,000 lb GP); dated by the first F-4D delivery (same as iiaf_tsr2_gr50)",
+  "store": "Mk 82 (500 lb)"
+ },
+ "iriaf_tsr2_gr50|bl-755": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "http://www.iiaf.net/f4",
+  "status": "ai_lead",
+  "operator": "IIAF",
+  "quote": "",
+  "translation": "",
+  "note": "in stock before Sept 1980; purchase year not found (same as iiaf_tsr2_gr50)",
+  "store": "BL755"
+ },
+ "iriaf_tsr2_gr50|agm-45": {
+  "cleared_from": null,
+  "never": false,
+  "until": null,
+  "source": "https://www.xairforces.net/airforces.asp?id=50",
+  "status": "ai_lead",
+  "operator": "Iran",
+  "quote": "",
+  "translation": "",
+  "note": "outer pylon; unverified (same as iiaf_tsr2_gr50)",
+  "store": "AGM-45 Shrike"
+ }
+}

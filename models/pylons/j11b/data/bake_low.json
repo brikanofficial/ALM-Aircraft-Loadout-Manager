@@ -1,0 +1,13 @@
+{
+ "blend": "/home/claude/models/pyl_j11b/alm_pyl_j11b_w_low_work.blend",
+ "low": "ALM_PYL_J11B_W",
+ "raw": "/home/claude/models/pyl_j11b/textures_lp/raw",
+ "res": 2048,
+ "decals": [
+  "/home/claude/models/pyl_j11b/scripts",
+  "decals",
+  "build_all"
+ ],
+ "extrusion": 0.012,
+ "max_ray": 0.03
+}

@@ -1,0 +1,516 @@
+aircraft	nations	stores	years_filled	nation_later	nation_missing	not_on_sheets
+adf_ah-64e	Australia	6	0	2	6	0
+am_f104g	Italy	7	0	5	2	0
+am_f104s	Italy	9	0	5	3	0
+am_f104sasa	Italy	9	0	5	3	0
+am_tornado_adv	Italy	3	0	2	0	0
+am_tornado_ecr	Italy	6	0	2	2	0
+am_tornado_ids	Italy	8	0	4	1	0
+am_tornado_ids_95	Italy	11	0	5	1	0
+ara_a-4p	Argentina	4	0	3	1	0
+ara_a-4q	Argentina	5	0	4	1	0
+ara_dagger	Argentina	6	0	2	4	0
+ara_p-3b	Argentina	11	0	4	4	0
+ara_p-95	Argentina	3	0	0	3	0
+ara_pucara	Argentina	4	0	2	4	0
+ara_s-61d	Argentina	5	0	4	1	0
+ara_s-61d-4	Argentina	5	0	1	2	0
+ara_uh1	Argentina NewZealand	3	0	1	7	0
+arg_a-4p_new	Argentina	6	0	4	2	0
+arg_a-4q_new	Argentina	7	0	5	2	0
+aus_ec_665_had-e	Australia	5	0	0	2	2
+be_nh90	Belgium	3	0	3	0	0
+bel_a400m_airdroop-para	Belgium Luxemburg	3	0	0	0	3
+bre_m2kb	Brazil	5	0	2	1	2
+bre_m2kc_rdi	Brazil	5	0	2	1	2
+bw_ec_665_had-e	Germany	6	0	0	5	3
+ch_canberra	Chile	1	0	0	0	0
+ch_f-16	Chile	3	0	2	1	0
+ch_f-16_mlu	Chile	1	0	1	0	0
+ch_f-5e	Chile	7	0	6	1	0
+ch_mirage_v_pantera	Chile	8	0	8	3	0
+ch_mirage_vc	Chile	6	0	6	3	0
+ch_mirage_vfc	Chile	6	0	6	2	0
+ch_p-3a	Chile	8	0	5	1	0
+ch_p-3ach	Chile	9	0	5	2	0
+ch_sa-319	Chile France	1	0	2	0	0
+ch_shu_16b_albatros	Chile	5	0	1	3	0
+chi_hunter_fga71	Chile	5	0	3	2	0
+chi_hunter_t72	Chile	4	0	3	1	0
+de_nh90	Germany	4	0	2	1	0
+dk_mh-60r	Denmark	5	0	1	2	0
+eaf_m2kbm	Egypt	6	0	2	2	2
+eaf_m2kem	Egypt	6	0	2	2	2
+exp_rafale_b	Croatia Egypt Greece India Indonesia Qatar Serbia UAE	10	0	8	8	8
+exp_rafale_b_l	Croatia Egypt Greece India Indonesia Qatar Serbia UAE	13	0	17	13	9
+exp_rafale_c	Croatia Egypt Greece India Indonesia Qatar Serbia UAE	10	0	8	8	8
+exp_rafale_c_l	Croatia Egypt Greece India Indonesia Qatar Serbia UAE	13	0	17	13	9
+exp_rafale_m	India	10	0	1	1	8
+exp_rafale_m_l	India	13	0	2	1	9
+fab_c-95	Brazil	2	0	1	2	0
+fap_m2kdp	Peru	5	0	3	0	2
+fap_m2kp	Peru	5	0	3	0	2
+fi_mig-21bis	Finland	7	0	3	3	0
+fi_mig-21f	Finland	4	0	3	2	0
+fin_j35fs	Finland	3	0	2	1	0
+fr_a400m_airdroop-para	France	2	0	0	0	2
+fr_a400m_sf	France	3	0	0	0	3
+fr_alouette_ii	Belgium Brazil France Germany Philippines Portugal Spain Sweden Switzerland Turkey	4	0	14	24	0
+fr_alouette_iii	Argentina France Portugal Spain Switzerland	4	0	9	14	0
+fr_as-565_sa	France	1	0	0	1	0
+fr_as_332f	Brazil Chile France	4	0	2	10	0
+fr_as_532l	France	1	0	0	2	0
+fr_as_532l2	France Netherlands	1	0	1	3	0
+fr_as_532sc	Chile France	4	0	1	6	0
+fr_ec_665_had-e	France	5	0	0	4	2
+fr_ec_725	Brazil France Netherlands	7	0	3	15	1
+fr_f-8efn	France	4	0	2	0	2
+fr_f-8efn_early	France	3	0	1	0	2
+fr_f-8p	France	1	0	0	0	0
+fr_f1a	France Libya South_Africa	4	0	10	0	0
+fr_f1c	France Greece Jordan Kuwait South_Africa Spain	6	0	25	8	0
+fr_f1e	Ecuador France Iraq Jordan Libya Qatar Spain	6	0	30	9	0
+fr_h700	US	1	0	0	1	0
+fr_m2k-5f	France	4	0	0	0	4
+fr_m2kc_rdi	France	4	0	1	0	2
+fr_m2kc_rdm	France	6	0	1	0	2
+fr_m2kd	France	13	0	2	0	6
+fr_m2kd_rmv	France	10	0	2	0	6
+fr_mirage_iii	Argentina Australia France Switzerland	4	0	10	6	0
+fr_mq-9a	France	3	0	0	2	0
+fr_nh90	France	1	0	0	0	0
+fr_rafale_b	France	10	0	0	0	8
+fr_rafale_b_l	France	13	0	2	0	9
+fr_rafale_b_l_nuclear	France	5	0	0	0	4
+fr_rafale_c	France	10	0	0	0	8
+fr_rafale_c_l	France	13	0	2	0	9
+fr_rafale_m	France	10	0	0	0	8
+fr_rafale_m_l	France	13	0	2	0	9
+fr_rafale_m_l_nuclear	France	5	0	0	0	4
+fr_rafale_m_tanker	France	3	0	0	0	3
+fr_sa-319	Argentina France Grecee Greece	2	0	5	2	0
+fr_sa-321	France Iraq	3	0	0	3	1
+fr_sa-321g	France Iraq	3	0	0	3	1
+fr_sa_342_gazelle	France	4	0	0	0	3
+fr_super_etendard	Argentina France	5	0	5	3	0
+ger_a400m_airdroop-para	Germany	3	0	0	0	3
+ger_nh90	Germany	3	0	2	0	0
+gre_ab212	Greece	4	0	3	1	0
+gre_f-4e	Greece	10	0	4	4	0
+gre_f-84	Greece	7	0	0	0	0
+gre_hu_16b	Greece	6	0	1	4	0
+gre_m2k-5_bg	Greece	11	0	3	1	6
+gre_m2k-5_mk2	Greece	11	0	4	1	5
+gre_m2k-5_mk2_late	Greece	11	0	3	1	6
+gre_m2kbg	Greece	7	0	1	2	2
+gre_m2keg	Greece	7	0	1	2	2
+gre_rf-84	Greece	2	0	0	0	0
+hn_mh-60r	Greece	2	0	2	0	0
+iaf_f-4e_kurnass	Israel	13	0	7	4	0
+iaf_m2kh	India	7	0	2	2	2
+iaf_m2ki	India	9	0	2	3	4
+iaf_m2kth	India	8	0	2	2	3
+iaf_m2kti	India	9	0	2	3	4
+iaf_md500	Israel US	1	0	1	0	0
+idf_a-4h	Israel	10	0	7	2	0
+idn_a-4e	Indonesia	7	0	4	4	0
+iiaf_tsr2_gr50	Iran	8	0	2	4	0
+ind_a400m_airdroop-para	Indonesia	3	0	0	0	3
+ind_hunter_f56	India	4	0	4	0	0
+ind_hunter_t66	India	4	0	4	0	0
+iqaf_md500	Iraq US	2	0	2	3	0
+iriaf_ah-1j	Iran	5	0	1	6	0
+iriaf_f-14a	Iran	3	0	3	0	0
+iriaf_f-4d	Iran	13	0	6	3	0
+iriaf_f-4e	Iran	13	0	5	4	0
+iriaf_tsr2_gr50	Iran	7	0	2	3	0
+irina_sh-3d	Iran	2	0	2	0	0
+irq_hunter_fga59	Iraq	4	0	3	1	0
+irq_hunter_t69	Iraq	4	0	3	1	0
+ita_sh-101a	Italy	5	0	4	0	0
+ita_sh90	Italy	4	0	1	0	0
+jasdf_f-1	Japan	9	0	4	2	0
+jasdf_f-35b	Japan	9	0	5	5	0
+jasdf_f-4ej	Japan	10	0	8	2	0
+jasdf_t-2	Japan	5	0	2	2	0
+jmsdf_hss-2	Japan	3	0	2	0	0
+jmsdf_ps-1	Japan	4	0	2	0	0
+jmsdf_sh-60j	Japan	7	0	3	2	0
+jmsdf_sh-60k	Japan	9	0	2	4	0
+jor_hunter_fga73	Jordan	4	0	2	2	0
+jor_hunter_t66b	Jordan	4	0	2	2	0
+kaf_lightning_f53k	Kuwait	6	0	4	3	0
+kaloija_yak-38m1	Soviet	9	0	2	0	0
+kaz_a400m_airdroop-para	Kazakhstan	3	0	0	0	3
+kuw_hunter_fga57	Kuwait	4	0	2	2	0
+kuw_hunter_t67	Kuwait	4	0	2	2	0
+mal_a400m_airdroop-para	Malaysia	3	0	0	0	3
+mgp_ab212	Peru	3	0	1	2	0
+mgp_ash-3d	Peru	14	0	10	3	0
+mgp_canberra_mk56	Peru	1	0	0	0	0
+mgp_canberra_mk72	Peru	1	0	0	0	0
+mgp_mirage_5p	Peru	9	0	6	5	0
+mgp_mirage_5p4	Peru	10	0	6	5	0
+mm_ab212	Italy	5	0	1	1	0
+mm_ab212_91	Italy	2	0	0	0	0
+mm_ab47j	Italy	2	0	1	0	0
+mm_av-8b_plus	Italy	10	0	5	5	0
+mm_br1150	Italy	14	0	7	1	0
+mm_s-2f_tracker	Italy US	7	0	4	3	0
+mm_sh-3	Italy	11	0	3	1	0
+mm_sh-3_91	Italy	8	0	4	0	0
+mr_gripen_jas39a	Sweden	7	0	0	0	0
+mr_gripen_jas39c	Sweden	16	0	3	0	0
+mr_gripen_jas39e	Sweden	16	0	4	0	0
+mr_viggen_aj37	Sweden	7	0	4	0	0
+mr_viggen_ajs37	Sweden	10	0	4	0	0
+mr_viggen_ja37	Sweden	4	0	2	0	0
+ms_p1154	UK	8	0	2	3	0
+nl_nh90	Netherlands	3	0	0	1	0
+nl_nh90_tth	Netherlands	3	0	0	1	0
+ph_f-8h	Philippines	1	0	1	0	0
+pla_f-5	China North_Korea Pakistan	5	0	7	5	0
+pla_h-6a	China	2	0	0	0	0
+pla_h-6d	China	3	0	1	0	0
+pla_j-5	China	5	0	3	1	0
+pla_j-7c	China North_Korea	9	0	7	7	0
+pla_q-5	China Cuba Pakistan	4	0	7	5	0
+pla_q-5a	China	6	0	3	2	0
+pla_z-8	China North_Korea	2	0	3	3	0
+plaaf_h-6j	China	16	0	8	0	0
+plaaf_h-6k_early	China	10	0	2	0	0
+plaaf_h-6k_late	China	15	0	8	0	0
+plaaf_h-6n	China	15	0	7	0	0
+plaaf_j-10a	China	18	0	2	0	0
+plaaf_j-10c	China	19	0	4	0	0
+plaaf_j-11	China	5	0	5	2	0
+plaaf_j-11a	China	7	0	7	2	0
+plaaf_j-11b	China	4	0	1	1	0
+plaaf_j-11bg	China	8	0	2	1	0
+plaaf_j-11bgh	China	8	0	2	1	0
+plaaf_j-11bh	China	4	0	1	1	0
+plaaf_j-16	China	26	0	8	2	0
+plaaf_j-16d	China	5	0	0	1	0
+plaaf_j-7e	China	7	0	1	0	0
+plaaf_j-7ii	China	4	0	1	1	0
+plaaf_j-7iiia	China	5	0	1	0	0
+plaaf_j-8b	China	8	0	2	0	0
+plaaf_j-8e	China	6	0	2	0	0
+plaaf_j-8f	China	9	0	1	0	0
+plaaf_jz-8f	China	4	0	0	0	0
+plan_j-15dt	China	6	0	1	1	0
+plan_j-15t	China	24	0	6	2	0
+plan_j-35	China	6	0	1	1	0
+plan_ka-28	China	8	0	4	4	0
+plan_sh-5	China	5	0	3	1	0
+plan_y-8fq	China	5	0	4	0	0
+plan_y-9fq	China	5	0	5	0	0
+plan_z-18fa	China	3	0	3	0	0
+plan_z-20f	China	5	0	5	0	0
+plan_z-9c	China	3	0	1	0	0
+plan_z-9d	China	1	0	1	0	0
+plan_z-9f	China	2	0	1	0	0
+plan_z-9f_(2020)	China	2	0	2	0	0
+pol_mi2urn	Poland	3	0	1	1	0
+pol_mi4me	DDR Egypt Poland	2	0	3	0	0
+qeaf_m2k-5dda	Qatar	8	0	4	1	3
+qeaf_m2k-5dda_late	Qatar	8	0	3	1	4
+qeaf_m2k-5eda	Qatar	8	0	4	1	3
+qeaf_m2k-5eda_late	Qatar	8	0	3	1	4
+raac_ah_mk_1	UK	3	0	2	2	0
+raac_lynx_ah7	UK	2	0	1	2	0
+raaf_ap-3c	Australia	10	0	2	1	0
+raaf_ea-18g	Australia	4	0	3	1	0
+raaf_ea-18g_2026	Australia	3	0	1	2	0
+raaf_f-111c	Australia	7	0	1	3	0
+raaf_f-111c_aup	Australia	11	0	2	5	0
+raaf_f-35a	Australia	8	0	7	2	0
+raaf_f-35a_blk4	Australia	9	0	5	5	0
+raaf_fa-18a	Australia	14	0	7	4	0
+raaf_fa-18a_2011	Australia	15	0	9	3	0
+raaf_fa-18f	Australia	17	0	9	4	0
+raaf_n22	Australia Indonesia Philippines Thailand US	3	0	8	10	0
+raaf_p8	Australia	8	0	3	2	0
+raaf_searchmaster_b	Australia Indonesia US	4	0	5	8	0
+raaf_searchmaster_l	Australia Indonesia US	4	0	5	8	0
+raaf_tsr2_gr52	Australia	7	0	1	4	0
+raf_gr1	UK	4	0	1	0	0
+raf_gr3	UK	9	0	4	1	0
+raf_hunter_fga9	UK	4	0	2	0	0
+raf_hunter_t7	UK	4	0	2	0	0
+raf_lightning_f2a	UK	1	0	0	0	0
+raf_lightning_f6	UK	3	0	0	0	0
+raf_lightning_f6_dg	UK	3	0	0	0	0
+raf_scout_ah1	UK	2	0	2	0	0
+raf_tsr2_gr1	UK	10	0	5	0	0
+raf_tsr2_gr2	UK	10	0	5	0	0
+raf_victor	UK	1	0	0	0	0
+raf_vulcan	NewZealand UK	2	0	1	2	0
+ran_a-4au_new	Australia	16	0	5	9	0
+ran_a-4g	Australia NewZealand US	10	0	18	10	0
+ran_a-4g_new	Australia NewZealand	9	0	12	7	0
+ran_f-35b	Australia	8	0	5	3	0
+ran_f-35b_late	Australia	9	0	5	5	0
+ran_mh-60r	Australia	7	0	2	2	0
+ran_s-70b-2_seahawk	Australia	5	0	3	0	0
+ran_sea_lynx_3	Australia	5	0	2	1	0
+ran_uh-60m	Australia	1	0	1	0	0
+rcaf_cf-18	Canada	21	0	13	6	0
+rcaf_ch-124	Canada	10	0	5	1	0
+rcaf_ch-124a	Canada	9	0	5	0	0
+rcaf_cp-107_mk1	Canada	19	0	13	2	0
+rcaf_cp-107_mk1_early	Canada	19	0	13	2	0
+rcaf_cp-107_mk1_late	Canada	19	0	13	2	0
+rcaf_cp-107_mk2	Canada	19	0	13	2	0
+rcaf_cp-107_mk2_early	Canada	19	0	13	2	0
+rcaf_cp-107_mk2_late	Canada	19	0	13	2	0
+rcaf_cp-140_early	Canada	17	0	11	2	0
+rcaf_cp-140_late	Canada	23	0	13	6	0
+rcaf_cp-140a	Canada	2	0	4	0	0
+rcaf_ef-188b	Canada	8	0	6	2	0
+rcaf_ep-140b	Canada	7	0	4	3	0
+rn_canberra	Argentina Australia UK	1	0	0	0	0
+rn_frs1	UK	7	0	2	1	0
+rn_hunter_ga11	UK	3	0	2	0	0
+rn_hunter_t8	UK	4	0	2	0	0
+rn_lynx_has2	Argentina Denmark France Netherlands UK	7	0	17	9	0
+rn_merlin_hm1	UK	9	0	1	0	0
+rn_merlin_hm2	UK	5	0	1	0	0
+rn_nimrod_mr1	UK	4	0	3	0	0
+rn_nimrod_mr2	UK	6	0	3	2	0
+rn_sea_king_has5	UK	5	0	4	0	0
+rn_sea_king_has6	UK	5	0	0	0	0
+rn_sea_lynx_has3	UK	8	0	2	0	0
+rn_sea_lynx_mk8	UK	11	0	1	0	0
+rn_tsr2_s1	UK	7	0	3	0	0
+rn_wasp_has1	Brazil Indonesia Malaysia Netherlands NewZealand Philippines South_Africa UK	4	0	19	13	0
+rn_wessex_has3	UK	4	0	3	0	0
+rn_wessex_hu5	UK	3	0	2	2	0
+rnn_ah-12a	Netherlands	4	0	2	1	0
+rnn_sh-14b	Netherlands	5	0	3	0	0
+rnn_sh-14c	Netherlands	5	0	3	0	0
+rnzaf_a-4_kahu	NewZealand	9	0	6	3	0
+rnzaf_a-4gk	NewZealand	7	0	6	2	0
+rnzaf_a-4k	NewZealand	7	0	4	4	0
+rnzaf_p8	NewZealand	7	0	2	2	0
+rok_f15k	South_Korea	4	0	3	1	0
+rok_f35a	South_Korea	8	0	3	5	0
+rok_f4e	South_Korea	20	0	10	7	0
+rok_f5e	South_Korea	6	0	4	2	0
+rok_fa50	South_Korea	1	0	1	0	0
+rok_kf16	South_Korea	1	0	1	0	0
+rok_kf21	South_Korea	1	0	0	1	0
+rok_mh60	South_Korea	8	0	5	3	0
+rok_mk99	South_Korea	6	0	3	2	0
+rok_mk99_a	South_Korea	6	0	3	2	0
+rok_p-3c	South_Korea	17	0	9	4	0
+rsaf_lightning_f53	Saudi	6	0	6	1	0
+rsaf_tsr2_gr51	Saudi	9	0	2	5	0
+sin_hunter_fga74	Singapore	6	0	3	3	0
+sin_hunter_t75	Singapore	4	0	3	1	0
+sov_be12	Soviet Vietnam	3	0	3	0	0
+sov_be12n	Soviet	4	0	0	0	0
+sov_il102	Soviet	11	0	1	0	0
+sov_il28	Algeria China Czech DDR Egypt North_Korea Poland Soviet Vietnam	3	0	12	0	0
+sov_il28t	Indonesia Soviet	2	0	2	0	0
+sov_m4	Soviet	6	0	1	0	0
+sov_mi24d	Soviet	3	0	1	0	0
+sov_mi4m	Soviet	2	0	0	0	0
+sov_mi8tv	Soviet	2	0	1	0	0
+sov_mig19s	Bulgaria China Cuba Czech DDR Egypt Hungary Indonesia Iran Iraq North_Korea Pakistan Poland Romania Soviet Sudan Syria Vietnam	4	0	44	19	0
+sov_su25	Czech Soviet	11	0	4	5	0
+sov_su7bm	Czech Poland Soviet	7	0	9	2	1
+sov_su7bmk	Algeria Egypt India Iraq North_Korea Syria	6	0	29	8	0
+sov_su7um	Czech Poland Soviet	7	0	9	2	1
+sov_tu22b	Iraq Libya Soviet	4	0	7	0	0
+sov_tu22kd	Iraq Soviet	2	0	0	2	0
+sov_tu4	Soviet	3	0	0	0	0
+sov_tu4ks	Soviet	2	0	0	0	0
+sov_yak28p	Soviet	3	0	2	0	0
+sov_yak28pp	Soviet	2	0	0	0	0
+sp_ec_665_had-e	Spain	5	0	2	3	2
+spa_a400m_airdroop-para	Spain	3	0	0	0	3
+spa_ab212	Spain	3	0	3	0	0
+spa_ab212v1	Spain	3	0	3	0	0
+spa_ah-1g	Spain	3	0	2	3	0
+spa_av-8a	Spain	8	0	5	3	0
+spa_av-8b	Spain	10	0	7	2	0
+spa_av-8b_plus	Spain	12	0	7	1	0
+spa_ef2000	Spain	7	0	1	1	0
+spa_f-18a	Spain	16	0	8	4	0
+spa_f-18m	Spain	16	0	8	2	0
+spa_f-4c	Spain	17	0	8	5	0
+spa_f104g	Spain	5	0	3	2	0
+spa_f1c	Spain	11	0	6	0	0
+spa_f1e	Spain	12	0	6	1	0
+spa_md500	Spain	3	0	3	0	0
+spa_mirage_iii	Spain	16	0	6	5	0
+spa_p-3a	Spain	21	0	12	2	0
+spa_s-55	Spain	1	0	1	0	0
+spa_sh-3d	Spain	3	0	2	1	0
+spa_sh-3dv1	Spain	3	0	2	1	0
+spa_sh-60b	Spain	5	0	3	0	0
+spa_sh-60b_block1	Spain	7	0	5	0	0
+spa_sh-60bv1	Spain	5	0	3	0	0
+spa_sh-60bv1_block1	Spain	7	0	5	0	0
+sui_hunter_f58	Switzerland	7	0	3	3	0
+sui_hunter_t68	Switzerland	4	0	2	2	0
+swe_a32a	Sweden	34	0	14	0	0
+swe_j29f	Sweden	1	0	1	0	0
+swe_j32b	Sweden	1	0	2	0	0
+swe_j32e	Sweden	4	0	0	0	0
+swe_j35f	Sweden	4	0	2	0	0
+tur_a400m_airdroop-para	Turkey	3	0	0	0	3
+tw_m2k-5di	RoC	4	0	0	0	4
+tw_m2k-5ei	RoC	4	0	0	0	4
+uae_m2k-9	UAE	11	0	2	1	8
+uae_m2k-9_dad	UAE	11	0	2	1	8
+uae_m2k_dad	UAE	7	0	4	1	2
+uae_m2k_ead	UAE	7	0	4	1	2
+uae_m2k_rad	UAE	2	0	1	0	1
+uk_a400m_airdroop-para	UK	3	0	0	0	3
+ukr_m2k-5f	Ukraine	4	0	0	0	4
+usaf_b-52d	US	2	0	1	0	0
+usaf_b-52g	US	6	0	2	0	0
+usaf_b29a	US	4	0	1	0	0
+usaf_b47e	US	2	0	0	0	0
+usaf_c-130	Argentina Iran UK US	1	0	3	3	0
+usaf_f-15a	US	8	0	2	0	0
+usaf_f-15c	US	5	0	1	0	0
+usaf_f-4d	US	19	0	5	0	0
+usaf_f-4e	US	20	0	4	0	0
+usaf_f-5a	Greece Netherlands Norway Philippines South_Vietnam Spain Turkey US	7	0	24	28	0
+usaf_f-5e	Brazil Chile Indonesia Iran Jordan Malaysia Mexico Morocco RoC Saudi South_Korea Sudan Switzerland Thailand Tunisia US Vietnam	6	0	65	32	0
+usaf_f100d	US	6	0	4	0	0
+usmc_ah-1t	US	8	0	2	0	0
+usmc_ah-1w	US	4	0	1	0	0
+usmc_ah-1w_late	US	4	0	1	0	0
+usmc_ah-1z	US	7	0	3	0	3
+usmc_av-8a	US	11	0	4	0	0
+usmc_av-8b+	US	9	0	2	0	0
+usmc_f-35b	US	10	0	1	1	0
+usmc_f-35b_blk4	US	13	0	1	1	1
+usmc_uh-1y	US	2	0	1	0	0
+usn_a-3b	US	1	0	0	0	0
+usn_a-4e	US	9	0	3	0	0
+usn_a-4f	US	10	0	3	0	0
+usn_a-6e	US	17	0	1	0	0
+usn_a-7e	US	13	0	4	0	0
+usn_ad-5	South_Vietnam US	9	0	3	4	0
+usn_ad-5n	US	9	0	3	0	0
+usn_ad-5w	US	1	0	0	0	0
+usn_ad-6	South_Vietnam US	9	0	3	4	0
+usn_ad-7	US	9	0	3	0	0
+usn_ea-18g	US	3	0	0	0	0
+usn_ea-18g_2020	US	3	0	0	0	0
+usn_ea-6b	US	3	0	0	0	0
+usn_f-14a	US	8	0	2	0	0
+usn_f-14b	US	12	0	2	0	0
+usn_f-35c	US	10	0	0	2	0
+usn_f-35c_blk4	US	13	0	1	2	1
+usn_f-4j	US	15	0	3	0	0
+usn_f-8a	US	1	0	1	0	0
+usn_f-8b	US	1	0	1	0	0
+usn_f-8c	US	1	0	1	0	0
+usn_f-8d	US	1	0	1	0	0
+usn_f-8e	US	7	0	2	0	0
+usn_f-8h	US	6	0	2	0	0
+usn_f-8j	US	7	0	3	0	0
+usn_f-8k	US	7	0	3	0	0
+usn_f-8l	US	5	0	2	0	0
+usn_f11f-1	US	3	0	2	0	0
+usn_f2h-2	US	3	0	1	0	0
+usn_f2h-3	US	3	0	1	0	0
+usn_f2h-4	US	3	0	1	0	0
+usn_f3h-2	US	6	0	2	0	0
+usn_f4d-1	US	4	0	3	0	0
+usn_f9f-2	Argentina US	4	0	4	0	0
+usn_f9f-5	US	4	0	1	0	0
+usn_f9f-6	US	4	0	1	0	0
+usn_f9f-6p	US	1	0	0	0	0
+usn_f9f-8	US	5	0	2	0	0
+usn_f9f-8b	US	6	0	2	0	0
+usn_f9f-8p	US	1	0	0	0	0
+usn_f9f-8t	Argentina US	5	0	4	2	0
+usn_fa-18a	Australia Canada Spain US	16	0	31	22	0
+usn_fa-18a+	US	13	0	2	0	1
+usn_fa-18c(n)	US	13	0	1	0	1
+usn_fa-18d	US	12	0	1	0	1
+usn_fa-18e	US	16	0	2	0	0
+usn_fa-18e_blk3	US	17	0	1	2	1
+usn_fa-18f	US	16	0	2	0	0
+usn_fa-18f_blk3	US	17	0	1	2	1
+usn_fa-18f_blk3c	US	17	0	1	2	1
+usn_hh-60h	US	3	0	0	0	0
+usn_mh-60r	US	8	0	1	0	0
+usn_mh-60r_p2	US	6	0	1	0	0
+usn_mh-60s	US	2	0	1	0	0
+usn_p-2h	Argentina Australia Canada France Japan Netherlands Portugal US	6	0	10	0	0
+usn_p-3c	Australia Japan NewZealand Norway US	17	0	28	16	0
+usn_p-8a	US	8	0	1	0	0
+usn_qh-50c	US	2	0	1	0	0
+usn_qh-50d	Japan US	2	0	3	0	0
+usn_s-2e	Argentina US	8	0	8	3	0
+usn_s-3a	US	15	0	3	0	0
+usn_s-3b	US	15	0	3	0	0
+usn_sh-2f	US	10	0	2	0	0
+usn_sh-3h	Iran US	9	0	7	2	0
+usn_sh-60b	US	9	0	2	0	0
+usn_sh-60b_late	US	11	0	2	0	0
+usn_sh-60f	US	9	0	2	0	0
+usn_v-19a	US	8	0	2	0	0
+wp_il-38	Soviet	4	0	0	0	0
+wp_ka-25	Soviet	6	0	0	0	0
+wp_ka-27	Soviet	10	0	1	0	0
+wp_ka-29	Soviet	5	0	0	0	0
+wp_lim-6	DDR Poland	5	0	4	2	0
+wp_mi-14	DDR Poland Soviet	10	0	10	8	0
+wp_mig-17	Algeria Cuba Egypt Soviet Syria Vietnam	4	0	14	6	0
+wp_mig-17as	Cuba Soviet	5	0	3	1	0
+wp_mig-17f	Algeria Cuba Egypt Soviet Syria Vietnam	4	0	14	6	0
+wp_mig-21	Cuba DDR Egypt Poland South_Yemen Soviet Syria Vietnam	11	0	30	22	0
+wp_mig-21bis	Cuba North_Korea Poland South_Yemen Soviet Syria Vietnam	13	0	37	18	0
+wp_mig-21bis_lazur-m	DDR	8	0	4	3	0
+wp_mig-21bis_lazur-m_82	DDR	8	0	3	4	0
+wp_mig-21mf	Cuba DDR Egypt North_Korea Poland South_Yemen Syria Vietnam	8	0	42	19	0
+wp_mig-21pfm	Cuba DDR Egypt North_Korea Poland Soviet Syria Vietnam	12	0	37	22	0
+wp_mig-21sm	Soviet	12	0	0	0	0
+wp_mig-23a	Soviet	13	0	4	0	0
+wp_mig-23m	Soviet	13	0	3	0	0
+wp_mig-23mf	Cuba DDR Iraq Libya Soviet Syria	12	0	37	26	0
+wp_mig-23ml	Cuba DDR Iraq Soviet Syria	13	0	31	22	0
+wp_mig-23mla	DDR Libya Soviet	12	0	12	12	0
+wp_mig-23mld	Cuba DDR Soviet	12	0	14	11	0
+wp_mig-23ms	Cuba Iraq Libya Soviet Syria	8	0	25	9	0
+wp_mig-25bm	Soviet	1	0	0	0	0
+wp_mig-25p	Iraq Libya Soviet	2	0	4	0	0
+wp_mig-25pd	Soviet	4	0	2	0	0
+wp_mig-25pu	Soviet	1	0	0	0	0
+wp_mig-25rb	Iraq Libya Soviet	2	0	4	0	0
+wp_mig-27	Soviet	11	0	1	0	0
+wp_mig-28	Cuba Soviet	13	0	9	6	0
+wp_p-42	Soviet	5	0	0	0	0
+wp_su-15	Soviet	5	0	2	0	0
+wp_su-24a	Soviet	11	0	1	0	0
+wp_su-24km	Soviet	22	0	1	0	0
+wp_su-24m	Soviet	20	0	1	0	0
+wp_su-27	Soviet	4	0	1	0	0
+wp_su-27k	Soviet	7	0	3	0	0
+wp_su-27km	Soviet	12	0	2	0	0
+wp_su-27ku	Soviet	14	0	3	0	0
+wp_su-27kub	Soviet	6	0	2	1	0
+wp_su-27sm	Soviet	9	0	3	0	0
+wp_su-30m	Soviet	8	0	2	0	0
+wp_su-30mkk	China Soviet	8	0	6	4	0
+wp_su-30sm	Erusea Soviet	10	0	5	0	0
+wp_su-33	Soviet	6	0	3	0	1
+wp_su-35s	China Soviet	10	0	8	8	0
+wp_su-47k	Soviet	6	0	3	0	0
+wp_taifun	Soviet	16	0	2	0	0
+wp_taifun_ew	Soviet	5	0	1	0	0
+wp_tu-142m	Soviet	3	0	0	0	0
+wp_tu-16	Egypt Iraq Soviet	3	0	4	0	0
+wp_tu-16k	Soviet	3	0	1	0	0
+wp_tu-22m2	Soviet	3	0	1	0	0
+wp_yak-38	Soviet	9	0	0	0	0
+yns_su-33		6	0	0	0	1
