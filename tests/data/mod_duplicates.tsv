@@ -1,0 +1,9 @@
+# Mod stores hidden behind the same base-game weapon on the installed sheets:
+# aircraft<TAB>station<TAB>mod store<TAB>base-game store - found independently by a review script (same name, class, mass, counts).
+# 2026-12-13 (Brikan: use the Euromod Mk 46 Mod 5): the 331 usn_mk46_5_air / usn_mk46_mod5_air pairs that were listed here are no
+# longer hidden pairs - [Prefer] usn_mk46_mod5_air = usn_mk46_5_air ranks the Euromod copy first; its stations are in prefer_mk46_stations.tsv.
+# 2026-12-13 (Brikan: wp_aa-10d renamed R-27ET, the Su-27 mod's su_aa-10d already is): the mod-copy rule now hides it behind the base game's.
+# 2026-12-13 (Brikan's master-list review, 2.0.5): the 26 new names and 8 changed ones hide nothing new and release nothing - the two pairs below stay the only hidden ones. spa_aim-120c was left out of the names file: as 'AIM-120C-5' it would show twice with the Euromod usn_aim-120c5 on the spa_f-18a (W1S3, W1S4, W1S7, W1S8), a pair that is not hidden.
+# 2026-12-13 later (Brikan: 'AIM-120 is a United States designed weapon'): spa_aim-120c is now 'AIM-120C-5' and [Prefer] spa_aim-120c = usn_aim-120c5 hides it on the spa_f-18a W1S3, W1S4, W1S7, W1S8; no new hidden pair here.
+wp_su-27sm	W1S1	su_aa-10d	wp_aa-10d
+wp_su-27sm	W1S2	su_aa-10d	wp_aa-10d

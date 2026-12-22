@@ -1,0 +1,4 @@
+# Reviewed exceptions: stores one station may show under one name (store<TAB>store<TAB>why).
+# None: every station shows each name once. The AGM-114K pair usa_agm-114k (French Helicopter Package) / usa_agm-114k_hh (US Naval
+# Aviation) is no exception - [Prefer] usa_agm-114k = usa_agm-114k_hh in ui/store_names_alm.ini offers only the US Naval Aviation
+# copy where both are offered (HidingTests).
