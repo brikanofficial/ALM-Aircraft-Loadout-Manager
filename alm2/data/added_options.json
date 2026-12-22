@@ -1,0 +1,568 @@
+{
+ "about": "ALM 3.7.20c (FORMAT.md 17): stores a sourced research table clears for a sheet station, added by alm2/addopts.py (rule D) as ordinary options of that station. Rows in the format of research/charts (store, family = the store file, kind, count 1, rack, status, source, quote, note, ...), per aircraft and sheet station. AN/ALQ-167 (store usn_alq-167 of the US Naval Aviation mod): research review/fix3720/alq167/ALQ167_STATIONS.md and alq167_rows.json (2026-12-10), user: 'add it only where a source shows the station'; all 19 rows accepted by the coordinator with their statuses (sourced / inferred). usn_f-14b W2S2 is the stock option of the mod's Recon loadout (the row confirms it; rule D adds nothing there). 2026-12-10: usn_ea-6b W1S1 added from NARA photos (NAID 6369452 / 6369451), user: 'read them in the browser pane'.",
+ "aircraft": {
+  "usn_f-14a": {
+   "station_map": {
+    "W1S1": "Station 1 glove pylon, outer AIM-9 rail",
+    "W1S2": "Station 8 glove pylon, outer AIM-9 rail",
+    "W1S3": "Station 1, left glove pylon",
+    "W1S4": "Station 8, right glove pylon",
+    "W1S9": "Station 2, left nacelle (tank)",
+    "W1S10": "Station 7, right nacelle (tank)",
+    "W2S1": "Station 3, tunnel front left (port forward Phoenix pallet)",
+    "W2S2": "Station 6, tunnel front right (starboard forward Phoenix pallet)",
+    "W2S3": "Station 4, tunnel rear left",
+    "W2S4": "Station 5, tunnel rear right (TARPS station)",
+    "W1S5": "Station 3 Sparrow position",
+    "W1S6": "Station 6 Sparrow position",
+    "W1S7": "Station 4 Sparrow position",
+    "W1S8": "Station 5 Sparrow position"
+   },
+   "stations": {
+    "W2S2": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "weapons rail (Phoenix pallet) / ADU-703 / BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN fleet F-14A TARPS squadrons (Desert Storm 1991: VF-2 etc.; OSW 1997: VF-211)",
+       "status": "sourced",
+       "source": "https://www.defensemedianetwork.com/stories/gulf-war-20th-f-14-tomcat-in-combat",
+       "language": "en",
+       "quote": "an AN/ALQ-167 jamming pod under the starboard rail",
+       "translation": "",
+       "note": "Gulf War TARPS fit: ECA on port forward Phoenix rail (Stn 3), ALQ-167 starboard forward (Stn 6), TARPS Stn 5. Same station: Heatblur F-14 manual TARPS page; ANFT labelled VF-143 underside photo. F-14A carriage primary: VF-2 1991 command history (Desert Storm ALQ-167 lessons learned). Right side only. Pod per ANFT: 130 in long, 10 in dia, 30 in lugs, 236 lb (107 kg); game store usn_alq-167 is 200 kg.",
+       "source_kind": "secondary"
+      }
+     ]
+    },
+    "W2S1": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "weapons rail (Phoenix pallet) / ADU-703 / BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN F-14A/B/D (station table only)",
+       "status": "inferred",
+       "source": "http://anft.net/f-14/f14-detail-weaponstation.htm",
+       "language": "en",
+       "quote": "Weapons Rail/ADU-703/BRU-32, BRU-42, with Phoenix Fairing installed Any bombs, ECM & baggage pods",
+       "translation": "",
+       "note": "Stn 3 (tunnel front left): ANFT station table (built from NAVAIR 01-F14AAA-75) lists 'ECM & baggage pods' on tunnel stations 3-6; the ALQ-167 is the only F-14 ECM pod. No photo/text of an ALQ-167 on this station; documented TARPS fit used Stn 6 (ECA on 3, TARPS on 5).",
+       "source_kind": "secondary"
+      }
+     ]
+    },
+    "W2S3": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "weapons rail (Phoenix pallet) / ADU-703 / BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN F-14A/B/D (station table only)",
+       "status": "inferred",
+       "source": "http://anft.net/f-14/f14-detail-weaponstation.htm",
+       "language": "en",
+       "quote": "Weapons Rail/ADU-703/BRU-32, BRU-42 Any bombs, ECM & baggage pods",
+       "translation": "",
+       "note": "Stn 4 (tunnel rear left): ANFT station table (built from NAVAIR 01-F14AAA-75) lists 'ECM & baggage pods' on tunnel stations 3-6; the ALQ-167 is the only F-14 ECM pod. No photo/text of an ALQ-167 on this station; documented TARPS fit used Stn 6 (ECA on 3, TARPS on 5).",
+       "source_kind": "secondary"
+      }
+     ]
+    },
+    "W2S4": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "weapons rail (Phoenix pallet) / ADU-703 / BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN F-14A/B/D (station table only)",
+       "status": "inferred",
+       "source": "http://anft.net/f-14/f14-detail-weaponstation.htm",
+       "language": "en",
+       "quote": "Weapons Rail/ADU-703/BRU-32, BRU-42 Any bombs, ECM & baggage pods",
+       "translation": "",
+       "note": "Stn 5 (tunnel rear right, TARPS station): ANFT station table (built from NAVAIR 01-F14AAA-75) lists 'ECM & baggage pods' on tunnel stations 3-6; the ALQ-167 is the only F-14 ECM pod. No photo/text of an ALQ-167 on this station; documented TARPS fit used Stn 6 (ECA on 3, TARPS on 5).",
+       "source_kind": "secondary"
+      }
+     ]
+    }
+   }
+  },
+  "usn_f-14b": {
+   "station_map": {
+    "W1S1": "Station 1 glove pylon, outer AIM-9 rail",
+    "W1S2": "Station 8 glove pylon, outer AIM-9 rail",
+    "W1S3": "Station 1, left glove pylon",
+    "W1S4": "Station 8, right glove pylon",
+    "W1S9": "Station 2, left nacelle (tank)",
+    "W1S10": "Station 7, right nacelle (tank)",
+    "W2S1": "Station 3, tunnel front left (port forward Phoenix pallet)",
+    "W2S2": "Station 6, tunnel front right (starboard forward Phoenix pallet)",
+    "W2S3": "Station 4, tunnel rear left",
+    "W2S4": "Station 5, tunnel rear right (TARPS station)",
+    "W1S5": "Station 3 Sparrow position",
+    "W1S6": "Station 6 Sparrow position",
+    "W1S7": "Station 4 Sparrow position",
+    "W1S8": "Station 5 Sparrow position"
+   },
+   "stations": {
+    "W2S2": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "weapons rail (Phoenix pallet) / ADU-703 / BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN fleet F-14B TARPS squadrons (VF-102 OSW 1997; VF-143)",
+       "status": "sourced",
+       "source": "https://f14.manuals.heatblur.se/f14ab/systems/tarps.html",
+       "language": "en",
+       "quote": "the AN/ALQ-167 on the starboard forward Phoenix pallet",
+       "translation": "",
+       "note": "Confirms the existing ALM option (W2S2 = Phoenix Right Forward = Stn 6). TWZ caption of a DoD photo (VF-102 F-14B, OSW 1997): 'A US Navy F-14 carrying an AN/ALQ-167 pod'. ANFT labelled VF-143 photo shows the pod forward right, TARPS aft right, ECA forward left. Heatblur: BRU-32 adapter; dev Naquaii: mostly used with TARPS. Right side only. Pod per ANFT: 130 in long, 10 in dia, 30 in lugs, 236 lb (107 kg); game store usn_alq-167 is 200 kg.",
+       "source_kind": "secondary"
+      }
+     ]
+    },
+    "W2S1": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "weapons rail (Phoenix pallet) / ADU-703 / BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN F-14A/B/D (station table only)",
+       "status": "inferred",
+       "source": "http://anft.net/f-14/f14-detail-weaponstation.htm",
+       "language": "en",
+       "quote": "Weapons Rail/ADU-703/BRU-32, BRU-42, with Phoenix Fairing installed Any bombs, ECM & baggage pods",
+       "translation": "",
+       "note": "Stn 3 (tunnel front left): ANFT station table (built from NAVAIR 01-F14AAA-75) lists 'ECM & baggage pods' on tunnel stations 3-6; the ALQ-167 is the only F-14 ECM pod. No photo/text of an ALQ-167 on this station; documented TARPS fit used Stn 6 (ECA on 3, TARPS on 5).",
+       "source_kind": "secondary"
+      }
+     ]
+    },
+    "W2S3": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "weapons rail (Phoenix pallet) / ADU-703 / BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN F-14A/B/D (station table only)",
+       "status": "inferred",
+       "source": "http://anft.net/f-14/f14-detail-weaponstation.htm",
+       "language": "en",
+       "quote": "Weapons Rail/ADU-703/BRU-32, BRU-42 Any bombs, ECM & baggage pods",
+       "translation": "",
+       "note": "Stn 4 (tunnel rear left): ANFT station table (built from NAVAIR 01-F14AAA-75) lists 'ECM & baggage pods' on tunnel stations 3-6; the ALQ-167 is the only F-14 ECM pod. No photo/text of an ALQ-167 on this station; documented TARPS fit used Stn 6 (ECA on 3, TARPS on 5).",
+       "source_kind": "secondary"
+      }
+     ]
+    },
+    "W2S4": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "weapons rail (Phoenix pallet) / ADU-703 / BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN F-14A/B/D (station table only)",
+       "status": "inferred",
+       "source": "http://anft.net/f-14/f14-detail-weaponstation.htm",
+       "language": "en",
+       "quote": "Weapons Rail/ADU-703/BRU-32, BRU-42 Any bombs, ECM & baggage pods",
+       "translation": "",
+       "note": "Stn 5 (tunnel rear right, TARPS station): ANFT station table (built from NAVAIR 01-F14AAA-75) lists 'ECM & baggage pods' on tunnel stations 3-6; the ALQ-167 is the only F-14 ECM pod. No photo/text of an ALQ-167 on this station; documented TARPS fit used Stn 6 (ECA on 3, TARPS on 5).",
+       "source_kind": "secondary"
+      }
+     ]
+    }
+   }
+  },
+  "usn_a-6e": {
+   "station_map": {
+    "W1S1": "Station 1, left outboard wing",
+    "W1S2": "Station 2, left inboard wing",
+    "W1S3": "Station 3, fuselage centreline",
+    "W1S4": "Station 4, right inboard wing",
+    "W1S5": "Station 5, right outboard wing"
+   },
+   "stations": {
+    "W1S4": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "Aero 7A-3 (pylon rack, pod direct, no MER)",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USMC VMA(AW)-224, Sheikh Isa AB Bahrain, Desert Storm 1990-91",
+       "status": "sourced",
+       "source": "https://man.fas.org/dod-101/sys/ac/equip/an-alq-167.htm",
+       "language": "en",
+       "quote": "it's the blue pod on the inboard mount",
+       "translation": "",
+       "note": "FAS caption names only the inboard pylon; RIGHT wing read from the photo (camera ahead of the wing looking aft: bomb nose fuzes and pod radome nearest, stores converge aft; outer rack with MER at image-left = aircraft right). Chock '224'. A-6E ECM manual NAVAIR 01-85ADF-2-23 (Jul 1990) describes the ALQ-167 (quoted on key.aero forum). Left inboard W1S2 not evidenced; Heatblur's DCS A-6E also excludes station 2 (basis unknown).",
+       "source_kind": "secondary"
+      }
+     ]
+    },
+    "W1S5": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "Aero 7A-3 (pylon rack)",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USMC VMA(AW)-224 A-6E '502', hit by a SAM 17 Jan 1991",
+       "status": "inferred",
+       "source": "https://www.key.aero/forum/modern-military-aviation/missiles-and-munitions/78807-alq-167-and-alq-188-ecm-pods",
+       "language": "en",
+       "quote": "As can be seen the aircraft is carrying an AN/ALQ-167 ECM pod",
+       "translation": "",
+       "note": "Photo-read (front-right view, nose right): the pod hangs under the outer of the two right-wing pylons. Medium confidence.",
+       "source_kind": "secondary"
+      }
+     ]
+    }
+   }
+  },
+  "usn_fa-18a": {
+   "station_map": {
+    "W1S8": "Station 1, left wingtip",
+    "W1S9": "Station 9, right wingtip",
+    "W1S3": "Station 2, left outboard wing",
+    "W1S4": "Station 8, right outboard wing",
+    "W1S1": "Station 3, left inboard wing",
+    "W1S2": "Station 7, right inboard wing",
+    "W1S6": "Station 4, left nacelle",
+    "W1S7": "Station 6, right nacelle",
+    "W1S5": "Station 5, centreline"
+   },
+   "stations": {
+    "W1S3": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN Reserve adversary: VFA-204 F/A-18A BuNo 162859 (2017); VFC-12 ALQ-167 EW training 1996-97",
+       "status": "inferred",
+       "source": "https://www.key.aero/article/telemetry-distraction-and-qualification",
+       "language": "en",
+       "quote": "shown carrying a blue-coloured ALQ-167(V) electronic countermeasures jamming pod",
+       "translation": "",
+       "note": "Photo-read: left side view, pod on the LEFT OUTBOARD wing pylon (Stn 2; pylon at ~45% of gear-to-wingtip span, inboard Stn 3 would be ~15%). Carriage primary: VFC-12 command histories 1996 and 1997 (only fleet adversary unit with ALQ-167 EW training). SUU-63 pylon rack; pod has 30 in lugs.",
+       "source_kind": "secondary"
+      }
+     ]
+    },
+    "W1S4": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN Reserve adversary: VFA-204 F/A-18C BuNo 164687 (2019)",
+       "status": "inferred",
+       "source": "https://www.flickr.com/photos/samcom/49266718512",
+       "language": "en",
+       "quote": "Under the wing of a VFA-204 F/A-18C 164687",
+       "translation": "",
+       "note": "Right-side photo: pod on a RIGHT wing pylon, Stn 7 or 8 not resolvable; entered as the mirror of the photo-read Stn 2. 'Airborne Threat Simulation' sticker. C-model photo; same pylon on this sheet's type.",
+       "source_kind": "secondary"
+      }
+     ]
+    }
+   }
+  },
+  "usn_fa-18a+": {
+   "station_map": {
+    "W1S1": "Station 1, left wingtip",
+    "W1S9": "Station 2 side rail (composite rack)",
+    "W1S3": "Station 2, left outboard wing",
+    "W1S11": "Station 2 side rail (composite rack)",
+    "W1S15": "Station 3, left inboard wing",
+    "W1S7": "Station 4, left nacelle",
+    "W1S17": "Station 5, centreline",
+    "W1S8": "Station 6, right nacelle",
+    "W1S16": "Station 7, right inboard wing",
+    "W1S12": "Station 8 side rail (composite rack)",
+    "W1S4": "Station 8, right outboard wing",
+    "W1S10": "Station 8 side rail (composite rack)",
+    "W1S2": "Station 9, right wingtip"
+   },
+   "stations": {
+    "W1S3": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN Reserve adversary: VFA-204 F/A-18A BuNo 162859 (2017); VFC-12 ALQ-167 EW training 1996-97",
+       "status": "inferred",
+       "source": "https://www.key.aero/article/telemetry-distraction-and-qualification",
+       "language": "en",
+       "quote": "shown carrying a blue-coloured ALQ-167(V) electronic countermeasures jamming pod",
+       "translation": "",
+       "note": "Photo-read: left side view, pod on the LEFT OUTBOARD wing pylon (Stn 2; pylon at ~45% of gear-to-wingtip span, inboard Stn 3 would be ~15%). Carriage primary: VFC-12 command histories 1996 and 1997 (only fleet adversary unit with ALQ-167 EW training). SUU-63 pylon rack; pod has 30 in lugs.",
+       "source_kind": "secondary"
+      }
+     ]
+    },
+    "W1S4": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN Reserve adversary: VFA-204 F/A-18C BuNo 164687 (2019)",
+       "status": "inferred",
+       "source": "https://www.flickr.com/photos/samcom/49266718512",
+       "language": "en",
+       "quote": "Under the wing of a VFA-204 F/A-18C 164687",
+       "translation": "",
+       "note": "Right-side photo: pod on a RIGHT wing pylon, Stn 7 or 8 not resolvable; entered as the mirror of the photo-read Stn 2. 'Airborne Threat Simulation' sticker. C-model photo; same pylon on this sheet's type.",
+       "source_kind": "secondary"
+      }
+     ]
+    }
+   }
+  },
+  "usn_fa-18c(n)": {
+   "station_map": {
+    "W1S1": "Station 1, left wingtip",
+    "W1S2": "Station 9, right wingtip",
+    "W1S3": "Station 2, left outboard wing",
+    "W1S4": "Station 8, right outboard wing",
+    "W1S15": "Station 3, left inboard wing",
+    "W1S16": "Station 7, right inboard wing",
+    "W1S7": "Station 4, left nacelle",
+    "W1S8": "Station 6, right nacelle",
+    "W1S17": "Station 5, centreline"
+   },
+   "stations": {
+    "W1S3": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN Reserve adversary: VFA-204 F/A-18A BuNo 162859 (2017); VFC-12 ALQ-167 EW training 1996-97",
+       "status": "inferred",
+       "source": "https://www.key.aero/article/telemetry-distraction-and-qualification",
+       "language": "en",
+       "quote": "shown carrying a blue-coloured ALQ-167(V) electronic countermeasures jamming pod",
+       "translation": "",
+       "note": "Photo-read: left side view, pod on the LEFT OUTBOARD wing pylon (Stn 2; pylon at ~45% of gear-to-wingtip span, inboard Stn 3 would be ~15%). Carriage primary: VFC-12 command histories 1996 and 1997 (only fleet adversary unit with ALQ-167 EW training). SUU-63 pylon rack; pod has 30 in lugs. A-model photo; same pylon on this sheet's type.",
+       "source_kind": "secondary"
+      }
+     ]
+    },
+    "W1S4": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN Reserve adversary: VFA-204 F/A-18C BuNo 164687 (2019)",
+       "status": "inferred",
+       "source": "https://www.flickr.com/photos/samcom/49266718512",
+       "language": "en",
+       "quote": "Under the wing of a VFA-204 F/A-18C 164687",
+       "translation": "",
+       "note": "Right-side photo: pod on a RIGHT wing pylon, Stn 7 or 8 not resolvable; entered as the mirror of the photo-read Stn 2. 'Airborne Threat Simulation' sticker.",
+       "source_kind": "secondary"
+      }
+     ]
+    }
+   }
+  },
+  "usn_fa-18d": {
+   "station_map": {
+    "W1S1": "Station 1, left wingtip",
+    "W1S2": "Station 9, right wingtip",
+    "W1S9": "Station 2 side rail (composite rack)",
+    "W1S11": "Station 2 side rail (composite rack)",
+    "W1S3": "Station 2, left outboard wing",
+    "W1S4": "Station 8, right outboard wing",
+    "W1S15": "Station 3, left inboard wing",
+    "W1S16": "Station 7, right inboard wing",
+    "W1S7": "Station 4, left nacelle",
+    "W1S8": "Station 6, right nacelle",
+    "W1S17": "Station 5, centreline",
+    "W1S12": "Station 8 side rail (composite rack)",
+    "W1S10": "Station 8 side rail (composite rack)"
+   },
+   "stations": {
+    "W1S3": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN/USMC F/A-18D (type list only)",
+       "status": "inferred",
+       "source": "https://man.fas.org/dod-101/sys/ac/equip/an-alq-167.htm",
+       "language": "en",
+       "quote": "The ALQ-167 is flown on the following aircraft: A-6E, EA-6A, EA-6B, EP-3J, F-14A/B, F/A-18A-D",
+       "translation": "",
+       "note": "Type listed only (FAS; globalsecurity EC-24A page lists F/A-18A/D). Station by analogy with the F/A-18A (Stn 2, 2017 photo) and F/A-18C (right wing, 2019 photo); same SUU-63 wing pylons. Low confidence.",
+       "source_kind": "secondary"
+      }
+     ]
+    },
+    "W1S4": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "BRU-32",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN/USMC F/A-18D (type list only)",
+       "status": "inferred",
+       "source": "https://man.fas.org/dod-101/sys/ac/equip/an-alq-167.htm",
+       "language": "en",
+       "quote": "The ALQ-167 is flown on the following aircraft: A-6E, EA-6A, EA-6B, EP-3J, F-14A/B, F/A-18A-D",
+       "translation": "",
+       "note": "Type listed only (FAS; globalsecurity EC-24A page lists F/A-18A/D). Station by analogy with the F/A-18A (Stn 2, 2017 photo) and F/A-18C (right wing, 2019 photo); same SUU-63 wing pylons. Low confidence.",
+       "source_kind": "secondary"
+      }
+     ]
+    }
+   }
+  },
+  "rn_sea_lynx_has3": {
+   "station_map": {
+    "W1S1": "port weapon carrier, inner position",
+    "W1S5": "port weapon carrier, outer position (outer Sea Skua)",
+    "W1S2": "starboard weapon carrier, inner position",
+    "W1S6": "starboard weapon carrier, outer position (outer Sea Skua)",
+    "W1S7": "sonobuoys",
+    "W1S8": "sonobuoys",
+    "W1S9": "sonobuoys"
+   },
+   "stations": {
+    "W1S5": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) 'Yellow Veil' jammer pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "port weapon carrier, outer (Sea Skua) position",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "RN Lynx HAS.3/HAS.3GM ship's flights (815/829 NAS): Armilla patrol 1986/87-, Op Granby 1991",
+       "status": "inferred",
+       "source": "https://www.dstorm.eu/pages/en/gb/lynx.html",
+       "language": "en",
+       "quote": "",
+       "translation": "",
+       "note": "Photo-read, high confidence: XZ227 (HMS London, 1991) front views xz227_5.jpg/xz227_6.jpg show the Sandpiper FLIR on the port inner position and the pod outboard of it; XZ694 and XZ720 side views show the pod on the port carrier; starboard carriers of XZ696/ZD253 empty. Cordesman (CSIS): Lynx crews soon left the 'ALQ-167-V Yellow Veil' jammers off to carry four Sea Skuas, i.e. the pod took a missile position. Port inner (W1S1) possible when no FLIR fitted, not evidenced.",
+       "source_kind": "secondary"
+      }
+     ]
+    }
+   }
+  },
+  "usn_ea-6b": {
+   "station_map": {
+    "W1S1": "Station 1, left outboard wing",
+    "W1S2": "Station 2, left inboard wing",
+    "W1S3": "Station 3, fuselage centreline",
+    "W1S4": "Station 4, right inboard wing",
+    "W1S5": "Station 5, right outboard wing"
+   },
+   "stations": {
+    "W1S1": {
+     "cleared": [
+      {
+       "store": "AN/ALQ-167(V) ECM pod",
+       "family": "usn_alq-167",
+       "kind": "pod",
+       "count": 1,
+       "rack": "pylon rack (pod direct, no adapter)",
+       "mass_each_kg": null,
+       "rack_mass_kg": null,
+       "operator_scope": "USN VAQ-134 EA-6B '607', PMTC Point Mugu, 29 Sep 1982",
+       "status": "sourced",
+       "source": "https://catalog.archives.gov/id/6369452",
+       "language": "en",
+       "quote": "fitted with an ALQ-167 pod",
+       "translation": "",
+       "note": "NARA DoD photo 330-CFD-DN-SC-83-10468 (PH3 Kenneth Trent), read by the coordinator at full resolution: blue ALQ-167 on the LEFT OUTBOARD pylon (Stn 1), 300-gal tank on the left inboard (Stn 2). Close-up 330-CFD-DN-SC-83-10467 (NAID 6369451) shows the pod hung directly on the pylon rack. The caption says 'A-6B'; the aircraft is an EA-6B (four-seat cockpit, fin-tip pod; VAQ-134 flew EA-6Bs). Right side not evidenced.",
+       "source_kind": "primary"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

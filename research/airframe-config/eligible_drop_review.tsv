@@ -1,0 +1,853 @@
+aircraft	family	store	variant	workbook	page	class	nations	variant_operators	stations
+adf_ah-64e	agm-114	usa_agm-114b_zz	AGM-114B	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	AUS	USA	W1S1 W1S6 W1S3 W1S8 W1S4 W1S9 W1S2 W1S7
+am_f104g	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S2
+am_f104g	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	BRA GBR ISR KWT NZL USA	W1S1 W1S2
+am_f104g	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	CHL EGY FIN IRN JPN PRT THA USA YEM	W1S1 W1S2
+am_f104g	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S2
+am_f104g	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S2
+am_f104g	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	ESP GRC IRN SGP USA	W1S1 W1S2
+am_f104g	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S2
+am_f104g	as-34	am_as34_2	AS.34 Kormoran 2	Air-to-surface missiles	AS.34	operator list researched per nation	ITA	DEU	W1S7 W1S8
+am_f104s	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S3 W1S2
+am_f104s	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	BRA GBR ISR KWT NZL USA	W1S1 W1S3 W1S2
+am_f104s	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	CHL EGY FIN IRN JPN PRT THA USA YEM	W1S1 W1S3 W1S2
+am_f104s	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S3 W1S2
+am_f104s	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S3 W1S2
+am_f104s	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	ESP GRC IRN SGP USA	W1S1 W1S3 W1S2
+am_f104s	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S3 W1S2
+am_f104s	aim-7	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	ITA	USA	W1S3 W1S4
+am_f104s	aim-7	usn_aim-7e4	AIM-7E-4	Air-to-air missiles	AIM-7	operator list researched per nation	ITA	IRN USA	W1S3 W1S4
+am_f104s	aim-7	usn_aim-7f	AIM-7F	Air-to-air missiles	AIM-7	operator list researched per nation	ITA	CAN ESP GRC ISR JPN KOR KWT SAU TUR USA	W1S3 W1S4
+am_f104s	aim-7	usn_aim-7m	AIM-7M	Air-to-air missiles	AIM-7	operator list researched per nation	ITA	AUS CAN EGY GRC IRQ ISR JOR JPN KOR MYS SAU SGP TWN UKR USA	W1S3 W1S4
+am_f104s	as-34	am_as34_2	AS.34 Kormoran 2	Air-to-surface missiles	AS.34	operator list researched per nation	ITA	DEU	W1S7 W1S8
+am_f104sasa	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S3 W1S2
+am_f104sasa	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	BRA GBR ISR KWT NZL USA	W1S1 W1S3 W1S2
+am_f104sasa	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	CHL EGY FIN IRN JPN PRT THA USA YEM	W1S1 W1S3 W1S2
+am_f104sasa	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S3 W1S2
+am_f104sasa	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S3 W1S2
+am_f104sasa	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	ESP GRC IRN SGP USA	W1S1 W1S3 W1S2
+am_f104sasa	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S3 W1S2
+am_f104sasa	aim-7	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	ITA	USA	W1S3 W1S4
+am_f104sasa	aim-7	usn_aim-7e4	AIM-7E-4	Air-to-air missiles	AIM-7	operator list researched per nation	ITA	IRN USA	W1S3 W1S4
+am_f104sasa	aim-7	usn_aim-7f	AIM-7F	Air-to-air missiles	AIM-7	operator list researched per nation	ITA	CAN ESP GRC ISR JPN KOR KWT SAU TUR USA	W1S3 W1S4
+am_f104sasa	aim-7	usn_aim-7m	AIM-7M	Air-to-air missiles	AIM-7	operator list researched per nation	ITA	AUS CAN EGY GRC IRQ ISR JOR JPN KOR MYS SAU SGP TWN UKR USA	W1S3 W1S4
+am_tornado_adv	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S5 W1S7 W1S8 W1S6
+am_tornado_adv	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	BRA GBR ISR KWT NZL USA	W1S5 W1S7 W1S8 W1S6
+am_tornado_adv	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S5 W1S7 W1S8 W1S6
+am_tornado_adv	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S5 W1S7 W1S8 W1S6
+am_tornado_adv	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S5 W1S7 W1S8 W1S6
+am_tornado_ecr	agm-88	usn_agm-88a	AGM-88A	Air-to-surface missiles	AGM-88	nation listed for the family, variant not stated	ITA	USA	W1S9 W1S5 W1S4 W1S8
+am_tornado_ecr	as-34~2024	am_as34_2	AS.34 Kormoran 2	Air-to-surface missiles	AS.34	operator list researched per nation	ITA	DEU	W1S9 W1S8
+am_tornado_ecr	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S2
+am_tornado_ecr	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	BRA GBR ISR KWT NZL USA	W1S1 W1S2
+am_tornado_ecr	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S2
+am_tornado_ecr	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S2
+am_tornado_ecr	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S2
+am_tornado_ids	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S2
+am_tornado_ids	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	BRA GBR ISR KWT NZL USA	W1S1 W1S2
+am_tornado_ids	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S2
+am_tornado_ids	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S2
+am_tornado_ids	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S2
+am_tornado_ids_95	agm-88~1993	usn_agm-88a	AGM-88A	Air-to-surface missiles	AGM-88	nation listed for the family, variant not stated	ITA	USA	W1S9 W1S8
+am_tornado_ids_95	agm-88~1993	usn_agm-88b_blk3a	AGM-88B Block IIIA	Air-to-surface missiles	AGM-88	nation listed for the family, variant not stated	ITA	AUS USA	W1S9 W1S8
+am_tornado_ids_95	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S2
+am_tornado_ids_95	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	BRA GBR ISR KWT NZL USA	W1S1 W1S2
+am_tornado_ids_95	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S2
+am_tornado_ids_95	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S1 W1S2
+am_tornado_ids_95	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S2
+ara_a-4q	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	USA	W1S2 W1S4
+ara_a-4q	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	BRA GBR ISR KWT NZL USA	W1S2 W1S4
+ara_a-4q	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	USA	W1S2 W1S4
+ara_a-4q	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	USA	W1S2 W1S4
+ara_a-4q	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S2 W1S4
+ara_dagger	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	USA	W1S1 W1S2
+ara_dagger	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	USA	W1S1 W1S2
+ara_dagger	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	USA	W1S1 W1S2
+ara_dagger	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S2
+ara_p-3b	agm-84	usn_agm-84c	AGM-84C	Air-to-surface missiles	AGM-84	operator list researched per nation	ARG	USA	W2S4 W2S3 W2S9 W2S8 W2S2 W2S1
+ara_p-3b	agm-84	usn_agm-84d	AGM-84D	Air-to-surface missiles	AGM-84	operator list researched per nation	ARG	AUS EGY JPN KWT MYS NZL OMN SGP TWN USA	W2S4 W2S3 W2S9 W2S8 W2S2 W2S1
+ara_p-3b	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	USA	W2S4 W2S1
+ara_p-3b	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	BRA GBR ISR KWT NZL USA	W2S4 W2S1
+ara_p-3b	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	USA	W2S4 W2S1
+ara_p-3b	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	USA	W2S4 W2S1
+ara_p-3b	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W2S4 W2S1
+ara_p-3b	mk-46	usn_mk46_5_air	MK 46 M5	Torpedoes	MK 46	operator list researched per nation	ARG	ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	W2S4 W2S3 W2S10 W2S9 W1S3 W1S7 W1S1 W1S5 W1S4 W1S8 W1S2 W1S6 W2S8 W2S7 W2S2 W2S1
+ara_p-3b	mk-46	usn_mk46_mod5_air	MK 46 M5	Torpedoes	MK 46	operator list researched per nation	ARG	ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	W2S4 W2S3 W2S10 W2S9 W1S3 W1S7 W1S1 W1S5 W1S4 W1S8 W1S2 W1S6 W2S8 W2S7 W2S2 W2S1
+ara_s-61d-4	am-39	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	nation listed for the family, variant not stated	ARG	FRA GRC	W1S4
+arg_a-4q_new	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	USA	W1S1 W1S3
+arg_a-4q_new	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	BRA GBR ISR KWT NZL USA	W1S1 W1S3
+arg_a-4q_new	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	USA	W1S1 W1S3
+arg_a-4q_new	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	USA	W1S1 W1S3
+arg_a-4q_new	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	ARG	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S3
+aus_ec_665_had-e	agm-114	usa_agm-114b_zz	AGM-114B	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	AUS	USA	W1S3 W1S4
+aus_ec_665_had-e	agm-114	usa_agm-114l_mm	AGM-114L	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	AUS	ARE GBR IND ISR JPN KWT UKR USA	W1S3 W1S4
+be_nh90	mk-46	usn_mk46_air	MK 46 M2	Torpedoes	MK 46	operator list researched per nation	BEL	CAN CHL ESP GBR GRC IDN IRN ISR ITA JPN KOR MAR NLD NZL PAK PRT USA VEN	W1S1 W1S2
+bre_m2kb	r-550	fr_r550	R.550 Magic	Air-to-air missiles	R.550	operator list researched per nation	BRA	ARE ARG AUS ECU EGY ESP FRA GRC IND IRQ JOR KWT LBY MAR PAK PER QAT SAU ZAF	W1S1 W1S2
+bre_m2kb	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	BRA	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S4
+bre_m2kc_rdi	r-550	fr_r550	R.550 Magic	Air-to-air missiles	R.550	operator list researched per nation	BRA	ARE ARG AUS ECU EGY ESP FRA GRC IND IRQ JOR KWT LBY MAR PAK PER QAT SAU ZAF	W1S1 W1S2
+bre_m2kc_rdi	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	BRA	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S4
+bw_ec_665_had-e	agm-114	usa_agm-114b_zz	AGM-114B	Air-to-surface missiles	AGM-114	operator list researched per nation	DEU	USA	W1S3 W1S4
+bw_ec_665_had-e	agm-114	usa_agm-114k_hh	AGM-114K	Air-to-surface missiles	AGM-114	operator list researched per nation	DEU	AUS FRA GBR JPN NLD USA	W1S3 W1S4
+bw_ec_665_had-e	agm-114	usa_agm-114l_mm	AGM-114L	Air-to-surface missiles	AGM-114	operator list researched per nation	DEU	ARE GBR IND ISR JPN KWT UKR USA	W1S3 W1S4
+bw_ec_665_had-e	agm-114	usa_agm-114m_bf	AGM-114M	Air-to-surface missiles	AGM-114	operator list researched per nation	DEU	AUS ESP IRQ JPN USA	W1S3 W1S4
+bw_ec_665_had-e	agm-114	usa_agm-114r_mp	AGM-114R	Air-to-surface missiles	AGM-114	operator list researched per nation	DEU	AUS ESP KOR NLD THA USA	W1S3 W1S4
+bw_ec_665_had-e	agm-114	usa_agm-114r2_hob	AGM-114R2	Air-to-surface missiles	AGM-114	operator list researched per nation	DEU	AUS GBR USA	W1S3 W1S4
+ch_f-16	aim-120	usn_aim-120b	AIM-120B	Air-to-air missiles	AIM-120	operator list researched per nation	CHL	AUS ESP JPN KOR SWE USA	W1S1 W1S4 W1S5 W1S8 W1S7 W1S6 W1S3 W1S2
+ch_f-16	aim-120	usn_aim-120d	AIM-120D	Air-to-air missiles	AIM-120	operator list researched per nation	CHL	AUS BHR ESP GBR KOR KWT NOR SAU UKR USA	W1S1 W1S4 W1S5 W1S8 W1S7 W1S6 W1S3 W1S2
+ch_f-16	aim-120	usn_aim-120d3	AIM-120D3	Air-to-air missiles	AIM-120	operator list researched per nation	CHL	AUS USA	W1S1 W1S4 W1S5 W1S8 W1S7 W1S6 W1S3 W1S2
+ch_f-16	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_f-16	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	BRA GBR ISR KWT NZL USA	W1S1 W1S2
+ch_f-16	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_f-16	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_f-16	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	ARE ARG AUS BHR CAN DEU DNK EGY ESP GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR NZL OMN PAK SAU SWE USA VEN	W1S1 W1S2
+ch_f-16	gbu-31	usn_gbu-31v4	GBU-31(V)4	Bombs	GBU-31	operator list incomplete (bombs, charges)	CHL	AUS USA	W1S5 W1S6
+ch_f-16	agm-65~2006	usn_agm-65b	AGM-65B	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CHL	CHE GRC ISR NZL SAU USA	W1S5 W1S6
+ch_f-16	agm-65~2006	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CHL	KOR SAU USA	W1S5 W1S6
+ch_f-16	mk-84~2006	usn_mk-84	MK 84	Bombs	MK 84	operator list incomplete (bombs, charges)	CHL	ARE ARG AUS CAN ESP FRA GRC IND JPN NLD PRT RVN USA	W1S5 W1S8 W1S7 W1S6
+ch_f-16_mlu	aim-120	usn_aim-120b	AIM-120B	Air-to-air missiles	AIM-120	operator list researched per nation	CHL	AUS ESP JPN KOR SWE USA	W1S1 W1S4 W1S5 W1S6 W1S3 W1S2
+ch_f-16_mlu	aim-120	usn_aim-120d	AIM-120D	Air-to-air missiles	AIM-120	operator list researched per nation	CHL	AUS BHR ESP GBR KOR KWT NOR SAU UKR USA	W1S1 W1S4 W1S5 W1S6 W1S3 W1S2
+ch_f-16_mlu	aim-120	usn_aim-120d3	AIM-120D3	Air-to-air missiles	AIM-120	operator list researched per nation	CHL	AUS USA	W1S1 W1S4 W1S5 W1S6 W1S3 W1S2
+ch_f-16_mlu	aim-9~2006	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_f-16_mlu	aim-9~2006	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	BRA GBR ISR KWT NZL USA	W1S1 W1S2
+ch_f-16_mlu	aim-9~2006	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_f-16_mlu	aim-9~2006	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_f-16_mlu	aim-9~2006	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	ARE ARG AUS BHR CAN DEU DNK EGY ESP GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR NZL OMN PAK SAU SWE USA VEN	W1S1 W1S2
+ch_f-16_mlu	aim-9~2006	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S2
+ch_f-16_mlu	agm-65~2006	usn_agm-65b	AGM-65B	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CHL	CHE GRC ISR NZL SAU USA	W1S5 W1S6
+ch_f-16_mlu	agm-65~2006	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CHL	KOR SAU USA	W1S5 W1S6
+ch_f-16_mlu	mk-84~2006	usn_mk-84	MK 84	Bombs	MK 84	operator list incomplete (bombs, charges)	CHL	ARE ARG AUS CAN ESP FRA GRC IND JPN NLD PRT RVN USA	W1S5 W1S6
+ch_f-5e	aim-9~1973	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_f-5e	aim-9~1973	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	BRA GBR ISR KWT NZL USA	W1S1 W1S2
+ch_f-5e	aim-9~1973	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_f-5e	aim-9~1973	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_f-5e	aim-9~1973	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	ARE ARG AUS BHR CAN DEU DNK EGY ESP GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR NZL OMN PAK SAU SWE USA VEN	W1S1 W1S2
+ch_f-5e	aim-9~1973	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	ESP GRC IRN SGP USA	W1S1 W1S2
+ch_f-5e	aim-9~1973	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S2
+ch_f-5e	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CHL	KOR SAU USA	W1S3 W1S4
+ch_f-5e	mk-84~1973	usn_mk-84	MK 84	Bombs	MK 84	operator list incomplete (bombs, charges)	CHL	ARE ARG AUS CAN ESP FRA GRC IND JPN NLD PRT RVN USA	W1S7
+ch_mirage_v_pantera	aim-9~1988	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_mirage_v_pantera	aim-9~1988	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	BRA GBR ISR KWT NZL USA	W1S1 W1S2
+ch_mirage_v_pantera	aim-9~1988	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_mirage_v_pantera	aim-9~1988	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_mirage_v_pantera	aim-9~1988	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	ARE ARG AUS BHR CAN DEU DNK EGY ESP GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR NZL OMN PAK SAU SWE USA VEN	W1S1 W1S2
+ch_mirage_v_pantera	aim-9~1988	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S2
+ch_mirage_vc	aim-9~1995	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_mirage_vc	aim-9~1995	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	BRA GBR ISR KWT NZL USA	W1S1 W1S2
+ch_mirage_vc	aim-9~1995	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_mirage_vc	aim-9~1995	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_mirage_vc	aim-9~1995	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	ARE ARG AUS BHR CAN DEU DNK EGY ESP GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR NZL OMN PAK SAU SWE USA VEN	W1S1 W1S2
+ch_mirage_vc	aim-9~1995	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S2
+ch_mirage_vfc	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_mirage_vfc	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	BRA GBR ISR KWT NZL USA	W1S1 W1S2
+ch_mirage_vfc	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_mirage_vfc	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S2
+ch_mirage_vfc	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	ARE ARG AUS BHR CAN DEU DNK EGY ESP GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR NZL OMN PAK SAU SWE USA VEN	W1S1 W1S2
+ch_mirage_vfc	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S2
+ch_p-3ach	agm-84	usn_agm-84a	AGM-84A	Air-to-surface missiles	AGM-84	nation listed for the family, variant not stated	CHL	AUS ESP GBR PAK THA USA	W2S4 W2S3 W2S2 W2S1
+ch_p-3ach	agm-84	usn_agm-84c	AGM-84C	Air-to-surface missiles	AGM-84	nation listed for the family, variant not stated	CHL	USA	W2S4 W2S3 W2S2 W2S1
+chi_hunter_fga71	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S4
+chi_hunter_fga71	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	BRA GBR ISR KWT NZL USA	W1S1 W1S4
+chi_hunter_fga71	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S4
+chi_hunter_fga71	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	USA	W1S1 W1S4
+chi_hunter_fga71	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	ARE ARG AUS BHR CAN DEU DNK EGY ESP GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR NZL OMN PAK SAU SWE USA VEN	W1S1 W1S4
+chi_hunter_fga71	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	CHL	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S4
+eaf_m2kbm	am-39~2000	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	nation listed for the family, variant not stated	EGY	FRA GRC	W1S5
+eaf_m2kem	am-39~2000	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	nation listed for the family, variant not stated	EGY	FRA GRC	W1S5
+exp_rafale_b_l	gbu-12~2015	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	HRV EGY GRC IND IDN QAT SRB ARE	AUS CHL JPN KOR USA	W1S5 W1S6
+exp_rafale_b_l	gbu-16	usn_gbu-16	GBU-16/B	Bombs	GBU-16	operator list incomplete (bombs, charges)	HRV EGY GRC IND IDN QAT SRB ARE	AUS CAN ESP ITA NZL USA	W1S5 W1S6
+exp_rafale_c_l	gbu-12~2015	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	HRV EGY GRC IND IDN QAT SRB ARE	AUS CHL JPN KOR USA	W1S5 W1S6
+exp_rafale_c_l	gbu-16	usn_gbu-16	GBU-16/B	Bombs	GBU-16	operator list incomplete (bombs, charges)	HRV EGY GRC IND IDN QAT SRB ARE	AUS CAN ESP ITA NZL USA	W1S5 W1S6
+exp_rafale_m	am-39	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	operator list researched per nation	IND	FRA GRC	W1S11
+exp_rafale_m_l	gbu-12~2028	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	IND	AUS CHL JPN KOR USA	W1S5 W1S6
+exp_rafale_m_l	gbu-16	usn_gbu-16	GBU-16/B	Bombs	GBU-16	operator list incomplete (bombs, charges)	IND	AUS CAN ESP ITA NZL USA	W1S5 W1S6
+exp_rafale_m_l	mk-82~1970	usn_mk-82	MK 82	Bombs	MK 82	operator list incomplete (bombs, charges)	IND	ARE ARG AUS BRA CAN CHE CHL ESP FRA GBR GRC IDN IRN ISR ITA JOR JPN KOR MAR MEX MYS NLD NOR NZL PER PHL PRT QAT RVN SAU SDN THA TUN TUR TWN USA VNM	W1S5 W1S6
+exp_rafale_m_l	mk-82~1970	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	IND	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S5 W1S6
+exp_rafale_m_l	mk-83~1970	usn_mk-83	MK 83	Bombs	MK 83	operator list incomplete (bombs, charges)	IND	ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	W1S5 W1S6
+exp_rafale_m_l	am-39	fr_am-39	AM-39 B1	Air-to-surface missiles	AM-39	operator list researched per nation	IND	ARE ARG EGY FRA QAT	W1S11
+fap_m2kdp	super-530~2000	fr_super-530f	Super 530F	Air-to-air missiles	Super 530F	operator list researched per nation	PER	ECU ESP FRA IRQ JOR KWT QAT	W1S3 W1S4
+fap_m2kp	super-530~2000	fr_super-530f	Super 530F	Air-to-air missiles	Super 530F	operator list researched per nation	PER	ECU ESP FRA IRQ JOR KWT QAT	W1S3 W1S4
+fi_mig-21bis	aa-8	wp_aa-8a	R-60	Air-to-air missiles	R-60	operator list researched per nation	FIN	DDR HUN IND IRQ SUN SYR VNM YMD YUG	W1S1 W1S3 W1S4 W1S2
+fin_j35fs	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	FIN	USA	W1S1 W1S3 W1S4 W1S2
+fin_j35fs	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	FIN	BRA GBR ISR KWT NZL USA	W1S1 W1S3 W1S4 W1S2
+fin_j35fs	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	FIN	USA	W1S1 W1S3 W1S4 W1S2
+fin_j35fs	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	FIN	USA	W1S1 W1S3 W1S4 W1S2
+fin_j35fs	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	operator list researched per nation	FIN	ARE ARG AUS BHR CAN DEU DNK EGY ESP GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR NZL OMN PAK SAU SWE USA VEN	W1S1 W1S3 W1S4 W1S2
+fr_as-565_sa	a-244	mm_a244_air	A.244	Torpedoes	A.244	operator list researched per nation	FRA	ARG IND ITA PER	W1S1 W1S2
+fr_as-565_sa	a-244	mm_a244s_air	A.244/S	Torpedoes	A.244	operator list researched per nation	FRA	ARG CHN COL ECU IDN LBY NGA VEN	W1S1 W1S2
+fr_ec_665_had-e	agm-114	usa_agm-114b_zz	AGM-114B	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	FRA	USA	W1S3 W1S4
+fr_ec_665_had-e	agm-114	usa_agm-114l_mm	AGM-114L	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	FRA	ARE GBR IND ISR JPN KWT UKR USA	W1S3 W1S4
+fr_ec_665_had-e	agm-114	usa_agm-114m_bf	AGM-114M	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	FRA	AUS ESP IRQ JPN USA	W1S3 W1S4
+fr_ec_665_had-e	agm-114	usa_agm-114r_mp	AGM-114R	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	FRA	AUS ESP KOR NLD THA USA	W1S3 W1S4
+fr_ec_665_had-e	agm-114	usa_agm-114r2_hob	AGM-114R2	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	FRA	AUS GBR USA	W1S3 W1S4
+fr_ec_725	agm-114	usa_agm-114b_zz	AGM-114B	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	BRA FRA NLD	USA	W1S1 W1S2
+fr_ec_725	agm-114	usa_agm-114l_mm	AGM-114L	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	BRA FRA NLD	ARE GBR IND ISR JPN KWT UKR USA	W1S1 W1S2
+fr_ec_725	agm-114	usa_agm-114m_bf	AGM-114M	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	BRA FRA NLD	AUS ESP IRQ JPN USA	W1S1 W1S2
+fr_ec_725	agm-114	usa_agm-114r2_hob	AGM-114R2	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	BRA FRA NLD	AUS GBR USA	W1S1 W1S2
+fr_f-8efn	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	FRA	USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	FRA	BRA GBR ISR KWT NZL USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	FRA	USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	FRA	USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	operator list researched per nation	FRA	ARE ARG AUS BHR CAN DEU DNK EGY ESP GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR NZL OMN PAK SAU SWE USA VEN	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	FRA	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	FRA	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn_early	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	FRA	USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn_early	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	FRA	BRA GBR ISR KWT NZL USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn_early	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	FRA	USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn_early	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	FRA	USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn_early	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	operator list researched per nation	FRA	ARE ARG AUS BHR CAN DEU DNK EGY ESP GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR NZL OMN PAK SAU SWE USA VEN	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn_early	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	FRA	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn_early	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	FRA	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S2 W1S6 W1S1 W1S5
+fr_h700	am-39	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	operator list researched per nation	USA	FRA GRC	W1S1 W1S2
+fr_m2kc_rdm	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	FRA	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S4
+fr_m2kd	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	FRA	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S9 W1S6 W1S8 W1S4
+fr_m2kd	gbu-12~1993	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	FRA	AUS CHL JPN KOR USA	W1S3 W1S5 W1S6 W1S4
+fr_m2kd	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	FRA	AUS CHL JPN KOR USA	W1S9 W1S8
+fr_m2kd_rmv	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	FRA	AUS CHL JPN KOR USA	W1S3 W1S9 W1S7 W1S10 W1S8 W1S4
+fr_m2kd_rmv	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	FRA	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S9 W1S8 W1S4
+fr_m2kd_rmv	mk-82~1993	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	FRA	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S7 W1S6
+fr_m2kd_rmv	gbu-12~1993	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	FRA	AUS CHL JPN KOR USA	W1S5 W1S6
+fr_mirage_iii	aim-9~1965	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ARG AUS FRA CHE	USA	W1S1 W1S5
+fr_mirage_iii	aim-9~1965	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ARG AUS FRA CHE	BRA GBR ISR KWT NZL USA	W1S1 W1S5
+fr_mirage_iii	aim-9~1965	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ARG AUS FRA CHE	USA	W1S1 W1S5
+fr_mirage_iii	aim-9~1965	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ARG AUS FRA CHE	USA	W1S1 W1S5
+fr_mq-9a	agm-114	usa_agm-114b_zz	AGM-114B	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	FRA	USA	W1S1 W1S2
+fr_mq-9a	agm-114	usa_agm-114l_mm	AGM-114L	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	FRA	ARE GBR IND ISR JPN KWT UKR USA	W1S1 W1S2
+fr_mq-9a	agm-114	usa_agm-114m_bf	AGM-114M	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	FRA	AUS ESP IRQ JPN USA	W1S1 W1S2
+fr_mq-9a	agm-114	usa_agm-114r_mp	AGM-114R	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	FRA	AUS ESP KOR NLD THA USA	W1S1 W1S2
+fr_mq-9a	agm-114	usa_agm-114r2_hob	AGM-114R2	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	FRA	AUS GBR USA	W1S1 W1S2
+fr_rafale_b_l	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	FRA	AUS CHL JPN KOR USA	W1S5 W1S6
+fr_rafale_b_l	gbu-16	usn_gbu-16	GBU-16/B	Bombs	GBU-16	operator list incomplete (bombs, charges)	FRA	AUS CAN ESP ITA NZL USA	W1S5 W1S6
+fr_rafale_b_l	mk-82~1977	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	FRA	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S5 W1S6
+fr_rafale_b_l	mk-83~1977	usn_mk-83	MK 83	Bombs	MK 83	operator list incomplete (bombs, charges)	FRA	ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	W1S5 W1S6
+fr_rafale_c_l	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	FRA	AUS CHL JPN KOR USA	W1S5 W1S6
+fr_rafale_c_l	gbu-16	usn_gbu-16	GBU-16/B	Bombs	GBU-16	operator list incomplete (bombs, charges)	FRA	AUS CAN ESP ITA NZL USA	W1S5 W1S6
+fr_rafale_c_l	mk-82~1977	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	FRA	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S5 W1S6
+fr_rafale_c_l	mk-83~1977	usn_mk-83	MK 83	Bombs	MK 83	operator list incomplete (bombs, charges)	FRA	ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	W1S5 W1S6
+fr_rafale_m_l	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	FRA	AUS CHL JPN KOR USA	W1S5 W1S6
+fr_rafale_m_l	gbu-16	usn_gbu-16	GBU-16/B	Bombs	GBU-16	operator list incomplete (bombs, charges)	FRA	AUS CAN ESP ITA NZL USA	W1S5 W1S6
+fr_rafale_m_l	mk-82~1977	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	FRA	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S5 W1S6
+fr_rafale_m_l	mk-83~1977	usn_mk-83	MK 83	Bombs	MK 83	operator list incomplete (bombs, charges)	FRA	ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	W1S5 W1S6
+fr_sa-321	mk-46	usn_mk46_5_air	MK 46 M5	Torpedoes	MK 46	operator list researched per nation	FRA IRQ	ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	W1S1 W1S2
+fr_sa-321	mk-46	usn_mk46_mod5_air	MK 46 M5	Torpedoes	MK 46	operator list researched per nation	FRA IRQ	ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	W1S1 W1S2
+fr_sa-321g	mk-46	usn_mk46_5_air	MK 46 M5	Torpedoes	MK 46	operator list researched per nation	FRA IRQ	ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	W1S1 W1S2
+fr_sa-321g	mk-46	usn_mk46_mod5_air	MK 46 M5	Torpedoes	MK 46	operator list researched per nation	FRA IRQ	ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	W1S1 W1S2
+gre_ab212	mk-54:torpedo	usn_mk54_2_air	MK 54 M2	Torpedoes	MK 54	operator list researched per nation	GRC	AUS USA	W1S1 W1S2
+gre_f-4e	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	GRC	CHL EGY FIN IRN JPN PRT THA USA YEM	W1S10 W1S12 W1S13 W1S11
+gre_f-4e	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	GRC	KOR SAU USA	W1S3 W1S4
+gre_f-4e	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	GRC	CHL ESP ITA JPN USA	W1S3 W1S4
+gre_f-4e	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	GRC	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S5 W1S4
+gre_f-4e	aim-9~1972	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	GRC	USA	W1S3 W1S4
+gre_f-4e	aim-9~1972	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	GRC	BRA GBR ISR KWT NZL USA	W1S3 W1S4
+gre_f-4e	aim-9~1972	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	GRC	CHL EGY FIN IRN JPN PRT THA USA YEM	W1S3 W1S4
+gre_f-4e	aim-9~1972	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	GRC	USA	W1S3 W1S4
+gre_f-4e	aim-9~1972	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	GRC	USA	W1S3 W1S4
+gre_f-4e	aim-9~1972	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	GRC	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S3 W1S4
+gre_f-4e	gbu-12~2002	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	GRC	AUS CHL JPN KOR USA	W1S3 W1S4
+gre_f-4e	m-117~1967	usaf_m117	M117	Bombs	M117	operator list incomplete (bombs, charges)	GRC	AUS BRA CAN CHE CHL IDN IRN ISR JOR JPN KOR MAR MEX MYS PAK SAU SDN THA TUN TWN USA VNM	W1S3 W1S5 W1S4
+gre_f-4e	aim-7	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	GRC	USA	W1S8 W1S6 W1S7 W1S9
+gre_f-4e	aim-7	usn_aim-7e2	AIM-7E-2	Air-to-air missiles	AIM-7	operator list researched per nation	GRC	GBR IRN USA	W1S8 W1S6 W1S7 W1S9
+gre_f-4e	aim-7	usn_aim-7e4	AIM-7E-4	Air-to-air missiles	AIM-7	operator list researched per nation	GRC	IRN USA	W1S8 W1S6 W1S7 W1S9
+gre_f-84	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	GRC	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S4 W1S3
+gre_hu_16b	mk-54:torpedo	usn_mk54_2_air	MK 54 M2	Torpedoes	MK 54	operator list researched per nation	GRC	AUS USA	W1S1 W1S2
+gre_m2k-5_bg	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	GRC	AUS CHL JPN KOR USA	W1S3 W1S9 W1S7 W1S8 W1S4
+gre_m2k-5_bg	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	GRC	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S9 W1S7 W1S6 W1S8 W1S4
+gre_m2k-5_bg	gbu-12~1977	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	GRC	AUS CHL JPN KOR USA	W1S6
+gre_m2k-5_mk2	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	GRC	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S9 W1S7 W1S6 W1S8 W1S4
+gre_m2k-5_mk2	gbu-12~1977	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	GRC	AUS CHL JPN KOR USA	W1S3 W1S6 W1S4
+gre_m2k-5_mk2	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	GRC	AUS CHL JPN KOR USA	W1S9 W1S7 W1S8
+gre_m2k-5_mk2_late	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	GRC	AUS CHL JPN KOR USA	W1S3 W1S9 W1S7 W1S8 W1S4
+gre_m2k-5_mk2_late	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	GRC	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S9 W1S7 W1S6 W1S8 W1S4
+gre_m2k-5_mk2_late	gbu-12~1977	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	GRC	AUS CHL JPN KOR USA	W1S6
+gre_m2kbg	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	GRC	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S4
+gre_m2keg	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	GRC	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S4
+hn_p-3b	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	GRC	USA	W2S4 W2S1
+hn_p-3b	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	GRC	BRA GBR ISR KWT NZL USA	W2S4 W2S1
+hn_p-3b	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	GRC	USA	W2S4 W2S1
+hn_p-3b	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	GRC	USA	W2S4 W2S1
+hn_p-3b	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	GRC	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W2S4 W2S1
+hn_p-3b	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	GRC	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S7 W1S1 W1S5 W1S4 W1S8 W1S2 W1S6
+iaf_f-4e_kurnass	agm-62	usn_agm-62e	AGM-62E	Bombs	AGM-62	operator list incomplete (bombs, charges)	ISR	USA	W1S6 W1S8
+iaf_f-4e_kurnass	gbu-10~1980	usn_gbu-10	GBU-10/B	Bombs	GBU-10	operator list incomplete (bombs, charges)	ISR	AUS GRC KOR USA	W1S6 W1S5 W1S7 W1S8
+iaf_f-4e_kurnass	gbu-12~1980	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	ISR	AUS CHL JPN KOR USA	W1S6 W1S5 W1S7 W1S8
+iaf_f-4e_kurnass	gbu-12~1980	usn_gbu-12	GBU-12/B	Bombs	GBU-12	operator list incomplete (bombs, charges)	ISR	ARE AUS CAN ESP FRA GRC IND ITA PER SWE USA	W1S6 W1S5 W1S7 W1S8
+iaf_f-4e_kurnass	mk-84~1969	usn_mk-84	MK 84	Bombs	MK 84	operator list incomplete (bombs, charges)	ISR	ARE ARG AUS CAN ESP FRA GRC IND JPN NLD PRT RVN USA	W1S6 W1S5 W1S7 W1S8
+iaf_f-4e_kurnass	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ISR	USA	W1S1 W1S5 W1S2 W1S3 W1S7 W1S4
+iaf_f-4e_kurnass	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	ISR	CHL EGY FIN IRN JPN PRT THA USA YEM	W1S1 W1S5 W1S2 W1S3 W1S7 W1S4
+iaf_f-4e_kurnass	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ISR	USA	W1S1 W1S5 W1S2 W1S3 W1S7 W1S4
+iaf_f-4e_kurnass	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ISR	USA	W1S1 W1S5 W1S2 W1S3 W1S7 W1S4
+iaf_f-4e_kurnass	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	ISR	KOR SAU USA	W1S5 W1S7
+iaf_f-4e_kurnass	agm-65	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	ISR	USA	W1S5 W1S7
+iaf_f-4e_kurnass	agm-65	usaf_agm-65g2	AGM-65G-2	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	ISR	USA	W1S5 W1S7
+iaf_f-4e_kurnass	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	ISR	CHL ESP ITA JPN USA	W1S5 W1S7
+iaf_f-4e_kurnass	aim-7	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	ISR	USA	W1S11 W1S9 W1S10 W1S12
+iaf_f-4e_kurnass	aim-7	usn_aim-7e4	AIM-7E-4	Air-to-air missiles	AIM-7	operator list researched per nation	ISR	IRN USA	W1S11 W1S9 W1S10 W1S12
+iaf_m2kh	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	IND	AUS CHL JPN KOR USA	W1S3 W1S4
+iaf_m2kh	am-39~2000	fr_am-39	AM-39 B1	Air-to-surface missiles	AM-39	operator list researched per nation	IND	ARE ARG EGY FRA QAT	W1S5
+iaf_m2kh	am-39~2000	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	operator list researched per nation	IND	FRA GRC	W1S5
+iaf_m2kh	gbu-12~1999	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	IND	AUS CHL JPN KOR USA	W1S5 W1S6
+iaf_m2kh	mk-82	usn_mk-82	MK 82	Bombs	MK 82	operator list incomplete (bombs, charges)	IND	ARE ARG AUS BRA CAN CHE CHL ESP FRA GBR GRC IDN IRN ISR ITA JOR JPN KOR MAR MEX MYS NLD NOR NZL PER PHL PRT QAT RVN SAU SDN THA TUN TUR TWN USA VNM	W1S6
+iaf_m2kh	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	IND	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S6
+iaf_m2ki	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	IND	AUS CHL JPN KOR USA	W1S3 W1S9 W1S7 W1S8 W1S4
+iaf_m2ki	super-530~2000	fr_super-530f	Super 530F	Air-to-air missiles	Super 530F	operator list researched per nation	IND	ECU ESP FRA IRQ JOR KWT QAT	W1S3 W1S4
+iaf_m2ki	gbu-12~1977	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	IND	AUS CHL JPN KOR USA	W1S6
+iaf_m2ki	mk-82~1977	usn_mk-82	MK 82	Bombs	MK 82	operator list incomplete (bombs, charges)	IND	ARE ARG AUS BRA CAN CHE CHL ESP FRA GBR GRC IDN IRN ISR ITA JOR JPN KOR MAR MEX MYS NLD NOR NZL PER PHL PRT QAT RVN SAU SDN THA TUN TUR TWN USA VNM	W1S6
+iaf_m2ki	mk-82~1977	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	IND	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S6
+iaf_m2kth	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	IND	AUS CHL JPN KOR USA	W1S3 W1S4
+iaf_m2kth	am-39~2000	fr_am-39	AM-39 B1	Air-to-surface missiles	AM-39	operator list researched per nation	IND	ARE ARG EGY FRA QAT	W1S5
+iaf_m2kth	am-39~2000	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	operator list researched per nation	IND	FRA GRC	W1S5
+iaf_m2kth	gbu-12~1999	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	IND	AUS CHL JPN KOR USA	W1S5 W1S6
+iaf_m2kth	mk-82	usn_mk-82	MK 82	Bombs	MK 82	operator list incomplete (bombs, charges)	IND	ARE ARG AUS BRA CAN CHE CHL ESP FRA GBR GRC IDN IRN ISR ITA JOR JPN KOR MAR MEX MYS NLD NOR NZL PER PHL PRT QAT RVN SAU SDN THA TUN TUR TWN USA VNM	W1S6
+iaf_m2kth	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	IND	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S6
+iaf_m2kti	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	IND	AUS CHL JPN KOR USA	W1S3 W1S9 W1S7 W1S8 W1S4
+iaf_m2kti	super-530~2000	fr_super-530f	Super 530F	Air-to-air missiles	Super 530F	operator list researched per nation	IND	ECU ESP FRA IRQ JOR KWT QAT	W1S3 W1S4
+iaf_m2kti	mk-82~1977	usn_mk-82	MK 82	Bombs	MK 82	operator list incomplete (bombs, charges)	IND	ARE ARG AUS BRA CAN CHE CHL ESP FRA GBR GRC IDN IRN ISR ITA JOR JPN KOR MAR MEX MYS NLD NOR NZL PER PHL PRT QAT RVN SAU SDN THA TUN TUR TWN USA VNM	W1S7 W1S6
+iaf_m2kti	mk-82~1977	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	IND	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S7 W1S6
+iaf_m2kti	gbu-12~1977	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	IND	AUS CHL JPN KOR USA	W1S6
+idf_a-4h	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ISR	USA	W1S1 W1S5
+idf_a-4h	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ISR	USA	W1S1 W1S5
+idf_a-4h	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ISR	USA	W1S1 W1S5
+idf_a-4h	mk-81~1971	usn_mk-81	MK 81	Bombs	MK 81	operator list incomplete (bombs, charges)	ISR	ARG AUS BRA IDN ITA PHL RVN THA USA	W1S1 W1S2 W1S3 W1S4 W1S5
+idf_a-4h	aim-9~1965	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ISR	USA	W1S2 W1S4
+idf_a-4h	aim-9~1965	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ISR	USA	W1S2 W1S4
+idf_a-4h	aim-9~1965	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ISR	USA	W1S2 W1S4
+idf_a-4h	mk-84~1971	usn_mk-84	MK 84	Bombs	MK 84	operator list incomplete (bombs, charges)	ISR	ARE ARG AUS CAN ESP FRA GRC IND JPN NLD PRT RVN USA	W1S3
+idn_a-4e	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	IDN	CHL EGY FIN IRN JPN PRT THA USA YEM	W1S1 W1S5
+idn_a-4e	agm-12~1971	usn_agm-12b	AGM-12B	Air-to-surface missiles	AGM-12	operator list researched per nation	IDN	DNK GBR ISR KOR NOR TUR TWN USA	W1S1 W1S2 W1S3 W1S4 W1S5
+idn_a-4e	agm-45~1971	usn_agm-45	AGM-45A	Air-to-surface missiles	AGM-45	operator list researched per nation	IDN	GBR IRN ISR USA	W1S1 W1S2 W1S4 W1S5
+idn_a-4e	aim-9~1978	usn_aim-9b	AIM-9B	Air-to-air missiles	AIM-9	operator list researched per nation	IDN	ARG AUS BEL BRA CAN CHE CHL DEU DNK ESP ETH FRA GBR GRC IRN ISR ITA JPN KOR MAR NLD NOR PAK PHL SWE THA TUR TWN USA VEN YUG ZAF	W1S2 W1S4
+idn_a-4e	aim-9~1978	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	IDN	USA	W1S2 W1S4
+idn_a-4e	aim-9~1978	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	IDN	BRA GBR ISR KWT NZL USA	W1S2 W1S4
+idn_a-4e	aim-9~1978	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	IDN	CHL EGY FIN IRN JPN PRT THA USA YEM	W1S2 W1S4
+idn_a-4e	aim-9~1978	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	IDN	USA	W1S2 W1S4
+idn_a-4e	aim-9~1978	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	IDN	USA	W1S2 W1S4
+idn_a-4e	aim-9~1978	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	operator list researched per nation	IDN	ARE ARG AUS BHR CAN DEU DNK EGY ESP GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR NZL OMN PAK SAU SWE USA VEN	W1S2 W1S4
+idn_a-4e	aim-9~1978	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	IDN	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S2 W1S4
+idn_a-4e	mk-84~1971	usn_mk-84	MK 84	Bombs	MK 84	operator list incomplete (bombs, charges)	IDN	ARE ARG AUS CAN ESP FRA GRC IND JPN NLD PRT RVN USA	W1S3
+iiaf_tsr2_gr50	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	IRN	KOR SAU USA	W2S1 W2S2 W2S3 W2S4
+iiaf_tsr2_gr50	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	IRN	CHL ESP ITA JPN USA	W2S1 W2S2 W2S3 W2S4
+iiaf_tsr2_gr50	mk-82~1968	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	IRN	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W2S1 W2S2 W2S3 W2S4
+iiaf_tsr2_gr50	mk-83~1968	usn_mk-83	MK 83	Bombs	MK 83	operator list incomplete (bombs, charges)	IRN	ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	W2S1 W2S2 W2S3 W2S4
+iriaf_ah-1j	bgm-71	usa_bgm-71c	BGM-71C	Air-to-surface missiles	BGM-71	operator list researched per nation	IRN	BEL GBR JPN KEN PAK SGP SWE USA	W1S1 W1S2
+iriaf_ah-1j	bgm-71	usa_bgm-71d	BGM-71D	Air-to-surface missiles	BGM-71	operator list researched per nation	IRN	BHR DNK GBR ITA SAU THA TUR TWN USA	W1S1 W1S2
+iriaf_ah-1j	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	IRN	KOR SAU USA	W1S1 W1S2
+iriaf_ah-1j	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	IRN	CHL ESP ITA JPN USA	W1S1 W1S2
+iriaf_f-14a	aim-7	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	IRN	USA	W1S3 W1S5 W1S7 W1S8 W1S6 W1S4
+iriaf_f-14a	aim-7	usn_aim-7f	AIM-7F	Air-to-air missiles	AIM-7	operator list researched per nation	IRN	CAN ESP GRC ISR JPN KOR KWT SAU TUR USA	W1S3 W1S5 W1S7 W1S8 W1S6 W1S4
+iriaf_f-14a	aim-7	usn_aim-7m	AIM-7M	Air-to-air missiles	AIM-7	operator list researched per nation	IRN	AUS CAN EGY GRC IRQ ISR JOR JPN KOR MYS SAU SGP TWN UKR USA	W1S3 W1S5 W1S7 W1S8 W1S6 W1S4
+iriaf_f-14a	aim-54	usn_aim-54c	AIM-54C	Air-to-air missiles	AIM-54	operator list researched per nation	IRN	USA	W1S3 W2S1 W2S3 W2S4 W2S2 W1S4
+iriaf_f-14a	mk-82~1985	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	IRN	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W2S1 W2S3 W2S4 W2S2
+iriaf_f-14a	mk-83~1985	usn_mk-83	MK 83	Bombs	MK 83	operator list incomplete (bombs, charges)	IRN	ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	W2S1 W2S3 W2S4 W2S2
+iriaf_f-14a	mk-84~1985	usn_mk-84	MK 84	Bombs	MK 84	operator list incomplete (bombs, charges)	IRN	ARE ARG AUS CAN ESP FRA GRC IND JPN NLD PRT RVN USA	W2S1 W2S3 W2S4 W2S2
+iriaf_f-4d	gbu-10	usn_gbu-10	GBU-10/B	Bombs	GBU-10	operator list incomplete (bombs, charges)	IRN	AUS GRC KOR USA	W1S15 W1S3 W1S4 W1S16
+iriaf_f-4d	mk-83~1967	usn_mk-83	MK 83	Bombs	MK 83	operator list incomplete (bombs, charges)	IRN	ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	W1S15 W1S3 W1S14 W1S5 W1S4 W1S16
+iriaf_f-4d	mk-84~1967	usn_mk-84	MK 84	Bombs	MK 84	operator list incomplete (bombs, charges)	IRN	ARE ARG AUS CAN ESP FRA GRC IND JPN NLD PRT RVN USA	W1S15 W1S3 W1S14 W1S5 W1S4 W1S16
+iriaf_f-4d	agm-65	usn_agm-65b	AGM-65B	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	IRN	CHE GRC ISR NZL SAU USA	W1S3 W1S4
+iriaf_f-4d	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	IRN	KOR SAU USA	W1S3 W1S4
+iriaf_f-4d	agm-65	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	IRN	USA	W1S3 W1S4
+iriaf_f-4d	agm-65	usaf_agm-65g2	AGM-65G-2	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	IRN	USA	W1S3 W1S4
+iriaf_f-4d	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	IRN	CHL ESP ITA JPN USA	W1S3 W1S4
+iriaf_f-4d	aim-9~1967	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	IRN	USA	W1S3 W1S4
+iriaf_f-4d	aim-9~1967	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	IRN	BRA GBR ISR KWT NZL USA	W1S3 W1S4
+iriaf_f-4d	aim-9~1967	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	IRN	USA	W1S3 W1S4
+iriaf_f-4d	aim-9~1967	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	IRN	USA	W1S3 W1S4
+iriaf_f-4d	aim-9~1967	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	IRN	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S3 W1S4
+iriaf_f-4d	aim-9~1967	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	IRN	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S3 W1S4
+iriaf_f-4d	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	IRN	AUS CHL JPN KOR USA	W1S3 W1S4
+iriaf_f-4d	gbu-12	usn_gbu-12	GBU-12/B	Bombs	GBU-12	operator list incomplete (bombs, charges)	IRN	ARE AUS CAN ESP FRA GRC IND ITA PER SWE USA	W1S3 W1S4
+iriaf_f-4d	mk-82~1967	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	IRN	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S5 W1S4
+iriaf_f-4d	aim-7	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	IRN	USA	W1S8 W1S6 W1S7 W1S9
+iriaf_f-4d	aim-7	usn_aim-7f	AIM-7F	Air-to-air missiles	AIM-7	operator list researched per nation	IRN	CAN ESP GRC ISR JPN KOR KWT SAU TUR USA	W1S8 W1S6 W1S7 W1S9
+iriaf_f-4d	aim-7	usn_aim-7m	AIM-7M	Air-to-air missiles	AIM-7	operator list researched per nation	IRN	AUS CAN EGY GRC IRQ ISR JOR JPN KOR MYS SAU SGP TWN UKR USA	W1S8 W1S6 W1S7 W1S9
+iriaf_f-4e	agm-62	usn_agm-62e	AGM-62E	Bombs	AGM-62	operator list incomplete (bombs, charges)	IRN	USA	W1S15 W1S16
+iriaf_f-4e	gbu-10	usn_gbu-10	GBU-10/B	Bombs	GBU-10	operator list incomplete (bombs, charges)	IRN	AUS GRC KOR USA	W1S15 W1S3 W1S4 W1S16
+iriaf_f-4e	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	IRN	AUS CHL JPN KOR USA	W1S15 W1S3 W1S4 W1S16
+iriaf_f-4e	gbu-12	usn_gbu-12	GBU-12/B	Bombs	GBU-12	operator list incomplete (bombs, charges)	IRN	ARE AUS CAN ESP FRA GRC IND ITA PER SWE USA	W1S15 W1S3 W1S4 W1S16
+iriaf_f-4e	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	IRN	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S15 W1S3 W1S5 W1S4 W1S16
+iriaf_f-4e	mk-83~1967	usn_mk-83	MK 83	Bombs	MK 83	operator list incomplete (bombs, charges)	IRN	ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	W1S15 W1S3 W1S14 W1S5 W1S4 W1S16
+iriaf_f-4e	mk-84~1967	usn_mk-84	MK 84	Bombs	MK 84	operator list incomplete (bombs, charges)	IRN	ARE ARG AUS CAN ESP FRA GRC IND JPN NLD PRT RVN USA	W1S15 W1S3 W1S14 W1S5 W1S4 W1S16
+iriaf_f-4e	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	IRN	KOR SAU USA	W1S3 W1S4
+iriaf_f-4e	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	IRN	CHL ESP ITA JPN USA	W1S3 W1S4
+iriaf_f-4e	aim-9~1972	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	IRN	USA	W1S3 W1S4
+iriaf_f-4e	aim-9~1972	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	IRN	BRA GBR ISR KWT NZL USA	W1S3 W1S4
+iriaf_f-4e	aim-9~1972	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	IRN	USA	W1S3 W1S4
+iriaf_f-4e	aim-9~1972	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	IRN	USA	W1S3 W1S4
+iriaf_f-4e	aim-9~1972	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	IRN	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S3 W1S4
+iriaf_f-4e	aim-9~1972	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	IRN	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S3 W1S4
+iriaf_f-4e	aim-7	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	IRN	USA	W1S8 W1S6 W1S7 W1S9
+iriaf_f-4e	aim-7	usn_aim-7f	AIM-7F	Air-to-air missiles	AIM-7	operator list researched per nation	IRN	CAN ESP GRC ISR JPN KOR KWT SAU TUR USA	W1S8 W1S6 W1S7 W1S9
+iriaf_f-4e	aim-7	usn_aim-7m	AIM-7M	Air-to-air missiles	AIM-7	operator list researched per nation	IRN	AUS CAN EGY GRC IRQ ISR JOR JPN KOR MYS SAU SGP TWN UKR USA	W1S8 W1S6 W1S7 W1S9
+iriaf_tsr2_gr50	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	IRN	KOR SAU USA	W2S1 W2S2 W2S3 W2S4
+iriaf_tsr2_gr50	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	IRN	CHL ESP ITA JPN USA	W2S1 W2S2 W2S3 W2S4
+iriaf_tsr2_gr50	mk-82~1968	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	IRN	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W2S1 W2S2 W2S3 W2S4
+iriaf_tsr2_gr50	mk-83~1968	usn_mk-83	MK 83	Bombs	MK 83	operator list incomplete (bombs, charges)	IRN	ARE ARG AUS CAN CHL ESP GRC IDN ISR ITA JPN KOR NOR NZL RVN USA	W2S1 W2S2 W2S3 W2S4
+jasdf_f-1	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W1S1 W1S2 W1S6 W1S7
+jasdf_f-1	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	BRA GBR ISR KWT NZL USA	W1S1 W1S2 W1S6 W1S7
+jasdf_f-1	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W1S1 W1S2 W1S6 W1S7
+jasdf_f-1	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W1S1 W1S2 W1S6 W1S7
+jasdf_f-1	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S2 W1S6 W1S7
+jasdf_f-1	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	JPN	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S2 W1S3 W1S4 W1S5 W1S6
+jasdf_f-35b	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W2S1 W2S2
+jasdf_f-35b	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	BRA GBR ISR KWT NZL USA	W2S1 W2S2
+jasdf_f-35b	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W2S1 W2S2
+jasdf_f-35b	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W2S1 W2S2
+jasdf_f-35b	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W2S1 W2S2
+jasdf_f-35b	aim-120	usn_aim-120d	AIM-120D	Air-to-air missiles	AIM-120	operator list researched per nation	JPN	AUS BHR ESP GBR KOR KWT NOR SAU UKR USA	W2S3 W2S5 W1S3 W1S1 W1S2 W1S4 W2S6 W2S4
+jasdf_f-35b	gbu-12	usn_gbu-12	GBU-12/B	Bombs	GBU-12	operator list incomplete (bombs, charges)	JPN	ARE AUS CAN ESP FRA GRC IND ITA PER SWE USA	W2S3 W2S5 W1S3 W1S4 W2S6 W2S4
+jasdf_f-35b	gbu-31~2018	usn_gbu-31v1	GBU-31(V)1	Bombs	GBU-31	operator list incomplete (bombs, charges)	JPN	AUS CHL KOR USA	W2S5 W2S6
+jasdf_f-35b	gbu-31~2018	usn_gbu-31v4	GBU-31(V)4	Bombs	GBU-31	operator list incomplete (bombs, charges)	JPN	AUS USA	W2S5 W2S6
+jasdf_f-4ej	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W1S10 W1S12 W1S13 W1S11
+jasdf_f-4ej	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	BRA GBR ISR KWT NZL USA	W1S10 W1S12 W1S13 W1S11
+jasdf_f-4ej	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W1S10 W1S12 W1S13 W1S11
+jasdf_f-4ej	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W1S10 W1S12 W1S13 W1S11
+jasdf_f-4ej	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S10 W1S12 W1S13 W1S11
+jasdf_f-4ej	aim-7	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	JPN	USA	W1S8 W1S6 W1S7 W1S9
+jasdf_f-4ej	aim-7	usn_aim-7e2	AIM-7E-2	Air-to-air missiles	AIM-7	operator list researched per nation	JPN	GBR IRN USA	W1S8 W1S6 W1S7 W1S9
+jasdf_t-2	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W1S1 W1S7
+jasdf_t-2	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	BRA GBR ISR KWT NZL USA	W1S1 W1S7
+jasdf_t-2	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W1S1 W1S7
+jasdf_t-2	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W1S1 W1S7
+jasdf_t-2	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S7
+jasdf_t-2	aim-9~1975	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W1S2 W1S6
+jasdf_t-2	aim-9~1975	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	BRA GBR ISR KWT NZL USA	W1S2 W1S6
+jasdf_t-2	aim-9~1975	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W1S2 W1S6
+jasdf_t-2	aim-9~1975	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	USA	W1S2 W1S6
+jasdf_t-2	aim-9~1975	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	JPN	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S2 W1S6
+jasdf_t-2	mk-82~1975	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	JPN	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S2 W1S3 W1S5 W1S6
+jmsdf_sh-60j	mk-54:torpedo	usn_mk54_2_air	MK 54 M2	Torpedoes	MK 54	operator list researched per nation	JPN	AUS USA	W1S1 W1S2
+jmsdf_sh-60k	agm-114	usa_agm-114r_mp	AGM-114R	Air-to-surface missiles	AGM-114	operator list researched per nation	JPN	AUS ESP KOR NLD THA USA	W1S12 W1S10 W1S13 W1S11
+jmsdf_sh-60k	agm-114	usa_agm-114r2_hob	AGM-114R2	Air-to-surface missiles	AGM-114	operator list researched per nation	JPN	AUS GBR USA	W1S12 W1S10 W1S13 W1S11
+jmsdf_sh-60k	mk-54:torpedo	usn_mk54_2_air	MK 54 M2	Torpedoes	MK 54	operator list researched per nation	JPN	AUS USA	W1S1 W1S2
+mgp_ash-3d	mk-46	usn_mk46_air	MK 46 M2	Torpedoes	MK 46	operator list researched per nation	PER	CAN CHL ESP GBR GRC IDN IRN ISR ITA JPN KOR MAR NLD NZL PAK PRT USA VEN	W1S1 W1S8 W1S9 W1S2
+mgp_ash-3d	am-39	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	nation listed for the family, variant not stated	PER	FRA GRC	W1S8 W1S9
+mgp_mirage_5p	aa-2	wp_aa-2c	R-3R	Air-to-air missiles	R-3	operator list researched per nation	PER	BGR FIN KHM POL SUN VNM	W1S1 W1S2
+mgp_mirage_5p4	aa-2	wp_aa-2c	R-3R	Air-to-air missiles	R-3	operator list researched per nation	PER	BGR FIN KHM POL SUN VNM	W1S1 W1S2
+mgp_mirage_5p4	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	PER	AUS CHL JPN KOR USA	W1S3 W1S4
+mm_ab212_91	a-244	mm_a244s_air	A.244/S	Torpedoes	A.244	operator list researched per nation	ITA	ARG CHN COL ECU IDN LBY NGA VEN	W1S1 W1S2
+mm_av-8b_plus	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S7 W1S25 W1S4 W1S8
+mm_av-8b_plus	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	BRA GBR ISR KWT NZL USA	W1S7 W1S25 W1S4 W1S8
+mm_av-8b_plus	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S7 W1S25 W1S4 W1S8
+mm_av-8b_plus	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	USA	W1S7 W1S25 W1S4 W1S8
+mm_av-8b_plus	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ITA	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S7 W1S25 W1S4 W1S8
+mm_av-8b_plus	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	ITA	AUS CHL JPN KOR USA	W1S25 W1S4
+mm_av-8b_plus	agm-65	usaf_agm-65g2	AGM-65G-2	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	ITA	USA	W1S25 W1S5 W1S6 W1S4
+mm_av-8b_plus	gbu-12~2001	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	ITA	AUS CHL JPN KOR USA	W1S5 W1S6
+mm_s-2f_tracker	a-244	mm_a244s_air	A.244/S	Torpedoes	A.244	operator list researched per nation	ITA USA	ARG CHN COL ECU IDN LBY NGA VEN	W1S2 W1S1
+mm_sh-3	mk-54:airdepthcharge~1969	usn_mk54_dc	Mk 54 Mod 0	ASW missiles, rockets, charges	MK 54 Depth Bomb	operator list incomplete (bombs, charges)	ITA	USA	W1S1 W1S8 W1S9 W1S2
+mm_sh-3_91	a-244	mm_a244s_air	A.244/S	Torpedoes	A.244	operator list researched per nation	ITA	ARG CHN COL ECU IDN LBY NGA VEN	W1S1 W1S2
+mm_sh-3_91	mk-54:airdepthcharge~1969	usn_mk54_dc	Mk 54 Mod 0	ASW missiles, rockets, charges	MK 54 Depth Bomb	operator list incomplete (bombs, charges)	ITA	USA	W1S1 W1S8 W1S9 W1S2
+mm_sh-3_91	a-244~1987	mm_a244s_air	A.244/S	Torpedoes	A.244	operator list researched per nation	ITA	ARG CHN COL ECU IDN LBY NGA VEN	W1S8 W1S9
+mr_gripen_jas39c	gbu-16~2004	usn_gbu-16	GBU-16/B	Bombs	GBU-16	operator list incomplete (bombs, charges)	SWE	AUS CAN ESP ITA NZL USA	W1S2 W1S5
+mr_gripen_jas39c	mk-82~2013	usn_mk-82	MK 82	Bombs	MK 82	operator list incomplete (bombs, charges)	SWE	ARE ARG AUS BRA CAN CHE CHL ESP FRA GBR GRC IDN IRN ISR ITA JOR JPN KOR MAR MEX MYS NLD NOR NZL PER PHL PRT QAT RVN SAU SDN THA TUN TUR TWN USA VNM	W1S2 W1S3 W1S4 W1S5
+mr_gripen_jas39c	mk-82~2013	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	SWE	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S2 W1S3 W1S4 W1S5
+mr_gripen_jas39c	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	SWE	AUS CHL JPN KOR USA	W1S3 W1S4
+mr_gripen_jas39c	mk-84~2013	usn_mk-84	MK 84	Bombs	MK 84	operator list incomplete (bombs, charges)	SWE	ARE ARG AUS CAN ESP FRA GRC IND JPN NLD PRT RVN USA	W1S3 W1S8 W1S4
+mr_gripen_jas39e	gbu-16~2022	usn_gbu-16	GBU-16/B	Bombs	GBU-16	operator list incomplete (bombs, charges)	SWE	AUS CAN ESP ITA NZL USA	W1S3 W1S4
+mr_gripen_jas39e	mk-82~2022	usn_mk-82	MK 82	Bombs	MK 82	operator list incomplete (bombs, charges)	SWE	ARE ARG AUS BRA CAN CHE CHL ESP FRA GBR GRC IDN IRN ISR ITA JOR JPN KOR MAR MEX MYS NLD NOR NZL PER PHL PRT QAT RVN SAU SDN THA TUN TUR TWN USA VNM	W1S3 W1S5 W1S9 W1S6 W1S4
+mr_gripen_jas39e	mk-82~2022	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	SWE	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S5 W1S9 W1S6 W1S4
+mr_gripen_jas39e	mk-84~2022	usn_mk-84	MK 84	Bombs	MK 84	operator list incomplete (bombs, charges)	SWE	ARE ARG AUS CAN ESP FRA GRC IND JPN NLD PRT RVN USA	W1S5 W1S9 W1S6
+mr_gripen_jas39e	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	SWE	AUS CHL JPN KOR USA	W1S7 W1S8
+ms_p1154	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	USA	W1S1 W1S5 W1S6 W1S2
+ms_p1154	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	USA	W1S1 W1S5 W1S6 W1S2
+ms_p1154	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	USA	W1S1 W1S5 W1S6 W1S2
+ms_p1154	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S5 W1S6 W1S2
+ms_p1154	agm-65	usn_agm-65b	AGM-65B	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	GBR	CHE GRC ISR NZL SAU USA	W1S3 W1S5 W1S6 W1S4
+ms_p1154	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	GBR	CHL ESP ITA JPN USA	W1S3 W1S5 W1S6 W1S4
+ms_p1154	agm-84	usn_agm-84c	AGM-84C	Air-to-surface missiles	AGM-84	operator list researched per nation	GBR	USA	W1S3 W1S4
+ms_p1154	agm-84	usn_agm-84d	AGM-84D	Air-to-surface missiles	AGM-84	operator list researched per nation	GBR	AUS EGY JPN KWT MYS NZL OMN SGP TWN USA	W1S3 W1S4
+ms_p1154	aim-7	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	GBR	USA	W1S3 W1S4
+ms_p1154	aim-7	usn_aim-7e4	AIM-7E-4	Air-to-air missiles	AIM-7	operator list researched per nation	GBR	IRN USA	W1S3 W1S4
+ms_p1154	aim-7	usn_aim-7f	AIM-7F	Air-to-air missiles	AIM-7	operator list researched per nation	GBR	CAN ESP GRC ISR JPN KOR KWT SAU TUR USA	W1S3 W1S4
+ph_f-8h	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	PHL	USA	W1S2 W1S6 W1S1 W1S5
+ph_f-8h	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	PHL	BRA GBR ISR KWT NZL USA	W1S2 W1S6 W1S1 W1S5
+ph_f-8h	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	PHL	USA	W1S2 W1S6 W1S1 W1S5
+ph_f-8h	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	PHL	USA	W1S2 W1S6 W1S1 W1S5
+ph_f-8h	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	operator list researched per nation	PHL	ARE ARG AUS BHR CAN DEU DNK EGY ESP GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR NZL OMN PAK SAU SWE USA VEN	W1S2 W1S6 W1S1 W1S5
+ph_f-8h	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	PHL	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S2 W1S6 W1S1 W1S5
+qeaf_m2k-5dda	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	QAT	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S9 W1S7 W1S6 W1S8 W1S4
+qeaf_m2k-5dda	am-39	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	nation listed for the family, variant not stated	QAT	FRA GRC	W1S5
+qeaf_m2k-5dda_late	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	QAT	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S9 W1S7 W1S6 W1S8 W1S4
+qeaf_m2k-5dda_late	am-39	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	nation listed for the family, variant not stated	QAT	FRA GRC	W1S5
+qeaf_m2k-5eda	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	QAT	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S9 W1S7 W1S6 W1S8 W1S4
+qeaf_m2k-5eda	am-39	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	nation listed for the family, variant not stated	QAT	FRA GRC	W1S5
+qeaf_m2k-5eda_late	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	QAT	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S9 W1S7 W1S6 W1S8 W1S4
+qeaf_m2k-5eda_late	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	QAT	AUS CHL JPN KOR USA	W1S7 W1S6
+qeaf_m2k-5eda_late	gbu-12	usn_gbu-12	GBU-12/B	Bombs	GBU-12	operator list incomplete (bombs, charges)	QAT	ARE AUS CAN ESP FRA GRC IND ITA PER SWE USA	W1S7 W1S6
+qeaf_m2k-5eda_late	am-39	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	nation listed for the family, variant not stated	QAT	FRA GRC	W1S5
+raac_ah_mk_1	agm-114	usa_agm-114b_zz	AGM-114B	Air-to-surface missiles	AGM-114	operator list researched per nation	GBR	USA	W1S1 W1S6 W1S3 W1S8 W1S4 W1S9 W1S2 W1S7
+raac_ah_mk_1	agm-114	usa_agm-114m_bf	AGM-114M	Air-to-surface missiles	AGM-114	operator list researched per nation	GBR	AUS ESP IRQ JPN USA	W1S1 W1S6 W1S3 W1S8 W1S4 W1S9 W1S2 W1S7
+raac_ah_mk_1	agm-114	usa_agm-114r_mp	AGM-114R	Air-to-surface missiles	AGM-114	operator list researched per nation	GBR	AUS ESP KOR NLD THA USA	W1S1 W1S6 W1S3 W1S8 W1S4 W1S9 W1S2 W1S7
+raaf_ap-3c	agm-84	usn_agm-84c	AGM-84C	Air-to-surface missiles	AGM-84	operator list researched per nation	AUS	USA	W2S4 W2S3 W2S2 W2S1
+raaf_ap-3c	mk-46~1979	usn_mk46_air	MK 46 M2	Torpedoes	MK 46	operator list researched per nation	AUS	CAN CHL ESP GBR GRC IDN IRN ISR ITA JPN KOR MAR NLD NZL PAK PRT USA VEN	W2S4 W2S3 W2S10 W2S9 W2S8 W2S7 W2S2 W2S1
+raaf_ap-3c	mk-46	usn_mk46_air	MK 46 M2	Torpedoes	MK 46	operator list researched per nation	AUS	CAN CHL ESP GBR GRC IDN IRN ISR ITA JPN KOR MAR NLD NZL PAK PRT USA VEN	W1S3 W1S7 W1S1 W1S5 W1S4 W1S8 W1S2 W1S6
+raaf_ea-18g	agm-88	usn_agm-88a	AGM-88A	Air-to-surface missiles	AGM-88	operator list researched per nation	AUS	USA	W1S4 W1S6 W1S5 W1S3
+raaf_ea-18g	agm-88	usn_agm-88b	AGM-88B Block II	Air-to-surface missiles	AGM-88	operator list researched per nation	AUS	ESP ITA USA	W1S4 W1S6 W1S5 W1S3
+raaf_ea-18g_2026	agm-88	usn_agm-88a	AGM-88A	Air-to-surface missiles	AGM-88	operator list researched per nation	AUS	USA	W1S4 W1S6 W1S5 W1S3
+raaf_ea-18g_2026	agm-88	usn_agm-88b	AGM-88B Block II	Air-to-surface missiles	AGM-88	operator list researched per nation	AUS	ESP ITA USA	W1S4 W1S6 W1S5 W1S3
+raaf_f-111c	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W2S5 W2S6
+raaf_f-111c	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	BRA GBR ISR KWT NZL USA	W2S5 W2S6
+raaf_f-111c	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W2S5 W2S6
+raaf_f-111c	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W2S5 W2S6
+raaf_f-111c_aup	agm-84	usn_agm-84c	AGM-84C	Air-to-surface missiles	AGM-84	operator list researched per nation	AUS	USA	W2S3 W2S5 W2S6 W2S4
+raaf_f-111c_aup	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W2S5 W2S6
+raaf_f-111c_aup	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	BRA GBR ISR KWT NZL USA	W2S5 W2S6
+raaf_f-111c_aup	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W2S5 W2S6
+raaf_f-111c_aup	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W2S5 W2S6
+raaf_f-35a	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W4S1 W4S2
+raaf_f-35a	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	BRA GBR ISR KWT NZL USA	W4S1 W4S2
+raaf_f-35a	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W4S1 W4S2
+raaf_f-35a	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W4S1 W4S2
+raaf_f-35a	agm-158~2027	usn_agm-158c-3	AGM-158C-3	Air-to-surface missiles	AGM-158	operator list researched per nation	AUS	USA	W4S5 W4S6
+raaf_f-35a_blk4	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W4S1 W4S2
+raaf_f-35a_blk4	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	BRA GBR ISR KWT NZL USA	W4S1 W4S2
+raaf_f-35a_blk4	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W4S1 W4S2
+raaf_f-35a_blk4	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W4S1 W4S2
+raaf_f-35a_blk4	agm-88	usn_agm-88a	AGM-88A	Air-to-surface missiles	AGM-88	operator list researched per nation	AUS	USA	W4S5 W1S2 W1S4 W4S6
+raaf_f-35a_blk4	agm-88	usn_agm-88b	AGM-88B Block II	Air-to-surface missiles	AGM-88	operator list researched per nation	AUS	ESP ITA USA	W4S5 W1S2 W1S4 W4S6
+raaf_fa-18a	aim-9~1985-2004	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W1S8 W1S9
+raaf_fa-18a	aim-9~1985-2004	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	BRA GBR ISR KWT NZL USA	W1S8 W1S9
+raaf_fa-18a	aim-9~1985-2004	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W1S8 W1S9
+raaf_fa-18a	aim-9~1985-2004	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W1S8 W1S9
+raaf_fa-18a	agm-84	usn_agm-84c	AGM-84C	Air-to-surface missiles	AGM-84	operator list researched per nation	AUS	USA	W1S3 W1S1 W1S2 W1S4
+raaf_fa-18a	agm-65	usn_agm-65b	AGM-65B	Air-to-surface missiles	AGM-65	operator list researched per nation	AUS	CHE GRC ISR NZL SAU USA	W1S3 W1S1 W1S2 W1S4
+raaf_fa-18a	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	operator list researched per nation	AUS	KOR SAU USA	W1S3 W1S1 W1S2 W1S4
+raaf_fa-18a	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	operator list researched per nation	AUS	CHL ESP ITA JPN USA	W1S3 W1S1 W1S2 W1S4
+raaf_fa-18a	aim-7~1985-2002	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	AUS	USA	W1S3 W1S6 W1S7 W1S4
+raaf_fa-18a	aim-7~1985-2002	usn_aim-7e	AIM-7E	Air-to-air missiles	AIM-7	operator list researched per nation	AUS	BHR EGY ESP GBR GRC IRN ISR ITA JPN KOR TUR USA	W1S3 W1S6 W1S7 W1S4
+raaf_fa-18a	aim-7~1985-2002	usn_aim-7e2	AIM-7E-2	Air-to-air missiles	AIM-7	operator list researched per nation	AUS	GBR IRN USA	W1S3 W1S6 W1S7 W1S4
+raaf_fa-18a	aim-7~1985-2002	usn_aim-7e4	AIM-7E-4	Air-to-air missiles	AIM-7	operator list researched per nation	AUS	IRN USA	W1S3 W1S6 W1S7 W1S4
+raaf_fa-18a	aim-7~1985-2002	usn_aim-7f	AIM-7F	Air-to-air missiles	AIM-7	operator list researched per nation	AUS	CAN ESP GRC ISR JPN KOR KWT SAU TUR USA	W1S3 W1S6 W1S7 W1S4
+raaf_fa-18a_2011	aim-9~1985-2004	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W1S8 W1S9
+raaf_fa-18a_2011	aim-9~1985-2004	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	BRA GBR ISR KWT NZL USA	W1S8 W1S9
+raaf_fa-18a_2011	aim-9~1985-2004	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W1S8 W1S9
+raaf_fa-18a_2011	aim-9~1985-2004	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W1S8 W1S9
+raaf_fa-18a_2011	agm-84	usn_agm-84c	AGM-84C	Air-to-surface missiles	AGM-84	operator list researched per nation	AUS	USA	W1S3 W1S1 W1S2 W1S4
+raaf_fa-18a_2011	agm-65	usn_agm-65b	AGM-65B	Air-to-surface missiles	AGM-65	operator list researched per nation	AUS	CHE GRC ISR NZL SAU USA	W1S3 W1S1 W1S2 W1S4
+raaf_fa-18a_2011	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	operator list researched per nation	AUS	KOR SAU USA	W1S3 W1S1 W1S2 W1S4
+raaf_fa-18a_2011	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	operator list researched per nation	AUS	CHL ESP ITA JPN USA	W1S3 W1S1 W1S2 W1S4
+raaf_fa-18a_2011	aim-7~1985-2002	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	AUS	USA	W1S3 W1S6 W1S7 W1S4
+raaf_fa-18a_2011	aim-7~1985-2002	usn_aim-7e	AIM-7E	Air-to-air missiles	AIM-7	operator list researched per nation	AUS	BHR EGY ESP GBR GRC IRN ISR ITA JPN KOR TUR USA	W1S3 W1S6 W1S7 W1S4
+raaf_fa-18a_2011	aim-7~1985-2002	usn_aim-7e2	AIM-7E-2	Air-to-air missiles	AIM-7	operator list researched per nation	AUS	GBR IRN USA	W1S3 W1S6 W1S7 W1S4
+raaf_fa-18a_2011	aim-7~1985-2002	usn_aim-7e4	AIM-7E-4	Air-to-air missiles	AIM-7	operator list researched per nation	AUS	IRN USA	W1S3 W1S6 W1S7 W1S4
+raaf_fa-18a_2011	aim-7~1985-2002	usn_aim-7f	AIM-7F	Air-to-air missiles	AIM-7	operator list researched per nation	AUS	CAN ESP GRC ISR JPN KOR KWT SAU TUR USA	W1S3 W1S6 W1S7 W1S4
+raaf_fa-18f	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W1S2 W1S4 W1S26 W1S24 W1S23 W1S25 W1S3 W1S1
+raaf_fa-18f	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	BRA GBR ISR KWT NZL USA	W1S2 W1S4 W1S26 W1S24 W1S23 W1S25 W1S3 W1S1
+raaf_fa-18f	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W1S2 W1S4 W1S26 W1S24 W1S23 W1S25 W1S3 W1S1
+raaf_fa-18f	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W1S2 W1S4 W1S26 W1S24 W1S23 W1S25 W1S3 W1S1
+raaf_fa-18f	agm-88~2001	usn_agm-88a	AGM-88A	Air-to-surface missiles	AGM-88	operator list researched per nation	AUS	USA	W1S4 W1S6 W1S16 W1S15 W1S5 W1S3
+raaf_fa-18f	agm-88~2001	usn_agm-88b	AGM-88B Block II	Air-to-surface missiles	AGM-88	operator list researched per nation	AUS	ESP ITA USA	W1S4 W1S6 W1S16 W1S15 W1S5 W1S3
+raaf_p8	agm-84	usn_agm-84c	AGM-84C	Air-to-surface missiles	AGM-84	operator list researched per nation	AUS	USA	W2S2 W2S4 W2S3 W2S1
+raaf_tsr2_gr52	agm-84	usn_agm-84c	AGM-84C	Air-to-surface missiles	AGM-84	operator list researched per nation	AUS	USA	W2S1 W2S2 W2S3 W2S4
+raaf_tsr2_gr52	agm-84	tsr_sea_eagle	Sea Eagle	Air-to-surface missiles	Sea Eagle	operator list researched per nation	AUS	GBR	W2S1 W2S2 W2S3 W2S4
+raf_gr3	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	USA	W1S1 W1S5
+raf_gr3	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	USA	W1S1 W1S5
+raf_gr3	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S5
+raf_tsr2_gr2	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	USA	W2S1 W2S4
+raf_tsr2_gr2	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	USA	W2S1 W2S4
+raf_tsr2_gr2	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	USA	W2S1 W2S4
+raf_tsr2_gr2	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W2S1 W2S4
+raf_tsr2_gr2	gbu-16~1978	usn_gbu-16	GBU-16/B	Bombs	GBU-16	operator list incomplete (bombs, charges)	GBR	AUS CAN ESP ITA NZL USA	W2S2 W2S3
+ran_a-4au_new	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W1S1 W1S5
+ran_a-4au_new	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	BRA GBR ISR KWT NZL USA	W1S1 W1S5
+ran_a-4au_new	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W1S1 W1S5
+ran_a-4au_new	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	operator list researched per nation	AUS	KOR SAU USA	W1S1 W1S2 W1S4 W1S5
+ran_a-4au_new	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	operator list researched per nation	AUS	CHL ESP ITA JPN USA	W1S1 W1S2 W1S4 W1S5
+ran_a-4au_new	aim-7	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	AUS	USA	W1S2 W1S4
+ran_a-4au_new	aim-7	usn_aim-7e	AIM-7E	Air-to-air missiles	AIM-7	operator list researched per nation	AUS	BHR EGY ESP GBR GRC IRN ISR ITA JPN KOR TUR USA	W1S2 W1S4
+ran_a-4au_new	aim-7	usn_aim-7e2	AIM-7E-2	Air-to-air missiles	AIM-7	operator list researched per nation	AUS	GBR IRN USA	W1S2 W1S4
+ran_a-4au_new	agm-88	usn_agm-88b	AGM-88B Block II	Air-to-surface missiles	AGM-88	operator list researched per nation	AUS	ESP ITA USA	W1S2 W1S4
+ran_a-4au_new	aim-9~1972	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W1S2 W1S4
+ran_a-4au_new	aim-9~1972	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	BRA GBR ISR KWT NZL USA	W1S2 W1S4
+ran_a-4au_new	aim-9~1972	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W1S2 W1S4
+ran_a-4au_new	agm-84	usn_agm-84c	AGM-84C	Air-to-surface missiles	AGM-84	operator list researched per nation	AUS	USA	W1S3
+ran_a-4g_new	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	AUS NZL	USA	W1S1 W1S2 W1S4 W1S5
+ran_a-4g_new	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	AUS NZL	USA	W1S1 W1S2 W1S4 W1S5
+ran_f-35b	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W2S1 W2S2
+ran_f-35b	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	BRA GBR ISR KWT NZL USA	W2S1 W2S2
+ran_f-35b	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W2S1 W2S2
+ran_f-35b	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W2S1 W2S2
+ran_f-35b	agm-84	usn_agm-84c	AGM-84C	Air-to-surface missiles	AGM-84	operator list researched per nation	AUS	USA	W2S3 W2S5 W2S6 W2S4
+ran_f-35b_late	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W2S1 W2S2
+ran_f-35b_late	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	BRA GBR ISR KWT NZL USA	W2S1 W2S2
+ran_f-35b_late	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W2S1 W2S2
+ran_f-35b_late	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	AUS	USA	W2S1 W2S2
+ran_mh-60r	agm-114	usa_agm-114b_zz	AGM-114B	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	AUS	USA	W1S12 W1S10 W1S13 W1S11
+ran_s-70b-2_seahawk	mk-46	usn_mk46_air	MK 46 M2	Torpedoes	MK 46	operator list researched per nation	AUS	CAN CHL ESP GBR GRC IDN IRN ISR ITA JPN KOR MAR NLD NZL PAK PRT USA VEN	W1S1 W1S2
+ran_sea_lynx_3	mk-46	usn_mk46_air	MK 46 M2	Torpedoes	MK 46	operator list researched per nation	AUS	CAN CHL ESP GBR GRC IDN IRN ISR ITA JPN KOR MAR NLD NZL PAK PRT USA VEN	W1S1 W1S2
+rcaf_cf-18	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	CAN	USA	W1S14 W1S2 W1S1 W1S13
+rcaf_cf-18	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	CAN	BRA GBR ISR KWT NZL USA	W1S14 W1S2 W1S1 W1S13
+rcaf_cf-18	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	CAN	USA	W1S14 W1S2 W1S1 W1S13
+rcaf_cf-18	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	CAN	USA	W1S14 W1S2 W1S1 W1S13
+rcaf_cf-18	aim-7	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	CAN	USA	W1S2 W1S6 W1S12 W1S11 W1S5 W1S1
+rcaf_cf-18	aim-7	usn_aim-7e	AIM-7E	Air-to-air missiles	AIM-7	operator list researched per nation	CAN	BHR EGY ESP GBR GRC IRN ISR ITA JPN KOR TUR USA	W1S2 W1S6 W1S12 W1S11 W1S5 W1S1
+rcaf_cf-18	aim-7	usn_aim-7e2	AIM-7E-2	Air-to-air missiles	AIM-7	operator list researched per nation	CAN	GBR IRN USA	W1S2 W1S6 W1S12 W1S11 W1S5 W1S1
+rcaf_cf-18	aim-7	usn_aim-7e4	AIM-7E-4	Air-to-air missiles	AIM-7	operator list researched per nation	CAN	IRN USA	W1S2 W1S6 W1S12 W1S11 W1S5 W1S1
+rcaf_cf-18	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CAN	KOR SAU USA	W1S2 W1S6 W1S5 W1S1
+rcaf_cf-18	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CAN	CHL ESP ITA JPN USA	W1S2 W1S6 W1S5 W1S1
+rcaf_cf-18	agm-65~2011	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CAN	KOR SAU USA	W1S4 W1S8 W1S7 W1S3
+rcaf_cf-18	agm-65~2011	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CAN	USA	W1S4 W1S8 W1S7 W1S3
+rcaf_cf-18	agm-65~2011	usaf_agm-65g2	AGM-65G-2	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CAN	USA	W1S4 W1S8 W1S7 W1S3
+rcaf_cf-18	agm-65~2011	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CAN	CHL ESP ITA JPN USA	W1S4 W1S8 W1S7 W1S3
+rcaf_cf-18	aim-7~1976	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	CAN	USA	W1S4 W1S3
+rcaf_cf-18	aim-7~1976	usn_aim-7e	AIM-7E	Air-to-air missiles	AIM-7	operator list researched per nation	CAN	BHR EGY ESP GBR GRC IRN ISR ITA JPN KOR TUR USA	W1S4 W1S3
+rcaf_cf-18	aim-7~1976	usn_aim-7e2	AIM-7E-2	Air-to-air missiles	AIM-7	operator list researched per nation	CAN	GBR IRN USA	W1S4 W1S3
+rcaf_cf-18	aim-7~1976	usn_aim-7e4	AIM-7E-4	Air-to-air missiles	AIM-7	operator list researched per nation	CAN	IRN USA	W1S4 W1S3
+rcaf_cf-18	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	CAN	AUS CHL JPN KOR USA	W1S6
+rcaf_cp-140_late	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CAN	KOR SAU USA	W2S2 W2S6 W2S10 W2S14 W2S13 W2S9 W2S5 W2S1
+rcaf_cp-140_late	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CAN	CHL ESP ITA JPN USA	W2S2 W2S6 W2S10 W2S14 W2S13 W2S9 W2S5 W2S1
+rcaf_cp-140_late	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	CAN	AUS CHL JPN KOR USA	W2S6 W2S10 W2S14 W1S2 W1S6 W1S4 W1S8 W1S3 W1S7 W1S1 W1S5 W2S13 W2S9 W2S5
+rcaf_ef-188b	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	CAN	USA	W1S14 W1S13
+rcaf_ef-188b	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	CAN	BRA GBR ISR KWT NZL USA	W1S14 W1S13
+rcaf_ef-188b	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	CAN	USA	W1S14 W1S13
+rcaf_ef-188b	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	CAN	USA	W1S14 W1S13
+rcaf_ef-188b	agm-65~2011	usn_agm-65b	AGM-65B	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CAN	CHE GRC ISR NZL SAU USA	W1S2 W1S4 W1S8 W1S6 W1S7 W1S5 W1S1 W1S3
+rcaf_ef-188b	agm-65~2011	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CAN	KOR SAU USA	W1S2 W1S4 W1S8 W1S6 W1S7 W1S5 W1S1 W1S3
+rcaf_ef-188b	agm-65~2011	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CAN	CHL ESP ITA JPN USA	W1S2 W1S4 W1S8 W1S6 W1S7 W1S5 W1S1 W1S3
+rcaf_ef-188b	aim-7~1982	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	CAN	USA	W1S2 W1S4 W1S12 W1S11 W1S1 W1S3
+rcaf_ef-188b	aim-7~1982	usn_aim-7e	AIM-7E	Air-to-air missiles	AIM-7	operator list researched per nation	CAN	BHR EGY ESP GBR GRC IRN ISR ITA JPN KOR TUR USA	W1S2 W1S4 W1S12 W1S11 W1S1 W1S3
+rcaf_ef-188b	aim-7~1982	usn_aim-7e2	AIM-7E-2	Air-to-air missiles	AIM-7	operator list researched per nation	CAN	GBR IRN USA	W1S2 W1S4 W1S12 W1S11 W1S1 W1S3
+rcaf_ef-188b	aim-7~1982	usn_aim-7e4	AIM-7E-4	Air-to-air missiles	AIM-7	operator list researched per nation	CAN	IRN USA	W1S2 W1S4 W1S12 W1S11 W1S1 W1S3
+rcaf_ef-188b	gbu-10~1999	usn_gbu-10	GBU-10/B	Bombs	GBU-10	operator list incomplete (bombs, charges)	CAN	AUS GRC KOR USA	W1S2 W1S4 W1S8 W1S6 W1S7 W1S5 W1S1 W1S3
+rcaf_ep-140b	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CAN	KOR SAU USA	W2S6 W2S5
+rcaf_ep-140b	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CAN	CHL ESP ITA JPN USA	W2S6 W2S5
+rn_frs1	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	USA	W1S1 W1S5
+rn_frs1	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	USA	W1S1 W1S5
+rn_frs1	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S5
+rn_nimrod_mr1	mk-46	usn_mk46_5_air	MK 46 M5	Torpedoes	MK 46	operator list researched per nation	GBR	ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	W1S2 W1S1 W1S3
+rn_nimrod_mr1	mk-46	usn_mk46_mod5_air	MK 46 M5	Torpedoes	MK 46	operator list researched per nation	GBR	ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	W1S2 W1S1 W1S3
+rn_nimrod_mr2	agm-84	usn_agm-84d	AGM-84D	Air-to-surface missiles	AGM-84	operator list researched per nation	GBR	AUS EGY JPN KWT MYS NZL OMN SGP TWN USA	W1S7 W1S6
+rn_nimrod_mr2	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	USA	W1S7 W1S6
+rn_nimrod_mr2	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	USA	W1S7 W1S6
+rn_nimrod_mr2	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	GBR	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S7 W1S6
+rn_nimrod_mr2	mk-46	usn_mk46_5_air	MK 46 M5	Torpedoes	MK 46	operator list researched per nation	GBR	ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	W1S2 W1S1 W1S3
+rn_nimrod_mr2	mk-46	usn_mk46_mod5_air	MK 46 M5	Torpedoes	MK 46	operator list researched per nation	GBR	ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	W1S2 W1S1 W1S3
+rn_sea_king_has5	mk-46	usn_mk46_5_air	MK 46 M5	Torpedoes	MK 46	operator list researched per nation	GBR	ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	W1S1 W1S4 W1S5 W1S2
+rn_sea_king_has5	mk-46	usn_mk46_mod5_air	MK 46 M5	Torpedoes	MK 46	operator list researched per nation	GBR	ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	W1S1 W1S4 W1S5 W1S2
+rn_wasp_has1	as-12	wp_as-12	Kh-25MP	Air-to-surface missiles	Kh-25	operator list researched per nation	BRA IDN MYS NLD NZL PHL ZAF GBR	SUN	W1S5 W1S3 W1S4 W1S6
+rn_wessex_has3	mk-46	usn_mk46_5_air	MK 46 M5	Torpedoes	MK 46	operator list researched per nation	GBR	ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	W1S1 W1S2
+rn_wessex_has3	mk-46	usn_mk46_mod5_air	MK 46 M5	Torpedoes	MK 46	operator list researched per nation	GBR	ARE AUS BEL BHR BRA CAN CHL ECU EGY ESP GRC ISR JPN KOR MEX NLD NOR NZL PER PHL PRT SAU THA TUR TWN USA	W1S1 W1S2
+rnzaf_a-4_kahu	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	NZL	KOR SAU USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4_kahu	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	NZL	CHL ESP ITA JPN USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4_kahu	aim-9	usn_aim-9b	AIM-9B	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	ARG AUS BEL BRA CAN CHE CHL DEU DNK ESP ETH FRA GBR GRC IRN ISR ITA JPN KOR MAR NLD NOR PAK PHL SWE THA TUR TWN USA VEN YUG ZAF	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4_kahu	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4_kahu	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4_kahu	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4_kahu	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4_kahu	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4gk	aim-9	usn_aim-9b	AIM-9B	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	ARG AUS BEL BRA CAN CHE CHL DEU DNK ESP ETH FRA GBR GRC IRN ISR ITA JPN KOR MAR NLD NOR PAK PHL SWE THA TUR TWN USA VEN YUG ZAF	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4gk	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4gk	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4gk	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4gk	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4k	aim-9	usn_aim-9b	AIM-9B	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	ARG AUS BEL BRA CAN CHE CHL DEU DNK ESP ETH FRA GBR GRC IRN ISR ITA JPN KOR MAR NLD NOR PAK PHL SWE THA TUR TWN USA VEN YUG ZAF	W1S1 W1S5
+rnzaf_a-4k	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	USA	W1S1 W1S5
+rnzaf_a-4k	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	USA	W1S1 W1S5
+rnzaf_a-4k	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S5
+rnzaf_a-4k	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S5
+rnzaf_a-4k	aim-9~1969	usn_aim-9b	AIM-9B	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	ARG AUS BEL BRA CAN CHE CHL DEU DNK ESP ETH FRA GBR GRC IRN ISR ITA JPN KOR MAR NLD NOR PAK PHL SWE THA TUR TWN USA VEN YUG ZAF	W1S2 W1S4
+rnzaf_a-4k	aim-9~1969	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	USA	W1S2 W1S4
+rnzaf_a-4k	aim-9~1969	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	USA	W1S2 W1S4
+rnzaf_a-4k	aim-9~1969	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S2 W1S4
+rnzaf_a-4k	aim-9~1969	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	NZL	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S2 W1S4
+rnzaf_p8	agm-84	usn_agm-84a	AGM-84A	Air-to-surface missiles	AGM-84	operator list researched per nation	NZL	AUS ESP GBR PAK THA USA	W2S2 W2S4 W2S3 W2S1
+rnzaf_p8	agm-84	usn_agm-84c	AGM-84C	Air-to-surface missiles	AGM-84	operator list researched per nation	NZL	USA	W2S2 W2S4 W2S3 W2S1
+rnzaf_p8	mk-54:torpedo	usn_mk54_2_air	MK 54 M2	Torpedoes	MK 54	operator list researched per nation	NZL	AUS USA	W1S5 W1S4 W1S3 W1S2 W1S1
+rok_f15k	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W1S1 W1S5 W1S6 W1S2
+rok_f15k	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	BRA GBR ISR KWT NZL USA	W1S1 W1S5 W1S6 W1S2
+rok_f15k	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W1S1 W1S5 W1S6 W1S2
+rok_f15k	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W1S1 W1S5 W1S6 W1S2
+rok_f15k	gbu-12	usn_gbu-12	GBU-12/B	Bombs	GBU-12	operator list incomplete (bombs, charges)	KOR	ARE AUS CAN ESP FRA GRC IND ITA PER SWE USA	W1S8 W1S10 W1S7 W1S9
+rok_f35a	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W2S1 W2S2
+rok_f35a	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	BRA GBR ISR KWT NZL USA	W2S1 W2S2
+rok_f35a	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W2S1 W2S2
+rok_f35a	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W2S1 W2S2
+rok_f35a	gbu-12~2019	usn_gbu-12	GBU-12/B	Bombs	GBU-12	operator list incomplete (bombs, charges)	KOR	ARE AUS CAN ESP FRA GRC IND ITA PER SWE USA	W2S5 W2S3 W2S4 W2S6
+rok_f35a	gbu-31	usn_gbu-31v4	GBU-31(V)4	Bombs	GBU-31	operator list incomplete (bombs, charges)	KOR	AUS USA	W2S5 W2S3 W1S5 W1S6 W2S4 W2S6
+rok_f35a	agm-158~2027	usn_agm-158b-2	AGM-158B-2	Air-to-surface missiles	AGM-158	operator list researched per nation	KOR	AUS JPN NLD USA	W2S3 W2S4
+rok_f35a	agm-158~2027	usn_agm-158c-3	AGM-158C-3	Air-to-surface missiles	AGM-158	operator list researched per nation	KOR	USA	W2S3 W2S4
+rok_f4e	mk-84~1967	usn_mk-84	MK 84	Bombs	MK 84	operator list incomplete (bombs, charges)	KOR	ARE ARG AUS CAN ESP FRA GRC IND JPN NLD PRT RVN USA	W1S15 W1S3 W1S14 W1S5 W1S4 W1S16
+rok_f4e	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+rok_f4e	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	BRA GBR ISR KWT NZL USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+rok_f4e	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+rok_f4e	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+rok_f4e	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	KOR	CHL ESP ITA JPN USA	W1S3 W1S4
+rok_f4e	gbu-12	usn_gbu-12	GBU-12/B	Bombs	GBU-12	operator list incomplete (bombs, charges)	KOR	ARE AUS CAN ESP FRA GRC IND ITA PER SWE USA	W1S3 W1S4
+rok_f4e	aim-7	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	KOR	USA	W1S8 W1S6 W1S7 W1S9
+rok_f4e	aim-7	usn_aim-7e4	AIM-7E-4	Air-to-air missiles	AIM-7	operator list researched per nation	KOR	IRN USA	W1S8 W1S6 W1S7 W1S9
+rok_f5e	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	CHL EGY FIN IRN JPN PRT THA USA YEM	W1S1 W1S2
+rok_f5e	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	KOR	CHL ESP ITA JPN USA	W1S3 W1S4
+rok_f5e	mk-84~1973	usn_mk-84	MK 84	Bombs	MK 84	operator list incomplete (bombs, charges)	KOR	ARE ARG AUS CAN ESP FRA GRC IND JPN NLD PRT RVN USA	W1S7
+rok_fa50	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W1S2 W1S1
+rok_fa50	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	BRA GBR ISR KWT NZL USA	W1S2 W1S1
+rok_fa50	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W1S2 W1S1
+rok_fa50	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W1S2 W1S1
+rok_kf16	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W1S1 W1S2
+rok_kf16	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	BRA GBR ISR KWT NZL USA	W1S1 W1S2
+rok_kf16	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W1S1 W1S2
+rok_kf16	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W1S1 W1S2
+rok_mh60	agm-114	usa_agm-114b_zz	AGM-114B	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	KOR	USA	W1S12 W1S10 W1S13 W1S11
+rok_mh60	agm-114	usa_agm-114k	AGM-114K	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	KOR	AUS FRA GBR JPN NLD USA	W1S12 W1S10 W1S13 W1S11
+rok_mh60	agm-114	usa_agm-114m_bf	AGM-114M	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	KOR	AUS ESP IRQ JPN USA	W1S12 W1S10 W1S13 W1S11
+rok_mh60	agm-114	usa_agm-114r2_hob	AGM-114R2	Air-to-surface missiles	AGM-114	nation listed for the family, variant not stated	KOR	AUS GBR USA	W1S12 W1S10 W1S13 W1S11
+rok_mh60	mk-54:torpedo	usn_mk54_2_air	MK 54 M2	Torpedoes	MK 54	operator list researched per nation	KOR	AUS USA	W1S1 W1S2
+rok_p-3c	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W2S4 W2S1
+rok_p-3c	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	BRA GBR ISR KWT NZL USA	W2S4 W2S1
+rok_p-3c	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W2S4 W2S1
+rok_p-3c	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	KOR	USA	W2S4 W2S1
+rsaf_tsr2_gr51	aim-9	usn_aim-9b	AIM-9B	Air-to-air missiles	AIM-9	operator list researched per nation	SAU	ARG AUS BEL BRA CAN CHE CHL DEU DNK ESP ETH FRA GBR GRC IRN ISR ITA JPN KOR MAR NLD NOR PAK PHL SWE THA TUR TWN USA VEN YUG ZAF	W2S1 W2S4
+rsaf_tsr2_gr51	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	SAU	USA	W2S1 W2S4
+rsaf_tsr2_gr51	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	SAU	BRA GBR ISR KWT NZL USA	W2S1 W2S4
+rsaf_tsr2_gr51	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	SAU	CHL EGY FIN IRN JPN PRT THA USA YEM	W2S1 W2S4
+rsaf_tsr2_gr51	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	SAU	USA	W2S1 W2S4
+rsaf_tsr2_gr51	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	SAU	USA	W2S1 W2S4
+rsaf_tsr2_gr51	agm-45~1974	usn_agm-45	AGM-45A	Air-to-surface missiles	AGM-45	operator list researched per nation	SAU	GBR IRN ISR USA	W2S1 W2S2 W2S3 W2S4
+rsaf_tsr2_gr51	agm-65	usaf_agm-65d2	AGM-65D-2	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	SAU	USA	W2S1 W2S2 W2S3 W2S4
+rsaf_tsr2_gr51	agm-65	usaf_agm-65g2	AGM-65G-2	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	SAU	USA	W2S1 W2S2 W2S3 W2S4
+rsaf_tsr2_gr51	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	SAU	CHL ESP ITA JPN USA	W2S1 W2S2 W2S3 W2S4
+rsaf_tsr2_gr51	gbu-10	usn_gbu-10	GBU-10/B	Bombs	GBU-10	operator list incomplete (bombs, charges)	SAU	AUS GRC KOR USA	W2S2 W2S3
+sin_hunter_fga74	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	SGP	KOR SAU USA	W1S1 W1S4
+sin_hunter_fga74	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	SGP	CHL ESP ITA JPN USA	W1S1 W1S4
+sin_hunter_fga74	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	SGP	USA	W1S1 W1S5 W1S6 W1S4
+sin_hunter_fga74	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	SGP	BRA GBR ISR KWT NZL USA	W1S1 W1S5 W1S6 W1S4
+sin_hunter_fga74	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	SGP	USA	W1S1 W1S5 W1S6 W1S4
+sin_hunter_fga74	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	SGP	USA	W1S1 W1S5 W1S6 W1S4
+sin_hunter_fga74	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	operator list researched per nation	SGP	ARE ARG AUS BHR CAN DEU DNK EGY ESP GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR NZL OMN PAK SAU SWE USA VEN	W1S1 W1S5 W1S6 W1S4
+sin_hunter_fga74	mk-82~1979	usn_mk-82	MK 82	Bombs	MK 82	operator list incomplete (bombs, charges)	SGP	ARE ARG AUS BRA CAN CHE CHL ESP FRA GBR GRC IDN IRN ISR ITA JOR JPN KOR MAR MEX MYS NLD NOR NZL PER PHL PRT QAT RVN SAU SDN THA TUN TUR TWN USA VNM	W1S1 W1S4
+sin_hunter_fga74	mk-82~1979	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	SGP	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S1 W1S4
+sin_hunter_fga74	bl-755	raf_bl755	BL755	Bombs	BL755	operator list incomplete (bombs, charges)	SGP	AUS CAN CHE GBR IRN KOR SAU	W1S1 W1S7 W1S4
+sin_hunter_fga74	mk-82	usn_mk-82	MK 82	Bombs	MK 82	operator list incomplete (bombs, charges)	SGP	ARE ARG AUS BRA CAN CHE CHL ESP FRA GBR GRC IDN IRN ISR ITA JOR JPN KOR MAR MEX MYS NLD NOR NZL PER PHL PRT QAT RVN SAU SDN THA TUN TUR TWN USA VNM	W1S7
+sp_ec_665_had-e	agm-114	usa_agm-114b_zz	AGM-114B	Air-to-surface missiles	AGM-114	operator list researched per nation	ESP	USA	W1S3 W1S4
+sp_ec_665_had-e	agm-114	usa_agm-114k_hh	AGM-114K	Air-to-surface missiles	AGM-114	operator list researched per nation	ESP	AUS FRA GBR JPN NLD USA	W1S3 W1S4
+sp_ec_665_had-e	agm-114	usa_agm-114l_mm	AGM-114L	Air-to-surface missiles	AGM-114	operator list researched per nation	ESP	ARE GBR IND ISR JPN KWT UKR USA	W1S3 W1S4
+sp_ec_665_had-e	agm-114	usa_agm-114r2_hob	AGM-114R2	Air-to-surface missiles	AGM-114	operator list researched per nation	ESP	AUS GBR USA	W1S3 W1S4
+spa_av-8a	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S5
+spa_av-8a	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	BRA GBR ISR KWT NZL USA	W1S1 W1S5
+spa_av-8a	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S5
+spa_av-8a	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S5
+spa_av-8a	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S5
+spa_av-8b	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	BRA GBR ISR KWT NZL USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	ESP	AUS CHL JPN KOR USA	W1S2 W1S6
+spa_av-8b	gbu-12~1977	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	ESP	AUS CHL JPN KOR USA	W1S3 W1S5
+spa_av-8b_plus	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b_plus	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	BRA GBR ISR KWT NZL USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b_plus	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b_plus	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b_plus	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b_plus	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b_plus	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	ESP	AUS CHL JPN KOR USA	W1S2 W1S3 W1S5 W1S6
+spa_ef2000	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S3 W1S4 W1S2
+spa_ef2000	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	BRA GBR ISR KWT NZL USA	W1S1 W1S3 W1S4 W1S2
+spa_ef2000	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S3 W1S4 W1S2
+spa_ef2000	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S3 W1S4 W1S2
+spa_ef2000	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S3 W1S4 W1S2
+spa_ef2000	gbu-10~2000	usn_gbu-10	GBU-10/B	Bombs	GBU-10	operator list incomplete (bombs, charges)	ESP	AUS GRC KOR USA	W1S3 W1S5 W1S7 W1S8 W1S6 W1S4
+spa_f-18a	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S3 W1S4 W1S2
+spa_f-18a	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	BRA GBR ISR KWT NZL USA	W1S1 W1S3 W1S4 W1S2
+spa_f-18a	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S3 W1S4 W1S2
+spa_f-18a	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S3 W1S4 W1S2
+spa_f-18a	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S3 W1S4 W1S2
+spa_f-18a	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S3 W1S4 W1S2
+spa_f-18a	aim-120	usn_aim-120d3	AIM-120D3	Air-to-air missiles	AIM-120	operator list researched per nation	ESP	AUS USA	W1S3 W1S7 W1S8 W1S4
+spa_f-18a	agm-84	usn_agm-84d	AGM-84D	Air-to-surface missiles	AGM-84	operator list researched per nation	ESP	AUS EGY JPN KWT MYS NZL OMN SGP TWN USA	W1S3 W1S5 W1S6 W1S4
+spa_f-18a	agm-88	usn_agm-88b_blk3a	AGM-88B Block IIIA	Air-to-surface missiles	AGM-88	nation listed for the family, variant not stated	ESP	AUS USA	W1S3 W1S5 W1S6 W1S4
+spa_f-18a	agm-88	usn_agm-88e	AGM-88E	Air-to-surface missiles	AGM-88	nation listed for the family, variant not stated	ESP	AUS DEU ITA USA	W1S3 W1S5 W1S6 W1S4
+spa_f-18a	agm-88	usn_agm-88g	AGM-88G	Air-to-surface missiles	AGM-88	nation listed for the family, variant not stated	ESP	AUS ITA USA	W1S3 W1S5 W1S6 W1S4
+spa_f-18a	aim-7~1986	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	ESP	USA	W1S3 W1S7 W1S8 W1S4
+spa_f-18a	aim-7~1986	usn_aim-7e2	AIM-7E-2	Air-to-air missiles	AIM-7	operator list researched per nation	ESP	GBR IRN USA	W1S3 W1S7 W1S8 W1S4
+spa_f-18a	aim-7~1986	usn_aim-7e4	AIM-7E-4	Air-to-air missiles	AIM-7	operator list researched per nation	ESP	IRN USA	W1S3 W1S7 W1S8 W1S4
+spa_f-18a	gbu-10~1993	usn_gbu-10	GBU-10/B	Bombs	GBU-10	operator list incomplete (bombs, charges)	ESP	AUS GRC KOR USA	W1S3 W1S5 W1S6 W1S4
+spa_f-18m	agm-84	usn_agm-84d	AGM-84D	Air-to-surface missiles	AGM-84	operator list researched per nation	ESP	AUS EGY JPN KWT MYS NZL OMN SGP TWN USA	W1S3 W1S5 W1S6 W1S4
+spa_f-18m	agm-88	usn_agm-88b_blk3a	AGM-88B Block IIIA	Air-to-surface missiles	AGM-88	nation listed for the family, variant not stated	ESP	AUS USA	W1S3 W1S5 W1S6 W1S4
+spa_f-18m	agm-88	usn_agm-88e	AGM-88E	Air-to-surface missiles	AGM-88	nation listed for the family, variant not stated	ESP	AUS DEU ITA USA	W1S3 W1S5 W1S6 W1S4
+spa_f-18m	agm-88	usn_agm-88g	AGM-88G	Air-to-surface missiles	AGM-88	nation listed for the family, variant not stated	ESP	AUS ITA USA	W1S3 W1S5 W1S6 W1S4
+spa_f-18m	aim-7~1986	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	ESP	USA	W1S3 W1S7 W1S8 W1S4
+spa_f-18m	aim-7~1986	usn_aim-7e2	AIM-7E-2	Air-to-air missiles	AIM-7	operator list researched per nation	ESP	GBR IRN USA	W1S3 W1S7 W1S8 W1S4
+spa_f-18m	aim-7~1986	usn_aim-7e4	AIM-7E-4	Air-to-air missiles	AIM-7	operator list researched per nation	ESP	IRN USA	W1S3 W1S7 W1S8 W1S4
+spa_f-18m	aim-7~1986	usn_aim-7m	AIM-7M	Air-to-air missiles	AIM-7	operator list researched per nation	ESP	AUS CAN EGY GRC IRQ ISR JOR JPN KOR MYS SAU SGP TWN UKR USA	W1S3 W1S7 W1S8 W1S4
+spa_f-18m	gbu-10~1993	usn_gbu-10	GBU-10/B	Bombs	GBU-10	operator list incomplete (bombs, charges)	ESP	AUS GRC KOR USA	W1S3 W1S5 W1S6 W1S4
+spa_f-4c	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+spa_f-4c	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	BRA GBR ISR KWT NZL USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+spa_f-4c	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	CHL EGY FIN IRN JPN PRT THA USA YEM	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+spa_f-4c	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+spa_f-4c	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+spa_f-4c	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+spa_f-4c	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+spa_f-4c	m-117~1971	usaf_m117	M117	Bombs	M117	operator list incomplete (bombs, charges)	ESP	AUS BRA CAN CHE CHL IDN IRN ISR JOR JPN KOR MAR MEX MYS PAK SAU SDN THA TUN TWN USA VNM	W1S3 W1S14 W1S5 W1S4
+spa_f-4c	aim-7	usn_aim-7d	AIM-7D	Air-to-air missiles	AIM-7	operator list researched per nation	ESP	USA	W1S8 W1S6 W1S7 W1S9
+spa_f-4c	aim-7	usn_aim-7e4	AIM-7E-4	Air-to-air missiles	AIM-7	operator list researched per nation	ESP	IRN USA	W1S8 W1S6 W1S7 W1S9
+spa_f-4c	aim-7	usn_aim-7m	AIM-7M	Air-to-air missiles	AIM-7	operator list researched per nation	ESP	AUS CAN EGY GRC IRQ ISR JOR JPN KOR MYS SAU SGP TWN UKR USA	W1S8 W1S6 W1S7 W1S9
+spa_f104g	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S7 W1S5 W1S6 W1S8 W1S2
+spa_f104g	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	BRA GBR ISR KWT NZL USA	W1S1 W1S7 W1S5 W1S6 W1S8 W1S2
+spa_f104g	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S7 W1S5 W1S6 W1S8 W1S2
+spa_f104g	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S7 W1S5 W1S6 W1S8 W1S2
+spa_f104g	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S7 W1S5 W1S6 W1S8 W1S2
+spa_f104g	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S7 W1S5 W1S6 W1S8 W1S2
+spa_f1c	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	CHL EGY FIN IRN JPN PRT THA USA YEM	W1S1 W1S7
+spa_f1c	r-550~1977-1987	fr_r550_magic_2	R.550 Magic 2	Air-to-air missiles	R.550	operator list researched per nation	ESP	ARE BRA ECU FRA GRC IND MAR PER QAT ROU TWN UKR VEN	W1S1 W1S7
+spa_f1c	am-39~1999	fr_am-39	AM-39 B1	Air-to-surface missiles	AM-39	operator list researched per nation	ESP	ARE ARG EGY FRA QAT	W1S4
+spa_f1c	am-39~1999	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	operator list researched per nation	ESP	FRA GRC	W1S4
+spa_f1e	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	CHL EGY FIN IRN JPN PRT THA USA YEM	W1S1 W1S2 W1S6 W1S7
+spa_f1e	r-550~1980-1987	fr_r550_magic_2	R.550 Magic 2	Air-to-air missiles	R.550	operator list researched per nation	ESP	ARE BRA ECU FRA GRC IND MAR PER QAT ROU TWN UKR VEN	W1S1 W1S7
+spa_f1e	am-39~1999	fr_am-39	AM-39 B1	Air-to-surface missiles	AM-39	operator list researched per nation	ESP	ARE ARG EGY FRA QAT	W1S4
+spa_f1e	am-39~1999	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	operator list researched per nation	ESP	FRA GRC	W1S4
+spa_mirage_iii	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S5
+spa_mirage_iii	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	BRA GBR ISR KWT NZL USA	W1S1 W1S5
+spa_mirage_iii	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	CHL EGY FIN IRN JPN PRT THA USA YEM	W1S1 W1S5
+spa_mirage_iii	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S5
+spa_mirage_iii	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W1S1 W1S5
+spa_mirage_iii	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S5
+spa_mirage_iii	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S5
+spa_mirage_iii	r-550	fr_r550_magic_2	R.550 Magic 2	Air-to-air missiles	R.550	operator list researched per nation	ESP	ARE BRA ECU FRA GRC IND MAR PER QAT ROU TWN UKR VEN	W1S1 W1S5
+spa_p-3a	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W2S4 W2S1
+spa_p-3a	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	BRA GBR ISR KWT NZL USA	W2S4 W2S1
+spa_p-3a	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W2S4 W2S1
+spa_p-3a	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	USA	W2S4 W2S1
+spa_p-3a	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W2S4 W2S1
+spa_p-3a	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	ESP	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W2S4 W2S1
+sui_hunter_f58	agm-65	usn_agm-65d	AGM-65D	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CHE	KOR SAU USA	W1S1 W1S4
+sui_hunter_f58	agm-65	usn_agm-65f	AGM-65F	Air-to-surface missiles	AGM-65	nation listed for the family, variant not stated	CHE	CHL ESP ITA JPN USA	W1S1 W1S4
+sui_hunter_f58	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	CHE	USA	W1S1 W1S4
+sui_hunter_f58	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	CHE	BRA GBR ISR KWT NZL USA	W1S1 W1S4
+sui_hunter_f58	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	CHE	USA	W1S1 W1S4
+sui_hunter_f58	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	CHE	USA	W1S1 W1S4
+sui_hunter_f58	aim-9	usn_aim-9l	AIM-9L	Air-to-air missiles	AIM-9	operator list researched per nation	CHE	ARE ARG AUS BHR CAN DEU DNK EGY ESP GBR GRC IRN IRQ ISR ITA JPN KOR KWT MAR MYS NLD NOR NZL OMN PAK SAU SWE USA VEN	W1S1 W1S4
+sui_hunter_f58	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	CHE	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S4
+swe_j29f	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	SWE	USA	W1S1 W1S2
+swe_j29f	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	SWE	BRA GBR ISR KWT NZL USA	W1S1 W1S2
+swe_j29f	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	SWE	USA	W1S1 W1S2
+swe_j29f	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	SWE	USA	W1S1 W1S2
+swe_j29f	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	SWE	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S2
+swe_j29f	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	SWE	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S2
+swe_j35f	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	operator list researched per nation	SWE	USA	W1S1 W1S3 W1S4 W1S2
+swe_j35f	aim-9	usn_aim-9d	AIM-9D	Air-to-air missiles	AIM-9	operator list researched per nation	SWE	BRA GBR ISR KWT NZL USA	W1S1 W1S3 W1S4 W1S2
+swe_j35f	aim-9	usaf_aim-9e	AIM-9E	Air-to-air missiles	AIM-9	operator list researched per nation	SWE	CHL EGY FIN IRN JPN PRT THA USA YEM	W1S1 W1S3 W1S4 W1S2
+swe_j35f	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	operator list researched per nation	SWE	USA	W1S1 W1S3 W1S4 W1S2
+swe_j35f	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	operator list researched per nation	SWE	USA	W1S1 W1S3 W1S4 W1S2
+swe_j35f	aim-9	usaf_aim-9p	AIM-9P	Air-to-air missiles	AIM-9	operator list researched per nation	SWE	ESP GRC IRN SGP USA	W1S1 W1S3 W1S4 W1S2
+swe_j35f	aim-9	usn_aim-9m	AIM-9M	Air-to-air missiles	AIM-9	operator list researched per nation	SWE	ARE ARG AUS BEL CAN CHL CZE EGY FIN GBR GRC ISR JOR KOR MYS NLD OMN PAK SAU SGP TUR TWN UKR USA	W1S1 W1S3 W1S4 W1S2
+swe_j35f	aim-9	usn_aim-9x	AIM-9X	Air-to-air missiles	AIM-9	operator list researched per nation	SWE	ARE AUS BEL BGR BHR CAN CHE DNK FIN IDN ISR ITA JPN KOR KWT MAR MYS NLD NOR OMN PHL POL QAT ROU SAU SGP SVK TUR TWN UKR USA	W1S1 W1S3 W1S4 W1S2
+tw_m2k-5di	r-550~1997	fr_r550	R.550 Magic	Air-to-air missiles	R.550	operator list researched per nation	TWN	ARE ARG AUS ECU EGY ESP FRA GRC IND IRQ JOR KWT LBY MAR PAK PER QAT SAU ZAF	W1S1 W1S3 W1S4 W1S2
+tw_m2k-5ei	r-550~1997	fr_r550	R.550 Magic	Air-to-air missiles	R.550	operator list researched per nation	TWN	ARE ARG AUS ECU EGY ESP FRA GRC IND IRQ JOR KWT LBY MAR PAK PER QAT SAU ZAF	W1S1 W1S3 W1S4 W1S2
+uae_m2k-9	am-39	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	nation listed for the family, variant not stated	ARE	FRA GRC	W1S3 W1S5 W1S4
+uae_m2k-9	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	ARE	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S9 W1S7 W1S6 W1S8 W1S4
+uae_m2k-9	gbu-12~2003	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	ARE	AUS CHL JPN KOR USA	W1S3 W1S6 W1S4
+uae_m2k-9	super-530~2000	fr_super-530f	Super 530F	Air-to-air missiles	Super 530F	operator list researched per nation	ARE	ECU ESP FRA IRQ JOR KWT QAT	W1S3 W1S4
+uae_m2k-9	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	ARE	AUS CHL JPN KOR USA	W1S9 W1S7 W1S8
+uae_m2k-9_dad	am-39	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	nation listed for the family, variant not stated	ARE	FRA GRC	W1S3 W1S5 W1S4
+uae_m2k-9_dad	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	ARE	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S9 W1S7 W1S6 W1S8 W1S4
+uae_m2k-9_dad	gbu-12~2003	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	ARE	AUS CHL JPN KOR USA	W1S3 W1S6 W1S4
+uae_m2k-9_dad	super-530~2000	fr_super-530f	Super 530F	Air-to-air missiles	Super 530F	operator list researched per nation	ARE	ECU ESP FRA IRQ JOR KWT QAT	W1S3 W1S4
+uae_m2k-9_dad	gbu-12	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	ARE	AUS CHL JPN KOR USA	W1S9 W1S7 W1S8
+uae_m2k_dad	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	ARE	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S9 W1S8 W1S4
+uae_m2k_dad	gbu-12~2014	usn_gbu-12d	GBU-12D	Bombs	GBU-12	operator list incomplete (bombs, charges)	ARE	AUS CHL JPN KOR USA	W1S9 W1S5 W1S8
+uae_m2k_dad	am-39~2000	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	nation listed for the family, variant not stated	ARE	FRA GRC	W1S5
+uae_m2k_ead	mk-82	usn_mk-82_snakeye	MK 82 Snakeye	Bombs	MK 82	operator list incomplete (bombs, charges)	ARE	ARG AUS CAN CHL ESP GBR IDN ISR ITA KOR NZL PER USA	W1S3 W1S4
+uae_m2k_rad	super-530~2000	fr_super-530f	Super 530F	Air-to-air missiles	Super 530F	operator list researched per nation	ARE	ECU ESP FRA IRQ JOR KWT QAT	W1S3 W1S4
+ukr_m2k-5f	r-550~2025	fr_r550	R.550 Magic	Air-to-air missiles	R.550	operator list researched per nation	UKR	ARE ARG AUS ECU EGY ESP FRA GRC IND IRQ JOR KWT LBY MAR PAK PER QAT SAU ZAF	W1S1 W1S2
+ukr_m2k-5f	super-530~2000	fr_super-530f	Super 530F	Air-to-air missiles	Super 530F	operator list researched per nation	UKR	ECU ESP FRA IRQ JOR KWT QAT	W1S3 W1S4
+ukr_m2k-5f	am-39~2000	fr_am-39	AM-39 B1	Air-to-surface missiles	AM-39	operator list researched per nation	UKR	ARE ARG EGY FRA QAT	W1S5
+ukr_m2k-5f	am-39~2000	fr_am-39_blk2_mod1	AM-39 B2M1	Air-to-surface missiles	AM-39	operator list researched per nation	UKR	FRA GRC	W1S5

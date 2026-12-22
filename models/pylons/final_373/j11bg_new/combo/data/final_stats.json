@@ -1,0 +1,12 @@
+{
+ "triangles": {
+  "lod0": 3206,
+  "lod1": 1500,
+  "lod2": 700
+ },
+ "overlaps": {
+  "GAME_fab250_1": 0,
+  "GAME_fab250_4": 0,
+  "GAME_fab250_6": 0
+ }
+}

@@ -1,0 +1,12 @@
+aircraft	nations	weapon_families	add	add_review	drop_review	stock_stores
+ara_s-61t	ARG	0	0	0	0	
+hn_p-3b	GRC	9	0	2	6	jasdf_asm-1 usn_agm-12b usn_agm-84a usn_agm-84c usn_agm-84d usn_aim-9l usn_mk-82 usn_mk-83 usn_mk44_air usn_mk46_air usn_mk46_mod5_air usn_mk54_dc usn_rockeye
+ins_sea_king_mk42	IND	2	0	0	0	mm_a244_air mm_a244s_air mm_a244s_mod1_air rn_dc_mk11 usn_mk44_air
+ins_sea_king_mk42a	IND	2	0	0	0	mm_a244_air mm_a244s_air mm_a244s_mod1_air rn_dc_mk11
+ins_sea_king_mk42b	IND	2	0	0	0	mm_a244s_air mm_a244s_mod1_air rn_dc_mk11
+usaf_b36	USA	7	0	0	0	usaf_b36_mk15 usaf_b36_mk17 usaf_b36_t12 usaf_m117 usn_mk-82 usn_mk-83 usn_mk-84
+usaf_f105d	USA	5	4	0	0	usaf_cbu-24 usaf_m117 usn_agm-12b usn_agm-45 usn_aim-9b
+usaf_f105f	USA	6	4	0	0	usaf_agm-78a usaf_cbu-24 usaf_m117 usn_agm-12b usn_agm-45 usn_aim-9b
+usaf_f105g	USA	4	0	0	0	usaf_agm-78b usaf_cbu-24 usaf_m117 usn_agm-45
+usaf_f86f	ARG AUS CAN DEU GRC IRN JPN NOR PAK PER PHL PRT TWN SAU KOR ESP THA TUN TUR GBR USA	2	3	0	0	usn_aim-9b usn_mk-83
+usaf_fj3m	USA	2	0	0	0	usn_aim-9b usn_mk-83

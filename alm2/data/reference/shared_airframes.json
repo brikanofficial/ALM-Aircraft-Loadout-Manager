@@ -1,0 +1,3502 @@
+{
+ "_doc": "Made by tools/shared_airframes.py (see its text): versions the sheets of one airframe lend each other, added by refdata.apply as versions only for the lending sheet's operator nations. aircraft -> its station family id -> [{store, nations {game nation: first year or 0}, stations, from [lending sheets]}].",
+ "aircraft": {
+  "ara_p-3b": {
+   "agm-84": [
+    {
+     "from": [
+      "hn_p-3b"
+     ],
+     "nations": {
+      "Greece": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S2",
+      "W2S3",
+      "W2S4"
+     ],
+     "store": "usn_agm-84c"
+    },
+    {
+     "from": [
+      "hn_p-3b"
+     ],
+     "nations": {
+      "Greece": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S2",
+      "W2S3",
+      "W2S4"
+     ],
+     "store": "usn_agm-84d"
+    }
+   ],
+   "mk-46": [
+    {
+     "from": [
+      "hn_p-3b"
+     ],
+     "nations": {
+      "Greece": 1965
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W1S5",
+      "W1S6",
+      "W1S7",
+      "W1S8"
+     ],
+     "store": "usn_mk44_air"
+    },
+    {
+     "from": [
+      "hn_p-3b"
+     ],
+     "nations": {
+      "Greece": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W1S5",
+      "W1S6",
+      "W1S7",
+      "W1S8"
+     ],
+     "store": "usn_mk46_5_air"
+    },
+    {
+     "from": [
+      "hn_p-3b"
+     ],
+     "nations": {
+      "Greece": 1992
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W1S5",
+      "W1S6",
+      "W1S7",
+      "W1S8"
+     ],
+     "store": "usn_mk46_mod5_air"
+    }
+   ]
+  },
+  "bre_m2kc_rdi": {
+   "r-550": [
+    {
+     "from": [
+      "fr_m2kc_rdi"
+     ],
+     "nations": {
+      "France": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "fr_r550"
+    }
+   ]
+  },
+  "bw_ec_665_had-e": {
+   "agm-114": [
+    {
+     "from": [
+      "aus_ec_665_had-e",
+      "fr_ec_665_had-e"
+     ],
+     "nations": {
+      "Australia": 0,
+      "France": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usa_agm-114b_zz"
+    },
+    {
+     "from": [
+      "aus_ec_665_had-e",
+      "fr_ec_665_had-e"
+     ],
+     "nations": {
+      "Australia": 0,
+      "France": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usa_agm-114l_mm"
+    },
+    {
+     "from": [
+      "aus_ec_665_had-e",
+      "fr_ec_665_had-e",
+      "sp_ec_665_had-e"
+     ],
+     "nations": {
+      "Australia": 2006,
+      "France": 0,
+      "Spain": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usa_agm-114m_bf"
+    },
+    {
+     "from": [
+      "aus_ec_665_had-e",
+      "fr_ec_665_had-e"
+     ],
+     "nations": {
+      "Australia": 0,
+      "France": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usa_agm-114r2_hob"
+    },
+    {
+     "from": [
+      "aus_ec_665_had-e",
+      "fr_ec_665_had-e",
+      "sp_ec_665_had-e"
+     ],
+     "nations": {
+      "Australia": 2021,
+      "France": 0,
+      "Spain": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usa_agm-114r_mp"
+    }
+   ]
+  },
+  "ch_f-5e": {
+   "agm-65": [
+    {
+     "from": [
+      "usaf_f-5e"
+     ],
+     "nations": {
+      "Brazil": 0,
+      "Indonesia": 0,
+      "Iran": 0,
+      "Jordan": 0,
+      "Malaysia": 0,
+      "Mexico": 0,
+      "Morocco": 0,
+      "RoC": 0,
+      "Saudi": 0,
+      "South_Korea": 0,
+      "Sudan": 0,
+      "Switzerland": 0,
+      "Thailand": 0,
+      "Tunisia": 0,
+      "US": 1989,
+      "Vietnam": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g"
+    },
+    {
+     "from": [
+      "usaf_f-5e"
+     ],
+     "nations": {
+      "Brazil": 0,
+      "Indonesia": 0,
+      "Iran": 0,
+      "Jordan": 0,
+      "Malaysia": 0,
+      "Mexico": 0,
+      "Morocco": 0,
+      "RoC": 0,
+      "Saudi": 0,
+      "South_Korea": 0,
+      "Sudan": 0,
+      "Switzerland": 0,
+      "Thailand": 0,
+      "Tunisia": 0,
+      "US": 1985,
+      "Vietnam": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usmc_agm-65e"
+    }
+   ],
+   "aim-9~1973": [
+    {
+     "from": [
+      "usaf_f-5e"
+     ],
+     "nations": {
+      "Brazil": 0,
+      "Indonesia": 0,
+      "Iran": 0,
+      "Jordan": 0,
+      "Malaysia": 0,
+      "Mexico": 0,
+      "Morocco": 0,
+      "RoC": 0,
+      "Saudi": 0,
+      "South_Korea": 0,
+      "Sudan": 0,
+      "Switzerland": 0,
+      "Thailand": 0,
+      "Tunisia": 0,
+      "US": 1983,
+      "Vietnam": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-3"
+    },
+    {
+     "from": [
+      "usaf_f-5e"
+     ],
+     "nations": {
+      "Brazil": 0,
+      "Indonesia": 0,
+      "Iran": 0,
+      "Jordan": 0,
+      "Malaysia": 0,
+      "Mexico": 0,
+      "Morocco": 0,
+      "RoC": 0,
+      "Saudi": 1989,
+      "South_Korea": 0,
+      "Sudan": 0,
+      "Switzerland": 0,
+      "Thailand": 0,
+      "Tunisia": 0,
+      "US": 1994,
+      "Vietnam": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-4"
+    },
+    {
+     "from": [
+      "usaf_f-5e"
+     ],
+     "nations": {
+      "Brazil": 0,
+      "Indonesia": 0,
+      "Iran": 0,
+      "Jordan": 0,
+      "Malaysia": 0,
+      "Mexico": 0,
+      "Morocco": 0,
+      "RoC": 0,
+      "Saudi": 0,
+      "South_Korea": 0,
+      "Sudan": 0,
+      "Switzerland": 0,
+      "Thailand": 0,
+      "Tunisia": 0,
+      "US": 1986,
+      "Vietnam": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usaf_aim-9p-5"
+    },
+    {
+     "from": [
+      "usaf_f-5e"
+     ],
+     "nations": {
+      "Brazil": 0,
+      "Indonesia": 0,
+      "Iran": 0,
+      "Jordan": 0,
+      "Malaysia": 0,
+      "Mexico": 0,
+      "Morocco": 0,
+      "RoC": 0,
+      "Saudi": 0,
+      "South_Korea": 0,
+      "Sudan": 0,
+      "Switzerland": 0,
+      "Thailand": 0,
+      "Tunisia": 0,
+      "US": 1965,
+      "Vietnam": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usaf_f-5e"
+     ],
+     "nations": {
+      "Brazil": 0,
+      "Indonesia": 0,
+      "Iran": 0,
+      "Jordan": 0,
+      "Malaysia": 0,
+      "Mexico": 0,
+      "Morocco": 0,
+      "RoC": 0,
+      "Saudi": 0,
+      "South_Korea": 0,
+      "Sudan": 0,
+      "Switzerland": 0,
+      "Thailand": 0,
+      "Tunisia": 0,
+      "US": 1965,
+      "Vietnam": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usaf_f-5e"
+     ],
+     "nations": {
+      "Brazil": 0,
+      "Indonesia": 0,
+      "Iran": 0,
+      "Jordan": 0,
+      "Malaysia": 0,
+      "Mexico": 0,
+      "Morocco": 0,
+      "RoC": 0,
+      "Saudi": 0,
+      "South_Korea": 0,
+      "Sudan": 0,
+      "Switzerland": 0,
+      "Thailand": 0,
+      "Tunisia": 0,
+      "US": 1970,
+      "Vietnam": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usaf_f-5e"
+     ],
+     "nations": {
+      "Brazil": 0,
+      "Indonesia": 0,
+      "Iran": 0,
+      "Jordan": 0,
+      "Malaysia": 0,
+      "Mexico": 0,
+      "Morocco": 0,
+      "RoC": 0,
+      "Saudi": 0,
+      "South_Korea": 0,
+      "Sudan": 0,
+      "Switzerland": 0,
+      "Thailand": 0,
+      "Tunisia": 0,
+      "US": 1972,
+      "Vietnam": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h"
+    },
+    {
+     "from": [
+      "usaf_f-5e"
+     ],
+     "nations": {
+      "Brazil": 0,
+      "Indonesia": 0,
+      "Iran": 0,
+      "Jordan": 0,
+      "Malaysia": 1997,
+      "Mexico": 0,
+      "Morocco": 0,
+      "RoC": 1997,
+      "Saudi": 0,
+      "South_Korea": 1997,
+      "Sudan": 0,
+      "Switzerland": 0,
+      "Thailand": 0,
+      "Tunisia": 0,
+      "US": 0,
+      "Vietnam": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9s"
+    }
+   ]
+  },
+  "ch_p-3a": {
+   "bme-330": [
+    {
+     "from": [
+      "spa_p-3a"
+     ],
+     "nations": {
+      "Spain": 1990
+     },
+     "stations": [
+      "W2S1",
+      "W2S10",
+      "W2S2",
+      "W2S3",
+      "W2S4",
+      "W2S7"
+     ],
+     "store": "spa_bme-330"
+    },
+    {
+     "from": [
+      "spa_p-3a"
+     ],
+     "nations": {
+      "Spain": 1990
+     },
+     "stations": [
+      "W2S1",
+      "W2S10",
+      "W2S2",
+      "W2S3",
+      "W2S4",
+      "W2S7"
+     ],
+     "store": "spa_bmep-330"
+    }
+   ],
+   "mk-46": [
+    {
+     "from": [
+      "spa_p-3a"
+     ],
+     "nations": {
+      "Spain": 1965
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W1S5",
+      "W1S6",
+      "W1S7",
+      "W1S8"
+     ],
+     "store": "usn_mk44_air"
+    }
+   ]
+  },
+  "exp_rafale_b": {
+   "am-39": [
+    {
+     "from": [
+      "fr_rafale_b"
+     ],
+     "nations": {
+      "France": 2012
+     },
+     "stations": [
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "fr_am-39_blk2_mod2"
+    }
+   ],
+   "am-39~2015": [
+    {
+     "from": [
+      "fr_rafale_b"
+     ],
+     "nations": {
+      "France": 2012
+     },
+     "stations": [
+      "W1S11"
+     ],
+     "store": "fr_am-39_blk2_mod2"
+    }
+   ]
+  },
+  "exp_rafale_b_l": {
+   "am-39": [
+    {
+     "from": [
+      "fr_rafale_b_l"
+     ],
+     "nations": {
+      "France": 2012
+     },
+     "stations": [
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "fr_am-39_blk2_mod2"
+    }
+   ]
+  },
+  "exp_rafale_c": {
+   "am-39": [
+    {
+     "from": [
+      "fr_rafale_c"
+     ],
+     "nations": {
+      "France": 2012
+     },
+     "stations": [
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "fr_am-39_blk2_mod2"
+    }
+   ],
+   "am-39~2015": [
+    {
+     "from": [
+      "fr_rafale_c"
+     ],
+     "nations": {
+      "France": 2012
+     },
+     "stations": [
+      "W1S11"
+     ],
+     "store": "fr_am-39_blk2_mod2"
+    }
+   ]
+  },
+  "exp_rafale_c_l": {
+   "am-39": [
+    {
+     "from": [
+      "fr_rafale_c_l"
+     ],
+     "nations": {
+      "France": 2012
+     },
+     "stations": [
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "fr_am-39_blk2_mod2"
+    }
+   ]
+  },
+  "exp_rafale_m": {
+   "am-39": [
+    {
+     "from": [
+      "fr_rafale_m"
+     ],
+     "nations": {
+      "France": 0
+     },
+     "stations": [
+      "W1S11"
+     ],
+     "store": "fr_am-39_blk2_mod1"
+    },
+    {
+     "from": [
+      "fr_rafale_m"
+     ],
+     "nations": {
+      "France": 2012
+     },
+     "stations": [
+      "W1S11"
+     ],
+     "store": "fr_am-39_blk2_mod2"
+    }
+   ]
+  },
+  "exp_rafale_m_l": {
+   "am-39": [
+    {
+     "from": [
+      "fr_rafale_m_l"
+     ],
+     "nations": {
+      "France": 0
+     },
+     "stations": [
+      "W1S11"
+     ],
+     "store": "fr_am-39"
+    },
+    {
+     "from": [
+      "fr_rafale_m_l"
+     ],
+     "nations": {
+      "France": 2012
+     },
+     "stations": [
+      "W1S11"
+     ],
+     "store": "fr_am-39_blk2_mod2"
+    }
+   ]
+  },
+  "fi_mig-21bis": {
+   "aa-2": [
+    {
+     "from": [
+      "wp_mig-21bis"
+     ],
+     "nations": {
+      "Cuba": 0,
+      "North_Korea": 0,
+      "Poland": 0,
+      "South_Yemen": 0,
+      "Soviet": 1977,
+      "Syria": 0,
+      "Vietnam": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "wp_aa-2-2"
+    }
+   ],
+   "aa-8": [
+    {
+     "from": [
+      "wp_mig-21bis"
+     ],
+     "nations": {
+      "Cuba": 0,
+      "North_Korea": 0,
+      "Poland": 0,
+      "South_Yemen": 0,
+      "Soviet": 0,
+      "Syria": 0,
+      "Vietnam": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "wp_aa-8a"
+    }
+   ]
+  },
+  "fr_mirage_iii": {
+   "aim-9~1965": [
+    {
+     "from": [
+      "spa_mirage_iii"
+     ],
+     "nations": {
+      "Spain": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9e"
+    },
+    {
+     "from": [
+      "spa_mirage_iii"
+     ],
+     "nations": {
+      "Spain": 1980
+     },
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9p"
+    }
+   ]
+  },
+  "gre_ab212": {
+   "mk-46": [
+    {
+     "from": [
+      "spa_ab212"
+     ],
+     "nations": {
+      "Spain": 1965
+     },
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_mk44_air"
+    }
+   ]
+  },
+  "gre_f-4e": {
+   "agm-65": [
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1989
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1985
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usmc_agm-65e"
+    }
+   ],
+   "aim-7": [
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S6",
+      "W1S7",
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-7d"
+    },
+    {
+     "from": [
+      "iriaf_f-4e",
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "Iran": 0,
+      "US": 0
+     },
+     "stations": [
+      "W1S6",
+      "W1S7",
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-7e4"
+    }
+   ],
+   "aim-9": [
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1983
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usaf_aim-9p-3"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1994
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usaf_aim-9p-4"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1986
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usaf_aim-9p-5"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9h"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9x"
+    }
+   ],
+   "aim-9~1972": [
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1983
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-3"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1994
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-4"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1986
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-5"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h"
+    }
+   ]
+  },
+  "idn_a-4e": {
+   "aim-9~1978": [
+    {
+     "from": [
+      "usn_a-4e"
+     ],
+     "nations": {
+      "US": 1967
+     },
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9e"
+    },
+    {
+     "from": [
+      "usn_a-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usn_a-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usn_a-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usn_a-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h"
+    },
+    {
+     "from": [
+      "usn_a-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9l"
+    },
+    {
+     "from": [
+      "usn_a-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9m"
+    }
+   ]
+  },
+  "iriaf_f-14a": {
+   "aim-54": [
+    {
+     "from": [
+      "usn_f-14a"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4",
+      "W2S1",
+      "W2S2",
+      "W2S3",
+      "W2S4"
+     ],
+     "store": "usn_aim-54c"
+    }
+   ],
+   "aim-7": [
+    {
+     "from": [
+      "usn_f-14a"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4",
+      "W1S5",
+      "W1S6",
+      "W1S7",
+      "W1S8"
+     ],
+     "store": "usn_aim-7d"
+    },
+    {
+     "from": [
+      "usn_f-14a"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4",
+      "W1S5",
+      "W1S6",
+      "W1S7",
+      "W1S8"
+     ],
+     "store": "usn_aim-7f"
+    },
+    {
+     "from": [
+      "usn_f-14a"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4",
+      "W1S5",
+      "W1S6",
+      "W1S7",
+      "W1S8"
+     ],
+     "store": "usn_aim-7m"
+    }
+   ],
+   "aim-9": [
+    {
+     "from": [
+      "usn_f-14a"
+     ],
+     "nations": {
+      "US": 1983
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-3"
+    },
+    {
+     "from": [
+      "usn_f-14a"
+     ],
+     "nations": {
+      "US": 1986
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-5"
+    },
+    {
+     "from": [
+      "usn_f-14a"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9b"
+    },
+    {
+     "from": [
+      "usn_f-14a"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usn_f-14a"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usn_f-14a"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usn_f-14a"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h"
+    },
+    {
+     "from": [
+      "usn_f-14a"
+     ],
+     "nations": {
+      "US": 1983
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9m"
+    },
+    {
+     "from": [
+      "usn_f-14a"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9x"
+    }
+   ]
+  },
+  "iriaf_f-4d": {
+   "agm-65": [
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 1989
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 1985
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usmc_agm-65e"
+    }
+   ],
+   "aim-7": [
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S6",
+      "W1S7",
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-7d"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S6",
+      "W1S7",
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-7f"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S6",
+      "W1S7",
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-7m"
+    }
+   ],
+   "aim-9": [
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 1983
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usaf_aim-9p-3"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 1986
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usaf_aim-9p-5"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9h"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 1983
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9m"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9x"
+    }
+   ],
+   "aim-9~1967": [
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 1983
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-3"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 1986
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-5"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 1983
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9m"
+    },
+    {
+     "from": [
+      "usaf_f-4d"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9x"
+    }
+   ]
+  },
+  "iriaf_f-4e": {
+   "agm-65": [
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1989
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1985
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usmc_agm-65e"
+    }
+   ],
+   "aim-7": [
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S6",
+      "W1S7",
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-7d"
+    },
+    {
+     "from": [
+      "gre_f-4e",
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "Greece": 0,
+      "US": 0
+     },
+     "stations": [
+      "W1S6",
+      "W1S7",
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-7f"
+    },
+    {
+     "from": [
+      "gre_f-4e",
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "Greece": 0,
+      "US": 0
+     },
+     "stations": [
+      "W1S6",
+      "W1S7",
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-7m"
+    }
+   ],
+   "aim-9": [
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1983
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usaf_aim-9p-3"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1994
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usaf_aim-9p-4"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1986
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usaf_aim-9p-5"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9h"
+    },
+    {
+     "from": [
+      "gre_f-4e",
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "Greece": 1989,
+      "US": 1983
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9m"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S10",
+      "W1S11",
+      "W1S12",
+      "W1S13"
+     ],
+     "store": "usn_aim-9x"
+    }
+   ],
+   "aim-9~1972": [
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1983
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-3"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1994
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-4"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 1986
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-5"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h"
+    },
+    {
+     "from": [
+      "gre_f-4e",
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "Greece": 0,
+      "US": 1983
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9m"
+    },
+    {
+     "from": [
+      "gre_f-4e",
+      "usaf_f-4e"
+     ],
+     "nations": {
+      "Greece": 0,
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9x"
+    }
+   ]
+  },
+  "jasdf_f-35b": {
+   "agm-158": [
+    {
+     "from": [
+      "ran_f-35b"
+     ],
+     "nations": {
+      "Australia": 2009
+     },
+     "stations": [
+      "W2S5",
+      "W2S6"
+     ],
+     "store": "raaf_agm-158a"
+    }
+   ],
+   "aim-120": [
+    {
+     "from": [
+      "ran_f-35b",
+      "usmc_f-35b"
+     ],
+     "nations": {
+      "Australia": 2019,
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W2S3",
+      "W2S4",
+      "W2S5",
+      "W2S6"
+     ],
+     "store": "usn_aim-120d"
+    }
+   ],
+   "aim-9": [
+    {
+     "from": [
+      "usmc_f-35b"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usmc_f-35b"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usmc_f-35b"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usmc_f-35b"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9h"
+    },
+    {
+     "from": [
+      "ran_f-35b",
+      "usmc_f-35b"
+     ],
+     "nations": {
+      "Australia": 0,
+      "US": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9m"
+    }
+   ]
+  },
+  "ph_f-8h": {
+   "aim-9": [
+    {
+     "from": [
+      "usn_f-8h"
+     ],
+     "nations": {
+      "US": 1967
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usaf_aim-9e"
+    },
+    {
+     "from": [
+      "usn_f-8h"
+     ],
+     "nations": {
+      "US": 1972
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usaf_aim-9j"
+    },
+    {
+     "from": [
+      "usn_f-8h"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usn_f-8h"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usn_f-8h"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usn_f-8h"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_aim-9h"
+    },
+    {
+     "from": [
+      "usn_f-8h"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_aim-9l"
+    },
+    {
+     "from": [
+      "usn_f-8h"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_aim-9m"
+    }
+   ]
+  },
+  "raaf_ea-18g": {
+   "agm-88": [
+    {
+     "from": [
+      "usn_ea-18g"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_agm-88a"
+    },
+    {
+     "from": [
+      "usn_ea-18g"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_agm-88b"
+    }
+   ]
+  },
+  "raaf_fa-18a": {
+   "agm-65": [
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 2002,
+      "Spain": 1990,
+      "US": 1989
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_agm-65g"
+    },
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 0,
+      "US": 1985
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usmc_agm-65e"
+    }
+   ],
+   "agm-84": [
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 0,
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_agm-84c"
+    }
+   ],
+   "aim-7~1985-2002": [
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 0,
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-7d"
+    },
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 0,
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-7e"
+    },
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 0,
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-7e2"
+    },
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 0,
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-7e4"
+    },
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 1982,
+      "Spain": 1980,
+      "US": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-7f"
+    }
+   ],
+   "aim-9~1985-2004": [
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 1996,
+      "US": 0
+     },
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "spa_aim-9juli"
+    },
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 1980,
+      "US": 0
+     },
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usaf_aim-9j"
+    },
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 1980,
+      "US": 1978
+     },
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usaf_aim-9p"
+    },
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 0,
+      "US": 1983
+     },
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usaf_aim-9p-3"
+    },
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 0,
+      "US": 1994
+     },
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usaf_aim-9p-4"
+    },
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 0,
+      "US": 1986
+     },
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usaf_aim-9p-5"
+    },
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 0,
+      "US": 0
+     },
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 0,
+      "US": 0
+     },
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 0,
+      "US": 0
+     },
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usn_fa-18a"
+     ],
+     "nations": {
+      "Canada": 0,
+      "Spain": 0,
+      "US": 0
+     },
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-9h"
+    }
+   ]
+  },
+  "raaf_fa-18f": {
+   "agm-154": [
+    {
+     "from": [
+      "usn_fa-18f"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S15",
+      "W1S16",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_agm-154c"
+    }
+   ],
+   "agm-88~2001": [
+    {
+     "from": [
+      "usn_fa-18f"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S15",
+      "W1S16",
+      "W1S3",
+      "W1S4",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_agm-88a"
+    },
+    {
+     "from": [
+      "usn_fa-18f"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S15",
+      "W1S16",
+      "W1S3",
+      "W1S4",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_agm-88b"
+    },
+    {
+     "from": [
+      "usn_fa-18f"
+     ],
+     "nations": {
+      "US": 1993
+     },
+     "stations": [
+      "W1S15",
+      "W1S16",
+      "W1S3",
+      "W1S4",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_agm-88c"
+    },
+    {
+     "from": [
+      "usn_fa-18f"
+     ],
+     "nations": {
+      "US": 2000
+     },
+     "stations": [
+      "W1S15",
+      "W1S16",
+      "W1S3",
+      "W1S4",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_agm-88c_blk5"
+    }
+   ],
+   "aim-9": [
+    {
+     "from": [
+      "usn_fa-18f"
+     ],
+     "nations": {
+      "US": 1994
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p-4"
+    },
+    {
+     "from": [
+      "usn_fa-18f"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usn_fa-18f"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usn_fa-18f"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usn_fa-18f"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h"
+    }
+   ]
+  },
+  "raaf_p8": {
+   "agm-84": [
+    {
+     "from": [
+      "rnzaf_p8"
+     ],
+     "nations": {
+      "NewZealand": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S2",
+      "W2S3",
+      "W2S4"
+     ],
+     "store": "usn_agm-65d"
+    }
+   ]
+  },
+  "ran_f-35b": {
+   "agm-158": [
+    {
+     "from": [
+      "jasdf_f-35b",
+      "usmc_f-35b"
+     ],
+     "nations": {
+      "Japan": 0,
+      "US": 0
+     },
+     "stations": [
+      "W2S5",
+      "W2S6"
+     ],
+     "store": "usn_agm-158c-3"
+    }
+   ],
+   "aim-9": [
+    {
+     "from": [
+      "usmc_f-35b"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usmc_f-35b"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usmc_f-35b"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usmc_f-35b"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9h"
+    }
+   ]
+  },
+  "rnzaf_p8": {
+   "agm-84": [
+    {
+     "from": [
+      "raaf_p8"
+     ],
+     "nations": {
+      "Australia": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S2",
+      "W2S3",
+      "W2S4"
+     ],
+     "store": "usn_agm-84a"
+    }
+   ],
+   "mk-54:torpedo": [
+    {
+     "from": [
+      "raaf_p8"
+     ],
+     "nations": {
+      "Australia": 2023
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usn_mk54_1_air"
+    },
+    {
+     "from": [
+      "raaf_p8"
+     ],
+     "nations": {
+      "Australia": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usn_mk54_2_air"
+    }
+   ]
+  },
+  "rok_p-3c": {
+   "aim-9": [
+    {
+     "from": [
+      "usn_p-3c"
+     ],
+     "nations": {
+      "Australia": 0,
+      "Japan": 1968,
+      "NewZealand": 0,
+      "Norway": 0,
+      "US": 1967
+     },
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usaf_aim-9e"
+    },
+    {
+     "from": [
+      "usn_p-3c"
+     ],
+     "nations": {
+      "Australia": 0,
+      "Japan": 1979,
+      "NewZealand": 1989,
+      "Norway": 0,
+      "US": 1972
+     },
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usaf_aim-9j"
+    },
+    {
+     "from": [
+      "usn_p-3c"
+     ],
+     "nations": {
+      "Australia": 0,
+      "Japan": 0,
+      "NewZealand": 0,
+      "Norway": 0,
+      "US": 1978
+     },
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usaf_aim-9p"
+    },
+    {
+     "from": [
+      "usn_p-3c"
+     ],
+     "nations": {
+      "Australia": 0,
+      "Japan": 0,
+      "NewZealand": 0,
+      "Norway": 0,
+      "US": 1983
+     },
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usaf_aim-9p-3"
+    },
+    {
+     "from": [
+      "usn_p-3c"
+     ],
+     "nations": {
+      "Australia": 0,
+      "Japan": 0,
+      "NewZealand": 0,
+      "Norway": 0,
+      "US": 1994
+     },
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usaf_aim-9p-4"
+    },
+    {
+     "from": [
+      "usn_p-3c"
+     ],
+     "nations": {
+      "Australia": 0,
+      "Japan": 0,
+      "NewZealand": 0,
+      "Norway": 0,
+      "US": 1986
+     },
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usaf_aim-9p-5"
+    },
+    {
+     "from": [
+      "usn_p-3c"
+     ],
+     "nations": {
+      "Australia": 0,
+      "Japan": 0,
+      "NewZealand": 0,
+      "Norway": 0,
+      "US": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usn_p-3c"
+     ],
+     "nations": {
+      "Australia": 0,
+      "Japan": 0,
+      "NewZealand": 0,
+      "Norway": 0,
+      "US": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usn_p-3c"
+     ],
+     "nations": {
+      "Australia": 0,
+      "Japan": 0,
+      "NewZealand": 0,
+      "Norway": 0,
+      "US": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usn_aim-9g"
+    },
+    {
+     "from": [
+      "usn_p-3c"
+     ],
+     "nations": {
+      "Australia": 0,
+      "Japan": 0,
+      "NewZealand": 0,
+      "Norway": 0,
+      "US": 0
+     },
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usn_aim-9h"
+    }
+   ],
+   "mk-46": [
+    {
+     "from": [
+      "usn_p-3c"
+     ],
+     "nations": {
+      "Australia": 1975,
+      "Japan": 0,
+      "NewZealand": 0,
+      "Norway": 0,
+      "US": 1968
+     },
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S3",
+      "W1S4",
+      "W1S5",
+      "W1S6",
+      "W1S7",
+      "W1S8",
+      "W2S1",
+      "W2S10",
+      "W2S2",
+      "W2S3",
+      "W2S4",
+      "W2S7",
+      "W2S8",
+      "W2S9"
+     ],
+     "store": "usn_mk46_mod1_air"
+    }
+   ]
+  },
+  "sp_ec_665_had-e": {
+   "agm-114": [
+    {
+     "from": [
+      "aus_ec_665_had-e",
+      "fr_ec_665_had-e"
+     ],
+     "nations": {
+      "Australia": 0,
+      "France": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usa_agm-114b_zz"
+    },
+    {
+     "from": [
+      "aus_ec_665_had-e",
+      "fr_ec_665_had-e"
+     ],
+     "nations": {
+      "Australia": 0,
+      "France": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usa_agm-114l_mm"
+    },
+    {
+     "from": [
+      "aus_ec_665_had-e",
+      "fr_ec_665_had-e"
+     ],
+     "nations": {
+      "Australia": 0,
+      "France": 0
+     },
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usa_agm-114r2_hob"
+    }
+   ]
+  },
+  "spa_av-8a": {
+   "aim-9": [
+    {
+     "from": [
+      "usmc_av-8a"
+     ],
+     "nations": {
+      "US": 1967
+     },
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9e"
+    },
+    {
+     "from": [
+      "usmc_av-8a"
+     ],
+     "nations": {
+      "US": 1983
+     },
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9p-3"
+    },
+    {
+     "from": [
+      "usmc_av-8a"
+     ],
+     "nations": {
+      "US": 1986
+     },
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usaf_aim-9p-5"
+    },
+    {
+     "from": [
+      "usmc_av-8a"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c"
+    },
+    {
+     "from": [
+      "usmc_av-8a"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9d"
+    },
+    {
+     "from": [
+      "usmc_av-8a"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9h"
+    },
+    {
+     "from": [
+      "usmc_av-8a"
+     ],
+     "nations": {
+      "US": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9x"
+    }
+   ]
+  },
+  "spa_f1c": {
+   "r-550~1977-1987": [
+    {
+     "from": [
+      "fr_f1c"
+     ],
+     "nations": {
+      "France": 0,
+      "Greece": 0,
+      "Jordan": 0,
+      "Kuwait": 0,
+      "South_Africa": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S7"
+     ],
+     "store": "fr_r550_magic_2"
+    }
+   ]
+  },
+  "spa_f1e": {
+   "r-550~1980-1987": [
+    {
+     "from": [
+      "fr_f1e"
+     ],
+     "nations": {
+      "Ecuador": 0,
+      "France": 0,
+      "Iraq": 0,
+      "Jordan": 0,
+      "Libya": 0,
+      "Qatar": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S7"
+     ],
+     "store": "fr_r550_magic_2"
+    }
+   ]
+  },
+  "spa_mirage_iii": {
+   "aim-9": [
+    {
+     "from": [
+      "fr_mirage_iii"
+     ],
+     "nations": {
+      "Argentina": 0,
+      "Australia": 0,
+      "France": 0,
+      "Switzerland": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9x"
+    }
+   ],
+   "r-550": [
+    {
+     "from": [
+      "fr_mirage_iii"
+     ],
+     "nations": {
+      "Argentina": 0,
+      "Australia": 0,
+      "France": 0,
+      "Switzerland": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "fr_r550_magic_2"
+    }
+   ]
+  },
+  "ukr_m2k-5f": {
+   "r-550~2025": [
+    {
+     "from": [
+      "fr_m2k-5f"
+     ],
+     "nations": {
+      "France": 0
+     },
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "fr_r550"
+    }
+   ]
+  },
+  "usmc_f-35b": {
+   "agm-158": [
+    {
+     "from": [
+      "ran_f-35b"
+     ],
+     "nations": {
+      "Australia": 2009
+     },
+     "stations": [
+      "W2S5",
+      "W2S6"
+     ],
+     "store": "raaf_agm-158a"
+    }
+   ]
+  },
+  "usn_a-4e": {
+   "aim-9": [
+    {
+     "from": [
+      "idn_a-4e"
+     ],
+     "nations": {
+      "Indonesia": 0
+     },
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9j"
+    },
+    {
+     "from": [
+      "idn_a-4e"
+     ],
+     "nations": {
+      "Indonesia": 0
+     },
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usaf_aim-9p"
+    }
+   ]
+  },
+  "usn_fa-18f": {
+   "agm-154": [
+    {
+     "from": [
+      "raaf_fa-18f"
+     ],
+     "nations": {
+      "Australia": 0
+     },
+     "stations": [
+      "W1S15",
+      "W1S16",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "raaf_agm-154c"
+    },
+    {
+     "from": [
+      "raaf_fa-18f"
+     ],
+     "nations": {
+      "Australia": 2017
+     },
+     "stations": [
+      "W1S15",
+      "W1S16",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "raaf_agm-154c-1"
+    }
+   ],
+   "agm-158": [
+    {
+     "from": [
+      "raaf_fa-18f"
+     ],
+     "nations": {
+      "Australia": 0
+     },
+     "stations": [
+      "W1S15",
+      "W1S16",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "raaf_agm-154c"
+    },
+    {
+     "from": [
+      "raaf_fa-18f"
+     ],
+     "nations": {
+      "Australia": 2017
+     },
+     "stations": [
+      "W1S15",
+      "W1S16",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "raaf_agm-154c-1"
+    },
+    {
+     "from": [
+      "raaf_fa-18f"
+     ],
+     "nations": {
+      "Australia": 0
+     },
+     "stations": [
+      "W1S15",
+      "W1S16",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "raaf_agm-158a"
+    },
+    {
+     "from": [
+      "raaf_fa-18f"
+     ],
+     "nations": {
+      "Australia": 2016
+     },
+     "stations": [
+      "W1S15",
+      "W1S16",
+      "W1S5",
+      "W1S6"
+     ],
+     "store": "usn_agm-84d"
+    }
+   ]
+  },
+  "usn_p-3c": {
+   "aim-9": [
+    {
+     "from": [
+      "rok_p-3c"
+     ],
+     "nations": {
+      "South_Korea": 1997
+     },
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usn_aim-9s"
+    }
+   ]
+  }
+ }
+}

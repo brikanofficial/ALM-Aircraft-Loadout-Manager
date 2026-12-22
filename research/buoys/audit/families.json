@@ -1,0 +1,1977 @@
+{
+ "SSQ-565": {
+  "scheme": "SSQ",
+  "nation": "Canada",
+  "kind": "active multistatic source",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-565",
+  "catalog": {
+   "designation": "AN/SSQ-565",
+   "nickname": "A-CASS",
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "LFA source with omni receive; ITAR-free Canadian design. Year not found."
+  },
+  "master_notes": "LFA coherent source with omni receiver (monostatic or multistatic); ping types CAS, CW (7 frequencies, 1-32 s) and FM (1-4 s, 100-400 Hz sweeps); >400 Hz transmit bandwidth; Li-SO2 battery; GPS (US and UK formats); 16.5 kg in launch container. Exact transmit band and source level not published (receiver band 1,600-2,000 Hz; SSQ-573 LFA receive band 1,411-2,188 Hz is matched to it). Ultra history: production of 573 and 565 began in Halifax in 2007, 'Canada's entry into multistatic expendable capability' - first service date not published, so service_year left null (2007 is the earliest possible). NSPA bought SSQ-565/573 from Ultra Electronics (Canada) in Q4 2019 for an unnamed NATO customer.",
+  "master_aka": "A-CASS; Q-565",
+  "game_stores": {}
+ },
+ "SSQ-536": {
+  "scheme": "SSQ",
+  "nation": "Canada",
+  "kind": "bathythermograph",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-536",
+  "catalog": {
+   "designation": "AN/SSQ-536",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Canadian-specification G-size BT buoy (536G), made in Dartmouth, Nova Scotia. Listed in the CP-140 equipment table on jproc.ca. Year not found."
+  },
+  "master_notes": "G-size BT buoy, functionally the same as the A-size SSQ-36B and the UK SSQ-937D; profiles 800 m within 12 min; scuttles within 30 h; Li-MnO2 battery. Dates disagree: DND's Sea King history (English and French editions) says the G-size Q-553G and Q536 were developed for Canadian helicopters and went into production in the early 1980s, while Ultra's datasheet says the SSQ-536G was qualified in 1999 (the 'G' suffix may mark a later variant). French-Canadian source (DND, translated): 'In Canada, the G-size Q-553G DIFAR and Q536 sonobuoys were designed specially for use aboard Canadian helicopters. Their production began in the early 1980s and continues today.' The 536G design became the basis of the UK SSQ-937D in 2007. France has received 536G from Ultra's Canadian site (Ultra, 2025). jproc's dedicated CP-140 SSQ-536 page: search failed after retries (bot check; fetch not permitted), so any year it gives was not used.",
+  "master_aka": "AN/SSQ-536G; Q-536G; Q536",
+  "game_stores": {}
+ },
+ "SSQ-530": {
+  "scheme": "SSQ",
+  "nation": "Canada",
+  "kind": "passive directional DIFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-530",
+  "catalog": {
+   "designation": "AN/SSQ-530",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Canadian-designated DIFAR (SSQ-530(3)) with four preset depths 30-300 m. Documented on the CP-140 from a 2004 photo; first year not found. Hobbyist-compiled page."
+  },
+  "master_notes": "Only source is a hobbyist-compiled CP-140 equipment table (jproc.ca): A-size, 31-channel 'Jezebel sonobuoy with Directional LOFAR (DIFAR) capability', made by Sparton, four preset depths 30-300 m, improved AN/SSQ-53A, battery life 1-4 h, documented from a 2004 photo. CAUTION (inference, unconfirmed): the four depths 30-300 m match Ultra's Canadian SSQ-53D(3) (30/60/120/300 m), the DIFAR RCAF Auroras were photographed using in 2018, so 'SSQ-530(3)' may be a misreading of 'SSQ-53D(3)' on the photo; no other source names an SSQ-530. Length/diameter are the A-size standard. Direct fetch of the jproc page failed after retries (bot check; further retry not permitted), so the row was read from a search excerpt. French-Canadian sources checked (DND 'Les ailes de la flotte'): no mention of SSQ-530.",
+  "master_aka": "AN/SSQ-530(3)",
+  "game_stores": {}
+ },
+ "SSQ-573": {
+  "scheme": "SSQ",
+  "nation": "Canada",
+  "kind": "passive directional DIFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-573",
+  "catalog": {
+   "designation": "AN/SSQ-573",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Multi-mode DIFAR / digital (HIDAR) / LFA receive buoy with GPS. Year not found."
+  },
+  "master_notes": "Multi-mode DIFAR: SSQ-53D(3) sensor with all-digital electronics; three modes - analog DIFAR, analog narrowband LFA receive (matched to SSQ-565) and digital high-dynamic-range GMSK (224 kbps); GPS in all modes; CFS/EFS; seawater battery; 9.2 kg in launch container; also a multistatic receiver. Production began in Halifax in 2007 (Ultra) - first service date not published, so service_year left null. NSPA bought SSQ-565/573 in Q4 2019 for an unnamed NATO customer.",
+  "master_aka": "Q-573",
+  "game_stores": {}
+ },
+ "SKF-15": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "active directional DICASS",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-15",
+  "catalog": {
+   "designation": "SKF-15",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-15",
+   "status": "ai_lead",
+   "notes": "The mod itself says fictional; its Chinese text says 2010s active omni instead of DICASS. Mod: IOC 1998, FOC 2003, 20 kg."
+  },
+  "master_notes": "NOT a real designation - the mod itself calls it fictional. Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Mod English text: '(fictional designation) DICASS type sonobuoys, 2010-era.' (kind set from this; the mod's Chinese text instead says 2010s active omnidirectional); IOC 1998 / FOC 2003, 20 kg, life 28800 s, transmitter range 1200; fitted to the Y-8FQ. Real counterparts: Sina (2015) says Chinese institutes developed active omnidirectional and active directional buoys after the mid-1970s (no dates or designations); the Type 605 set includes 4 active buoys (type unstated). No named Chinese active buoy was found.",
+  "master_aka": "plan_skf-15 (PLAN Pack mod store)",
+  "game_stores": {
+   "plan_skf-15": {
+    "name": "SKF-15",
+    "nick": "",
+    "source": "PLAN Pack",
+    "file_year": 1998,
+    "mass_kg": 20.0,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SKF-15",
+    "file_built_on": null
+   }
+  }
+ },
+ "SQ-5": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "bathythermograph",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SQ-5",
+  "catalog": {
+   "designation": "SQ-5",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Bathythermograph (environmental) buoy, not an acoustic search buoy. service_year 2017 is the KQ-200's service entry (ai_lead for the buoy itself)."
+  },
+  "master_notes": "Chinese source: Sina Military (June 2017) photo caption (translated): 'domestic SQ-5 temperature-depth sonobuoy, mainly used to measure the ocean background before laying active/passive airborne ASW sonobuoy patterns.' CMSI (2024): AVIC-developed, labeled a bathythermograph buoy, slightly taller than the SQ-4 with similar diameter; used on the KQ-200 and reportedly the Z-18F. The 2017 article illustrates its Type 605 discussion (a set with one temperature-depth buoy) with this SQ-5 photo but does not say the SQ-5 belongs to the 605 set. CORRECTION: the known service_year 2017 is the KQ-200's date, not the buoy's; the only buoy-specific date is the June 2017 photo, so set to null. No depth, size, life or radio figures are published.",
+  "master_aka": "SQ-5型温度深度声呐浮标 (SQ-5 temperature-depth sonobuoy); bathythermograph buoy",
+  "game_stores": {}
+ },
+ "SKF-20": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "other",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-20",
+  "catalog": {
+   "designation": "SKF-20",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-20",
+   "status": "ai_lead",
+   "notes": "PLAN Pack mod designation; no publication. Mod: IOC 2010, FOC 2015, 20 kg."
+  },
+  "master_notes": "NOT a real designation (PLAN Pack mod). Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Mod: '2020 Active Omni Sonobuoy.' (active omnidirectional; free-running vs command-activated not stated, so kind 'other'); IOC 2010 / FOC 2015, 20 kg, life 28800 s, transmitter range 1200; fitted to Y-9FQ, Z-18FA and Z-20F. Real counterpart: none named. Chinese institutes developed active omnidirectional buoys after the mid-1970s (Sina 2015); the Y-9's 'latest four types of sonobuoys' are unnamed (The Paper, Dec 2026).",
+  "master_aka": "plan_skf-20 (PLAN Pack mod store)",
+  "game_stores": {
+   "plan_skf-20": {
+    "name": "SKF-20",
+    "nick": "",
+    "source": "PLAN Pack",
+    "file_year": 2010,
+    "mass_kg": 20.0,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SKF-20",
+    "file_built_on": null
+   }
+  }
+ },
+ "SQ-4": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "other",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SQ-4",
+  "catalog": {
+   "designation": "SQ-4",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "AVIC (Luoyang Electro-optical Equipment Research Institute) buoy; acoustic type not published (SQ-5 is the bathythermograph, so SQ-4 is presumably the search buoy, ai_lead). The only publicly named PLAN sonobuoy designations found. service_year 2017 is the KQ-200's service entry (ai_lead for the buoy itself)."
+  },
+  "master_notes": "CMSI China Maritime Report 38 (2024): AVIC 'has reportedly developed at least two sonobuoys, the SQ-4 and SQ-5'; display photos (event unknown) show both with similar diameter, the SQ-5 slightly taller and labeled a bathythermograph buoy. They are the only buoys publicly reported on the KQ-200 (about 100 carried, launched from four rotary cabinets) and are reportedly also used on the Z-18F. The SQ-4's acoustic type is unpublished; calling it the search buoy is only an inference from SQ-5 being the BT, so kind stays 'other'. A PLAN Command College model cited by CMSI assumed sonobuoys with 2 km sonar range, 2 h life and 60 km radio range - modelling assumptions, not SQ-4 specs, so those fields stay null. Maker context: AVIC's Luoyang Institute of Electro-Optical Equipment (613 Institute) lists 'sonobuoy submarine search' as one of its four main fields and has filed sonobuoy patents (e.g. CN114084285A, filed 25 Feb 2022); a 2015 Sina photo caption shows domestic ASW sonobuoys 'produced by the Henan Luoyang Kaixin Optoelectronic R&D Center', to be carried by the GX-6 (possibly the same display, unconfirmed). CORRECTION: the known service_year 2017 is the KQ-200's service entry (CMSI), not the buoy's, and Sina reported the GX-6 'officially entered the force' already in July 2015; no buoy-specific date exists, so set to null. No Chinese-language source naming the SQ-4 was found.",
+  "master_aka": null,
+  "game_stores": {}
+ },
+ "SKF-14": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "passive directional DIFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-14",
+  "catalog": {
+   "designation": "SKF-14",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-14",
+   "status": "ai_lead",
+   "notes": "The mod itself says fictional. Mod: IOC 1995, FOC 2000, 30 kg (conflicts with its '2010-era' text)."
+  },
+  "master_notes": "NOT a real designation - the mod itself calls it fictional. Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Mod: '(fictional designation) DIFAR type sonobuoys, 2010-era.'; IOC 1995 / FOC 2000 (conflicts with '2010-era'), 30 kg, life 10800 s, transmitter range 1200; fitted to the Y-8FQ. Real counterpart: no Chinese DIFAR-type buoy designation has been published; the closest documented buoy for the KQ-200 is AVIC SQ-4 (acoustic type unpublished, CMSI 2024). History: China's first passive directional buoy (mid-1970s sea trials) used a rotating hydrophone and magnetic compass, i.e. not DIFAR-type (Sina 2015).",
+  "master_aka": "plan_skf-14 (PLAN Pack mod store)",
+  "game_stores": {
+   "plan_skf-14": {
+    "name": "SKF-14",
+    "nick": "",
+    "source": "PLAN Pack",
+    "file_year": 1995,
+    "mass_kg": 30.0,
+    "life_s": "10800",
+    "depth_ft": "100",
+    "sonar": "SKF-14",
+    "file_built_on": null
+   }
+  }
+ },
+ "SKF-2": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "passive directional other",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-2",
+  "catalog": {
+   "designation": "SKF-2",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-2",
+   "status": "ai_lead",
+   "notes": "Game designation; no publication found. Game: FOCDate 1980, 14 kg."
+  },
+  "master_notes": "NOT a real designation. Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Base-game text: 'a passive, directional sonobuoy used by the PLAN since mid-1970s' - it matches the real history. Real counterpart: China's first passive directional sonobuoy system. Sina Military (2015, translated): 'in the mid-1970s domestic airborne sonobuoys achieved their first major breakthrough: the passive directional buoy system was successfully developed and began sea trials'; besides hydrophone and radio it had a magnetic compass with an oscillator, and 'when the uniformly rotating hydrophone points toward the submarine the signal strengthens', giving the bearing. Designation, maker, exact test year and service entry are unpublished, so those fields stay null; service on the SH-5 (in service 1986, CMSI) is likely but not stated. The SH-5 had a buoy operator compartment, storage bay and launch bay (Sina 2015) and two launcher groups for different buoys (Sina 2019). Game values (FOC 1980, 14 kg, life 3600 s, depth 100 m, transmitter range 20) have no published basis.",
+  "master_aka": "plan_skf-2 (Sea Power base-game store); real counterpart: China's first passive directional sonobuoy (mid-1970s, designation unpublished)",
+  "game_stores": {
+   "plan_skf-2": {
+    "name": "SKF-2",
+    "nick": "",
+    "source": "Sea Power (stock)",
+    "file_year": 1980,
+    "mass_kg": 14.0,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SKF-2_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "SKF-16": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "passive directional other",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-16",
+  "catalog": {
+   "designation": "SKF-16",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-16",
+   "status": "ai_lead",
+   "notes": "PLAN Pack mod designation; no publication. Mod: IOC 2002, FOC 2008, 30 kg (conflicts with '2020s')."
+  },
+  "master_notes": "NOT a real designation (PLAN Pack mod). Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Mod: 'Passive directional sonobuoys in the 2020s.' (directional type not specified - 'other' here means unspecified, not proven non-DIFAR); IOC 2002 / FOC 2008 (conflicts with '2020s'), 30 kg, life 10800 s, transmitter range 1200; fitted to Y-9FQ, Z-18FA and Z-20F. Real counterparts, all unnamed: the Y-9 ASW aircraft shown at Airshow China 2026 is 'equipped with the latest four types of sonobuoys', and the Z-20F shows a sonobuoy launcher (The Paper, Dec 2026); for the Z-18F the only named buoys are SQ-4/SQ-5 (CMSI 2024).",
+  "master_aka": "plan_skf-16 (PLAN Pack mod store)",
+  "game_stores": {
+   "plan_skf-16": {
+    "name": "SKF-16",
+    "nick": "",
+    "source": "PLAN Pack",
+    "file_year": 2002,
+    "mass_kg": 30.0,
+    "life_s": "10800",
+    "depth_ft": "100",
+    "sonar": "SKF-16",
+    "file_built_on": null
+   }
+  }
+ },
+ "SKF-1": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "passive omni broadband",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-1",
+  "catalog": {
+   "designation": "SKF-1",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-1",
+   "status": "ai_lead",
+   "notes": "Game designation; no publication uses 'SKF'. Game: FOCDate 1975, 14 kg. Real-world context: the Qing-6 (Chinese Be-6 conversion, late 1960s) carried 63 non-directional buoys (Sina 2019), designation unknown."
+  },
+  "master_notes": "NOT a real designation. Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Base-game text: 'a passive-only omnidirectional sonobuoy used by the PLAN since 1960s'. Real counterpart (fields above describe it): the unnamed first-generation Chinese passive omnidirectional sonobuoy. Sina Military (2015, translated): Chinese sonobuoy systems began in the 1960s when, for the Qing-6 ASW flying boat, 'the 705 Institute, 613 Institute and other units jointly developed the first-generation domestic sonobuoy, launch rack and acoustic processing system'; the Qing-6 carried about 60 buoys; 'only the simplest passive omnidirectional sonobuoys'; several buoys were needed to fix a target and the operator could only use lights or sound to judge buoy and target status (hence 'broadband' - interpretation; no LOFAR analysis is mentioned). Sina (2019): the Qing-6 conversion of the late 1960s added MAD and a non-directional buoy launcher holding 63 buoys. In the 1970s an improved version with longer working range and longer radio data-link range was developed for the SH-5 (no figures). No exact years, so first_test_year/service_year stay null. Game values (FOC 1975, 14 kg, life 3600 s, depth 100 m, transmitter range 30) have no published basis.",
+  "master_aka": "plan_skf-1 (Sea Power base-game store); real counterpart: China's first-generation passive omnidirectional sonobuoy (designation unpublished)",
+  "game_stores": {
+   "plan_skf-1": {
+    "name": "SKF-1",
+    "nick": "",
+    "source": "Sea Power (stock)",
+    "file_year": 1975,
+    "mass_kg": 14.0,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SKF-1_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "SKF-12": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "VLAD vertical line array",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-12",
+  "catalog": {
+   "designation": "SKF-12",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-12",
+   "status": "ai_lead",
+   "notes": "PLAN Pack mod designation; English text only 'Passive Sonobuoy'. Mod: IOC 1990, FOC 1995, 20 kg."
+  },
+  "master_notes": "NOT a real designation (PLAN Pack mod). Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Mod: English text only 'Passive Sonobuoy', Chinese text 'vertical line-array sonobuoy' (kind set from that; input had 'other'); IOC 1990 / FOC 1995, 20 kg, life 3600 s, depth 100 m, transmitter range 30; fitted to the Y-8FQ. Real counterpart: none with a published designation. Sina Military (2015) says China 'successively developed a vertical line-array sonobuoy system and a deployable/retractable-array sonobuoy system' (no dates, designations or specs) - the closest real match. The only named buoys for the KQ-200/Y-8Q are AVIC SQ-4 (type unpublished) and SQ-5 (bathythermograph) (CMSI 2024).",
+  "master_aka": "plan_skf-12 (PLAN Pack mod store); 垂直线列阵声呐浮标 (mod Chinese text: vertical line-array sonobuoy)",
+  "game_stores": {
+   "plan_skf-12": {
+    "name": "SKF-12",
+    "nick": "",
+    "source": "PLAN Pack",
+    "file_year": 1990,
+    "mass_kg": 20.0,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SKF-12",
+    "file_built_on": null
+   }
+  }
+ },
+ "SKF-18": {
+  "scheme": "SKF",
+  "nation": "China",
+  "kind": "VLAD vertical line array",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SKF-18",
+  "catalog": {
+   "designation": "SKF-18",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": null,
+   "game_store": "plan_skf-18",
+   "status": "ai_lead",
+   "notes": "PLAN Pack mod designation; no publication. Mod: IOC 2006, FOC 2012, 20 kg."
+  },
+  "master_notes": "NOT a real designation (PLAN Pack mod). Claim check: the earlier finding is only partly right. SKF-1 and SKF-2 are Sea Power BASE-GAME stores (plan_skf-1/plan_skf-2, store origin 'base'); SKF-12/14/15/16/18/20 are added by the PLAN Pack mod (Steam Workshop 3775128499). Confirmed: no publication outside the game uses 'SKF' (web searches for 'SKF-1 sonobuoy' etc. find only the fan-made Sea Power Encyclopedia, which mirrors game files). Mod: English 'Passive Sonobuoy', Chinese 'vertical line-array sonobuoy' (kind set from that; input had 'other'); IOC 2006 / FOC 2012, 20 kg, life 3600 s, transmitter range 30; fitted to Y-9FQ and Z-20F. Real counterpart: none named. China has developed a vertical line-array sonobuoy system (Sina 2015, no date or designation); the Y-9's 'latest four types of sonobuoys' are unnamed (The Paper, Dec 2026).",
+  "master_aka": "plan_skf-18 (PLAN Pack mod store); 垂直线列阵声呐浮标 (mod Chinese text: vertical line-array sonobuoy)",
+  "game_stores": {
+   "plan_skf-18": {
+    "name": "SKF-18",
+    "nick": "",
+    "source": "PLAN Pack",
+    "file_year": 2006,
+    "mass_kg": 20.0,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SKF-18",
+    "file_built_on": null
+   }
+  }
+ },
+ "HQS-32": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "active command-activated CASS",
+  "introduced": 1983,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-32",
+  "catalog": {
+   "nickname": null,
+   "first_test_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "designation": "HQS-32",
+   "service_year": 1983,
+   "game_store": "alm_hqs-32",
+   "aka": "Type 83 high-performance sonobuoy (CASS)",
+   "status": "sourced",
+   "notes": "Procured FY1982-86 (about 3,500, blog). Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes."
+  },
+  "master_notes": "Procured FY1982-86 (about 3,500, blog). Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes.",
+  "master_aka": null,
+  "game_stores": {
+   "alm_hqs-32": {
+    "name": "HQS-32",
+    "nick": "CASS",
+    "source": "ALM",
+    "file_year": 1983,
+    "mass_kg": 17.2,
+    "life_s": "3600",
+    "depth_ft": "60",
+    "sonar": "ALM_SSQ-50_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-47"
+    ]
+   }
+  }
+ },
+ "HQS-33": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "active directional DICASS",
+  "introduced": 1985,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-33",
+  "catalog": {
+   "designation": "HQS-33",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": 1985,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "ai_lead",
+   "notes": "Domestic DICASS equivalent; variants 33B/C/D."
+  },
+  "master_notes": "Japanese Wikipedia lists HQS-33 as DICASS; a Jan 2009 notice is titled 'Sonobuoy (HQS-33D, for DICASS)'; ATLA's FY2024 plan lists 'DICASS buoy HQS-33D' (two lots), so it is current. Kanoya Air Base Museum caption for HQS-33B (translated): 'active-type sonobuoy with a special transceiver and magnetic compass; its mode can be switched by control from the patrol aircraft.' Blog kc45-jp citing the central procurement history: DICASS, procured from FY1985; 33B in the 1999 equipment yearbook, 33C by 2003, 33D from 2009. NEW: the maker of HQS-33C is NEC (日本電気), not Oki - sole-source contracts dated 26 Feb 2007 and 1 Mar 2007 in the FY2006 MoD contract list compiled by the DPJ; Oki's IR material mentions only passive buoys. A hobby blog lists 'active sonobuoy HQS-33C' and the HAS-107 sonobuoy control transmitter in the P-1 fit. Related: HQS-32 CASS (SSQ-50 equivalent, FY1982-86, 30-60 min life), HQS-35 low-frequency DICASS with GPS (P-1 era, from 2011).",
+  "master_aka": "HQS-33B; HQS-33C; HQS-33D; ダイキャスブイ (DICASS buoy); US equivalent: AN/SSQ-62 family (DICASS)",
+  "game_stores": {}
+ },
+ "HQS-15": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "multistatic receiver",
+  "introduced": 2011,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-15",
+  "catalog": {
+   "designation": "HQS-15",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": 2011,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "ai_lead",
+   "notes": "Horizontal-array receiver buoy (SSQ-101 equivalent) developed with the P-1. Oki confirms a horizontal-array buoy but not the designation."
+  },
+  "master_notes": "Procurement name 'horizontal-type sonobuoy' (水平型ソノブイ); Japanese Wikipedia classes it as ADAR. ATLA FY2024 plan lists 'horizontal-type sonobuoy HQS-15' plus an initial-cost lot (delivery by Feb 2026), so it is current. OSINFO blog (translated): earliest procurement found is Oct 2011, latest Nov 2024, all won by Oki Electric; probably a horizontal one-dimensional array (inferred from Oki patents - speculation). Blog kc45-jp: 'horizontal-type sonobuoy, equivalent of AN/SSQ-101; developed together with the P-1 (Sekai no Kansen, Oct 2019); notices start in 2011'; it is the receiver paired with the HQS-34 electric sound-source buoy in multistatic use. Oki IR (2026, translated): 'the horizontal sonobuoy is an acoustic sensor whose performance is improved by using multiple hydrophones' (diagram: floats and a hydrophone array). Background: TRDI's 'Future sonobuoy system' research on bistatic sonobuoy technology built receiver prototypes of horizontal, planar and 3-D types and sound sources of water-column-resonance and bending types (schedule FY1999-FY2005; external review 15 June 2005) - not stated to be the HQS-15 itself, so first_test_year is left null. service_year 2011 = first procurement. FY2016 buys included HQS-15 (HARUKAZE).",
+  "master_aka": "水平型ソノブイ (horizontal-type sonobuoy); ADAR; US equivalent: AN/SSQ-101 (ADAR)",
+  "game_stores": {}
+ },
+ "HQS-31": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "other",
+  "introduced": 1973,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-31",
+  "catalog": {
+   "designation": "HQS-31",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": 1973,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "ai_lead",
+   "notes": "Early domestic active buoy; produced FY1973-77 (about 3,600). HQS-31B FY1978-81, HQS-31C FY1980-91 (blog). Active type not specified."
+  },
+  "master_notes": "Early domestic ACTIVE (pinging) sonobuoy. Kanoya Air Base Museum caption (translated): 'HQS-31CB, active-type sonobuoy: an active sonar that emits its own pings.' Blog kc45-jp citing the Defense Agency central procurement history (translated): HQS-31 produced FY1973-FY1977, about 3,600 built; HQS-31B FY1978-FY1981, about 4,200; HQS-31C FY1980-FY1990 (Heisei 2; the blog writes '1991'), about 10,000. The blogger guesses it was P-2J-only (P-2J retired 1994; 3-year buoy storage life) - speculation, so no dispenser or retirement year is entered. The active sub-type (free-running range-only vs. command-activated) is stated nowhere: it predates the HQS-32 CASS (SSQ-50 equivalent, FY1982-86) and the HQS-33 DICASS, so an SSQ-47-like range-only buoy is plausible but unsourced; kind left 'other'. Maker not found. JMSDF buoy specs set a 3-year storage life (Board of Audit, 2006).",
+  "master_aka": "HQS-31B; HQS-31C; HQS-31CB",
+  "game_stores": {}
+ },
+ "HQS-12": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "other",
+  "introduced": 1982,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-12",
+  "catalog": {
+   "designation": "HQS-12",
+   "nickname": null,
+   "first_test_year": 1981,
+   "service_year": 1982,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "ai_lead",
+   "notes": "Domestic passive buoy (Oki) adopted for the P-3C; Showa 56-57 = FY1981-82. Personal blog summarizing official procurement histories; not independently confirmed."
+  },
+  "master_notes": "Domestic JMSDF passive sonobuoy. Kanoya Air Base Museum caption (translated): 'HQS-12, passive-type sonobuoy; the transmitter that sends to the patrol aircraft was moved from inside the buoy to a surface-floating float.' Blog kc45-jp (summarizing the Japan Ordnance Association (日本兵器工業会) 30-year history, the TRDI 50-year history and the Defense Agency central procurement history; translated): 'Made by Oki. FY1980 prototype, FY1981 tests, FY1982 start of mass production; adopted to match the P-3C fielded in 1983'; 'diameter 124 mm, length 914 mm, weight about 10 kg' (= A-size; mass is approximate); alias 'Type 83 sonobuoy - Passive Type II'. Known years agree (test 1981; 1982 = start of mass production, not a confirmed squadron service date). Kind kept 'other': no source says whether it is LOFAR (omni) or DIFAR. The same blog notes an 'HQS-11, DIFAR, SSQ-53A/B equivalent' in a 1987 magazine and wonders if that is a typo for HQS-12, while HQS-13 (from FY1986) is the documented DIFAR. Context: the first JMSDF P-3Cs were handed over in April 1981 (ANU Press). Main source is a personal blog citing official histories; not independently confirmed.",
+  "master_aka": "83式ソノブイ パッシブII型 (Type 83 sonobuoy, Passive Type II)",
+  "game_stores": {}
+ },
+ "HQS-6": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-6",
+  "catalog": {
+   "nickname": null,
+   "first_test_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "designation": "HQS-6",
+   "service_year": null,
+   "game_store": "alm_hqs-6",
+   "aka": "JMSDF buoy for the AN/APR-58 Julie / AN/AQA-3 Jezebel gear",
+   "status": "sourced",
+   "notes": "Depths 18-305 m and life 1/3/8 h match the SSQ-41B; year not found (listed in The March No.39, 1987). Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes."
+  },
+  "master_notes": "Depths 18-305 m and life 1/3/8 h match the SSQ-41B; year not found (listed in The March No.39, 1987). Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes.",
+  "master_aka": null,
+  "game_stores": {
+   "alm_hqs-6": {
+    "name": "HQS-6",
+    "nick": "LOFAR",
+    "source": "ALM",
+    "file_year": 1975,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-41B_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41b"
+    ]
+   }
+  }
+ },
+ "HQS-7": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-7",
+  "catalog": {
+   "nickname": null,
+   "first_test_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "designation": "HQS-7",
+   "service_year": null,
+   "game_store": "alm_hqs-7",
+   "aka": "long-life Jezebel (LOFAR) buoy",
+   "status": "sourced",
+   "notes": "Long-life LOFAR (7.8 kg, 8 h or more), on the SSQ-41 game file with its own mass and life; Oki-made (Kanoya museum). Year not found. Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes."
+  },
+  "master_notes": "Long-life LOFAR (7.8 kg, 8 h or more), on the SSQ-41 game file with its own mass and life; Oki-made (Kanoya museum). Year not found. Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes.",
+  "master_aka": null,
+  "game_stores": {
+   "alm_hqs-7": {
+    "name": "HQS-7",
+    "nick": "Long-life LOFAR",
+    "source": "ALM",
+    "file_year": 1971,
+    "mass_kg": 7.8,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-41_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41"
+    ]
+   }
+  }
+ },
+ "HQS-8": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-8",
+  "catalog": {
+   "nickname": null,
+   "first_test_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "designation": "HQS-8",
+   "service_year": null,
+   "game_store": "alm_hqs-8",
+   "aka": "long-life Jezebel (LOFAR) buoy",
+   "status": "sourced",
+   "notes": "Long-life LOFAR (8 kg, 24 h or more), on the SSQ-41 game file with its own mass and life; Oki-made (Kanoya museum). Year not found. Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes."
+  },
+  "master_notes": "Long-life LOFAR (8 kg, 24 h or more), on the SSQ-41 game file with its own mass and life; Oki-made (Kanoya museum). Year not found. Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes.",
+  "master_aka": null,
+  "game_stores": {
+   "alm_hqs-8": {
+    "name": "HQS-8",
+    "nick": "Long-life LOFAR",
+    "source": "ALM",
+    "file_year": 1971,
+    "mass_kg": 8.0,
+    "life_s": "86400",
+    "depth_ft": "100",
+    "sonar": "SSQ-41_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41"
+    ]
+   }
+  }
+ },
+ "HQS-9": {
+  "scheme": "HQS",
+  "nation": "Japan",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "HQS-9",
+  "catalog": {
+   "nickname": null,
+   "first_test_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "designation": "HQS-9",
+   "service_year": null,
+   "game_store": "alm_hqs-9",
+   "aka": "long-life Jezebel (LOFAR) buoy",
+   "status": "sourced",
+   "notes": "Long-life LOFAR (9 kg, 60 h or more), on the SSQ-41 game file with its own mass and life; Oki-made (Kanoya museum). Year not found. Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes."
+  },
+  "master_notes": "Long-life LOFAR (9 kg, 60 h or more), on the SSQ-41 game file with its own mass and life; Oki-made (Kanoya museum). Year not found. Brikan 2026-12-11 (question 1): sourced Japanese matches become ALM stores in place of the US buoy; leads stay notes.",
+  "master_aka": null,
+  "game_stores": {
+   "alm_hqs-9": {
+    "name": "HQS-9",
+    "nick": "Long-life LOFAR",
+    "source": "ALM",
+    "file_year": 1971,
+    "mass_kg": 9.0,
+    "life_s": "216000",
+    "depth_ft": "100",
+    "sonar": "SSQ-41_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41"
+    ]
+   }
+  }
+ },
+ "RGB-41": {
+  "scheme": "RGB",
+  "nation": "Russia",
+  "kind": "other",
+  "introduced": 2006,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-41",
+  "catalog": {
+   "designation": "RGB-41",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": 2006,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Out of the requested scope (Novella generation). Kind conflict: ruslet calls RGB-41 passive, revistaejercitos (Ka-27 upgrade) calls it active. Years are Il-38N/Il-38SD dates, not buoy-specific."
+  },
+  "master_notes": "Passive buoy of the Novella/Sea Dragon generation. Kind conflict resolved: Butowski (Jane's IDR, 16 Nov 2000) describes the GB-58 noise generator as 'co-operating with passive sonobuoys (such as the RGB-48 and earlier RGB-41)', and ruslet's Il-38N/Il-38SD pages list RGB-41 among passive buoys; only revistaejercitos calls it active. Omni or directional is not stated, so kind is 'other'. Pairing with the GB-58 (up to 1 kW, 10 s signals, 50-1200 m depth) means it can serve as a receiver for an active source. A Bharat Rakshak forum poster recalled that Novella's acoustic processor has 128 channels vs 96 on Sea Dragon (unverified recollection). Service years are the Il-38SD (2006) and Il-38N dates, not buoy-specific. No size, mass, depth or band found. Not in the base game.",
+  "master_aka": "РГБ-41",
+  "game_stores": {}
+ },
+ "RGB-48": {
+  "scheme": "RGB",
+  "nation": "Russia",
+  "kind": "other",
+  "introduced": 2006,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-48",
+  "catalog": {
+   "designation": "RGB-48",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": 2006,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Passive in both sources; omni or directional not stated. Same 2SD2 set also includes magnetic RMB-81, hydrological RTB-93 and active GB-58 buoys (ruslet)."
+  },
+  "master_notes": "Passive sonobuoy shown by Leninets at the Gelendzhik naval aviation exhibition in September 2000: 'similar size and construction to the RMB-81, but with an acoustic signal receiver and processor instead of the magnetometer'; it operates for 24 hours at depths from 50 m to 300 m (Butowski, Jane's IDR, 16 Nov 2000, quoted on Bharat Rakshak). Works with the GB-58 noise generator (up to 1 kW, 10 s, 50-1200 m). Omni or directional not stated, so kind is 'other'. Service years are Il-38SD/Il-38N dates, not buoy-specific; topwar (2021) questions whether it was ever bought for Russian service. Not in the base game.",
+  "master_aka": "РГБ-48; RGB-48M (РГБ-48М, listed by KIT-DN); 'RSL-48' (machine-translation artifact in topwar's English text)",
+  "game_stores": {}
+ },
+ "SSQ-61": {
+  "scheme": "SSQ",
+  "nation": "South Korea",
+  "kind": "bathythermograph",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-61",
+  "catalog": {
+   "nickname": null,
+   "first_test_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "designation": "AN/SSQ-61",
+   "service_year": null,
+   "game_store": null,
+   "status": "lead",
+   "notes": "Listed by the ROK Navy list as an underwater temperature (bathythermograph) buoy; not otherwise identified (may be a typo for SSQ-36). To check."
+  },
+  "master_notes": "Listed by the ROK Navy list as an underwater temperature (bathythermograph) buoy; not otherwise identified (may be a typo for SSQ-36). To check.",
+  "master_aka": null,
+  "game_stores": {}
+ },
+ "SSQ-926": {
+  "scheme": "SSQ",
+  "nation": "UK",
+  "kind": "active multistatic source",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-926",
+  "catalog": {
+   "designation": "SSQ-926",
+   "nickname": "ALFEA",
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "rn_ssq-926",
+   "status": "sourced",
+   "notes": "Active Low Frequency Electro-Acoustic source (1.6-2 kHz) for multistatic fields with HIDAR receivers. Year and first user not found."
+  },
+  "master_notes": "Coherent LF electro-acoustic source for multistatic fields with HIDAR (SSQ-955) receivers; commanded over UHF; programmable ping library; GPS. FW-MAG: built on Ultra sonar-countermeasure technology, 'reportedly several hundred' pings, 'originally targeted at the NIMROD MRA4' (the MRA4's Active Search Sonobuoy System was to enter service by March 2005 per Hansard 2000; ALFEA is not named there). A G-size 'G-ALFEA' is in development (Dstl task 2022). Source level and detection range not published ('high power'). First service year not found (earliest dated UK use: 2019 support contract). Game: mass 14.5 kg should be 15.9 kg; 21,600 s (6 h) life matches; foc 2002 unsourced.",
+  "master_aka": "ALFEA; Active Low Frequency Electro-Acoustic",
+  "game_stores": {
+   "rn_ssq-926": {
+    "name": "SSQ-926",
+    "nick": "ALFEA",
+    "source": "Euromod - Main Pack",
+    "file_year": 2002,
+    "mass_kg": 15.9,
+    "life_s": "21600",
+    "depth_ft": "100",
+    "sonar": "SSQ-101A_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "SSQ-937": {
+  "scheme": "SSQ",
+  "nation": "UK",
+  "kind": "bathythermograph",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-937",
+  "catalog": {
+   "designation": "SSQ-937",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Other UK type found: UK-specification G-size BT buoy (937D) made in Canada. Year not found."
+  },
+  "master_notes": "SSQ-937D: designed, built and qualified for the UK MoD; based on the Canadian SSQ-536G design from 2007; profiles 800 m within 10 min; scuttles within 30 h. Mass disagrees: datasheet 4.0 kg vs ref card 3.9 kg (datasheet used). An SSQ-937C appears in a hobbyist list, so earlier 937 variants existed; their details and the service year were not found.",
+  "master_aka": "SSQ-937D; SSQ-937C (earlier variant, hobbyist list)",
+  "game_stores": {}
+ },
+ "SSQ-954": {
+  "scheme": "SSQ",
+  "nation": "UK",
+  "kind": "passive directional DIFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-954",
+  "catalog": {
+   "designation": "SSQ-954",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "rn_ssq-954",
+   "status": "ai_lead",
+   "notes": "Only a hobbyist list names it (as a DIFAR). Maker, size and years not found."
+  },
+  "master_notes": "Military Periscope (free summary): G-size miniature passive DIFAR; the SSQ-954D 'has the capabilities of the SSQ-904 passive sonobuoy plus passive echo ranging to pinpoint the bearing'; depth, life and RF channel selectable remotely. Dimensions are the G-size standard, not a stated figure. Maker, weight, settings, users and years not found; no source ties it to the Nimrod (AQS-901), Sea King (AQS-902) or Merlin (AQS-903). Game: mass 5.0 kg, foc 1986 and the SSQ-41B stand-in sonar are unsourced.",
+  "master_aka": "SSQ-954D",
+  "game_stores": {
+   "rn_ssq-954": {
+    "name": "SSQ-954",
+    "nick": "",
+    "source": "Euromod - Main Pack",
+    "file_year": 1986,
+    "mass_kg": 5.0,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SSQ-41B_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "SSQ-904": {
+  "scheme": "SSQ",
+  "nation": "UK",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-904",
+  "catalog": {
+   "designation": "SSQ-904",
+   "nickname": "Mini-Jezebel (unconfirmed)",
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "rn_ssq-904",
+   "status": "ai_lead",
+   "notes": "No source found that names SSQ-904 or gives its type or size; the link to Ultra's 'Mini-Jezebel' line (from 1961) is unconfirmed."
+  },
+  "master_notes": "Military Periscope (free summary): SSQ-904 and SSQ-905 'LOFAR' buoys are F-size, with the original Jezebel's operating characteristics but one-third the length (12 in / 305 mm) and half the weight, same diameter as Jezebel. Diameter 124 mm assumes Jezebel used the NATO-standard 4 7/8 in diameter (RAF HS Journal: Jezebel buoys had 'NATO standard' diameter). Mass not stated in kg; the RAF HS Journal's 'around 5 lb' for Nimrod MR1 Jezebel buoys would imply ~1.1 kg but that Jezebel figure is unverified, so mass is left null. 'Mini-Jezebel' link NOT confirmed: Ultra's history says it began making 'Jezebel' and 'Mini-Jezebel' lines in 1961, and an F-size one-third-length Jezebel fits, but no source names the SSQ-904 as Mini-Jezebel. Maker, users and years not found. Context: the RN Sea King HAS5 (1981) carried 'JEZEBEL passive sonobuoys' with LAPADS (AQS-902), but the buoy designation is not given. Game: mass 2.5 kg and foc 1982 are unsourced.",
+  "master_aka": "SSQ-905 (companion F-size LOFAR)",
+  "game_stores": {
+   "rn_ssq-904": {
+    "name": "SSQ-904",
+    "nick": "",
+    "source": "Euromod - Main Pack",
+    "file_year": 1982,
+    "mass_kg": 2.5,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SSQ-41B_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "SSQ-906": {
+  "scheme": "SSQ",
+  "nation": "UK",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [
+   "SSQ-906G"
+  ],
+  "catalog_key": "SSQ-906",
+  "catalog": {
+   "designation": "SSQ-906",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": "SSQ-906G",
+   "game_store": "rn_ssq-906",
+   "status": "ai_lead",
+   "notes": "LOFAR omni buoy per a hobbyist list; the late-1990s Thomson Marconi Sonar brochure confirms UK-made LOFAR, DIFAR and BT buoys for the RAF and RN but not this designation. Year and size not found."
+  },
+  "master_notes": "Base SSQ-906 (pre-G) is poorly documented. Sources: hobbyist list 'SSQ-906 LOFAR Omni'; a 2019 Chinese review (Electronics Optics & Control) lists Ultra Electronics' LOFAR buoy SSQ-906 among NATO-standard digital buoys (translated: 'after the 1990s [the UK] produced NATO-standard digital-communication buoys, e.g. Ultra Electronics' LOFAR buoy SSQ-906, HIDAR SSQ-955, CAMBS SSQ-963, ALFEA SSQ-926 and BARRA SSQ-981E'). The current SSQ-906G/H are G-size (see SSQ-906G). Size, settings and years of the base model not found; RAF Nimrod/AQS-901 use not confirmed. Game: mass 2.5 kg and foc 1989 are unsourced.",
+  "master_aka": "",
+  "game_stores": {
+   "rn_ssq-906": {
+    "name": "SSQ-906",
+    "nick": "",
+    "source": "Euromod - Main Pack",
+    "file_year": 1989,
+    "mass_kg": 2.5,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SSQ-53B_Sonar",
+    "file_built_on": null
+   },
+   "rn_ssq-906g": {
+    "name": "SSQ-906G",
+    "nick": "",
+    "source": "Euromod - Main Pack",
+    "file_year": 2010,
+    "mass_kg": 5.6,
+    "life_s": "25200",
+    "depth_ft": "100",
+    "sonar": "SSQ-906G_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "SSQ-908": {
+  "scheme": "SSQ",
+  "nation": "UK",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-908",
+  "catalog": {
+   "designation": "SSQ-908",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Other UK type found: 2/3 A-size anchored wideband LOFAR (25-120 m water). Year not found."
+  },
+  "master_notes": "Only source is Ultra's 2021 sonobuoy reference card: wideband anchored LOFAR, 2/3 A-size, 8.1 kg, depths 15/30/60 m, anchors in 25-120 m of water, low-salinity capable, life 1/4/12 h or max, 99 channels, 1 W. Band, dimensions, users and years not found. Not in the game.",
+  "master_aka": "",
+  "game_stores": {}
+ },
+ "RGB-3": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "active directional DICASS",
+  "introduced": 1969,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-3",
+  "catalog": {
+   "designation": "RGB-3",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": 1969,
+   "game_store": "wp_rgb-3",
+   "status": "sourced",
+   "notes": "Self-contained passive/active drop sonar; 5 min active, 2 km active / 1.5 km passive. Few carried (ru.wikipedia: 3 on the Il-38). Removed from the export Il-38s for India. Game mass 18.5 kg looks like a decimal slip for 185 kg. Replaced in Korshun by the RGB-55A ranging buoy."
+  },
+  "master_notes": "Passive-active, essentially a self-contained droppable sonar: the submerged part holds the receiver, the transmitting projector and a pulse generator (airwar). It descends at 20 m/s, starts in passive noise-bearing mode and is switched to echo ranging by a special coded signal from the aircraft; the active mode is valuable when the submarine slows to quiet speed. Set of four buoys, each with its own control signal to avoid interference. Active mode lasts 5 min; detection 2 km active and 1-1.5 km passive (1.5 km on the Il-38 page). 1970 price 12,800 rubles. Veteran (otvaga): 30 min total life, 5 min active, up to 1 km with a new battery, used rarely because of cost and mostly early in Berkut service; ruslet: very expensive and unreliable. The export Il-38s for India had the RGB-3 programs deleted as 'not justified in practice' (airwar), and ruslet says RGB-3 was removed from the Il-38SD. Kind: command-activated directional active buoy (Soviet counterpart of DICASS, with a passive bearing mode). The known first_test_year 1965 was the Berkut state-trial year, not RGB-3-specific, so it is left null. Game: mass 185 kg matches; life 300 s matches the 5 min active mode; sonar depth 100 m and transmitter range 30 nmi are unsourced.",
+  "master_aka": "РГБ-3; Snipe Egg 3 (Western code name, per ruslet)",
+  "game_stores": {
+   "wp_rgb-3": {
+    "name": "RGB-3",
+    "nick": "Tracking",
+    "source": "Sea Power (stock)",
+    "file_year": 0,
+    "mass_kg": 185.0,
+    "life_s": "300",
+    "depth_ft": "100",
+    "sonar": "RGB-3_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "RGB-36": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "active directional DICASS",
+  "introduced": 1993,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-36",
+  "catalog": {
+   "designation": "RGB-36",
+   "nickname": "",
+   "first_test_year": 1985,
+   "service_year": 1993,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Directional active (DICASS-like) buoy; ruslet calls it passive/active. Tu-142MZ only."
+  },
+  "master_notes": "Active directional buoy of the Zarechye system 'giving the submarine's radial speed, range and bearing simultaneously in active mode' (airwar); ruslet calls it a directional passive/active buoy of 58 kg. Whether pings are commanded from the aircraft (as with the Korshun RGB-55A) is not stated; DICASS is used as the closest kind. first_test_year 1985: the Zarechye joint state trials began in April 1985 with the full buoy set except RGB-26 (deferred to the 1987-88 second stage), so RGB-36 was in the first stage (inferred from airwar's account). Frequency, source level, depth, life and size not found. Not in the base game.",
+  "master_aka": "РГБ-36",
+  "game_stores": {}
+ },
+ "RGB-2": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "passive directional other",
+  "introduced": 1969,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-2",
+  "catalog": {
+   "designation": "RGB-2",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": 1969,
+   "game_store": "wp_rgb-2",
+   "status": "sourced",
+   "notes": "Rotating directional array (8 rpm), 40-45 min life, carried in sets of 10; airwar's Be-12N page gives 45 kg. Base game already has a store wp_rgb-2 (Type=Sonobuoy, 14 kg) that was not on the mapping list."
+  },
+  "master_notes": "Passive directional buoy: the submerged part (acoustic system, compass, rotation drive, battery) goes down to 20 m; the float carries the transmitter and transponder (airwar). Descends at 15 m/s under a parachute that separates at impact. Noise from the target is turned into 0.2-0.3 s 'target' pulses tied to the compass bearing; one receive-transmit mode only. Life 40-45 min (airwar; ruslet Il-38 page says 25-40 min); 1970 price 4,600 rubles; set of 10. Usually dropped two at a time to fix a contact for attack (ruslet). Kamchatka museum data plate: 47 kg, 'acoustic antenna height' 25 m, detection 2 km, link range 40 km, readiness <= 30 s, drop altitude 200-2000 m at up to 700 km/h, water entry 17 m/s, sea state up to 5. Conflicts: mass 40 kg (airwar Il-38 and Tu-142 pages; this task's verified value) vs 47 kg (museum plate) vs 45 kg (airwar Be-12N page, per prior research); depth 20 m (airwar) vs 25 m (plate). The known first_test_year 1965 was the Berkut system's state-trial year, not an RGB-2 date, so it is left null; RGB-2 parachute problems delayed Tu-142 trials, and two RGB-2 barriers were first laid automatically on 17 Oct 1970. RGB-25 later deepened the hydrophone from 20 to 150 m because of this buoy's shallow depth. Game: mass 14 kg vs 40 kg; life 2700 s (45 min) fits; it uses the omni 'RGB-1_Sonar' although the real buoy is directional; sonar depth 100 m vs 20 m; transmitter range 30 nmi vs 40 km (22 nmi).",
+  "master_aka": "РГБ-2; Snipe Egg 2 (Western code name, per ruslet); 'RGB-2 Berkut' (ruslet's naming on the Be-12N)",
+  "game_stores": {
+   "wp_rgb-2": {
+    "name": "RGB-2",
+    "nick": "Refined Search",
+    "source": "Sea Power (stock)",
+    "file_year": 0,
+    "mass_kg": 40.0,
+    "life_s": "2700",
+    "depth_ft": "100",
+    "sonar": "ALM_RGB-2_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "RGB-25": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "passive directional other",
+  "introduced": 1980,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-25",
+  "catalog": {
+   "designation": "RGB-25",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": 1980,
+   "game_store": "wp_rgb-25_sonobuoy",
+   "status": "sourced",
+   "notes": "Variant RGB-25K. Sets of 10. Replaced by RGB-26 in Zarechye ('not very successful'). Game store mass 45 kg matches. Do not confuse with base-game wp_rgb-25 (Type=RBU, 84 kg): RGB there means rocket depth charge (RBU-2500); wp_rgb-10/12/60 are likewise RBU rounds."
+  },
+  "master_notes": "Passive directional audio-band buoy that measures the magnetic bearing of a noise source, like the Berkut RGB-2, but with the hydrophone depth raised from 20 to 150 m (airwar); metaljournal gives 20 or 150 m settings and the veteran 20 to 200 m. Antenna: a spatial folding array of five frames joined by hinges, 34 receivers, 7 kg, turned at 6-12 rpm; a ranging channel works with the aircraft's radar to fix the buoy's position (metaljournal). RF set of 10; 45 kg (ruslet, metaljournal; game value matches). Life: about 40 min (metaljournal, ruslet) or 45 min (veteran). Korshun's directional buoys had very strong side lobes (metaljournal). VPK decision 574-87 (Dec 1987): RGB-75 and RGB-25 were inoperable in sea states 3-5 and RGB-25 was to be modernized; in Zarechye the 'not very successful' RGB-25 was replaced by RGB-26, though airwar's Tu-142MZ armament line still lists RGB-25. Game: mass 45 kg matches; life 2700 s fits; sonar depth 100 m vs 20/150 m. Do not confuse with the base-game wp_rgb-25 (an RBU depth-charge rocket).",
+  "master_aka": "РГБ-25; RGB-25K (РГБ-25К) variant; RGB-25B (РГБ-25Б, listed by KIT-DN)",
+  "game_stores": {
+   "wp_rgb-25_sonobuoy": {
+    "name": "RGB-25",
+    "nick": "Refined Search",
+    "source": "Sea Power (stock)",
+    "file_year": 0,
+    "mass_kg": 45.0,
+    "life_s": "2700",
+    "depth_ft": "100",
+    "sonar": "RGB-25_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "RGB-26": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "passive directional other",
+  "introduced": 1993,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-26",
+  "catalog": {
+   "designation": "RGB-26",
+   "nickname": "",
+   "first_test_year": 1985,
+   "service_year": 1993,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Kind conflict: airwar describes bearing-taking (directional), ruslet calls it non-directional. 1987 = start of the trial stage that included RGB-26."
+  },
+  "master_notes": "Passive 'low-audio' (низкозвуковой) buoy that replaced the 'not very successful' audio-band RGB-25 in Zarechye; used for passive tracking with bearings taken on discrete (tonal) noise components (airwar). In the Zarechye joint state trials begun April 1985 'the passive directional RGB-26 buoys stubbornly would not measure the bearing'; trials were split into a first stage without RGB-26 and a second stage with the full set (13 Nov 1987 - 30 Nov 1988). ruslet: only the RGB-26 drew significant criticism. Mass 13.9 kg (ruslet). Corrections: first_test_year 1985 (start of the trials in which it failed) instead of the known 1987; kind kept as passive directional because airwar describes bearing measurement, while ruslet calls it non-directional (conflict). Depth, band, life, channels and size not found. Not in the base game.",
+  "master_aka": "РГБ-26",
+  "game_stores": {}
+ },
+ "RGB-1": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "passive omni broadband",
+  "introduced": 1969,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-1",
+  "catalog": {
+   "designation": "RGB-1",
+   "nickname": "",
+   "first_test_year": 1963,
+   "service_year": 1969,
+   "game_store": "wp_rgb-1",
+   "status": "sourced",
+   "notes": "Passive non-directional, 5-hydrophone string, auto-start; 2.5-3 h life (ruslet). Il-38 search-strike load 144 RGB-1 + 10 RGB-2 (max 216 RGB-1). The improved RGB-1A was usable by the Tu-142M (Korshun-K); a 2025 find attributed to RGB-1A was about 120 cm and 15 kg. 1965 = Berkut system state-trial year. Game mass 45 kg vs 14.2 kg real. 'Snipe Egg' names come from ruslet only."
+  },
+  "master_notes": "Passive omnidirectional audio-band buoy; vertical string of five hydrophones lowered to 35 (70) m after splashdown; falls at 34 m/s (airwar Il-38). Three modes: receive-transmit, marker (continuous transmission, 45 min) and standby (3 h) with three auto-start thresholds; after battery activation it transmits for 3-5 min, then switches to the preset mode. Each buoy of a 24-buoy set has its own transmitter frequency and transponder (beacon-responder) code; the SPIU scans all RGB-1 in 1 s (fast) or 60 s (slow) and can dwell 2, 6 or 10 s (airwar). Veteran (otvaga forum): with threshold 2, about 2.2 km against a Sturgeon and 1.5 km against a Los Angeles at 6-8 kn in type-1 hydrology, about 1.2 km reliably; Pacific Fleet crews kept channels 18, 20 and 21 for marker buoys. ruslet gives 14.2 kg, 1.7-4 km detection, 40-60 km link and 2.5-3 h life. 1970 price 3,200 rubles. At checks 20-30% of buoys were defective, more from some plants (airwar). Corrections: first test year 1963 (RGB-1 gave trouble in cold weather during the Il-38 prototype's second factory-test stage, begun 10 Mar 1963; ruslet) instead of the known 1965 Berkut state-trial year; mass 14 kg (airwar Tu-142 page, ru.wikipedia) instead of ruslet's 14.2 kg. RGB-1A: improved version carried by Korshun-K Tu-142Ms; a battered 2025 find off Wales that an unnamed analyst attributed to RGB-1A measured about 120 cm and 15 kg (BBC) - not a Soviet specification, so length is left null. Game: mass 45 kg vs 14 kg real; life 2700 s equals marker mode only (standby is 3 h = 10800 s); sonar depth 100 m vs 35/70 m; transmitter range 30 nmi vs 40-50 km (22-27 nmi).",
+  "master_aka": "РГБ-1; Snipe Egg 1 (Western code name, per ruslet); RGB-1A / РГБ-1А (improved variant; usable by Korshun-K on the Tu-142M)",
+  "game_stores": {
+   "wp_rgb-1": {
+    "name": "RGB-1",
+    "nick": "Basic Search",
+    "source": "Sea Power (stock)",
+    "file_year": 0,
+    "mass_kg": 14.0,
+    "life_s": "2700",
+    "depth_ft": "100",
+    "sonar": "RGB-1_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "RGB-15": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "passive omni broadband",
+  "introduced": 1980,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-15",
+  "catalog": {
+   "designation": "RGB-15",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": 1980,
+   "game_store": "wp_rgb-15_sonobuoy",
+   "status": "sourced",
+   "notes": "Broadband 2-5000 Hz, no auto-start threshold and no transponder, transmits continuously for 2 h; designed to be used with MGAB explosive sources for echo ranging (5-10 km). Sets of 16. RGB-15 and RGB-75 were to be replaced by RGB-16 after 1984 tests. Game calls it a 'basic search' omni buoy and gives 45 kg."
+  },
+  "master_notes": "Passive omnidirectional infrasonic-plus-audio buoy (2-5000 Hz) that also receives explosive-source (MGAB) blasts and their target echoes; it transmits continuously for 2 h after splashdown. No transponder: the information channel doubles as the ranging channel (a radar interrogation negatively modulates the carrier, giving a transponder-like radar mark). Hydrophone: an 80 mm x 1400 mm cylinder of six receivers, settable to 20, 150 or 400 m (metaljournal; the veteran writes '2,150,400 m', evidently 20/150/400). RF set of 16 buoys; 9.5 kg (airwar, metaljournal, ruslet agree). Typical search: an RGB-75 field at 10-15 km spacing, then a set of RGB-15, replaced after their 2 h. In 1983 Caribbean flights RGB-1 and RGB-15 were used for an 11 h 40 min track. VPK decision 574-87 (9 Dec 1987): active (explosive-source) search with RGB-15 did not detect submarines in the Barents Sea; replacement of RGB-75 and RGB-15 ordered; the unified RGB-16 replaced it (decided after 1984 tests). Game: mass 9.5 kg matches; life 2700 s vs 2 h (7200 s); sonar depth 100 m vs 20/150/400 m.",
+  "master_aka": "РГБ-15",
+  "game_stores": {
+   "wp_rgb-15_sonobuoy": {
+    "name": "RGB-15",
+    "nick": "Basic Search",
+    "source": "Sea Power (stock)",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "2700",
+    "depth_ft": "100",
+    "sonar": "RGB-15_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "RGB-75": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "passive omni LOFAR",
+  "introduced": 1980,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-75",
+  "catalog": {
+   "designation": "RGB-75",
+   "nickname": "",
+   "first_test_year": null,
+   "service_year": 1980,
+   "game_store": "wp_rgb-75_sonobuoy",
+   "status": "sourced",
+   "notes": "Infrasonic/low-frequency (2-60 Hz) search buoy, no transponder, transmits continuously up to 5 h, sets of 24; real ranges against quiet submarines fell to about 1 km. Tu-142M search-attack load per ruslet: 66 RGB-75, 44 RGB-15, 10 RGB-25, 10 RGB-55A. Game mass 50 kg vs 9.5 kg."
+  },
+  "master_notes": "Infrasonic / low-frequency (2-60 Hz) search buoy for opening up the picture over a large area; transmits continuously for up to 5 h after splashdown (veteran: depending on water temperature). No transponder: aircraft home on it only with the ARK-A81 radio compass. RF set of 24; two operators need up to 10 min to review a set; because all transmit continuously, laying more than one set caused mutual interference. 9.5 kg, 1214 mm long (metaljournal); fitted with two batteries (metaljournal). Designers expected at least 20 km and one set to cover 10-12 thousand km2, but quieter submarines cut ranges at low speed to about a kilometer or less (airwar). Service: kept secret and unused for two years; first used in the Barents Sea in 1981; on 1983 Caribbean flights fields of 12-16 buoys at 30-40 km covered up to 12,000 km2; tracking used on average four RGB-75 per hour. VPK decision 574-87 (Dec 1987): RGB-75 and RGB-25 inoperable in sea states 3-5; replacement ordered (became RGB-16). Game: mass 9.5 kg matches; life 18000 s (5 h) matches; sonar depth 100 m is unsourced (no depth found).",
+  "master_aka": "РГБ-75; Chick Egg (Western code name, per ruslet); 'РГ5-75' (misprint in metaljournal)",
+  "game_stores": {
+   "wp_rgb-75_sonobuoy": {
+    "name": "RGB-75",
+    "nick": "Long-Range Search",
+    "source": "Sea Power (stock)",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "18000",
+    "depth_ft": "100",
+    "sonar": "RGB-75_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "RGB-16": {
+  "scheme": "RGB",
+  "nation": "USSR",
+  "kind": "passive omni LOFAR",
+  "introduced": 1993,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "RGB-16",
+  "catalog": {
+   "designation": "RGB-16",
+   "nickname": "",
+   "first_test_year": 1984,
+   "service_year": 1993,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Unified replacement for RGB-75 and RGB-15 after 1984 tests; 64 radio channels (vs 24 in Korshun). Il-38 'Izumrud' upgrade (68-channel Volkhov receiver) used RGB-16 on about 12 aircraft; conversion dates not found. A Ukrspecexport catalogue quoted by CMSI gives 2-5 kHz. Service year 1993 is the formal Tu-142MZ adoption; first use was probably earlier (ai_lead). Not in the base game."
+  },
+  "master_notes": "Unified passive omni buoy replacing RGB-75 and RGB-15 (decision after 1984 tests); listens in the infrasonic and low audio band and also receives explosive-source echoes (tried on the Il-38 with little success). Frequency set raised from Korshun's 24 to 64 (airwar). Veteran (otvaga): hydrophone at 300 m, life up to 5 h, set of 64, usable to sea state 5 with range down by about a third, controlled from the Izumrud panel; Defense Express (2024) also gives up to 5 h. First Zarechye trial stage: search effectiveness against quiet submarines doubled with 1.3x fewer buoys than Korshun. TASS (2018) describes RGB-16 as a passive omnidirectional buoy that relays submarine noise and also receives and relays the carrier's radar signals. Band conflict: 2-5000 Hz (airwar Tu-142M3, printed 'Tc') vs 5-6000 Hz (airwar Il-38 page, garbled, and a Russian aviation site). first_test_year 1984 is the year flight-sea trials were COMPLETED (start not stated). Dimensions not found. Not in the base game.",
+  "master_aka": "РГБ-16; RGB-16-2 (РГБ-16-2, in airwar's Tu-142MZ armament line); RGB-16-1, RGB-16M, RGB-16MK (later variants listed by KIT-DN; RGB-16M and RGB-16MK were in a 2018 MoD tender)",
+  "game_stores": {}
+ },
+ "SSQ-50": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "active command-activated CASS",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-50",
+  "catalog": {
+   "designation": "AN/SSQ-50",
+   "nickname": "CASS",
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": "AN/SSQ-47",
+   "replaced_by": null,
+   "game_store": "alm_ssq-50",
+   "status": "sourced",
+   "notes": "Introduced 'early 1970s' (no exact year found). 38 lb; four fixed sonar frequencies 6.5-9.5 kHz. Japan's HQS-32 is described as an SSQ-50 equivalent (blog, ai_lead)."
+  },
+  "master_notes": "Holler: introduced in the early 1970s to replace the SSQ-47; range-only A-size buoy that pinged only when commanded over a UHF link; transducer first at 60 ft (18.3 m), commandable down to 1,500 ft (457 m); 38 lb (17.2 kg); four fixed sonar frequencies in 6.5-9.5 kHz, with non-interchangeable transducers; each frequency version used specific channels within the 31 RF channels. Military Periscope: initial production 1969; SSQ-50A life 1 h, SSQ-50B 30 min; one of four sonar frequencies; 31 RF channels; hydrophone dropped to one of two preset depths. service_year left null ('early 1970s' only; production 1969); the known 1971 was ai_lead. Exact CASS frequencies are not given; DOSITS lists 6.5/7.5/8.5/9.5 kHz for the DICASS, which Holler calls similar to the CASS in sonar frequency, so the same set is likely (unconfirmed). Japan built an equivalent, the HQS-32 (Japanese blog citing Defense Agency procurement histories, translated: 'CASS buoy, equivalent of the SSQ-50; about 3,500 produced, procured FY1982-86; operating time 30-60 min'; low confidence; the blog's year conversions are inconsistent). The Russian Wikipedia 'AN/SSQ-50' article actually describes an SSQ-41-type passive Jezebel buoy and is disregarded. The FAS AN/SSQ-50 page is dead and its archive copy could not be read: search failed after retries. Manufacturer, source level and detection range not found.",
+  "master_aka": "CASS (Command Activated Sonobuoy System); AN/SSQ-50A (1 h life); AN/SSQ-50B (30 min life)",
+  "game_stores": {
+   "alm_ssq-50": {
+    "name": "AN/SSQ-50",
+    "nick": "CASS",
+    "source": "ALM",
+    "file_year": 1972,
+    "mass_kg": 17.2,
+    "life_s": "3600",
+    "depth_ft": "60",
+    "sonar": "ALM_SSQ-50_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-47"
+    ]
+   }
+  }
+ },
+ "SSQ-62": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "active directional DICASS",
+  "introduced": 1980,
+  "lettered_rows_on_master_list": [
+   "SSQ-62A",
+   "SSQ-62B",
+   "SSQ-62C",
+   "SSQ-62D",
+   "SSQ-62E",
+   "SSQ-62F",
+   "SSQ-62G"
+  ],
+  "catalog_key": "SSQ-62",
+  "catalog": {
+   "designation": "AN/SSQ-62",
+   "nickname": "DICASS",
+   "first_test_year": null,
+   "service_year": 1980,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "usn_ssq-62",
+   "status": "sourced",
+   "notes": "ASU June 1980 (FAS); NRL says introduced late 1970s. The Spanish Navy mod store spa_ssq-62 is a Spanish-operated copy. Variant not stated in FMS notices or the 1996 Canadian source."
+  },
+  "master_notes": "Approval for Service Use June 1980 (FAS); NRL: \"introduced in the late 1970s\". With the SSQ-77 it gave a \"three-to-five fold improvement over existing active and passive airborne sensors\" (FAS). NRL: similar to the CASS in size, weight (CASS: 38 lb = 17.2 kg) and sonar frequency, with CW plus FM sweeps; early DICASS shared the CASS transducer problem (one frequency per transducer). No weight, life or depth was found for the original 62 (a hobbyist page cites \"4-hour life and 50 seconds of ping time\" without a source; not used). FMS notices name \"SSQ-62\" without a variant. Japanese counterpart: JMSDF HQS-33 DICASS, procured from FY1985 (Japanese blog citing the Defense Agency procurement history: \"昭和60年度(1985年)から調達を始めた\" = \"procurement began in FY1985\"). No RF range or source level found.",
+  "master_aka": "DICASS (Directional Command Activated Sonobuoy System); early SSQ-62A; Japanese counterpart HQS-33",
+  "game_stores": {
+   "spa_ssq-62": {
+    "name": "AN/SSQ-62",
+    "nick": "DICASS",
+    "source": "Spanish Navy Mod (Modern)",
+    "file_year": 1980,
+    "mass_kg": 16.3,
+    "life_s": "14400",
+    "depth_ft": "100",
+    "sonar": "SSQ-62_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-62"
+    ]
+   },
+   "usn_ssq-62": {
+    "name": "AN/SSQ-62",
+    "nick": "DICASS",
+    "source": "Sea Power (stock)",
+    "file_year": 1980,
+    "mass_kg": 16.3,
+    "life_s": "14400",
+    "depth_ft": "100",
+    "sonar": "SSQ-62_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-62b": {
+    "name": "AN/SSQ-62B",
+    "nick": "DICASS",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 16.3,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-62B_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-62c": {
+    "name": "AN/SSQ-62C",
+    "nick": "DICASS",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 16.3,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-62C_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-62d": {
+    "name": "AN/SSQ-62D/B",
+    "nick": "DICASS",
+    "source": "Euromod - Modern Royal Australian Navy Mod",
+    "file_year": 0,
+    "mass_kg": 16.3,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-62D_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-62e": {
+    "name": "AN/SSQ-62E",
+    "nick": "DICASS",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 16.3,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-62E_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-62f": {
+    "name": "AN/SSQ-62F",
+    "nick": "DICASS",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 16.3,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-62E_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-62g": {
+    "name": "AN/SSQ-62G",
+    "nick": "DICASS",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 16.3,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-62G_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "SSQ-125": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "active multistatic source",
+  "introduced": 2015,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-125",
+  "catalog": {
+   "designation": "AN/SSQ-125",
+   "nickname": "MAC source",
+   "first_test_year": 2010,
+   "service_year": 2015,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Coherent electro-acoustic source used with SSQ-101 receivers. First production buy FY2011 (first delivery April 2012); MAC fielded 2015. SSQ-125A was newly qualified in 2022 (Sparton press release). No store listed in scope. Norway date is the year Congress was notified (December 2016)."
+  },
+  "master_notes": "Source level 213 dB and 950 Hz fundamental come only from a Chinese review (Electronics Optics & Control, 2019: \"SSQ-125 采用多个压电陶瓷换能器构成线列发射阵，基频 950 Hz,声源级 213 dB\" = \"uses several piezoceramic transducers as a line transmit array, fundamental 950 Hz, source level 213 dB\"); no US source gives a figure (Ultra only says \"industry-leading source level\"). Test history: MAC operational test events on P-3C off Jacksonville in spring 2012, IOT&E on P-3C completed October 2013 (limited by a shortage of source buoys); MAC Phase 1 fielded 2015 (DOT&E). First test year 2010 kept from input (FY2011 budget data), not re-checked here. Duty cycle 10 % max (Sparton) or 8.3 % max (125B). Variants: SSQ-125A (NAVAIR FY24-26 sources sought, up to 18,000 a year; second source Lockheed Martin RMS), SSQ-125B (Ultra, 17.2 kg / 38 lb, 97 channels), \"Modified High Duty Cycle\" SSQ-125 (Sparton IDIQ for up to 20,000, 2024). Mass: 16.3 kg (36 lb) for SSQ-125 (Ultra card, Sparton). Japanese equivalent: JMSDF HQS-34 electric sound-source buoy (Japanese blog: \"電気式音源ブイ…SSQ-110シリーズ SSQ-125シリーズの同格\" = \"electric source buoy, equivalent of SSQ-110/SSQ-125 series\"). No RF range found.",
+  "master_aka": "MAC source; Low Frequency Coherent Source (LFCS, Ultra); Air Deployable Coherent Source (Forecast International); AEER source / ADLFP (Chinese review); variants SSQ-125A, SSQ-125B; \"Modified High Duty Cycle\" version (2024 contract)",
+  "game_stores": {}
+ },
+ "SSQ-15": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "active range-only",
+  "introduced": 1961,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-15",
+  "catalog": {
+   "designation": "AN/SSQ-15",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": 1961,
+   "replaced": null,
+   "replaced_by": "AN/SSQ-47",
+   "game_store": null,
+   "status": "sourced",
+   "notes": "First production active buoy; CW 26-38 kHz, about 2,500-yard range."
+  },
+  "master_notes": "First production active sonobuoy (1961): free-running CW pings, the same buoy receiving the echo; unpopular at first because of its unwieldy size and weight, accepted later when Julie and CODAR had detection problems; 'reliable 2,500-yard range' (2.29 km) with Doppler (Holler). Pings every 5 s per prc68's notes on the Navy AN/AQA-1 training film (secondary). Replaced in the late 1960s by the lighter A-size SSQ-47 (13-19 kHz, ping every 10 s, 0.25 W, 60/800 ft, 30 min per FAS). The Navy 'Introduction to Sonar' course says echo-ranging sonobuoys operate down to 200 ft (61 m) and report range only; it does not name the SSQ-15, so depth is left null. rf_channels left null: the buoy worked with the 16-channel ARR-26, which implies the first-generation 16-channel plan, but no source states it for the SSQ-15. Corrections vs known values: mass 27 kg, depth 61 m and 16 channels were ai_lead values and are now null. A 2019 Chinese review says the SSQ-15 had a rotating directional hydrophone ('比如具有旋转定向水听器的 SSQ-15', 'e.g. the SSQ-15 with a rotating directional hydrophone'); this contradicts Holler and is probably a mix-up with the SSQ-1/SSQ-20.",
+  "master_aka": "range-only (RO) echo-ranging sonobuoy",
+  "game_stores": {}
+ },
+ "SSQ-47": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "active range-only",
+  "introduced": null,
+  "lettered_rows_on_master_list": [
+   "SSQ-47B"
+  ],
+  "catalog_key": "SSQ-47",
+  "catalog": {
+   "designation": "AN/SSQ-47",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": "AN/SSQ-15",
+   "replaced_by": "AN/SSQ-50",
+   "game_store": "usn_ssq-47",
+   "status": "sourced",
+   "notes": "Sources give only 'late 1960s' (NRL) and '1960s' (museum); no exact year. Free-running CW ping every 10 s at one of six fixed frequencies (13-19 kHz)."
+  },
+  "master_notes": "Service year not found: NRL says \"late 1960s\"; the hobbyist prc68 table gives 1968 (secondary, not used). Free-running CW pulse every 10 s (NRL). Specs from FAS describe the 47B. Replaced the B-size SSQ-15; replaced in turn by the SSQ-50 CASS from the early 1970s (NRL). The 13.6 kg mass in the input \"specs\" was an unsourced estimate and is not used (game uses 16.3). Channels 1-12 come from the 1976-era table on prc68. No RF range or source level found.",
+  "master_aka": "range-only (RO) active sonobuoy; \"ranger buoy\" (FAS); variants SSQ-47A, SSQ-47B",
+  "game_stores": {
+   "usn_ssq-47": {
+    "name": "AN/SSQ-47",
+    "nick": "Range-Only",
+    "source": "Sea Power (stock)",
+    "file_year": 1968,
+    "mass_kg": 16.3,
+    "life_s": "1800",
+    "depth_ft": "100",
+    "sonar": "SSQ-47_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "SSQ-36": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "bathythermograph",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-36",
+  "catalog": {
+   "designation": "AN/SSQ-36",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Brief per scope. First service year not found; spec MIL-B-22356 had reached revision F by 1985. SSQ-36B was being bought from Hermes (Canada) and Sparton by FY94. Canada date is 'in use by' (Air Fan International, July 1996, quoted on jproc.ca). Italian buys were stock replenishments, so earlier use is implied."
+  },
+  "master_notes": "Service year not found; the SSQ-36 already appears (channels 12/14/16) in the channel table that prc68 places in the time frame of NAVAIR 28-SSQ-500-1 (1976), so it was in use by about 1976. SSQ-36B mass varies by maker and sheet: 7.7 kg / 17 lb (Ultra 2021 card and Feb 2024 datasheet), 8.53 kg / 18.8 lb (Sparton), and an internally inconsistent \"14.9 lbs / 4.8 kg\" on Ultra's March 2026 sheet. Operating depth 2,625 ft = 800 m; 1000/2000 ft = 305/610 m. NAVAIR FY24-26 sources sought: up to 7,500 SSQ-36B a year. India requested the SSQ-36 with the 53G/62F in Aug 2024 for P-8I/MH-60R (IDSA). Japanese Wikipedia: the JMSDF uses its own BT buoy HQS-51 instead (\"海上自衛隊では、BTブイ HQS-51を使用している\" = \"the JMSDF uses the HQS-51 BT buoy\"). No RF range found.",
+  "master_aka": "BT (bathythermograph) sonobuoy; SSQ-36B \"EXBT\"; Navy spec title \"Bathythermograph Transmitting Set AN/SSQ-36B\"",
+  "game_stores": {}
+ },
+ "SSQ-101": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "multistatic receiver",
+  "introduced": 2001,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-101",
+  "catalog": {
+   "designation": "AN/SSQ-101",
+   "nickname": "ADAR",
+   "first_test_year": 1997,
+   "service_year": 2001,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "usn_ssq-101",
+   "status": "sourced",
+   "notes": "Multistatic receiver (planar array) for IEER/MAC. IOC year is the scheduled date from the October 1999 training plan; actual IOC not confirmed. A Chinese review says use began 1991 (conflicts; likely development start). SSQ-101B replaced 101A (Ultra reference card) and was in full-rate production FY19-23."
+  },
+  "master_notes": "Years: DT-I FY97 (VX-1), demonstrations 1997 and 1998, DT-II FY98 on S-3B, OT-II Oct-Dec 1998, Milestone III (full production) March 1999; the Sept 1998 NTSP planned fleet introduction in FY99, the Oct 1999 NTSP moved IOC to late FY2001 (kept as service year). A Chinese review (Electronics Optics & Control, 2019) says the US Navy began using the SSQ-101 in 1991 (\"1991 年,美国海军开始使用...\" = \"in 1991 the US Navy began using\") and gives \"阵元数量40\" (\"40 array elements\"); the 1991 date conflicts with all US sources and is likely the start of development. Mass 14.1 kg (31 lb) is for SSQ-101B; no SSQ-101/101A weight was found (game uses 14.5). The Navy production spec dated March 2016 still covered SSQ-101A; a 2020 DPA Title III effort aimed at capacity for up to 18,000 SSQ-101B per year. Forecast International's SSQ-75 report lists a July 1992 ERAPSCO contract for \"1,275 air deployable active receiver sonobuoy systems\", which may be ADAR units credited to ERAPS. Japanese equivalent: JMSDF HQS-15 horizontal-array buoy (Japanese blog: \"水平型ソノブイ。AN/SSQ-101の同格\" = \"horizontal sonobuoy, equivalent of AN/SSQ-101\"). No RF range found.",
+  "master_aka": "ADAR (FAS/NTSP: Air Deployable Active Receiver; NRL: Advanced Deployable Acoustic Receiver); variants AN/SSQ-101A, AN/SSQ-101B",
+  "game_stores": {
+   "usn_ssq-101": {
+    "name": "AN/SSQ-101A",
+    "nick": "ADAR",
+    "source": "Euromod - Main Pack",
+    "file_year": 1999,
+    "mass_kg": 14.5,
+    "life_s": "14400",
+    "depth_ft": "100",
+    "sonar": "SSQ-101A_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "SSQ-75": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "other",
+  "introduced": 1981,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-75",
+  "catalog": {
+   "designation": "AN/SSQ-75",
+   "nickname": "ERAPS",
+   "first_test_year": 1981,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "usn_ssq-75",
+   "status": "sourced",
+   "notes": "Expendable Reliable Acoustic Path Sonobuoy: command-activated long-range active buoy (range, bearing, Doppler). Funded FY76; about 1,305 low-rate units built; platforms P-3C and S-3B. Never in full production, so no service year; per the ALM rule use the first test year (OT-IIA, FY93). TECHEVAL/OPEVAL FY94. An FY76 study looked at a B-size buoy, but final size is not stated."
+  },
+  "master_notes": "Kind \"other\": an expendable, command-activated, long-range active buoy using the reliable acoustic path (closest listed kind: active directional DICASS). First test year corrected from 1993 to 1981: Forecast International records air-drop tests of the engineering development models in FY81 (more air-drop and over-the-side sea tests FY83, OT-IIA with a stand-alone processor FY86, OT-IIB FY88, OT-IIA complete FY93, TECHEVAL/OPEVAL FY94); FY78 tests only proved reliable-acoustic-path propagation. Never entered full production: Approval for Limited Production April 1985, LRIP from 1992, development cancelled 1997, last contract completed 1999; about 900 pre-production units by end 1995 and about 1,305 by 2001 (Forecast International). Size not stated (an FY76 contract studied a B-size buoy). Detection range 27.8 km = Forecast International's \"maximum range is 15 nautical miles\". Unit cost about US$6,000 (FY92). Caution: Forecast International describes the July 1992 ERAPSCO contract (N62269-92-C-0570) as \"1,275 air deployable active receiver sonobuoy systems\" - the ADAR (SSQ-101) name - so some ERAPS production counts may be ADAR units. 60-16,500 ft = 18.3-5,029 m. No RF data found.",
+  "master_aka": "ERAPS (Expendable Reliable Acoustic Path Sonobuoy)",
+  "game_stores": {
+   "usn_ssq-75": {
+    "name": "AN/SSQ-75A",
+    "nick": "ERAPS",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 20.0,
+    "life_s": "10800",
+    "depth_ft": "100",
+    "sonar": "SSQ-75_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "SSQ-53": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive directional DIFAR",
+  "introduced": 1969,
+  "lettered_rows_on_master_list": [
+   "SSQ-53A",
+   "SSQ-53B",
+   "SSQ-53D",
+   "SSQ-53E",
+   "SSQ-53F",
+   "SSQ-53G",
+   "SSQ-53H"
+  ],
+  "catalog_key": "SSQ-53",
+  "catalog": {
+   "designation": "AN/SSQ-53",
+   "nickname": "DIFAR",
+   "first_test_year": null,
+   "service_year": 1969,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "usn_ssq-53",
+   "status": "sourced",
+   "notes": "Development began 1965 (NRL). FAS says introduced 1968; NRL and a Chinese review give 1969 production. FMS operators are listed here when the notice names 'AN/SSQ-36/53/62' without a variant. Japan entry is a lead only: Japanese P-3Cs (from April 1981) carried DIFAR processors, but Japan also built its own DIFAR buoys (HQS-12/13). The Spanish Navy mod store spa_ssq-53 is a Spanish-operated copy of this buoy. A Japanese blog claims Korea license-builds some SSQ-53s (unconfirmed)."
+  },
+  "master_notes": "Holler: development began 1965; production 1969; DIFAR uses two orthogonal directional sensors, a compass and an omni hydrophone; noise issues remained after production started (drogues and mass dampers added). Cote: Admiral Martell, as OP-95, directed that DIFAR buoys be developed on a priority basis. Court record (Sparton v. US): Magnavox and Sanders were selected in FY1964-65; the original SSQ-53 first went into production in FY1968 (so first deliveries may predate the 1969 service year used here); Sparton became the third supplier in FY1969; the original hydrophone deployed to about 90 ft (27.4 m); the Navy wanted a dual-depth (about 1,000 ft) option, which led to Sparton's 'Deep DIFAR' (by Sept 1970) and the SSQ-53A; Sparton's first contract was 1,600 SSQ-53s for a little over $1 million. Chinese review 2019 (translated): 'The AN/SSQ-53 is A-size, 31 RF channels, one depth setting, acoustic band 10-2,400 Hz, finalized for production in 1969; the 53A added a second depth and two operating times; the 53B entered service in 1984 with 99 channels, 3 depths and 3 operating times.' FAS: 53B 100/400/1,000 ft, 1/3/8 h, 99 channels; 53C same in G-size (16.5 in); 53D 0.5-8 h, 90/400/1,000 ft, low cut 5 Hz; 53E adds UHF command function select and a 45-ft constant shallow omni. Ultra 2021 card (later variants): 53D(3) 7.1 kg, 53F 8.2 kg, 53G 9.5 kg; original SSQ-53 mass not found. Game check: 28,800 s (8 h) and 100 m fit the 53A/B era, not the 1969 original (fixed ~27 m); 100 m matches no stated setting (53B: 30.5/122/305 m); game mass 9.5 kg equals the modern SSQ-53G. The known FAS 'introduced 1968' claim is not on the current FAS page. Japan (lead only): JMSDF P-2Js got a DIFAR modernization from FY1981 (Japanese Wikipedia: 'DIFARソノブイの搭載に対応した近代化改修', 'modernization to carry DIFAR sonobuoys') and P-3Cs arrived from 1981 with AN/AQA-7(V)8 sets (ANU Press, ai_lead), but Japan also built its own DIFAR buoys (HQS-11/12/13), so SSQ-53 use by Japan is unconfirmed; Korean license production (Japanese blog) is unconfirmed. FMS operators are listed where notices name 'AN/SSQ-36/53/62' without a variant.",
+  "master_aka": "DIFAR (Directional Frequency Analysis and Recording); AN/SSQ-53A (dual depth; Sparton 'Deep DIFAR'); AN/SSQ-53B (EFS, 99 channels); AN/SSQ-53C (G-size); later AN/SSQ-53D/E/F/G",
+  "game_stores": {
+   "spa_ssq-53": {
+    "name": "AN/SSQ-53",
+    "nick": "DIFAR",
+    "source": "Spanish Navy Mod (Modern)",
+    "file_year": 1972,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-53_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-53"
+    ]
+   },
+   "usn_ssq-53": {
+    "name": "AN/SSQ-53",
+    "nick": "DIFAR",
+    "source": "Sea Power (stock)",
+    "file_year": 1972,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-53_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-53b": {
+    "name": "AN/SSQ-53B",
+    "nick": "DIFAR",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-53B_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-53d": {
+    "name": "AN/SSQ-53D",
+    "nick": "DIFAR",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-53D_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-53f": {
+    "name": "AN/SSQ-53F",
+    "nick": "DIFAR",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-53F_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-53g": {
+    "name": "AN/SSQ-53G",
+    "nick": "DIFAR",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-53G_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-53h": {
+    "name": "AN/SSQ-53H",
+    "nick": "DIFAR",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-53H_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "SSQ-1": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive directional other",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-1",
+  "catalog": {
+   "designation": "AN/SSQ-1",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": "AN/CRT-4 (restarted as SSQ-1)",
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Passive directional buoy with a mechanically rotated hydrophone (pre-DIFAR). Plagued with problems; the Navy bought the SSQ-20 as an interim. No service year found."
+  },
+  "master_notes": "Holler: development delayed until 1954, when Magnavox began the design; 'plagued with continuing problems', so the Navy bought the SSQ-20 (Americanized British T-1946) in the interim. Concept: the cheaper omni SSQ-2 detects, the more expensive directional buoy gives a cross-fix. No service year found: jproc says it failed acceptance tests and was not deployed with the S2F (prc68's '1951' is unexplained). Corrections vs known values: rf_channels 16 and the 1954 'service year' were ai_lead values with no SSQ-1-specific source, so they are null here. Romanian rumaniamilitary.ro (translated) repeats Holler: 'a one-hour life at 15 m (50 ft), mechanically rotated hydrophone, 15-17 kHz, 27 kg (60 lb), B-size'. Conversions: 60 lb = 27.2 kg; 6.875 x 60 in = 175 x 1,524 mm; 50 ft = 15.2 m.",
+  "master_aka": "AN/SSQ-1A; post-war restart of the WWII AN/CRT-4 directional buoy",
+  "game_stores": {}
+ },
+ "SSQ-20": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive directional other",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-20",
+  "catalog": {
+   "designation": "AN/SSQ-20",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Interim directional buoy bought while SSQ-1 was delayed (1950s). Exact service year not found; the prc68 hobby table hints at use until 1954 (ai_lead only)."
+  },
+  "master_notes": "Holler: the Navy bought the SSQ-20, 'an Americanized version of the British T-1946 directional sonobuoy', as an interim while the SSQ-1 was delayed (after 1954); exact US service years not found. life_h 4 is the T1946 scuttle time ('soluble plugs ensure the devices sink after 4 hours', IWM film record), so it is an upper bound. The 32-ft (9.8 m) depth, 3 rpm and 30 deg cone come from prc68's notes on the Navy AN/AQA-1 film; prc68 attaches them to 'the SSQ-2 ... Directional Listening (DIFAR)', but the same film notes list the directional-listening buoy as the SSQ-20 ('SSQ-20 DIFAR'; 'RO/DL ... SSQ-15 & SSQ-20'), so they are taken to describe the SSQ-20 (secondary, verify). The Navy 'Introduction to Sonar' course describes the directional sonobuoy: submerged unit rotates slowly, bearing sent by keying the transmitting frequency to the compass heading. Corrections vs known values: mass 10 kg and service year 1956 were ai_lead values and are removed; size A is kept only as an inference. The Romanian rumaniamilitary.ro article states it found no online information on the SSQ-20. Conversions: 32 ft = 9.8 m.",
+  "master_aka": "Americanized British T.1946 (Type 1946) directional sonobuoy; 'British Directional Sonobuoy' (UK)",
+  "game_stores": {}
+ },
+ "CRT-1": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni broadband",
+  "introduced": 1942,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "CRT-1",
+  "catalog": {
+   "designation": "AN/CRT-1",
+   "nickname": null,
+   "first_test_year": 1942,
+   "service_year": 1942,
+   "replaced": null,
+   "replaced_by": "AN/SSQ-2",
+   "game_store": null,
+   "status": "sourced",
+   "notes": "World War II broadband buoy (details skipped per scope). Size: about 3 ft long, 5 in diameter (non-standard). Allied operators used it in WWII; first year of foreign use not stated."
+  },
+  "master_notes": "Sources disagree on several values. Life: 4 h continuous (Holler; 1953 Naval Sonar battery 'about 4 hours', operating life '2 to 4 hours after planting'); jproc says about 3 h; uboat.net says 6 h. Channels: 6 (Holler, uboat.net), 'one of four frequencies in 67-72 MHz' (jproc), receiver up to 12 (1953 manual). Size/mass: first air-droppable buoy ~15 lb (6.8 kg) in a ~3 ft x 5 in cylinder (Holler); 14 lb (6.4 kg) per jproc (shipping enclosure 6 x 6 x 48 in); CRT-1A 12.7 lb (5.8 kg) and 40 in (1,016 mm) overall, 4 in shorter than the earlier design, i.e. the CRT-1 was ~44 in (1,118 mm) overall (Holler); 1953 Naval Sonar gives the CRT-1A as about 30 x 4 in and about 12 lb (5.4 kg). Hydrophone: nickel magnetostriction, on a 24-ft (7.3 m) cable (Holler, 1953 manual); jproc says a 20-ft (6.1 m) line. Transmitter: 0.5 W FM, five tubes, ~90 dB audio gain, ~0.1 W effective radiated; 39-in quarter-wave antenna; powered by flashlight cells; scuttled by a soluble (carbowax) plug. History: 7 Mar 1942 blimp K-5 trial with two refurbished RCA buoys detected S-20 up to 3 mi (uboat.net says 3 NM); first operational issue Jun 1942; first air launch 25 Jul 1942 (B-18); operations from Aug 1942. Orders: AAF 6,410, Navy 1,800 (1942); Navy 59,700 CRT-1A by 1944 (Holler, Cote). POBRY pattern: purple buoy on datum plus four more 2 mi away, ~13 min to lay. ~70% reliability in good squadrons; extra battery containers strapped on for long-life barriers. Ranges in miles are converted as statute miles (sources do not say; 35 nmi would be ~65 km). The 1942 detection and reception ranges were with ship-type RCA buoys placed by a launch. UK/Canadian first-use years not found. DTIC ADA597432 is the same Holler paper as the navairdevcen PDF.",
+  "master_aka": "Expendable Radio Sono-Buoy (ERSB); AN/CRT-1A (improved; 6-channel, 1944 orders); AN/CRT-1B (62.9-66.9 MHz band per prc68)",
+  "game_stores": {}
+ },
+ "SSQ-2": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni broadband",
+  "introduced": 1950,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-2",
+  "catalog": {
+   "designation": "AN/SSQ-2",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": 1950,
+   "replaced": "AN/CRT-1A",
+   "replaced_by": "AN/SSQ-28",
+   "game_store": "alm_ssq-2",
+   "status": "sourced",
+   "notes": "Covers SSQ-2/2A/2B. Newport Papers give first deployment 1950; NRL gives first acceptable XN-2 delivery 1951. SSQ-2B was the first mass-produced model (year not stated); the improved SSQ-2 (XN-8) was delivered 1956 and was succeeded by SSQ-28. SSQ-2A not described in any source found. Canada: SSQ-2 carried over from the RCN Avenger to the Tracker; CS2F-1 entered RCN service February 1957 (same page)."
+  },
+  "master_notes": "This entry carries the SSQ-2 line and the improved SSQ-2 (XN-8) of 1956 (BTL/Magnavox): hydrophone preamplifier, compliant mass-terminated suspension, 1 W transmitter with 16 fixed channels, 80-ft (24.4 m) hydrophone, 3-h silver-chloride seawater battery, rotochute (Holler). It overlaps entry 'SSQ-2/2A/2B' (same game store alm_ssq-2), which holds the Nov 1951 SSQ-2 data (40 ft, 1.5 h); consider merging. Service year: Cote (Newport Paper 16) says the SSQ-2 first deployed in 1950 with serious reliability problems for several years; Holler says the first acceptable XN-2 was delivered in 1951 and the SSQ-2B was the first mass-produced sonobuoy (fleet personnel had to insert batteries and tune it). Successor: SSQ-28 (production 1960). The game values (5,400 s life, 12 m depth) match the 1951 SSQ-2 data, not the XN-8 (3 h, 24.4 m). Mass not found for the XN-8; the HNSA catalog page (cat-0390), the source of the 1951 data, could not be fetched: search failed after retries. Romanian rumaniamilitary.ro (translated) claims the SSQ-2 entered service in 1951 and was retired in 1955, weighed 7.25 kg (16 lb) and was used with AN/ARR-26 and AN/ARR-31 receivers; the 1955 retirement is contradicted by RCN Tracker use from 1957 and Julie use in 1956, so it is not used. Conversions: 80 ft = 24.4 m; 0.5-4 mi = 0.8-6.4 km.",
+  "master_aka": "AN/SSQ-2 (XN-2), first acceptable model, 1951; AN/SSQ-2A; AN/SSQ-2B (first mass-produced sonobuoy); improved AN/SSQ-2 (XN-8), 1956; MIL-S-5095 'Sonobuoy, Listening AN/SSQ-2()'",
+  "game_stores": {
+   "alm_ssq-2": {
+    "name": "AN/SSQ-2",
+    "nick": "Broadband",
+    "source": "ALM",
+    "file_year": 1950,
+    "mass_kg": 8.2,
+    "life_s": "10800",
+    "depth_ft": "80",
+    "sonar": "ALM_SSQ-2_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41"
+    ]
+   }
+  }
+ },
+ "SSQ-23": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni LOFAR",
+  "introduced": 1957,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-23",
+  "catalog": {
+   "designation": "AN/SSQ-23",
+   "nickname": "Julie",
+   "first_test_year": null,
+   "service_year": 1957,
+   "replaced": null,
+   "replaced_by": "AN/SSQ-41",
+   "game_store": "alm_ssq-23",
+   "status": "sourced",
+   "notes": "Passive omni LF buoy used with explosive echo ranging (Julie) and Jezebel/CODAR processing. Size not stated in sources. Canada and Japan fitted Julie/Jezebel gear to Neptune/Tracker/Argus and P-2J, but no source names the buoy model they used."
+  },
+  "master_notes": "Holler: deployed 1957, 'the first low frequency modern sonobuoy', a narrowband buoy with a 60-ft (18.3 m) hydrophone, 100-3,000 Hz; AGC added because the explosive sources caused heavy reverberation; replaced in 1965 by the SSQ-41 (retired_year = that replacement year; stocks may have lasted longer). Cote: 'Jezebel applied LOFAR processing to the output of an SSQ-23'; CODAR used two precisely spaced SSQ-23s; Julie bombed each planted SSQ-23 with practice depth charges. Kind is LOFAR because of this Jezebel use and Holler's 'narrowband'; Holler reserves 'first true LOFAR sonobuoy' for the SSQ-28 (10-2,500 Hz). Romanian rumaniamilitary.ro (translated): 'this buoy is a development of the AN/SSQ-2B, used initially with the Julie system'. prc68 shows '19 Nov 1964' against the SSQ-23 (meaning unclear, perhaps a MIL-spec date). Canada and Japan used Julie/Jezebel, but no source names their buoy model. Corrections vs known values: size A dimensions, mass 8.2 kg, 16 RF channels and rotochute were ai_lead values; mass and channels are null, size A is kept only as an inference. life not found. Conversion: 60 ft = 18.3 m.",
+  "master_aka": "Julie buoy; AN/SSQ-23B (MIL-S-19763; MIL-S-22794)",
+  "game_stores": {
+   "alm_ssq-23": {
+    "name": "AN/SSQ-23",
+    "nick": "Julie",
+    "source": "ALM",
+    "file_year": 1957,
+    "mass_kg": 8.2,
+    "life_s": "3600",
+    "depth_ft": "60",
+    "sonar": "ALM_SSQ-23_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41"
+    ]
+   }
+  }
+ },
+ "SSQ-28": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni LOFAR",
+  "introduced": 1960,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-28",
+  "catalog": {
+   "designation": "AN/SSQ-28",
+   "nickname": "Jezebel",
+   "first_test_year": null,
+   "service_year": 1960,
+   "replaced": "AN/SSQ-2 (XN-8)",
+   "replaced_by": "AN/SSQ-41",
+   "game_store": "alm_ssq-28",
+   "status": "sourced",
+   "notes": "First true LOFAR buoy (10-2500 Hz)."
+  },
+  "master_notes": "Holler: production began 1960; 'the first true LOFAR sonobuoy', 10-2,500 Hz; A-size, 18-20 lb (8.2-9.1 kg; 8.6 kg midpoint); piezoelectric ceramic hydrophone at 95 ft (29 m); first quartz-stabilized transmitter, 16 fixed RF channels; factory-installed water-activated batteries (a reliability breakthrough); elastic silicone-rubber suspension cable; half-wave coaxial aluminum rod antenna. Replaced in 1965 by the SSQ-41 (retired_year = replacement year). DTIC 1976 acquisition study: SSQ-28 procurement through a Design Disclosure Package failed because of manpower shortages and technical problems. The AN/AQA-3 is tied to Jezebel equipment of the period by the sources, not to the SSQ-28 by name. Romanian rumaniamilitary.ro (translated) repeats Holler ('A-size, 9 kg (18-20 pounds), ceramic piezoelectric hydrophone at 29 m (95 ft)'). Life and retardation not found; launcher not named. Conversions: 95 ft = 29.0 m.",
+  "master_aka": "Jezebel buoy; Jezebel-LOFAR sonobuoy; MIL-S-22485",
+  "game_stores": {
+   "alm_ssq-28": {
+    "name": "AN/SSQ-28",
+    "nick": "Jezebel LOFAR",
+    "source": "ALM",
+    "file_year": 1960,
+    "mass_kg": 8.6,
+    "life_s": "3600",
+    "depth_ft": "95",
+    "sonar": "ALM_SSQ-28_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41"
+    ]
+   }
+  }
+ },
+ "SSQ-38": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni LOFAR",
+  "introduced": 1964,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-38",
+  "catalog": {
+   "designation": "AN/SSQ-38",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": 1964,
+   "replaced": "AN/SSQ-28",
+   "replaced_by": null,
+   "game_store": null,
+   "status": "ai_lead",
+   "notes": "Only a hobbyist table describes it (a nearby 1964 date is unexplained). Not in the NRL history; existence and dates unconfirmed."
+  },
+  "master_notes": "Existence is now confirmed: military specification MIL-S-22906 'Sonobuoy AN/SSQ-38 (U)' was dated 1 June 1961 and cancelled by Notice 1 of 5 Jan 1981 with no superseding document (everyspec; emilspec). The '(U)' marks an unclassified title; the spec text was not found. prc68's '1 June 1961' matches this spec date. Everything else is from secondary sources and LOW confidence: prc68 '30 day omni-directional LOFAR (replaced SSQ-28) 10 to 6,000 Hz 31 chan' with '1964'; the 1976 NAVAIR 28-SSQ-500-1 channel table summarized by prc68 lists the SSQ-38 on channels 1-31. Romanian rumaniamilitary.ro (translated): 'a LOFAR buoy with a 72-hour life (other sources speak of a 30-day life?), entered service in 1964 replacing the AN/SSQ-28; received 10-6,000 Hz; 31-channel transmitter' (probably derived from prc68). life_h left null because the two life claims (72 h vs 30 days) conflict and neither is primary. Not mentioned by Holler, who names the SSQ-41 (1965, also 10-6,000 Hz) as the SSQ-28 replacement, so a mix-up with the SSQ-41 is possible. Corrections vs known values: size, dimensions, mass 9.0 kg and rotochute were ai_lead values and are removed.",
+  "master_aka": "MIL-S-22906 'Sonobuoy AN/SSQ-38 (U)'",
+  "game_stores": {}
+ },
+ "SSQ-41": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni LOFAR",
+  "introduced": 1965,
+  "lettered_rows_on_master_list": [
+   "SSQ-41B",
+   "SSQ-41A"
+  ],
+  "catalog_key": "SSQ-41",
+  "catalog": {
+   "designation": "AN/SSQ-41",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": 1965,
+   "replaced": "AN/SSQ-23; AN/SSQ-28",
+   "replaced_by": null,
+   "game_store": "usn_ssq-41",
+   "status": "sourced",
+   "notes": "4-element shaded line array at 60 or 300 ft; 31 fixed RF channels. No foreign operator found in any source."
+  },
+  "master_notes": "Holler: in 1965 the A-size SSQ-41 (10-6,000 Hz) replaced both the SSQ-23 (Julie) and SSQ-28 (Jezebel) as the fleet's primary passive buoy; 4-element shaded line array at 60 or 300 ft (18.3/91.4 m); 31 fixed RF channels; quarter-wave antenna. That description is footnoted to the SSQ-41A spec (MIL-S-22793C(AS), 1971), so it may describe the -41A. SSQ-41B: single hydrophone, 10-10,000 or 10-20,000 Hz. FAS (SSQ-41B): 10 Hz-20 kHz, depths 60 to 1,000 ft, 1/3/8 h, 31 channels at 1 W, fully working within 60 s (shallow) or 100 s (deep) after impact; SSQ-41N calibrated 5 Hz-2.4 kHz. life_h settings are the SSQ-41B's; the original SSQ-41's life was not found. Russian Wikipedia (translated): 'Manufacturers Sparton, Magnavox. Adopted in 1964. The SSQ-41B was produced 1975-1982'; AQA-3 and AQA-5 processed 8 and 16 buoys at once (citing Zarubezhnoye Voyennoye Obozreniye 1993). Chinese review 2019 (translated): 'In 1965 AN/SSQ-41 production began, replacing the Julie series and the SSQ-28; the later AN/SSQ-41B became standard on the P-3C.' MIL-S-22793E Notice 1 (SSQ-41B) is dated 15 Jun 1987. Game check: 3,600 s life = the 1-h setting; 100 m depth is close to the 300-ft (91.4 m) setting. Mass not found (known 9.0 kg was ai_lead); the Sparton product page could not be fetched: search failed after retries. Conversions: 60/300/1,000 ft = 18.3/91.4/305 m.",
+  "master_aka": "AN/SSQ-41A; AN/SSQ-41B (single hydrophone, wideband); AN/SSQ-41N (calibrated, 5-2,400 Hz); MIL-S-22793; Jezebel/LOFAR buoy",
+  "game_stores": {
+   "usn_ssq-41": {
+    "name": "AN/SSQ-41",
+    "nick": "LOFAR",
+    "source": "Sea Power (stock)",
+    "file_year": 1965,
+    "mass_kg": 9.5,
+    "life_s": "3600",
+    "depth_ft": "100",
+    "sonar": "SSQ-41_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-41b": {
+    "name": "AN/SSQ-41B",
+    "nick": "LOFAR",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 9.5,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-41B_Sonar",
+    "file_built_on": null
+   }
+  }
+ },
+ "SSQ-57": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni LOFAR",
+  "introduced": 1969,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-57",
+  "catalog": {
+   "designation": "AN/SSQ-57",
+   "nickname": null,
+   "first_test_year": 1969,
+   "service_year": null,
+   "replaced": null,
+   "replaced_by": "AN/SSQ-53F (merged)",
+   "game_store": null,
+   "status": "sourced",
+   "notes": "Calibrated special-purpose LOFAR (ambient noise, source level). 'Early 1970s' only; handbook for SSQ-57(XN-3) dated 1969. No store."
+  },
+  "master_notes": "Special-purpose buoy for calibrating ambient sea noise, monitoring exercises or collecting acoustic intelligence (Forecast International); NRL: \"introduced in the early 1970s\". First test year 1969 = date of the handbook for the experimental SSQ-57(XN-3) (no later than). Service year not found (hobbyist prc68 lists the 57A from 1972; not used). Last SSQ-57B order completed in 1991 (Forecast International); the 1998 NTSP still lists the 57B; the 2000 NTSP says a contact can be fixed with as few as three 57B buoys. SSQ-57A: launch up to 25,000 ft and 380 kt with a parachute instead of the rotochute, CO2-inflated float (NRL); spec MIL-S-81478C(AS) of 1 April 1985 superseded the 1979 issue (prc68). SSQ-57M: moored, 12-hour battery, anchors in 25-120 m of water with salinity down to zero (FAS). The SSQ-57 role passed to the calibrated omni of the SSQ-53F (NRL). 60/90/400 ft = 18.3/27.4/121.9 m. No mass or RF range found.",
+  "master_aka": "calibrated LOFAR; SSQ-57(XN-3), SSQ-57A, SSQ-57B; SSQ-57M = moored version of the 57A",
+  "game_stores": {}
+ },
+ "SSQ-48": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "passive omni LOFAR",
+  "introduced": null,
+  "lettered_rows_on_master_list": [],
+  "catalog_key": "SSQ-48",
+  "catalog": {
+   "designation": "AN/SSQ-48",
+   "nickname": null,
+   "first_test_year": null,
+   "service_year": null,
+   "replaced": "AN/SSQ-28 (successor)",
+   "replaced_by": "AN/SSQ-41B",
+   "game_store": "alm_ssq-48",
+   "status": "sourced",
+   "notes": "Jezebel buoy with 95-ft hydrophone. Developed early 1960s; handbook dated 1965; exact service year not found."
+  },
+  "master_notes": "Holler: 'a Jezebel buoy with a 95-foot-deep hydrophone', developed in the early 1960s as a successor to the SSQ-28 but replaced by the single-hydrophone SSQ-41B; handbook NAVWEPS 16-30SSQ25-2 dated 1965. Spec MIL-S-24020 (SSQ-48); MIL-S-24020A Notice 1 dated 26 Feb 1981 has no superseding document (spec cancelled; prc68's '26 Feb 1981' is this date). band_hz 10-2,500 Hz comes only from the Romanian rumaniamilitary.ro article (translated: 'hydrophone at 29 m (95 ft), receiving 10-2,500 Hz, RF transmitter of 1 W, developed in the '60s to replace the SSQ-28, replaced by the SSQ-41B'); LOW confidence, it may be copied from the SSQ-28. Corrections vs known values: the 1963 service year was ai_lead ('early 1960s' only) and is null; size, mass and retardation were ai_lead and are removed. The game's 1963 FOC is therefore unsourced. Conversion: 95 ft = 29.0 m.",
+  "master_aka": "Jezebel buoy; MIL-S-24020",
+  "game_stores": {
+   "alm_ssq-48": {
+    "name": "AN/SSQ-48",
+    "nick": "Jezebel LOFAR",
+    "source": "ALM",
+    "file_year": 1965,
+    "mass_kg": 8.6,
+    "life_s": "3600",
+    "depth_ft": "95",
+    "sonar": "ALM_SSQ-28_Sonar",
+    "file_built_on": [
+     "alias",
+     "usn_ssq-41"
+    ]
+   }
+  }
+ },
+ "SSQ-77": {
+  "scheme": "SSQ",
+  "nation": "US",
+  "kind": "VLAD vertical line array",
+  "introduced": 1980,
+  "lettered_rows_on_master_list": [
+   "SSQ-77A",
+   "SSQ-77B",
+   "SSQ-77C"
+  ],
+  "catalog_key": "SSQ-77",
+  "catalog": {
+   "designation": "AN/SSQ-77",
+   "nickname": "VLAD",
+   "first_test_year": 1978,
+   "service_year": 1980,
+   "replaced": null,
+   "replaced_by": null,
+   "game_store": "usn_ssq-77",
+   "status": "sourced",
+   "notes": "Development began late 1970s (NRL). First production model was SSQ-77A (1981); the base-game store usn_ssq-77 is mapped here (likely represents 77A). Hermes (Canada) was a second production source."
+  },
+  "master_notes": "First test year kept at 1978: FY76 funds bought about 2,000 Service Test Models for OPEVAL planned in FY78; Forecast International then says OPEVAL started in FY79 (Oct 1978-Sep 1979). Approval for Service Use June 1980 (FAS). Hazeltine won a FY80 contract for 615 buoys; first-article testing slipped to late FY81 and the House Appropriations Committee recommended deleting FY81 funds over reliability problems. Production model SSQ-77A from 1981 (NRL). Channel, life and depth data are Forecast International's for the SSQ-77(V) family; nothing separate for the original buoy. With the SSQ-62 it gave a \"three-to-five fold improvement\" (FAS). Japanese counterpart: JMSDF HQS-42 VLAD (Japanese blog: \"DIFARの中でも長距離探知を目的としたVLADブイ\" = \"a VLAD buoy aimed at long-range detection\"). No mass or RF range found.",
+  "master_aka": "VLAD (Vertical Line Array DIFAR); Japanese counterpart HQS-42",
+  "game_stores": {
+   "usn_ssq-77": {
+    "name": "AN/SSQ-77",
+    "nick": "VLAD",
+    "source": "Sea Power (stock)",
+    "file_year": 1980,
+    "mass_kg": 10.4,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-77_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-77b": {
+    "name": "AN/SSQ-77B",
+    "nick": "VLAD",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 11.3,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-77B_Sonar",
+    "file_built_on": null
+   },
+   "usn_ssq-77c": {
+    "name": "AN/SSQ-77C",
+    "nick": "VLAD",
+    "source": "Euromod - Main Pack",
+    "file_year": 0,
+    "mass_kg": 20.0,
+    "life_s": "28800",
+    "depth_ft": "100",
+    "sonar": "SSQ-77C_Sonar",
+    "file_built_on": null
+   }
+  }
+ }
+}

@@ -1,0 +1,42 @@
+[h1]Runs on the plane physics Public Beta and on the Default Public Version.[/h1]
+
+[h1]Aircraft Loadout Manager[/h1]
+Build your own loadouts for the aircraft on your decks: what goes on each station, how many, and on which rack.
+
+[b]Requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3835527459]R.A.T.S. Keel[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3839698527]Controls & Settings[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3629144864]Euromod - Main Pack[/url].[/b] Put Aircraft Loadout Manager [b]below[/b] Controls & Settings in the Mods menu.
+
+[h2]How to use it[/h2]
+[olist]
+[*]Open the [b]Loadout[/b] tab in the Unit Status window of any deck.
+[*]Pick an aircraft and a loadout. [b]Custom[/b] starts empty; premade loadouts are in the same list.
+[*]Click a station and choose the store and how many.
+[*]Set the number of aircraft, then press [b]Ready[/b] or [b]Launch[/b].
+[/olist]
+
+[h2]Features[/h2]
+[list]
+[*][b]Realistic loads[/b] – store counts, racks and service dates come from real loading charts, and the mission year is respected.
+[*][b]Save custom loadouts[/b] – makes a quick selectable pre-made loadout you can access without needing to leave the flight deck window.
+[*][b]Weapon and equipment icons[/b] – inspired by NATO-style joint military symbology, with icons designating weapon type and target, and the guidance system, sensor type, or emitter type in the center of the icon. Yes, I know it looks a little cartoony, but the colors follow RPG-style rarity grading for capability and effectiveness. For example, green is for first-generation IR rear-aspect seekers, blue for side-aspect, and purple for all-aspect seekers.
+[*][b]Clash checks[/b] – a store that won't fit next to another is crossed out with the reason; double-click to replace anyway.
+[*][b]Pods[/b] – jammer, ECM and laser pods are picked like weapons. Take one off and its jammer or laser goes with it.
+[*][b]Fuel and weight[/b] – fuel in percent and takeoff weight against the limit; VTOL aircraft take off vertically when light enough. Real-life aircraft weights replace Flight Deck Ops' figures.
+[*][b]Sonobuoys[/b] – researched per aircraft and dated by service entry, with ALM's own stores for older and national buoys the game doesn't have.
+[*][b]Swing wings[/b] – a swing-wing aircraft whose stores would collide keeps its wings at the last clear sweep, at the cost of top speed.
+[*][b]Extras[/b] – bomb bays and sonobuoys in the same window, store names normalized, and a right-click for the game's reference sheet.
+[/list]
+The game's premade loadouts and the AI's loadouts are not changed. The swing-wing hold and the corrected weights apply to every aircraft.
+
+[h2]Aircraft covered[/h2]
+Over 470 aircraft from the base game and 42 mods, among them Euromod's navy packs, French Air Force, Flight Deck Ops, US Naval Aviation, PLAAF Aircraft Pack, Warsaw Pact Air Power, Hawker Hunter pack, Swedish Armed Forces, and the BAC TSR-2 and English Electric Lightning packs; aircraft from mods you don't have are skipped. ALM adds no weapons of its own, yet: only rack and pylon models, and sonobuoys the game doesn't have.
+
+
+[h2]Credits[/h2]
+Inspired by L963's [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3606134711]Custom Loadout Editor[/url].
+
+In the future I would like to look into bringing interoperability between ALM and L963's Custom Loadout Editor, where this mod would work completely in the background and only add features and plane configurations to CLE, as I really do enjoy the icon style L963 has made, and let's be real, it is by far superior looking to my style as it fits Sea Power's UI seamlessly.
+
+
+This was made with the help of AI.
+
+See the Change Notes tab for what's new.

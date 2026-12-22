@@ -1,0 +1,2349 @@
+{
+ "_doc": "TASK_370 (2026-12-06): pylon entries for single-store sheets (no entry in rack_research.json) where the operating nation's own rack now has an ALM model and the rack is documented for the type. Rule (TASK_363, user 2026-12-05 23:40): the nation's inventory racks that physically fit; rating = the pylon's heaviest stock load (stock baseline, max_kg_status stock_baseline) where none is known; charts (research/charts) come first; the count tables' geometry / gear / clash checks apply. Merged by rackrules.load(). TASK_372b (2026-12-07): wp_mig-27 W1S5 (centerline, point 7) racks = MBD2-67U only - MBD3-U2T-1 removed (no evidence it was carried there; Russian-language check in the pylon notes). TASK_373 (2026-12-07): wp_mig-27 W1S3 / W1S4 (fuselage points under the intake ducts) racks = MBD2-67U only - MBD3-U2T-1 removed (airwar.ru: MBD3-U2T-1 underwing points 3 / 4 only, a single BD3-UMK on the fuselage points).",
+ "inventory": {
+  "USSR": {
+   "SU_MBD2_67U": {
+    "status": "sourced",
+    "evidence": [
+     "wp_mig-27 (TASK_370 single-store sheet)"
+    ],
+    "sources": [
+     "military.wikireading.ru (book 'Istrebitel-bombardirovshchik MiG-27', chapter MiG-23B)"
+    ]
+   }
+  }
+ },
+ "aircraft": {
+  "fr_m2kc_rdi": {
+   "operator": "France",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:fr_m2k_tank_1700|Tank_1700 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 1200.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.5:fr_m2k_tank_1200|Tank_1200 (1200 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:fr_m2k_tank_1700|Tank_1700 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    }
+   }
+  },
+  "fr_m2kc_rdm": {
+   "operator": "France",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:fr_m2k_tank_1700|Tank_1700 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:fr_m2k_tank_1700|Tank_1700 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    }
+   }
+  },
+  "fr_m2kd": {
+   "operator": "France",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:fr_m2k_tank_1700_camo|Tank_1700 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    },
+    "W1S9": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 345.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.9:fr_samp_t21|SAMP21 (345 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 1230.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.5:fr_scalp-eg|BFYY (1230 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 244.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.6:fr_tv-ct_cldp (244 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    },
+    "W1S8": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 345.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.8:fr_samp_t21|SAMP21 (345 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:fr_m2k_tank_1700_camo|Tank_1700 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    }
+   }
+  },
+  "fr_m2kd_rmv": {
+   "operator": "France",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:fr_m2k_tank_1700_camo|Tank_1700 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    },
+    "W1S9": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 363.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.9:fr_gbu-49 (363 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    },
+    "W1S7": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 363.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.7:fr_gbu-49 (363 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 1230.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.5:fr_scalp-eg|BFYY (1230 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    },
+    "W1S8": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 363.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.8:fr_gbu-49 (363 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:fr_m2k_tank_1700_camo|Tank_1700 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "AUF 2 model notes / REFERENCES: Rafaut / Aresia AUF 2 twin bomb rack (Mirage F1 / 2000)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AUF2)."
+    }
+   }
+  },
+  "fr_rafale_b_l": {
+   "operator": "France",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S11": {
+     "single": "direct",
+     "racks": [
+      "FR_AT730"
+     ],
+     "max_kg": 1200.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.11:fr_tank_1200 (1200 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "research FR_AT730: omnirole-rafale.com (AT-730 tri-bomb ejector, three 250 kg or two 500 kg), Rafale",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AT730)."
+    }
+   }
+  },
+  "fr_rafale_c_l": {
+   "operator": "France",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S11": {
+     "single": "direct",
+     "racks": [
+      "FR_AT730"
+     ],
+     "max_kg": 1200.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.11:fr_tank_1200 (1200 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "research FR_AT730: omnirole-rafale.com (AT-730 tri-bomb ejector, three 250 kg or two 500 kg), Rafale",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AT730)."
+    }
+   }
+  },
+  "fr_rafale_m_l": {
+   "operator": "France",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S11": {
+     "single": "direct",
+     "racks": [
+      "FR_AT730"
+     ],
+     "max_kg": 1230.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.11:fr_scalp-eg|AM39Center (1230 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "research FR_AT730: omnirole-rafale.com (AT-730 tri-bomb ejector, three 250 kg or two 500 kg), Rafale",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (FR_AT730)."
+    }
+   }
+  },
+  "raaf_fa-18f": {
+   "operator": "Australia",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1023.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:DateBased_AShM (1023 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1023.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.14:DateBased_AShM (1023 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S16": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.27:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S29": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 4500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.29:usn_tank_1200_f-18 (4500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S15": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.28:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1023.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.13:DateBased_AShM (1023 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1023.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:DateBased_AShM (1023 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    }
+   }
+  },
+  "rcaf_ef-188b": {
+   "operator": "Canada",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33"
+     ],
+     "max_kg": 264.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.2:raf_bl755|BRU_CRV7_Mixed_L (264 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "research US_BRU33 (Canada sourced: CF-18 BRU-33 CVER)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33)."
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33"
+     ],
+     "max_kg": 264.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:raf_bl755|BRU_CRV7_Mixed_R (264 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "research US_BRU33 (Canada sourced: CF-18 BRU-33 CVER)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33)."
+    },
+    "W1S8": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33"
+     ],
+     "max_kg": 238.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.8:rcn_pod_crv7_he|BRU_CRV7_Mixed_L (238 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "research US_BRU33 (Canada sourced: CF-18 BRU-33 CVER)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33"
+     ],
+     "max_kg": 1412.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.6:rcaf_cf-18_tank_1820|DropTank (1412 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "research US_BRU33 (Canada sourced: CF-18 BRU-33 CVER)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33)."
+    },
+    "W1S9": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33"
+     ],
+     "max_kg": 1412.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.9:rcaf_cf-18_tank_1820|DropTankCentre (1412 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "research US_BRU33 (Canada sourced: CF-18 BRU-33 CVER)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33)."
+    },
+    "W1S7": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33"
+     ],
+     "max_kg": 238.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.7:rcn_pod_crv7_he|BRU_CRV7_Mixed_R (238 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "research US_BRU33 (Canada sourced: CF-18 BRU-33 CVER)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33)."
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33"
+     ],
+     "max_kg": 1412.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.5:rcaf_cf-18_tank_1820|DropTank (1412 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "research US_BRU33 (Canada sourced: CF-18 BRU-33 CVER)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33)."
+    },
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33"
+     ],
+     "max_kg": 264.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:raf_bl755|BRU_CRV7_Mixed_R (264 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "research US_BRU33 (Canada sourced: CF-18 BRU-33 CVER)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33"
+     ],
+     "max_kg": 264.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:raf_bl755|BRU_CRV7_Mixed_L (264 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "research US_BRU33 (Canada sourced: CF-18 BRU-33 CVER)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33)."
+    }
+   }
+  },
+  "usn_fa-18e": {
+   "operator": "USA",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 907.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:usn_gbu-31v4|GBU31 (907 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.20:usn_tank_610_f-18|FT_RightWing (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S16": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.27:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S29": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.29:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S15": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.28:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.19:usn_tank_610_f-18|FT_LeftWing (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 907.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:usn_gbu-31v4|GBU31 (907 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    }
+   }
+  },
+  "usn_fa-18e_blk3": {
+   "operator": "USA",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1023.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:usn_adm-160b (1023 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.20:usn_tank_610_f-18|FT_RightWing (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S16": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.27:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S29": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.29:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S15": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.28:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.19:usn_tank_610_f-18|FT_LeftWing (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1023.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:usn_adm-160b (1023 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    }
+   }
+  },
+  "usn_fa-18f": {
+   "operator": "USA",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1023.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:usn_adm-160b (1023 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.20:usn_tank_610_f-18|FT_RightWing (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S16": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.27:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S29": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 4500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.29:usn_tank_1200_f-18 (4500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S15": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.28:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.19:usn_tank_610_f-18|FT_LeftWing (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1023.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:usn_adm-160b (1023 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    }
+   }
+  },
+  "usn_fa-18f_blk3": {
+   "operator": "USA",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1023.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:usn_adm-160b (1023 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.20:usn_tank_610_f-18|FT_RightWing (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S16": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.27:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S29": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.29:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S15": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.28:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.19:usn_tank_610_f-18|FT_LeftWing (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1023.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:usn_adm-160b (1023 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    }
+   }
+  },
+  "usn_fa-18f_blk3c": {
+   "operator": "USA",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1023.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:usn_adm-160b (1023 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.20:usn_tank_610_f-18|FT_RightWing (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S16": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.27:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S29": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.29:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S15": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.28:usn_tank_610_f-18 (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1800.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.19:usn_tank_610_f-18|FT_LeftWing (1800 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "US_BRU33",
+      "US_BRU55"
+     ],
+     "max_kg": 1023.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:usn_adm-160b (1023 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "A1-F18EA-NFM-200 (F/A-18E/F NATOPS) drag table: BRU-33A/A CVER; BRU-55/A smart twin rack (F/A-18, research US_BRU55)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (US_BRU33, US_BRU55)."
+    }
+   }
+  },
+  "wp_mig-23a": {
+   "operator": "USSR",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:wp_fueltank800_w|FT (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    },
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.2:wp_fueltank800_w|FT (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_mig-23m": {
+   "operator": "USSR",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:wp_fueltank800_w|FT (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    },
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.2:wp_fueltank800_w|FT (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_mig-23mf": {
+   "operator": "USSR",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:wp_fueltank800_w|FT (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:wp_fab-500|FAB500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:wp_fab-500|FAB500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    },
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.2:wp_fueltank800_w|FT (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_mig-23ml": {
+   "operator": "USSR",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:wp_fueltank800_w|FT (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    },
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.2:wp_fueltank800_w|FT (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_mig-23mla": {
+   "operator": "USSR",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:wp_fueltank800_w|FT (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    },
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.2:wp_fueltank800_w|FT (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_mig-23mld": {
+   "operator": "USSR",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:wp_fueltank800_w|FT (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    },
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.2:wp_fueltank800_w|FT (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_mig-23ms": {
+   "operator": "USSR",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:wp_fueltank800_w|FT (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:wp_fab-500|FAB500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:wp_fab-500|FAB500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    },
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.2:wp_fueltank800_w|FT (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "pg-fregat.ru: MBD3-U2T-1 used on the MiG-23, MiG-29, Su-25, Su-34 (50-500 kg); wikireading (MiG-23B): MBD3-U2T-1 for 250-500 kg bombs",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_mig-27": {
+   "operator": "USSR",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T",
+      "SU_MBD2_67U"
+     ],
+     "max_kg": 680.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:wp_as-14b|AS14 (680 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "wikireading (book 'Istrebitel-bombardirovshchik MiG-27', chapter MiG-23B): MBD3-U2T-1 for 250-500 kg bombs and MBD2-67U for 100 kg bombs (four 'hundreds' instead of one 500 kg bomb)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T, SU_MBD2_67U)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD2_67U"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:wp_fab-500|FAB500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "wikireading (book 'Istrebitel-bombardirovshchik MiG-27', chapter MiG-23B): MBD3-U2T-1 for 250-500 kg bombs and MBD2-67U for 100 kg bombs (four 'hundreds' instead of one 500 kg bomb); TASK_373: MBD3-U2T-1 removed from the fuselage points (W1S3 / W1S4, under the intake ducts) - no evidence it was carried there",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T, SU_MBD2_67U). TASK_373 (user rule 2026-12-07 'no evidence -> remove'): MBD3-U2T-1 removed from the fuselage points W1S3 / W1S4 (airwar.ru points 1 / 2 under the intake ducts). airwar.ru MiG-27 (MiG-23BM text): the fuselage points moved under the intake ducts with single BD3-UMK holders; the MBD3-U2T-1 is named only as 'подкрыльевых многозамковых держателей МБДЗ-У2Т-1' = 'the underwing multi-lock holders'; airwar.ru MiG-27 loading chart (research/charts G3_eastern): MBD3-U2T-1 on points 3, 4 (the glove pylons, sheet W1S1 / W1S2) only, MBD2-67U on points 1, 2, 3, 4, 7. The MBD2-67U (4 x 100 kg) stays.",
+     "status": "sourced",
+     "sources": [
+      "http://www.airwar.ru/enc/fighter/mig27.html"
+     ]
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD2_67U"
+     ],
+     "max_kg": 656.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.5:wp_fueltank800_f (656 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "wikireading (book 'Istrebitel-bombardirovshchik MiG-27', chapter MiG-23B): MBD3-U2T-1 for 250-500 kg bombs and MBD2-67U for 100 kg bombs (four 'hundreds' instead of one 500 kg bomb); TASK_372b: MBD3-U2T-1 removed from the centerline (point 7) - no evidence it was used there",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model. TASK_372b (user decision 2026-12-07: remove the MBD3-U2T-1 from the centerline unless there is evidence it was used there): none found. Russian-language check 2026-12-07: airwar.ru MiG-27 (MiG-23BM text): the fuselage points moved under the intake ducts with single BD3-UMK holders; 'Еще один держатель БДЗ-УМК мог монтироваться вместо центрального подфюзеляжного топливного пилона' = 'one more BD3-UMK holder could be fitted in place of the central under-fuselage fuel-tank pylon'; the MBD3-U2T-1 is called 'подкрыльевых многозамковых держателей МБДЗ-У2Т-1' = 'the underwing multi-lock holders' (the glove pylons, points 3 / 4); airwar.ru MiG-27 loading chart (research/charts G3_eastern): MBD3-U2T-1 on points 3, 4 only, MBD2-67U on points 1, 2, 3, 4, 7; ru.wikipedia MiG-27: the centerline point is 'обычно используется для подвески ПТБ' (usually the drop tank); 16va.be and military.wikireading (book 'Istrebitel-bombardirovshchik MiG-27'): MBD3-2UT-1 under hardpoints 3 and 4. The MBD2-67U (4 x 100 kg) stays.",
+     "status": "sourced",
+     "sources": [
+      "http://www.airwar.ru/enc/fighter/mig27.html",
+      "http://www.airwar.ru/image/idop/fighter/mig27/mig27-2.gif",
+      "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%93-27",
+      "https://16va.be/3.3_appui_tactique_part4_eng.html"
+     ],
+     "language": "ru",
+     "translation": "airwar.ru MiG-27: 'Еще один держатель БДЗ-УМК мог монтироваться вместо центрального подфюзеляжного топливного пилона' = 'one more BD3-UMK (single) holder could be fitted in place of the central under-fuselage fuel-tank pylon'; 'подкрыльевых многозамковых держателей МБДЗ-У2Т-1' = 'the underwing multi-lock MBD3-U2T-1 holders'"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD2_67U"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:wp_fab-500|FAB500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "wikireading (book 'Istrebitel-bombardirovshchik MiG-27', chapter MiG-23B): MBD3-U2T-1 for 250-500 kg bombs and MBD2-67U for 100 kg bombs (four 'hundreds' instead of one 500 kg bomb); TASK_373: MBD3-U2T-1 removed from the fuselage points (W1S3 / W1S4, under the intake ducts) - no evidence it was carried there",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T, SU_MBD2_67U). TASK_373 (user rule 2026-12-07 'no evidence -> remove'): MBD3-U2T-1 removed from the fuselage points W1S3 / W1S4 (airwar.ru points 1 / 2 under the intake ducts). airwar.ru MiG-27 (MiG-23BM text): the fuselage points moved under the intake ducts with single BD3-UMK holders; the MBD3-U2T-1 is named only as 'подкрыльевых многозамковых держателей МБДЗ-У2Т-1' = 'the underwing multi-lock holders'; airwar.ru MiG-27 loading chart (research/charts G3_eastern): MBD3-U2T-1 on points 3, 4 (the glove pylons, sheet W1S1 / W1S2) only, MBD2-67U on points 1, 2, 3, 4, 7. The MBD2-67U (4 x 100 kg) stays.",
+     "status": "sourced",
+     "sources": [
+      "http://www.airwar.ru/enc/fighter/mig27.html"
+     ]
+    },
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U2T",
+      "SU_MBD2_67U"
+     ],
+     "max_kg": 680.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.2:wp_as-14b|AS14 (680 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "wikireading (book 'Istrebitel-bombardirovshchik MiG-27', chapter MiG-23B): MBD3-U2T-1 for 250-500 kg bombs and MBD2-67U for 100 kg bombs (four 'hundreds' instead of one 500 kg bomb)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U2T, SU_MBD2_67U)."
+    }
+   }
+  },
+  "wp_su-27": {
+   "operator": "USSR / Russia",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 245.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:wp_aa-10b|AA-10_Mid_L (245 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:DateBased_Alamo (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:DateBased_Alamo (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 245.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.2:wp_aa-10b|AA-10_Mid_R (245 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_su-27k": {
+   "operator": "USSR / Russia",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.5:wp_fab-500|FAB500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S9": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.9:wp_fab-500|FAB500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S11": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.11:wp_fab-500|FAB500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S12": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.12:wp_fab-500|FAB500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S10": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.10:wp_fab-500|FAB500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.6:wp_fab-500|FAB500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_su-27ku": {
+   "operator": "USSR / Russia",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.5:wp_fab-500|FAB500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S7": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 680.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.7:wp_as-14b|AS-14 (680 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S9": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 610.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.9:wp_as-17b|AS-17 (610 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S11": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 660.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.11:wp_as-14a|AS-14 (660 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S12": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 660.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.12:wp_as-14a|AS-14 (660 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S10": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 610.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.10:wp_as-17b|AS-17 (610 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S8": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 680.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.8:wp_as-14b|AS-14 (680 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.6:wp_fab-500|FAB500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_su-27kub": {
+   "operator": "USSR / Russia",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.5:wp_aa-10c|AA-10 (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S7": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 640.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.7:wp_as-11|AS-11 (640 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S9": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.9:wp_aa-10c|AA-10 (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S11": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 4100.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.11:wp_as-27|AS-27 (4100 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S12": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 343.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.12:wp_aa-10d|AA-10 (343 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S10": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.10:wp_aa-10c|AA-10 (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S8": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 640.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.8:wp_as-11|AS-11 (640 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.6:wp_aa-10c|AA-10 (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_su-27sm": {
+   "operator": "USSR / Russia",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:wp_aa-10c|AA-10_Mid_L (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 680.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:wp_as-14b|AS-14_Hull_L (680 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 680.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:wp_as-14b|AS-14_Hull_R (680 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.2:wp_aa-10c|AA-10_Mid_R (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_su-30m": {
+   "operator": "USSR / Russia",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:wp_aa-10c|AA-10_Mid_L (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S8": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 760.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.8:su_as-18|AS-18_L (760 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 600.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:su_as-17a|AS-17_Hull_L (600 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 175.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.6:su_aa-12|AA-12_Hull_Rear (175 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 600.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:su_as-17a|AS-17_Hull_R (600 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S7": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 760.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.7:su_as-18|AS-18_R (760 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.2:wp_aa-10c|AA-10_Mid_R (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_su-30mkk": {
+   "operator": "USSR / Russia",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:wp_aa-10c|AA-10_Mid_L (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S8": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 760.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.8:su_as-18|AS-18_L (760 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 600.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:su_as-17a|AS-17_Hull_L (600 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 175.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.6:su_aa-12|AA-12_Hull_Rear (175 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 600.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:su_as-17a|AS-17_Hull_R (600 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S7": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 760.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.7:su_as-18|AS-18_R (760 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.2:wp_aa-10c|AA-10_Mid_R (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_su-30sm": {
+   "operator": "USSR / Russia",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:wp_aa-10c|AA-10_Mid_L (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S8": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 760.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.8:su_as-18|AS-18_L (760 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 600.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:su_as-17a|AS-17_Hull_L (600 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 380.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.6:su_aa-12_1|AA-12_Twin (380 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 600.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:su_as-17a|AS-17_Hull_R (600 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S7": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 760.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.7:su_as-18|AS-18_R (760 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:wp_aa-10c|AA-10_Mid_L (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_su-33": {
+   "operator": "USSR / Russia",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.5:wp_aa-10c (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S9": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.9:wp_fab-500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S11": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.11:wp_fab-500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S12": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.12:wp_fab-500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S10": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.10:wp_fab-500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.5:wp_aa-10c (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    }
+   }
+  },
+  "wp_su-35s": {
+   "operator": "USSR / Russia",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 190.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.2:su_aa-12_1 (190 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 600.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.4:su_as-17a|AS-17_Wing (600 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 600.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.5:su_as-17a|AS-17_Hull (600 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S8": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 510.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.8:su_aa-13 (510 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 600.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.6:su_as-17a|AS-17_Hull (600 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 600.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.3:su_as-17a|AS-17_Wing (600 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S1": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 190.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.1:su_aa-12_1 (190 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    }
+   }
+  },
+  "yns_su-33": {
+   "operator": "USSR / Russia",
+   "family": "TASK_370 single-store sheet",
+   "sources": [],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.5:wp_aa-10c (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S9": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.9:wp_fab-500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S11": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.11:wp_fab-500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S12": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.12:wp_fab-500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S10": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 500.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.10:wp_fab-500 (500 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "SU_MBD3_U6_68",
+      "SU_MBD3_U2T"
+     ],
+     "max_kg": 350.0,
+     "max_kg_source": "stock baseline: heaviest stock load 1.5:wp_aa-10c (350 kg stores)",
+     "max_kg_status": "stock_baseline",
+     "basis": "inventory",
+     "fit": "MBD3-U6-68 maker text (CombatACE): Su-24(M), Su-27, Su-30MKI, Su-30MKK; navy-korabel (Su-33): BD3-USK-B and MBD3-U6-68 under the wing pylons; airwar.ru Su-27: MBD3-U series holders (two 500 kg or four 250 / 100 kg bombs)",
+     "notes": "TASK_370: single-store pylon; the nation's own racks with an ALM model (SU_MBD3_U6_68, SU_MBD3_U2T)."
+    }
+   }
+  }
+ },
+ "skipped": {}
+}

@@ -1,0 +1,1457 @@
+aircraft	stock loadout	nation	first year before	first year now	store that sets it	aircraft service year	after service year
+am_f104g	Ferry		0	1963	am_f104_tank	1963	
+am_f104g	Strike		1960	1963	am_f104_tank	1963	
+am_f104g	StrikeHeavy		1960	1963	am_f104_tank	1963	
+am_f104g	CAS		0	1966	usn_lau-3a	1963	yes
+am_f104s	Ferry		0	1981	am_tornado_ids_tank	1969	yes
+am_f104s	CAS		1960	1966	usn_lau-3a	1969	
+am_f104sasa	Ferry		0	1981	am_tornado_ids_tank	1975	yes
+am_f104sasa	AirToAirLongRange		0	1963	am_f104_tank	1975	
+am_f104sasa	CAS		1960	1966	usn_lau-3a	1975	
+am_tornado_adv	AirToAirLongrange		1978	1981	am_tornado_adv_tank	1995	
+am_tornado_ecr	Default		1978	1982	am_boz	1996	
+am_tornado_ecr	Ferry		0	1981	am_tornado_ids_tank	1996	
+am_tornado_ecr	SEAD		1978	1982	am_boz	1996	
+am_tornado_ecr	SEADLongRange		1978	1982	am_boz	1996	
+am_tornado_ids	Default		1978	1982	am_boz	1979	yes
+am_tornado_ids	Ferry		0	1981	am_tornado_ids_tank	1979	yes
+am_tornado_ids	AntiShip		1978	1982	am_boz	1979	yes
+am_tornado_ids	AntiShipHeavy		1978	1982	am_boz	1979	yes
+am_tornado_ids	AntiArmor		1978	1984	am_kb44	1979	yes
+am_tornado_ids	AntiRunway		1978	1987	am_stabo	1979	yes
+am_tornado_ids	Strike		1978	1982	am_boz	1979	yes
+am_tornado_ids	StrikeHeavy		1978	1982	am_boz	1979	yes
+am_tornado_ids_95	Default		1978	1982	am_boz	1995	
+am_tornado_ids_95	Ferry		0	1981	am_tornado_ids_tank	1995	
+am_tornado_ids_95	AntiArmor		1978	1984	am_kb44	1995	
+am_tornado_ids_95	AntiRunway		1978	1987	am_stabo	1995	
+am_tornado_ids_95	Strike		1978	1982	am_boz	1995	
+am_tornado_ids_95	StrikeHeavy		1978	1982	am_boz	1995	
+am_tornado_ids_95	StrikeLowAlt		1978	1982	am_boz	1995	
+am_tornado_ids_95	StrikePrecision		1990	1997	am_cldp	1995	yes
+am_tornado_ids_95	StrikePrecisionHeavy		1990	1997	am_cldp	1995	yes
+ara_a-4p	Default		0	1970	rn_mk13_1000lb	1959	yes
+ara_a-4p	Strike		0	1970	rn_mk13_1000lb	1959	yes
+ara_a-4p	StrikeLowAlt		1960	1963	usn_tank_300_a-6	1959	yes
+ara_a-4p	StrikeHeavy		0	1970	rn_mk13_1000lb	1959	yes
+ara_a-4p	StrikeLongRange		0	1970	rn_mk13_1000lb	1959	yes
+ara_a-4p	Ferry		0	1963	usn_tank_300_a-6	1959	yes
+ara_a-4q	Default		0	1970	rn_mk13_1000lb	1959	yes
+ara_a-4q	AirToAir		1955	1963	usn_tank_300_a-6_c	1959	yes
+ara_a-4q	Strike		0	1970	rn_mk13_1000lb	1959	yes
+ara_a-4q	StrikeLowAlt		1960	1963	usn_tank_300_a-6	1959	yes
+ara_a-4q	StrikeHeavy		0	1970	rn_mk13_1000lb	1959	yes
+ara_a-4q	StrikeLongRange		0	1970	rn_mk13_1000lb	1959	yes
+ara_a-4q	Ferry		0	1963	usn_tank_300_a-6	1959	yes
+ara_dagger	Strike		0	1970	rn_mk13_1000lb	1979	
+ara_dagger	StrikeLowAlt		1960	1963	usn_tank_300_a-6	1979	
+ara_dagger	StrikeHeavy		1960	1963	usn_tank_300_a-6	1979	
+ara_dagger	Ferry		0	1963	usn_tank_300_a-6	1979	
+ara_p-95	Strike		1960	1985	usn_lau-68	1971	yes
+ara_p-95	CAS		0	1985	usn_lau-68	1971	yes
+ara_pucara	Default		1960	1985	usn_lau-68	1971	yes
+ara_pucara	CAS		0	1985	usn_lau-68	1971	yes
+ara_uh1	Default		1985	1989	usn_pod_m260	1969	yes
+ara_uh1	CasLight		1985	1989	usn_pod_m260	1969	yes
+ara_uh1	CAS		1985	2010	bel_hmp-250	1969	yes
+arg_a-4p_new	Tanker		0	1957	usn_d-704	1966	
+arg_a-4p_new	Ferry		0	1956	usn_tank_aero1d	1966	
+arg_a-4q_new	AirToAirLongRange		1955	1956	usn_tank_aero1d	1971	
+arg_a-4q_new	Tanker		0	1957	usn_d-704	1971	
+arg_a-4q_new	Ferry		0	1956	usn_tank_aero1d	1971	
+aus_ec_665_had-e	Default		0	1969	adf_lau-68		
+aus_ec_665_had-e	CAS		0	2004	adf_lau-3a		
+aus_ec_665_had-e	AntiArmor		0	1969	adf_lau-68		
+aus_ec_665_had-e	Recon		0	1969	adf_lau-68		
+be_nh90	Default		1979	2000	usn_ssq-53f		
+be_nh90	ASW		1979	2000	usn_ssq-53f		
+bw_ec_665_had-e	CAS		0	1985	usn_lau-68		
+ch_canberra	Default		0	1969	usaf_tank_230_av-8a	1982	
+ch_canberra	Recon		0	1969	usaf_tank_230_av-8a	1982	
+ch_f-5e	AirToAirIntercept		2000	2001	is_derby	1998	yes
+ch_f-5e	Ferry		0	1964	usaf_tank_150_f-5	1998	
+ch_mirage_v_pantera	Ferry		0	1963	fr_tank_1170_f1	1988	
+ch_mirage_vc	Ferry		0	1963	fr_tank_1170_f1	1980	
+ch_mirage_vfc	Strike		1960	1970	fr_samp_t21	1980	
+ch_mirage_vfc	StrikeHeavy		0	1970	fr_samp_t21	1980	
+ch_mirage_vfc	CAS		1968	1970	fr_samp_t21	1980	
+ch_mirage_vfc	Ferry		0	1963	fr_tank_1170_f1	1980	
+ch_shu_16b_albatros	EW		0	1969	usaf_tank_230_av-8a	1963	yes
+chi_hunter_fga71	Default		1955	1960	hun_tank_230	1967	
+chi_hunter_fga71	Ferry		0	1960	hun_tank_230	1967	
+chi_hunter_fga71	Strike		0	1970	rn_mk13_1000lb	1967	yes
+chi_hunter_fga71	StrikeHeavy		0	1970	rn_mk13_1000lb	1967	yes
+chi_hunter_fga71	AntiShip		1955	1970	rn_mk13_1000lb	1967	yes
+chi_hunter_fga71	AirToAir		1955	1960	hun_tank_230	1967	
+chi_hunter_t72	Default		0	1955	hun_tank_100	1967	
+chi_hunter_t72	Ferry		0	1960	hun_tank_230	1967	
+chi_hunter_t72	Strike		0	1970	rn_mk13_1000lb	1967	yes
+de_nh90	Default		2017	2024	usn_ssq-53h		
+de_nh90	ASW		1999	2024	usn_ssq-53h		
+de_nh90	AntiShip		2017	2024	usn_ssq-53h		
+dk_mh-60r	ASWPatrol		1980	2024	usn_ssq-62g		
+dk_mh-60r	Ferry		0	1984	usn_sh60_tank		
+fab_c-95	Strike		1960	1985	usn_lau-68	1971	yes
+fab_c-95	CAS		0	1985	usn_lau-68	1971	yes
+fi_mig-21bis	CAS		0	1960	wp_ub-16-57		
+fi_mig-21bis	Ferry		0	1959	wp_fueltank450_w		
+fi_mig-21bis	Ferry	Soviet	0	1969	wp_fueltank800_f		
+fi_mig-21f	CAS		0	1960	wp_ub-16-57		
+fi_mig-21f	Recon		1962	1977	wp_pod_rfk-t_vrecon		
+fi_mig-21f	Ferry		0	1959	wp_fueltank450_w		
+fr_alouette_ii	Ferry		0	1952	wp_fueltank400_w	1957	
+fr_alouette_iii	Default		0	1985	usn_lau-68	1957	yes
+fr_alouette_iii	CAS		0	1985	usn_lau-68	1957	yes
+fr_as_332f	Strike		0	1966	usn_lau-3a		
+fr_as_532l	Strike		0	1966	usn_lau-3a		
+fr_as_532l2	Strike		0	1966	usn_lau-3a		
+fr_as_532sc	Strike		0	1966	usn_lau-3a		
+fr_ec_665_had-e	CAS		0	1985	usn_lau-68		
+fr_ec_725	Strike		0	1966	usn_lau-3a		
+fr_ec_725	CAS_1		0	2010	bel_hmp-250		
+fr_ec_725	CAS_2		0	1966	usn_lau-3a		
+fr_f1a	Strike		1968	1970	fr_samp_t25	1974	
+fr_f1a	StrikeLongRange		1968	1970	fr_samp_t21	1974	
+fr_f1a	AntiShip		1968	1970	fr_samp_t21	1974	
+fr_f1a	Ferry		0	1963	fr_tank_1170_f1	1974	
+fr_f1c	Strike		1968	1970	fr_samp_t25	1974	
+fr_f1c	StrikeLongRange		1968	1970	fr_samp_t21	1974	
+fr_f1c	Ferry		0	1963	fr_tank_1170_f1	1974	
+fr_f1e	Strike		1968	1970	fr_samp_t25	1974	
+fr_f1e	StrikeLongRange		1968	1970	fr_samp_t21	1974	
+fr_f1e	Ferry		0	1963	fr_tank_1170_f1	1974	
+fr_m2kd	CAS		1990	1997	am_cldp		
+fr_mirage_iii	Ferry		0	1963	fr_tank_1170_f1	1965	
+fr_nh90	Default		1999	2007	fr_mu_90_air		
+fr_nh90	ASW		1999	2007	fr_mu_90_air		
+fr_super_etendard	Default		1979	1980	usn_fa-18_tank_330	1972	yes
+fr_super_etendard	AirToAirLongRange		1968	1980	usn_fa-18_tank_330	1972	yes
+fr_super_etendard	Strike		1968	1970	fr_samp_t25	1972	
+fr_super_etendard	StrikeHeavy		0	1970	fr_samp_t25	1972	
+fr_super_etendard	StrikeLongRange		0	1980	usn_fa-18_tank_330	1972	yes
+fr_super_etendard	AntiShip		1979	1980	usn_fa-18_tank_330	1972	yes
+fr_super_etendard	Ferry		0	1980	usn_fa-18_tank_330	1972	yes
+fr_super_etendard	AntiShip	Argentina	1979	1980	usn_fa-18_tank_330	1972	yes
+ger_nh90	Default		1999	2024	usn_ssq-53h	2025	
+ger_nh90	ASW		1999	2024	usn_ssq-53h	2025	
+gre_f-4e	Ferry		0	1960	usaf_tank_370_f-4e	1974	
+gre_f-84	Default		0	1957	gre_tank_450	1957	
+gre_f-84	AirToAir		0	1957	gre_tank_450	1957	
+gre_f-84	AirToAirLongRange		0	1957	gre_tank_450	1957	
+gre_f-84	CAS		0	1957	gre_tank_450	1957	
+gre_hu_16b	ASWLongRange		1943	1975	gre_tank_300		
+gre_hu_16b	EW		0	1975	gre_tank_300		
+gre_hu_16b	Recon		1972	1975	gre_tank_300		
+gre_rf-84	Default		0	1957	gre_tank_450	1957	
+gre_rf-84	Recon		0	1957	gre_tank_450	1957	
+hn_mh-60r	Default		1979	2000	usn_ssq-53f		
+hn_mh-60r	ASW		1979	2000	usn_ssq-53f		
+hn_mh-60r	ASWPatrol		0	2000	usn_ssq-53f		
+idf_a-4h	Tanker		0	1957	usn_d-704	1968	
+idf_a-4h	Ferry		0	1956	usn_tank_aero1d	1968	
+idn_a-4e	Tanker		0	1957	usn_d-704	1980	
+idn_a-4e	Ferry		0	1956	usn_tank_aero1d	1980	
+iiaf_tsr2_gr50	Default		0	1970	rn_mk13_1000lb	1973	
+iiaf_tsr2_gr50	Strike		0	1970	rn_mk13_1000lb	1973	
+iiaf_tsr2_gr50	StrikeHeavy		0	1970	rn_mk13_1000lb	1973	
+iiaf_tsr2_gr50	StrikeLongRange		0	1970	rn_mk13_1000lb	1973	
+iiaf_tsr2_gr50	AntiShip		0	1970	rn_mk13_1000lb	1973	
+iiaf_tsr2_gr50	AntiShipLongRange		0	1970	rn_mk13_1000lb	1973	
+iiaf_tsr2_gr50	AntiShipHeavy		0	1970	rn_mk13_1000lb	1973	
+iiaf_tsr2_gr50	Ferry		0	1967	tsr_tank_450	1973	
+ind_hunter_f56	Default		1955	1960	hun_tank_230	1957	yes
+ind_hunter_f56	Ferry		0	1960	hun_tank_230	1957	yes
+ind_hunter_f56	AirToAir		0	1960	hun_tank_230	1957	yes
+ind_hunter_f56	Strike		0	1970	rn_mk13_1000lb	1957	yes
+ind_hunter_f56	StrikeHeavy		0	1970	rn_mk13_1000lb	1957	yes
+ind_hunter_f56	AntiShip		1955	1970	rn_mk13_1000lb	1957	yes
+ind_hunter_t66	Default		0	1955	hun_tank_100	1959	
+ind_hunter_t66	Ferry		0	1960	hun_tank_230	1959	yes
+ind_hunter_t66	Strike		0	1970	rn_mk13_1000lb	1959	yes
+iqaf_md500	Default		1985	2010	bel_hmp-250	1967	yes
+iqaf_md500	CAS		1985	2010	bel_hmp-250	1967	yes
+iqaf_md500	AntiArmor		1985	1989	usn_pod_m260	1967	yes
+iqaf_md500	Recon		0	2010	bel_hmp-250	1967	yes
+iriaf_ah-1j	Default		1959	1985	usn_lau-68	1971	yes
+iriaf_ah-1j	CAS		0	1985	usn_lau-68	1971	yes
+iriaf_f-4d	AirToAirLongRange		1967	1968	iriaf_tank_370_f-4e	1968	
+iriaf_f-4d	Ferry		0	1960	usaf_tank_370_f-4e	1968	
+iriaf_f-4e	SEAD		1965	1968	iriaf_tank_370_f-4e	1971	
+iriaf_f-4e	Ferry		0	1968	iriaf_tank_370_f-4e	1971	
+iriaf_tsr2_gr50	Default		0	1970	rn_mk13_1000lb	1979	
+iriaf_tsr2_gr50	Strike		0	1970	rn_mk13_1000lb	1979	
+iriaf_tsr2_gr50	StrikeHeavy		0	1970	rn_mk13_1000lb	1979	
+iriaf_tsr2_gr50	StrikeLongRange		0	1970	rn_mk13_1000lb	1979	
+iriaf_tsr2_gr50	AntiShip		0	1970	rn_mk13_1000lb	1979	
+iriaf_tsr2_gr50	AntiShipLongRange		0	1970	rn_mk13_1000lb	1979	
+iriaf_tsr2_gr50	AntiShipHeavy		0	1970	rn_mk13_1000lb	1979	
+iriaf_tsr2_gr50	Ferry		0	1967	tsr_tank_450	1979	
+irq_hunter_fga59	Default		1955	1960	hun_tank_230	1957	yes
+irq_hunter_fga59	Ferry		0	1960	hun_tank_230	1957	yes
+irq_hunter_fga59	AirToAir		0	1960	hun_tank_230	1957	yes
+irq_hunter_fga59	Strike		0	1970	rn_mk13_1000lb	1957	yes
+irq_hunter_fga59	StrikeHeavy		0	1970	rn_mk13_1000lb	1957	yes
+irq_hunter_fga59	AntiShip		1955	1970	rn_mk13_1000lb	1957	yes
+irq_hunter_t69	Default		0	1955	hun_tank_100	1964	
+irq_hunter_t69	Ferry		0	1960	hun_tank_230	1964	
+irq_hunter_t69	Strike		0	1970	rn_mk13_1000lb	1964	yes
+ita_sh-101a	Default		1999	2004	usn_ssq-77c	2001	yes
+ita_sh-101a	ASW		1999	2004	usn_ssq-77c	2001	yes
+ita_sh-101a	ASWLight		1999	2004	usn_ssq-77c	2001	yes
+ita_sh-101a	ASWHunter		1999	2004	usn_ssq-77c	2001	yes
+ita_sh90	Default		2017	2024	usn_ssq-53h		
+ita_sh90	ASW		1999	2024	usn_ssq-53h		
+ita_sh90	AntiShip		2017	2024	usn_ssq-53h		
+jasdf_f-1	AirToAirLongRange		0	1975	jasdf_tank_830_f-1	1977	
+jasdf_f-1	StrikeLongRange		1950	1975	jasdf_tank_830_f-1	1977	
+jasdf_f-1	CAS		1965	1966	usn_lau-3a	1977	
+jasdf_f-1	Ferry		0	1975	jasdf_tank_830_f-1	1977	
+jasdf_f-35b	Default		2023	2024	usn_aim-120d3	2026	
+jasdf_f-35b	AirToAir		2023	2024	usn_aim-120d3	2026	
+jasdf_f-35b	AirToAirLongRange		2023	2024	usn_aim-120d3	2026	
+jasdf_f-35b	AirToAir_External_Developmental		2023	2024	usn_aim-120d3	2026	
+jasdf_f-35b	Strike		2023	2024	usn_aim-120d3	2026	
+jasdf_f-35b	StrikePrecision		2023	2024	usn_aim-120d3	2026	
+jasdf_f-35b	CAS		2023	2024	usn_aim-120d3	2026	
+jasdf_f-35b	CASHeavy		2023	2024	usn_aim-120d3	2026	
+jasdf_f-35b	AntiShip_LRASM_ER_Developmental		2026	2027	usn_agm-158c-3	2026	yes
+jasdf_f-35b	StrikeStandoff		2023	2024	usn_aim-120d3	2026	
+jasdf_f-4ej	Default		0	1960	usn_tank_600_f-4j	1972	
+jasdf_f-4ej	AirToAir		0	1960	usn_tank_600_f-4j	1972	
+jasdf_f-4ej	AirToAirLongRange		0	1961	usn_tank_370_f-4j	1972	
+jasdf_f-4ej	Ferry		0	1961	usn_tank_370_f-4j	1972	
+jasdf_t-2	Default		0	1966	usn_lau-3a	1975	
+jasdf_t-2	CAS		0	1966	usn_lau-3a	1975	
+jasdf_t-2	Ferry		0	1975	jasdf_tank_830_f-1	1975	
+jmsdf_sh-60j	ASW		1991	1995	usn_ssq-62c		
+jmsdf_sh-60j	ASWEarly		1979	1995	usn_ssq-62c		
+jmsdf_sh-60j	ASWLongRangeEarly		1979	1995	usn_ssq-62c		
+jmsdf_sh-60j	ASWLongRange		1991	1995	usn_ssq-62c		
+jmsdf_sh-60j	ASWPatrol		0	1995	usn_ssq-62c		
+jmsdf_sh-60j	Ferry		0	1984	usn_sh60_tank		
+jmsdf_sh-60k	ASW		1991	2000	usn_ssq-53f		
+jmsdf_sh-60k	ASWEarly		1979	2000	usn_ssq-53f		
+jmsdf_sh-60k	ASWLongRangeEarly		1979	2000	usn_ssq-53f		
+jmsdf_sh-60k	ASWLongRange		1991	2000	usn_ssq-53f		
+jmsdf_sh-60k	ASWPatrol		0	2004	usn_ssq-77c		
+jmsdf_sh-60k	Ferry		0	1984	usn_sh60_tank		
+jor_hunter_fga73	Default		1955	1960	hun_tank_230	1958	yes
+jor_hunter_fga73	Ferry		0	1960	hun_tank_230	1958	yes
+jor_hunter_fga73	AirToAir		0	1960	hun_tank_230	1958	yes
+jor_hunter_fga73	Strike		0	1970	rn_mk13_1000lb	1958	yes
+jor_hunter_fga73	StrikeHeavy		0	1970	rn_mk13_1000lb	1958	yes
+jor_hunter_fga73	AntiShip		1955	1970	rn_mk13_1000lb	1958	yes
+jor_hunter_t66b	Default		0	1955	hun_tank_100	1960	
+jor_hunter_t66b	Ferry		0	1960	hun_tank_230	1960	
+jor_hunter_t66b	Strike		0	1970	rn_mk13_1000lb	1960	yes
+kaf_lightning_f53k	LongRange		0	1966	lgt_tank_260	1968	
+kaf_lightning_f53k	Ferry		0	1966	lgt_tank_260	1968	
+kaf_lightning_f53k	Strike		0	1970	rn_mk13_1000lb	1968	yes
+kaf_lightning_f53k	GroundAttack		1960	1970	rn_mk13_1000lb	1968	yes
+kaloija_yak-38m1	Strike		0	1962	wp_fab-250		
+kaloija_yak-38m1	StrikeHeavy		0	1962	wp_fab-250		
+kaloija_yak-38m1	StrikeLongRange		0	1961	wp_fab-100		
+kaloija_yak-38m1	AntiArmor		0	1960	wp_s-24		
+kuw_hunter_fga57	Default		1955	1960	hun_tank_230	1965	
+kuw_hunter_fga57	Ferry		0	1960	hun_tank_230	1965	
+kuw_hunter_fga57	AirToAir		0	1960	hun_tank_230	1965	
+kuw_hunter_fga57	Strike		0	1970	rn_mk13_1000lb	1965	yes
+kuw_hunter_fga57	StrikeHeavy		0	1970	rn_mk13_1000lb	1965	yes
+kuw_hunter_fga57	AntiShip		1955	1970	rn_mk13_1000lb	1965	yes
+kuw_hunter_t67	Default		0	1955	hun_tank_100	1965	
+kuw_hunter_t67	Ferry		0	1960	hun_tank_230	1965	
+kuw_hunter_t67	Strike		0	1970	rn_mk13_1000lb	1965	yes
+mgp_canberra_mk56	Default		0	1970	rn_mk13_1000lb	1974	
+mgp_canberra_mk56	Strike		0	1970	rn_mk13_1000lb	1974	
+mgp_canberra_mk72	Default		0	1970	rn_mk13_1000lb	1966	yes
+mgp_canberra_mk72	Strike		0	1970	rn_mk13_1000lb	1966	yes
+mgp_mirage_5p	Default		1960	1963	fr_tank_1170_f1	1968	
+mgp_mirage_5p	AirToAir		0	1963	usn_tank_300_a-6	1968	
+mgp_mirage_5p	Strike		0	1970	rn_mk13_1000lb	1968	yes
+mgp_mirage_5p	StrikeLowAlt		1960	1963	usn_tank_300_a-6	1968	
+mgp_mirage_5p	StrikeHeavy		1960	1963	usn_tank_300_a-6	1968	
+mgp_mirage_5p	CAS		1955	1963	fr_tank_1170_f1	1968	
+mgp_mirage_5p	Ferry		0	1963	usn_tank_300_a-6	1968	
+mgp_mirage_5p4	Strike		0	1970	rn_mk13_1000lb	1986	
+mgp_mirage_5p4	StrikeLowAlt		1960	1963	usn_tank_300_a-6	1986	
+mgp_mirage_5p4	StrikeHeavy		1960	1963	usn_tank_300_a-6	1986	
+mgp_mirage_5p4	CAS		1962	1963	fr_tank_1170_f1	1986	
+mgp_mirage_5p4	Ferry		0	1963	usn_tank_300_a-6	1986	
+mm_ab212_91	AntiShip		1990	2007	mm_marte	1991	yes
+mm_ab212_91	AntiShipHeavy		1990	2007	mm_marte	1991	yes
+mm_av-8b_plus	AirToAir		1987	1991	usmc_alq-164	1994	
+mm_av-8b_plus	AirToAirLongRange		1987	1991	usmc_alq-164	1994	
+mm_av-8b_plus	Strike		1987	1991	usmc_alq-164	1994	
+mm_av-8b_plus	StrikeHeavy		1987	1991	usmc_alq-164	1994	
+mm_av-8b_plus	AntiArmor		1990	1991	usmc_alq-164	1994	
+mm_av-8b_plus	SEAD		1987	1991	usmc_alq-164	1994	
+mm_av-8b_plus	Ferry		0	1983	usmc_tank_230_av-8b	1994	
+mm_sh-3	AntiShip		1990	2007	mm_marte	1968	yes
+mm_sh-3_91	AntiShip		1990	2007	mm_marte	1991	yes
+mr_gripen_jas39a	Default		0	1996	mr_gripen_tank1100		
+mr_gripen_jas39a	AirToAir		0	1996	mr_gripen_tank1100		
+mr_gripen_jas39a	AntiShip		1989	1996	mr_gripen_tank1100		
+mr_gripen_jas39a	AntiArmorTV		1976	1996	mr_gripen_tank1100		
+mr_gripen_jas39a	CASR		0	1996	mr_gripen_tank1100		
+mr_gripen_jas39a	mr_gripen_casr4		0	1996	mr_gripen_tank1100		
+mr_gripen_jas39a	Ferry		0	1996	mr_gripen_tank1100		
+mr_gripen_jas39c	AirToAir		2005	2009	mr_gripen_rb98		
+mr_gripen_jas39c	AntiShipPrecision		2005	2009	mr_gripen_rb98		
+mr_gripen_jas39c	AntiArmorTV		1976	1996	mr_gripen_tank1100		
+mr_gripen_jas39c	CASR		0	1996	mr_gripen_tank1100		
+mr_gripen_jas39c	mr_gripen_casr4		0	1996	mr_gripen_tank1100		
+mr_gripen_jas39c	StrikePrecision		2004	2006	mr_gripen_litening		
+mr_gripen_jas39c	mr_gripen_strike_sdb		2006	2009	mr_gripen_rb98		
+mr_gripen_jas39c	mr_gripen_antiarmor_brimstone		2005	2006	mr_gripen_litening		
+mr_gripen_jas39c	Ferry		0	1996	mr_gripen_tank1100		
+mr_gripen_jas39e	AirToAir		2005	2009	mr_gripen_rb98		
+mr_gripen_jas39e	AntiArmorTV		2005	2009	mr_gripen_rb98		
+mr_gripen_jas39e	CAS		2005	2009	mr_gripen_rb98		
+mr_gripen_jas39e	CASR		2005	2009	mr_gripen_rb98		
+mr_gripen_jas39e	mr_gripen_casr4		2005	2009	mr_gripen_rb98		
+mr_gripen_jas39e	StrikePrecision		2005	2009	mr_gripen_rb98		
+mr_gripen_jas39e	mr_gripen_antiarmor_brimstone		2005	2009	mr_gripen_rb98		
+mr_gripen_jas39e	Ferry		0	1996	mr_gripen_tank1100		
+ms_p1154	Strike		0	1970	fr_samp_t25		
+nl_nh90	Default		1999	2024	usn_ssq-53h		
+nl_nh90	ASW		1999	2024	usn_ssq-53h		
+nl_nh90_tth	Default		1999	2024	usn_ssq-53h		
+nl_nh90_tth	ASW		1999	2024	usn_ssq-53h		
+pla_f-5	Strike		0	1993	pla_type-3-250	1957	yes
+pla_f-5	StrikeLongRange		0	1979	pla_type-2	1957	yes
+pla_f-5	CAS		0	1979	pla_type-2	1957	yes
+pla_f-5	Ferry		0	1952	wp_fueltank400_w	1957	
+pla_h-6a	Default		0	1993	pla_type-3-500	1968	yes
+pla_h-6a	StrikeHeavy		0	1993	pla_type-3-500	1968	yes
+pla_h-6a	Strike		0	1993	pla_type-3-250	1968	yes
+pla_h-6a	StrikeLongRange		0	1993	pla_type-3-500	1968	yes
+pla_h-6d	Strike		0	1993	pla_type-3-250	1980	yes
+pla_h-6d	StrikeLongRange		0	1993	pla_type-3-500	1980	yes
+pla_j-5	Strike		0	1993	pla_type-3-250	1957	yes
+pla_j-5	StrikeLongRange		0	1979	pla_type-2	1957	yes
+pla_j-5	CAS		0	1979	pla_type-2	1957	yes
+pla_j-5	Ferry		0	1952	wp_fueltank400_w	1957	
+pla_j-7c	Default		0	1959	wp_fueltank450_w	1989	
+pla_j-7c	AirToAir		0	1959	wp_fueltank450_w	1989	
+pla_j-7c	AirToAirLongRange		0	1959	wp_fueltank450_w	1989	
+pla_j-7c	Strike		0	1993	pla_type-3-250	1989	yes
+pla_j-7c	StrikeLongRange		0	1979	pla_type-2	1989	
+pla_j-7c	CAS		0	1959	wp_fueltank450_w	1989	
+pla_j-7c	AntiArmor		0	1955	wp_oro-57k	1989	
+pla_j-7c	Recon		0	1977	wp_pod_rfk-t_vrecon	1989	
+pla_j-7c	Ferry		0	1959	wp_fueltank450_w	1989	
+pla_j-7c	Default	Soviet	0	1969	wp_fueltank800_f	1989	
+pla_j-7c	Ferry	Soviet	0	1969	wp_fueltank800_f	1989	
+pla_q-5	Default		0	1979	pla_type-2	1970	yes
+pla_q-5	CAS		0	1979	pla_type-2	1970	yes
+pla_q-5	Strike		0	1979	pla_type-2	1970	yes
+pla_q-5	StrikeLongRange		0	1993	pla_type-3-250	1970	yes
+pla_q-5	Ferry		0	1955	pla_fueltank760	1970	
+pla_q-5a	CAS		1983	1993	pla_type-3-250	1983	yes
+pla_q-5a	Strike		1983	1993	pla_type-3-250	1983	yes
+pla_q-5a	StrikeLongRange		0	1979	pla_type-2	1983	
+pla_q-5a	Ferry		0	1955	pla_fueltank760	1983	
+plaaf_h-6j	Default		2015	2018	plaaf_h-6j_esm_pod	2018	
+plaaf_h-6j	AntiShip		2015	2018	plaaf_h-6j_esm_pod	2018	
+plaaf_h-6j	AntiShipHeavy		2022	2025	plaaf_yj-21	2018	yes
+plaaf_h-6j	Strike		0	1993	plaaf_mer_type-3-250_6	2018	
+plaaf_h-6j	Strike2		0	1979	plaaf_500-ⅱ	2018	
+plaaf_h-6j	Strike3		0	1954	wp_fab-1500_m54	2018	
+plaaf_h-6j	Strike4		0	1954	wp_fab-3000_m54	2018	
+plaaf_h-6j	StrikeLongRange		2008	2010	plaaf_mer_ls-6_500_4r	2018	
+plaaf_h-6j	StrikePrecision3		2005	2006	plaaf_kd-88_pod	2018	
+plaaf_h-6k_early	Strike		0	1993	plaaf_mer_type-3-250_6	2006	
+plaaf_h-6k_early	Strike2		0	1979	plaaf_500-ⅱ	2006	
+plaaf_h-6k_early	Strike3		0	1954	wp_fab-1500_m54	2006	
+plaaf_h-6k_early	Strike4		0	1954	wp_fab-3000_m54	2006	
+plaaf_h-6k_early	StrikePrecision		2005	2006	plaaf_kd-88	2006	
+plaaf_h-6k_early	StrikePrecision3		2005	2006	plaaf_kd-88_pod	2006	
+plaaf_h-6k_late	AntiShipHeavy		2022	2025	plaaf_yj-21	2017	yes
+plaaf_h-6k_late	Strike		0	1993	plaaf_mer_type-3-250_6	2017	
+plaaf_h-6k_late	Strike2		0	1979	plaaf_500-ⅱ	2017	
+plaaf_h-6k_late	Strike3		0	1954	wp_fab-1500_m54	2017	
+plaaf_h-6k_late	Strike4		0	1954	wp_fab-3000_m54	2017	
+plaaf_h-6k_late	StrikeLongRange		2008	2010	plaaf_mer_ls-6_500_4r	2017	
+plaaf_h-6k_late	StrikePrecision3		2005	2006	plaaf_kd-88_pod	2017	
+plaaf_h-6n	Default		2015	2018	plaaf_h-6j_esm_pod	2020	
+plaaf_h-6n	AntiShip		2015	2018	plaaf_h-6j_esm_pod	2020	
+plaaf_h-6n	AntiShipHeavy		2022	2025	plaaf_yj-21	2020	yes
+plaaf_h-6n	Strike		0	1993	plaaf_mer_type-3-250_6	2020	
+plaaf_h-6n	StrikeLongRange		2008	2010	plaaf_mer_ls-6_500_4r	2020	
+plaaf_h-6n	StrikePrecision3		2005	2006	plaaf_kd-88_pod	2020	
+plaaf_h-6n	NukeStrike		0	2024	plaaf_jl-1	2020	yes
+plaaf_h-6n	Recon		0	2019	plaaf_wz-8	2020	
+plaaf_j-10a	AirToAir		2000	2003	plaaf_800l_fueltank_j-10		
+plaaf_j-10a	StrikeLongRange		2008	2023	plaaf_yings-iii		
+plaaf_j-10a	StrikeLongRange1		2008	2023	plaaf_yings-iii		
+plaaf_j-10a	StrikeLongRange2		2003	2006	plaaf_kd-88		
+plaaf_j-10a	StrikePrecision		2000	2023	plaaf_yings-iii		
+plaaf_j-10a	CAS		2000	2002	plaaf_hf-6		
+plaaf_j-10a	CASHeavy		2000	2019	plaaf_hf-14		
+plaaf_j-10a	SEAD		2006	2007	plaaf_yj-91_l111		
+plaaf_j-10a	SEAD2		2006	2007	plaaf_yj-91_l111		
+plaaf_j-10a	SEAD3		2006	2007	plaaf_yj-91_l112		
+plaaf_j-10a	Ferry		0	2003	plaaf_1600l_fueltank_j-10		
+plaaf_j-10c	Default		2016	2017	plaaf_pl-15		
+plaaf_j-10c	AirToAir		2016	2017	plaaf_pl-15		
+plaaf_j-10c	AirToAirIntercept		2016	2017	plaaf_pl-15		
+plaaf_j-10c	AirToAirLongRange		2016	2017	plaaf_pl-15		
+plaaf_j-10c	AirToAirLongRangeDECMPod		2016	2017	plaaf_pl-15		
+plaaf_j-10c	StrikeLongRange		2015	2023	plaaf_yings-iii		
+plaaf_j-10c	StrikeLongRange1		2015	2023	plaaf_yings-iii		
+plaaf_j-10c	StrikePrecision		2015	2023	plaaf_yings-iii		
+plaaf_j-10c	StrikePrecision1		2015	2023	plaaf_yings-iii		
+plaaf_j-10c	CASHeavy		2015	2019	plaaf_hf-14		
+plaaf_j-10c	Ferry		0	2003	plaaf_1600l_fueltank_j-10		
+plaaf_j-11a	Default		1990	1994	wp_aa-12		
+plaaf_j-11a	AirToAirLongRange		1987	1994	wp_aa-12		
+plaaf_j-11a	AirToAirIntercept		1982	1994	wp_aa-12		
+plaaf_j-11a	CAS		1990	1994	wp_aa-12		
+plaaf_j-11bg	Default		2016	2017	plaaf_pl-15		
+plaaf_j-11bg	AirToAirIntercept		2016	2017	plaaf_pl-15		
+plaaf_j-11bg	AirToAirHeavy		2016	2017	plaaf_pl-15		
+plaaf_j-11bg	AirToAirHeavyDECMPod		2016	2017	plaaf_pl-15		
+plaaf_j-11bgh	Default		2016	2017	plaaf_pl-15		
+plaaf_j-11bgh	AirToAirIntercept		2016	2017	plaaf_pl-15		
+plaaf_j-11bgh	AirToAirHeavy		2016	2017	plaaf_pl-15		
+plaaf_j-11bgh	AirToAirHeavyDECMPod		2016	2017	plaaf_pl-15		
+plaaf_j-11bgh	SEAD		2016	2017	plaaf_pl-15		
+plaaf_j-16	Default		2016	2017	plaaf_pl-15	2015	yes
+plaaf_j-16	AirToAir		2016	2017	plaaf_pl-15	2015	yes
+plaaf_j-16	AirToAirLongRange		2016	2017	plaaf_pl-15	2015	yes
+plaaf_j-16	AirToAirLongRangeDECMPod		2016	2017	plaaf_pl-15	2015	yes
+plaaf_j-16	AntiShip		2016	2017	plaaf_pl-15	2015	yes
+plaaf_j-16	AntiShipLongRange		2015	2025	plan_yj-15	2015	yes
+plaaf_j-16	AntiShipStealth		2016	2022	plaaf_yj-98	2015	yes
+plaaf_j-16	CAS		2015	2023	plaaf_yings-iii	2015	yes
+plaaf_j-16	AntiArmor		2015	2023	plaaf_yings-iii	2015	yes
+plaaf_j-16	Strike2		2015	2023	plaaf_yings-iii	2015	yes
+plaaf_j-16	StrikeBunker		2015	2023	plaaf_yings-iii	2015	yes
+plaaf_j-16	StrikeRunway		2016	2022	plaaf_akf-98	2015	yes
+plaaf_j-16	StrikePrecision		2015	2023	plaaf_yings-iii	2015	yes
+plaaf_j-16	StrikePrecisionHeavy		2015	2023	plaaf_yings-iii	2015	yes
+plaaf_j-16	SEAD		2016	2023	plaaf_yings-iii	2015	yes
+plaaf_j-16	SEADLongRange		2016	2022	plaaf_akf-98a	2015	yes
+plaaf_j-16d	EW		2016	2017	plaaf_pl-15	2018	
+plaaf_j-16d	SEAD		2016	2017	plaaf_pl-15	2018	
+plaaf_j-16d	SEADLongRange		2016	2024	plaaf_ld-8a	2018	yes
+plaaf_j-7e	Default		1987	2002	plaaf_hf-6		
+plaaf_j-7e	Strike		0	1993	plaaf_500-ⅲ		
+plaaf_j-7e	StrikeLongRange		0	1993	plaaf_500-ⅲ		
+plaaf_j-7e	CAS		0	2002	plaaf_hf-6		
+plaaf_j-7e	AntiArmor		0	2019	plaaf_hf-14		
+plaaf_j-7e	Ferry		0	1980	plaaf_750l_fueltank		
+plaaf_j-7ii	AirToAirLongRange		1967	1980	plaaf_750l_fueltank		
+plaaf_j-7ii	Strike		0	1980	plaaf_750l_fueltank		
+plaaf_j-7ii	CAS		0	1980	plaaf_750l_fueltank		
+plaaf_j-7ii	Ferry		0	1980	plaaf_750l_fueltank		
+plaaf_j-7iiia	Strike		0	1993	plaaf_500-ⅲ		
+plaaf_j-7iiia	StrikeLongRange		0	1993	plaaf_500-ⅲ		
+plaaf_j-7iiia	CAS		0	2002	plaaf_hf-6		
+plaaf_j-7iiia	AntiArmor		0	2019	plaaf_hf-14		
+plaaf_j-7iiia	Ferry		0	1959	wp_fueltank450_w		
+plaaf_j-8b	AirToAirLongRange		1989	1995	plaaf_1400l_fueltank		
+plaaf_j-8b	StrikeLongRange		1989	1995	plaaf_1400l_fueltank		
+plaaf_j-8b	CAS		1989	2002	plaaf_hf-6		
+plaaf_j-8b	Ferry		0	1995	plaaf_1400l_fueltank		
+plaaf_j-8e	Default		1989	1995	plaaf_1400l_fueltank		
+plaaf_j-8e	AirToAir		1989	1995	plaaf_1400l_fueltank		
+plaaf_j-8e	AirToAirLongRange		1989	1995	plaaf_1400l_fueltank		
+plaaf_j-8e	Strike		1989	1993	plaaf_mer_type-3-250_6		
+plaaf_j-8e	StrikeLongRange		0	1995	plaaf_1400l_fueltank		
+plaaf_j-8e	CAS		0	2002	plaaf_hf-6		
+plaaf_j-8f	StrikePrecision		2008	2010	plaaf_ls-6_500		
+plaaf_j-8f	CAS		2000	2002	plaaf_hf-6		
+plaaf_j-8f	Ferry		0	1995	plaaf_1400l_fueltank_new		
+plaaf_jz-8f	Ferry		0	1995	plaaf_1400l_fueltank_new		
+plan_j-15dt	EW		2016	2017	plaaf_pl-15	2021	
+plan_j-15dt	SEADLongRange		2015	2024	plaaf_ld-8a	2021	yes
+plan_j-15t	Default		2016	2017	plaaf_pl-15	2021	
+plan_j-15t	AirToAir		2016	2017	plaaf_pl-15	2021	
+plan_j-15t	AirToAirLongRange		2016	2017	plaaf_pl-15	2021	
+plan_j-15t	AirToAirLongRangeDECMPod		2016	2017	plaaf_pl-15	2021	
+plan_j-15t	AntiShip		2016	2017	plaaf_pl-15	2021	
+plan_j-15t	AntiShipLight		2016	2017	plaaf_pl-15	2021	
+plan_j-15t	AntiShipLongRange		2015	2025	plan_yj-15	2021	yes
+plan_j-15t	AntiShipStealth		2016	2022	plaaf_yj-98	2021	yes
+plan_j-15t	CAS		2015	2023	plaaf_yings-iii	2021	yes
+plan_j-15t	AntiArmor		2015	2023	plaaf_yings-iii	2021	yes
+plan_j-15t	Strike2		2015	2023	plaaf_yings-iii	2021	yes
+plan_j-15t	StrikeRunway		2016	2022	plaaf_akf-98	2021	yes
+plan_j-15t	StrikePrecision		2015	2023	plaaf_yings-iii	2021	yes
+plan_j-15t	SEAD		2016	2017	plaaf_pl-15	2021	
+plan_j-15t	SEADHeavy		2016	2017	plaaf_pl-15	2021	
+plan_j-15t	SEADLongRange		2016	2022	plaaf_akf-98a	2021	yes
+plan_j-35	Default		2016	2017	plaaf_pl-15_s	2024	
+plan_j-35	AirToAir		2016	2017	plaaf_pl-15_s	2024	
+plan_j-35	AirToAirIntercept		2016	2017	plaaf_pl-15_s	2024	
+plan_j-35	Strike		2016	2017	plaaf_pl-15_s	2024	
+plan_j-35	StrikeLongRange		2016	2017	plaaf_pl-15_s	2024	
+plan_j-35	StrikePrecision		2016	2017	plaaf_pl-15_s	2024	
+plan_j-35	SEAD		2016	2024	plaaf_ld-8a_s	2024	
+plan_ka-28	Default		0	1984	wp_umgt-1	1997	
+plan_ka-28	ASW		0	1984	wp_umgt-1	1997	
+plan_ka-28	ASWKiller		0	1984	wp_umgt-1	1997	
+plan_ka-28	ASWHunterLight		0	1973	wp_rgb-nm1	1997	
+plan_ka-28	ASWBomb		0	1973	wp_rgb-nm1	1997	
+plan_ka-28	Strike		0	1962	wp_fab-250	1997	
+plan_ka-28	CAS		0	1968	wp_ub-16-57kv	1997	
+plan_sh-5	Strike		1980	1993	pla_type-3-250	1986	yes
+pol_mi2urn	Default		0	1960	wp_ub-16-57	1973	
+pol_mi2urn	CAS		0	1960	wp_ub-16-57	1973	
+pol_mi2urn	Transport		0	1967	pol_mi2urn_tank_l	1973	
+pol_mi4me	Default		0	1973	wp_rgb-nm1	1965	yes
+pol_mi4me	ASWHunter		0	1973	wp_rgb-nm1	1965	yes
+pol_mi4me	ASWKiller		0	1940	wp_plab-100	1965	
+raac_lynx_ah7	CAS		0	1966	usn_lau-3a	1980	
+raaf_ap-3c	ASW		1979	1997	usn_ssq-62d	2002	
+raaf_ap-3c	Recon		1985	1997	usn_ssq-62d	2002	
+raaf_ea-18g_2026	Default		2024	2026	usn_agm-88g	2026	
+raaf_ea-18g_2026	SEAD		2024	2026	usn_agm-88g	2026	
+raaf_ea-18g_2026	SEADAdvanced		2024	2026	usn_agm-88g	2026	
+raaf_f-35a_blk4	Default		2023	2024	usn_aim-120d3	2028	
+raaf_f-35a_blk4	AirToAir		2023	2024	usn_aim-120d3	2028	
+raaf_f-35a_blk4	AirToAirIntercept		2023	2024	usn_aim-120d3	2028	
+raaf_f-35a_blk4	AirToAirLongRange		2023	2024	usn_aim-120d3	2028	
+raaf_f-35a_blk4	Strike		2023	2024	usn_aim-120d3	2028	
+raaf_f-35a_blk4	StrikeHeavy		2023	2024	usn_aim-120d3	2028	
+raaf_f-35a_blk4	StrikeLongRange		2023	2024	usn_aim-120d3	2028	
+raaf_f-35a_blk4	StrikePrecision		2023	2024	usn_aim-120d3	2028	
+raaf_f-35a_blk4	AntiShipPrecision		2026	2027	usn_agm-158c-3	2028	
+raaf_f-35a_blk4	SEAD		2024	2026	usn_agm-88g	2028	
+raaf_f-35a_blk4	SEADAdvanced		2024	2026	usn_agm-88g	2028	
+raaf_f-35a_blk4	CAS		2023	2024	usn_aim-120d3	2028	
+raaf_fa-18a	Default		0	1980	usn_fa-18_tank_330	2002	
+raaf_fa-18a	AirToAir		0	1980	usn_fa-18_tank_330	2002	
+raaf_fa-18a	AirToAirLongRange		0	1980	usn_fa-18_tank_330	2002	
+raaf_fa-18a	AirToAirIntercept		0	1980	usn_fa-18_tank_330	2002	
+raaf_fa-18a	Strike		1960	1980	usn_fa-18_tank_330	2002	
+raaf_fa-18a	StrikeLongRange		1960	1980	usn_fa-18_tank_330	2002	
+raaf_fa-18a	StrikeLowAlt		1960	1980	usn_fa-18_tank_330	2002	
+raaf_fa-18a	StrikeHeavy		1960	1980	usn_fa-18_tank_330	2002	
+raaf_fa-18a	CAS		1960	1980	usn_fa-18_tank_330	2002	
+raaf_fa-18a	Ferry		0	1980	usn_fa-18_tank_330	2002	
+raaf_fa-18a_2011	Default		0	1980	usn_fa-18_tank_330	2011	
+raaf_fa-18a_2011	AirToAir		0	1980	usn_fa-18_tank_330	2011	
+raaf_fa-18a_2011	AirToAirLongRange		0	1980	usn_fa-18_tank_330	2011	
+raaf_fa-18a_2011	AirToAirIntercept		0	1980	usn_fa-18_tank_330	2011	
+raaf_fa-18a_2011	Strike		1960	1980	usn_fa-18_tank_330	2011	
+raaf_fa-18a_2011	StrikeLongRange		1960	1980	usn_fa-18_tank_330	2011	
+raaf_fa-18a_2011	StrikeLowAlt		1960	1980	usn_fa-18_tank_330	2011	
+raaf_fa-18a_2011	StrikeHeavy		1960	1980	usn_fa-18_tank_330	2011	
+raaf_fa-18a_2011	StrikeJDAM		1999	2002	usn_gbu-32v2	2011	
+raaf_fa-18a_2011	CAS		1960	1980	usn_fa-18_tank_330	2011	
+raaf_fa-18a_2011	Ferry		0	1980	usn_fa-18_tank_330	2011	
+raaf_n22	StrikeLongRange		1960	1985	usn_lau-68	1975	yes
+raaf_n22	CAS		0	2010	bel_hmp-250	1975	yes
+raaf_p8	Default		2004	2024	usn_ssq-53h	2018	yes
+raaf_p8	ASW		2004	2024	usn_ssq-53h	2018	yes
+raaf_p8	ASWLongRange		1999	2024	usn_ssq-53h	2018	yes
+raaf_p8	ASWHunter		1999	2024	usn_ssq-53h	2018	yes
+raaf_p8	AntiShipHeavy		2026	2027	usn_agm-158c-3	2018	yes
+raaf_searchmaster_b	StrikeLongRange		1960	1985	usn_lau-68	1975	yes
+raaf_searchmaster_b	CAS		0	2010	bel_hmp-250	1975	yes
+raaf_searchmaster_l	StrikeLongRange		1960	1985	usn_lau-68	1975	yes
+raaf_searchmaster_l	CAS		0	2010	bel_hmp-250	1975	yes
+raaf_tsr2_gr52	Default		0	1970	rn_mk13_1000lb	1969	yes
+raaf_tsr2_gr52	Strike		0	1970	rn_mk13_1000lb	1969	yes
+raaf_tsr2_gr52	StrikeHeavy		0	1970	rn_mk13_1000lb	1969	yes
+raaf_tsr2_gr52	StrikeLongRange		0	1970	rn_mk13_1000lb	1969	yes
+raaf_tsr2_gr52	AntiShip		0	1970	rn_mk13_1000lb	1969	yes
+raaf_tsr2_gr52	AntiShipLongRange		0	1970	rn_mk13_1000lb	1969	yes
+raaf_tsr2_gr52	AntiShipHeavy		0	1970	rn_mk13_1000lb	1969	yes
+raaf_tsr2_gr52	Ferry		0	1967	tsr_tank_450	1969	
+raf_gr1	Default		0	1970	rn_mk13_1000lb	1969	yes
+raf_gr1	AntiShip		0	1970	rn_mk13_1000lb	1969	yes
+raf_gr1	Strike		0	1970	rn_mk13_1000lb	1969	yes
+raf_gr1	StrikeLowAlt		1960	1969	usaf_tank_230_av-8a	1969	
+raf_gr1	StrikeHeavy		0	1970	rn_mk13_1000lb	1969	yes
+raf_gr1	Ferry		0	1969	usaf_tank_230_av-8a	1969	
+raf_gr3	Default		0	1970	rn_mk13_1000lb	1976	
+raf_gr3	AirToAir		0	1969	usaf_tank_230_av-8a	1976	
+raf_gr3	AntiShip		1955	1970	rn_mk13_1000lb	1976	
+raf_gr3	Strike		0	1970	rn_mk13_1000lb	1976	
+raf_gr3	StrikeLowAlt		1960	1969	usaf_tank_230_av-8a	1976	
+raf_gr3	StrikeHeavy		0	1970	rn_mk13_1000lb	1976	
+raf_gr3	Ferry		0	1969	usaf_tank_230_av-8a	1976	
+raf_hunter_fga9	Default		1955	1960	hun_tank_230	1960	
+raf_hunter_fga9	Ferry		0	1960	hun_tank_230	1960	
+raf_hunter_fga9	AirToAir		0	1960	hun_tank_230	1960	
+raf_hunter_fga9	Strike		0	1970	rn_mk13_1000lb	1960	yes
+raf_hunter_fga9	StrikeHeavy		0	1970	rn_mk13_1000lb	1960	yes
+raf_hunter_fga9	AntiShip		1955	1970	rn_mk13_1000lb	1960	yes
+raf_hunter_t7	Default		0	1955	hun_tank_100	1958	
+raf_hunter_t7	Ferry		0	1960	hun_tank_230	1958	yes
+raf_hunter_t7	Strike		0	1970	rn_mk13_1000lb	1958	yes
+raf_lightning_f6	LongRange		0	1966	lgt_tank_260	1964	yes
+raf_lightning_f6	Ferry		0	1966	lgt_tank_260	1964	yes
+raf_lightning_f6_dg	LongRange		0	1966	lgt_tank_260	1972	
+raf_lightning_f6_dg	Ferry		0	1966	lgt_tank_260	1972	
+raf_tsr2_gr1	Default		0	1970	rn_mk13_1000lb	1967	yes
+raf_tsr2_gr1	Strike		0	1970	rn_mk13_1000lb	1967	yes
+raf_tsr2_gr1	StrikeHeavy		0	1970	rn_mk13_1000lb	1967	yes
+raf_tsr2_gr1	StrikeLongRange		0	1970	rn_mk13_1000lb	1967	yes
+raf_tsr2_gr1	AntiShip		0	1970	rn_mk13_1000lb	1967	yes
+raf_tsr2_gr1	AntiShipLongRange		0	1970	rn_mk13_1000lb	1967	yes
+raf_tsr2_gr1	AntiShipHeavy		0	1970	rn_mk13_1000lb	1967	yes
+raf_tsr2_gr1	Ferry		0	1967	tsr_tank_450	1967	
+raf_tsr2_gr1	StrikeNuclear		1962	1967	tsr_tank_450	1967	
+raf_tsr2_gr1	StrikeNuclearLaydown		1966	1967	tsr_tank_450	1967	
+raf_tsr2_gr2	Default		0	1970	rn_mk13_1000lb	1982	
+raf_tsr2_gr2	Strike		0	1970	rn_mk13_1000lb	1982	
+raf_tsr2_gr2	StrikeHeavy		0	1970	rn_mk13_1000lb	1982	
+raf_tsr2_gr2	StrikeLongRange		0	1970	rn_mk13_1000lb	1982	
+raf_tsr2_gr2	AntiShip		0	1970	rn_mk13_1000lb	1982	
+raf_tsr2_gr2	AntiShipLongRange		0	1970	rn_mk13_1000lb	1982	
+raf_tsr2_gr2	AntiShipHeavy		0	1970	rn_mk13_1000lb	1982	
+raf_tsr2_gr2	Ferry		0	1967	tsr_tank_450	1982	
+raf_tsr2_gr2	StrikeNuclear		1966	1967	tsr_tank_450	1982	
+raf_victor	Default		0	1970	rn_mk13_1000lb	1965	yes
+raf_victor	StrikeHeavy		0	1970	rn_mk13_1000lb	1965	yes
+raf_vulcan	Default		1965	1970	rn_mk13_1000lb	1958	yes
+raf_vulcan	StrikeHeavy		0	1970	rn_mk13_1000lb	1958	yes
+raf_vulcan	SEAD		1965	1970	rn_mk13_1000lb	1958	yes
+ran_a-4au_new	AirToAirLongRange		0	1956	usn_tank_aero1d	1984	
+ran_a-4au_new	Tanker		0	1957	usn_d-704	1984	
+ran_a-4au_new	Ferry		0	1956	usn_tank_aero1d	1984	
+ran_a-4g	Default		1960	1963	usn_tank_300_a-6_c	1959	yes
+ran_a-4g	AirToAir		1955	1963	usn_tank_300_a-6_c	1959	yes
+ran_a-4g	Strike		1960	1963	usn_tank_300_a-6	1959	yes
+ran_a-4g	StrikeLongRange		1960	1963	usn_tank_300_a-6	1959	yes
+ran_a-4g	AntiShipLongRange		1959	1963	usn_tank_300_a-6	1959	yes
+ran_a-4g	Ferry		0	1963	usn_tank_300_a-6	1959	yes
+ran_a-4g_new	AirToAirLongRange		0	1956	usn_tank_aero1d	1968	
+ran_a-4g_new	Tanker		0	1957	usn_d-704	1968	
+ran_a-4g_new	Ferry		0	1956	usn_tank_aero1d	1968	
+ran_f-35b	Default		1999	2002	usn_gbu-32v2	2022	
+ran_f-35b	Strike		1999	2002	usn_gbu-32v2	2022	
+ran_f-35b	CAS		2015	2018	usn_f-35_gun_pod	2022	
+ran_f-35b_late	Default		2023	2024	usn_aim-120d3	2028	
+ran_f-35b_late	AirToAir		2023	2024	usn_aim-120d3	2028	
+ran_f-35b_late	AirToAirLongRange		2023	2024	usn_aim-120d3	2028	
+ran_f-35b_late	AirToAirIntercept		2023	2024	usn_aim-120d3	2028	
+ran_f-35b_late	Strike		2023	2024	usn_aim-120d3	2028	
+ran_f-35b_late	StrikePrecision		2023	2024	usn_aim-120d3	2028	
+ran_f-35b_late	StrikeStandoff		2023	2024	usn_aim-120d3	2028	
+ran_f-35b_late	CAS		2023	2024	usn_aim-120d3	2028	
+ran_f-35b_late	AntiShipPrecision		2026	2027	usn_agm-158c-3	2028	
+ran_mh-60r	ASWHunter		1980	2000	usn_ssq-53f	2016	
+ran_mh-60r	Transport		0	1984	usn_sh60_tank	2016	
+ran_mh-60r	Ferry		0	1984	usn_sh60_tank	2016	
+ran_s-70b-2_seahawk	ASWLongRange		1979	1984	usn_sh60_tank	1988	
+ran_s-70b-2_seahawk	ASWHunter		0	1984	usn_sh60_tank	1988	
+ran_s-70b-2_seahawk	AntiShip		1993	1994	spa_agm-119b	1988	yes
+ran_s-70b-2_seahawk	Transport		0	1984	usn_sh60_tank	1988	
+ran_s-70b-2_seahawk	Ferry		0	1984	usn_sh60_tank	1988	
+ran_sea_lynx_3	Transport		0	1963	usn_tank_60gal_sh-2	1989	
+ran_uh-60m	Default		0	1984	usn_sh60_tank	2023	
+ran_uh-60m	Transport		0	1984	usn_sh60_tank	2023	
+ran_uh-60m	CSAR		0	1984	usn_sh60_tank	2023	
+ran_uh-60m	Ferry		0	1984	usn_sh60_tank	2023	
+rcaf_cf-18	Default		0	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	AirToAir		0	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	AirToAirLongRange		0	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	AirToAirIntercept		0	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	Strike		0	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	StrikeLongRange		0	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	StrikeLowAlt		1960	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	StrikeHeavy		1960	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	StrikePrecision		1977	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	CAS		1972	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	AntiShip		1975	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	AntiShipLongRange		1975	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	AntiShipPrecision		1977	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	SEAD		1972	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	SEADAdvanced		1965	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_cf-18	Ferry		0	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_ef-188b	Default		1972	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_ef-188b	EW		1972	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_ef-188b	SEAD		1972	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_ef-188b	SEADLongRange		1965	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_ef-188b	CAS		1972	1982	rcaf_cf-18_tank_1820	1982	
+rcaf_ef-188b	Ferry		0	1982	rcaf_cf-18_tank_1820	1982	
+rn_canberra	Default		0	1970	rn_mk13_1000lb	1951	yes
+rn_canberra	Strike		0	1970	rn_mk13_1000lb	1951	yes
+rn_frs1	Default		0	1970	rn_mk13_1000lb	1971	
+rn_frs1	AirToAir		0	1979	rn_tank_230_frs	1971	yes
+rn_frs1	Strike		0	1979	rn_tank_230_frs	1971	yes
+rn_frs1	StrikeLowAlt		1960	1979	rn_tank_230_frs	1971	yes
+rn_frs1	SEAD		1972	1979	rn_tank_230_frs	1971	yes
+rn_frs1	Ferry		0	1979	rn_tank_230_frs	1971	yes
+rn_hunter_ga11	Default		0	1955	hun_tank_100	1962	
+rn_hunter_ga11	Ferry		0	1960	hun_tank_230	1962	
+rn_hunter_t8	Default		0	1955	hun_tank_100	1958	
+rn_hunter_t8	Ferry		0	1960	hun_tank_230	1958	yes
+rn_hunter_t8	Strike		0	1970	rn_mk13_1000lb	1958	yes
+rn_lynx_has2	Ferry		0	1952	wp_fueltank400_w	1981	
+rn_sea_king_has6	Default		1982	1983	rn_stingray_mod0_air		
+rn_sea_king_has6	ASW		1982	1983	rn_stingray_mod0_air		
+rn_sea_king_has6	ASWKiller		1982	1983	rn_stingray_mod0_air		
+rn_tsr2_s1	Default		0	1970	rn_mk13_1000lb	1969	yes
+rn_tsr2_s1	Strike		0	1970	rn_mk13_1000lb	1969	yes
+rn_tsr2_s1	StrikeHeavy		0	1970	rn_mk13_1000lb	1969	yes
+rn_tsr2_s1	StrikeLongRange		0	1970	rn_mk13_1000lb	1969	yes
+rn_tsr2_s1	AntiShip		0	1970	rn_mk13_1000lb	1969	yes
+rn_tsr2_s1	AntiShipLongRange		0	1970	rn_mk13_1000lb	1969	yes
+rn_tsr2_s1	AntiShipHeavy		0	1970	rn_mk13_1000lb	1969	yes
+rn_tsr2_s1	Ferry		0	1967	tsr_tank_450	1969	
+rn_wasp_has1	Ferry		0	1952	wp_fueltank400_w	1964	
+rn_wessex_hu5	Default		1956	1985	usn_lau-68	1958	yes
+rn_wessex_hu5	AntiShip		1956	1985	usn_lau-68	1958	yes
+rnn_ah-12a	ASWBomb		0	1971	rnn_mk_11	1966	yes
+rnn_sh-14b	ASWBomb		0	1971	rnn_mk_11	1978	
+rnn_sh-14b	ASWLongRange		0	1979	rnn_tank_685	1978	yes
+rnn_sh-14b	ASWHunter		0	1979	rnn_tank_685	1978	yes
+rnn_sh-14c	ASWBomb		0	1971	rnn_mk_11	1981	
+rnn_sh-14c	ASWLongRange		0	1979	rnn_tank_685	1981	
+rnn_sh-14c	ASWHunter		0	1979	rnn_tank_685	1981	
+rnzaf_a-4_kahu	Tanker		0	1957	usn_d-704	1988	
+rnzaf_a-4_kahu	Ferry		0	1956	usn_tank_aero1d	1988	
+rnzaf_a-4gk	Tanker		0	1957	usn_d-704	1984	
+rnzaf_a-4gk	Ferry		0	1956	usn_tank_aero1d	1984	
+rnzaf_a-4k	AntiShipLongRange		0	1966	usn_lau-3a	1970	
+rnzaf_a-4k	Tanker		0	1957	usn_d-704	1970	
+rnzaf_a-4k	Ferry		0	1956	usn_tank_aero1d	1970	
+rnzaf_p8	Default		2004	2024	usn_ssq-53h	2023	yes
+rnzaf_p8	ASW		2004	2024	usn_ssq-53h	2023	yes
+rnzaf_p8	ASWHunter		1999	2024	usn_ssq-53h	2023	yes
+rok_f15k	AirToAir		2023	2024	usn_aim-120d3	2005	yes
+rok_f35a	Default		2023	2024	usn_aim-120d3	2011	yes
+rok_f35a	AirToAir		2023	2024	usn_aim-120d3	2011	yes
+rok_f35a	Strike		2023	2024	usn_aim-120d3	2011	yes
+rok_f35a	StrikePrecision		2023	2024	usn_aim-120d3	2011	yes
+rok_f35a	CAS		2023	2024	usn_aim-120d3	2011	yes
+rok_f4e	Default		0	1960	usaf_tank_600_f-4e	1969	
+rok_f4e	AirToAir		0	1960	usaf_tank_600_f-4e	1969	
+rok_f4e	AirToAirLongRange		0	1960	usaf_tank_370_f-4e	1969	
+rok_f4e	Ferry		0	1960	usaf_tank_370_f-4e	1969	
+rok_f5e	Ferry		0	1964	usaf_tank_150_f-5	1974	
+rok_kf21	Default		2016	2021	fr_meteor	2026	
+rok_mh60	ASWPatrol		1980	2000	usn_ssq-53f		
+rok_mh60	Anti-shipEarly		1993	1994	spa_agm-119b		
+rok_mh60	Ferry		0	1984	usn_sh60_tank		
+rok_mk99	ASWLongRange		0	1990	nl_tank_685	1993	
+rok_mk99	Recon		0	1990	nl_tank_685	1993	
+rok_mk99_a	ASWLongRange		0	1990	nl_tank_685	1999	
+rok_mk99_a	Recon		0	1990	nl_tank_685	1999	
+rsaf_lightning_f53	LongRange		0	1966	lgt_tank_260	1968	
+rsaf_lightning_f53	Ferry		0	1966	lgt_tank_260	1968	
+rsaf_lightning_f53	Strike		0	1970	rn_mk13_1000lb	1968	yes
+rsaf_lightning_f53	GroundAttack		1960	1970	rn_mk13_1000lb	1968	yes
+rsaf_tsr2_gr51	Default		0	1970	rn_mk13_1000lb	1972	
+rsaf_tsr2_gr51	Strike		0	1970	rn_mk13_1000lb	1972	
+rsaf_tsr2_gr51	StrikeHeavy		0	1970	rn_mk13_1000lb	1972	
+rsaf_tsr2_gr51	StrikeLongRange		0	1970	rn_mk13_1000lb	1972	
+rsaf_tsr2_gr51	AntiShip		0	1970	rn_mk13_1000lb	1972	
+rsaf_tsr2_gr51	AntiShipLongRange		0	1970	rn_mk13_1000lb	1972	
+rsaf_tsr2_gr51	AntiShipHeavy		0	1970	rn_mk13_1000lb	1972	
+rsaf_tsr2_gr51	Ferry		0	1967	tsr_tank_450	1972	
+sin_hunter_fga74	Default		1955	1960	hun_tank_230	1971	
+sin_hunter_fga74	Ferry		0	1960	hun_tank_230	1971	
+sin_hunter_fga74	Strike		0	1970	rn_mk13_1000lb	1971	
+sin_hunter_fga74	StrikeHeavy		0	1970	rn_mk13_1000lb	1971	
+sin_hunter_fga74	AntiShip		1955	1970	rn_mk13_1000lb	1971	
+sin_hunter_fga74	AirToAir		1955	1960	hun_tank_230	1971	
+sin_hunter_t75	Default		0	1955	hun_tank_100	1972	
+sin_hunter_t75	Ferry		0	1960	hun_tank_230	1972	
+sin_hunter_t75	Strike		0	1970	rn_mk13_1000lb	1972	
+sov_be12	Default		0	1969	wp_rgb-1	1965	yes
+sov_be12	ASW		0	1969	wp_rgb-1	1965	yes
+sov_be12	ASWKiller		0	1963	wp_at-1	1965	
+sov_be12	ASWHunter		0	1969	wp_rgb-1	1965	yes
+sov_be12	ASWBomb		0	1969	wp_rgb-1	1965	yes
+sov_be12	ASWBombBay		0	1969	wp_rgb-1	1965	yes
+sov_be12	ASWBombWing		0	1969	wp_rgb-1	1965	yes
+sov_be12	ASWBomb_2		0	1969	wp_rgb-1	1965	yes
+sov_be12	ASWBomb_8		0	1969	wp_rgb-1	1965	yes
+sov_be12	ASWBombBay_4		0	1969	wp_rgb-1	1965	yes
+sov_be12n	Default		0	1973	wp_rgb-nm1	1972	yes
+sov_be12n	ASW		0	1973	wp_rgb-nm1	1972	yes
+sov_be12n	ASWKiller		0	1963	wp_at-1	1972	
+sov_be12n	ASWHunter		0	1973	wp_rgb-nm1	1972	yes
+sov_be12n	ASWBomb		0	1973	wp_rgb-nm1	1972	yes
+sov_be12n	ASWBombBay		0	1973	wp_rgb-nm1	1972	yes
+sov_be12n	ASWBombWing		0	1973	wp_rgb-nm1	1972	yes
+sov_be12n	ASWBomb_2		0	1973	wp_rgb-nm1	1972	yes
+sov_be12n	ASWBomb_8		0	1973	wp_rgb-nm1	1972	yes
+sov_be12n	ASWBombBay_4		0	1973	wp_rgb-nm1	1972	yes
+sov_il28	Default		0	1962	wp_fab-250	1950	yes
+sov_il28	Strike		0	1962	wp_fab-250	1950	yes
+sov_il28	StrikeLongRange		0	1962	wp_fab-250	1950	yes
+sov_il28	StrikeDemo		0	1954	wp_fab-1500_m54	1950	yes
+sov_il28	AntiShip		0	1954	wp_fab-500_m54	1950	yes
+sov_il28t	Strike		0	1962	wp_fab-250	1952	yes
+sov_m4	Default		0	1954	wp_fab-500_m54	1955	
+sov_m4	StrikeHeavy		0	1954	wp_fab-500_m54	1955	
+sov_m4	Strike		0	1962	wp_fab-250	1955	yes
+sov_m4	StrikeLongRange		0	1954	wp_fab-500_m54	1955	
+sov_m4	StrikeDemo		0	1954	wp_fab-9000_m54	1955	
+sov_m4	CAS		0	1961	wp_fab-100	1955	yes
+sov_m4	AntiShipHeavy		0	1954	wp_fab-3000_m54	1955	
+sov_mi24d	Default		0	1972	sov_mi24d_9m17_twin	1976	
+sov_mi24d	CAS		0	1968	sov_mi24d_ub32	1976	
+sov_mi24d	AntiArmor		0	1972	sov_mi24d_9m17_twin	1976	
+sov_mi24d	Strike		0	1972	sov_mi24d_9m17_twin	1976	
+sov_mi4m	Default		0	1973	wp_rgb-nm1	1955	yes
+sov_mi4m	ASWHunter		0	1973	wp_rgb-nm1	1955	yes
+sov_mi4m	ASWKiller		0	1940	wp_plab-100	1955	
+sov_mi8tv	Default		0	1972	sov_mi8tv_9m17_twin	1974	
+sov_mi8tv	CASLight		0	1968	sov_mi8tv_ub32	1974	
+sov_mi8tv	CAS		0	1968	sov_mi8tv_ub32	1974	
+sov_mi8tv	AntiArmor		0	1972	sov_mi8tv_9m17_twin	1974	
+sov_mig19s	Default		0	1955	pla_fueltank760	1956	
+sov_mig19s	Gun		0	1955	pla_fueltank760	1956	
+sov_mig19s	CAS		0	1955	pla_fueltank760	1956	
+sov_mig19s	Strike		0	1962	wp_fab-250	1956	yes
+sov_su25	AntiArmor		1982	1987	wp_rbk-500	1981	yes
+sov_su25	Ferry		0	1969	wp_fueltank800_w	1981	
+sov_su7bm	Default		0	1966	wp_ub-16-57um	1961	yes
+sov_su7bm	CAS		0	1966	wp_ub-16-57um	1961	yes
+sov_su7bm	StrikeLongRange		0	1962	wp_fab-250	1961	yes
+sov_su7bm	SEAD		0	1960	wp_rbk-250	1961	
+sov_su7bm	Ferry		0	1960	wp_fueltank600_f	1961	
+sov_su7bm	Gun		0	1960	wp_fueltank600_f	1961	
+sov_su7bm	sov_su7_ecm_cas		0	1966	wp_ub-16-57um	1961	yes
+sov_su7bm	sov_su7_ecm_strike		1962	1966	wp_ub-16-57um	1961	yes
+sov_su7bmk	Default		0	1966	wp_ub-16-57um	1967	
+sov_su7bmk	CAS		0	1966	wp_ub-16-57um	1967	
+sov_su7bmk	StrikeLongRange		0	1962	wp_fab-250	1967	
+sov_su7bmk	SEAD		0	1960	wp_rbk-250	1967	
+sov_su7bmk	Ferry		0	1960	wp_fueltank600_f	1967	
+sov_su7bmk	Gun		0	1960	wp_fueltank600_f	1967	
+sov_su7um	Default		0	1966	wp_ub-16-57um	1966	
+sov_su7um	CAS		0	1966	wp_ub-16-57um	1966	
+sov_su7um	StrikeLongRange		0	1962	wp_fab-250	1966	
+sov_su7um	SEAD		0	1960	wp_rbk-250	1966	
+sov_su7um	Ferry		0	1960	wp_fueltank600_f	1966	
+sov_su7um	Gun		0	1960	wp_fueltank600_f	1966	
+sov_su7um	sov_su7_ecm_cas		0	1966	wp_ub-16-57um	1966	
+sov_su7um	sov_su7_ecm_strike		1962	1966	wp_ub-16-57um	1966	
+sov_tu22b	Default		0	1954	wp_fab-500_m54	1962	
+sov_tu22b	StrikeHeavy		0	1954	wp_fab-500_m54	1962	
+sov_tu22b	Strike		0	1962	wp_fab-250	1962	
+sov_tu22b	StrikeLongRange		0	1954	wp_fab-1500_m54	1962	
+sov_tu22b	StrikeDemolition		0	1954	wp_fab-9000_m54	1962	
+sov_tu22kd	Default		1967	1968	wp_as-4	1967	yes
+sov_tu22kd	AntiShip		1967	1968	wp_as-4	1967	yes
+sov_tu4	Default		0	1962	wp_fab-250	1949	yes
+sov_tu4	Strike		0	1954	wp_fab-500_m54	1949	yes
+sov_tu4	StrikeHeavy		0	1954	wp_fab-500_m54	1949	yes
+sov_tu4	StrikeDemo		0	1954	wp_fab-1500_m54	1949	yes
+sov_tu4	StrikeLongRange		0	1954	wp_fab-500_m54	1949	yes
+sov_tu4	AntiShip		0	1954	wp_fab-500_m54	1949	yes
+sov_tu4ks	Strike		0	1954	wp_fab-500_m54	1953	yes
+sov_tu4ks	StrikeLongRange		0	1954	wp_fab-500_m54	1953	yes
+sov_yak28p	Ferry		0	1969	wp_fueltank800_w	1964	yes
+sov_yak28pp	Default		0	1969	wp_fueltank800_w	1970	
+sov_yak28pp	EW		0	1969	wp_fueltank800_w	1970	
+sov_yak28pp	sov_yak28pp_ew_chaff		0	1966	sov_yak28pp_ub16_chaff	1970	
+sov_yak28pp	sov_yak28pp_ew_sam		0	1969	wp_fueltank800_w	1970	
+sov_yak28pp	sov_yak28pp_ew_ewr		0	1969	wp_fueltank800_w	1970	
+sov_yak28pp	Ferry		0	1969	wp_fueltank800_w	1970	
+sp_ec_665_had-e	CAS		0	1985	usn_lau-68	2013	
+spa_ah-1g	Default		1959	1985	usn_lau-68	1972	yes
+spa_ah-1g	CAS		0	1966	usn_lau-3a	1972	
+spa_av-8a	AirToAir		0	1976	spa_tank_230_av-8s	1976	
+spa_av-8a	Strike		1960	1976	spa_tank_230_av-8s	1976	
+spa_av-8a	SEAD		1968	1976	spa_tank_230_av-8s	1976	
+spa_av-8a	CASLongRange		1968	1976	spa_tank_230_av-8s	1976	
+spa_av-8a	Ferry		0	1976	spa_tank_230_av-8s	1976	
+spa_av-8b	Default		1978	1987	spa_av-8b_tank_left	1987	
+spa_av-8b	AirToAirLongRange		1983	1987	spa_av-8b_tank_left	1987	
+spa_av-8b	StrikeLongRange		1978	1987	spa_av-8b_tank_left	1987	
+spa_av-8b	SEADLongRange		1983	1987	spa_av-8b_tank_left	1987	
+spa_av-8b	SEADAdvancedLongRange		1978	1987	spa_av-8b_tank_left	1987	
+spa_av-8b	Ferry		0	1987	spa_av-8b_tank_left	1987	
+spa_av-8b_plus	Default		1994	2000	spa_aim-120b	1997	yes
+spa_av-8b_plus	AirToAirLongRange		1983	1987	spa_av-8b_tank_left	1997	
+spa_av-8b_plus	AirToAirIntercept		1994	2000	spa_aim-120b	1997	yes
+spa_av-8b_plus	AirToAirInterceptLongRange		1994	2000	spa_aim-120b	1997	yes
+spa_av-8b_plus	AntiShip		1999	2000	spa_litening	1997	yes
+spa_av-8b_plus	AntiShipLongRange		1999	2000	spa_litening	1997	yes
+spa_av-8b_plus	Strike		1999	2000	spa_litening	1997	yes
+spa_av-8b_plus	StrikeLongRange		1999	2000	spa_litening	1997	yes
+spa_av-8b_plus	StrikeHeavyLongRange		1978	1987	spa_av-8b_tank_left	1997	
+spa_av-8b_plus	SEADLongRange		1983	1987	spa_av-8b_tank_left	1997	
+spa_av-8b_plus	SEADAdvanced		1999	2000	spa_litening	1997	yes
+spa_av-8b_plus	Ferry		0	1987	spa_av-8b_tank_left	1997	
+spa_ef2000	Default		2016	2022	spa_meteor	2004	yes
+spa_ef2000	AirToAir		2016	2022	spa_meteor	2004	yes
+spa_ef2000	AirToAirLongRange		2016	2022	spa_meteor	2004	yes
+spa_ef2000	AirToAirIntercept		2016	2022	spa_meteor	2004	yes
+spa_ef2000	StrikePrecision		2005	2007	spa_kepd-350	2004	yes
+spa_ef2000	Ferry		0	2004	spa_ef2000_fueltank	2004	
+spa_f-18a	Default		0	1986	spa_f-18a_fueltank	1986	
+spa_f-18a	AirToAir		0	1986	spa_f-18a_fueltank	1986	
+spa_f-18a	AirToAirLongRange		0	1986	spa_f-18a_fueltank	1986	
+spa_f-18a	AirToAirIntercept		0	1986	spa_f-18a_fueltank	1986	
+spa_f-18a	Strike		0	1986	spa_f-18a_fueltank	1986	
+spa_f-18a	StrikeHeavy		1960	1986	spa_f-18a_fueltank	1986	
+spa_f-18a	AntiShipLongRange		1982	1986	spa_f-18a_fueltank	1986	
+spa_f-18a	SEAD		1983	1986	spa_f-18a_fueltank	1986	
+spa_f-18a	Ferry		0	1986	spa_f-18a_fueltank	1986	
+spa_f-18m	Default		0	1986	spa_f-18a_fueltank	2004	
+spa_f-18m	AirToAir		0	1986	spa_f-18a_fueltank	2004	
+spa_f-18m	AirToAirLongRange		0	1986	spa_f-18a_fueltank	2004	
+spa_f-18m	AirToAirIntercept		0	1986	spa_f-18a_fueltank	2004	
+spa_f-18m	Strike		0	1986	spa_f-18a_fueltank	2004	
+spa_f-18m	StrikeHeavy		1960	1986	spa_f-18a_fueltank	2004	
+spa_f-18m	StrikePrecision		1999	2000	spa_litening	2004	
+spa_f-18m	Standoff		2005	2007	spa_kepd-350	2004	yes
+spa_f-18m	AntiShip		1982	1986	spa_f-18a_fueltank	2004	
+spa_f-18m	AntiShipLongRange		1982	1986	spa_f-18a_fueltank	2004	
+spa_f-18m	SEAD		1999	2000	spa_litening	2004	
+spa_f-18m	SEADAdvanced		1999	2000	spa_litening	2004	
+spa_f-18m	SEADLongRange		1999	2000	spa_litening	2004	
+spa_f-18m	Ferry		0	1986	spa_f-18a_fueltank	2004	
+spa_f-4c	AirToAirLongRange		0	1960	usaf_tank_370_f-4e	1971	
+spa_f-4c	Strike		0	1960	usaf_tank_370_f-4e	1971	
+spa_f-4c	StrikeHeavy		0	1960	usaf_tank_370_f-4e	1971	
+spa_f-4c	SEAD		0	1960	usaf_tank_370_f-4e	1971	
+spa_f-4c	Ferry		0	1960	usaf_tank_370_f-4e	1971	
+spa_f104g	Default		1955	1965	spa_f-104_tank	1965	
+spa_f104g	Ferry		0	1965	spa_f-104_tank	1965	
+spa_f104g	AirToAirLongRange		1955	1965	spa_f-104_tank	1965	
+spa_f104g	Strike		1960	1965	spa_f-104_tank	1965	
+spa_f104g	StrikeHeavy		1960	1965	spa_f-104_tank	1965	
+spa_f104g	CAS		1955	1957	usn_lau-10a	1965	
+spa_f1c	AirToAir		0	1963	fr_tank_1170_f1	1975	
+spa_f1c	AirToAirLongRange		0	1963	fr_tank_1170_f1	1975	
+spa_f1c	Strike		0	1963	fr_tank_1170_f1	1975	
+spa_f1c	StrikeLongRange		0	1963	fr_tank_1170_f1	1975	
+spa_f1c	StrikeHeavy		0	1963	fr_tank_1170_f1	1975	
+spa_f1c	StrikeHeavyLongRange		0	1963	fr_tank_1170_f1	1975	
+spa_f1c	AntiShip		0	1963	fr_tank_1170_f1	1975	
+spa_f1c	Ferry		0	1963	fr_tank_1170_f1	1975	
+spa_f1e	Default		0	1963	fr_tank_1170_f1	1982	
+spa_f1e	AirToAirLongRange		0	1963	fr_tank_1170_f1	1982	
+spa_f1e	AirToAirIntercept		0	1963	fr_tank_1170_f1	1982	
+spa_f1e	Strike		0	1963	fr_tank_1170_f1	1982	
+spa_f1e	StrikeLongRange		0	1963	fr_tank_1170_f1	1982	
+spa_f1e	StrikeHeavy		0	1963	fr_tank_1170_f1	1982	
+spa_f1e	StrikeHeavyLongRange		0	1963	fr_tank_1170_f1	1982	
+spa_f1e	AntiShip		0	1963	fr_tank_1170_f1	1982	
+spa_f1e	Ferry		0	1963	fr_tank_1170_f1	1982	
+spa_mirage_iii	AirToAirLongRange		0	1970	spa_miii_fueltank_1300	1970	
+spa_mirage_iii	Strike		0	1978	spa_br-125	1970	yes
+spa_mirage_iii	StrikeLongRange		0	1970	spa_miii_fueltank_1300	1970	
+spa_mirage_iii	StrikeHeavy		0	1978	spa_br-250	1970	yes
+spa_mirage_iii	StrikeHeavyLongRange		0	1970	spa_miii_fueltank_1300	1970	
+spa_mirage_iii	CAS		0	1985	usn_lau-68	1970	yes
+spa_mirage_iii	Ferry		0	1970	spa_miii_fueltank_1300	1970	
+spa_p-3a	AntiShip		1959	1978	spa_br-250	1973	yes
+spa_sh-60b	ASWHunter		1980	1988	spa_sh-60b_120gal_tank	1989	
+spa_sh-60b	ASWLongRange		1980	1988	spa_sh-60b_120gal_tank	1989	
+spa_sh-60b	Transport		0	1988	spa_sh-60b_120gal_tank	1989	
+spa_sh-60b	Ferry		0	1988	spa_sh-60b_120gal_tank	1989	
+spa_sh-60b_block1	ASWHunter		1980	1988	spa_sh-60b_120gal_tank	2002	
+spa_sh-60b_block1	ASWLongRange		1980	1988	spa_sh-60b_120gal_tank	2002	
+spa_sh-60b_block1	Transport		0	1988	spa_sh-60b_120gal_tank	2002	
+spa_sh-60b_block1	AntiShip		1993	1994	spa_agm-119b	2002	
+spa_sh-60b_block1	Ferry		0	1988	spa_sh-60b_120gal_tank	2002	
+spa_sh-60bv1	ASWHunter		1980	1988	spa_sh-60b_120gal_tank	1989	
+spa_sh-60bv1	ASWLongRange		1980	1988	spa_sh-60b_120gal_tank	1989	
+spa_sh-60bv1	Transport		0	1988	spa_sh-60b_120gal_tank	1989	
+spa_sh-60bv1	Ferry		0	1988	spa_sh-60b_120gal_tank	1989	
+spa_sh-60bv1_block1	ASWHunter		1980	1988	spa_sh-60b_120gal_tank	2002	
+spa_sh-60bv1_block1	ASWLongRange		1980	1988	spa_sh-60b_120gal_tank	2002	
+spa_sh-60bv1_block1	Transport		0	1988	spa_sh-60b_120gal_tank	2002	
+spa_sh-60bv1_block1	AntiShip		1993	1994	spa_agm-119b	2002	
+spa_sh-60bv1_block1	Ferry		0	1988	spa_sh-60b_120gal_tank	2002	
+sui_hunter_f58	Default		1955	1960	hun_tank_230	1958	yes
+sui_hunter_f58	Ferry		0	1960	hun_tank_230	1958	yes
+sui_hunter_f58	Strike		0	1970	rn_mk13_1000lb	1958	yes
+sui_hunter_f58	StrikeHeavy		0	1970	rn_mk13_1000lb	1958	yes
+sui_hunter_f58	AntiShip		1955	1970	rn_mk13_1000lb	1958	yes
+sui_hunter_f58	AirToAir		1955	1960	hun_tank_230	1958	yes
+sui_hunter_t68	Default		0	1955	hun_tank_100	1974	
+sui_hunter_t68	Ferry		0	1960	hun_tank_230	1974	
+sui_hunter_t68	Strike		0	1970	rn_mk13_1000lb	1974	
+swe_a32a	AntiShipHeavy		0	1955	swe_lp_a_antishipheavy_3	1956	
+swe_a32a	Strike		0	1950	swe_lp_a_strike_3	1956	
+swe_a32a	StrikeLongRange		0	1950	swe_lp_a_strikelongrange_1	1956	
+swe_a32a	StrikeHeavy		0	1956	swe_lp_a_strikeheavy_1	1956	
+swe_a32a	StrikeLight100		0	1955	swe_lp_a_strikelight100_3	1956	
+swe_j32e	Default		0	1972	swe_lp_pod_petrus	1972	
+swe_j32e	Jamming		0	1972	swe_lp_pod_petrus	1972	
+swe_j32e	JammingShip		0	1972	swe_lp_pod_petrus	1972	
+swe_j32e	JammingAir		0	1972	swe_lp_pod_petrus	1972	
+swe_j32e	JammingEW		0	1972	swe_lp_pod_mera	1972	
+usaf_f-15a	AirToAir		0	1974	usaf_tank_610_f-15	1972	yes
+usaf_f-15a	AirToAirLongRange		0	1974	usaf_tank_610_f-15	1972	yes
+usaf_f-15a	Ferry		0	1974	usaf_tank_610_f-15	1972	yes
+usaf_f-15c	Default		0	1974	usaf_tank_610_f-15	1979	
+usaf_f-15c	AirToAir		0	1974	usaf_tank_610_f-15	1979	
+usaf_f-15c	AirToAirLongRange		0	1974	usaf_tank_610_f-15	1979	
+usaf_f-15c	Ferry		0	1974	usaf_tank_610_f-15	1979	
+usaf_f-4d	AirToAirLongRange		0	1960	usaf_tank_370_f-4e	1966	
+usaf_f-4d	Ferry		0	1960	usaf_tank_370_f-4e	1966	
+usaf_f-4e	Default		0	1960	usaf_tank_600_f-4e	1967	
+usaf_f-4e	AirToAir		0	1960	usaf_tank_600_f-4e	1967	
+usaf_f-4e	AirToAirLongRange		0	1960	usaf_tank_370_f-4e	1967	
+usaf_f-4e	Ferry		0	1960	usaf_tank_370_f-4e	1967	
+usaf_f-5a	Default		0	1964	usaf_tank_150_f-5a	1962	yes
+usaf_f-5a	AirToAir		0	1964	usaf_tank_150_f-5a	1962	yes
+usaf_f-5a	AirToAirLongRange		0	1964	usaf_tank_150_f-5	1962	yes
+usaf_f-5a	Strike		1960	1964	usaf_tank_150_f-5a	1962	yes
+usaf_f-5a	StrikeLongRange		1960	1964	usaf_tank_150_f-5a	1962	yes
+usaf_f-5a	CAS		1960	1966	usn_lau-3a	1962	yes
+usaf_f-5a	Ferry		0	1964	usaf_tank_150_f-5	1962	yes
+usaf_f-5e	Ferry		0	1964	usaf_tank_150_f-5	1972	
+usaf_f100d	Strike		1950	1960	usaf_tank_370_f-4e	1966	
+usaf_f100d	CAS		1965	1966	usn_lau-3a	1966	
+usaf_f100d	AirToAir		1955	1960	usaf_tank_370_f-4e	1966	
+usaf_f100d	Ferry		0	1960	usaf_tank_370_f-4e	1966	
+usmc_ah-1t	Default		0	1985	usn_lau-68	1977	yes
+usmc_ah-1t	CAS		0	1966	usn_lau-3a	1977	
+usmc_ah-1t	AirToAir		1978	1985	usn_lau-68	1977	yes
+usmc_av-8a	AirToAir		0	1969	usaf_tank_230_av-8a	1971	
+usmc_av-8a	Strike		1960	1969	usaf_tank_230_av-8a	1971	
+usmc_av-8a	SEAD		1968	1969	usaf_tank_230_av-8a	1971	
+usmc_av-8a	CAS		1968	1969	usaf_tank_230_av-8a	1971	
+usmc_av-8a	Ferry		0	1969	usaf_tank_230_av-8a	1971	
+usmc_av-8b+	AirToAir		1987	1991	usmc_alq-164		
+usmc_av-8b+	AirToAirLongRange		1987	1991	usmc_alq-164		
+usmc_av-8b+	Strike		1987	1991	usmc_alq-164		
+usmc_av-8b+	StrikeHeavy		1987	1991	usmc_alq-164		
+usmc_av-8b+	CAS		1959	1985	usmc_25mm_gunpod		
+usmc_av-8b+	SEADLongrange		1987	1991	usmc_alq-164		
+usmc_av-8b+	Ferry		0	1983	usmc_tank_230_av-8b		
+usmc_f-35b	Default		2023	2024	usn_aim-120d3	2012	yes
+usmc_f-35b	AirToAir		2023	2024	usn_aim-120d3	2012	yes
+usmc_f-35b	AirToAirLongRange		2023	2024	usn_aim-120d3	2012	yes
+usmc_f-35b	AirToAir_External_Developmental		2023	2024	usn_aim-120d3	2012	yes
+usmc_f-35b	Strike		2023	2024	usn_aim-120d3	2012	yes
+usmc_f-35b	StrikePrecision		2023	2024	usn_aim-120d3	2012	yes
+usmc_f-35b	StrikeStandoff		2023	2024	usn_aim-120d3	2012	yes
+usmc_f-35b	CAS		2023	2024	usn_aim-120d3	2012	yes
+usmc_f-35b	CASHeavy		2023	2024	usn_aim-120d3	2012	yes
+usmc_f-35b	AntiShip_LRASM_ER_Developmental		2026	2027	usn_agm-158c-3	2012	yes
+usmc_f-35b	SEAD		2023	2024	usn_aim-120d3	2012	yes
+usmc_f-35b_blk4	Default		2023	2024	usn_aim-120d3	2028	
+usmc_f-35b_blk4	AirToAir		2023	2024	usn_aim-120d3	2028	
+usmc_f-35b_blk4	AirToAir_External_Developmental		2023	2024	usn_aim-120d3	2028	
+usmc_f-35b_blk4	Strike		2023	2024	usn_aim-120d3	2028	
+usmc_f-35b_blk4	StrikePrecision		2023	2024	usn_aim-120d3	2028	
+usmc_f-35b_blk4	StrikePrecision_SDB_II		2023	2024	usn_aim-120d3	2028	
+usmc_f-35b_blk4	StrikeStandoff		2023	2024	usn_aim-120d3	2028	
+usmc_f-35b_blk4	CAS		2023	2024	usn_aim-120d3	2028	
+usmc_f-35b_blk4	CASHeavy		2023	2024	usn_aim-120d3	2028	
+usmc_f-35b_blk4	AntiShip_LRASM_ER_Developmental		2026	2027	usn_agm-158c-3	2028	
+usmc_f-35b_blk4	SEAD		2024	2026	usn_agm-88g	2028	
+usmc_uh-1y	Default		0	1985	usn_lau-68		
+usmc_uh-1y	CSAR		0	1985	usn_lau-68		
+usmc_uh-1y	CAS		0	1985	usn_lau-68		
+usmc_uh-1y	CASHeavy		0	1966	usn_lau-3a		
+usn_a-4e	AirToAirLongRange		1955	1956	usn_tank_aero1d	1964	
+usn_a-4e	Tanker		0	1957	usn_d-704	1964	
+usn_a-4e	Ferry		0	1956	usn_tank_aero1d	1964	
+usn_a-4f	AirToAirLongRange		1955	1956	usn_tank_aero1d	1967	
+usn_a-4f	Tanker		0	1957	usn_d-704	1967	
+usn_a-4f	Ferry		0	1956	usn_tank_aero1d	1967	
+usn_a-6e	Default		1960	1963	usn_tank_300_a-6_c	1979	
+usn_a-6e	Strike		1960	1963	usn_tank_300_a-6_c	1979	
+usn_a-6e	StrikeLongRange		1960	1963	usn_tank_300_a-6	1979	
+usn_a-6e	StrikePrecision		0	1963	usn_tank_300_a-6_c	1979	
+usn_a-6e	SEADAdvanced		0	1963	usn_tank_300_a-6	1979	
+usn_a-6e	Tanker		0	1963	usn_tank_300_a-6	1979	
+usn_a-6e	Ferry		0	1963	usn_tank_300_a-6	1979	
+usn_a-7e	StrikeLongRange		1960	1963	usn_tank_300_a-6	1969	
+usn_a-7e	Ferry		0	1963	usn_tank_300_a-6	1969	
+usn_ad-5	CAS		1960	1966	usn_lau-3a	1953	yes
+usn_ad-5	Rockets		1960	1963	usn_tank_300_a-6_c	1953	yes
+usn_ad-5	Torpedo		1936	1963	usn_tank_300_a-6	1953	yes
+usn_ad-5	StrikeLongRange		1960	1963	usn_tank_300_a-6	1953	yes
+usn_ad-5n	CAS		1960	1966	usn_lau-3a	1954	yes
+usn_ad-5n	Rockets		1960	1963	usn_tank_300_a-6_c	1954	yes
+usn_ad-5n	Torpedo		1936	1963	usn_tank_300_a-6	1954	yes
+usn_ad-5n	StrikeLongRange		1960	1963	usn_tank_300_a-6	1954	yes
+usn_ad-5w	AEWLongRange		0	1963	usn_tank_300_a-6	1954	yes
+usn_ad-6	CAS		1960	1966	usn_lau-3a	1953	yes
+usn_ad-6	Rockets		1960	1963	usn_tank_300_a-6_c	1953	yes
+usn_ad-6	Torpedo		1936	1963	usn_tank_300_a-6	1953	yes
+usn_ad-6	StrikeLongRange		1960	1963	usn_tank_300_a-6	1953	yes
+usn_ad-7	CAS		1960	1966	usn_lau-3a	1956	yes
+usn_ad-7	Rockets		1960	1963	usn_tank_300_a-6_c	1956	yes
+usn_ad-7	Torpedo		1936	1963	usn_tank_300_a-6	1956	yes
+usn_ad-7	StrikeLongRange		1960	1963	usn_tank_300_a-6	1956	yes
+usn_ea-18g	Default		2024	2026	usn_agm-88g		
+usn_ea-18g	SEAD		2024	2026	usn_agm-88g		
+usn_ea-18g_2020	Default		2024	2026	usn_agm-88g		
+usn_ea-18g_2020	SEAD		2024	2026	usn_agm-88g		
+usn_ea-6b	Default		0	1963	usn_tank_300_a-6	1976	
+usn_ea-6b	EW		0	1963	usn_tank_300_a-6	1976	
+usn_ea-6b	Ferry		0	1963	usn_tank_300_a-6	1976	
+usn_f-14a	Default		0	1972	usn_tank_267_f-14	1975	
+usn_f-14a	AirToAirLongRange		0	1972	usn_tank_267_f-14	1975	
+usn_f-14a	AirToAir		0	1972	usn_tank_267_f-14	1975	
+usn_f-14a	AirToAirIntercept		0	1972	usn_tank_267_f-14	1975	
+usn_f-14a	Ferry		0	1972	usn_tank_267_f-14	1975	
+usn_f-14b	Ferry		0	1972	usn_tank_267_f-14		
+usn_f-35c	Default		2023	2024	usn_aim-120d3	2012	yes
+usn_f-35c	AirToAir		2023	2024	usn_aim-120d3	2012	yes
+usn_f-35c	AirToAirLongRange		2023	2024	usn_aim-120d3	2012	yes
+usn_f-35c	AirToAir_Developmental_Wing_Mounted		2023	2024	usn_aim-120d3	2012	yes
+usn_f-35c	Strike		2023	2024	usn_aim-120d3	2012	yes
+usn_f-35c	StrikePrecision		2023	2024	usn_aim-120d3	2012	yes
+usn_f-35c	CAS		2023	2024	usn_aim-120d3	2012	yes
+usn_f-35c	SEAD		2023	2024	usn_aim-120d3	2012	yes
+usn_f-35c_blk4	Default		2023	2024	usn_aim-120d3	2028	
+usn_f-35c_blk4	Ferry		2023	2024	usn_aim-120d3	2028	
+usn_f-35c_blk4	AirToAir		2023	2024	usn_aim-120d3	2028	
+usn_f-35c_blk4	AntiShipHeavy2		2026	2027	usn_agm-158c-3	2028	
+usn_f-35c_blk4	SEAD		2024	2026	usn_agm-88g	2028	
+usn_f-4j	Default		0	1960	usn_tank_600_f-4j	1966	
+usn_f-4j	AirToAir		0	1960	usn_tank_600_f-4j	1966	
+usn_f-4j	AirToAirLongRange		0	1961	usn_tank_370_f-4j	1966	
+usn_f-4j	Ferry		0	1961	usn_tank_370_f-4j	1966	
+usn_f11f-1	Rockets		0	1966	usn_lau-3a	1957	yes
+usn_f11f-1	Ferry		0	1964	usaf_tank_150_f-5	1957	yes
+usn_f3h-2	Rockets		0	1966	usn_lau-3a	1956	yes
+usn_f3h-2	Ferry		0	1964	usaf_tank_150_f-5	1956	yes
+usn_f4d-1	Sidewinder		1955	1963	usn_tank_300_a-6	1956	yes
+usn_f4d-1	Rockets		1953	1963	usn_tank_300_a-6	1956	yes
+usn_f4d-1	Mixed		1955	1963	usn_tank_300_a-6	1956	yes
+usn_f4d-1	Ferry		0	1963	usn_tank_300_a-6	1956	yes
+usn_f9f-6	Ferry		0	1964	usaf_tank_150_f-5	1952	yes
+usn_f9f-6	Rockets		1957	1964	usaf_tank_150_f-5	1952	yes
+usn_f9f-6p	Ferry		0	1964	usaf_tank_150_f-5	1952	yes
+usn_f9f-8	Sidewinder		1955	1964	usaf_tank_150_f-5	1954	yes
+usn_f9f-8	Strike		1960	1964	usaf_tank_150_f-5	1954	yes
+usn_f9f-8	Rockets		0	1966	usn_lau-3a	1954	yes
+usn_f9f-8	Ferry		0	1964	usaf_tank_150_f-5	1954	yes
+usn_f9f-8b	Strike		1960	1964	usaf_tank_150_f-5	1954	yes
+usn_f9f-8b	Rockets		0	1966	usn_lau-3a	1954	yes
+usn_f9f-8b	Sidewinder		1955	1964	usaf_tank_150_f-5	1954	yes
+usn_f9f-8b	Ferry		0	1964	usaf_tank_150_f-5	1954	yes
+usn_f9f-8p	Ferry		0	1964	usaf_tank_150_f-5	1954	yes
+usn_f9f-8t	Sidewinder		1955	1964	usaf_tank_150_f-5	1954	yes
+usn_f9f-8t	Strike		1960	1964	usaf_tank_150_f-5	1954	yes
+usn_f9f-8t	Rockets		0	1966	usn_lau-3a	1954	yes
+usn_f9f-8t	Ferry		0	1964	usaf_tank_150_f-5	1954	yes
+usn_fa-18a+	Tanker		1978	1980	usn_tank_370_f-18	1992	
+usn_fa-18a+	Ferry		0	1980	usn_tank_370_f-18	1992	
+usn_fa-18a	Default		0	1980	usn_fa-18_tank_330	1984	
+usn_fa-18a	AirToAir		0	1980	usn_fa-18_tank_330	1984	
+usn_fa-18a	AirToAirLongRange		0	1980	usn_fa-18_tank_330	1984	
+usn_fa-18a	Strike		1960	1980	usn_fa-18_tank_330	1984	
+usn_fa-18a	StrikeLongRange		1960	1980	usn_fa-18_tank_330	1984	
+usn_fa-18a	StrikeLowAlt		1960	1980	usn_fa-18_tank_330	1984	
+usn_fa-18a	StrikeHeavy		1960	1980	usn_fa-18_tank_330	1984	
+usn_fa-18a	StrikePrecision		1975	1980	usn_fa-18_tank_330	1984	
+usn_fa-18a	AntiShip		0	1980	usn_fa-18_tank_330	1984	
+usn_fa-18a	AntiShipHeavy		0	1980	usn_fa-18_tank_330	1984	
+usn_fa-18a	SEADLongRange		1968	1980	usn_fa-18_tank_330	1984	
+usn_fa-18a	CAS		1968	1980	usn_fa-18_tank_330	1984	
+usn_fa-18a	Ferry		0	1980	usn_fa-18_tank_330	1984	
+usn_fa-18c(n)	Ferry		0	1980	usn_tank_370_f-18	1996	
+usn_fa-18d	Ferry		0	1980	usn_tank_370_f-18	1993	
+usn_fa-18e	Default		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	Ferry		0	1999	usn_tank_610_f-18	1999	
+usn_fa-18e	AirToAir		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	AirToAirIntercept		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	AirToAirLongRange		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	Strike		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	Strike2		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	StrikePrecision2		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	StrikePrecision3		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	StrikeStandoff		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	Antiship		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	AntiShip2		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	AntiShipHeavy		2026	2027	usn_agm-158c-3	1999	yes
+usn_fa-18e	AntishipLongRange		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	CAS		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	CAS2		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	CASHeavy		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	SEAD		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	SEAD2		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	SEAD3		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e	Tanker		2023	2024	usn_aim-120d3	1999	yes
+usn_fa-18e_blk3	Ferry		0	1999	usn_tank_610_f-18	2020	
+usn_fa-18e_blk3	AntiShip2		2026	2027	usn_agm-158c-3	2020	yes
+usn_fa-18e_blk3	AntiShipHeavy		2026	2027	usn_agm-158c-3	2020	yes
+usn_fa-18e_blk3	AntishipLongRange		2026	2027	usn_agm-158c-3	2020	yes
+usn_fa-18e_blk3	SEAD		2024	2026	usn_agm-88g	2020	yes
+usn_fa-18e_blk3	SEAD2		2024	2026	usn_agm-88g	2020	yes
+usn_fa-18f	Default		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	Ferry		0	1999	usn_tank_610_f-18	2001	
+usn_fa-18f	AirToAir		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	AirToAirIntercept		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	AirToAirLongRange		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	Strike		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	Strike2		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	StrikePrecision2		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	StrikePrecision3		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	StrikeStandoff		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	Antiship		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	AntiShip2		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	AntiShipHeavy		2026	2027	usn_agm-158c-3	2001	yes
+usn_fa-18f	AntishipLongRange		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	CAS		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	CAS2		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	CASHeavy		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	SEAD		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	SEAD2		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	SEAD3		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f	Tanker		2023	2024	usn_aim-120d3	2001	yes
+usn_fa-18f_blk3	Ferry		0	1999	usn_tank_610_f-18	2020	
+usn_fa-18f_blk3	AntiShip2		2026	2027	usn_agm-158c-3	2020	yes
+usn_fa-18f_blk3	AntiShipHeavy		2026	2027	usn_agm-158c-3	2020	yes
+usn_fa-18f_blk3	AntishipLongRange		2026	2027	usn_agm-158c-3	2020	yes
+usn_fa-18f_blk3	SEAD		2024	2026	usn_agm-88g	2020	yes
+usn_fa-18f_blk3	SEAD2		2024	2026	usn_agm-88g	2020	yes
+usn_fa-18f_blk3c	Ferry		0	1999	usn_tank_610_f-18	2020	
+usn_fa-18f_blk3c	AntiShip2		2026	2027	usn_agm-158c-3	2020	yes
+usn_fa-18f_blk3c	AntiShipHeavy		2026	2027	usn_agm-158c-3	2020	yes
+usn_fa-18f_blk3c	AntishipLongRange		2026	2027	usn_agm-158c-3	2020	yes
+usn_fa-18f_blk3c	SEAD		2024	2026	usn_agm-88g	2020	yes
+usn_fa-18f_blk3c	SEAD2		2024	2026	usn_agm-88g	2020	yes
+usn_hh-60h	Default		0	1984	usn_sh60_tank		
+usn_hh-60h	Transport		0	1984	usn_sh60_tank		
+usn_hh-60h	SAR		0	1984	usn_sh60_tank		
+usn_hh-60h	Ferry		0	1984	usn_sh60_tank		
+usn_mh-60r	ASWPatrol		1980	2024	usn_ssq-62g	2005	yes
+usn_mh-60r	AntiShipEarly		1993	1994	spa_agm-119b	2005	
+usn_mh-60r	Ferry		0	1984	usn_sh60_tank	2005	
+usn_mh-60r_p2	ASWPatrol		0	2024	usn_ssq-62g	2026	
+usn_mh-60r_p2	Ferry		0	1984	usn_sh60_tank	2026	
+usn_mh-60s	CAS		0	1966	usn_lau-3a_apache	2002	
+usn_p-8a	Default		2004	2024	usn_ssq-53h	2013	yes
+usn_p-8a	ASW		2004	2024	usn_ssq-53h	2013	yes
+usn_p-8a	ASWLongRange		2023	2024	usn_ssq-53h	2013	yes
+usn_p-8a	AntiShip		2004	2024	usn_ssq-53h	2013	yes
+usn_p-8a	AntiShipHeavy		2026	2027	usn_agm-158c-3	2013	yes
+usn_s-3a	StrikeLongRange		1960	1963	usn_tank_300_a-6	1974	
+usn_s-3a	Tanker		0	1963	usn_tank_300_a-6	1974	
+usn_s-3b	StrikeLongRange		1960	1963	usn_tank_300_a-6	1984	
+usn_s-3b	Tanker		0	1963	usn_tank_300_a-6	1984	
+usn_sh-2f	ASWHunterLight		0	1963	usn_tank_60gal_sh-2	1973	
+usn_sh-2f	ASWLongRange		0	1963	usn_tank_60gal_sh-2	1973	
+usn_sh-2f	Transport		0	1963	usn_tank_60gal_sh-2	1973	
+usn_sh-2f	Ferry		0	1963	usn_tank_60gal_sh-2	1973	
+usn_sh-60b	ASWLongRangeEarly		1980	1984	usn_sh60_tank		
+usn_sh-60b	ASWPatrol		1980	1984	usn_sh60_tank		
+usn_sh-60b	Anti-ship		1993	1994	spa_agm-119b		
+usn_sh-60b	Ferry		0	1984	usn_sh60_tank		
+usn_sh-60b_late	Default		1991	2024	usn_ssq-62g	2000	yes
+usn_sh-60b_late	ASW		2004	2024	usn_ssq-62g	2000	yes
+usn_sh-60b_late	ASWLongRange		2004	2024	usn_ssq-62g	2000	yes
+usn_sh-60b_late	ASWPatrol		0	2024	usn_ssq-62g	2000	yes
+usn_sh-60b_late	Ferry		0	1984	usn_sh60_tank	2000	
+usn_sh-60f	ASWLongRangeEarly		1980	1984	usn_sh60_tank		
+usn_sh-60f	ASWPatrolEarly		1980	1984	usn_sh60_tank		
+usn_sh-60f	ASWPatrolLate		0	1995	usn_ssq-62c		
+usn_sh-60f	Ferry		0	1984	usn_sh60_tank		
+usn_v-19a	Ferry		0	1964	usn_tank_150_v-19a	1980	
+wp_il-38	Default		0	1972	wp_at-2	1969	yes
+wp_il-38	ASW		0	1972	wp_at-2	1969	yes
+wp_il-38	ASWBomb		0	1969	wp_rgb-1	1969	
+wp_ka-25	Default		0	1973	wp_rgb-nm1	1967	yes
+wp_ka-25	ASWHunter		0	1973	wp_rgb-nm1	1967	yes
+wp_ka-25	ASWHunterLight		0	1973	wp_rgb-nm1	1967	yes
+wp_ka-25	ASWKiller		0	1963	wp_at-1	1967	
+wp_ka-25	ASWBomb		0	1940	wp_plab-100	1967	
+wp_ka-25	Strike		0	1962	wp_fab-250	1967	
+wp_ka-25	CAS		0	1968	wp_ub-16-57kv	1967	yes
+wp_ka-27	Default		0	1984	wp_umgt-1	1977	yes
+wp_ka-27	ASWHunter		0	1973	wp_rgb-nm1	1977	
+wp_ka-27	ASW		0	1984	wp_umgt-1	1977	yes
+wp_ka-27	ASWKiller		0	1984	wp_umgt-1	1977	yes
+wp_ka-27	ASWHunterLight		0	1973	wp_rgb-nm1	1977	
+wp_ka-27	ASWBomb		0	1973	wp_rgb-nm1	1977	
+wp_ka-27	Strike		0	1962	wp_fab-250	1977	
+wp_ka-27	CAS		0	1968	wp_ub-16-57kv	1977	
+wp_ka-29	Default		0	1968	wp_ub-16-57kv	1985	
+wp_ka-29	Strike		0	1962	wp_fab-250	1985	
+wp_lim-6	Default		0	1961	wp_fab-100	1963	
+wp_lim-6	Strike		0	1962	wp_fab-250	1963	
+wp_lim-6	StrikeLongRange		0	1961	wp_fab-100	1963	
+wp_lim-6	CAS		0	1960	wp_ub-16-57	1963	
+wp_lim-6	Ferry		0	1952	wp_fueltank400_w	1963	
+wp_mi-14	Default		0	1969	wp_rgb-1	1973	
+wp_mi-14	ASW		0	1969	wp_rgb-1	1973	
+wp_mi-14	ASWKiller		0	1963	wp_at-1	1973	
+wp_mi-14	ASWHunter		0	1969	wp_rgb-1	1973	
+wp_mi-14	ASWHunterLight		0	1969	wp_rgb-1	1973	
+wp_mi-14	ASWBomb		0	1969	wp_rgb-1	1973	
+wp_mi-14	Strike		0	1962	wp_fab-250	1973	
+wp_mi-14	StrikeLongRange		0	1961	wp_fab-100	1973	
+wp_mig-17	Strike		0	1962	wp_fab-250	1951	yes
+wp_mig-17	StrikeLongRange		0	1961	wp_fab-100	1951	yes
+wp_mig-17	CAS		0	1960	wp_ub-16-57	1951	yes
+wp_mig-17	Ferry		0	1952	wp_fueltank400_w	1951	yes
+wp_mig-17as	Strike		0	1962	wp_fab-250	1964	
+wp_mig-17as	StrikeLongRange		0	1962	wp_fab-250	1964	
+wp_mig-17as	CAS		0	1960	wp_ub-16-57	1964	
+wp_mig-17as	Ferry		0	1952	wp_fueltank400_w	1964	
+wp_mig-17f	Strike		0	1962	wp_fab-250	1951	yes
+wp_mig-17f	StrikeLongRange		0	1961	wp_fab-100	1951	yes
+wp_mig-17f	CAS		0	1960	wp_ub-16-57	1951	yes
+wp_mig-17f	Ferry		0	1952	wp_fueltank400_w	1951	yes
+wp_mig-21	StrikeLongRange		0	1961	wp_fab-100	1970	
+wp_mig-21	CAS		0	1960	wp_ub-16-57	1970	
+wp_mig-21	AntiArmor		0	1960	wp_s-24	1970	
+wp_mig-21	Recon		1967	1977	wp_pod_rfk-t_vrecon	1970	yes
+wp_mig-21	Ferry		0	1959	wp_fueltank450_w	1970	
+wp_mig-21	AntiArmor	Soviet	0	1969	wp_pod_siren_jammer_f	1970	
+wp_mig-21	CAS	Soviet	0	1969	wp_fueltank800_f	1970	
+wp_mig-21	Ferry	Soviet	0	1969	wp_fueltank800_f	1970	
+wp_mig-21	Strike	Soviet	1962	1969	wp_pod_siren_jammer_f	1970	
+wp_mig-21	StrikeLongRange	Soviet	0	1969	wp_fueltank800_f	1970	
+wp_mig-21bis	Default		0	1959	wp_fueltank450_w	1972	
+wp_mig-21bis	AirToAir		0	1959	wp_fueltank450_w	1972	
+wp_mig-21bis	AirToAirLongRange		0	1959	wp_fueltank450_w	1972	
+wp_mig-21bis	StrikeLongRange		0	1961	wp_fab-100	1972	
+wp_mig-21bis	CAS		0	1960	wp_ub-16-57	1972	
+wp_mig-21bis	AntiArmor		0	1960	wp_s-24	1972	
+wp_mig-21bis	Recon		0	1977	wp_pod_rfk-t_vrecon	1972	yes
+wp_mig-21bis	Ferry		0	1959	wp_fueltank450_w	1972	
+wp_mig-21bis	AirToAir	Soviet	0	1969	wp_pod_siren_jammer_f	1972	
+wp_mig-21bis	AirToAirLongRange	Soviet	0	1969	wp_fueltank800_f	1972	
+wp_mig-21bis	AntiArmor	Soviet	0	1969	wp_pod_siren_jammer_f	1972	
+wp_mig-21bis	CAS	Soviet	0	1969	wp_fueltank800_f	1972	
+wp_mig-21bis	Default	Soviet	0	1969	wp_fueltank800_f	1972	
+wp_mig-21bis	Ferry	Soviet	0	1969	wp_fueltank800_f	1972	
+wp_mig-21bis	Recon	Soviet	0	1977	wp_pod_rfk-t_vrecon	1972	yes
+wp_mig-21bis	Strike	Soviet	1962	1969	wp_pod_siren_jammer_f	1972	
+wp_mig-21bis	StrikeLongRange	Soviet	0	1969	wp_fueltank800_f	1972	
+wp_mig-21bis_lazur-m	StrikeLongRange		0	1961	wp_fab-100	1975	
+wp_mig-21bis_lazur-m	CAS		0	1960	wp_ub-16-57	1975	
+wp_mig-21bis_lazur-m	AntiArmor		0	1960	wp_s-24	1975	
+wp_mig-21bis_lazur-m	Recon		1974	1977	wp_pod_rfk-t_vrecon	1975	yes
+wp_mig-21bis_lazur-m	Ferry		0	1959	wp_fueltank450_w	1975	
+wp_mig-21bis_lazur-m_82	StrikeLongRange		0	1961	wp_fab-100	1982	
+wp_mig-21bis_lazur-m_82	CAS		0	1960	wp_ub-16-57	1982	
+wp_mig-21bis_lazur-m_82	AntiArmor		0	1960	wp_s-24	1982	
+wp_mig-21bis_lazur-m_82	Ferry		0	1959	wp_fueltank450_w	1982	
+wp_mig-21mf	Default		0	1959	wp_fueltank450_w	1970	
+wp_mig-21mf	AirToAir		0	1959	wp_fueltank450_w	1970	
+wp_mig-21mf	AirToAirLongRange		0	1959	wp_fueltank450_w	1970	
+wp_mig-21mf	StrikeLongRange		0	1961	wp_fab-100	1970	
+wp_mig-21mf	CAS		0	1960	wp_ub-16-57	1970	
+wp_mig-21mf	AntiArmor		0	1960	wp_s-24	1970	
+wp_mig-21mf	Recon		0	1977	wp_pod_rfk-t_vrecon	1970	yes
+wp_mig-21mf	Ferry		0	1959	wp_fueltank450_w	1970	
+wp_mig-21pfm	Default		0	1959	wp_fueltank450_w	1964	
+wp_mig-21pfm	AirToAir		0	1959	wp_fueltank450_w	1964	
+wp_mig-21pfm	AirToAirLongRange		0	1959	wp_fueltank450_w	1964	
+wp_mig-21pfm	StrikeLongRange		0	1961	wp_fab-100	1964	
+wp_mig-21pfm	CAS		0	1960	wp_ub-16-57	1964	
+wp_mig-21pfm	AntiArmor		0	1960	wp_s-24	1964	
+wp_mig-21pfm	Recon		0	1977	wp_pod_rfk-t_vrecon	1964	yes
+wp_mig-21pfm	Ferry		0	1959	wp_fueltank450_w	1964	
+wp_mig-21pfm	AirToAir	Soviet	0	1969	wp_pod_siren_jammer_f	1964	yes
+wp_mig-21pfm	AirToAirLongRange	Soviet	0	1969	wp_fueltank800_f	1964	yes
+wp_mig-21pfm	AntiArmor	Soviet	0	1969	wp_pod_siren_jammer_f	1964	yes
+wp_mig-21pfm	CAS	Soviet	0	1969	wp_fueltank800_f	1964	yes
+wp_mig-21pfm	Default	Soviet	0	1969	wp_fueltank800_f	1964	yes
+wp_mig-21pfm	Ferry	Soviet	0	1969	wp_fueltank800_f	1964	yes
+wp_mig-21pfm	Recon	Soviet	0	1977	wp_pod_rfk-t_vrecon	1964	yes
+wp_mig-21pfm	Strike	Soviet	1962	1969	wp_pod_siren_jammer_f	1964	yes
+wp_mig-21pfm	StrikeLongRange	Soviet	0	1969	wp_fueltank800_f	1964	yes
+wp_mig-21sm	Default		0	1969	wp_fueltank800_f	1969	
+wp_mig-21sm	AirToAir		0	1969	wp_pod_siren_jammer_f	1969	
+wp_mig-21sm	AirToAirLongRange		0	1969	wp_fueltank800_f	1969	
+wp_mig-21sm	AirToAirIntercept		1967	1969	wp_fueltank800_f	1969	
+wp_mig-21sm	Strike		1962	1969	wp_pod_siren_jammer_f	1969	
+wp_mig-21sm	StrikeLongRange		0	1969	wp_fueltank800_f	1969	
+wp_mig-21sm	CAS		0	1969	wp_fueltank800_f	1969	
+wp_mig-21sm	AntiArmor		0	1969	wp_pod_siren_jammer_f	1969	
+wp_mig-21sm	Recon		0	1977	wp_pod_rfk-t_vrecon	1969	yes
+wp_mig-21sm	Ferry		0	1969	wp_fueltank800_f	1969	
+wp_mig-23a	AirToAirLongRange		0	1969	wp_fueltank800_f	1982	
+wp_mig-23a	StrikeLongRange		1962	1969	wp_fueltank800_f	1982	
+wp_mig-23a	AntiArmor		0	1960	wp_s-24	1982	
+wp_mig-23a	Ferry		0	1969	wp_fueltank800_w	1982	
+wp_mig-23m	Default		0	1969	wp_fueltank800_f	1973	
+wp_mig-23m	AirToAir		0	1969	wp_fueltank800_f	1973	
+wp_mig-23m	AirToAirIntercept		0	1969	wp_fueltank800_f	1973	
+wp_mig-23m	StrikeLongRange		1962	1969	wp_fueltank800_f	1973	
+wp_mig-23m	StrikePrecision		1973	1974	wp_pod_delta_fcr	1973	yes
+wp_mig-23m	AntiArmor		0	1960	wp_s-24	1973	
+wp_mig-23m	Ferry		0	1969	wp_fueltank800_w	1973	
+wp_mig-23mf	StrikeLongRange		1962	1969	wp_fueltank800_f	1978	
+wp_mig-23mf	AntiArmor		0	1960	wp_s-24	1978	
+wp_mig-23mf	Ferry		0	1969	wp_fueltank800_w	1978	
+wp_mig-23ml	Default		0	1969	wp_fueltank800_f	1975	
+wp_mig-23ml	AirToAir		0	1969	wp_fueltank800_f	1975	
+wp_mig-23ml	AirToAirIntercept		0	1969	wp_fueltank800_f	1975	
+wp_mig-23ml	StrikeLongRange		1962	1969	wp_fueltank800_f	1975	
+wp_mig-23ml	StrikePrecision		1973	1974	wp_pod_delta_fcr	1975	
+wp_mig-23ml	AntiArmor		0	1960	wp_s-24	1975	
+wp_mig-23ml	Ferry		0	1969	wp_fueltank800_w	1975	
+wp_mig-23mla	StrikeLongRange		1962	1969	wp_fueltank800_f	1978	
+wp_mig-23mla	AntiArmor		0	1960	wp_s-24	1978	
+wp_mig-23mla	Ferry		0	1969	wp_fueltank800_w	1978	
+wp_mig-23mld	AirToAirLongRange		0	1969	wp_fueltank800_f	1982	
+wp_mig-23mld	StrikeLongRange		1962	1969	wp_fueltank800_f	1982	
+wp_mig-23mld	AntiArmor		0	1960	wp_s-24	1982	
+wp_mig-23mld	Ferry		0	1969	wp_fueltank800_w	1982	
+wp_mig-23ms	Default		1962	1969	wp_fueltank800_f	1974	
+wp_mig-23ms	AirToAir		1962	1969	wp_fueltank800_f	1974	
+wp_mig-23ms	AirToAirIntercept		1967	1969	wp_fueltank800_f	1974	
+wp_mig-23ms	StrikeLongRange		1962	1969	wp_fueltank800_f	1974	
+wp_mig-23ms	AntiArmor		0	1960	wp_s-24	1974	
+wp_mig-23ms	Ferry		0	1969	wp_fueltank800_w	1974	
+wp_mig-23ms	AirToAir	Iraq	1962	1969	wp_fueltank800_f	1974	
+wp_mig-23ms	AirToAirIntercept	Iraq	1967	1969	wp_fueltank800_f	1974	
+wp_mig-23ms	Default	Iraq	1962	1969	wp_fueltank800_f	1974	
+wp_mig-25pd	Ferry		0	1970	wp_tank_5280_mig-25	1978	
+wp_mig-25rb	Default		1962	1970	wp_tank_5280_mig-25	1970	
+wp_mig-25rb	Recon		0	1970	wp_tank_5280_mig-25	1970	
+wp_mig-25rb	StrikeLongRange		1962	1970	wp_tank_5280_mig-25	1970	
+wp_mig-25rb	Ferry		0	1970	wp_tank_5280_mig-25	1970	
+wp_mig-27	StrikeLongRange		1962	1969	wp_fueltank800_w	1972	
+wp_mig-27	Ferry		0	1969	wp_fueltank800_w	1972	
+wp_mig-28	Default		0	1964	usaf_tank_150_f-5	1986	
+wp_mig-28	AirToAir		0	1969	wp_pod_siren_jammer_f	1986	
+wp_mig-28	AirToAirLongRange		0	1964	usaf_tank_150_f-5	1986	
+wp_mig-28	StrikeLongRange		0	1964	usaf_tank_150_f-5	1986	
+wp_mig-28	CAS		0	1961	wp_fab-100	1986	
+wp_mig-28	AntiArmor		1973	1974	wp_pod_delta_fcr	1986	
+wp_mig-28	Ferry		0	1964	usaf_tank_150_f-5	1986	
+wp_p-42	Default		0	1984	wp_umgt-1	1982	yes
+wp_p-42	ASW		0	1984	wp_umgt-1	1982	yes
+wp_su-15	Ferry		0	1960	wp_fueltank600_f	1965	
+wp_su-24a	Strike		0	1962	wp_fab-250	1972	
+wp_su-24a	StrikeLongRange		0	1973	wp_fueltank3000_w	1972	yes
+wp_su-24a	AntiShipLongRange		1962	1973	wp_fueltank3000_w	1972	yes
+wp_su-24a	Recon		0	1977	wp_pod_kkrm_vrecon	1972	yes
+wp_su-24a	Ferry		0	1973	wp_fueltank3000_w	1972	yes
+wp_su-24km	Default		1982	1984	wp_as-13	1989	
+wp_su-24km	CAS		1982	1987	wp_rbk-500	1989	
+wp_su-24km	Ferry		0	1973	wp_fueltank3000_w	1989	
+wp_su-24m	Default		1982	1984	wp_as-13	1979	yes
+wp_su-24m	CAS		1982	1987	wp_rbk-500	1979	yes
+wp_su-24m	AntiShipPrecision		1982	1984	wp_as-13	1979	yes
+wp_su-24m	Ferry		0	1973	wp_fueltank3000_w	1979	
+wp_su-27km	Default		1982	1994	wp_aa-12	1997	
+wp_su-27km	AirToAir		1982	1994	wp_aa-12	1997	
+wp_su-27km	AntiShip		1988	1989	wp_as-17b	1997	
+wp_su-27km	Ferry		0	1969	wp_fueltank800_w	1997	
+wp_su-47k	Ferry		0	1969	wp_fueltank800_w	1997	
+wp_taifun	Default		1981	1984	wp_as-13	1982	yes
+wp_taifun	AntiShipPrecision		1981	1984	wp_as-13	1982	yes
+wp_taifun	StrikeLongRange		1962	1969	wp_tank_800_ko-45	1982	
+wp_taifun	AntiShipLongRange		1975	1976	wp_kab-500l	1982	
+wp_taifun	Recon		0	1977	wp_pod_kkrm_vrecon	1982	
+wp_taifun	Tanker		0	1969	wp_tank_800_ko-45	1982	
+wp_taifun	Ferry		0	1969	wp_tank_800_ko-45	1982	
+wp_taifun_ew	EW		0	1969	wp_tank_800_ko-45	1982	
+wp_taifun_ew	Ferry		0	1969	wp_tank_800_ko-45	1982	
+wp_tu-142m	Default		0	1972	wp_at-2	1975	
+wp_tu-142m	ASW		0	1972	wp_at-2	1975	
+wp_tu-16	Default		0	1954	wp_fab-500_m54	1954	
+wp_tu-16	StrikeHeavy		0	1954	wp_fab-500_m54	1954	
+wp_tu-16	Strike		0	1962	wp_fab-250	1954	yes
+wp_tu-16	StrikeLongRange		0	1954	wp_fab-500_m54	1954	
+wp_tu-16	StrikeDemolition		0	1954	wp_fab-9000_m54	1954	
+wp_tu-22m2	Default		1967	1968	wp_as-4	1976	
+wp_tu-22m2	AntiShip		1967	1968	wp_as-4	1976	
+wp_tu-22m2	AntiShipLongRange		1967	1968	wp_as-4	1976	
+wp_tu-22m2	AntiShipHeavy		1967	1968	wp_as-4	1976	
+wp_yak-38	Strike		0	1962	wp_fab-250	1976	
+wp_yak-38	StrikeHeavy		0	1962	wp_fab-250	1976	
+wp_yak-38	StrikeLongRange		0	1961	wp_fab-100	1976	
+wp_yak-38	StrikePrecision		1973	1974	wp_pod_delta_fcr	1976	
+wp_yak-38	AntiArmor		0	1960	wp_s-24	1976	

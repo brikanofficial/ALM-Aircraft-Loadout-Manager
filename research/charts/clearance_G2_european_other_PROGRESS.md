@@ -1,0 +1,205 @@
+# clearance_G2_european_other PROGRESS
+
+Scratch: ~/clr_g2 (g2.json = G2 pairs; put.py = read-modify-write into the JSON; uN.py batches; never.json / unk.json = left-out pairs with reasons; prog.py regenerates this file).
+
+## Status: 125/319 pairs with cleared_from {'sourced': 84, 'ai_lead': 41}; 116 never-cleared pairs written to the JSON as never:true (3 entries carry until); 78 researched-unresolved; 0 not yet researched
+
+## Never cleared / no clearance found for that operator (IN the JSON as never:true, with source)
+- Dassault Mirage 2000-5BG|as-30 (default 2000): Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018).
+- Dassault Mirage 2000-5BG|gbu-49 (default 2010): Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018).
+- Dassault Mirage 2000-5BG|super-530 (default 2000): Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018).
+- Dassault Mirage 2000-5DDA (late)|super-530 (default 2000): Qatar ordered the -5EDA/DDA with MICA and Magic 2 only (Jane's); its Super 530F-1 stock belonged to the F1EDA and went to Spain with them in 1994 (defensa.com).
+- Dassault Mirage 2000-5DDA|super-530 (default 2000): Qatar ordered the -5EDA/DDA with MICA and Magic 2 only (Jane's); its Super 530F-1 stock belonged to the F1EDA and went to Spain with them in 1994 (defensa.com).
+- Dassault Mirage 2000-5Di|am-39 (default 2000): ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023).
+- Dassault Mirage 2000-5Di|as-30 (default 2000): ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023).
+- Dassault Mirage 2000-5Di|gbu-12 (default 1996): ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023).
+- Dassault Mirage 2000-5Di|gbu-24 (default 2000): ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023).
+- Dassault Mirage 2000-5Di|gbu-49 (default 2010): ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023).
+- Dassault Mirage 2000-5Di|super-530 (default 2000): ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023).
+- Dassault Mirage 2000-5EDA (late)|super-530 (default 2000): Qatar ordered the -5EDA/DDA with MICA and Magic 2 only (Jane's); its Super 530F-1 stock belonged to the F1EDA and went to Spain with them in 1994 (defensa.com).
+- Dassault Mirage 2000-5EDA|super-530 (default 2000): Qatar ordered the -5EDA/DDA with MICA and Magic 2 only (Jane's); its Super 530F-1 stock belonged to the F1EDA and went to Spain with them in 1994 (defensa.com).
+- Dassault Mirage 2000-5EG Mk2 (late, SCALP)|as-30 (default 2000): Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018).
+- Dassault Mirage 2000-5EG Mk2 (late, SCALP)|gbu-49 (default 2010): Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018).
+- Dassault Mirage 2000-5EG Mk2 (late, SCALP)|super-530 (default 2000): Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018).
+- Dassault Mirage 2000-5EG Mk2|as-30 (default 2000): Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018).
+- Dassault Mirage 2000-5EG Mk2|gbu-49 (default 2010): Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018).
+- Dassault Mirage 2000-5EG Mk2|super-530 (default 2000): Greek -5 Mk2: MICA EM/IR + SCALP; Super 530 phased out, no AS-30L found; HAF lists GBU-50 EP II, not GBU-49 (haf.gr arsenal, master194 2026, blogbeforeflight 2018).
+- Dassault Mirage 2000-5Ei|am-39 (default 2000): ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023).
+- Dassault Mirage 2000-5Ei|as-30 (default 2000): ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023).
+- Dassault Mirage 2000-5Ei|gbu-12 (default 1996): ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023).
+- Dassault Mirage 2000-5Ei|gbu-24 (default 2000): ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023).
+- Dassault Mirage 2000-5Ei|gbu-49 (default 2010): ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023).
+- Dassault Mirage 2000-5Ei|super-530 (default 2000): ROCAF Mirage 2000-5Ei/Di delivered as pure interceptors (ground-attack and refueling deleted); only MICA EM + Magic II bought (taiwanairpower.org, twz.com 2023, hyperdouraku 2023).
+- Dassault Mirage 2000-5F (Ukraine)|am-39 (default 2000): Ukrainian 2000-5F (from Feb 2025): MICA, Magic II, plus France-integrated AASM Hammer and SCALP-EG; no GBU/AS-30L/AM39/Super 530 found.
+- Dassault Mirage 2000-5F (Ukraine)|as-30 (default 2000): Ukrainian 2000-5F (from Feb 2025): MICA, Magic II, plus France-integrated AASM Hammer and SCALP-EG; no GBU/AS-30L/AM39/Super 530 found.
+- Dassault Mirage 2000-5F (Ukraine)|gbu-12 (default 1996): Ukrainian 2000-5F (from Feb 2025): MICA, Magic II, plus France-integrated AASM Hammer and SCALP-EG; no GBU/AS-30L/AM39/Super 530 found.
+- Dassault Mirage 2000-5F (Ukraine)|gbu-24 (default 2000): Ukrainian 2000-5F (from Feb 2025): MICA, Magic II, plus France-integrated AASM Hammer and SCALP-EG; no GBU/AS-30L/AM39/Super 530 found.
+- Dassault Mirage 2000-5F (Ukraine)|gbu-49 (default 2010): Ukrainian 2000-5F (from Feb 2025): MICA, Magic II, plus France-integrated AASM Hammer and SCALP-EG; no GBU/AS-30L/AM39/Super 530 found.
+- Dassault Mirage 2000-5F (Ukraine)|super-530 (default 2000): Ukrainian 2000-5F (from Feb 2025): MICA, Magic II, plus France-integrated AASM Hammer and SCALP-EG; no GBU/AS-30L/AM39/Super 530 found.
+- Dassault Mirage 2000-5F|am-39 (default 2000): French 2000-5F was an air-defense conversion (MICA EM/IR + Magic II); no air-to-ground or Super 530D use found (twz.com 2025: 'almost entirely restricted to air-to-air').
+- Dassault Mirage 2000-5F|as-30 (default 2000): French 2000-5F was an air-defense conversion (MICA EM/IR + Magic II); no air-to-ground or Super 530D use found (twz.com 2025: 'almost entirely restricted to air-to-air').
+- Dassault Mirage 2000-5F|gbu-12 (default 1996): French 2000-5F was an air-defense conversion (MICA EM/IR + Magic II); no air-to-ground or Super 530D use found (twz.com 2025: 'almost entirely restricted to air-to-air').
+- Dassault Mirage 2000-5F|gbu-24 (default 2000): French 2000-5F was an air-defense conversion (MICA EM/IR + Magic II); no air-to-ground or Super 530D use found (twz.com 2025: 'almost entirely restricted to air-to-air').
+- Dassault Mirage 2000-5F|gbu-49 (default 2010): French 2000-5F was an air-defense conversion (MICA EM/IR + Magic II); no air-to-ground or Super 530D use found (twz.com 2025: 'almost entirely restricted to air-to-air').
+- Dassault Mirage 2000-5F|super-530 (default 2000): French 2000-5F was an air-defense conversion (MICA EM/IR + Magic II); no air-to-ground or Super 530D use found (twz.com 2025: 'almost entirely restricted to air-to-air').
+- Dassault Mirage 2000B (F-2000B)|am-39 (default 2000): Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br).
+- Dassault Mirage 2000B (F-2000B)|as-30 (default 2000): Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br).
+- Dassault Mirage 2000B (F-2000B)|fr_mica-ir (default 1996): Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br).
+- Dassault Mirage 2000B (F-2000B)|gbu-12 (default 1977): Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br).
+- Dassault Mirage 2000B (F-2000B)|gbu-24 (default 2000): Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br).
+- Dassault Mirage 2000B (F-2000B)|gbu-49 (default 2010): Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br).
+- Dassault Mirage 2000BG|as-30 (default 2000): Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest).
+- Dassault Mirage 2000BG|fr_mica-ir (default 1996): Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest).
+- Dassault Mirage 2000BG|gbu-12 (default 1977): Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest).
+- Dassault Mirage 2000BG|gbu-24 (default 2000): Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest).
+- Dassault Mirage 2000BG|gbu-49 (default 2010): Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest).
+- Dassault Mirage 2000BM|fr_mica-ir (default 1996): Egyptian 2000EM/BM (RDM, 1986) used mainly as interceptors with Super 530F/Magic; MICA came to Egypt only with Rafale (2015); no GBU-49 in EAF inventory found.
+- Dassault Mirage 2000BM|gbu-49 (default 2010): Egyptian 2000EM/BM (RDM, 1986) used mainly as interceptors with Super 530F/Magic; MICA came to Egypt only with Rafale (2015); no GBU-49 in EAF inventory found.
+- Dassault Mirage 2000C (F-2000C)|am-39 (default 2000): Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br).
+- Dassault Mirage 2000C (F-2000C)|as-30 (default 2000): Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br).
+- Dassault Mirage 2000C (F-2000C)|fr_mica-ir (default 1996): Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br).
+- Dassault Mirage 2000C (F-2000C)|gbu-12 (default 1977): Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br).
+- Dassault Mirage 2000C (F-2000C)|gbu-24 (default 2000): Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br).
+- Dassault Mirage 2000C (F-2000C)|gbu-49 (default 2010): Brazilian F-2000C/B (2006-2013) received only Super 530D + Magic II with guns; used as interceptors, A2G with unguided weapons only; MICA was wished for but never bought (milavia 2007, aereo.jor.br).
+- Dassault Mirage 2000C RDI|am-39 (default 2000): French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found.
+- Dassault Mirage 2000C RDI|as-30 (default 2000): French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found.
+- Dassault Mirage 2000C RDI|fr_mica-ir (default 1996): French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found.
+- Dassault Mirage 2000C RDI|gbu-24 (default 2000): French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found.
+- Dassault Mirage 2000C RDI|gbu-49 (default 2010): French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found.
+- Dassault Mirage 2000C RDM|am-39 (default 2000): French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found. RDM airframes (S1-S3) never took part.
+- Dassault Mirage 2000C RDM|as-30 (default 2000): French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found. RDM airframes (S1-S3) never took part.
+- Dassault Mirage 2000C RDM|fr_mica-ir (default 1996): French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found. RDM airframes (S1-S3) never took part.
+- Dassault Mirage 2000C RDM|gbu-12 (default 1977): French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found. RDM airframes (S1-S3) never took part.
+- Dassault Mirage 2000C RDM|gbu-24 (default 2000): French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found. RDM airframes (S1-S3) never took part.
+- Dassault Mirage 2000C RDM|gbu-49 (default 2010): French 2000C (RDI/RDM) was an interceptor; only A2G use was RDI with GBU-12/Mk 82 in Barkhane 2015-19; no MICA, GBU-49, AM39, AS-30L or GBU-24 clearance found. RDM airframes (S1-S3) never took part.
+- Dassault Mirage 2000D RMV|as-30 (default 2000): AS-30L not in RMV weapon fit (GBU-12/16/22/24/48/49/50, AASM, SCALP, MICA IR); no RMV AS-30L clearance found.
+- Dassault Mirage 2000D RMV|r-550 (default 2000): RMV replaced Magic II with MICA IR (defense.gouv.fr 2025, Janes 2025).
+- Dassault Mirage 2000DP|fr_mica-ir (default 1996): FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found.
+- Dassault Mirage 2000DP|gbu-12 (default 1986): FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found.
+- Dassault Mirage 2000DP|gbu-24 (default 2000): FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found.
+- Dassault Mirage 2000DP|gbu-49 (default 2010): FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found.
+- Dassault Mirage 2000D|fr_mica-ir (default 1996): MICA IR only with the RMV upgrade (RMV MSO 9 Apr 2025); plain 2000D kept Magic II (defense.gouv fiche technique 2021). If the 2000D airframe represents post-2025 jets, 2025 would apply.
+- Dassault Mirage 2000EG|as-30 (default 2000): Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest).
+- Dassault Mirage 2000EG|fr_mica-ir (default 1996): Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest).
+- Dassault Mirage 2000EG|gbu-12 (default 1977): Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest).
+- Dassault Mirage 2000EG|gbu-24 (default 2000): Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest).
+- Dassault Mirage 2000EG|gbu-49 (default 2010): Greek 2000EG/BG: Magic II, Super 530D (1996), AM39 (1999) only; no MICA (came with -5 Mk2), no laser designator/LGB, AS-30L or GBU-24 clearance found (HAF 331 Sqn page, milavia, aviationphotodigest).
+- Dassault Mirage 2000EM|fr_mica-ir (default 1996): Egyptian 2000EM/BM (RDM, 1986) used mainly as interceptors with Super 530F/Magic; MICA came to Egypt only with Rafale (2015); no GBU-49 in EAF inventory found.
+- Dassault Mirage 2000EM|gbu-49 (default 2010): Egyptian 2000EM/BM (RDM, 1986) used mainly as interceptors with Super 530F/Magic; MICA came to Egypt only with Rafale (2015); no GBU-49 in EAF inventory found.
+- Dassault Mirage 2000H|am-39 (default 2000): IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found.
+- Dassault Mirage 2000H|as-30 (default 2000): IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found.
+- Dassault Mirage 2000H|fr_mica-ir (default 1996): IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found.
+- Dassault Mirage 2000H|gbu-24 (default 2000): IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found.
+- Dassault Mirage 2000I|as-30 (default 2000): IAF Mirage 2000I/TI upgrade (from 2015) replaced the Super 530D/Magic II inventory with MICA; no AS-30L in IAF service found.
+- Dassault Mirage 2000I|r-550 (default 2000): IAF Mirage 2000I/TI upgrade (from 2015) replaced the Super 530D/Magic II inventory with MICA; no AS-30L in IAF service found.
+- Dassault Mirage 2000I|super-530 (default 2000): IAF Mirage 2000I/TI upgrade (from 2015) replaced the Super 530D/Magic II inventory with MICA; no AS-30L in IAF service found.
+- Dassault Mirage 2000P|fr_mica-ir (default 1996): FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found.
+- Dassault Mirage 2000P|gbu-12 (default 1986): FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found.
+- Dassault Mirage 2000P|gbu-24 (default 2000): FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found.
+- Dassault Mirage 2000P|gbu-49 (default 2010): FAP armament (es.wikipedia annex): Magic 1/2, Super 530F, AS-30L, Lizard 4 LGB, Mk 82, Russian AAMs; no MICA, no Paveway/GBU-49 found.
+- Dassault Mirage 2000TH|am-39 (default 2000): IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found.
+- Dassault Mirage 2000TH|as-30 (default 2000): IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found.
+- Dassault Mirage 2000TH|fr_mica-ir (default 1996): IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found.
+- Dassault Mirage 2000TH|gbu-24 (default 2000): IAF 2000H/TH (1985): Magic/Super 530D, ATLIS + BGL 1000, from 1999 Litening + Paveway II, R-73E (2007); no MICA before the 2015 upgrade, no AM39/AS-30L/GBU-24 found.
+- Dassault Mirage 2000TI|as-30 (default 2000): IAF Mirage 2000I/TI upgrade (from 2015) replaced the Super 530D/Magic II inventory with MICA; no AS-30L in IAF service found.
+- Dassault Mirage 2000TI|r-550 (default 2000): IAF Mirage 2000I/TI upgrade (from 2015) replaced the Super 530D/Magic II inventory with MICA; no AS-30L in IAF service found.
+- Dassault Mirage 2000TI|super-530 (default 2000): IAF Mirage 2000I/TI upgrade (from 2015) replaced the Super 530D/Magic II inventory with MICA; no AS-30L in IAF service found.
+- Dassault Mirage 5 (Chile)|as-30 (default 1988): No AS-30 in FACh inventory found (ASMs: AS-12, AGM-65F/G); Pantera got Israeli LGBs instead.
+- Dassault Mirage 50 Pantera|as-30 (default 1988): No AS-30 in FACh inventory found (ASMs: AS-12, AGM-65F/G); Pantera got Israeli LGBs instead.
+- Dassault Mirage 50FC (Chile)|as-30 (default 1988): No AS-30 in FACh inventory found (ASMs: AS-12, AGM-65F/G); Pantera got Israeli LGBs instead.
+- Dassault Mirage F1A|am-39 (default 1979): F1A is the radarless (Aida ranging only) ground-attack export version (F1AZ/AD/JA); cannot guide Super 530 or target AM39; no clearance found.
+- Dassault Mirage F1A|super-530 (default 1975): F1A is the radarless (Aida ranging only) ground-attack export version (F1AZ/AD/JA); cannot guide Super 530 or target AM39; no clearance found.
+- Dassault Mirage IIIE / IIIC|as-30 (default 1988): Game store is the AS-30L (store year 1988); the AS-30L was only trial-fired from a Mirage IIIE (no.605, from March 1980), never operational on Mirage III (radio-command AS-30 was, from 1965).
+- Dassault Mirage IIIEE (C.11)|as-30 (default 1988): Spanish C.11 used only unguided air-to-ground weapons ('en ningún caso fue armamento inteligente', aire.org); planned upgrade with Maverick/HARM canceled.
+- Dassault Rafale B (export)|fr_asmp-a (default 2009): ASMP-A is a French nuclear missile, never exported.
+- Dassault Rafale C (export)|fr_asmp-a (default 2009): ASMP-A is a French nuclear missile, never exported.
+- Dassault Rafale C|fr_asmp-a (default 2009): FAS nuclear role on Rafale B (EC 1/91, 2010) and FANu on Rafale M only; no operational ASMP-A clearance found for Rafale C (technically F3-capable: if accepted use 2010).
+- Eurofighter Typhoon (C.16)|agm-88 (default 1983): AGM-88 never integrated on Typhoon (Spain uses HARM on EF-18); no clearance found.
+- Hawker Hunter FGA.71|agm-65 (default 1975): FACh Hunters (ENAER Aguila upgrade, to 1985) wired for Shafrir II, bombs, rockets; FACh Mavericks belong to the F-16 era (Hunter retired 1995).
+- Hawker Siddeley Harrier GR1|aim-9 (default 1960): RAF Harrier had guns only for self-defense until the 1982 Falklands mod gave GR3s AIM-9G/L (RAF Historical Society Journal 30); GR1s had all been converted to GR3 in the 1970s.
+- Mitsubishi T-2|asm-1 (default 1980): ASM-1 (Type 80) is the F-1 support fighter's anti-ship missile; T-2 trainer never cleared (F-1 normal fit 2 x ASM-1).
+- Panavia Tornado IDS (A-200A)|agm-88 (default 1983): Italian HARM carrier is the IT-ECR (EA-200B) only (Aeronautica Militare); ECRs fired 115 HARM in 1999. No IDS (A-200A) HARM clearance found.
+- Sud Aviation SA321 Super Frelon|mk-54:airdepthcharge (default 1960): Aeronavale Super Frelon ASW armament was 4 x Mk 44 torpedoes (later Mk 46) or 2 x AM39 (CAEA museum data); no depth-charge clearance found.
+- Sud Aviation SA321G Super Frelon|mk-54:airdepthcharge (default 1960): Aeronavale Super Frelon ASW armament was 4 x Mk 44 torpedoes (later Mk 46) or 2 x AM39 (CAEA museum data); no depth-charge clearance found.
+
+## Researched but unresolved (left out; default year applies unless the main session suppresses)
+- Dassault Mirage 2000-5BG|gbu-12 (default 1977): Spot-check: Mk2 standard includes Damocles (Jane's) and HAF holds GBU-12/24, but Greek -5 Mk2 LGB use not confirmed (sources list MICA, SCALP, Exocet).
+- Dassault Mirage 2000-5BG|gbu-24 (default 1983): Spot-check: Mk2 standard includes Damocles (Jane's) and HAF holds GBU-12/24, but Greek -5 Mk2 LGB use not confirmed (sources list MICA, SCALP, Exocet).
+- Dassault Mirage 2000-5DDA (late)|gbu-12 (default 1977): Qatar -5EDA/DDA: MICA (EM listed; IR not confirmed), Magic 2, Apache/Black Pearl, AS-30L (press); no LGB purchase found. Likely never for GBUs.
+- Dassault Mirage 2000-5DDA (late)|gbu-24 (default 2000): Qatar -5EDA/DDA: MICA (EM listed; IR not confirmed), Magic 2, Apache/Black Pearl, AS-30L (press); no LGB purchase found. Likely never for GBUs.
+- Dassault Mirage 2000-5DDA (late)|gbu-49 (default 2010): Qatar -5EDA/DDA: MICA (EM listed; IR not confirmed), Magic 2, Apache/Black Pearl, AS-30L (press); no LGB purchase found. Likely never for GBUs.
+- Dassault Mirage 2000-5DDA|fr_mica-ir (default 1996): Qatar -5EDA/DDA: MICA (EM listed; IR not confirmed), Magic 2, Apache/Black Pearl, AS-30L (press); no LGB purchase found. Likely never for GBUs.
+- Dassault Mirage 2000-5DDA|gbu-12 (default 1977): Qatar -5EDA/DDA: MICA (EM listed; IR not confirmed), Magic 2, Apache/Black Pearl, AS-30L (press); no LGB purchase found. Likely never for GBUs.
+- Dassault Mirage 2000-5DDA|gbu-24 (default 2000): Qatar -5EDA/DDA: MICA (EM listed; IR not confirmed), Magic 2, Apache/Black Pearl, AS-30L (press); no LGB purchase found. Likely never for GBUs.
+- Dassault Mirage 2000-5DDA|gbu-49 (default 2010): Qatar -5EDA/DDA: MICA (EM listed; IR not confirmed), Magic 2, Apache/Black Pearl, AS-30L (press); no LGB purchase found. Likely never for GBUs.
+- Dassault Mirage 2000-5EDA (late)|gbu-12 (default 1977): Qatar -5EDA/DDA: MICA (EM listed; IR not confirmed), Magic 2, Apache/Black Pearl, AS-30L (press); no LGB purchase found. Likely never for GBUs.
+- Dassault Mirage 2000-5EDA (late)|gbu-24 (default 2000): Qatar -5EDA/DDA: MICA (EM listed; IR not confirmed), Magic 2, Apache/Black Pearl, AS-30L (press); no LGB purchase found. Likely never for GBUs.
+- Dassault Mirage 2000-5EDA (late)|gbu-49 (default 2010): Qatar -5EDA/DDA: MICA (EM listed; IR not confirmed), Magic 2, Apache/Black Pearl, AS-30L (press); no LGB purchase found. Likely never for GBUs.
+- Dassault Mirage 2000-5EDA|fr_mica-ir (default 1996): Qatar -5EDA/DDA: MICA (EM listed; IR not confirmed), Magic 2, Apache/Black Pearl, AS-30L (press); no LGB purchase found. Likely never for GBUs.
+- Dassault Mirage 2000-5EDA|gbu-12 (default 1977): Qatar -5EDA/DDA: MICA (EM listed; IR not confirmed), Magic 2, Apache/Black Pearl, AS-30L (press); no LGB purchase found. Likely never for GBUs.
+- Dassault Mirage 2000-5EDA|gbu-24 (default 2000): Qatar -5EDA/DDA: MICA (EM listed; IR not confirmed), Magic 2, Apache/Black Pearl, AS-30L (press); no LGB purchase found. Likely never for GBUs.
+- Dassault Mirage 2000-5EDA|gbu-49 (default 2010): Qatar -5EDA/DDA: MICA (EM listed; IR not confirmed), Magic 2, Apache/Black Pearl, AS-30L (press); no LGB purchase found. Likely never for GBUs.
+- Dassault Mirage 2000-5EG Mk2 (late, SCALP)|gbu-12 (default 1977): Spot-check: Mk2 standard includes Damocles (Jane's) and HAF holds GBU-12/24, but Greek -5 Mk2 LGB use not confirmed (sources list MICA, SCALP, Exocet).
+- Dassault Mirage 2000-5EG Mk2 (late, SCALP)|gbu-24 (default 1983): Spot-check: Mk2 standard includes Damocles (Jane's) and HAF holds GBU-12/24, but Greek -5 Mk2 LGB use not confirmed (sources list MICA, SCALP, Exocet).
+- Dassault Mirage 2000-5EG Mk2|gbu-12 (default 1977): Spot-check: Mk2 standard includes Damocles (Jane's) and HAF holds GBU-12/24, but Greek -5 Mk2 LGB use not confirmed (sources list MICA, SCALP, Exocet).
+- Dassault Mirage 2000-5EG Mk2|gbu-24 (default 1983): Spot-check: Mk2 standard includes Damocles (Jane's) and HAF holds GBU-12/24, but Greek -5 Mk2 LGB use not confirmed (sources list MICA, SCALP, Exocet).
+- Dassault Mirage 2000-9DAD|as-30 (default 2000): UAE -9 (2003): MICA IR/EM, Black Shaheen, Hakim, PGM-500, Al Tariq, Shehab pod; GBU-24/49, AS-30L, Magic, Super 530 not confirmed (Super 530/Magic likely never on -9).
+- Dassault Mirage 2000-9DAD|gbu-24 (default 2000): UAE -9 (2003): MICA IR/EM, Black Shaheen, Hakim, PGM-500, Al Tariq, Shehab pod; GBU-24/49, AS-30L, Magic, Super 530 not confirmed (Super 530/Magic likely never on -9).
+- Dassault Mirage 2000-9DAD|gbu-49 (default 2010): UAE -9 (2003): MICA IR/EM, Black Shaheen, Hakim, PGM-500, Al Tariq, Shehab pod; GBU-24/49, AS-30L, Magic, Super 530 not confirmed (Super 530/Magic likely never on -9).
+- Dassault Mirage 2000-9DAD|r-550 (default 2000): UAE -9 (2003): MICA IR/EM, Black Shaheen, Hakim, PGM-500, Al Tariq, Shehab pod; GBU-24/49, AS-30L, Magic, Super 530 not confirmed (Super 530/Magic likely never on -9).
+- Dassault Mirage 2000-9DAD|super-530 (default 2000): UAE -9 (2003): MICA IR/EM, Black Shaheen, Hakim, PGM-500, Al Tariq, Shehab pod; GBU-24/49, AS-30L, Magic, Super 530 not confirmed (Super 530/Magic likely never on -9).
+- Dassault Mirage 2000-9|as-30 (default 2000): UAE -9 (2003): MICA IR/EM, Black Shaheen, Hakim, PGM-500, Al Tariq, Shehab pod; GBU-24/49, AS-30L, Magic, Super 530 not confirmed (Super 530/Magic likely never on -9).
+- Dassault Mirage 2000-9|gbu-24 (default 2000): UAE -9 (2003): MICA IR/EM, Black Shaheen, Hakim, PGM-500, Al Tariq, Shehab pod; GBU-24/49, AS-30L, Magic, Super 530 not confirmed (Super 530/Magic likely never on -9).
+- Dassault Mirage 2000-9|gbu-49 (default 2010): UAE -9 (2003): MICA IR/EM, Black Shaheen, Hakim, PGM-500, Al Tariq, Shehab pod; GBU-24/49, AS-30L, Magic, Super 530 not confirmed (Super 530/Magic likely never on -9).
+- Dassault Mirage 2000-9|r-550 (default 2000): UAE -9 (2003): MICA IR/EM, Black Shaheen, Hakim, PGM-500, Al Tariq, Shehab pod; GBU-24/49, AS-30L, Magic, Super 530 not confirmed (Super 530/Magic likely never on -9).
+- Dassault Mirage 2000-9|super-530 (default 2000): UAE -9 (2003): MICA IR/EM, Black Shaheen, Hakim, PGM-500, Al Tariq, Shehab pod; GBU-24/49, AS-30L, Magic, Super 530 not confirmed (Super 530/Magic likely never on -9).
+- Dassault Mirage 2000BM|am-39 (default 2000): EAF inventory has GBU-12/24 and AS-30L (platforms not stated); Peru's package was 'similar to Egypt' with ATLIS II, so EM AS-30L/LGB possible; AM39 not found.
+- Dassault Mirage 2000BM|as-30 (default 2000): EAF inventory has GBU-12/24 and AS-30L (platforms not stated); Peru's package was 'similar to Egypt' with ATLIS II, so EM AS-30L/LGB possible; AM39 not found.
+- Dassault Mirage 2000BM|gbu-12 (default 1975): EAF inventory has GBU-12/24 and AS-30L (platforms not stated); Peru's package was 'similar to Egypt' with ATLIS II, so EM AS-30L/LGB possible; AM39 not found.
+- Dassault Mirage 2000BM|gbu-24 (default 2000): EAF inventory has GBU-12/24 and AS-30L (platforms not stated); Peru's package was 'similar to Egypt' with ATLIS II, so EM AS-30L/LGB possible; AM39 not found.
+- Dassault Mirage 2000DAD|am-39 (default 2000): UAE SAD-8 (1989): ATLIS II day pod + Hakim PGM (AvWeek 2010), US-weapon provisions; AS-30L/Paveway/Exocet/Super 530D purchases not confirmed. GBU-49 unlikely before -9.
+- Dassault Mirage 2000DAD|as-30 (default 2000): UAE SAD-8 (1989): ATLIS II day pod + Hakim PGM (AvWeek 2010), US-weapon provisions; AS-30L/Paveway/Exocet/Super 530D purchases not confirmed. GBU-49 unlikely before -9.
+- Dassault Mirage 2000DAD|gbu-12 (default 1977): UAE SAD-8 (1989): ATLIS II day pod + Hakim PGM (AvWeek 2010), US-weapon provisions; AS-30L/Paveway/Exocet/Super 530D purchases not confirmed. GBU-49 unlikely before -9.
+- Dassault Mirage 2000DAD|gbu-24 (default 2000): UAE SAD-8 (1989): ATLIS II day pod + Hakim PGM (AvWeek 2010), US-weapon provisions; AS-30L/Paveway/Exocet/Super 530D purchases not confirmed. GBU-49 unlikely before -9.
+- Dassault Mirage 2000DAD|gbu-49 (default 2010): UAE SAD-8 (1989): ATLIS II day pod + Hakim PGM (AvWeek 2010), US-weapon provisions; AS-30L/Paveway/Exocet/Super 530D purchases not confirmed. GBU-49 unlikely before -9.
+- Dassault Mirage 2000DAD|mk-82 (default 1960): aircraft_stock spot-check not done (default kept); Mk 82 is a listed Mirage 2000E store and UAE jets had US-weapon provisions.
+- Dassault Mirage 2000EAD|as-30 (default 2000): UAE SAD-8 (1989): ATLIS II day pod + Hakim PGM (AvWeek 2010), US-weapon provisions; AS-30L/Paveway/Exocet/Super 530D purchases not confirmed. GBU-49 unlikely before -9.
+- Dassault Mirage 2000EAD|gbu-12 (default 1977): UAE SAD-8 (1989): ATLIS II day pod + Hakim PGM (AvWeek 2010), US-weapon provisions; AS-30L/Paveway/Exocet/Super 530D purchases not confirmed. GBU-49 unlikely before -9.
+- Dassault Mirage 2000EAD|gbu-24 (default 2000): UAE SAD-8 (1989): ATLIS II day pod + Hakim PGM (AvWeek 2010), US-weapon provisions; AS-30L/Paveway/Exocet/Super 530D purchases not confirmed. GBU-49 unlikely before -9.
+- Dassault Mirage 2000EAD|gbu-49 (default 2010): UAE SAD-8 (1989): ATLIS II day pod + Hakim PGM (AvWeek 2010), US-weapon provisions; AS-30L/Paveway/Exocet/Super 530D purchases not confirmed. GBU-49 unlikely before -9.
+- Dassault Mirage 2000EM|am-39 (default 2000): EAF inventory has GBU-12/24 and AS-30L (platforms not stated); Peru's package was 'similar to Egypt' with ATLIS II, so EM AS-30L/LGB possible; AM39 not found.
+- Dassault Mirage 2000EM|as-30 (default 2000): EAF inventory has GBU-12/24 and AS-30L (platforms not stated); Peru's package was 'similar to Egypt' with ATLIS II, so EM AS-30L/LGB possible; AM39 not found.
+- Dassault Mirage 2000EM|gbu-12 (default 1975): EAF inventory has GBU-12/24 and AS-30L (platforms not stated); Peru's package was 'similar to Egypt' with ATLIS II, so EM AS-30L/LGB possible; AM39 not found.
+- Dassault Mirage 2000EM|gbu-24 (default 2000): EAF inventory has GBU-12/24 and AS-30L (platforms not stated); Peru's package was 'similar to Egypt' with ATLIS II, so EM AS-30L/LGB possible; AM39 not found.
+- Dassault Mirage 2000H|gbu-49 (default 2010): IAF Mirage: Paveway II on 1,000-lb bombs (1999), BGL 1000, SPICE, Crystal Maze; GBU-49/Mk 82/GBU-24 not found (I/TI stock spot-checks unverified).
+- Dassault Mirage 2000H|mk-82 (default 1960): IAF Mirage: Paveway II on 1,000-lb bombs (1999), BGL 1000, SPICE, Crystal Maze; GBU-49/Mk 82/GBU-24 not found (I/TI stock spot-checks unverified).
+- Dassault Mirage 2000I|gbu-12 (default 1977): IAF Mirage: Paveway II on 1,000-lb bombs (1999), BGL 1000, SPICE, Crystal Maze; GBU-49/Mk 82/GBU-24 not found (I/TI stock spot-checks unverified).
+- Dassault Mirage 2000I|gbu-24 (default 1983): IAF Mirage: Paveway II on 1,000-lb bombs (1999), BGL 1000, SPICE, Crystal Maze; GBU-49/Mk 82/GBU-24 not found (I/TI stock spot-checks unverified).
+- Dassault Mirage 2000I|gbu-49 (default 2010): IAF Mirage: Paveway II on 1,000-lb bombs (1999), BGL 1000, SPICE, Crystal Maze; GBU-49/Mk 82/GBU-24 not found (I/TI stock spot-checks unverified).
+- Dassault Mirage 2000I|mk-82 (default 1977): IAF Mirage: Paveway II on 1,000-lb bombs (1999), BGL 1000, SPICE, Crystal Maze; GBU-49/Mk 82/GBU-24 not found (I/TI stock spot-checks unverified).
+- Dassault Mirage 2000RAD|as-30 (default 2000): UAE SAD-8 (1989): ATLIS II day pod + Hakim PGM (AvWeek 2010), US-weapon provisions; AS-30L/Paveway/Exocet/Super 530D purchases not confirmed. GBU-49 unlikely before -9.
+- Dassault Mirage 2000RAD|gbu-12 (default 1986): UAE SAD-8 (1989): ATLIS II day pod + Hakim PGM (AvWeek 2010), US-weapon provisions; AS-30L/Paveway/Exocet/Super 530D purchases not confirmed. GBU-49 unlikely before -9.
+- Dassault Mirage 2000RAD|gbu-24 (default 2000): UAE SAD-8 (1989): ATLIS II day pod + Hakim PGM (AvWeek 2010), US-weapon provisions; AS-30L/Paveway/Exocet/Super 530D purchases not confirmed. GBU-49 unlikely before -9.
+- Dassault Mirage 2000RAD|gbu-49 (default 2010): UAE SAD-8 (1989): ATLIS II day pod + Hakim PGM (AvWeek 2010), US-weapon provisions; AS-30L/Paveway/Exocet/Super 530D purchases not confirmed. GBU-49 unlikely before -9.
+- Dassault Mirage 2000RAD|super-530 (default 2000): UAE SAD-8 (1989): ATLIS II day pod + Hakim PGM (AvWeek 2010), US-weapon provisions; AS-30L/Paveway/Exocet/Super 530D purchases not confirmed. GBU-49 unlikely before -9.
+- Dassault Mirage 2000TH|gbu-49 (default 2010): IAF Mirage: Paveway II on 1,000-lb bombs (1999), BGL 1000, SPICE, Crystal Maze; GBU-49/Mk 82/GBU-24 not found (I/TI stock spot-checks unverified).
+- Dassault Mirage 2000TH|mk-82 (default 1960): IAF Mirage: Paveway II on 1,000-lb bombs (1999), BGL 1000, SPICE, Crystal Maze; GBU-49/Mk 82/GBU-24 not found (I/TI stock spot-checks unverified).
+- Dassault Mirage 2000TI|gbu-12 (default 1977): IAF Mirage: Paveway II on 1,000-lb bombs (1999), BGL 1000, SPICE, Crystal Maze; GBU-49/Mk 82/GBU-24 not found (I/TI stock spot-checks unverified).
+- Dassault Mirage 2000TI|gbu-24 (default 1983): IAF Mirage: Paveway II on 1,000-lb bombs (1999), BGL 1000, SPICE, Crystal Maze; GBU-49/Mk 82/GBU-24 not found (I/TI stock spot-checks unverified).
+- Dassault Mirage 2000TI|gbu-49 (default 2010): IAF Mirage: Paveway II on 1,000-lb bombs (1999), BGL 1000, SPICE, Crystal Maze; GBU-49/Mk 82/GBU-24 not found (I/TI stock spot-checks unverified).
+- Dassault Mirage 2000TI|mk-82 (default 1977): IAF Mirage: Paveway II on 1,000-lb bombs (1999), BGL 1000, SPICE, Crystal Maze; GBU-49/Mk 82/GBU-24 not found (I/TI stock spot-checks unverified).
+- Dassault Mirage 5 (Chile)|aim-9 (default 1955): FACh Mirage 50 used Shafrir II then Python III (Pantera); xairforces lists AIM-9E 'for F-5E and Mirage-50' (weak); Elkan AAMs not found.
+- Dassault Mirage 50 Pantera|aim-9 (default 1955): FACh Mirage 50 used Shafrir II then Python III (Pantera); xairforces lists AIM-9E 'for F-5E and Mirage-50' (weak); Elkan AAMs not found.
+- Dassault Mirage 50FC (Chile)|aim-9 (default 1955): FACh Mirage 50 used Shafrir II then Python III (Pantera); xairforces lists AIM-9E 'for F-5E and Mirage-50' (weak); Elkan AAMs not found.
+- Hawker Siddeley Harrier GR1|bl-755 (default 1972): aircraft_stock spot-check not done (default kept).
+- Hawker Siddeley Harrier GR3|bl-755 (default 1972): aircraft_stock spot-check not done (default kept).
+- Panavia Tornado IDS (A-200A, 1990s / MLU)|agm-88 (default 1983): MET-27 (MLU) integrated AGM-88B/E on Italian Tornado; Italian HARM carrier is the ECR - IDS-MLU HARM not confirmed.
+- Panavia Tornado IT-ECR (EA-200B)|as-34 (default 2024): ECR retains IDS capabilities (Panavia) but ECR LGB/Kormoran use not found; doc year 2024 (as-34) is only the manual date.
+- Panavia Tornado IT-ECR (EA-200B)|gbu-16 (default 1978): ECR retains IDS capabilities (Panavia) but ECR LGB/Kormoran use not found; doc year 2024 (as-34) is only the manual date.
+- Saab 35FS Draken|aim-9 (default 1955): aircraft_stock spot-check not done (default kept).
+- Saab J 35F Draken|aim-9 (default 1955): aircraft_stock spot-check not done (default kept).
+- Sud Aviation Alouette III|as-12 (default 1960): aircraft_stock spot-check not done (default kept).
+- Westland Wasp HAS.1|as-12 (default 1960): aircraft_stock spot-check not done (default kept).
+- Westland Wasp HAS.1|mk-46 (default 1967): Wasp could carry Mk 44 or Mk 46 (Navy Wings, Helicopter Museum); RN Mk 46 introduction year not found (probably early 1970s).
+
+## Not yet researched (left out)

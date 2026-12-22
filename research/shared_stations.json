@@ -1,0 +1,73 @@
+{
+ "_doc": "TASK_371: game stations that are ONE real station - at most one of them carries a load. build.apply_shared_stations writes enforced conflict rows (kind shared_station) between their stock options and clears between their count entries, both ways; a pair a stock loadout carries together is left alone (stock is the baseline). groups: [[game station, game station], ...] (sheet station ids); same_as: another entry's groups.",
+ "usn_f-14a": {
+  "groups": [
+   [
+    "W2S1",
+    "W1S5"
+   ],
+   [
+    "W2S2",
+    "W1S6"
+   ],
+   [
+    "W2S3",
+    "W1S7"
+   ],
+   [
+    "W2S4",
+    "W1S8"
+   ]
+  ],
+  "real": {
+   "W2S1/W1S5": "station 3 (tunnel front left)",
+   "W2S2/W1S6": "station 6 (tunnel front right)",
+   "W2S3/W1S7": "station 4 (tunnel rear left)",
+   "W2S4/W1S8": "station 5 (tunnel rear right)"
+  },
+  "sources": [
+   "https://www.ibiblio.org/hyperwar/USN/SAC/F-14A_TomcatSAC-7704.pdf",
+   "http://www.anft.net/f-14/f14-detail-weaponstation.htm",
+   "https://f14.manuals.heatblur.se/stores/overview.html"
+  ],
+  "note": "F-14A SAC (NAVAIR 00-110AF14-1, Apr 1977): fuselage without weapon rails (4) Sparrows, with weapon rails stores up to 16,000 lb; AIM-7 one each on stations 1B, 3, 4, 5, 6, 8B (6 in all). Stations 3-6 carry the Sparrow in its semi-recessed LAU-92 well (game W1S5-8) OR a Phoenix pallet / weapons rail with AIM-54 or bombs (BRU-32 / BRU-42; game W2S1-4). The game models the rear Sparrow pair on the centerline (W1S7 'Center Forward', W1S8 'Center Rear'); the chart's station map pairs them with the rear pallets W2S3 / W2S4."
+ },
+ "usn_f-14b": {
+  "same_as": "usn_f-14a"
+ },
+ "iriaf_f-14a": {
+  "same_as": "usn_f-14a"
+ },
+ "kaf_lightning_f53k": {
+  "groups": [
+   [
+    "W6S1",
+    "W1S1"
+   ],
+   [
+    "W6S1",
+    "W1S2"
+   ],
+   [
+    "W6S2",
+    "W1S1"
+   ],
+   [
+    "W6S2",
+    "W1S2"
+   ]
+  ],
+  "real": {
+   "W6S1/W6S2 + W1S1/W1S2": "forward-fuselage weapon bay: the 2-in rocket pack (twin retractable launchers) or the missile pack (two Firestreak / Red Top)"
+  },
+  "sources": [
+   "https://scottbouch.com/rtfm/manufacturer/ee-bac/53k/6/bac53k6-p2.pdf",
+   "https://scottbouch.com/rtfm/manufacturer/ee-bac/53sa/6/bac53sa6-p2.pdf",
+   "https://scottbouch.com/rtfm/journal-mag/flight/1968/flight-1968-09-05-p370-381.pdf"
+  ],
+  "note": "2.0.3 research: the F.53 / F.53K Pilot's Notes list the rocket pack and the missile pack as alternative fits of the same fuselage bay; Flight, 5 Sep 1968. Left and right halves of one pack are carried together."
+ },
+ "rsaf_lightning_f53": {
+  "same_as": "kaf_lightning_f53k"
+ }
+}

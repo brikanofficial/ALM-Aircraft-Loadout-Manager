@@ -1,0 +1,33 @@
+workbook	page	variant	n_aircraft	nations	aircraft
+Air-to-air missiles	AIM-9	AIM-9X Block I	54	USA	ran_a-4g usaf_f-15a usaf_f-15c usaf_f-4d usaf_f-4e usaf_f-5a usaf_f-5e usaf_f100d usaf_f105d usaf_f105f usaf_f86f usaf_fj3m usmc_ah-1t usmc_ah-1w usmc_ah-1w_late usmc_ah-1z usmc_av-8a usmc_av-8b+ usmc_f-35b usmc_f-35b_blk4 usn_a-4e usn_a-4f usn_a-6e usn_a-7e usn_f-14a usn_f-14b usn_f-35c usn_f-35c_blk4 usn_f-4j usn_f-8a usn_f-8b usn_f-8c usn_f-8d usn_f-8e usn_f-8h usn_f-8j usn_f-8k usn_f-8l usn_f11f-1 usn_f3h-2 usn_f4d-1 usn_f9f-8 usn_f9f-8b usn_f9f-8t usn_fa-18a usn_fa-18a+ usn_fa-18c(n) usn_fa-18d usn_fa-18e usn_fa-18e_blk3 usn_fa-18f usn_fa-18f_blk3 usn_fa-18f_blk3c usn_p-3c
+Air-to-air missiles	AIM-9	AIM-9X Block II	54	USA	ran_a-4g usaf_f-15a usaf_f-15c usaf_f-4d usaf_f-4e usaf_f-5a usaf_f-5e usaf_f100d usaf_f105d usaf_f105f usaf_f86f usaf_fj3m usmc_ah-1t usmc_ah-1w usmc_ah-1w_late usmc_ah-1z usmc_av-8a usmc_av-8b+ usmc_f-35b usmc_f-35b_blk4 usn_a-4e usn_a-4f usn_a-6e usn_a-7e usn_f-14a usn_f-14b usn_f-35c usn_f-35c_blk4 usn_f-4j usn_f-8a usn_f-8b usn_f-8c usn_f-8d usn_f-8e usn_f-8h usn_f-8j usn_f-8k usn_f-8l usn_f11f-1 usn_f3h-2 usn_f4d-1 usn_f9f-8 usn_f9f-8b usn_f9f-8t usn_fa-18a usn_fa-18a+ usn_fa-18c(n) usn_fa-18d usn_fa-18e usn_fa-18e_blk3 usn_fa-18f usn_fa-18f_blk3 usn_fa-18f_blk3c usn_p-3c
+Air-to-air missiles	AIM-7	AIM-7C	20	AUS IRN ISR JPN USA	iaf_f-4e_kurnass iriaf_f-14a iriaf_f-4d iriaf_f-4e jasdf_f-4ej raaf_fa-18a raaf_fa-18a_2011 ran_a-4au_new usaf_f-15a usaf_f-15c usaf_f-4d usaf_f-4e usn_f-14a usn_f-14b usn_f-4j usn_f3h-2 usn_fa-18a usn_fa-18a+ usn_fa-18c(n) usn_fa-18d
+Air-to-air missiles	R-73	R-73M	18	SUN	kaloija_yak-38m1 wp_mig-23a wp_mig-23mld wp_mig-28 wp_su-27 wp_su-27k wp_su-27km wp_su-27ku wp_su-27kub wp_su-27sm wp_su-30m wp_su-30mkk wp_su-30sm wp_su-33 wp_su-35s wp_su-47k wp_taifun wp_taifun_ew
+Air-to-surface missiles	AGM-88	AGM-88F	18	USA	usmc_f-35b usmc_f-35b_blk4 usn_a-6e usn_a-7e usn_ea-18g usn_ea-18g_2020 usn_ea-6b usn_f-35c usn_f-35c_blk4 usn_fa-18a usn_fa-18a+ usn_fa-18c(n) usn_fa-18d usn_fa-18e usn_fa-18e_blk3 usn_fa-18f usn_fa-18f_blk3 usn_fa-18f_blk3c
+Air-to-surface missiles	AGM-158	AGM-158B	17	AUS USA	raaf_f-35a raaf_f-35a_blk4 raaf_fa-18a_2011 raaf_fa-18f raaf_p8 ran_f-35b ran_f-35b_late usmc_f-35b usmc_f-35b_blk4 usn_f-35c usn_f-35c_blk4 usn_fa-18e usn_fa-18e_blk3 usn_fa-18f usn_fa-18f_blk3 usn_fa-18f_blk3c usn_p-8a
+Air-to-surface missiles	AGM-158	AGM-158C	17	AUS USA	raaf_f-35a raaf_f-35a_blk4 raaf_fa-18a_2011 raaf_fa-18f raaf_p8 ran_f-35b ran_f-35b_late usmc_f-35b usmc_f-35b_blk4 usn_f-35c usn_f-35c_blk4 usn_fa-18e usn_fa-18e_blk3 usn_fa-18f usn_fa-18f_blk3 usn_fa-18f_blk3c usn_p-8a
+Torpedoes	MK 46	MK 46 Mod 5A(S)	13	USA	mm_s-2f_tracker usn_p-3c usn_qh-50c usn_qh-50d usn_s-2e usn_s-3a usn_s-3b usn_sh-2f usn_sh-3h usn_sh-60b usn_sh-60b_late usn_sh-60f usn_v-19a
+Torpedoes	MK 46	MK 46 Mod 5A(SW)	13	USA	mm_s-2f_tracker usn_p-3c usn_qh-50c usn_qh-50d usn_s-2e usn_s-3a usn_s-3b usn_sh-2f usn_sh-3h usn_sh-60b usn_sh-60b_late usn_sh-60f usn_v-19a
+Air-to-surface missiles	AGM-84	AGM-84H	12	KOR USA	rok_p-3c usaf_b-52g usn_a-6e usn_fa-18a usn_fa-18a+ usn_fa-18c(n) usn_fa-18d usn_fa-18e usn_fa-18f usn_p-3c usn_p-8a usn_s-3b
+Air-to-air missiles	AIM-7	AIM-7A	12	USA	usaf_f-15a usaf_f-15c usaf_f-4d usaf_f-4e usn_f-14a usn_f-14b usn_f-4j usn_f3h-2 usn_fa-18a usn_fa-18a+ usn_fa-18c(n) usn_fa-18d
+Air-to-surface missiles	AGM-84	AGM-84E	11	USA	usaf_b-52g usn_a-6e usn_fa-18a usn_fa-18a+ usn_fa-18c(n) usn_fa-18d usn_fa-18e usn_fa-18f usn_p-3c usn_p-8a usn_s-3b
+Air-to-surface missiles	AGM-84	AGM-84K	11	USA	usaf_b-52g usn_a-6e usn_fa-18a usn_fa-18a+ usn_fa-18c(n) usn_fa-18d usn_fa-18e usn_fa-18f usn_p-3c usn_p-8a usn_s-3b
+Air-to-surface missiles	AGM-84	AGM-84N	11	USA	usaf_b-52g usn_a-6e usn_fa-18a usn_fa-18a+ usn_fa-18c(n) usn_fa-18d usn_fa-18e usn_fa-18f usn_p-3c usn_p-8a usn_s-3b
+Air-to-surface missiles	AGM-158	AGM-158C-1	10	USA	usmc_f-35b usmc_f-35b_blk4 usn_f-35c usn_f-35c_blk4 usn_fa-18e usn_fa-18e_blk3 usn_fa-18f usn_fa-18f_blk3 usn_fa-18f_blk3c usn_p-8a
+Air-to-surface missiles	Kh-31	Kh-31M	10	SUN	wp_su-24km wp_su-24m wp_su-27km wp_su-27ku wp_su-27kub wp_su-27sm wp_su-30m wp_su-30mkk wp_su-30sm wp_su-35s
+Air-to-surface missiles	AGM-45	AGM-45B	9	USA	usaf_f-4d usaf_f-4e usaf_f105d usaf_f105f usaf_f105g usn_a-4e usn_a-4f usn_a-6e usn_a-7e
+Air-to-surface missiles	AGM-114	AGM-114A	8	USA	usmc_ah-1w usmc_ah-1w_late usmc_ah-1z usn_hh-60h usn_mh-60r usn_mh-60r_p2 usn_mh-60s usn_sh-60b_late
+Air-to-surface missiles	AGM-114	AGM-114F	8	USA	usmc_ah-1w usmc_ah-1w_late usmc_ah-1z usn_hh-60h usn_mh-60r usn_mh-60r_p2 usn_mh-60s usn_sh-60b_late
+Air-to-surface missiles	AGM-114	AGM-114N	8	USA	usmc_ah-1w usmc_ah-1w_late usmc_ah-1z usn_hh-60h usn_mh-60r usn_mh-60r_p2 usn_mh-60s usn_sh-60b_late
+Air-to-surface missiles	AGM-114	AGM-114P	8	USA	usmc_ah-1w usmc_ah-1w_late usmc_ah-1z usn_hh-60h usn_mh-60r usn_mh-60r_p2 usn_mh-60s usn_sh-60b_late
+Air-to-surface missiles	Kh-58	Kh-58U	8	SUN	wp_mig-25bm wp_su-24a wp_su-24km wp_su-24m wp_su-27km wp_su-27kub wp_taifun wp_taifun_ew
+Air-to-air missiles	PL-5	PL-5E	7	CHN	pla_j-7c pla_q-5a plaaf_j-7e plaaf_j-7ii plaaf_j-7iiia plaaf_j-8b plaaf_j-8e
+Air-to-surface missiles	Marte	Marte-1	5	ITA	ita_sh90 mm_ab212 mm_ab212_91 mm_sh-3 mm_sh-3_91
+Air-to-surface missiles	AGM-154	AGM-154A	5	USA	usn_fa-18e usn_fa-18e_blk3 usn_fa-18f usn_fa-18f_blk3 usn_fa-18f_blk3c
+Air-to-air missiles	Super 530F	Super 530D	4	FRA	fr_f1c fr_f1e fr_m2kc_rdi fr_m2kc_rdm
+Air-to-air missiles	R.530	R.530 IR	3	FRA	fr_f-8efn fr_f-8efn_early fr_mirage_iii
+Air-to-surface missiles	AGM-78	AGM-78A	2	USA	usaf_f-4d usn_a-6e
+Air-to-surface missiles	Kh-59	Kh-59ME	2	CHN	wp_su-30mkk wp_su-35s
+Air-to-surface missiles	Kh-59	Kh-59MK	2	CHN	wp_su-30mkk wp_su-35s
+Air-to-surface missiles	AGM-86	AGM-86B	1	USA	usaf_b-52g
+Air-to-surface missiles	AGM-86	AGM-86D	1	USA	usaf_b-52g

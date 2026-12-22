@@ -1,0 +1,144 @@
+{
+ "about": "ALM 3.7.20b (FORMAT.md 16f): sourced designations and masses of part stores, keyed aircraft -> sub-model. Applied by alm2/partstores.py to the part stores it finds (label, mass, per-half label / sensors / icon); an entry never creates a part store. Entry: label (the family name), label_source, mass_kg (each option = one pod), mass_source, mass_estimated, halves {L | R: {label, sensors (a subset of the sensors mounted on the sub-model; the halves together carry all of them), mass_kg, icon_sensor_types (the sensor types icons.py chooses the icon by)}}. Research: review/fix3720/POD_RESEARCH_3720.md, approved by the user on 2026-12-10. Not listed: usn_ea-6b (stock AdditionalMass 435 kg per pod), spa_md500, ch_sa-319 / fr_sa-319 (DHAX-3: no mass found).",
+ "aircraft": {
+  "plaaf_j-11": {
+   "ECM": {
+    "label": "K/RKL-609",
+    "mass_kg": 200.0,
+    "mass_estimated": true,
+    "label_source": "Chinese Su-27SK / J-11 wingtip ECM pod 'which appears to be the Sorbtsiya' (Flightglobal 'Chinese Flankers'; APA / Kopp 'PLA Flanker Variants'); designation K/RKL-609: FabScale FA48050 'Chinese Flankers K/RKL-609 ECM Pods' (2025), Deka Ironworks DCS China Asset Pack 'RKL609 ECM Pod'; no official Chinese source",
+    "mass_source": "ESTIMATE - no mass published; Sorbtsiya-type wingtip pod: L005-S Sorbtsiya 200 kg (ru.wikipedia 'Сорбция (станция постановки радиолокационных помех)': pod 200 kg, 4.2 m, diameter 0.3 m - https://www.wikiwand.com/ru/Сорбция_(станция_постановки_радиолокационных_помех))"
+   }
+  },
+  "plaaf_j-11a": {
+   "ECM": {
+    "label": "K/RKL-609",
+    "mass_kg": 200.0,
+    "mass_estimated": true,
+    "label_source": "Chinese Su-27SK / J-11 wingtip ECM pod 'which appears to be the Sorbtsiya' (Flightglobal 'Chinese Flankers'; APA / Kopp 'PLA Flanker Variants'); designation K/RKL-609: FabScale FA48050 'Chinese Flankers K/RKL-609 ECM Pods' (2025), Deka Ironworks DCS China Asset Pack 'RKL609 ECM Pod'; no official Chinese source",
+    "mass_source": "ESTIMATE - no mass published; Sorbtsiya-type wingtip pod: L005-S Sorbtsiya 200 kg (ru.wikipedia 'Сорбция (станция постановки радиолокационных помех)': pod 200 kg, 4.2 m, diameter 0.3 m - https://www.wikiwand.com/ru/Сорбция_(станция_постановки_радиолокационных_помех))"
+   }
+  },
+  "raaf_ea-18g": {
+   "ALQ-99": {
+    "label": "AN/ALQ-99",
+    "mass_kg": 431.0,
+    "mass_estimated": false,
+    "mass_source": "950 lb = 431 kg: ausairpower.net, C. Kopp, 'Anatomy of the Tacjammer' (the EA-6B keeps the game's 435 kg)"
+   }
+  },
+  "raaf_ea-18g_2026": {
+   "ALQ-249": {
+    "label": "AN/ALQ-249 NGJ-MB",
+    "mass_kg": 544.0,
+    "mass_estimated": false,
+    "label_source": "AN/ALQ-249(V)1 Next Generation Jammer - Mid Band",
+    "mass_source": "1,200 lb = 544 kg ('14 feet, 1,200 pounds'): Raytheon executive interviewed by TWZ - twz.com/air/a-peak-into-the-future-of-offensive-electronic-warfare"
+   }
+  },
+  "raaf_fa-18f": {
+   "Targeting_Pod": {
+    "label": "AN/AAQ-28 LITENING",
+    "mass_kg": 200.0,
+    "mass_estimated": false,
+    "label_source": "the mod's sensor AN/AAQ-28 = LITENING (the USN standard pod of the F/A-18E/F, AN/ASQ-228 ATFLIR, 191 kg, is not what the mod models)",
+    "mass_source": "440 lb = 200 kg: af.mil LITENING fact sheet"
+   }
+  },
+  "usn_fa-18c(n)": {
+   "pod": {
+    "label": "AN/AAS-38A NITE Hawk",
+    "mass_kg": 172.5,
+    "mass_estimated": false,
+    "mass_source": "380.3 lb = 172.5 kg: Forecast International (2001) via Wikipedia 'AN/AAS-38' (AAS-38 154.4 kg, AAS-38B 168.0 kg)"
+   }
+  },
+  "usn_fa-18e": {
+   "Targeting_Pod": {
+    "label": "AN/AAQ-28 LITENING",
+    "mass_kg": 200.0,
+    "mass_estimated": false,
+    "label_source": "the mod's sensor AN/AAQ-28 = LITENING (the USN standard pod of the F/A-18E/F, AN/ASQ-228 ATFLIR, 191 kg, is not what the mod models)",
+    "mass_source": "440 lb = 200 kg: af.mil LITENING fact sheet"
+   }
+  },
+  "usn_fa-18f": {
+   "Targeting_Pod": {
+    "label": "AN/AAQ-28 LITENING",
+    "mass_kg": 200.0,
+    "mass_estimated": false,
+    "label_source": "the mod's sensor AN/AAQ-28 = LITENING (the USN standard pod of the F/A-18E/F, AN/ASQ-228 ATFLIR, 191 kg, is not what the mod models)",
+    "mass_source": "440 lb = 200 kg: af.mil LITENING fact sheet"
+   }
+  },
+  "wp_su-27": {
+   "ECM": {
+    "label": "L005-S Sorbtsiya",
+    "label_source": "no 'L004' jammer in any Russian or foreign source (the mod's name); the Su-27 family wingtip pod is izdeliye L005-S 'Sorbtsiya' (Л005-С «Сорбция»; also L005, L005S, SPS-171/L005): ru.wikipedia 'Сорбция', koi.legion.wplus.net, Jane's via defense-studies.blogspot; Su-30MKK / Su-30MK2: Sorbtsiya pods (KnAAPO / Rosoboronexport specification, APA / Kopp)",
+    "mass_kg": 200.0,
+    "mass_estimated": false,
+    "mass_source": "ru.wikipedia 'Сорбция (станция постановки радиолокационных помех)': pod 200 kg, 4.2 m, diameter 0.3 m - https://www.wikiwand.com/ru/Сорбция_(станция_постановки_радиолокационных_помех)"
+   }
+  },
+  "wp_su-27sm": {
+   "ECM": {
+    "label": "L005-S Sorbtsiya",
+    "label_source": "no 'L004' jammer in any Russian or foreign source (the mod's name); the Su-27 family wingtip pod is izdeliye L005-S 'Sorbtsiya' (Л005-С «Сорбция»; also L005, L005S, SPS-171/L005): ru.wikipedia 'Сорбция', koi.legion.wplus.net, Jane's via defense-studies.blogspot; Su-30MKK / Su-30MK2: Sorbtsiya pods (KnAAPO / Rosoboronexport specification, APA / Kopp)",
+    "mass_kg": 200.0,
+    "mass_estimated": false,
+    "mass_source": "ru.wikipedia 'Сорбция (станция постановки радиолокационных помех)': pod 200 kg, 4.2 m, diameter 0.3 m - https://www.wikiwand.com/ru/Сорбция_(станция_постановки_радиолокационных_помех)"
+   }
+  },
+  "wp_su-30m": {
+   "ECM": {
+    "label": "L005-S Sorbtsiya",
+    "label_source": "no 'L004' jammer in any Russian or foreign source (the mod's name); the Su-27 family wingtip pod is izdeliye L005-S 'Sorbtsiya' (Л005-С «Сорбция»; also L005, L005S, SPS-171/L005): ru.wikipedia 'Сорбция', koi.legion.wplus.net, Jane's via defense-studies.blogspot; Su-30MKK / Su-30MK2: Sorbtsiya pods (KnAAPO / Rosoboronexport specification, APA / Kopp)",
+    "mass_kg": 200.0,
+    "mass_estimated": false,
+    "mass_source": "ru.wikipedia 'Сорбция (станция постановки радиолокационных помех)': pod 200 kg, 4.2 m, diameter 0.3 m - https://www.wikiwand.com/ru/Сорбция_(станция_постановки_радиолокационных_помех)"
+   }
+  },
+  "wp_su-30mkk": {
+   "ECM": {
+    "label": "L005-S Sorbtsiya",
+    "label_source": "no 'L004' jammer in any Russian or foreign source (the mod's name); the Su-27 family wingtip pod is izdeliye L005-S 'Sorbtsiya' (Л005-С «Сорбция»; also L005, L005S, SPS-171/L005): ru.wikipedia 'Сорбция', koi.legion.wplus.net, Jane's via defense-studies.blogspot; Su-30MKK / Su-30MK2: Sorbtsiya pods (KnAAPO / Rosoboronexport specification, APA / Kopp)",
+    "mass_kg": 200.0,
+    "mass_estimated": false,
+    "mass_source": "ru.wikipedia 'Сорбция (станция постановки радиолокационных помех)': pod 200 kg, 4.2 m, diameter 0.3 m - https://www.wikiwand.com/ru/Сорбция_(станция_постановки_радиолокационных_помех)"
+   }
+  },
+  "wp_su-30sm": {
+   "ECM": {
+    "label": "SAP-518SM",
+    "mass_kg": 300.0,
+    "mass_estimated": true,
+    "mass_source": "ESTIMATE - no mass published; sibling L-175V Khibiny-10V (Su-34 wingtip pod) 300 kg, 4950 mm, diameter 350 mm: airbase.ru, militaryrussia.ru, library.voenmeh.ru (after N.V. Toporkov, 'Хибины' - автоматизированный комплекс защиты самолетов), defence.ru",
+    "label_source": "not Sorbtsiya: KS REP-SM complex with SAP 518-SM (Khibiny-U) - RTU 518-PSM active jammer on the right wingtip, RTU 518-LSM1 passive receiver on the left: MIVLGU 2021 paper, section 3.3.2 (https://www.mivlgu.ru/site_arch/nir_nirs/2021-lenshin.pdf); armyinform.com.ua 2022; TWZ (2021 KNIRTI paper); Shephard; Army Recognition 2018",
+    "halves": {
+     "L": {
+      "label": "SAP-518SM receiver (RTU 518-LSM1)",
+      "sensors": [],
+      "icon_sensor_types": [
+       "ESM"
+      ]
+     },
+     "R": {
+      "label": "SAP-518SM jammer (RTU 518-PSM)",
+      "sensors": [
+       4
+      ]
+     }
+    }
+   }
+  },
+  "wp_su-35s": {
+   "ECM": {
+    "label": "L-265M10 Khibiny-M",
+    "mass_kg": 300.0,
+    "mass_estimated": true,
+    "mass_source": "ESTIMATE - no mass published for L-265M10; sibling L-175V Khibiny-10V (Su-34 wingtip pod) 300 kg, 4950 mm, diameter 350 mm: airbase.ru, militaryrussia.ru, library.voenmeh.ru (after N.V. Toporkov, 'Хибины' - автоматизированный комплекс защиты самолетов), defence.ru",
+    "label_source": "the mod's 'L175M'; Su-35S: L-265M10 'Khibiny-M' (KRET at MAKS 2017: L-265M10-02, armyrecognition.com; Jamestown EDM 13.06.2018: L-265 Khibiny-10M for the Su-35S; Wikipedia: L-265M10 on Su-30SM2, Su-34M, Su-35S)"
+   }
+  }
+ }
+}

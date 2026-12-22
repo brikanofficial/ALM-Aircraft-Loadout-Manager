@@ -1,0 +1,16 @@
+TASK_366 - user answers relayed by the lead, 2026-12-06 10:17 (recorded as status user_ai in research/charts by ~/alm366/scripts/norm366.py)
+
+1. Alouette III (naval torpedo stations): "2 torpedoes" (user, 2026-12-06). Resolves the G2 open question "one vs two Mk 46".
+
+2. Draken (Google AI answer pasted by the user; applies to swe_j35f, fin_j35fs and any J 35J sheet):
+   - Outer wing pylons (Balk F5) are the only stations wired for the Rb 27. They also take the Rb 28 (AIM-4C) and Rb 24.
+   - Forward under-fuselage / intake pylons: Rb 28 or Rb 24 only, never the Rb 27.
+   - Centreline / mid-belly: two side-by-side stations for 530 L tanks, or twin Rb 28 / 75 mm rocket pods; never the Rb 27.
+   - J 35J only: two extra under-intake pylons (Balk G) for the Rb 24J.
+   - Standard J 35F load: 2 x Rb 27 on the wings + 2 x Rb 28 forward + 2 x 530 L tanks.
+
+3. Tornado (correction): the 8-bomb StrikeHeavy load is real. An RAF ground crew account (forum) says 1,000 lb bombs were loaded
+   "in 8s on the Tornado, carried on Twin Store Carriers"; a modelling reference says the under-fuselage shoulder pylons have
+   attachment points carrying a bomb solo or on a twin-store adapter. The model's TSC points (W1S15-W1S22) are those twin store
+   carriers: each carries 1 x 1,000 lb-class bomb as stock does; the shoulder attachment points carry 1 solo or 2 on a TSC.
+   Source kind: secondary (forum ground crew account). Stock unchanged.

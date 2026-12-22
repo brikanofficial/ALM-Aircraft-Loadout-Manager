@@ -1,0 +1,24 @@
+tab	row	store	code	confidence	source	reason
+Air-to-air missiles	26	wp_aa-8	IND	Medium	http://militaryrussia.ru/blog/topic-101.html	R-60MK export went to India first from 1986
+Air-to-air missiles	49	usaf_aim-9p-3	TUR	High	https://armstransfers.sipri.org/ArmsTransfer/TransferRegister	SIPRI delivery record AIM-9P3 1983-85
+Air-to-air missiles	49	usaf_aim-9p-3	VEN	High	https://armstransfers.sipri.org/ArmsTransfer/TransferRegister	SIPRI delivery record AIM-9P3 1983-85
+Air-to-air missiles	50	usaf_aim-9p-4	EGY	High	https://armstransfers.sipri.org/ArmsTransfer/TransferRegister	SIPRI: AIM-9P3/P4 delivered 1986-2000
+Air-to-air missiles	50	usaf_aim-9p-4	SAU	High	https://armstransfers.sipri.org/ArmsTransfer/TransferRegister	SIPRI: P-4-only deliveries 1989-91
+Air-to-air missiles	52	usn_aim-9s	TUR	High	https://armstransfers.sipri.org/ArmsTransfer/TransferRegister	SIPRI: AIM-9S delivered 1993-95
+Air-to-air missiles	52	usn_aim-9s	ISR	High	https://armstransfers.sipri.org/ArmsTransfer/TransferRegister	SIPRI: AIM-9S delivered 1993-95
+Air-to-air missiles	52	usn_aim-9s	TWN	High	https://armstransfers.sipri.org/ArmsTransfer/TransferRegister	SIPRI: AIM-9S delivered 1997-2001
+Air-to-air missiles	52	usn_aim-9s	MYS	High	https://armstransfers.sipri.org/ArmsTransfer/TransferRegister	SIPRI: AIM-9S delivered 1997-2001
+Air-to-air missiles	52	usn_aim-9s	SGP	High	https://armstransfers.sipri.org/ArmsTransfer/TransferRegister	SIPRI: AIM-9S delivered 1997-2001
+Air-to-air missiles	52	usn_aim-9s	KOR	High	https://armstransfers.sipri.org/ArmsTransfer/TransferRegister	SIPRI: AIM-9S delivered 1997-2001
+Air-to-air missiles	89	mbda_meteor, eu_meteor	SWE	Medium	https://www.saab.com/newsroom/press-releases/2016/gripen-leads-the-world-with-new-operational-capabilities	First Meteor service entry Gripen C/D July 2016 (Saab press)
+Air-to-surface missiles	12	it_seakiller_2	IRN	Medium	https://en.wikipedia.org/wiki/Sea_Killer_/_Marte	Iran took Sea Killer Mk2 deliveries 1971-72
+Air-to-surface missiles	45	usn_jsm	NOR	High	https://www.regjeringen.no/no/aktuelt/viste-fram-norges-forste-nye-supermissil-jsm-og-markerte-at-alle-52-f-35-kampfly-er-levert/id3098456	Norway first JSM delivery 28 Apr 2025
+Air-to-surface missiles	65	am_as34_2	DEU	High	https://dserver.bundestag.de/btd/16/031/1603169.pdf	Germany operates Kormoran 2, first deliveries 1992
+Air-to-surface missiles	101	tsr_martel_as37	FRA	Medium	https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=595	France received AS.37 from 1970, IOC 1972
+Air-to-surface missiles	120	usa_agm-114r2_hob	GBR	Medium	https://seaforces.org/wpnsys/AIRCRAFT/AGM-114-Hellfire.htm	exported to UK 2017
+Air-to-surface missiles	120	usa_agm-114r2_hob	AUS	Medium	https://seaforces.org/wpnsys/AIRCRAFT/AGM-114-Hellfire.htm	exported to Australia 2021
+Bombs	31	spa_brp-250	ARG	Low	https://argentinaatwar.blogspot.com/2024/10/malvinas-why-didnt-bombs-explode-28.html	Argentina bought BRP-250 in 1978 (blog)
+Torpedoes	20	eu_mu_90_air	ITA	Medium	https://occar.int/our-work/programmes/lwt-mu90-lightweight-torpedo/general-information	MU90 adopter
+Torpedoes	20	eu_mu_90_air	DEU	Medium	https://occar.int/our-work/programmes/lwt-mu90-lightweight-torpedo/general-information	MU90 adopter
+Torpedoes	20	eu_mu_90_air	DNK	Medium	https://www.anao.gov.au/sites/default/files/ANAO_Report_2009-2010_37.pdf	MU90 adopter
+Torpedoes	20	eu_mu_90_air	POL	Medium	https://www.anao.gov.au/sites/default/files/ANAO_Report_2009-2010_37.pdf	MU90 adopter

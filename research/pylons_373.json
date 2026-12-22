@@ -1,0 +1,110 @@
+{
+ "_doc": "TASK_373 (user 2026-12-07: each J-11 variant gets the pylon it actually carried): ALM pylon containers on stations whose model has no pylon for bombs (alm2/pylons.py, counts.Solver; FORMAT.md 3j). types: pylon = single-store container (in-memory copy per store, attachment from the store's top at the lock face: body_top_m below the pylon origin; single_y = MESH_INFO values), combo = pylon + MBD3-U6-68 in one mesh, used where the solver picks `replaces`; container_place = where the pylon origin hangs (station axes, game units; MESH_INFO). Singles: bombs <= max_store_kg (250 mm lugs). Written by ~/alm374/s373/import_pylons.py from final meshes: models/pylons/final_373 (READY.txt, j11_j11a, j11b_old, j11bg_new).",
+ "source": "final meshes: models/pylons/final_373 (READY.txt, j11_j11a, j11b_old, j11bg_new)",
+ "types": {
+  "j11_j11a": {
+   "title": "Su-27SK transition beam + BD3-USK-A-type holder (J-11 / J-11A, final_373)",
+   "pylon": "alm_pyl_j11_w",
+   "combo": "alm_rk_j11_pyl_mbd3",
+   "replaces": "alm_rk_mbd3_u6_68",
+   "container_place": [
+    0.0,
+    0.008924,
+    0.0
+   ],
+   "body_top_m": 0.528,
+   "single_y": {
+    "wp_fab-250": -0.00986,
+    "wp_fab-500": -0.010683
+   },
+   "max_store_kg": 500,
+   "lug_mm": 250,
+   "mass_kg": 65.0,
+   "combo_mass_kg": 213.0
+  },
+  "j11b_old": {
+   "title": "Su-27-type transition beam + BD3-USK-type holder (J-11B / J-11BH, final_373)",
+   "pylon": "alm_pyl_j11b_w",
+   "combo": "alm_rk_j11b_pyl_mbd3",
+   "replaces": "alm_rk_mbd3_u6_68",
+   "container_place": [
+    0.0,
+    0.007559,
+    0.0
+   ],
+   "body_top_m": 0.593,
+   "single_y": {
+    "wp_fab-250": -0.010827,
+    "wp_fab-500": -0.01165
+   },
+   "max_store_kg": 500,
+   "lug_mm": 250,
+   "mass_kg": 65.0,
+   "combo_mass_kg": 213.0
+  },
+  "j11bg_new": {
+   "title": "newer J-16-type universal pylon (J-11BG / J-11BGH, final_373)",
+   "pylon": "alm_pyl_j11b_new_w",
+   "combo": "alm_rk_j11b_new_pyl_mbd3",
+   "replaces": "alm_rk_mbd3_u6_68",
+   "container_place": [
+    0.0,
+    0.007559,
+    0.0
+   ],
+   "body_top_m": 0.343,
+   "single_y": {
+    "wp_fab-250": -0.007107,
+    "wp_fab-500": -0.00793
+   },
+   "max_store_kg": 500,
+   "lug_mm": 250,
+   "mass_kg": 90.0,
+   "combo_mass_kg": 238.0
+  }
+ },
+ "aircraft": {
+  "plaaf_j-11": {
+   "type": "j11_j11a",
+   "stations": [
+    "W1S5",
+    "W1S6"
+   ]
+  },
+  "plaaf_j-11a": {
+   "type": "j11_j11a",
+   "stations": [
+    "W1S5",
+    "W1S6"
+   ]
+  },
+  "plaaf_j-11b": {
+   "type": "j11b_old",
+   "stations": [
+    "W1S5",
+    "W1S6"
+   ]
+  },
+  "plaaf_j-11bh": {
+   "type": "j11b_old",
+   "stations": [
+    "W1S5",
+    "W1S6"
+   ]
+  },
+  "plaaf_j-11bg": {
+   "type": "j11bg_new",
+   "stations": [
+    "W1S5",
+    "W1S6"
+   ]
+  },
+  "plaaf_j-11bgh": {
+   "type": "j11bg_new",
+   "stations": [
+    "W1S5",
+    "W1S6"
+   ]
+  }
+ }
+}

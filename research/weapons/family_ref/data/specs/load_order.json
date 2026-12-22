@@ -1,0 +1,1191 @@
+[
+ [
+  {
+   "position": 1,
+   "id": "3835527459",
+   "enabled": true
+  },
+  {
+   "position": 2,
+   "id": "3813683442",
+   "enabled": true
+  },
+  {
+   "position": 3,
+   "id": "3830126748",
+   "enabled": true
+  },
+  {
+   "position": 4,
+   "id": "3780381242",
+   "enabled": true
+  },
+  {
+   "position": 5,
+   "id": "3816177478",
+   "enabled": true
+  },
+  {
+   "position": 6,
+   "id": "3820312586",
+   "enabled": true
+  },
+  {
+   "position": 7,
+   "id": "3629144864",
+   "enabled": true
+  },
+  {
+   "position": 8,
+   "id": "3839646681",
+   "enabled": true
+  },
+  {
+   "position": 9,
+   "id": "3758777709",
+   "enabled": true
+  },
+  {
+   "position": 10,
+   "id": "3681679632",
+   "enabled": true
+  },
+  {
+   "position": 11,
+   "id": "3434072450",
+   "enabled": true
+  },
+  {
+   "position": 12,
+   "id": "3802137932",
+   "enabled": true
+  },
+  {
+   "position": 13,
+   "id": "3838865841",
+   "enabled": true
+  },
+  {
+   "position": 14,
+   "id": "3497601759",
+   "enabled": true
+  },
+  {
+   "position": 15,
+   "id": "3736147136",
+   "enabled": true
+  },
+  {
+   "position": 16,
+   "id": "3828981782",
+   "enabled": true
+  },
+  {
+   "position": 17,
+   "id": "3593377182",
+   "enabled": true
+  },
+  {
+   "position": 18,
+   "id": "3733719765",
+   "enabled": true
+  },
+  {
+   "position": 19,
+   "id": "3758943352",
+   "enabled": true
+  },
+  {
+   "position": 20,
+   "id": "3567228449",
+   "enabled": true
+  },
+  {
+   "position": 21,
+   "id": "3815632338",
+   "enabled": true
+  },
+  {
+   "position": 22,
+   "id": "3470643173",
+   "enabled": true
+  },
+  {
+   "position": 23,
+   "id": "3773306101",
+   "enabled": true
+  },
+  {
+   "position": 24,
+   "id": "3683648383",
+   "enabled": true
+  },
+  {
+   "position": 25,
+   "id": "3773664666",
+   "enabled": true
+  },
+  {
+   "position": 26,
+   "id": "3812111085",
+   "enabled": true
+  },
+  {
+   "position": 27,
+   "id": "3437105712",
+   "enabled": true
+  },
+  {
+   "position": 28,
+   "id": "3826766635",
+   "enabled": true
+  },
+  {
+   "position": 29,
+   "id": "3826763979",
+   "enabled": true
+  },
+  {
+   "position": 30,
+   "id": "3822969923",
+   "enabled": true
+  },
+  {
+   "position": 31,
+   "id": "3813951818",
+   "enabled": true
+  },
+  {
+   "position": 32,
+   "id": "3371321068",
+   "enabled": true
+  },
+  {
+   "position": 33,
+   "id": "3832310913",
+   "enabled": true
+  },
+  {
+   "position": 34,
+   "id": "3508275114",
+   "enabled": true
+  },
+  {
+   "position": 35,
+   "id": "3410473695",
+   "enabled": true
+  },
+  {
+   "position": 36,
+   "id": "3830016260",
+   "enabled": true
+  },
+  {
+   "position": 37,
+   "id": "Seaplane Water Landing",
+   "enabled": true
+  },
+  {
+   "position": 38,
+   "id": "3785132491",
+   "enabled": true
+  },
+  {
+   "position": 39,
+   "id": "3827859308",
+   "enabled": true
+  },
+  {
+   "position": 40,
+   "id": "3817763359",
+   "enabled": true
+  },
+  {
+   "position": 41,
+   "id": "3817762106",
+   "enabled": true
+  },
+  {
+   "position": 42,
+   "id": "Ground Works",
+   "enabled": true
+  },
+  {
+   "position": 43,
+   "id": "3832832085",
+   "enabled": true
+  },
+  {
+   "position": 44,
+   "id": "3843863472",
+   "enabled": true
+  },
+  {
+   "position": 45,
+   "id": "Air Combat Gunnery and Allocation",
+   "enabled": true
+  },
+  {
+   "position": 46,
+   "id": "3843055220",
+   "enabled": true
+  },
+  {
+   "position": 47,
+   "id": "3774105087",
+   "enabled": true
+  },
+  {
+   "position": 48,
+   "id": "3844882150",
+   "enabled": true
+  },
+  {
+   "position": 49,
+   "id": "3845879803",
+   "enabled": true
+  },
+  {
+   "position": 50,
+   "id": "3845677230",
+   "enabled": true
+  },
+  {
+   "position": 51,
+   "id": "3844644377",
+   "enabled": true
+  },
+  {
+   "position": 52,
+   "id": "3844572609",
+   "enabled": true
+  },
+  {
+   "position": 53,
+   "id": "3850089912",
+   "enabled": true
+  },
+  {
+   "position": 54,
+   "id": "3853562906",
+   "enabled": true
+  },
+  {
+   "position": 55,
+   "id": "3373960386",
+   "enabled": true
+  },
+  {
+   "position": 56,
+   "id": "3854496509",
+   "enabled": true
+  },
+  {
+   "position": 57,
+   "id": "3591820675",
+   "enabled": true
+  },
+  {
+   "position": 58,
+   "id": "3854131005",
+   "enabled": true
+  },
+  {
+   "position": 59,
+   "id": "3851695146",
+   "enabled": true
+  },
+  {
+   "position": 60,
+   "id": "3851056329",
+   "enabled": true
+  },
+  {
+   "position": 61,
+   "id": "3840587254",
+   "enabled": true
+  },
+  {
+   "position": 62,
+   "id": "3813157776",
+   "enabled": true
+  },
+  {
+   "position": 63,
+   "id": "3839698527",
+   "enabled": true
+  },
+  {
+   "position": 64,
+   "id": "3841898039",
+   "enabled": true
+  },
+  {
+   "position": 65,
+   "id": "3843688859",
+   "enabled": true
+  },
+  {
+   "position": 66,
+   "id": "3850058604",
+   "enabled": true
+  },
+  {
+   "position": 67,
+   "id": "3835062590",
+   "enabled": true
+  },
+  {
+   "position": 68,
+   "id": "3846913967",
+   "enabled": true
+  },
+  {
+   "position": 69,
+   "id": "3836992660",
+   "enabled": true
+  },
+  {
+   "position": 70,
+   "id": "3630495619",
+   "enabled": true
+  },
+  {
+   "position": 71,
+   "id": "3764140910",
+   "enabled": true
+  },
+  {
+   "position": 72,
+   "id": "3786522899",
+   "enabled": true
+  },
+  {
+   "position": 73,
+   "id": "3505420313",
+   "enabled": true
+  },
+  {
+   "position": 74,
+   "id": "3737267013",
+   "enabled": true
+  },
+  {
+   "position": 75,
+   "id": "3544262397",
+   "enabled": true
+  },
+  {
+   "position": 76,
+   "id": "3593855954",
+   "enabled": true
+  },
+  {
+   "position": 77,
+   "id": "3842577610",
+   "enabled": true
+  },
+  {
+   "position": 78,
+   "id": "3410241885",
+   "enabled": true
+  },
+  {
+   "position": 79,
+   "id": "3851639421",
+   "enabled": true
+  },
+  {
+   "position": 80,
+   "id": "3684517008",
+   "enabled": true
+  },
+  {
+   "position": 81,
+   "id": "3844974219",
+   "enabled": true
+  },
+  {
+   "position": 82,
+   "id": "3444379330",
+   "enabled": true
+  },
+  {
+   "position": 83,
+   "id": "3725853220",
+   "enabled": true
+  },
+  {
+   "position": 84,
+   "id": "3775128499",
+   "enabled": true
+  },
+  {
+   "position": 85,
+   "id": "3412480633",
+   "enabled": true
+  },
+  {
+   "position": 86,
+   "id": "3411771040",
+   "enabled": true
+  },
+  {
+   "position": 87,
+   "id": "3847479552",
+   "enabled": true
+  },
+  {
+   "position": 88,
+   "id": "3849094699",
+   "enabled": true
+  },
+  {
+   "position": 89,
+   "id": "3817593145",
+   "enabled": true
+  },
+  {
+   "position": 90,
+   "id": "3853685923",
+   "enabled": true
+  },
+  {
+   "position": 91,
+   "id": "3827360064",
+   "enabled": true
+  },
+  {
+   "position": 92,
+   "id": "3826433579",
+   "enabled": true
+  },
+  {
+   "position": 93,
+   "id": "3731208477",
+   "enabled": true
+  },
+  {
+   "position": 94,
+   "id": "3847378537",
+   "enabled": true
+  },
+  {
+   "position": 95,
+   "id": "3784474738",
+   "enabled": true
+  },
+  {
+   "position": 96,
+   "id": "3695809489",
+   "enabled": true
+  },
+  {
+   "position": 97,
+   "id": "3599752717",
+   "enabled": true
+  },
+  {
+   "position": 98,
+   "id": "3776730617",
+   "enabled": true
+  },
+  {
+   "position": 99,
+   "id": "3390330875",
+   "enabled": true
+  },
+  {
+   "position": 100,
+   "id": "3488139470",
+   "enabled": true
+  },
+  {
+   "position": 101,
+   "id": "3642656500",
+   "enabled": true
+  },
+  {
+   "position": 102,
+   "id": "3820759806",
+   "enabled": true
+  },
+  {
+   "position": 103,
+   "id": "3835497237",
+   "enabled": true
+  },
+  {
+   "position": 104,
+   "id": "3789188689",
+   "enabled": true
+  },
+  {
+   "position": 105,
+   "id": "3575847216",
+   "enabled": true
+  },
+  {
+   "position": 106,
+   "id": "3807164392",
+   "enabled": true
+  },
+  {
+   "position": 107,
+   "id": "3854301700",
+   "enabled": true
+  },
+  {
+   "position": 108,
+   "id": "3789208859",
+   "enabled": true
+  },
+  {
+   "position": 109,
+   "id": "3794229790",
+   "enabled": true
+  },
+  {
+   "position": 110,
+   "id": "3843565307",
+   "enabled": true
+  },
+  {
+   "position": 111,
+   "id": "3741662715",
+   "enabled": true
+  },
+  {
+   "position": 112,
+   "id": "3812454152",
+   "enabled": true
+  },
+  {
+   "position": 113,
+   "id": "AI Doctrine Overhaul",
+   "enabled": false
+  },
+  {
+   "position": 114,
+   "id": "Aircraft Loadout Manager",
+   "enabled": false
+  },
+  {
+   "position": 115,
+   "id": "3654230227",
+   "enabled": false
+  },
+  {
+   "position": 116,
+   "id": "3814031928",
+   "enabled": false
+  },
+  {
+   "position": 117,
+   "id": "3847589985",
+   "enabled": false
+  },
+  {
+   "position": 118,
+   "id": "FormationManager",
+   "enabled": false
+  },
+  {
+   "position": 119,
+   "id": "中国海军增强",
+   "enabled": false
+  },
+  {
+   "position": 120,
+   "id": "3768036424",
+   "enabled": false
+  },
+  {
+   "position": 121,
+   "id": "3832220211",
+   "enabled": false
+  }
+ ],
+ [
+  {
+   "position": 1,
+   "id": "3835527459",
+   "enabled": true
+  },
+  {
+   "position": 2,
+   "id": "3839698527",
+   "enabled": true
+  },
+  {
+   "position": 3,
+   "id": "3813683442",
+   "enabled": true
+  },
+  {
+   "position": 4,
+   "id": "3830126748",
+   "enabled": true
+  },
+  {
+   "position": 5,
+   "id": "3780381242",
+   "enabled": true
+  },
+  {
+   "position": 6,
+   "id": "3816177478",
+   "enabled": true
+  },
+  {
+   "position": 7,
+   "id": "3820312586",
+   "enabled": true
+  },
+  {
+   "position": 8,
+   "id": "3629144864",
+   "enabled": true
+  },
+  {
+   "position": 9,
+   "id": "3839646681",
+   "enabled": true
+  },
+  {
+   "position": 10,
+   "id": "3438479626",
+   "enabled": true
+  },
+  {
+   "position": 11,
+   "id": "3758777709",
+   "enabled": true
+  },
+  {
+   "position": 12,
+   "id": "3681679632",
+   "enabled": true
+  },
+  {
+   "position": 13,
+   "id": "3434072450",
+   "enabled": true
+  },
+  {
+   "position": 14,
+   "id": "3802137932",
+   "enabled": true
+  },
+  {
+   "position": 15,
+   "id": "3838865841",
+   "enabled": true
+  },
+  {
+   "position": 16,
+   "id": "3497601759",
+   "enabled": true
+  },
+  {
+   "position": 17,
+   "id": "3736147136",
+   "enabled": true
+  },
+  {
+   "position": 18,
+   "id": "3828981782",
+   "enabled": true
+  },
+  {
+   "position": 19,
+   "id": "3593377182",
+   "enabled": true
+  },
+  {
+   "position": 20,
+   "id": "3733719765",
+   "enabled": true
+  },
+  {
+   "position": 21,
+   "id": "3758943352",
+   "enabled": true
+  },
+  {
+   "position": 22,
+   "id": "3567228449",
+   "enabled": true
+  },
+  {
+   "position": 23,
+   "id": "3815632338",
+   "enabled": true
+  },
+  {
+   "position": 24,
+   "id": "3470643173",
+   "enabled": true
+  },
+  {
+   "position": 25,
+   "id": "3773306101",
+   "enabled": true
+  },
+  {
+   "position": 26,
+   "id": "3683648383",
+   "enabled": true
+  },
+  {
+   "position": 27,
+   "id": "3773664666",
+   "enabled": true
+  },
+  {
+   "position": 28,
+   "id": "3812111085",
+   "enabled": true
+  },
+  {
+   "position": 29,
+   "id": "3437105712",
+   "enabled": true
+  },
+  {
+   "position": 30,
+   "id": "3826766635",
+   "enabled": true
+  },
+  {
+   "position": 31,
+   "id": "3826763979",
+   "enabled": true
+  },
+  {
+   "position": 32,
+   "id": "3822969923",
+   "enabled": true
+  },
+  {
+   "position": 33,
+   "id": "3813951818",
+   "enabled": true
+  },
+  {
+   "position": 34,
+   "id": "3371321068",
+   "enabled": true
+  },
+  {
+   "position": 35,
+   "id": "3832310913",
+   "enabled": true
+  },
+  {
+   "position": 36,
+   "id": "3508275114",
+   "enabled": true
+  },
+  {
+   "position": 37,
+   "id": "3410473695",
+   "enabled": true
+  },
+  {
+   "position": 38,
+   "id": "3830016260",
+   "enabled": true
+  },
+  {
+   "position": 39,
+   "id": "Seaplane Water Landing",
+   "enabled": true
+  },
+  {
+   "position": 40,
+   "id": "3785132491",
+   "enabled": true
+  },
+  {
+   "position": 41,
+   "id": "3827859308",
+   "enabled": true
+  },
+  {
+   "position": 42,
+   "id": "3817763359",
+   "enabled": true
+  },
+  {
+   "position": 43,
+   "id": "3817762106",
+   "enabled": true
+  },
+  {
+   "position": 44,
+   "id": "3813157776",
+   "enabled": true
+  },
+  {
+   "position": 45,
+   "id": "Ground Works",
+   "enabled": true
+  },
+  {
+   "position": 46,
+   "id": "3832832085",
+   "enabled": true
+  },
+  {
+   "position": 47,
+   "id": "AI Doctrine Overhaul",
+   "enabled": true
+  },
+  {
+   "position": 48,
+   "id": "3843863472",
+   "enabled": true
+  },
+  {
+   "position": 49,
+   "id": "Air Combat Gunnery and Allocation",
+   "enabled": true
+  },
+  {
+   "position": 50,
+   "id": "3843055220",
+   "enabled": true
+  },
+  {
+   "position": 51,
+   "id": "3774105087",
+   "enabled": true
+  },
+  {
+   "position": 52,
+   "id": "3844882150",
+   "enabled": true
+  },
+  {
+   "position": 53,
+   "id": "3845879803",
+   "enabled": true
+  },
+  {
+   "position": 54,
+   "id": "3845677230",
+   "enabled": true
+  },
+  {
+   "position": 55,
+   "id": "3844644377",
+   "enabled": true
+  },
+  {
+   "position": 56,
+   "id": "3844572609",
+   "enabled": true
+  },
+  {
+   "position": 57,
+   "id": "Aircraft Loadout Manager",
+   "enabled": true
+  },
+  {
+   "position": 58,
+   "id": "3850089912",
+   "enabled": true
+  },
+  {
+   "position": 59,
+   "id": "3841898039",
+   "enabled": true
+  },
+  {
+   "position": 60,
+   "id": "3843688859",
+   "enabled": true
+  },
+  {
+   "position": 61,
+   "id": "3654230227",
+   "enabled": true
+  },
+  {
+   "position": 62,
+   "id": "3814031928",
+   "enabled": true
+  },
+  {
+   "position": 63,
+   "id": "3850058604",
+   "enabled": true
+  },
+  {
+   "position": 64,
+   "id": "3835062590",
+   "enabled": true
+  },
+  {
+   "position": 65,
+   "id": "3836992660",
+   "enabled": true
+  },
+  {
+   "position": 66,
+   "id": "3630495619",
+   "enabled": true
+  },
+  {
+   "position": 67,
+   "id": "3764140910",
+   "enabled": true
+  },
+  {
+   "position": 68,
+   "id": "3786522899",
+   "enabled": true
+  },
+  {
+   "position": 69,
+   "id": "3505420313",
+   "enabled": true
+  },
+  {
+   "position": 70,
+   "id": "3737267013",
+   "enabled": true
+  },
+  {
+   "position": 71,
+   "id": "3544262397",
+   "enabled": true
+  },
+  {
+   "position": 72,
+   "id": "3593855954",
+   "enabled": true
+  },
+  {
+   "position": 73,
+   "id": "3842577610",
+   "enabled": true
+  },
+  {
+   "position": 74,
+   "id": "3410241885",
+   "enabled": true
+  },
+  {
+   "position": 75,
+   "id": "3851639421",
+   "enabled": true
+  },
+  {
+   "position": 76,
+   "id": "3815584869",
+   "enabled": true
+  },
+  {
+   "position": 77,
+   "id": "3684517008",
+   "enabled": true
+  },
+  {
+   "position": 78,
+   "id": "3844974219",
+   "enabled": true
+  },
+  {
+   "position": 79,
+   "id": "3444379330",
+   "enabled": true
+  },
+  {
+   "position": 80,
+   "id": "3725853220",
+   "enabled": true
+  },
+  {
+   "position": 81,
+   "id": "3775128499",
+   "enabled": true
+  },
+  {
+   "position": 82,
+   "id": "3412480633",
+   "enabled": true
+  },
+  {
+   "position": 83,
+   "id": "3847479552",
+   "enabled": true
+  },
+  {
+   "position": 84,
+   "id": "3849094699",
+   "enabled": true
+  },
+  {
+   "position": 85,
+   "id": "3827360064",
+   "enabled": true
+  },
+  {
+   "position": 86,
+   "id": "3826433579",
+   "enabled": true
+  },
+  {
+   "position": 87,
+   "id": "3817593145",
+   "enabled": true
+  },
+  {
+   "position": 88,
+   "id": "3731208477",
+   "enabled": true
+  },
+  {
+   "position": 89,
+   "id": "3847378537",
+   "enabled": true
+  },
+  {
+   "position": 90,
+   "id": "3784474738",
+   "enabled": true
+  },
+  {
+   "position": 91,
+   "id": "3695809489",
+   "enabled": true
+  },
+  {
+   "position": 92,
+   "id": "3599752717",
+   "enabled": true
+  },
+  {
+   "position": 93,
+   "id": "3776730617",
+   "enabled": true
+  },
+  {
+   "position": 94,
+   "id": "3390330875",
+   "enabled": true
+  },
+  {
+   "position": 95,
+   "id": "3488139470",
+   "enabled": true
+  },
+  {
+   "position": 96,
+   "id": "3642656500",
+   "enabled": true
+  },
+  {
+   "position": 97,
+   "id": "3820759806",
+   "enabled": true
+  },
+  {
+   "position": 98,
+   "id": "3835497237",
+   "enabled": true
+  },
+  {
+   "position": 99,
+   "id": "3789188689",
+   "enabled": true
+  },
+  {
+   "position": 100,
+   "id": "3575847216",
+   "enabled": true
+  },
+  {
+   "position": 101,
+   "id": "3807164392",
+   "enabled": true
+  },
+  {
+   "position": 102,
+   "id": "3789208859",
+   "enabled": true
+  },
+  {
+   "position": 103,
+   "id": "3794229790",
+   "enabled": true
+  },
+  {
+   "position": 104,
+   "id": "3843565307",
+   "enabled": true
+  },
+  {
+   "position": 105,
+   "id": "3741662715",
+   "enabled": true
+  },
+  {
+   "position": 106,
+   "id": "3812454152",
+   "enabled": true
+  },
+  {
+   "position": 107,
+   "id": "3847589985",
+   "enabled": false
+  },
+  {
+   "position": 108,
+   "id": "3846913967",
+   "enabled": false
+  },
+  {
+   "position": 109,
+   "id": "FormationManager",
+   "enabled": false
+  },
+  {
+   "position": 110,
+   "id": "中国海军增强",
+   "enabled": false
+  },
+  {
+   "position": 111,
+   "id": "3768036424",
+   "enabled": false
+  },
+  {
+   "position": 112,
+   "id": "3832220211",
+   "enabled": false
+  },
+  {
+   "position": 113,
+   "id": "3373960386",
+   "enabled": false
+  },
+  {
+   "position": 114,
+   "id": "3411771040",
+   "enabled": false
+  },
+  {
+   "position": 115,
+   "id": "3853685923",
+   "enabled": false
+  },
+  {
+   "position": 116,
+   "id": "3853562906",
+   "enabled": false
+  }
+ ]
+]

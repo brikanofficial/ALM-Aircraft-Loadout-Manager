@@ -1,0 +1,527 @@
+{
+ "SSQ-801": {
+  "first_test_year": 1967,
+  "service_year": 1980,
+  "designation": "SSQ-801"
+ },
+ "SSQ-801B": {
+  "first_test_year": null,
+  "service_year": 1996,
+  "designation": "SSQ-801B"
+ },
+ "SSQ-530": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-530"
+ },
+ "SSQ-536": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-536"
+ },
+ "SSQ-553G": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-553G"
+ },
+ "SSQ-565": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-565"
+ },
+ "SSQ-573": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-573"
+ },
+ "SKF-1": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SKF-1"
+ },
+ "SKF-12": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SKF-12"
+ },
+ "SKF-14": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SKF-14"
+ },
+ "SKF-15": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SKF-15"
+ },
+ "SKF-16": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SKF-16"
+ },
+ "SKF-18": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SKF-18"
+ },
+ "SKF-2": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SKF-2"
+ },
+ "SKF-20": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SKF-20"
+ },
+ "SQ-4": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SQ-4"
+ },
+ "SQ-5": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SQ-5"
+ },
+ "TYPE605SONOBUOYSYSTEM": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "Type 605 sonobuoy system"
+ },
+ "DSTV-4": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "DSTV-4"
+ },
+ "DSTV-7": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "DSTV-7"
+ },
+ "SONOFLASH": {
+  "first_test_year": 2022,
+  "service_year": 2026,
+  "designation": "SonoFlash"
+ },
+ "HQS-12": {
+  "first_test_year": 1981,
+  "service_year": 1982,
+  "designation": "HQS-12"
+ },
+ "HQS-13": {
+  "first_test_year": null,
+  "service_year": 1986,
+  "designation": "HQS-13"
+ },
+ "HQS-15": {
+  "first_test_year": null,
+  "service_year": 2011,
+  "designation": "HQS-15"
+ },
+ "HQS-31": {
+  "first_test_year": null,
+  "service_year": 1973,
+  "designation": "HQS-31"
+ },
+ "HQS-33": {
+  "first_test_year": null,
+  "service_year": 1985,
+  "designation": "HQS-33"
+ },
+ "RGB-16MK": {
+  "first_test_year": null,
+  "service_year": 2016,
+  "designation": "RGB-16MK"
+ },
+ "RGB-41": {
+  "first_test_year": null,
+  "service_year": 2006,
+  "designation": "RGB-41"
+ },
+ "RGB-48": {
+  "first_test_year": null,
+  "service_year": 2006,
+  "designation": "RGB-48"
+ },
+ "MK1C": {
+  "first_test_year": null,
+  "service_year": 1958,
+  "designation": "Mk 1C (Sonics 1C)"
+ },
+ "SSQ-904": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SSQ-904"
+ },
+ "SSQ-906": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SSQ-906"
+ },
+ "SSQ-906G": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SSQ-906G"
+ },
+ "SSQ-908": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SSQ-908"
+ },
+ "SSQ-926": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SSQ-926"
+ },
+ "SSQ-937": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SSQ-937"
+ },
+ "SSQ-954": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SSQ-954"
+ },
+ "SSQ-955": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SSQ-955"
+ },
+ "SSQ-955B": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SSQ-955B"
+ },
+ "SSQ-963A": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SSQ-963A"
+ },
+ "SSQ-963B": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SSQ-963B"
+ },
+ "SSQ-963C": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SSQ-963C"
+ },
+ "SSQ-963D": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "SSQ-963D"
+ },
+ "SSQ-981": {
+  "first_test_year": null,
+  "service_year": 1980,
+  "designation": "SSQ-981"
+ },
+ "SSQ-981A": {
+  "first_test_year": null,
+  "service_year": 1990,
+  "designation": "SSQ-981A"
+ },
+ "SSQ-981B": {
+  "first_test_year": null,
+  "service_year": 1996,
+  "designation": "SSQ-981B"
+ },
+ "SSQ-981BARRA": {
+  "first_test_year": 1967,
+  "service_year": 1980,
+  "designation": "SSQ-981 Barra (UK designation of SSQ-801)"
+ },
+ "SSQ-981E": {
+  "first_test_year": null,
+  "service_year": 2004,
+  "designation": "SSQ-981E"
+ },
+ "CRT-1": {
+  "first_test_year": 1942,
+  "service_year": 1942,
+  "designation": "AN/CRT-1"
+ },
+ "JULIEEXPLOSIVEECHO-RANGINGCHARGES": {
+  "first_test_year": null,
+  "service_year": 1956,
+  "designation": "Julie explosive echo-ranging charges (SUS Mk 61; Mk 15 Mod 12 practice depth charge; Mk 64 practice SUS)"
+ },
+ "SSQ-1": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-1"
+ },
+ "SSQ-101": {
+  "first_test_year": 1997,
+  "service_year": 2001,
+  "designation": "AN/SSQ-101"
+ },
+ "SSQ-125": {
+  "first_test_year": 2010,
+  "service_year": 2015,
+  "designation": "AN/SSQ-125"
+ },
+ "SSQ-15": {
+  "first_test_year": null,
+  "service_year": 1961,
+  "designation": "AN/SSQ-15"
+ },
+ "SSQ-2": {
+  "first_test_year": null,
+  "service_year": 1950,
+  "designation": "AN/SSQ-2"
+ },
+ "SSQ-2/2A/2B": {
+  "first_test_year": null,
+  "service_year": 1950,
+  "designation": "AN/SSQ-2 / 2A / 2B"
+ },
+ "SSQ-20": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-20"
+ },
+ "SSQ-23": {
+  "first_test_year": null,
+  "service_year": 1957,
+  "designation": "AN/SSQ-23"
+ },
+ "SSQ-28": {
+  "first_test_year": null,
+  "service_year": 1960,
+  "designation": "AN/SSQ-28"
+ },
+ "SSQ-36": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-36"
+ },
+ "SSQ-38": {
+  "first_test_year": null,
+  "service_year": 1964,
+  "designation": "AN/SSQ-38"
+ },
+ "SSQ-41": {
+  "first_test_year": null,
+  "service_year": 1965,
+  "designation": "AN/SSQ-41"
+ },
+ "SSQ-41A": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-41A"
+ },
+ "SSQ-41B": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-41B"
+ },
+ "SSQ-47": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-47"
+ },
+ "SSQ-47B": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-47B"
+ },
+ "SSQ-48": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-48"
+ },
+ "SSQ-50": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-50"
+ },
+ "SSQ-53": {
+  "first_test_year": null,
+  "service_year": 1969,
+  "designation": "AN/SSQ-53"
+ },
+ "SSQ-53A": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-53A"
+ },
+ "SSQ-53B": {
+  "first_test_year": 1983,
+  "service_year": 1984,
+  "designation": "AN/SSQ-53B"
+ },
+ "SSQ-53D": {
+  "first_test_year": null,
+  "service_year": 1991,
+  "designation": "AN/SSQ-53D"
+ },
+ "SSQ-53E": {
+  "first_test_year": null,
+  "service_year": 1998,
+  "designation": "AN/SSQ-53E"
+ },
+ "SSQ-53F": {
+  "first_test_year": null,
+  "service_year": 2000,
+  "designation": "AN/SSQ-53F"
+ },
+ "SSQ-53G": {
+  "first_test_year": 2015,
+  "service_year": 2017,
+  "designation": "AN/SSQ-53G"
+ },
+ "SSQ-53H": {
+  "first_test_year": null,
+  "service_year": 2024,
+  "designation": "AN/SSQ-53H"
+ },
+ "SSQ-57": {
+  "first_test_year": 1969,
+  "service_year": null,
+  "designation": "AN/SSQ-57"
+ },
+ "SSQ-62": {
+  "first_test_year": null,
+  "service_year": 1980,
+  "designation": "AN/SSQ-62"
+ },
+ "SSQ-62B": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-62B"
+ },
+ "SSQ-62C": {
+  "first_test_year": null,
+  "service_year": 1995,
+  "designation": "AN/SSQ-62C"
+ },
+ "SSQ-62D": {
+  "first_test_year": null,
+  "service_year": 1997,
+  "designation": "AN/SSQ-62D"
+ },
+ "SSQ-62E": {
+  "first_test_year": null,
+  "service_year": 1999,
+  "designation": "AN/SSQ-62E"
+ },
+ "SSQ-62F": {
+  "first_test_year": 2015,
+  "service_year": 2016,
+  "designation": "AN/SSQ-62F"
+ },
+ "SSQ-62G": {
+  "first_test_year": null,
+  "service_year": 2024,
+  "designation": "AN/SSQ-62G"
+ },
+ "SSQ-75": {
+  "first_test_year": 1981,
+  "service_year": null,
+  "designation": "AN/SSQ-75"
+ },
+ "SSQ-77": {
+  "first_test_year": 1978,
+  "service_year": 1980,
+  "designation": "AN/SSQ-77"
+ },
+ "SSQ-77A": {
+  "first_test_year": null,
+  "service_year": 1981,
+  "designation": "AN/SSQ-77A"
+ },
+ "SSQ-77B": {
+  "first_test_year": null,
+  "service_year": 1990,
+  "designation": "AN/SSQ-77B"
+ },
+ "SSQ-77C": {
+  "first_test_year": null,
+  "service_year": null,
+  "designation": "AN/SSQ-77C"
+ },
+ "MGAB-LZ": {
+  "first_test_year": null,
+  "service_year": 1980,
+  "designation": "MGAB-LZ"
+ },
+ "MGAB-OZ": {
+  "first_test_year": null,
+  "service_year": 1980,
+  "designation": "MGAB-OZ"
+ },
+ "MGAB-SZ": {
+  "first_test_year": null,
+  "service_year": 1980,
+  "designation": "MGAB-SZ"
+ },
+ "RGB-1": {
+  "first_test_year": 1963,
+  "service_year": 1969,
+  "designation": "RGB-1"
+ },
+ "RGB-15": {
+  "first_test_year": null,
+  "service_year": 1980,
+  "designation": "RGB-15"
+ },
+ "RGB-16": {
+  "first_test_year": 1984,
+  "service_year": 1993,
+  "designation": "RGB-16"
+ },
+ "RGB-2": {
+  "first_test_year": null,
+  "service_year": 1969,
+  "designation": "RGB-2"
+ },
+ "RGB-25": {
+  "first_test_year": null,
+  "service_year": 1980,
+  "designation": "RGB-25"
+ },
+ "RGB-26": {
+  "first_test_year": 1985,
+  "service_year": 1993,
+  "designation": "RGB-26"
+ },
+ "RGB-3": {
+  "first_test_year": null,
+  "service_year": 1969,
+  "designation": "RGB-3"
+ },
+ "RGB-36": {
+  "first_test_year": 1985,
+  "service_year": 1993,
+  "designation": "RGB-36"
+ },
+ "RGB-55A": {
+  "first_test_year": null,
+  "service_year": 1980,
+  "designation": "RGB-55A"
+ },
+ "RGB-75": {
+  "first_test_year": null,
+  "service_year": 1980,
+  "designation": "RGB-75"
+ },
+ "RGB-N": {
+  "first_test_year": null,
+  "service_year": 1955,
+  "designation": "RGB-N"
+ },
+ "RGB-NM": {
+  "first_test_year": null,
+  "service_year": 1961,
+  "designation": "RGB-NM"
+ },
+ "RGB-NM-1": {
+  "first_test_year": null,
+  "service_year": 1973,
+  "designation": "RGB-NM-1"
+ }
+}

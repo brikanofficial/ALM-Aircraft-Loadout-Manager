@@ -1,0 +1,2891 @@
+[
+ {
+  "variant": "AH-64E Apache Guardian",
+  "files": [
+   "adf_ah-64e"
+  ],
+  "mods": [
+   "Euromod - Modern Royal Australian Navy Mod"
+  ],
+  "limits_mtow": "10433"
+ },
+ {
+  "variant": "F-104G Starfighter",
+  "files": [
+   "am_f104g",
+   "spa_f104g"
+  ],
+  "mods": [
+   "Italian Navy mod",
+   "Spanish Navy Mod (Cold War)"
+  ],
+  "limits_mtow": "13166"
+ },
+ {
+  "variant": "F-104S / S-ASA Starfighter",
+  "files": [
+   "am_f104s",
+   "am_f104sasa"
+  ],
+  "mods": [
+   "Italian Navy mod"
+  ],
+  "limits_mtow": "14060"
+ },
+ {
+  "variant": "Tornado ADV (F3)",
+  "files": [
+   "am_tornado_adv"
+  ],
+  "mods": [
+   "Italian Navy mod"
+  ],
+  "limits_mtow": "27986"
+ },
+ {
+  "variant": "Tornado IDS / ECR",
+  "files": [
+   "am_tornado_ecr",
+   "am_tornado_ids",
+   "am_tornado_ids_95"
+  ],
+  "mods": [
+   "Italian Navy mod"
+  ],
+  "limits_mtow": "28000"
+ },
+ {
+  "variant": "A-4B Skyhawk (as A-4P/A-4Q)",
+  "files": [
+   "ara_a-4p",
+   "ara_a-4q",
+   "arg_a-4p_new",
+   "arg_a-4q_new"
+  ],
+  "mods": [
+   "Base Game",
+   "Skyhawk Emporium - A-4s \"R\" Us"
+  ],
+  "limits_mtow": "10206"
+ },
+ {
+  "variant": "IAI Dagger (Nesher-derived Mirage 5)",
+  "files": [
+   "ara_dagger"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "13700"
+ },
+ {
+  "variant": "P-3B Orion (Argentina, ex-USN)",
+  "files": [
+   "ara_p-3b"
+  ],
+  "mods": [
+   "Cold war - Argentine Navy (euromod)"
+  ],
+  "limits_mtow": "63394"
+ },
+ {
+  "variant": "EMB-111A (P-95 Bandeirante patrol)",
+  "files": [
+   "ara_p-95"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "7000"
+ },
+ {
+  "variant": "FMA IA-58A Pucara",
+  "files": [
+   "ara_pucara"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "6800"
+ },
+ {
+  "variant": "SH-3D / ASH-3D / S-61 family",
+  "files": [
+   "ara_s-61",
+   "ara_s-61d",
+   "ara_s-61d-4",
+   "irina_sh-3d",
+   "mm_sh-3",
+   "mm_sh-3_91",
+   "spa_sh-3d",
+   "spa_sh-3d_aew",
+   "spa_sh-3dv1"
+  ],
+  "mods": [
+   "Cold war - Argentine Navy (euromod)",
+   "Base Game",
+   "Italian Navy mod",
+   "Spanish Navy Mod (Cold War)",
+   "Spanish Navy Mod (Modern)"
+  ],
+  "limits_mtow": "9752"
+ },
+ {
+  "variant": "S-61T (ARA)",
+  "files": [
+   "ara_s-61t"
+  ],
+  "mods": [
+   "Cold war - Argentine Navy (euromod)"
+  ],
+  "limits_mtow": "9752"
+ },
+ {
+  "variant": "Airbus A330 MRTT",
+  "files": [
+   "aus_a330_mrtt",
+   "br_a330_mrtt",
+   "ca_a330_mrtt",
+   "co_a330_mrtt",
+   "fr_a330_mrtt",
+   "otan_a330_mrtt",
+   "pol_a330_mrtt",
+   "rs_a330_mrtt",
+   "sing_a330_mrtt",
+   "sp_a330_mrtt",
+   "thai_a330_mrtt",
+   "uae_a330_mrtt",
+   "uk_a330_mrtt"
+  ],
+  "mods": [
+   "French Air Force"
+  ],
+  "limits_mtow": "233000"
+ },
+ {
+  "variant": "Eurocopter Tiger HAD / EC-665",
+  "files": [
+   "aus_ec_665_had-e",
+   "bw_ec_665_had-e",
+   "fr_ec_665_had-e",
+   "sp_ec_665_had-e"
+  ],
+  "mods": [
+   "French Helicopter Package"
+  ],
+  "limits_mtow": "6600"
+ },
+ {
+  "variant": "NH90 (NFH/TTH)",
+  "files": [
+   "aus_mrh90_tth",
+   "be_nh90",
+   "de_nh90",
+   "fi_nh90_tth",
+   "fr_nh90",
+   "fr_nh90_tth",
+   "fr_nh90_tth_special_forces",
+   "ger_nh90",
+   "ger_nh90_tth",
+   "gre_nh90_tth",
+   "it_nh90_tth",
+   "ita_sh90",
+   "nl_nh90",
+   "nl_nh90_tth",
+   "sp_nh90_mspt",
+   "sp_nh90_tth"
+  ],
+  "mods": [
+   "French Helicopter Package",
+   "Euromod - Modern German Navy"
+  ],
+  "limits_mtow": "10600"
+ },
+ {
+  "variant": "Airbus A400M Atlas",
+  "files": [
+   "bel_a400m_airdroop-para",
+   "bel_a400m_tankers",
+   "fr_a400m_airdroop-para",
+   "fr_a400m_sf",
+   "fr_a400m_tankers",
+   "ger_a400m_airdroop-para",
+   "ger_a400m_tankers",
+   "ind_a400m_airdroop-para",
+   "ind_a400m_tankers",
+   "kaz_a400m_airdroop-para",
+   "kaz_a400m_tankers",
+   "mal_a400m_airdroop-para",
+   "mal_a400m_tankers",
+   "spa_a400m_airdroop-para",
+   "spa_a400m_tankers",
+   "tur_a400m_airdroop-para",
+   "tur_a400m_tankers",
+   "uk_a400m_airdroop-para",
+   "uk_a400m_tankers"
+  ],
+  "mods": [
+   "French Air Force"
+  ],
+  "limits_mtow": "141000"
+ },
+ {
+  "variant": "Mirage 2000B (two-seat)",
+  "files": [
+   "bre_m2kb",
+   "eaf_m2kbm",
+   "gre_m2kbg"
+  ],
+  "mods": [
+   "French Air Force"
+  ],
+  "limits_mtow": "17000"
+ },
+ {
+  "variant": "Mirage 2000C",
+  "files": [
+   "bre_m2kc_rdi",
+   "fr_m2kc_rdi",
+   "fr_m2kc_rdm"
+  ],
+  "mods": [
+   "French Air Force"
+  ],
+  "limits_mtow": "17000"
+ },
+ {
+  "variant": "English Electric Canberra (B.2/PR.9)",
+  "files": [
+   "ch_canberra",
+   "rn_canberra"
+  ],
+  "mods": [
+   "Euromod - Cold War Armada de Chile",
+   "Base Game"
+  ],
+  "limits_mtow": "25515"
+ },
+ {
+  "variant": "E-3 Sentry (E-3A/D)",
+  "files": [
+   "ch_e3d",
+   "usaf_e-3a"
+  ],
+  "mods": [
+   "Euromod - Modern Armada de Chile",
+   "Base Game"
+  ],
+  "limits_mtow": "151950"
+ },
+ {
+  "variant": "F-16C Block 50/52",
+  "files": [
+   "ch_f-16",
+   "rok_kf16",
+   "usaf_f-16c_blk40"
+  ],
+  "mods": [
+   "Euromod - Modern Armada de Chile",
+   "Euromod-South Korea Navy"
+  ],
+  "limits_mtow": "19187"
+ },
+ {
+  "variant": "F-16A/B (F-16AM MLU airframe)",
+  "files": [
+   "ch_f-16_mlu"
+  ],
+  "mods": [
+   "Euromod - Modern Armada de Chile"
+  ],
+  "limits_mtow": "16875"
+ },
+ {
+  "variant": "F-5E Tiger II",
+  "files": [
+   "ch_f-5e",
+   "rok_f5e",
+   "usaf_f-5e"
+  ],
+  "mods": [
+   "Euromod - Modern Armada de Chile",
+   "Euromod-South Korea Navy",
+   "Base Game"
+  ],
+  "limits_mtow": "11193"
+ },
+ {
+  "variant": "KC-135 Stratotanker",
+  "files": [
+   "ch_kc135"
+  ],
+  "mods": [
+   "Euromod - Modern Armada de Chile"
+  ],
+  "limits_mtow": "146284"
+ },
+ {
+  "variant": "Mirage 5 / 50 family",
+  "files": [
+   "ch_mirage_v_pantera",
+   "ch_mirage_vc",
+   "ch_mirage_vfc"
+  ],
+  "mods": [
+   "Euromod - Cold War Armada de Chile"
+  ],
+  "limits_mtow": "13700"
+ },
+ {
+  "variant": "P-3A Orion",
+  "files": [
+   "ch_p-3a",
+   "spa_p-3a"
+  ],
+  "mods": [
+   "Euromod - Cold War Armada de Chile",
+   "Spanish Navy Mod (Cold War)"
+  ],
+  "limits_mtow": "57833"
+ },
+ {
+  "variant": "P-3ACH (Chile)",
+  "files": [
+   "ch_p-3ach"
+  ],
+  "mods": [
+   "Euromod - Cold War Armada de Chile"
+  ],
+  "limits_mtow": "57833"
+ },
+ {
+  "variant": "SA 319B Alouette III",
+  "files": [
+   "ch_sa-319",
+   "fr_sa-319"
+  ],
+  "mods": [
+   "Euromod - Cold War Armada de Chile",
+   "French Helicopter Package"
+  ],
+  "limits_mtow": "2250"
+ },
+ {
+  "variant": "HU-16B Albatross (SHU-16B)",
+  "files": [
+   "ch_shu_16b_albatros"
+  ],
+  "mods": [
+   "Euromod - Cold War Armada de Chile"
+  ],
+  "limits_mtow": "17010"
+ },
+ {
+  "variant": "MH-60R / MH-60S Seahawk",
+  "files": [
+   "dk_mh-60r",
+   "hn_mh-60r",
+   "ran_mh-60r",
+   "rok_mh60",
+   "usn_mh-60r",
+   "usn_mh-60r_p2",
+   "usn_mh-60s"
+  ],
+  "mods": [
+   "Euromod-Scandinavian Navy",
+   "Hellenic Modern Navy",
+   "Euromod - Modern Royal Australian Navy Mod",
+   "Euromod-South Korea Navy",
+   "US Naval Aviation",
+   "Euromod - Modern US Navy"
+  ],
+  "limits_mtow": "10659"
+ },
+ {
+  "variant": "Mirage 2000E/EM/EAD/P (export single-seat)",
+  "files": [
+   "eaf_m2kem",
+   "fap_m2kdp",
+   "fap_m2kp",
+   "gre_m2keg",
+   "uae_m2k_ead"
+  ],
+  "mods": [
+   "French Air Force"
+  ],
+  "limits_mtow": "17000"
+ },
+ {
+  "variant": "Rafale B",
+  "files": [
+   "exp_rafale_b",
+   "exp_rafale_b_l",
+   "fr_rafale_b",
+   "fr_rafale_b_l",
+   "fr_rafale_b_l_nuclear"
+  ],
+  "mods": [
+   "French Air Force"
+  ],
+  "limits_mtow": "24500"
+ },
+ {
+  "variant": "Rafale C",
+  "files": [
+   "exp_rafale_c",
+   "exp_rafale_c_l",
+   "fr_rafale_c",
+   "fr_rafale_c_l"
+  ],
+  "mods": [
+   "French Air Force"
+  ],
+  "limits_mtow": "24500"
+ },
+ {
+  "variant": "Rafale M",
+  "files": [
+   "exp_rafale_m",
+   "exp_rafale_m_l",
+   "fr_rafale_m",
+   "fr_rafale_m_l",
+   "fr_rafale_m_l_nuclear",
+   "fr_rafale_m_tanker"
+  ],
+  "mods": [
+   "French Air Force"
+  ],
+  "limits_mtow": "24500"
+ },
+ {
+  "variant": "EMB-110 / C-95 Bandeirante",
+  "files": [
+   "fab_c-95"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "5900"
+ },
+ {
+  "variant": "MiG-21bis",
+  "files": [
+   "fi_mig-21bis",
+   "wp_mig-21",
+   "wp_mig-21bis",
+   "wp_mig-21bis_lazur-m",
+   "wp_mig-21bis_lazur-m_82"
+  ],
+  "mods": [
+   "Euromod - Cold war Nordic navy",
+   "Base Game",
+   "More MiGs"
+  ],
+  "limits_mtow": "10400"
+ },
+ {
+  "variant": "MiG-21F-13",
+  "files": [
+   "fi_mig-21f"
+  ],
+  "mods": [
+   "Euromod - Cold war Nordic navy"
+  ],
+  "limits_mtow": "8625"
+ },
+ {
+  "variant": "Saab 35 Draken (J35F)",
+  "files": [
+   "fin_j35fs",
+   "swe_j35f"
+  ],
+  "mods": [
+   "Swedish Armed Forces"
+  ],
+  "limits_mtow": "16000"
+ },
+ {
+  "variant": "SA 313 Alouette II",
+  "files": [
+   "fr_alouette_ii"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "1600"
+ },
+ {
+  "variant": "SA 316 Alouette III",
+  "files": [
+   "fr_alouette_iii"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "2200"
+ },
+ {
+  "variant": "AS350 Ecureuil",
+  "files": [
+   "fr_as-350"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "2250"
+ },
+ {
+  "variant": "AS565SA Panther",
+  "files": [
+   "fr_as-565_sa"
+  ],
+  "mods": [
+   "French Helicopter Package"
+  ],
+  "limits_mtow": "4300"
+ },
+ {
+  "variant": "AS332F Super Puma",
+  "files": [
+   "fr_as_332b",
+   "fr_as_332f",
+   "fr_as_332m"
+  ],
+  "mods": [
+   "French Helicopter Package"
+  ],
+  "limits_mtow": "8599"
+ },
+ {
+  "variant": "AS532UL/AL Cougar (L)",
+  "files": [
+   "fr_as_532c",
+   "fr_as_532l",
+   "fr_as_532sc"
+  ],
+  "mods": [
+   "French Helicopter Package"
+  ],
+  "limits_mtow": "8600"
+ },
+ {
+  "variant": "AS532 Cougar Mk2 (L2)",
+  "files": [
+   "fr_as_532l2"
+  ],
+  "mods": [
+   "French Helicopter Package"
+  ],
+  "limits_mtow": "9350"
+ },
+ {
+  "variant": "H225M / EC725 Caracal",
+  "files": [
+   "fr_ec_725"
+  ],
+  "mods": [
+   "French Helicopter Package"
+  ],
+  "limits_mtow": "11000"
+ },
+ {
+  "variant": "Mirage F1 (C/CE/E/EE/A)",
+  "files": [
+   "fr_f1a",
+   "fr_f1c",
+   "fr_f1e",
+   "spa_f1c",
+   "spa_f1e"
+  ],
+  "mods": [
+   "Base Game",
+   "Spanish Navy Mod (Cold War)"
+  ],
+  "limits_mtow": "16200"
+ },
+ {
+  "variant": "Armed business jet (game-specific, H700)",
+  "files": [
+   "fr_h700"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": ""
+ },
+ {
+  "variant": "Mirage 2000-5 family",
+  "files": [
+   "fr_m2k-5f",
+   "gre_m2k-5_bg",
+   "gre_m2k-5_mk2",
+   "gre_m2k-5_mk2_late",
+   "qeaf_m2k-5dda",
+   "qeaf_m2k-5dda_late",
+   "qeaf_m2k-5eda",
+   "qeaf_m2k-5eda_late",
+   "tw_m2k-5di",
+   "tw_m2k-5ei",
+   "ukr_m2k-5f"
+  ],
+  "mods": [
+   "French Air Force"
+  ],
+  "limits_mtow": "17000"
+ },
+ {
+  "variant": "Mirage 2000D/DAD/RMV (two-seat strike)",
+  "files": [
+   "fr_m2kd",
+   "fr_m2kd_rmv",
+   "uae_m2k_dad"
+  ],
+  "mods": [
+   "French Air Force"
+  ],
+  "limits_mtow": "17000"
+ },
+ {
+  "variant": "Mirage III (generic, French)",
+  "files": [
+   "fr_mirage_iii"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "13700"
+ },
+ {
+  "variant": "MQ-9A Reaper",
+  "files": [
+   "fr_mq-9a"
+  ],
+  "mods": [
+   "French Air Force"
+  ],
+  "limits_mtow": "4763"
+ },
+ {
+  "variant": "SA 321G Super Frelon",
+  "files": [
+   "fr_sa-321",
+   "fr_sa-321g",
+   "fr_sa-321ga"
+  ],
+  "mods": [
+   "French Helicopter Package"
+  ],
+  "limits_mtow": "13000"
+ },
+ {
+  "variant": "SA 342 Gazelle",
+  "files": [
+   "fr_sa_342_gazelle",
+   "fr_sa_342_gazelle_special_forces"
+  ],
+  "mods": [
+   "French Helicopter Package"
+  ],
+  "limits_mtow": "2000"
+ },
+ {
+  "variant": "Super Etendard",
+  "files": [
+   "fr_super_etendard"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "12000"
+ },
+ {
+  "variant": "Lynx HMA.8 / Super Lynx",
+  "files": [
+   "ger_sea_lynx_mk88",
+   "rn_sea_lynx_mk8"
+  ],
+  "mods": [
+   "Euromod - Modern German Navy",
+   "Euromod - Modern British Navy"
+  ],
+  "limits_mtow": "5330"
+ },
+ {
+  "variant": "F-4E Phantom II",
+  "files": [
+   "iaf_f-4e_kurnass",
+   "iriaf_f-4e",
+   "rok_f4e",
+   "usaf_f-4e"
+  ],
+  "mods": [
+   "Base Game",
+   "Euromod-South Korea Navy"
+  ],
+  "limits_mtow": "28030"
+ },
+ {
+  "variant": "Mirage 2000H/TH/I/TI (India)",
+  "files": [
+   "iaf_m2kh",
+   "iaf_m2ki",
+   "iaf_m2kth",
+   "iaf_m2kti"
+  ],
+  "mods": [
+   "French Air Force"
+  ],
+  "limits_mtow": "17000"
+ },
+ {
+  "variant": "MD 500 Lahatut (armed, IAF)",
+  "files": [
+   "iaf_md500"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "1361"
+ },
+ {
+  "variant": "A-4E Skyhawk",
+  "files": [
+   "idf_a-4h",
+   "idn_a-4e",
+   "usn_a-4e"
+  ],
+  "mods": [
+   "Skyhawk Emporium - A-4s \"R\" Us"
+  ],
+  "limits_mtow": "11113"
+ },
+ {
+  "variant": "MD 500 / Hughes 369 series",
+  "files": [
+   "iqaf_md500",
+   "spa_md500"
+  ],
+  "mods": [
+   "Base Game",
+   "Spanish Navy Mod (Cold War)"
+  ],
+  "limits_mtow": "1361"
+ },
+ {
+  "variant": "AH-1J SeaCobra",
+  "files": [
+   "iriaf_ah-1j"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "4536"
+ },
+ {
+  "variant": "F-14A Tomcat",
+  "files": [
+   "iriaf_f-14a",
+   "usn_f-14a"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "33724"
+ },
+ {
+  "variant": "F-4D Phantom II",
+  "files": [
+   "iriaf_f-4d",
+   "usaf_f-4d"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "26980"
+ },
+ {
+  "variant": "Merlin HM.1 / HM.2 (EH101)",
+  "files": [
+   "ita_sh-101a",
+   "rn_merlin_hm1",
+   "rn_merlin_hm2"
+  ],
+  "mods": [
+   "Euromod - Modern Italian Navy",
+   "Euromod - Modern British Navy"
+  ],
+  "limits_mtow": "14600"
+ },
+ {
+  "variant": "Mitsubishi F-1",
+  "files": [
+   "jasdf_f-1"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "13700"
+ },
+ {
+  "variant": "F-35B Lightning II",
+  "files": [
+   "jasdf_f-35b",
+   "ran_f-35b",
+   "ran_f-35b_late",
+   "usmc_f-35b",
+   "usmc_f-35b_blk4"
+  ],
+  "mods": [
+   "Euromod-(Japan)JMSDF Modern navy",
+   "Euromod - Modern Royal Australian Navy Mod",
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "27200"
+ },
+ {
+  "variant": "F-4EJ Phantom II (Japan)",
+  "files": [
+   "jasdf_f-4ej"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "28030"
+ },
+ {
+  "variant": "Mitsubishi T-2",
+  "files": [
+   "jasdf_t-2"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "12800"
+ },
+ {
+  "variant": "MV-22B Osprey",
+  "files": [
+   "jgsdf_mv-22b",
+   "usmc_mv-22b"
+  ],
+  "mods": [
+   "Euromod-(Japan)JMSDF Modern navy",
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "27443"
+ },
+ {
+  "variant": "HSS-2 (JMSDF)",
+  "files": [
+   "jmsdf_hss-2"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "9752"
+ },
+ {
+  "variant": "ShinMaywa PS-1",
+  "files": [
+   "jmsdf_ps-1"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "43000"
+ },
+ {
+  "variant": "SH-60J (Japan)",
+  "files": [
+   "jmsdf_sh-60j"
+  ],
+  "mods": [
+   "Euromod-(Japan)JMSDF Modern navy"
+  ],
+  "limits_mtow": "9926"
+ },
+ {
+  "variant": "SH-60K (Japan)",
+  "files": [
+   "jmsdf_sh-60k"
+  ],
+  "mods": [
+   "Euromod-(Japan)JMSDF Modern navy"
+  ],
+  "limits_mtow": "10600"
+ },
+ {
+  "variant": "ShinMaywa US-1A",
+  "files": [
+   "jmsdf_us-1"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "45000"
+ },
+ {
+  "variant": "Yak-38M1 (game-specific variant)",
+  "files": [
+   "kaloija_yak-38m1"
+  ],
+  "mods": [
+   "Yak-38M1"
+  ],
+  "limits_mtow": "11300"
+ },
+ {
+  "variant": "Agusta-Bell AB 212 ASW",
+  "files": [
+   "mm_ab212",
+   "mm_ab212_91",
+   "spa_ab212",
+   "spa_ab212v1"
+  ],
+  "mods": [
+   "Italian Navy mod",
+   "Spanish Navy Mod (Cold War)",
+   "Spanish Navy Mod (Modern)"
+  ],
+  "limits_mtow": "5085"
+ },
+ {
+  "variant": "Agusta-Bell AB 47J-3",
+  "files": [
+   "mm_ab47j"
+  ],
+  "mods": [
+   "Italian Navy mod"
+  ],
+  "limits_mtow": "1338"
+ },
+ {
+  "variant": "AV-8B Harrier II / II+",
+  "files": [
+   "mm_av-8b_plus",
+   "spa_av-8b",
+   "spa_av-8b_plus",
+   "usmc_av-8b+"
+  ],
+  "mods": [
+   "Italian Navy mod",
+   "Spanish Navy Mod (Modern)",
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "14061"
+ },
+ {
+  "variant": "Breguet Br.1150 Atlantic",
+  "files": [
+   "mm_br1150"
+  ],
+  "mods": [
+   "Italian Navy mod"
+  ],
+  "limits_mtow": "46200"
+ },
+ {
+  "variant": "S-2F/S-2 Tracker (Italian)",
+  "files": [
+   "mm_s-2f_tracker"
+  ],
+  "mods": [
+   "Italian Navy mod"
+  ],
+  "limits_mtow": "11135"
+ },
+ {
+  "variant": "JAS 39A/C Gripen",
+  "files": [
+   "mr_gripen_jas39a",
+   "mr_gripen_jas39c"
+  ],
+  "mods": [
+   "Swedish Armed Forces"
+  ],
+  "limits_mtow": "14000"
+ },
+ {
+  "variant": "JAS 39E Gripen",
+  "files": [
+   "mr_gripen_jas39e"
+  ],
+  "mods": [
+   "Swedish Armed Forces"
+  ],
+  "limits_mtow": "16500"
+ },
+ {
+  "variant": "Saab 37 Viggen (AJ/AJS/JA37)",
+  "files": [
+   "mr_viggen_aj37",
+   "mr_viggen_ajs37",
+   "mr_viggen_ja37"
+  ],
+  "mods": [
+   "Swedish Armed Forces"
+  ],
+  "limits_mtow": "20500"
+ },
+ {
+  "variant": "Hawker P.1154 (never built)",
+  "files": [
+   "ms_p1154"
+  ],
+  "mods": [
+   "P.1154"
+  ],
+  "limits_mtow": ""
+ },
+ {
+  "variant": "MiG-17 / J-5 (Shenyang F-5/J-5 Fresco) / Lim-6",
+  "files": [
+   "pla_f-5",
+   "pla_j-5",
+   "wp_lim-6",
+   "wp_mig-17",
+   "wp_mig-17as",
+   "wp_mig-17f"
+  ],
+  "mods": [
+   "Base Game",
+   "More MiGs"
+  ],
+  "limits_mtow": "6069"
+ },
+ {
+  "variant": "Xian H-6A/D/J",
+  "files": [
+   "pla_h-6a",
+   "pla_h-6d",
+   "plaaf_h-6j"
+  ],
+  "mods": [
+   "Base Game",
+   "PLAAF Aircraft Pack"
+  ],
+  "limits_mtow": "75800"
+ },
+ {
+  "variant": "J-7II / J-7IIIA / J-7III (J-7C)",
+  "files": [
+   "pla_j-7c",
+   "plaaf_j-7ii",
+   "plaaf_j-7iiia"
+  ],
+  "mods": [
+   "Base Game",
+   "PLAAF Aircraft Pack"
+  ],
+  "limits_mtow": "9100"
+ },
+ {
+  "variant": "Nanchang Q-5 / Q-5A",
+  "files": [
+   "pla_q-5",
+   "pla_q-5a"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "11830"
+ },
+ {
+  "variant": "Changhe Z-8",
+  "files": [
+   "pla_z-8",
+   "plan_z-8j"
+  ],
+  "mods": [
+   "Base Game",
+   "PLAN Pack"
+  ],
+  "limits_mtow": "13000"
+ },
+ {
+  "variant": "Xian H-6K / H-6N",
+  "files": [
+   "plaaf_h-6k_early",
+   "plaaf_h-6k_late",
+   "plaaf_h-6n"
+  ],
+  "mods": [
+   "PLAAF Aircraft Pack"
+  ],
+  "limits_mtow": "95000"
+ },
+ {
+  "variant": "J-10A",
+  "files": [
+   "plaaf_j-10a"
+  ],
+  "mods": [
+   "PLAAF Aircraft Pack"
+  ],
+  "limits_mtow": "19277"
+ },
+ {
+  "variant": "J-10C",
+  "files": [
+   "plaaf_j-10c"
+  ],
+  "mods": [
+   "PLAAF Aircraft Pack"
+  ],
+  "limits_mtow": "19277"
+ },
+ {
+  "variant": "J-11 / J-11A",
+  "files": [
+   "plaaf_j-11",
+   "plaaf_j-11a"
+  ],
+  "mods": [
+   "PLAAF Aircraft Pack"
+  ],
+  "limits_mtow": "33000"
+ },
+ {
+  "variant": "J-11B / BG / BH / BGH",
+  "files": [
+   "plaaf_j-11b",
+   "plaaf_j-11bg",
+   "plaaf_j-11bgh",
+   "plaaf_j-11bh"
+  ],
+  "mods": [
+   "PLAAF Aircraft Pack"
+  ],
+  "limits_mtow": "33000"
+ },
+ {
+  "variant": "J-16 / J-16D",
+  "files": [
+   "plaaf_j-16",
+   "plaaf_j-16d"
+  ],
+  "mods": [
+   "PLAAF Aircraft Pack"
+  ],
+  "limits_mtow": "35000"
+ },
+ {
+  "variant": "J-7E / J-7MG",
+  "files": [
+   "plaaf_j-7e"
+  ],
+  "mods": [
+   "PLAAF Aircraft Pack"
+  ],
+  "limits_mtow": "9100"
+ },
+ {
+  "variant": "J-8B / J-8E / J-8F / JZ-8F",
+  "files": [
+   "plaaf_j-8b",
+   "plaaf_j-8e",
+   "plaaf_j-8f",
+   "plaaf_jz-8f"
+  ],
+  "mods": [
+   "PLAAF Aircraft Pack"
+  ],
+  "limits_mtow": "18879"
+ },
+ {
+  "variant": "Shaanxi Y-9 (Y-9FQ)",
+  "files": [
+   "plaaf_kj-500",
+   "plaaf_kj-500a",
+   "plaaf_y-9dz",
+   "plaaf_y-9jz",
+   "plaaf_y-9lg",
+   "plan_y-9fq"
+  ],
+  "mods": [
+   "PLAN Pack"
+  ],
+  "limits_mtow": "65000"
+ },
+ {
+  "variant": "J-15 / J-15T / J-15DT",
+  "files": [
+   "plan_j-15dt",
+   "plan_j-15t"
+  ],
+  "mods": [
+   "PLAN Pack"
+  ],
+  "limits_mtow": "33000"
+ },
+ {
+  "variant": "Shenyang J-35 (FC-31 second prototype figure)",
+  "files": [
+   "plan_j-35"
+  ],
+  "mods": [
+   "PLAN Pack"
+  ],
+  "limits_mtow": "28000"
+ },
+ {
+  "variant": "Ka-27PL / Ka-28",
+  "files": [
+   "plan_ka-28",
+   "plan_ka-31",
+   "wp_ka-27"
+  ],
+  "mods": [
+   "PLAN Pack",
+   "1143.5 Lijepaya"
+  ],
+  "limits_mtow": "12000"
+ },
+ {
+  "variant": "Harbin SH-5",
+  "files": [
+   "plan_sh-5"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "45000"
+ },
+ {
+  "variant": "Shaanxi Y-8 (Y-8FQ)",
+  "files": [
+   "plan_y-8fq"
+  ],
+  "mods": [
+   "PLAN Pack"
+  ],
+  "limits_mtow": "61000"
+ },
+ {
+  "variant": "Changhe Z-18F/FA",
+  "files": [
+   "plan_z-18fa",
+   "plan_z-18ja",
+   "plan_z-18y"
+  ],
+  "mods": [
+   "PLAN Pack"
+  ],
+  "limits_mtow": "13800"
+ },
+ {
+  "variant": "Harbin Z-20 / Z-20F",
+  "files": [
+   "plan_z-20f"
+  ],
+  "mods": [
+   "PLAN Pack"
+  ],
+  "limits_mtow": "10000"
+ },
+ {
+  "variant": "Harbin Z-9C/D/F",
+  "files": [
+   "plan_z-9c",
+   "plan_z-9d",
+   "plan_z-9f",
+   "plan_z-9f_(2020)"
+  ],
+  "mods": [
+   "PLAN Pack"
+  ],
+  "limits_mtow": "4100"
+ },
+ {
+  "variant": "Mi-2URN",
+  "files": [
+   "pol_mi2urn"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "3700"
+ },
+ {
+  "variant": "Apache AH.1 (WAH-64D)",
+  "files": [
+   "raac_ah_mk_1"
+  ],
+  "mods": [
+   "Euromod - Modern British Navy"
+  ],
+  "limits_mtow": "10433"
+ },
+ {
+  "variant": "Lynx AH.7",
+  "files": [
+   "raac_lynx_ah7"
+  ],
+  "mods": [
+   "Euromod - Modern British Navy"
+  ],
+  "limits_mtow": "4763"
+ },
+ {
+  "variant": "AP-3C (RAAF P-3C Update)",
+  "files": [
+   "raaf_ap-3c"
+  ],
+  "mods": [
+   "Euromod - Modern Royal Australian Navy Mod"
+  ],
+  "limits_mtow": "63394"
+ },
+ {
+  "variant": "Boeing E-7A Wedgetail (737 AEW&C)",
+  "files": [
+   "raaf_e-7a"
+  ],
+  "mods": [
+   "Euromod - Modern Royal Australian Navy Mod"
+  ],
+  "limits_mtow": "77564"
+ },
+ {
+  "variant": "EA-18G Growler",
+  "files": [
+   "raaf_ea-18g",
+   "raaf_ea-18g_2026",
+   "rcaf_ef-188b",
+   "usn_ea-18g",
+   "usn_ea-18g_2020"
+  ],
+  "mods": [
+   "Euromod - Modern Royal Australian Navy Mod",
+   "Canadian Armed Forces",
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "29937"
+ },
+ {
+  "variant": "F-111C / C AUP",
+  "files": [
+   "raaf_f-111c",
+   "raaf_f-111c_aup"
+  ],
+  "mods": [
+   "Base Game",
+   "Euromod - Modern Royal Australian Navy Mod"
+  ],
+  "limits_mtow": "51846"
+ },
+ {
+  "variant": "F-35A Lightning II",
+  "files": [
+   "raaf_f-35a",
+   "raaf_f-35a_blk4",
+   "rok_f35a"
+  ],
+  "mods": [
+   "Euromod - Modern Royal Australian Navy Mod",
+   "Euromod-South Korea Navy"
+  ],
+  "limits_mtow": "31800"
+ },
+ {
+  "variant": "F/A-18A-D Hornet",
+  "files": [
+   "raaf_fa-18a",
+   "raaf_fa-18a_2011",
+   "rcaf_cf-18",
+   "spa_f-18a",
+   "spa_f-18m",
+   "usn_fa-18a",
+   "usn_fa-18a+",
+   "usn_fa-18c(n)",
+   "usn_fa-18d"
+  ],
+  "mods": [
+   "Euromod - Modern Royal Australian Navy Mod",
+   "Canadian Armed Forces",
+   "Spanish Navy Mod (Modern)",
+   "Base Game",
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "23537"
+ },
+ {
+  "variant": "F/A-18E/F Super Hornet",
+  "files": [
+   "raaf_fa-18f",
+   "usn_fa-18e",
+   "usn_fa-18e_blk3",
+   "usn_fa-18f",
+   "usn_fa-18f_blk3",
+   "usn_fa-18f_blk3c"
+  ],
+  "mods": [
+   "Euromod - Modern Royal Australian Navy Mod",
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "29937"
+ },
+ {
+  "variant": "GAF N22B Nomad / Searchmaster B",
+  "files": [
+   "raaf_n22",
+   "raaf_searchmaster_b"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "3855"
+ },
+ {
+  "variant": "P-8A Poseidon",
+  "files": [
+   "raaf_p8",
+   "rnzaf_p8",
+   "usn_p-8a"
+  ],
+  "mods": [
+   "Euromod - Modern Royal Australian Navy Mod",
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "85820"
+ },
+ {
+  "variant": "GAF N24 / Searchmaster L",
+  "files": [
+   "raaf_searchmaster_l"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "4175"
+ },
+ {
+  "variant": "Harrier GR.1/GR.3",
+  "files": [
+   "raf_gr1",
+   "raf_gr3"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "11431"
+ },
+ {
+  "variant": "Westland Scout AH.1",
+  "files": [
+   "raf_scout_ah1"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "2405"
+ },
+ {
+  "variant": "Handley Page Victor B.2",
+  "files": [
+   "raf_victor",
+   "raf_victor_k2"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "101150"
+ },
+ {
+  "variant": "Avro Vulcan B.2",
+  "files": [
+   "raf_vulcan"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "92534"
+ },
+ {
+  "variant": "A-4F Skyhawk",
+  "files": [
+   "ran_a-4au_new",
+   "ran_a-4g",
+   "ran_a-4g_new",
+   "rnzaf_a-4_kahu",
+   "rnzaf_a-4gk",
+   "rnzaf_a-4k",
+   "usn_a-4f"
+  ],
+  "mods": [
+   "Skyhawk Emporium - A-4s \"R\" Us",
+   "Base Game"
+  ],
+  "limits_mtow": "11113"
+ },
+ {
+  "variant": "S-70B-2 Seahawk (RAN)",
+  "files": [
+   "ran_s-70b-2_seahawk"
+  ],
+  "mods": [
+   "Euromod - Modern Royal Australian Navy Mod"
+  ],
+  "limits_mtow": "9926"
+ },
+ {
+  "variant": "Lynx HAS.3 / Sea Lynx Mk.20A / SH-14",
+  "files": [
+   "ran_sea_lynx_3",
+   "rn_sea_lynx_has3",
+   "rnn_sh-14a",
+   "rnn_sh-14b",
+   "rnn_sh-14c"
+  ],
+  "mods": [
+   "Euromod - Modern Royal Australian Navy Mod",
+   "Euromod - Modern British Navy",
+   "Euromod-Dutch Navy"
+  ],
+  "limits_mtow": "4763"
+ },
+ {
+  "variant": "Sea King HAS.5/HAS.6",
+  "files": [
+   "ran_seakingmk50ab",
+   "rn_sea_king_has5",
+   "rn_sea_king_has6",
+   "rn_sea_king_hc4"
+  ],
+  "mods": [
+   "Euromod - Modern Royal Australian Navy Mod",
+   "Base Game",
+   "Euromod - Modern British Navy"
+  ],
+  "limits_mtow": "9707"
+ },
+ {
+  "variant": "UH-60M Black Hawk",
+  "files": [
+   "ran_uh-60m",
+   "rok_uh60"
+  ],
+  "mods": [
+   "Euromod - Modern Royal Australian Navy Mod",
+   "Euromod-South Korea Navy"
+  ],
+  "limits_mtow": "9979"
+ },
+ {
+  "variant": "CH-124 Sea King (RCAF)",
+  "files": [
+   "rcaf_ch-124",
+   "rcaf_ch-124a"
+  ],
+  "mods": [
+   "Canadian Armed Forces"
+  ],
+  "limits_mtow": "9525"
+ },
+ {
+  "variant": "Canadair CL-28/CP-107 Argus",
+  "files": [
+   "rcaf_cp-107_mk1",
+   "rcaf_cp-107_mk1_early",
+   "rcaf_cp-107_mk1_late",
+   "rcaf_cp-107_mk2",
+   "rcaf_cp-107_mk2_early",
+   "rcaf_cp-107_mk2_late"
+  ],
+  "mods": [
+   "Canadian Armed Forces"
+  ],
+  "limits_mtow": "67132"
+ },
+ {
+  "variant": "CP-140 Aurora / EP-140B",
+  "files": [
+   "rcaf_cp-140_early",
+   "rcaf_cp-140_late",
+   "rcaf_cp-140a",
+   "rcaf_ep-140b"
+  ],
+  "mods": [
+   "Canadian Armed Forces"
+  ],
+  "limits_mtow": "63394"
+ },
+ {
+  "variant": "Sea Harrier FRS.1",
+  "files": [
+   "rn_frs1"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "11884"
+ },
+ {
+  "variant": "Lynx HAS.2",
+  "files": [
+   "rn_lynx_has2"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "4536"
+ },
+ {
+  "variant": "Nimrod MR1/MR2",
+  "files": [
+   "rn_nimrod_mr1",
+   "rn_nimrod_mr2"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "87090"
+ },
+ {
+  "variant": "Westland Wasp HAS.1 / AH-12A",
+  "files": [
+   "rn_wasp_has1",
+   "rnn_ah-12a"
+  ],
+  "mods": [
+   "Base Game",
+   "Euromod-Dutch Navy"
+  ],
+  "limits_mtow": "2495"
+ },
+ {
+  "variant": "Westland Wessex HAS.3 / HU.5",
+  "files": [
+   "rn_wessex_has1",
+   "rn_wessex_has3",
+   "rn_wessex_hu5"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "6123"
+ },
+ {
+  "variant": "F-15K Slam Eagle",
+  "files": [
+   "rok_f15k"
+  ],
+  "mods": [
+   "Euromod-South Korea Navy"
+  ],
+  "limits_mtow": "36741"
+ },
+ {
+  "variant": "KAI FA-50",
+  "files": [
+   "rok_fa50"
+  ],
+  "mods": [
+   "Euromod-South Korea Navy"
+  ],
+  "limits_mtow": "12300"
+ },
+ {
+  "variant": "KAI KF-21 Boramae (Block I)",
+  "files": [
+   "rok_kf21"
+  ],
+  "mods": [
+   "Euromod-South Korea Navy"
+  ],
+  "limits_mtow": "25600"
+ },
+ {
+  "variant": "KAI KUH-1 Surion",
+  "files": [
+   "rok_kuh1"
+  ],
+  "mods": [
+   "Euromod-South Korea Navy"
+  ],
+  "limits_mtow": "8709"
+ },
+ {
+  "variant": "Super Lynx Mk99/Mk99A (ROKN)",
+  "files": [
+   "rok_mk99",
+   "rok_mk99_a"
+  ],
+  "mods": [
+   "Euromod-South Korea Navy"
+  ],
+  "limits_mtow": "5330"
+ },
+ {
+  "variant": "P-3C Orion",
+  "files": [
+   "rok_p-3c",
+   "usn_ep-3e",
+   "usn_ep-3e_late",
+   "usn_p-3c"
+  ],
+  "mods": [
+   "Euromod-South Korea Navy",
+   "US Naval Aviation",
+   "Base Game"
+  ],
+  "limits_mtow": "63394"
+ },
+ {
+  "variant": "Beriev Be-12 / Be-12N",
+  "files": [
+   "sov_be12",
+   "sov_be12n"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "29450"
+ },
+ {
+  "variant": "Ilyushin Il-102 (two prototypes)",
+  "files": [
+   "sov_il102"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": ""
+ },
+ {
+  "variant": "Il-28 / Il-28T",
+  "files": [
+   "sov_il28",
+   "sov_il28reb",
+   "sov_il28t"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "21200"
+ },
+ {
+  "variant": "Myasishchev M-4 Bison",
+  "files": [
+   "sov_m4"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "181000"
+ },
+ {
+  "variant": "Mi-24D",
+  "files": [
+   "sov_mi24d"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "12000"
+ },
+ {
+  "variant": "Mi-26 Halo",
+  "files": [
+   "sov_mi26"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "56000"
+ },
+ {
+  "variant": "Mi-6 Hook",
+  "files": [
+   "sov_mi6"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "42500"
+ },
+ {
+  "variant": "Mi-8TV (Hip-E)",
+  "files": [
+   "sov_mi8tv"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "12000"
+ },
+ {
+  "variant": "Tu-22 (Blinder-A/B)",
+  "files": [
+   "sov_tu22b"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "85000"
+ },
+ {
+  "variant": "Tu-22K/KD (Blinder-B)",
+  "files": [
+   "sov_tu22kd",
+   "sov_tu22pd",
+   "sov_tu22rd"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "92000"
+ },
+ {
+  "variant": "Yak-28P / PP",
+  "files": [
+   "sov_yak28p",
+   "sov_yak28pp"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "20000"
+ },
+ {
+  "variant": "AH-1G HueyCobra",
+  "files": [
+   "spa_ah-1g"
+  ],
+  "mods": [
+   "Spanish Navy Mod (Cold War)"
+  ],
+  "limits_mtow": "4309"
+ },
+ {
+  "variant": "AV-8A / AV-8C / AV-8S Matador (Harrier Mk 50/55)",
+  "files": [
+   "spa_av-8a",
+   "usmc_av-8a"
+  ],
+  "mods": [
+   "Spanish Navy Mod (Cold War)",
+   "Base Game"
+  ],
+  "limits_mtow": "11431"
+ },
+ {
+  "variant": "Eurofighter Typhoon (Tranche 1, C.16)",
+  "files": [
+   "spa_ef2000"
+  ],
+  "mods": [
+   "Spanish Navy Mod (Modern)"
+  ],
+  "limits_mtow": "23500"
+ },
+ {
+  "variant": "F-4C Phantom II",
+  "files": [
+   "spa_f-4c"
+  ],
+  "mods": [
+   "Spanish Navy Mod (Cold War)"
+  ],
+  "limits_mtow": "27073"
+ },
+ {
+  "variant": "Mirage IIIE / IIIEE",
+  "files": [
+   "spa_mirage_iii"
+  ],
+  "mods": [
+   "Spanish Navy Mod (Cold War)"
+  ],
+  "limits_mtow": "13700"
+ },
+ {
+  "variant": "S-55B (H-19)",
+  "files": [
+   "spa_s-55"
+  ],
+  "mods": [
+   "Spanish Navy Mod (Cold War)"
+  ],
+  "limits_mtow": "3266"
+ },
+ {
+  "variant": "SH-60B Seahawk (LAMPS III)",
+  "files": [
+   "spa_sh-60b",
+   "spa_sh-60b_block1",
+   "spa_sh-60bv1",
+   "spa_sh-60bv1_block1",
+   "usn_sh-60b",
+   "usn_sh-60b_late"
+  ],
+  "mods": [
+   "Spanish Navy Mod (Modern)",
+   "US Naval Aviation",
+   "Euromod - Modern US Navy"
+  ],
+  "limits_mtow": "9926"
+ },
+ {
+  "variant": "Saab 32 Lansen (A32A/J32B/J32E)",
+  "files": [
+   "swe_a32a",
+   "swe_j32b",
+   "swe_j32e"
+  ],
+  "mods": [
+   "Swedish Armed Forces"
+  ],
+  "limits_mtow": "13600"
+ },
+ {
+  "variant": "Saab J29F Tunnan",
+  "files": [
+   "swe_j29f"
+  ],
+  "mods": [
+   "Swedish Armed Forces"
+  ],
+  "limits_mtow": "8375"
+ },
+ {
+  "variant": "Mirage 2000-9 family",
+  "files": [
+   "uae_m2k-9",
+   "uae_m2k-9_dad"
+  ],
+  "mods": [
+   "French Air Force"
+  ],
+  "limits_mtow": "17000"
+ },
+ {
+  "variant": "Mirage 2000RAD (recon)",
+  "files": [
+   "uae_m2k_rad"
+  ],
+  "mods": [
+   "French Air Force"
+  ],
+  "limits_mtow": "17000"
+ },
+ {
+  "variant": "B-52D Stratofortress",
+  "files": [
+   "usaf_b-52d"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "204117"
+ },
+ {
+  "variant": "B-52G Stratofortress",
+  "files": [
+   "usaf_b-52g"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "221353"
+ },
+ {
+  "variant": "C-130 Hercules (H-class)",
+  "files": [
+   "usaf_c-130",
+   "usmc_kc-130t"
+  ],
+  "mods": [
+   "Base Game",
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "70307"
+ },
+ {
+  "variant": "C-141B Starlifter",
+  "files": [
+   "usaf_c-141b"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "146555"
+ },
+ {
+  "variant": "F-15A Eagle",
+  "files": [
+   "usaf_f-15a"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "30844"
+ },
+ {
+  "variant": "F-15C Eagle",
+  "files": [
+   "usaf_f-15c"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "30844"
+ },
+ {
+  "variant": "F-5A Freedom Fighter",
+  "files": [
+   "usaf_f-5a"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "9379"
+ },
+ {
+  "variant": "HH-3E Jolly Green Giant",
+  "files": [
+   "usaf_hh-3"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "10000"
+ },
+ {
+  "variant": "KC-10A Extender",
+  "files": [
+   "usaf_kc-10"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "267620"
+ },
+ {
+  "variant": "SR-71A Blackbird",
+  "files": [
+   "usaf_sr-71a"
+  ],
+  "mods": [
+   "Lockheed SR-71A Blackbird"
+  ],
+  "limits_mtow": "78018"
+ },
+ {
+  "variant": "AH-1T SeaCobra",
+  "files": [
+   "usmc_ah-1t"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "6350"
+ },
+ {
+  "variant": "AH-1W SuperCobra",
+  "files": [
+   "usmc_ah-1w",
+   "usmc_ah-1w_late"
+  ],
+  "mods": [
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "6690"
+ },
+ {
+  "variant": "CH-46 Sea Knight (D/E)",
+  "files": [
+   "usmc_ch-46e",
+   "usn_ch-46",
+   "usn_ch-46d"
+  ],
+  "mods": [
+   "US Naval Aviation",
+   "Base Game"
+  ],
+  "limits_mtow": "11022"
+ },
+ {
+  "variant": "CH-53D Sea Stallion",
+  "files": [
+   "usmc_ch-53d"
+  ],
+  "mods": [
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "19051"
+ },
+ {
+  "variant": "KC-130J Hercules II",
+  "files": [
+   "usmc_kc-130j"
+  ],
+  "mods": [
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "74389"
+ },
+ {
+  "variant": "UH-1Y Venom",
+  "files": [
+   "usmc_uh-1y"
+  ],
+  "mods": [
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "8391"
+ },
+ {
+  "variant": "A-3B Skywarrior",
+  "files": [
+   "usn_a-3b",
+   "usn_eka-3b",
+   "usn_ka-3b",
+   "usn_ra-3b"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "37195"
+ },
+ {
+  "variant": "A-6E Intruder",
+  "files": [
+   "usn_a-6e"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "27397"
+ },
+ {
+  "variant": "A-7E Corsair II",
+  "files": [
+   "usn_a-7e"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "19050"
+ },
+ {
+  "variant": "EA-6B Prowler",
+  "files": [
+   "usn_ea-6b"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "27896"
+ },
+ {
+  "variant": "S-3A/S-3B Viking",
+  "files": [
+   "usn_es-3a",
+   "usn_s-3a",
+   "usn_s-3b"
+  ],
+  "mods": [
+   "US Naval Aviation",
+   "Base Game",
+   "Albert's S-3B"
+  ],
+  "limits_mtow": "23830"
+ },
+ {
+  "variant": "F-14B Tomcat",
+  "files": [
+   "usn_f-14b"
+  ],
+  "mods": [
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "33724"
+ },
+ {
+  "variant": "F-35C Lightning II",
+  "files": [
+   "usn_f-35c",
+   "usn_f-35c_blk4"
+  ],
+  "mods": [
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "31800"
+ },
+ {
+  "variant": "F-4J Phantom II",
+  "files": [
+   "usn_f-4j"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "28030"
+ },
+ {
+  "variant": "SH-60F / HH-60H",
+  "files": [
+   "usn_hh-60h",
+   "usn_sh-60f"
+  ],
+  "mods": [
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "9926"
+ },
+ {
+  "variant": "P-2H Neptune",
+  "files": [
+   "usn_p-2h"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "36240"
+ },
+ {
+  "variant": "QH-50C/D DASH",
+  "files": [
+   "usn_qh-50c",
+   "usn_qh-50d"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": ""
+ },
+ {
+  "variant": "RA-5C Vigilante",
+  "files": [
+   "usn_ra-5c"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "36287"
+ },
+ {
+  "variant": "S-2E Tracker",
+  "files": [
+   "usn_s-2e"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "11135"
+ },
+ {
+  "variant": "SH-2F Seasprite",
+  "files": [
+   "usn_sh-2f"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "6123"
+ },
+ {
+  "variant": "SH-3H Sea King",
+  "files": [
+   "usn_sh-3h"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "9752"
+ },
+ {
+  "variant": "V-19A (game/mod-specific VTOL)",
+  "files": [
+   "usn_v-19a"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": ""
+ },
+ {
+  "variant": "Il-38",
+  "files": [
+   "wp_il-38"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "63500"
+ },
+ {
+  "variant": "Ka-25PL Hormone",
+  "files": [
+   "wp_ka-25",
+   "wp_ka-25ts"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "7500"
+ },
+ {
+  "variant": "Ka-29",
+  "files": [
+   "wp_ka-29"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "12600"
+ },
+ {
+  "variant": "Mi-14PL",
+  "files": [
+   "wp_mi-14"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "14000"
+ },
+ {
+  "variant": "MiG-21MF / SM / PFM",
+  "files": [
+   "wp_mig-21mf",
+   "wp_mig-21pfm",
+   "wp_mig-21sm"
+  ],
+  "mods": [
+   "More MiGs"
+  ],
+  "limits_mtow": "9800"
+ },
+ {
+  "variant": "MiG-23M / MF / MS / A (first-generation Flogger)",
+  "files": [
+   "wp_mig-23a",
+   "wp_mig-23m",
+   "wp_mig-23mf",
+   "wp_mig-23ms"
+  ],
+  "mods": [
+   "More MiGs"
+  ],
+  "limits_mtow": "18000"
+ },
+ {
+  "variant": "MiG-23ML / MLA",
+  "files": [
+   "wp_mig-23ml",
+   "wp_mig-23mla"
+  ],
+  "mods": [
+   "More MiGs"
+  ],
+  "limits_mtow": "17800"
+ },
+ {
+  "variant": "MiG-23MLD",
+  "files": [
+   "wp_mig-23mld"
+  ],
+  "mods": [
+   "More MiGs"
+  ],
+  "limits_mtow": "17800"
+ },
+ {
+  "variant": "MiG-25PU / RB / BM",
+  "files": [
+   "wp_mig-25bm",
+   "wp_mig-25pu",
+   "wp_mig-25rb"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "41200"
+ },
+ {
+  "variant": "MiG-25P / PD",
+  "files": [
+   "wp_mig-25p",
+   "wp_mig-25pd"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "41200"
+ },
+ {
+  "variant": "MiG-27",
+  "files": [
+   "wp_mig-27"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "20300"
+ },
+ {
+  "variant": "MiG-28 (fictional; F-5E figure by user decision 2026-12-02)",
+  "files": [
+   "wp_mig-28"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "11193"
+ },
+ {
+  "variant": "Su-27 P-42 record aircraft",
+  "files": [
+   "wp_p-42",
+   "wp_p-42_rldn"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": ""
+ },
+ {
+  "variant": "Su-15TM",
+  "files": [
+   "wp_su-15"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "18000"
+ },
+ {
+  "variant": "Su-24 (initial)",
+  "files": [
+   "wp_su-24a"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "39700"
+ },
+ {
+  "variant": "Su-24MK / KM",
+  "files": [
+   "wp_su-24km"
+  ],
+  "mods": [
+   "Ulyanovsk"
+  ],
+  "limits_mtow": "43755"
+ },
+ {
+  "variant": "Su-24M",
+  "files": [
+   "wp_su-24m"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "39700"
+ },
+ {
+  "variant": "Su-27 / Su-27P / Su-27SK",
+  "files": [
+   "wp_su-27"
+  ],
+  "mods": [
+   "Sukhoi Su-27"
+  ],
+  "limits_mtow": "33000"
+ },
+ {
+  "variant": "Su-33 / Su-27K",
+  "files": [
+   "wp_su-27k",
+   "wp_su-33",
+   "yns_su-33"
+  ],
+  "mods": [
+   "1143.5 Lijepaya",
+   "1143.5 Kuznetsov"
+  ],
+  "limits_mtow": "33000"
+ },
+ {
+  "variant": "Su-27KUB / KU / KM (naval two-seat/proposal)",
+  "files": [
+   "wp_su-27km",
+   "wp_su-27ku",
+   "wp_su-27kub"
+  ],
+  "mods": [
+   "Ulyanovsk",
+   "1143.5 Lijepaya"
+  ],
+  "limits_mtow": "33000"
+ },
+ {
+  "variant": "Su-27SM",
+  "files": [
+   "wp_su-27sm"
+  ],
+  "mods": [
+   "Sukhoi Su-27"
+  ],
+  "limits_mtow": "33000"
+ },
+ {
+  "variant": "Su-30 (Su-27PU) / Su-30M",
+  "files": [
+   "wp_su-30m"
+  ],
+  "mods": [
+   "Sukhoi Su-27"
+  ],
+  "limits_mtow": "34500"
+ },
+ {
+  "variant": "Su-30MKK",
+  "files": [
+   "wp_su-30mkk"
+  ],
+  "mods": [
+   "Sukhoi Su-27"
+  ],
+  "limits_mtow": "38000"
+ },
+ {
+  "variant": "Su-30SM",
+  "files": [
+   "wp_su-30sm"
+  ],
+  "mods": [
+   "Sukhoi Su-27"
+  ],
+  "limits_mtow": "38800"
+ },
+ {
+  "variant": "Su-35S",
+  "files": [
+   "wp_su-35s"
+  ],
+  "mods": [
+   "Sukhoi Su-27"
+  ],
+  "limits_mtow": "34500"
+ },
+ {
+  "variant": "Su-47 Berkut (naval K version fictional)",
+  "files": [
+   "wp_su-47k"
+  ],
+  "mods": [
+   "Su-47K"
+  ],
+  "limits_mtow": "26500"
+ },
+ {
+  "variant": "Ko-45 Taifun (game-specific)",
+  "files": [
+   "wp_taifun",
+   "wp_taifun_ew"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": ""
+ },
+ {
+  "variant": "Tu-142M",
+  "files": [
+   "wp_tu-142m"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "185000"
+ },
+ {
+  "variant": "Tu-16 / Tu-16K",
+  "files": [
+   "wp_tu-16",
+   "wp_tu-16k",
+   "wp_tu-16p"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "75800"
+ },
+ {
+  "variant": "Tu-22M2",
+  "files": [
+   "wp_tu-22m2"
+  ],
+  "mods": [
+   "More MiGs"
+  ],
+  "limits_mtow": "122000"
+ },
+ {
+  "variant": "Tu-95 (Bear, RT/MS)",
+  "files": [
+   "wp_tu-95rt"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "188000"
+ },
+ {
+  "variant": "Yak-38 / Yak-38M Forger",
+  "files": [
+   "wp_yak-38"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "11300"
+ },
+ {
+  "variant": "Boeing 707",
+  "files": [
+   "ara_b-707",
+   "civ_707"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "Cessna 340",
+  "files": [
+   "civ_c340"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "McDonnell Douglas DC-10",
+  "files": [
+   "civ_dc-10"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "E100 (civil)",
+  "files": [
+   "civ_e100"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "Hawker 700",
+  "files": [
+   "civ_h700"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "Il-18",
+  "files": [
+   "civ_il-18"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "Il-62",
+  "files": [
+   "civ_il-62"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "Tu-154",
+  "files": [
+   "civ_tu-154"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "Beechcraft V35 Bonanza",
+  "files": [
+   "civ_v35"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "Camcopter S-100",
+  "files": [
+   "fr_camcopters"
+  ],
+  "mods": [
+   "French Helicopter Package"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "VSR700",
+  "files": [
+   "fr_vsr700"
+  ],
+  "mods": [
+   "French Helicopter Package"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "KJ-600",
+  "files": [
+   "plan_kj-600"
+  ],
+  "mods": [
+   "PLAN Pack"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "Mi-4ME",
+  "files": [
+   "pol_mi4me"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "Short SC.7 Skyvan",
+  "files": [
+   "raf_sc-7"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "Mi-4A",
+  "files": [
+   "sov_mi4a"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "Mi-4M",
+  "files": [
+   "sov_mi4m"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "Mi-4PS",
+  "files": [
+   "sov_mi4ps"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "MiG-19S",
+  "files": [
+   "sov_mig19s"
+  ],
+  "mods": [
+   "Warsaw Pact Air Power"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "VC-137C",
+  "files": [
+   "usaf_vc-137c"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "E-2C Hawkeye",
+  "files": [
+   "usn_e-2c"
+  ],
+  "mods": [
+   "Base Game"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "E-2D Advanced Hawkeye",
+  "files": [
+   "usn_e-2d"
+  ],
+  "mods": [
+   "US Naval Aviation"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ },
+ {
+  "variant": "Yak-44",
+  "files": [
+   "wp_yak-44"
+  ],
+  "mods": [
+   "1143.5 Lijepaya"
+  ],
+  "limits_mtow": "",
+  "extra": true
+ }
+]

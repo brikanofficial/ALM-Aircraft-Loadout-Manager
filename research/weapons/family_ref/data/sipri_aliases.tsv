@@ -1,0 +1,80 @@
+family	regex on Weapon designation
+9M114	^9M114(?![0-9])
+AGM-114	^AGM-114(?![0-9])
+AGM-12	^AGM-12(?![0-9])
+AGM-142	^Popeye$
+AGM-154	^AGM-154(?![0-9])
+AGM-158	^AGM-158(?![0-9])
+AGM-45	^AGM-45(?![0-9])
+AGM-65	^AGM-65(?![0-9])
+AGM-78	^AGM-78(?![0-9])
+AGM-84	^AGM-84(?![0-9])
+AGM-88	^AGM-88(?![0-9])
+AIM-120	^AIM-120(?![0-9])
+AIM-132	^ASRAAM$
+AIM-26	^AIM-26(?![0-9])
+AIM-4	^AIM-4(?![0-9])
+AIM-54	^AIM-54(?![0-9])
+AIM-7	^AIM-7(?![0-9])
+AIM-9	^AIM-9(?![0-9])
+AM-39	^AM-39(?![0-9])
+APR-2	^APR-2$
+A.244	^A244$
+Aspide	^Aspide$
+AVQ-23	^AVQ-23(?![0-9])
+Brimstone	^Brimstone(?:-2)?$
+CLDP	^CLDP$
+Derby	^Derby$
+F17	^F17$
+Firestreak	^Firestreak$
+GBU-15	^GBU-15(?![0-9])
+GBU-39	^GBU-39(?![0-9])
+GBU-53	^GBU-53(?![0-9])
+IRIS-T	^IRIS-T$
+JSM	^JSM$
+KAB-500	^KAB-500/1500$
+KAB-1500	^KAB-500/1500$
+KEPD-350	^Taurus KEPD-350$
+Kh-23	^Kh-23(?![0-9])
+Kh-25	^Kh-25(?![0-9])
+Kh-29	^Kh-29(?![0-9])
+Kh-31	^Kh-31(?![0-9])
+Kh-35	^Kh-35(?![0-9])
+Kh-58	^Kh-58(?![0-9])
+Kh-59	^Kh-59(?![0-9])
+KS-1	^KS-1 Sopka$
+L3	^L3$
+Litening	^Litening
+LS-6	^LS-6(?![0-9])
+Marte	^Marte-
+MK 43	^Mk-43$
+MK 44	^Mk-44$
+MK 46	^Mk-46(?![0-9])
+MK 54	^Mk-54(?![0-9])
+MU90	^MU-90(?![0-9])
+Penguin	^Penguin-
+PL-12	^PL-12$
+PL-15	^PL-15(?![0-9])
+PL-2	^PL-2$
+PL-5	^PL-5(?![0-9])
+Python 3	^Python-3$
+Python 4	^Python-4$
+R-23	^R-23$
+R-24	^R-24$
+R-27	^R-27(?![0-9])
+R-3	^K-13(?![0-9])
+R-40	^R-40$
+R-60	^R-60$
+R-73	^R-73$
+R-77	^R-77$
+R.530	^R-530$
+R.550	^R-550(?![0-9])
+Red Top	^Red Top$
+Sea Eagle	^Sea Eagle$
+Sea Skua	^Sea Skua$
+Shafrir 2	^Shafrir-2$
+Skyflash	^Skyflash$
+Stingray	^Sting Ray$
+Super 530F	^Super-530F$
+Torped 45	^Torped-45$
+YJ-9	^YJ-9(?![0-9])

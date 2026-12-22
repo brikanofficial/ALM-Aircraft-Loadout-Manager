@@ -1,0 +1,1560 @@
+{
+ "_doc": "ALM 3.7.12 (2026-12-08): loading charts of the three aircraft added from the Dec 2026 Workshop updates (US Naval Aviation v.136 AH-1Z; Warsaw Pact Air Power Tu-4 / Tu-4KS). Same schema as G1-G3 (charts.py). Bay rows are recorded only. 3.7.13: entry field `withdrawn` (research-backed removal from the Custom offer) and bay rows flagged bay_layout with a `layout` {rack, positions: [[x, y, z] m station-local, fill order]}.",
+ "usmc_ah-1z": {
+  "airframe": "AH-1Z Viper",
+  "operator": "USMC",
+  "same_as": null,
+  "station_map": {
+   "W1S6": "Station 1, left wingtip",
+   "W1S1": "Station 2, left outboard (universal)",
+   "W1S3": "Station 3, left inboard (universal)",
+   "W1S4": "Station 4, right inboard (universal)",
+   "W1S2": "Station 5, right outboard (universal)",
+   "W1S7": "Station 6, right wingtip"
+  },
+  "searched": [
+   "NAVAIR AH-1Z product page (opened)",
+   "Bell AH-1Z pilot guide 2003 (aviatorsdatabase PDF, opened)",
+   "Wikipedia Bell AH-1Z Viper",
+   "Bell AH-1Z product page / spec",
+   "Bell H-1 general capabilities (Future Forces Forum 2026)",
+   "NAVAIR APKWS, Defense Media Network 2012",
+   "The War Zone 2016 (no TOW)",
+   "The Aviationist 2020 (Sidearm)"
+  ],
+  "summary": "Six stations: four universal wing stations (Hellfire x4 on M299, LAU-61 19-tube or LAU-68 7-tube 2.75 in pods, APKWS, 77 gal tanks on stations 2-5) and two wingtip AIM-9 stations (Sidearm shown 2019). JAGM IOC 2022 (no game store). Not TOW-capable (TWZ). Zuni: AH-1W only in the sources.",
+  "stations": {
+   "W1S1": {
+    "cleared": [
+     {
+      "store": "AGM-114 Hellfire (4-round M299)",
+      "family": "agm-114",
+      "kind": "missile",
+      "count": 4,
+      "rack": "M299 launcher",
+      "mass_each_kg": 49,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Bell_AH-1Z_Viper",
+      "language": "en",
+      "quote": "AGM-114 Hellfire air-to-surface missiles - Up to 16 missiles mounted in four 4-round M299 missile launchers, two on each wing",
+      "translation": "",
+      "note": "NAVAIR: 6 wing stores (4 universal, 16 PGM's); Bell pilot guide 2003: M299, sixteen Hellfire",
+      "source_kind": "primary"
+     },
+     {
+      "store": "LAU-61 19-tube 2.75 in launcher (game: LAU-3/A, stock)",
+      "family": "usn_lau-3a",
+      "kind": "rocket_pod",
+      "count": 1,
+      "rack": "wing station",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z (Bell pilot guide)",
+      "status": "sourced",
+      "source": "https://www.aviatorsdatabase.com/wp-content/uploads/2013/07/Bell-AH-1Z.pdf",
+      "language": "en",
+      "quote": "Either the LAU-68 (7 tube) or the LAU-61 (19 tube) launchers can be loaded onto any of the four universal wing store stations.",
+      "translation": "",
+      "note": "stock store usn_lau-3a stands in for the LAU-61 (19 tubes)",
+      "source_kind": "primary"
+     },
+     {
+      "store": "LAU-68 7-tube 2.75 in launcher",
+      "family": "usn_lau-68",
+      "kind": "rocket_pod",
+      "count": 1,
+      "rack": "wing station",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z (Bell pilot guide)",
+      "status": "sourced",
+      "source": "https://www.aviatorsdatabase.com/wp-content/uploads/2013/07/Bell-AH-1Z.pdf",
+      "language": "en",
+      "quote": "Either the LAU-68 (7 tube) or the LAU-61 (19 tube) launchers can be loaded onto any of the four universal wing store stations.",
+      "translation": "",
+      "note": "base-game store usn_lau-68; Wikipedia: LAU-68C/A (7 shot)",
+      "source_kind": "primary",
+      "flags": [
+       "pod_family"
+      ]
+     },
+     {
+      "store": "APKWS II in a 19-tube launcher (game: usn_lau-3a_apkws, RAN mod)",
+      "family": "usn_lau-3a_apkws",
+      "kind": "rocket_pod",
+      "count": 1,
+      "rack": "wing station",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Bell_AH-1Z_Viper",
+      "language": "en",
+      "quote": "2.75 in (70 mm) Hydra 70 (unguided) or APKWS II (guided) rockets (Mounted in LAU-68C/A (7 shot) or LAU-61D/A (19 shot) launchers; up to 76 unguided or 38 guided rockets total)",
+      "translation": "",
+      "note": "Bell AH-1Z spec: '14 70mm Rockets (unguided or APKWS)'; Bell H-1 capabilities: '28 APKWS'; APKWS II IOC 27 Mar 2012 (USMC, PMA-242) - the AH-1Z's own first APKWS date was not found, 2012 used",
+      "source_kind": "primary",
+      "cleared_from": 2012,
+      "flags": [
+       "pod_family"
+      ]
+     }
+    ],
+    "heaviest": null,
+    "limits": "universal wing station: M299 (4 Hellfire / JAGM), LAU-61 or LAU-68, 77 gal (or 100 gal) auxiliary tank"
+   },
+   "W1S2": {
+    "cleared": [
+     {
+      "store": "AGM-114 Hellfire (4-round M299)",
+      "family": "agm-114",
+      "kind": "missile",
+      "count": 4,
+      "rack": "M299 launcher",
+      "mass_each_kg": 49,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Bell_AH-1Z_Viper",
+      "language": "en",
+      "quote": "AGM-114 Hellfire air-to-surface missiles - Up to 16 missiles mounted in four 4-round M299 missile launchers, two on each wing",
+      "translation": "",
+      "note": "NAVAIR: 6 wing stores (4 universal, 16 PGM's); Bell pilot guide 2003: M299, sixteen Hellfire",
+      "source_kind": "primary"
+     },
+     {
+      "store": "LAU-61 19-tube 2.75 in launcher (game: LAU-3/A, stock)",
+      "family": "usn_lau-3a",
+      "kind": "rocket_pod",
+      "count": 1,
+      "rack": "wing station",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z (Bell pilot guide)",
+      "status": "sourced",
+      "source": "https://www.aviatorsdatabase.com/wp-content/uploads/2013/07/Bell-AH-1Z.pdf",
+      "language": "en",
+      "quote": "Either the LAU-68 (7 tube) or the LAU-61 (19 tube) launchers can be loaded onto any of the four universal wing store stations.",
+      "translation": "",
+      "note": "stock store usn_lau-3a stands in for the LAU-61 (19 tubes)",
+      "source_kind": "primary"
+     },
+     {
+      "store": "LAU-68 7-tube 2.75 in launcher",
+      "family": "usn_lau-68",
+      "kind": "rocket_pod",
+      "count": 1,
+      "rack": "wing station",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z (Bell pilot guide)",
+      "status": "sourced",
+      "source": "https://www.aviatorsdatabase.com/wp-content/uploads/2013/07/Bell-AH-1Z.pdf",
+      "language": "en",
+      "quote": "Either the LAU-68 (7 tube) or the LAU-61 (19 tube) launchers can be loaded onto any of the four universal wing store stations.",
+      "translation": "",
+      "note": "base-game store usn_lau-68; Wikipedia: LAU-68C/A (7 shot)",
+      "source_kind": "primary",
+      "flags": [
+       "pod_family"
+      ]
+     },
+     {
+      "store": "APKWS II in a 19-tube launcher (game: usn_lau-3a_apkws, RAN mod)",
+      "family": "usn_lau-3a_apkws",
+      "kind": "rocket_pod",
+      "count": 1,
+      "rack": "wing station",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Bell_AH-1Z_Viper",
+      "language": "en",
+      "quote": "2.75 in (70 mm) Hydra 70 (unguided) or APKWS II (guided) rockets (Mounted in LAU-68C/A (7 shot) or LAU-61D/A (19 shot) launchers; up to 76 unguided or 38 guided rockets total)",
+      "translation": "",
+      "note": "Bell AH-1Z spec: '14 70mm Rockets (unguided or APKWS)'; Bell H-1 capabilities: '28 APKWS'; APKWS II IOC 27 Mar 2012 (USMC, PMA-242) - the AH-1Z's own first APKWS date was not found, 2012 used",
+      "source_kind": "primary",
+      "cleared_from": 2012,
+      "flags": [
+       "pod_family"
+      ]
+     }
+    ],
+    "heaviest": null,
+    "limits": "universal wing station: M299 (4 Hellfire / JAGM), LAU-61 or LAU-68, 77 gal (or 100 gal) auxiliary tank"
+   },
+   "W1S3": {
+    "cleared": [
+     {
+      "store": "AGM-114 Hellfire (4-round M299)",
+      "family": "agm-114",
+      "kind": "missile",
+      "count": 4,
+      "rack": "M299 launcher",
+      "mass_each_kg": 49,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Bell_AH-1Z_Viper",
+      "language": "en",
+      "quote": "AGM-114 Hellfire air-to-surface missiles - Up to 16 missiles mounted in four 4-round M299 missile launchers, two on each wing",
+      "translation": "",
+      "note": "NAVAIR: 6 wing stores (4 universal, 16 PGM's); Bell pilot guide 2003: M299, sixteen Hellfire",
+      "source_kind": "primary"
+     },
+     {
+      "store": "LAU-61 19-tube 2.75 in launcher (game: LAU-3/A, stock)",
+      "family": "usn_lau-3a",
+      "kind": "rocket_pod",
+      "count": 1,
+      "rack": "wing station",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z (Bell pilot guide)",
+      "status": "sourced",
+      "source": "https://www.aviatorsdatabase.com/wp-content/uploads/2013/07/Bell-AH-1Z.pdf",
+      "language": "en",
+      "quote": "Either the LAU-68 (7 tube) or the LAU-61 (19 tube) launchers can be loaded onto any of the four universal wing store stations.",
+      "translation": "",
+      "note": "stock store usn_lau-3a stands in for the LAU-61 (19 tubes)",
+      "source_kind": "primary"
+     },
+     {
+      "store": "LAU-68 7-tube 2.75 in launcher",
+      "family": "usn_lau-68",
+      "kind": "rocket_pod",
+      "count": 1,
+      "rack": "wing station",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z (Bell pilot guide)",
+      "status": "sourced",
+      "source": "https://www.aviatorsdatabase.com/wp-content/uploads/2013/07/Bell-AH-1Z.pdf",
+      "language": "en",
+      "quote": "Either the LAU-68 (7 tube) or the LAU-61 (19 tube) launchers can be loaded onto any of the four universal wing store stations.",
+      "translation": "",
+      "note": "base-game store usn_lau-68; Wikipedia: LAU-68C/A (7 shot)",
+      "source_kind": "primary",
+      "flags": [
+       "pod_family"
+      ]
+     },
+     {
+      "store": "APKWS II in a 19-tube launcher (game: usn_lau-3a_apkws, RAN mod)",
+      "family": "usn_lau-3a_apkws",
+      "kind": "rocket_pod",
+      "count": 1,
+      "rack": "wing station",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Bell_AH-1Z_Viper",
+      "language": "en",
+      "quote": "2.75 in (70 mm) Hydra 70 (unguided) or APKWS II (guided) rockets (Mounted in LAU-68C/A (7 shot) or LAU-61D/A (19 shot) launchers; up to 76 unguided or 38 guided rockets total)",
+      "translation": "",
+      "note": "Bell AH-1Z spec: '14 70mm Rockets (unguided or APKWS)'; Bell H-1 capabilities: '28 APKWS'; APKWS II IOC 27 Mar 2012 (USMC, PMA-242) - the AH-1Z's own first APKWS date was not found, 2012 used",
+      "source_kind": "primary",
+      "cleared_from": 2012,
+      "flags": [
+       "pod_family"
+      ]
+     }
+    ],
+    "heaviest": null,
+    "limits": "universal wing station: M299 (4 Hellfire / JAGM), LAU-61 or LAU-68, 77 gal (or 100 gal) auxiliary tank"
+   },
+   "W1S4": {
+    "cleared": [
+     {
+      "store": "AGM-114 Hellfire (4-round M299)",
+      "family": "agm-114",
+      "kind": "missile",
+      "count": 4,
+      "rack": "M299 launcher",
+      "mass_each_kg": 49,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Bell_AH-1Z_Viper",
+      "language": "en",
+      "quote": "AGM-114 Hellfire air-to-surface missiles - Up to 16 missiles mounted in four 4-round M299 missile launchers, two on each wing",
+      "translation": "",
+      "note": "NAVAIR: 6 wing stores (4 universal, 16 PGM's); Bell pilot guide 2003: M299, sixteen Hellfire",
+      "source_kind": "primary"
+     },
+     {
+      "store": "LAU-61 19-tube 2.75 in launcher (game: LAU-3/A, stock)",
+      "family": "usn_lau-3a",
+      "kind": "rocket_pod",
+      "count": 1,
+      "rack": "wing station",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z (Bell pilot guide)",
+      "status": "sourced",
+      "source": "https://www.aviatorsdatabase.com/wp-content/uploads/2013/07/Bell-AH-1Z.pdf",
+      "language": "en",
+      "quote": "Either the LAU-68 (7 tube) or the LAU-61 (19 tube) launchers can be loaded onto any of the four universal wing store stations.",
+      "translation": "",
+      "note": "stock store usn_lau-3a stands in for the LAU-61 (19 tubes)",
+      "source_kind": "primary"
+     },
+     {
+      "store": "LAU-68 7-tube 2.75 in launcher",
+      "family": "usn_lau-68",
+      "kind": "rocket_pod",
+      "count": 1,
+      "rack": "wing station",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z (Bell pilot guide)",
+      "status": "sourced",
+      "source": "https://www.aviatorsdatabase.com/wp-content/uploads/2013/07/Bell-AH-1Z.pdf",
+      "language": "en",
+      "quote": "Either the LAU-68 (7 tube) or the LAU-61 (19 tube) launchers can be loaded onto any of the four universal wing store stations.",
+      "translation": "",
+      "note": "base-game store usn_lau-68; Wikipedia: LAU-68C/A (7 shot)",
+      "source_kind": "primary",
+      "flags": [
+       "pod_family"
+      ]
+     },
+     {
+      "store": "APKWS II in a 19-tube launcher (game: usn_lau-3a_apkws, RAN mod)",
+      "family": "usn_lau-3a_apkws",
+      "kind": "rocket_pod",
+      "count": 1,
+      "rack": "wing station",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Bell_AH-1Z_Viper",
+      "language": "en",
+      "quote": "2.75 in (70 mm) Hydra 70 (unguided) or APKWS II (guided) rockets (Mounted in LAU-68C/A (7 shot) or LAU-61D/A (19 shot) launchers; up to 76 unguided or 38 guided rockets total)",
+      "translation": "",
+      "note": "Bell AH-1Z spec: '14 70mm Rockets (unguided or APKWS)'; Bell H-1 capabilities: '28 APKWS'; APKWS II IOC 27 Mar 2012 (USMC, PMA-242) - the AH-1Z's own first APKWS date was not found, 2012 used",
+      "source_kind": "primary",
+      "cleared_from": 2012,
+      "flags": [
+       "pod_family"
+      ]
+     }
+    ],
+    "heaviest": null,
+    "limits": "universal wing station: M299 (4 Hellfire / JAGM), LAU-61 or LAU-68, 77 gal (or 100 gal) auxiliary tank"
+   },
+   "W1S6": {
+    "cleared": [
+     {
+      "store": "AIM-9 Sidewinder (LAU-7)",
+      "family": "aim-9",
+      "kind": "missile",
+      "count": 1,
+      "rack": "LAU-7 wingtip rail",
+      "mass_each_kg": 86,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Bell_AH-1Z_Viper",
+      "language": "en",
+      "quote": "AIM-9 Sidewinder air-to-air missiles - one mounted on each wing tip station (two total)",
+      "translation": "",
+      "note": "Bell spec: 'Two sidewinder air-to-air missiles'; TWZ 2016: AH-1Z tip rails with an AIM-9M captive training round",
+      "source_kind": "primary"
+     },
+     {
+      "store": "AGM-122 Sidearm (LAU-7)",
+      "family": "agm-122",
+      "kind": "missile",
+      "count": 1,
+      "rack": "LAU-7 wingtip rail",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z (MCAS Miramar 2019, inert rounds)",
+      "status": "sourced",
+      "source": "https://theaviationist.com/2020/03/16/a-viper-with-sidewinders-a-unique-look-at-the-ah-1zs-retired-air-to-air-capability",
+      "language": "en",
+      "quote": "It's a possible configuration. We don't train with them commonly, mostly for loading practice, but it is a capability we have",
+      "translation": "",
+      "note": "the Sidearm inventory was used up and retired, not replaced (same article)",
+      "source_kind": "primary"
+     }
+    ],
+    "heaviest": null,
+    "limits": "wingtip LAU-7: one AIM-9 (or AGM-122)"
+   },
+   "W1S7": {
+    "cleared": [
+     {
+      "store": "AIM-9 Sidewinder (LAU-7)",
+      "family": "aim-9",
+      "kind": "missile",
+      "count": 1,
+      "rack": "LAU-7 wingtip rail",
+      "mass_each_kg": 86,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Bell_AH-1Z_Viper",
+      "language": "en",
+      "quote": "AIM-9 Sidewinder air-to-air missiles - one mounted on each wing tip station (two total)",
+      "translation": "",
+      "note": "Bell spec: 'Two sidewinder air-to-air missiles'; TWZ 2016: AH-1Z tip rails with an AIM-9M captive training round",
+      "source_kind": "primary"
+     },
+     {
+      "store": "AGM-122 Sidearm (LAU-7)",
+      "family": "agm-122",
+      "kind": "missile",
+      "count": 1,
+      "rack": "LAU-7 wingtip rail",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USMC AH-1Z (MCAS Miramar 2019, inert rounds)",
+      "status": "sourced",
+      "source": "https://theaviationist.com/2020/03/16/a-viper-with-sidewinders-a-unique-look-at-the-ah-1zs-retired-air-to-air-capability",
+      "language": "en",
+      "quote": "It's a possible configuration. We don't train with them commonly, mostly for loading practice, but it is a capability we have",
+      "translation": "",
+      "note": "the Sidearm inventory was used up and retired, not replaced (same article)",
+      "source_kind": "primary"
+     }
+    ],
+    "heaviest": null,
+    "limits": "wingtip LAU-7: one AIM-9 (or AGM-122)"
+   }
+  },
+  "withdrawn": [
+   {
+    "family": "bgm-71",
+    "stations": [],
+    "status": "sourced",
+    "source": "https://www.twz.com/5629/whomp-over-the-desert-floor-in-an-ah-1z-attack-helicopter",
+    "why": "the AH-1Z cannot fire TOW",
+    "quote": "One weapon that the AH-1Z cannot employ that the AH-1W could is the TOW missile",
+    "note": "user decision 2026-12-08: remove TOW from the AH-1Z's Custom offer; the mod's AntiArmor2 stock loadout still loads it"
+   }
+  ]
+ },
+ "sov_tu4": {
+  "airframe": "Tu-4",
+  "operator": "USSR",
+  "same_as": null,
+  "station_map": {
+   "W1S1": "forward bomb bay",
+   "W1S2": "aft bomb bay"
+  },
+  "searched": [
+   "ru.wikipedia Tu-4 (bomb armament section)",
+   "airwar.ru Tu-4",
+   "nuclearcompanion.com Tu-4 table (Gordon & Komissarov; 1953 Tu-4 technical description)",
+   "opoccuu.com Tu-4",
+   "FAS Tu-4"
+  ],
+  "summary": "Two bays. Early mixed racks: 12/12 FAB-250, 6/6 FAB-500, 4/4 FAB-1000 / FAB-1500, 2/2 FAB-3000. Standard racks (from c/n 225701): up to 24 FAB-250M46 or 12+ FAB-500M46 per bay, FAB-50/100 48, FAB-5000/6000 on BD5-50. Normal 6 t, max ~12 t. Bay rows are recorded only (ALM bay counts come from the stock bay groups). 3.7.13: researched bay layouts (flag bay_layout): FAB-250 x24 per bay on KD3-547 + SD3-248, FAB-1500 x4 and FAB-3000 x2 per bay on KD4-248; KD4-546A (mixed set) carries FAB-250 / FAB-500 / FAB-1000, KD4-248 FAB-1000 / FAB-1500 / FAB-3000.",
+  "stations": {
+   "W1S1": {
+    "cleared": [
+     {
+      "store": "FAB-250M43 / M46 (mixed racks)",
+      "family": "fab-250",
+      "kind": "bomb",
+      "count": 12,
+      "rack": "KD4-546A / KD3-246A",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR (VVS DA, AV-MF)",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 2 | KD4-546A | FAB-250M46 | 24 (12/12) | 6,000",
+      "translation": "",
+      "note": "Gordon & Komissarov citing 'Airplane Tu-4 Technical description, Book one' (MoD USSR 1953); per bay",
+      "source_kind": "primary"
+     },
+     {
+      "store": "FAB-250M46 (standard racks, from c/n 225701)",
+      "family": "fab-250",
+      "kind": "bomb",
+      "count": 24,
+      "rack": "KD3-547 + SD3-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 3 | KD3-547 | FAB-250M46 | 48 (20/20+4/4) | 10,600",
+      "translation": "",
+      "note": "per bay 20 + 4; ru.wikipedia: 'Novye FAB-250M-46, obshchim vesom 10600 kg'",
+      "source_kind": "primary"
+     },
+     {
+      "store": "FAB-500M44 / M46 (mixed racks)",
+      "family": "fab-500",
+      "kind": "bomb",
+      "count": 6,
+      "rack": "KD4-546A",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 4 | KD4-546A | FAB-500M44 FAB-500M46 | 12 (6/6) | 6,000",
+      "translation": "",
+      "note": "",
+      "source_kind": "primary"
+     },
+     {
+      "store": "FAB-500M46 (standard racks)",
+      "family": "fab-500",
+      "kind": "bomb",
+      "count": 12,
+      "rack": "KD4-547 + SD3-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 4 | KD4-547 | FAB-500M46 | 28 (12/12 + 4/4) | 12,000",
+      "translation": "",
+      "note": "the table's total 28 is less than 12/12 + 4/4; at least 12 per bay",
+      "source_kind": "primary"
+     },
+     {
+      "store": "FAB-1000M44",
+      "family": "fab-1000",
+      "kind": "bomb",
+      "count": 4,
+      "rack": "KD4-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 7 | KD4-248 | FAB-1000M44 | 8 (4/4) | 7,120",
+      "translation": "",
+      "note": "",
+      "source_kind": "primary",
+      "flags": [
+       "family_not_on_any_sheet"
+      ]
+     },
+     {
+      "store": "FAB-1500M44 / M46",
+      "family": "fab-1500",
+      "kind": "bomb",
+      "count": 4,
+      "rack": "KD4-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 8 | KD4-248 | FAB-1500M46 | 8 (4/4) | 11,840",
+      "translation": "",
+      "note": "",
+      "source_kind": "primary"
+     },
+     {
+      "store": "FAB-3000M44 / M46",
+      "family": "fab-3000",
+      "kind": "bomb",
+      "count": 2,
+      "rack": "KD4-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 9 | KD4-248 | FAB-3000M46 | 4 (2/2) | 11,930",
+      "translation": "",
+      "note": "ru.wikipedia: May 1949 rework for 4 shortened FAB-3000",
+      "source_kind": "primary"
+     },
+     {
+      "store": "FAB-100 (standard racks)",
+      "family": "fab-100",
+      "kind": "bomb",
+      "count": 24,
+      "rack": "KD3-547 + SD3-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 2 | KD3-547 | FAB-100 | 48 (20/20 + 4/4)",
+      "translation": "",
+      "note": "",
+      "source_kind": "primary"
+     },
+     {
+      "store": "FAB-250 (game: M-54 / FAB-250)",
+      "family": "fab-250",
+      "kind": "bomb",
+      "count": 24,
+      "rack": "KD3-547 + SD3-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR (VVS DA, AV-MF)",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 3 | KD3-547 | FAB-250M46 | 48 (20/20+4/4) | 10,600",
+      "translation": "",
+      "source_kind": "primary",
+      "flags": [
+       "bay_layout"
+      ],
+      "note": "standard set (from c/n 225701): 20 on four 6-station KD3-547 + 4 on two SD3-248 per bay; places fitted in ALM: store diameter + 50 mm side by side / stacked around the stock cassette columns (alm2 checks them against the airframe and each other); cassette KD 4-248 also in Rigmant, Aviatsiya i Kosmonavtika 1996-06 (https://aviadejavu.ru/Site/Crafts/Craft20411.htm)",
+      "layout": {
+       "rack": "KD3-547 + SD3-248",
+       "positions": [
+        [
+         -0.48,
+         0.445,
+         0.889
+        ],
+        [
+         0.48,
+         0.445,
+         0.889
+        ],
+        [
+         -0.16,
+         0.445,
+         0.889
+        ],
+        [
+         0.16,
+         0.445,
+         0.889
+        ],
+        [
+         -0.48,
+         0.445,
+         -0.889
+        ],
+        [
+         0.48,
+         0.445,
+         -0.889
+        ],
+        [
+         -0.16,
+         0.445,
+         -0.889
+        ],
+        [
+         0.16,
+         0.445,
+         -0.889
+        ],
+        [
+         -0.48,
+         0.049,
+         0.889
+        ],
+        [
+         0.48,
+         0.049,
+         0.889
+        ],
+        [
+         -0.16,
+         0.049,
+         0.889
+        ],
+        [
+         0.16,
+         0.049,
+         0.889
+        ],
+        [
+         -0.48,
+         0.049,
+         -0.889
+        ],
+        [
+         0.48,
+         0.049,
+         -0.889
+        ],
+        [
+         -0.16,
+         0.049,
+         -0.889
+        ],
+        [
+         0.16,
+         0.049,
+         -0.889
+        ],
+        [
+         -0.48,
+         -0.347,
+         0.889
+        ],
+        [
+         0.48,
+         -0.347,
+         0.889
+        ],
+        [
+         -0.16,
+         -0.347,
+         0.889
+        ],
+        [
+         0.16,
+         -0.347,
+         0.889
+        ],
+        [
+         -0.48,
+         -0.347,
+         -0.889
+        ],
+        [
+         0.48,
+         -0.347,
+         -0.889
+        ],
+        [
+         -0.16,
+         -0.347,
+         -0.889
+        ],
+        [
+         0.16,
+         -0.347,
+         -0.889
+        ]
+       ]
+      }
+     },
+     {
+      "store": "FAB-1500 (game: M-54 / FAB-250)",
+      "family": "fab-1500",
+      "kind": "bomb",
+      "count": 4,
+      "rack": "KD4-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR (VVS DA, AV-MF)",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 8 | KD4-248 | FAB-1500M46 | 8 (4/4) | 11,840",
+      "translation": "",
+      "source_kind": "primary",
+      "flags": [
+       "bay_layout"
+      ],
+      "note": "two KD4-248 per bay, two FAB-1500 each; places fitted in ALM: store diameter + 50 mm side by side / stacked around the stock cassette columns (alm2 checks them against the airframe and each other); cassette KD 4-248 also in Rigmant, Aviatsiya i Kosmonavtika 1996-06 (https://aviadejavu.ru/Site/Crafts/Craft20411.htm)",
+      "layout": {
+       "rack": "KD4-248",
+       "positions": [
+        [
+         -0.366,
+         0.179,
+         0.0
+        ],
+        [
+         0.366,
+         0.179,
+         0.0
+        ],
+        [
+         -0.366,
+         -0.475,
+         0.0
+        ],
+        [
+         0.366,
+         -0.475,
+         0.0
+        ]
+       ]
+      }
+     },
+     {
+      "store": "FAB-3000 (game: M-54 / FAB-250)",
+      "family": "fab-3000",
+      "kind": "bomb",
+      "count": 2,
+      "rack": "KD4-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR (VVS DA, AV-MF)",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 9 | KD4-248 | FAB-3000M46 | 4 (2/2) | 11,930",
+      "translation": "",
+      "source_kind": "primary",
+      "flags": [
+       "bay_layout"
+      ],
+      "note": "two KD4-248 per bay, one FAB-3000 each; places fitted in ALM: store diameter + 50 mm side by side / stacked around the stock cassette columns (alm2 checks them against the airframe and each other); cassette KD 4-248 also in Rigmant, Aviatsiya i Kosmonavtika 1996-06 (https://aviadejavu.ru/Site/Crafts/Craft20411.htm)",
+      "layout": {
+       "rack": "KD4-248",
+       "positions": [
+        [
+         -0.42,
+         -0.148,
+         0.0
+        ],
+        [
+         0.42,
+         -0.148,
+         0.0
+        ]
+       ]
+      }
+     }
+    ],
+    "heaviest": {
+     "load_kg": 11930,
+     "what": "4 x FAB-3000M44 (2 per bay), 11,930 kg (whole aircraft)",
+     "status": "sourced",
+     "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+     "source_kind": "primary"
+    },
+    "limits": "bomb bay: KD4-546A / KD3-246A (mixed) or KD3/KD4-547 + SD3-248 + KD4-248 + BD5-50 (standard)"
+   },
+   "W1S2": {
+    "cleared": [
+     {
+      "store": "FAB-250M43 / M46 (mixed racks)",
+      "family": "fab-250",
+      "kind": "bomb",
+      "count": 12,
+      "rack": "KD4-546A / KD3-246A",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR (VVS DA, AV-MF)",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 2 | KD4-546A | FAB-250M46 | 24 (12/12) | 6,000",
+      "translation": "",
+      "note": "Gordon & Komissarov citing 'Airplane Tu-4 Technical description, Book one' (MoD USSR 1953); per bay",
+      "source_kind": "primary"
+     },
+     {
+      "store": "FAB-250M46 (standard racks, from c/n 225701)",
+      "family": "fab-250",
+      "kind": "bomb",
+      "count": 24,
+      "rack": "KD3-547 + SD3-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 3 | KD3-547 | FAB-250M46 | 48 (20/20+4/4) | 10,600",
+      "translation": "",
+      "note": "per bay 20 + 4; ru.wikipedia: 'Novye FAB-250M-46, obshchim vesom 10600 kg'",
+      "source_kind": "primary"
+     },
+     {
+      "store": "FAB-500M44 / M46 (mixed racks)",
+      "family": "fab-500",
+      "kind": "bomb",
+      "count": 6,
+      "rack": "KD4-546A",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 4 | KD4-546A | FAB-500M44 FAB-500M46 | 12 (6/6) | 6,000",
+      "translation": "",
+      "note": "",
+      "source_kind": "primary"
+     },
+     {
+      "store": "FAB-500M46 (standard racks)",
+      "family": "fab-500",
+      "kind": "bomb",
+      "count": 12,
+      "rack": "KD4-547 + SD3-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 4 | KD4-547 | FAB-500M46 | 28 (12/12 + 4/4) | 12,000",
+      "translation": "",
+      "note": "the table's total 28 is less than 12/12 + 4/4; at least 12 per bay",
+      "source_kind": "primary"
+     },
+     {
+      "store": "FAB-1000M44",
+      "family": "fab-1000",
+      "kind": "bomb",
+      "count": 4,
+      "rack": "KD4-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 7 | KD4-248 | FAB-1000M44 | 8 (4/4) | 7,120",
+      "translation": "",
+      "note": "",
+      "source_kind": "primary",
+      "flags": [
+       "family_not_on_any_sheet"
+      ]
+     },
+     {
+      "store": "FAB-1500M44 / M46",
+      "family": "fab-1500",
+      "kind": "bomb",
+      "count": 4,
+      "rack": "KD4-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 8 | KD4-248 | FAB-1500M46 | 8 (4/4) | 11,840",
+      "translation": "",
+      "note": "",
+      "source_kind": "primary"
+     },
+     {
+      "store": "FAB-3000M44 / M46",
+      "family": "fab-3000",
+      "kind": "bomb",
+      "count": 2,
+      "rack": "KD4-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 9 | KD4-248 | FAB-3000M46 | 4 (2/2) | 11,930",
+      "translation": "",
+      "note": "ru.wikipedia: May 1949 rework for 4 shortened FAB-3000",
+      "source_kind": "primary"
+     },
+     {
+      "store": "FAB-100 (standard racks)",
+      "family": "fab-100",
+      "kind": "bomb",
+      "count": 24,
+      "rack": "KD3-547 + SD3-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 2 | KD3-547 | FAB-100 | 48 (20/20 + 4/4)",
+      "translation": "",
+      "note": "",
+      "source_kind": "primary"
+     },
+     {
+      "store": "FAB-250 (game: M-54 / FAB-250)",
+      "family": "fab-250",
+      "kind": "bomb",
+      "count": 24,
+      "rack": "KD3-547 + SD3-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR (VVS DA, AV-MF)",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 3 | KD3-547 | FAB-250M46 | 48 (20/20+4/4) | 10,600",
+      "translation": "",
+      "source_kind": "primary",
+      "flags": [
+       "bay_layout"
+      ],
+      "note": "standard set (from c/n 225701): 20 on four 6-station KD3-547 + 4 on two SD3-248 per bay; places fitted in ALM: store diameter + 50 mm side by side / stacked around the stock cassette columns (alm2 checks them against the airframe and each other); cassette KD 4-248 also in Rigmant, Aviatsiya i Kosmonavtika 1996-06 (https://aviadejavu.ru/Site/Crafts/Craft20411.htm)",
+      "layout": {
+       "rack": "KD3-547 + SD3-248",
+       "positions": [
+        [
+         -0.48,
+         0.445,
+         0.889
+        ],
+        [
+         0.48,
+         0.445,
+         0.889
+        ],
+        [
+         -0.16,
+         0.445,
+         0.889
+        ],
+        [
+         0.16,
+         0.445,
+         0.889
+        ],
+        [
+         -0.48,
+         0.445,
+         -0.889
+        ],
+        [
+         0.48,
+         0.445,
+         -0.889
+        ],
+        [
+         -0.16,
+         0.445,
+         -0.889
+        ],
+        [
+         0.16,
+         0.445,
+         -0.889
+        ],
+        [
+         -0.48,
+         0.049,
+         0.889
+        ],
+        [
+         0.48,
+         0.049,
+         0.889
+        ],
+        [
+         -0.16,
+         0.049,
+         0.889
+        ],
+        [
+         0.16,
+         0.049,
+         0.889
+        ],
+        [
+         -0.48,
+         0.049,
+         -0.889
+        ],
+        [
+         0.48,
+         0.049,
+         -0.889
+        ],
+        [
+         -0.16,
+         0.049,
+         -0.889
+        ],
+        [
+         0.16,
+         0.049,
+         -0.889
+        ],
+        [
+         -0.48,
+         -0.347,
+         0.889
+        ],
+        [
+         0.48,
+         -0.347,
+         0.889
+        ],
+        [
+         -0.16,
+         -0.347,
+         0.889
+        ],
+        [
+         0.16,
+         -0.347,
+         0.889
+        ],
+        [
+         -0.48,
+         -0.347,
+         -0.889
+        ],
+        [
+         0.48,
+         -0.347,
+         -0.889
+        ],
+        [
+         -0.16,
+         -0.347,
+         -0.889
+        ],
+        [
+         0.16,
+         -0.347,
+         -0.889
+        ]
+       ]
+      }
+     },
+     {
+      "store": "FAB-1500 (game: M-54 / FAB-250)",
+      "family": "fab-1500",
+      "kind": "bomb",
+      "count": 4,
+      "rack": "KD4-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR (VVS DA, AV-MF)",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 8 | KD4-248 | FAB-1500M46 | 8 (4/4) | 11,840",
+      "translation": "",
+      "source_kind": "primary",
+      "flags": [
+       "bay_layout"
+      ],
+      "note": "two KD4-248 per bay, two FAB-1500 each; places fitted in ALM: store diameter + 50 mm side by side / stacked around the stock cassette columns (alm2 checks them against the airframe and each other); cassette KD 4-248 also in Rigmant, Aviatsiya i Kosmonavtika 1996-06 (https://aviadejavu.ru/Site/Crafts/Craft20411.htm)",
+      "layout": {
+       "rack": "KD4-248",
+       "positions": [
+        [
+         -0.366,
+         0.179,
+         0.0
+        ],
+        [
+         0.366,
+         0.179,
+         0.0
+        ],
+        [
+         -0.366,
+         -0.475,
+         0.0
+        ],
+        [
+         0.366,
+         -0.475,
+         0.0
+        ]
+       ]
+      }
+     },
+     {
+      "store": "FAB-3000 (game: M-54 / FAB-250)",
+      "family": "fab-3000",
+      "kind": "bomb",
+      "count": 2,
+      "rack": "KD4-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR (VVS DA, AV-MF)",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 9 | KD4-248 | FAB-3000M46 | 4 (2/2) | 11,930",
+      "translation": "",
+      "source_kind": "primary",
+      "flags": [
+       "bay_layout"
+      ],
+      "note": "two KD4-248 per bay, one FAB-3000 each; places fitted in ALM: store diameter + 50 mm side by side / stacked around the stock cassette columns (alm2 checks them against the airframe and each other); cassette KD 4-248 also in Rigmant, Aviatsiya i Kosmonavtika 1996-06 (https://aviadejavu.ru/Site/Crafts/Craft20411.htm)",
+      "layout": {
+       "rack": "KD4-248",
+       "positions": [
+        [
+         -0.42,
+         -0.148,
+         0.0
+        ],
+        [
+         0.42,
+         -0.148,
+         0.0
+        ]
+       ]
+      }
+     }
+    ],
+    "heaviest": {
+     "load_kg": 11930,
+     "what": "4 x FAB-3000M44 (2 per bay), 11,930 kg (whole aircraft)",
+     "status": "sourced",
+     "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+     "source_kind": "primary"
+    },
+    "limits": "bomb bay: KD4-546A / KD3-246A (mixed) or KD3/KD4-547 + SD3-248 + KD4-248 + BD5-50 (standard)"
+   }
+  }
+ },
+ "sov_tu4ks": {
+  "airframe": "Tu-4KS",
+  "operator": "USSR AV-MF",
+  "same_as": null,
+  "station_map": {
+   "W2S1": "left BD-KS pylon (between the engines)",
+   "W2S2": "right BD-KS pylon",
+   "W1S1": "aft bomb bay"
+  },
+  "searched": [
+   "ru.wikipedia KS-1 Kometa",
+   "missilery.info KS-1",
+   "airwar.ru KS-1",
+   "engine.aviaport.ru Dvigatel 2010 No. 2",
+   "ruslet.webnode.cz Tu-4K"
+  ],
+  "summary": "Two KS-1 on BD-KS beam holders under the wings between the inner and outer nacelles; Kometa radar between the bays. No source found that the Tu-4KS kept bombs in its aft bay (ruslet lists only the two KS-1 as offensive armament); the stock aft-bay FAB-500 load is kept as the mod's baseline. 3.7.13: researched bay layouts (flag bay_layout): FAB-250 x24 per bay on KD3-547 + SD3-248, FAB-1500 x4 and FAB-3000 x2 per bay on KD4-248; KD4-546A (mixed set) carries FAB-250 / FAB-500 / FAB-1000, KD4-248 FAB-1000 / FAB-1500 / FAB-3000.",
+  "stations": {
+   "W2S1": {
+    "cleared": [
+     {
+      "store": "KS-1 Kometa on BD-KS beam holder",
+      "family": "ks-1",
+      "kind": "missile",
+      "count": 1,
+      "rack": "BD-KS",
+      "mass_each_kg": 2760,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR AV-MF (Black Sea Fleet 124 TBAP DD, 5 MTAP)",
+      "status": "sourced",
+      "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%A1-1_%D0%9A%D0%BE%D0%BC%D0%B5%D1%82%D0%B0",
+      "language": "ru",
+      "quote": "Первоначально два снаряда КС-1 подвешивались на балочные держатели БД-КС под крыльями бомбардировщика Ту-4К",
+      "translation": "Initially two KS-1 were hung on BD-KS beam holders under the wings of the Tu-4K bomber",
+      "note": "KS-1 accepted 1953 (ru.wikipedia); missilery.info: Tu-4KS with radar Kometa-2 and a pair of BD-KS under the wing",
+      "source_kind": "primary"
+     }
+    ],
+    "heaviest": {
+     "load_kg": 2760,
+     "what": "one KS-1 (2,760 kg)",
+     "status": "sourced",
+     "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%A1-1_%D0%9A%D0%BE%D0%BC%D0%B5%D1%82%D0%B0",
+     "source_kind": "primary"
+    },
+    "limits": "BD-KS beam holder: one KS-1"
+   },
+   "W2S2": {
+    "cleared": [
+     {
+      "store": "KS-1 Kometa on BD-KS beam holder",
+      "family": "ks-1",
+      "kind": "missile",
+      "count": 1,
+      "rack": "BD-KS",
+      "mass_each_kg": 2760,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR AV-MF (Black Sea Fleet 124 TBAP DD, 5 MTAP)",
+      "status": "sourced",
+      "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%A1-1_%D0%9A%D0%BE%D0%BC%D0%B5%D1%82%D0%B0",
+      "language": "ru",
+      "quote": "Первоначально два снаряда КС-1 подвешивались на балочные держатели БД-КС под крыльями бомбардировщика Ту-4К",
+      "translation": "Initially two KS-1 were hung on BD-KS beam holders under the wings of the Tu-4K bomber",
+      "note": "KS-1 accepted 1953 (ru.wikipedia); missilery.info: Tu-4KS with radar Kometa-2 and a pair of BD-KS under the wing",
+      "source_kind": "primary"
+     }
+    ],
+    "heaviest": {
+     "load_kg": 2760,
+     "what": "one KS-1 (2,760 kg)",
+     "status": "sourced",
+     "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%A1-1_%D0%9A%D0%BE%D0%BC%D0%B5%D1%82%D0%B0",
+     "source_kind": "primary"
+    },
+    "limits": "BD-KS beam holder: one KS-1"
+   },
+   "W1S1": {
+    "cleared": [
+     {
+      "store": "FAB-250 (game: M-54 / FAB-250)",
+      "family": "fab-250",
+      "kind": "bomb",
+      "count": 24,
+      "rack": "KD3-547 + SD3-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR (VVS DA, AV-MF)",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 3 | KD3-547 | FAB-250M46 | 48 (20/20+4/4) | 10,600",
+      "translation": "",
+      "source_kind": "primary",
+      "flags": [
+       "bay_layout"
+      ],
+      "note": "standard set (from c/n 225701): 20 on four 6-station KD3-547 + 4 on two SD3-248 per bay; places fitted in ALM: store diameter + 50 mm side by side / stacked around the stock cassette columns (alm2 checks them against the airframe and each other); cassette KD 4-248 also in Rigmant, Aviatsiya i Kosmonavtika 1996-06 (https://aviadejavu.ru/Site/Crafts/Craft20411.htm); bay space = the Tu-4 aft bay's stock loads (same airframe and bay; the Tu-4KS mod loads only 6 x FAB-500 there)",
+      "layout": {
+       "rack": "KD3-547 + SD3-248",
+       "positions": [
+        [
+         -0.48,
+         0.445,
+         0.889
+        ],
+        [
+         0.48,
+         0.445,
+         0.889
+        ],
+        [
+         -0.16,
+         0.445,
+         0.889
+        ],
+        [
+         0.16,
+         0.445,
+         0.889
+        ],
+        [
+         -0.48,
+         0.445,
+         -0.889
+        ],
+        [
+         0.48,
+         0.445,
+         -0.889
+        ],
+        [
+         -0.16,
+         0.445,
+         -0.889
+        ],
+        [
+         0.16,
+         0.445,
+         -0.889
+        ],
+        [
+         -0.48,
+         0.049,
+         0.889
+        ],
+        [
+         0.48,
+         0.049,
+         0.889
+        ],
+        [
+         -0.16,
+         0.049,
+         0.889
+        ],
+        [
+         0.16,
+         0.049,
+         0.889
+        ],
+        [
+         -0.48,
+         0.049,
+         -0.889
+        ],
+        [
+         0.48,
+         0.049,
+         -0.889
+        ],
+        [
+         -0.16,
+         0.049,
+         -0.889
+        ],
+        [
+         0.16,
+         0.049,
+         -0.889
+        ],
+        [
+         -0.48,
+         -0.347,
+         0.889
+        ],
+        [
+         0.48,
+         -0.347,
+         0.889
+        ],
+        [
+         -0.16,
+         -0.347,
+         0.889
+        ],
+        [
+         0.16,
+         -0.347,
+         0.889
+        ],
+        [
+         -0.48,
+         -0.347,
+         -0.889
+        ],
+        [
+         0.48,
+         -0.347,
+         -0.889
+        ],
+        [
+         -0.16,
+         -0.347,
+         -0.889
+        ],
+        [
+         0.16,
+         -0.347,
+         -0.889
+        ]
+       ],
+       "space": {
+        "lo": [
+         -0.75,
+         -0.863,
+         -2.012
+        ],
+        "hi": [
+         0.75,
+         0.667,
+         1.678
+        ]
+       }
+      }
+     },
+     {
+      "store": "FAB-1500 (game: M-54 / FAB-250)",
+      "family": "fab-1500",
+      "kind": "bomb",
+      "count": 4,
+      "rack": "KD4-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR (VVS DA, AV-MF)",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 8 | KD4-248 | FAB-1500M46 | 8 (4/4) | 11,840",
+      "translation": "",
+      "source_kind": "primary",
+      "flags": [
+       "bay_layout"
+      ],
+      "note": "two KD4-248 per bay, two FAB-1500 each; places fitted in ALM: store diameter + 50 mm side by side / stacked around the stock cassette columns (alm2 checks them against the airframe and each other); cassette KD 4-248 also in Rigmant, Aviatsiya i Kosmonavtika 1996-06 (https://aviadejavu.ru/Site/Crafts/Craft20411.htm); bay space = the Tu-4 aft bay's stock loads (same airframe and bay; the Tu-4KS mod loads only 6 x FAB-500 there)",
+      "layout": {
+       "rack": "KD4-248",
+       "positions": [
+        [
+         -0.366,
+         0.179,
+         0.0
+        ],
+        [
+         0.366,
+         0.179,
+         0.0
+        ],
+        [
+         -0.366,
+         -0.475,
+         0.0
+        ],
+        [
+         0.366,
+         -0.475,
+         0.0
+        ]
+       ],
+       "space": {
+        "lo": [
+         -0.75,
+         -0.863,
+         -2.012
+        ],
+        "hi": [
+         0.75,
+         0.667,
+         1.678
+        ]
+       }
+      }
+     },
+     {
+      "store": "FAB-3000 (game: M-54 / FAB-250)",
+      "family": "fab-3000",
+      "kind": "bomb",
+      "count": 2,
+      "rack": "KD4-248",
+      "mass_each_kg": null,
+      "rack_mass_kg": null,
+      "operator_scope": "USSR (VVS DA, AV-MF)",
+      "status": "sourced",
+      "source": "https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance",
+      "language": "en",
+      "quote": "Option 9 | KD4-248 | FAB-3000M46 | 4 (2/2) | 11,930",
+      "translation": "",
+      "source_kind": "primary",
+      "flags": [
+       "bay_layout"
+      ],
+      "note": "two KD4-248 per bay, one FAB-3000 each; places fitted in ALM: store diameter + 50 mm side by side / stacked around the stock cassette columns (alm2 checks them against the airframe and each other); cassette KD 4-248 also in Rigmant, Aviatsiya i Kosmonavtika 1996-06 (https://aviadejavu.ru/Site/Crafts/Craft20411.htm); bay space = the Tu-4 aft bay's stock loads (same airframe and bay; the Tu-4KS mod loads only 6 x FAB-500 there)",
+      "layout": {
+       "rack": "KD4-248",
+       "positions": [
+        [
+         -0.42,
+         -0.148,
+         0.0
+        ],
+        [
+         0.42,
+         -0.148,
+         0.0
+        ]
+       ],
+       "space": {
+        "lo": [
+         -0.75,
+         -0.863,
+         -2.012
+        ],
+        "hi": [
+         0.75,
+         0.667,
+         1.678
+        ]
+       }
+      }
+     }
+    ],
+    "heaviest": null,
+    "limits": "aft bomb bay (Kometa equipment fills the forward bay)"
+   }
+  }
+ }
+}

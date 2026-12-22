@@ -1,0 +1,2345 @@
+{
+ "_doc": "Versions to stop offering (Brikan's card of Dec 19 08:18 UTC: remove only AIM-9C, 9G and 9H). aircraft -> station family id -> versions. Each is offered today as a non-stock version; the Air-to-air sheet lists only the USA as operator and no nation flying the aircraft is the USA. Stock stores are never listed. The other rows of eligible_drop_review.tsv wait for the sheet check.",
+ "aircraft": {
+  "am_f104g": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "am_f104s": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "am_f104sasa": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "am_tornado_adv": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S5",
+      "W1S7",
+      "W1S8",
+      "W1S6"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S5",
+      "W1S7",
+      "W1S8",
+      "W1S6"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S5",
+      "W1S7",
+      "W1S8",
+      "W1S6"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "am_tornado_ecr": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "am_tornado_ids": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "am_tornado_ids_95": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "ara_a-4q": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "ara_dagger": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "ara_p-3b": {
+   "aim-9": [
+    {
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "arg_a-4q_new": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S3"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S3"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S3"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "ch_f-16": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "ch_f-16_mlu": {
+   "aim-9~2006": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "ch_f-5e": {
+   "aim-9~1973": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "ch_mirage_v_pantera": {
+   "aim-9~1988": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "ch_mirage_vc": {
+   "aim-9~1995": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "ch_mirage_vfc": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "chi_hunter_fga71": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "fin_j35fs": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "fr_f-8efn": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "fr_f-8efn_early": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "fr_mirage_iii": {
+   "aim-9~1965": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "gre_f-4e": {
+   "aim-9~1972": [
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "hn_p-3b": {
+   "aim-9": [
+    {
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "iaf_f-4e_kurnass": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S2",
+      "W1S3",
+      "W1S7",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S2",
+      "W1S3",
+      "W1S7",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S2",
+      "W1S3",
+      "W1S7",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "idf_a-4h": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ],
+   "aim-9~1965": [
+    {
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "idn_a-4e": {
+   "aim-9~1978": [
+    {
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "iriaf_f-4d": {
+   "aim-9~1967": [
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "iriaf_f-4e": {
+   "aim-9~1972": [
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S3",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "jasdf_f-1": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "jasdf_f-35b": {
+   "aim-9": [
+    {
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "jasdf_f-4ej": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S10",
+      "W1S12",
+      "W1S13",
+      "W1S11"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "jasdf_t-2": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S7"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S7"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S7"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ],
+   "aim-9~1975": [
+    {
+     "stations": [
+      "W1S2",
+      "W1S6"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S6"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S6"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "mm_av-8b_plus": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S7",
+      "W1S25",
+      "W1S4",
+      "W1S8"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S7",
+      "W1S25",
+      "W1S4",
+      "W1S8"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S7",
+      "W1S25",
+      "W1S4",
+      "W1S8"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "ms_p1154": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "ph_f-8h": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S6",
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "raaf_f-111c": {
+   "aim-9": [
+    {
+     "stations": [
+      "W2S5",
+      "W2S6"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W2S5",
+      "W2S6"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W2S5",
+      "W2S6"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "raaf_f-111c_aup": {
+   "aim-9": [
+    {
+     "stations": [
+      "W2S5",
+      "W2S6"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W2S5",
+      "W2S6"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W2S5",
+      "W2S6"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "raaf_f-35a": {
+   "aim-9": [
+    {
+     "stations": [
+      "W4S1",
+      "W4S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W4S1",
+      "W4S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W4S1",
+      "W4S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "raaf_f-35a_blk4": {
+   "aim-9": [
+    {
+     "stations": [
+      "W4S1",
+      "W4S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W4S1",
+      "W4S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W4S1",
+      "W4S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "raaf_fa-18a": {
+   "aim-9~1985-2004": [
+    {
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "raaf_fa-18a_2011": {
+   "aim-9~1985-2004": [
+    {
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S8",
+      "W1S9"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "raaf_fa-18f": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S2",
+      "W1S4",
+      "W1S26",
+      "W1S24",
+      "W1S23",
+      "W1S25",
+      "W1S3",
+      "W1S1"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S4",
+      "W1S26",
+      "W1S24",
+      "W1S23",
+      "W1S25",
+      "W1S3",
+      "W1S1"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S4",
+      "W1S26",
+      "W1S24",
+      "W1S23",
+      "W1S25",
+      "W1S3",
+      "W1S1"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "raf_gr3": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "raf_tsr2_gr2": {
+   "aim-9": [
+    {
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "ran_a-4au_new": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    }
+   ],
+   "aim-9~1972": [
+    {
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    }
+   ]
+  },
+  "ran_a-4g_new": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "ran_f-35b": {
+   "aim-9": [
+    {
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "ran_f-35b_late": {
+   "aim-9": [
+    {
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "rcaf_cf-18": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S14",
+      "W1S2",
+      "W1S1",
+      "W1S13"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S14",
+      "W1S2",
+      "W1S1",
+      "W1S13"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S14",
+      "W1S2",
+      "W1S1",
+      "W1S13"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "rcaf_ef-188b": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S14",
+      "W1S13"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S14",
+      "W1S13"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S14",
+      "W1S13"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "rn_frs1": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "rn_nimrod_mr2": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S7",
+      "W1S6"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S7",
+      "W1S6"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "rnzaf_a-4_kahu": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "rnzaf_a-4gk": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S4",
+      "W1S5"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "rnzaf_a-4k": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ],
+   "aim-9~1969": [
+    {
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "rok_f15k": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "rok_f35a": {
+   "aim-9": [
+    {
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W2S1",
+      "W2S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "rok_f4e": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S10",
+      "W1S3",
+      "W1S12",
+      "W1S13",
+      "W1S4",
+      "W1S11"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S10",
+      "W1S3",
+      "W1S12",
+      "W1S13",
+      "W1S4",
+      "W1S11"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S10",
+      "W1S3",
+      "W1S12",
+      "W1S13",
+      "W1S4",
+      "W1S11"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "rok_fa50": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S2",
+      "W1S1"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S1"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S2",
+      "W1S1"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "rok_kf16": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "rok_p-3c": {
+   "aim-9": [
+    {
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "rsaf_tsr2_gr51": {
+   "aim-9": [
+    {
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W2S1",
+      "W2S4"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "sin_hunter_fga74": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5",
+      "W1S6",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "spa_av-8a": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "spa_av-8b": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "spa_av-8b_plus": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2",
+      "W1S6",
+      "W1S7"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "spa_ef2000": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "spa_f-18a": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "spa_f-4c": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S10",
+      "W1S3",
+      "W1S12",
+      "W1S13",
+      "W1S4",
+      "W1S11"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S10",
+      "W1S3",
+      "W1S12",
+      "W1S13",
+      "W1S4",
+      "W1S11"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S10",
+      "W1S3",
+      "W1S12",
+      "W1S13",
+      "W1S4",
+      "W1S11"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "spa_f104g": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S7",
+      "W1S5",
+      "W1S6",
+      "W1S8",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S7",
+      "W1S5",
+      "W1S6",
+      "W1S8",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S7",
+      "W1S5",
+      "W1S6",
+      "W1S8",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "spa_mirage_iii": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S5"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "spa_p-3a": {
+   "aim-9": [
+    {
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W2S4",
+      "W2S1"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "sui_hunter_f58": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S4"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S4"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S4"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "swe_j29f": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  },
+  "swe_j35f": {
+   "aim-9": [
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usn_aim-9c",
+     "variant": "AIM-9C"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usn_aim-9g",
+     "variant": "AIM-9G"
+    },
+    {
+     "stations": [
+      "W1S1",
+      "W1S3",
+      "W1S4",
+      "W1S2"
+     ],
+     "store": "usn_aim-9h",
+     "variant": "AIM-9H"
+    }
+   ]
+  }
+ }
+}

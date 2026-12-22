@@ -1,0 +1,10 @@
+{
+  "_doc": "2026-12-12 (Brikan, B-52G card: 'Correct them'; FORMAT.md 3n): typos in a game file's position groups that ALM corrects in its own count tables. scan.load() puts the corrected values on the group (the file's own ones stay as game_positions / game_rotations) and marks it `fixed`; every count-table arrangement on a fixed group is written in memory with the corrected points, so the game file and its own loadouts stay as they are. positions: {1-based index: [x, y, z]}; rotations: the full list.",
+  "usaf_b-52g": {
+    "M117_Pylon": {
+      "positions": {"6": [0.0081, 0.0008, -0.0462]},
+      "rotations": [[0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 45], [0, 0, 45], [0, 0, 45], [0, 0, -45], [0, 0, -45], [0, 0, -45]],
+      "game": "original/aircraft/usaf_b-52g.ini [WeaponSystem2]: M117_PylonPositions point 6 = 0.0081,-0.0008,-0.0462 (the other shoulder points have y +0.0008: the aft right M117 hangs 11 cm low); M117_PylonRotations = 0,0,0|0,0,0|0,0,0|0,0,45|0,0,450,0,450|0,0,-45|0,0,-45|0,0,-45 (a '|' is missing: 8 entries for 9 points, points 5 / 6 get the wrong roll and point 9 none)"
+    }
+  }
+}

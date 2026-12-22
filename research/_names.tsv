@@ -1,0 +1,539 @@
+adf_ah-64e	AH-64E ADF	Euromod - Modern Royal Australian Navy Mod	Helicopter	True
+am_f104g	F-104G	Italian Navy mod	Aircraft	True
+am_f104s	F-104S	Italian Navy mod	Aircraft	True
+am_f104sasa	F-104S.ASA	Italian Navy mod	Aircraft	True
+am_tornado_adv	Tornado ADV	Italian Navy mod	Aircraft	True
+am_tornado_ecr	Tornado ECR	Italian Navy mod	Aircraft	True
+am_tornado_ids	Tornado IDS	Italian Navy mod	Aircraft	True
+am_tornado_ids_95	Tornado IDS	Italian Navy mod	Aircraft	True
+ara_a-4p	A-4P	Base Game	Aircraft	True
+ara_a-4q	A-4Q	Base Game	Aircraft	True
+ara_b-707	707 MPA	Base Game	Aircraft	False
+ara_dagger	Dagger A	Base Game	Aircraft	True
+ara_p-3b	P-3B	Cold war - Argentine Navy (euromod)	Aircraft	True
+ara_p-95	EMB-111A	Base Game	Aircraft	True
+ara_pucara	IA-58A Pucará	Base Game	Aircraft	True
+ara_s-61	S-61	Cold war - Argentine Navy (euromod)	Helicopter	False
+ara_s-61d	S-61D	Base Game	Helicopter	True
+ara_s-61d-4	S-61D-4 ARA	Cold war - Argentine Navy (euromod)	Helicopter	True
+ara_s-61t	S-61T ARA	Cold war - Argentine Navy (euromod)	Helicopter	True
+arg_a-4p_new	A-4P	Skyhawk Emporium - A-4s "R" Us	Aircraft	True
+arg_a-4q_new	A-4Q	Skyhawk Emporium - A-4s "R" Us	Aircraft	True
+aus_a330_mrtt	KC-30A	French Air Force	Aircraft	False
+aus_ec_665_had-e	Tiger ARH	French Helicopter Package	Helicopter	True
+aus_mrh90_tth	MRH-90	French Helicopter Package	Helicopter	False
+be_nh90	NH-90 BE	French Helicopter Package	Helicopter	True
+bel_a400m_airdroop-para	A400M Atlas	French Air Force	Aircraft	True
+bel_a400m_tankers	A-400M Atlas	French Air Force	Aircraft	False
+br_a330_mrtt	A330 MRTT	French Air Force	Aircraft	False
+bre_m2kb	Mirage F-2000 B (2006-2013)	French Air Force	Aircraft	True
+bre_m2kc_rdi	Mirage F-2000 C (2006-2013)	French Air Force	Aircraft	True
+bw_ec_665_had-e	EC-665 Tiger	French Helicopter Package	Helicopter	True
+ca_a330_mrtt	CC-330 MRTT Husky	French Air Force	Aircraft	False
+ch_canberra	PR.MK9	Euromod - Cold War Armada de Chile	Aircraft	True
+ch_e3d	E-3D Sentry	Euromod - Modern Armada de Chile	Aircraft	False
+ch_f-16	F-16C Block 50 FACH	Euromod - Modern Armada de Chile	Aircraft	True
+ch_f-16_mlu	F-16AM/MLU FACH	Euromod - Modern Armada de Chile	Aircraft	True
+ch_f-5e	F-5E Tigre III	Euromod - Modern Armada de Chile	Aircraft	True
+ch_kc135	KC-135E	Euromod - Modern Armada de Chile	Aircraft	False
+ch_mirage_v_pantera	Mirage 50CN Pantera	Euromod - Cold War Armada de Chile	Aircraft	True
+ch_mirage_vc	Mirage 50C	Euromod - Cold War Armada de Chile	Aircraft	True
+ch_mirage_vfc	Mirage 50FC	Euromod - Cold War Armada de Chile	Aircraft	True
+ch_p-3a	P-3A	Euromod - Cold War Armada de Chile	Aircraft	True
+ch_p-3ach	P-3ACH	Euromod - Cold War Armada de Chile	Aircraft	True
+ch_sa-319	SA.319 Alouette III	Euromod - Cold War Armada de Chile	Helicopter	True
+ch_shu_16b_albatros	SHU-16B	Euromod - Cold War Armada de Chile	Aircraft	True
+civ_707	707 Airliner	Base Game	Aircraft	False
+civ_c340	Light Twin	Base Game	Aircraft	False
+civ_dc-10	DC-10 Airliner	Base Game	Aircraft	False
+civ_e100	E100	Base Game	Aircraft	False
+civ_h700	Small Bizjet	Base Game	Aircraft	False
+civ_il-18	Il-18 Airliner	Base Game	Aircraft	False
+civ_il-62	Il-62 Airliner	Base Game	Aircraft	False
+civ_tu-154	Tu-154 Airliner	Base Game	Aircraft	False
+civ_v35	Light Single	Base Game	Aircraft	False
+co_a330_mrtt	KC-330 Cygnus	French Air Force	Aircraft	False
+de_nh90	NH-90 DE	French Helicopter Package	Helicopter	True
+dk_mh-60r	MH-60R Seahawk (Denmark)	Euromod-Scandinavian Navy	Helicopter	True
+eaf_m2kbm	Mirage 2000 BM (1986-2019)	French Air Force	Aircraft	True
+eaf_m2kem	Mirage 2000 EM (1986-2019)	French Air Force	Aircraft	True
+exp_rafale_b	Rafale B	French Air Force	Aircraft	True
+exp_rafale_b_l	Rafale B Late	French Air Force	Aircraft	True
+exp_rafale_c	Rafale C	French Air Force	Aircraft	True
+exp_rafale_c_l	Rafale C Late	French Air Force	Aircraft	True
+exp_rafale_m	Rafale M	French Air Force	Aircraft	True
+exp_rafale_m_l	Rafale M Late	French Air Force	Aircraft	True
+fab_c-95	C-95	Base Game	Aircraft	True
+fap_m2kdp	Mirage 2000 DP	French Air Force	Aircraft	True
+fap_m2kp	Mirage 2000 P	French Air Force	Aircraft	True
+fi_mig-21bis	MiG-21BIS Finland	Euromod - Cold war Nordic navy	Aircraft	True
+fi_mig-21f	MiG-21F Finland	Euromod - Cold war Nordic navy	Aircraft	True
+fi_nh90_tth	NH-90 FIN	French Helicopter Package	Helicopter	False
+fin_j35fs	?	Swedish Armed Forces	Aircraft	True
+fr_a330_mrtt	A330 MRTT Phénix 	French Air Force	Aircraft	False
+fr_a400m_airdroop-para	A400M Atlas	French Air Force	Aircraft	True
+fr_a400m_sf	A400M Atlas	French Air Force	Aircraft	True
+fr_a400m_tankers	A-400M Atlas	French Air Force	Aircraft	False
+fr_alouette_ii	SA.313	Base Game	Helicopter	True
+fr_alouette_iii	SA.316	Base Game	Helicopter	True
+fr_as-350	AS.350	Base Game	Helicopter	False
+fr_as-565_sa	AS-565 SA	French Helicopter Package	Helicopter	True
+fr_as_332b	AS332B Super Puma	French Helicopter Package	Helicopter	False
+fr_as_332f	AS332F Super Puma	French Helicopter Package	Helicopter	True
+fr_as_332m	AS332M Super Puma	French Helicopter Package	Helicopter	False
+fr_as_532c	AS532C Cougar	French Helicopter Package	Helicopter	False
+fr_as_532l	AS532L Cougar	French Helicopter Package	Helicopter	True
+fr_as_532l2	AS532L2 Cougar	French Helicopter Package	Helicopter	True
+fr_as_532sc	AS532SC Cougar	French Helicopter Package	Helicopter	True
+fr_camcopters	Camcopters S-100 (drone helicopter)	French Helicopter Package	Helicopter	False
+fr_ec_665_had-e	EC-665 Tigre	French Helicopter Package	Helicopter	True
+fr_ec_725	H225M(EC725) Caracal	French Helicopter Package	Helicopter	True
+fr_f1a	F1A	Base Game	Aircraft	True
+fr_f1c	F1C	Base Game	Aircraft	True
+fr_f1e	F1E	Base Game	Aircraft	True
+fr_h700	Armed Bizjet	Base Game	Aircraft	True
+fr_m2k-5f	Mirage 2000-5F	French Air Force	Aircraft	True
+fr_m2kc_rdi	Mirage 2000C-RDI (1987-2022)	French Air Force	Aircraft	True
+fr_m2kc_rdm	Mirage 2000C-RDM (1983-1997)	French Air Force	Aircraft	True
+fr_m2kd	Mirage 2000-D	French Air Force	Aircraft	True
+fr_m2kd_rmv	Mirage 2000-D RMV	French Air Force	Aircraft	True
+fr_mirage_iii	Mirage III	Base Game	Aircraft	True
+fr_mq-9a	MQ-9	French Air Force	Aircraft	True
+fr_nh90	NH-90 FR	French Helicopter Package	Helicopter	True
+fr_nh90_tth	NH-90 TTH FR	French Helicopter Package	Helicopter	False
+fr_nh90_tth_special_forces	NH-90 Special Forces FR	French Helicopter Package	Helicopter	False
+fr_rafale_b	Rafale B	French Air Force	Aircraft	True
+fr_rafale_b_l	Rafale B Late	French Air Force	Aircraft	True
+fr_rafale_b_l_nuclear	Rafale B Late (Nuclear weapons)	French Air Force	Aircraft	True
+fr_rafale_c	Rafale C	French Air Force	Aircraft	True
+fr_rafale_c_l	Rafale C Late	French Air Force	Aircraft	True
+fr_rafale_m	Rafale M	French Air Force	Aircraft	True
+fr_rafale_m_l	Rafale M Late	French Air Force	Aircraft	True
+fr_rafale_m_l_nuclear	Rafale M Late (Nuclear weapons)	French Air Force	Aircraft	True
+fr_rafale_m_tanker	Rafale M Nounou	French Air Force	Aircraft	True
+fr_sa-319	SA.316/319 Alouette III	French Helicopter Package	Helicopter	True
+fr_sa-321	SA.321	French Helicopter Package	Helicopter	True
+fr_sa-321g	?	French Helicopter Package	Helicopter	True
+fr_sa-321ga	SA.321GA	French Helicopter Package	Helicopter	False
+fr_sa_342_gazelle	SA-342 Gazelle	French Helicopter Package	Helicopter	True
+fr_sa_342_gazelle_special_forces	SA-342 Gazelle Special forces	French Helicopter Package	Helicopter	False
+fr_super_etendard	Super Etendard	Base Game	Aircraft	True
+fr_vsr700	VSR 700 (drone helicopter)	French Helicopter Package	Helicopter	False
+ger_a400m_airdroop-para	A400M Atlas	French Air Force	Aircraft	True
+ger_a400m_tankers	A-400M Atlas	French Air Force	Aircraft	False
+ger_nh90	NH-90 DE	Euromod - Modern German Navy	Helicopter	True
+ger_nh90_tth	NH-90 GER	French Helicopter Package	Helicopter	False
+ger_sea_lynx_mk88	Sea Lynx MK88A	Euromod - Modern German Navy		False
+gre_m2k-5_bg	Mirage 2000-5 BG (2005-présent) 	French Air Force	Aircraft	True
+gre_m2k-5_mk2	Mirage 2000-5 MK2 (2005-présent)	French Air Force	Aircraft	True
+gre_m2k-5_mk2_late	Mirage 2000-5 MK2 late 	French Air Force	Aircraft	True
+gre_m2kbg	Mirage 2000 BG (1988-2023)	French Air Force	Aircraft	True
+gre_m2keg	Mirage 2000 EG (1988-2022)	French Air Force	Aircraft	True
+gre_nh90_tth	NH-90 GREE	French Helicopter Package	Helicopter	False
+hn_mh-60r	MH-60R Seahawk (Hellenic Navy)	Hellenic Modern Navy	Helicopter	True
+iaf_f-4e_kurnass	F-4E Kurnass	Base Game	Aircraft	True
+iaf_m2kh	Mirage 2000 H (1984-2010)	French Air Force	Aircraft	True
+iaf_m2ki	Mirage 2000 I (2015-présent)	French Air Force	Aircraft	True
+iaf_m2kth	Mirage 2000 TH (1984-2010)	French Air Force	Aircraft	True
+iaf_m2kti	Mirage 2000 TI (2015-présent)	French Air Force	Aircraft	True
+iaf_md500	MD500 Lahatut	Base Game	Helicopter	True
+idf_a-4h	A-4H	Skyhawk Emporium - A-4s "R" Us	Aircraft	True
+idn_a-4e	A-4E(Mod)	Skyhawk Emporium - A-4s "R" Us	Aircraft	True
+ind_a400m_airdroop-para	A400M Atlas	French Air Force	Aircraft	True
+ind_a400m_tankers	A-400M Atlas	French Air Force	Aircraft	False
+iqaf_md500	MD500	Base Game	Helicopter	True
+iriaf_ah-1j	AH-1J	Base Game	Helicopter	True
+iriaf_f-14a	F-14A IRIAF	Base Game	Aircraft	True
+iriaf_f-4d	F-4D IRIAF	Base Game	Aircraft	True
+iriaf_f-4e	F-4E IRIAF	Base Game	Aircraft	True
+irina_sh-3d	ASH-3D IRINA	Base Game	Helicopter	True
+it_nh90_tth	UH-90 IT	French Helicopter Package	Helicopter	False
+ita_sh-101a	SH-101A	Euromod - Modern Italian Navy	Helicopter	True
+ita_sh90	SH-90 IT	French Helicopter Package	Helicopter	True
+jasdf_f-1	F-1	Base Game	Aircraft	True
+jasdf_f-35b	F-35B	Euromod-(Japan)JMSDF Modern navy	VTOL	True
+jasdf_f-4ej	F-4EJ	Base Game	Aircraft	True
+jasdf_t-2	T-2	Base Game	Aircraft	True
+jgsdf_mv-22b	MV-22B	Euromod-(Japan)JMSDF Modern navy	Helicopter	False
+jmsdf_hss-2	HSS-2	Base Game	Helicopter	True
+jmsdf_ps-1	PS-1	Base Game	Aircraft	True
+jmsdf_sh-60j	SH-60J	Euromod-(Japan)JMSDF Modern navy	Helicopter	True
+jmsdf_sh-60k	SH-60K	Euromod-(Japan)JMSDF Modern navy	Helicopter	True
+jmsdf_us-1	US-1A	Base Game	Aircraft	False
+kaloija_yak-38m1	Yak-38M1	Yak-38M1	VTOL	True
+kaz_a400m_airdroop-para	A400M Atlas	French Air Force	Aircraft	True
+kaz_a400m_tankers	A-400M Atlas	French Air Force	Aircraft	False
+mal_a400m_airdroop-para	A400M Atlas	French Air Force	Aircraft	True
+mal_a400m_tankers	A-400M Atlas	French Air Force	Aircraft	False
+mm_ab212	AB.212ASW	Italian Navy mod	Helicopter	True
+mm_ab212_91	AB.212ASW	Italian Navy mod	Helicopter	True
+mm_ab47j	AB.47J-3	Italian Navy mod	Helicopter	True
+mm_av-8b_plus	AV-8B+ Harrier II	Italian Navy mod	VTOL	True
+mm_br1150	Br.1150 Atlantic	Italian Navy mod	Aircraft	True
+mm_s-2f_tracker	S-2F	Italian Navy mod	Aircraft	True
+mm_sh-3	ASH-3D	Italian Navy mod	Helicopter	True
+mm_sh-3_91	ASH-3D	Italian Navy mod	Helicopter	True
+mr_gripen_jas39a	?	Swedish Armed Forces	Aircraft	True
+mr_gripen_jas39c	?	Swedish Armed Forces	Aircraft	True
+mr_gripen_jas39e	?	Swedish Armed Forces	Aircraft	True
+mr_viggen_aj37	?	Swedish Armed Forces	Aircraft	True
+mr_viggen_ajs37	?	Swedish Armed Forces	Aircraft	True
+mr_viggen_ja37	?	Swedish Armed Forces	Aircraft	True
+ms_p1154	P.1154	P.1154	VTOL	True
+nl_nh90	NH-90 NL	French Helicopter Package	Helicopter	True
+nl_nh90_tth	NH-90 TTH NL	French Helicopter Package	Helicopter	True
+otan_a330_mrtt	KC-30M MRTT NATO	French Air Force	Aircraft	False
+pla_f-5	F-5 Fresco	Base Game	Aircraft	True
+pla_h-6a	H-6A	Base Game	Aircraft	True
+pla_h-6d	H-6D	Base Game	Aircraft	True
+pla_j-5	J-5 Fresco	Base Game	Aircraft	True
+pla_j-7c	J-7III Fishcan	Base Game	Aircraft	True
+pla_q-5	Q-5 Fantan	Base Game	Aircraft	True
+pla_q-5a	Q-5A Fantan	Base Game	Aircraft	True
+pla_z-8	Z-8	Base Game	Helicopter	True
+plaaf_h-6j	H-6J	PLAAF Aircraft Pack	Aircraft	True
+plaaf_h-6k_early	H-6K (Early)	PLAAF Aircraft Pack	Aircraft	True
+plaaf_h-6k_late	H-6K (Late)	PLAAF Aircraft Pack	Aircraft	True
+plaaf_h-6n	H-6N	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-10a	J-10A	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-10c	J-10C	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-11	J-11	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-11a	J-11A	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-11b	J-11B	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-11bg	J-11BG	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-11bgh	J-11BGH	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-11bh	J-11BH	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-16	J-16	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-16d	J-16D	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-7e	J-7E	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-7ii	J-7II	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-7iiia	J-7IIIA	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-8b	J-8B	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-8e	J-8E	PLAAF Aircraft Pack	Aircraft	True
+plaaf_j-8f	J-8F	PLAAF Aircraft Pack	Aircraft	True
+plaaf_jz-8f	JZ-8F	PLAAF Aircraft Pack	Aircraft	True
+plaaf_kj-500	KJ-500	PLAN Pack	Aircraft	False
+plaaf_kj-500a	KJ-500A	PLAN Pack	Aircraft	False
+plaaf_y-9dz	Y-9DZ	PLAN Pack	Aircraft	False
+plaaf_y-9jz	Y-9JZ	PLAN Pack	Aircraft	False
+plaaf_y-9lg	Y-9LG	PLAN Pack	Aircraft	False
+plan_j-15dt	J-15DT	PLAN Pack	Aircraft	True
+plan_j-15t	J-15T	PLAN Pack	Aircraft	True
+plan_j-35	J-35	PLAN Pack	Aircraft	True
+plan_ka-28	Ka-28	PLAN Pack	Helicopter	True
+plan_ka-31	Ka-31	PLAN Pack	Helicopter	False
+plan_kj-600	KJ-600	PLAN Pack	Aircraft	False
+plan_sh-5	SH-5	Base Game	Aircraft	True
+plan_y-8fq	Y-8FQ	PLAN Pack	Aircraft	True
+plan_y-9fq	Y-9FQ	PLAN Pack	Aircraft	True
+plan_z-18fa	Z-18FA	PLAN Pack	Helicopter	True
+plan_z-18ja	Z-18JA	PLAN Pack	Helicopter	False
+plan_z-18y	Z-18Y	PLAN Pack	Helicopter	False
+plan_z-20f	Z-20F	PLAN Pack	Helicopter	True
+plan_z-8j	Z-8J	PLAN Pack	Helicopter	False
+plan_z-9c	Z-9C	PLAN Pack	Helicopter	True
+plan_z-9d	Z-9D	PLAN Pack	Helicopter	True
+plan_z-9f	Z-9F	PLAN Pack	Helicopter	True
+plan_z-9f_(2020)	Z-9F (2025)	PLAN Pack	Helicopter	True
+pol_a330_mrtt	A330 MRTT	French Air Force	Aircraft	False
+pol_mi2urn	?	Warsaw Pact Air Power	Helicopter	True
+profile_	?	PLAAF Aircraft Pack	Aircraft	True
+qeaf_m2k-5dda	Mirage 2000-5DDA (1997-2001)	French Air Force	Aircraft	True
+qeaf_m2k-5dda_late	Mirage 2000-5DDA Late (2002-2026)	French Air Force	Aircraft	True
+qeaf_m2k-5eda	Mirage 2000-5EDA (1997-2001)	French Air Force	Aircraft	True
+qeaf_m2k-5eda_late	Mirage 2000-5EDA Late (2002-2026)	French Air Force	Aircraft	True
+raac_ah_mk_1	Apache AH.1	Euromod - Modern British Navy	Helicopter	True
+raac_lynx_ah7	Lynx AH.7	Euromod - Modern British Navy	Helicopter	True
+raaf_ap-3c	AP-3C	Euromod - Modern Royal Australian Navy Mod	Aircraft	True
+raaf_e-7a	E-7A	Euromod - Modern Royal Australian Navy Mod	Aircraft	False
+raaf_ea-18g	EA-18G RAAF	Euromod - Modern Royal Australian Navy Mod	Aircraft	True
+raaf_ea-18g_2026	EA-18G RAAF	Euromod - Modern Royal Australian Navy Mod	Aircraft	True
+raaf_f-111c	F-111C	Base Game	Aircraft	True
+raaf_f-111c_aup	F-111C AUP	Euromod - Modern Royal Australian Navy Mod	Aircraft	True
+raaf_f-35a	F-35A RAAF	Euromod - Modern Royal Australian Navy Mod	Aircraft	True
+raaf_f-35a_blk4	F-35A RAAF (Blk 4)	Euromod - Modern Royal Australian Navy Mod	Aircraft	True
+raaf_fa-18a	F/A-18A RAAF	Euromod - Modern Royal Australian Navy Mod	Aircraft	True
+raaf_fa-18a_2011	F/A-18A RAAF	Euromod - Modern Royal Australian Navy Mod	Aircraft	True
+raaf_fa-18f	F/A-18F RAAF	Euromod - Modern Royal Australian Navy Mod	Aircraft	True
+raaf_n22	N22 Nomad	Base Game	Aircraft	True
+raaf_p8	P-8A RAAF	Euromod - Modern Royal Australian Navy Mod	Aircraft	True
+raaf_searchmaster_b	Searchmaster B	Base Game	Aircraft	True
+raaf_searchmaster_l	Searchmaster L	Base Game	Aircraft	True
+raf_gr1	GR.1	Base Game	VTOL	True
+raf_gr3	GR.3	Base Game	VTOL	True
+raf_sc-7	SC.7 Skyvan	Base Game	Aircraft	False
+raf_scout_ah1	Scout AH.1	Base Game	Helicopter	True
+raf_victor	Victor B.2	Base Game	Aircraft	True
+raf_victor_k2	Victor K.2	Base Game	Aircraft	False
+raf_vulcan	Vulcan B.2	Base Game	Aircraft	True
+ran_a-4au_new	A-4AU	Skyhawk Emporium - A-4s "R" Us	Aircraft	True
+ran_a-4g	A-4G	Base Game	Aircraft	True
+ran_a-4g_new	A-4G(C)	Skyhawk Emporium - A-4s "R" Us	Aircraft	True
+ran_f-35b	F-35B RAN	Euromod - Modern Royal Australian Navy Mod	VTOL	True
+ran_f-35b_late	F-35B RAN	Euromod - Modern Royal Australian Navy Mod	VTOL	True
+ran_mh-60r	MH-60R RAN	Euromod - Modern Royal Australian Navy Mod	Helicopter	True
+ran_s-70b-2_seahawk	S-70B-2 RAN	Euromod - Modern Royal Australian Navy Mod	Helicopter	True
+ran_sea_lynx_3	Sea Lynx Mk.20A	Euromod - Modern Royal Australian Navy Mod	Helicopter	True
+ran_seakingmk50ab	Sea King Mk.50A/B	Euromod - Modern Royal Australian Navy Mod	Helicopter	False
+ran_uh-60m	UH-60M ADF	Euromod - Modern Royal Australian Navy Mod	Helicopter	True
+rcaf_cf-18	CF-18 Hornet	Canadian Armed Forces	Aircraft	True
+rcaf_ch-124	CH-124 Sea King	Canadian Armed Forces	Helicopter	True
+rcaf_ch-124a	CH-124A Sea King	Canadian Armed Forces	Helicopter	True
+rcaf_cp-107_mk1	CP-107 Mk.1	Canadian Armed Forces	Aircraft	True
+rcaf_cp-107_mk1_early	CL-28 Mk. I	Canadian Armed Forces	Aircraft	True
+rcaf_cp-107_mk1_late	CP-107 Mk.1 (Late)	Canadian Armed Forces	Aircraft	True
+rcaf_cp-107_mk2	CP-107 Mk.2	Canadian Armed Forces	Aircraft	True
+rcaf_cp-107_mk2_early	CL-28 Mk.II	Canadian Armed Forces	Aircraft	True
+rcaf_cp-107_mk2_late	CP-107 Mk.2 (Late)	Canadian Armed Forces	Aircraft	True
+rcaf_cp-140_early	CP-140 (Early)	Canadian Armed Forces	Aircraft	True
+rcaf_cp-140_late	CP-140 (Late)	Canadian Armed Forces	Aircraft	True
+rcaf_cp-140a	CP-140A Arcturus	Canadian Armed Forces	Aircraft	True
+rcaf_ef-188b	EF-188B Electric Hornet	Canadian Armed Forces	Aircraft	True
+rcaf_ep-140b	EP-140B Electric Aurora	Canadian Armed Forces	Aircraft	True
+rn_canberra	Canberra	Base Game	Aircraft	True
+rn_frs1	FRS.1	Base Game	VTOL	True
+rn_lynx_has2	Lynx HAS.2	Base Game	Helicopter	True
+rn_merlin_hm1	Merlin HM.1	Euromod - Modern British Navy	Helicopter	True
+rn_merlin_hm2	Merlin HM.2	Euromod - Modern British Navy	Helicopter	True
+rn_nimrod_mr1	HS.801 MR1	Base Game	Aircraft	True
+rn_nimrod_mr2	HS.801 MR2	Base Game	Aircraft	True
+rn_sea_king_has5	Sea King HAS.5	Base Game	Helicopter	True
+rn_sea_king_has6	Sea King HAS.6	Euromod - Modern British Navy	Helicopter	True
+rn_sea_king_hc4	Sea King HC.4	Euromod - Modern British Navy	Helicopter	False
+rn_sea_lynx_has3	Sea Lynx HAS.3	Euromod - Modern British Navy	Helicopter	True
+rn_sea_lynx_mk8	Sea Lynx HMA.8	Euromod - Modern British Navy	Helicopter	True
+rn_wasp_has1	Wasp HAS.1	Base Game	Helicopter	True
+rn_wessex_has1	Wessex HAS.1	Base Game	Helicopter	False
+rn_wessex_has3	Wessex HAS.3	Base Game	Helicopter	True
+rn_wessex_hu5	Wessex HU.5	Base Game	Helicopter	True
+rnn_ah-12a	Wasp AH-12A	Dutch Navy	Helicopter	True
+rnn_sh-14a	SH-14A	Dutch Navy	Helicopter	False
+rnn_sh-14b	SH-14B	Dutch Navy	Helicopter	True
+rnn_sh-14c	SH-14C	Dutch Navy	Helicopter	True
+rnzaf_a-4_kahu	A-4K KAHU	Skyhawk Emporium - A-4s "R" Us	Aircraft	True
+rnzaf_a-4gk	A-4G(K)	Skyhawk Emporium - A-4s "R" Us	Aircraft	True
+rnzaf_a-4k	A-4K	Skyhawk Emporium - A-4s "R" Us	Aircraft	True
+rnzaf_p8	P-8A RNZAF	Euromod - Modern Royal Australian Navy Mod	Aircraft	True
+rok_f15k	rok_f15k	Euromod-South Korea Navy	Aircraft	True
+rok_f35a	rok_F35A	Euromod-South Korea Navy	Aircraft	True
+rok_f4e	rok_f4e	Euromod-South Korea Navy	Aircraft	True
+rok_f5e	rok_f5e	Euromod-South Korea Navy	Aircraft	True
+rok_fa50	FA-50	Euromod-South Korea Navy	Aircraft	True
+rok_kf16	rok_kf16	Euromod-South Korea Navy	Aircraft	True
+rok_kf21	KF-21	Euromod-South Korea Navy	Aircraft	True
+rok_kuh1	KUH-1	Euromod-South Korea Navy	Helicopter	False
+rok_mh60	MH-60R	Euromod-South Korea Navy	Helicopter	True
+rok_mk99	Sea Lynx MK.99	Euromod-South Korea Navy	Helicopter	True
+rok_mk99_a	Sea Lynx MK.99A	Euromod-South Korea Navy	Helicopter	True
+rok_p-3c	rok_p-3c	Euromod-South Korea Navy	Aircraft	True
+rok_uh60	UH-60P	Euromod-South Korea Navy	Helicopter	False
+rs_a330_mrtt	A330 MRTT	French Air Force	Aircraft	False
+shared_settings	?	Base Game		False
+sing_a330_mrtt	A330 MRTT	French Air Force	Aircraft	False
+sov_be12	?	Warsaw Pact Air Power	Aircraft	True
+sov_be12n	?	Warsaw Pact Air Power	Aircraft	True
+sov_il102	?	Warsaw Pact Air Power	Aircraft	True
+sov_il28	?	Warsaw Pact Air Power	Aircraft	True
+sov_il28reb	?	Warsaw Pact Air Power	Aircraft	False
+sov_il28t	?	Warsaw Pact Air Power	Aircraft	True
+sov_m4	?	Warsaw Pact Air Power	Aircraft	True
+sov_mi24d	?	Warsaw Pact Air Power	Helicopter	True
+sov_mi26	?	Warsaw Pact Air Power	Helicopter	False
+sov_mi6	?	Warsaw Pact Air Power	Helicopter	False
+sov_mi8tv	?	Warsaw Pact Air Power	Helicopter	True
+sov_tu22b	?	Warsaw Pact Air Power	Aircraft	True
+sov_tu22kd	?	Warsaw Pact Air Power	Aircraft	True
+sov_tu22pd	?	Warsaw Pact Air Power	Aircraft	False
+sov_tu22rd	?	Warsaw Pact Air Power	Aircraft	False
+sov_yak28p	?	Warsaw Pact Air Power	Aircraft	True
+sov_yak28pp	?	Warsaw Pact Air Power	Aircraft	True
+sp_a330_mrtt	A330 MRTT	French Air Force	Aircraft	False
+sp_ec_665_had-e	EC-665 Tiger	French Helicopter Package	Helicopter	True
+sp_nh90_mspt	HT-29 MSPT	French Helicopter Package	Helicopter	False
+sp_nh90_tth	HT-29 Caimán SPA	French Helicopter Package	Helicopter	False
+spa_a400m_airdroop-para	A400M Atlas	French Air Force	Aircraft	True
+spa_a400m_tankers	A-400M Atlas	French Air Force	Aircraft	False
+spa_ab212	AB-212 ASW	Spanish Navy Mod (Cold War)	Helicopter	True
+spa_ab212v1	AB-212 ASW	Spanish Navy Mod (Modern)	Helicopter	True
+spa_ah-1g	AH-1G	Spanish Navy Mod (Cold War)	Helicopter	True
+spa_av-8a	AV-8S	Spanish Navy Mod (Cold War)	VTOL	True
+spa_av-8b	AV-8B	Spanish Navy Mod (Modern)	VTOL	True
+spa_av-8b_plus	AV-8B+	Spanish Navy Mod (Modern)	VTOL	True
+spa_ef2000	C.16 Typhoon	Spanish Navy Mod (Modern)	Aircraft	True
+spa_f-18a	C.15 (F/A-18A)	Spanish Navy Mod (Modern)	Aircraft	True
+spa_f-18m	C.15M (EF-18M)	Spanish Navy Mod (Modern)	Aircraft	True
+spa_f-4c	F-4C	Spanish Navy Mod (Cold War)	Aircraft	True
+spa_f104g	F-104G	Spanish Navy Mod (Cold War)	Aircraft	True
+spa_f1c	Mirage F1CE	Spanish Navy Mod (Cold War)	Aircraft	True
+spa_f1e	Mirage F1EE	Spanish Navy Mod (Cold War)	Aircraft	True
+spa_md500	MD500	Spanish Navy Mod (Cold War)	Helicopter	True
+spa_mirage_iii	Mirage IIIEE	Spanish Navy Mod (Cold War)	Aircraft	True
+spa_p-3a	P-3A	Spanish Navy Mod (Cold War)	Aircraft	True
+spa_s-55	S-55B	Spanish Navy Mod (Cold War)	Helicopter	True
+spa_sh-3d	SH-3D	Spanish Navy Mod (Cold War)	Helicopter	True
+spa_sh-3d_aew	SH-3D AEW	Spanish Navy Mod (Cold War)	Helicopter	False
+spa_sh-3dv1	SH-3D	Spanish Navy Mod (Modern)		False
+spa_sh-60b	SH-60B LAMPS III	Spanish Navy Mod (Modern)	Helicopter	True
+spa_sh-60b_block1	SH-60B LAMPS III Block1	Spanish Navy Mod (Modern)	Helicopter	True
+spa_sh-60bv1	SH-60B LAMPS III (L51)	Spanish Navy Mod (Modern)	Helicopter	True
+spa_sh-60bv1_block1	SH-60B LAMPS III Block1 (L51)	Spanish Navy Mod (Modern)	Helicopter	True
+swe_a32a	?	Swedish Armed Forces	Aircraft	True
+swe_j29f	?	Swedish Armed Forces	Aircraft	True
+swe_j32b	?	Swedish Armed Forces	Aircraft	True
+swe_j32e	?	Swedish Armed Forces	Aircraft	True
+swe_j35f	?	Swedish Armed Forces	Aircraft	True
+thai_a330_mrtt	A330 MRTT	French Air Force	Aircraft	False
+tur_a400m_airdroop-para	A400M Atlas	French Air Force	Aircraft	True
+tur_a400m_tankers	A-400M Atlas	French Air Force	Aircraft	False
+tw_m2k-5di	Mirage 2000-5DI (1998-2026)	French Air Force	Aircraft	True
+tw_m2k-5ei	Mirage 2000-5EI (1998-2026)	French Air Force	Aircraft	True
+uae_a330_mrtt	A330 MRTT	French Air Force	Aircraft	False
+uae_m2k-9	Mirage 2000-9 (2003-présent)	French Air Force	Aircraft	True
+uae_m2k-9_dad	Mirage 2000-9 DAD (2003-présent)	French Air Force	Aircraft	True
+uae_m2k_dad	Mirage 2000 DAD (1989-2003)	French Air Force	Aircraft	True
+uae_m2k_ead	Mirage 2000 EAD (1986-2003)	French Air Force	Aircraft	True
+uae_m2k_rad	Mirage 2000 RAD (1989-2003)	French Air Force	Aircraft	True
+uk_a330_mrtt	A330 MRTT Voyager	French Air Force	Aircraft	False
+uk_a400m_airdroop-para	A400M Atlas	French Air Force	Aircraft	True
+uk_a400m_tankers	A-400M Atlas	French Air Force	Aircraft	False
+ukr_m2k-5f	Mirage 2000-5F	French Air Force	Aircraft	True
+usaf_b-52d	B-52D	Base Game	Aircraft	True
+usaf_b-52g	B-52G	Base Game	Aircraft	True
+usaf_c-130	C-130	Base Game	Aircraft	True
+usaf_c-141b	C-141B	Base Game	Aircraft	False
+usaf_e-3a	E-3A	Base Game	Aircraft	False
+usaf_f-15a	F-15A	Base Game	Aircraft	True
+usaf_f-15c	F-15C	Base Game	Aircraft	True
+usaf_f-16c_blk40	?	Euromod-South Korea Navy	Aircraft	False
+usaf_f-4d	F-4D	Base Game	Aircraft	True
+usaf_f-4e	F-4E	Base Game	Aircraft	True
+usaf_f-5a	F-5A	Base Game	Aircraft	True
+usaf_f-5e	F-5E	Base Game	Aircraft	True
+usaf_hh-3	HH-3E	Base Game	Helicopter	False
+usaf_kc-10	KC-10	Base Game	Aircraft	False
+usaf_sr-71a	SR-71A Blackbird	Lockheed SR-71A Blackbird	Aircraft	False
+usaf_vc-137c	VC-137C	Base Game	Aircraft	False
+usmc_ah-1t	AH-1T	Base Game	Helicopter	True
+usmc_ah-1w	AH-1W	US Naval Aviation	Helicopter	True
+usmc_ah-1w_late	AH-1W (Late)	US Naval Aviation	Helicopter	True
+usmc_av-8a	AV-8C	Base Game	VTOL	True
+usmc_av-8b+	AV-8B+	US Naval Aviation	VTOL	True
+usmc_ch-46e	CH-46E	US Naval Aviation	Helicopter	False
+usmc_ch-53d	CH-53D	US Naval Aviation	Helicopter	False
+usmc_f-35b	F-35B	US Naval Aviation	VTOL	True
+usmc_f-35b_blk4	F-35B Block 4	US Naval Aviation	VTOL	True
+usmc_kc-130j	KC-130J	US Naval Aviation	Aircraft	False
+usmc_kc-130t	KC-130T	US Naval Aviation	Aircraft	False
+usmc_mv-22b	MV-22B	US Naval Aviation	Helicopter	False
+usmc_uh-1y	UH-1Y Venom	US Naval Aviation	Helicopter	True
+usn_a-3b	A-3B	Base Game	Aircraft	True
+usn_a-4e	A-4E	Skyhawk Emporium - A-4s "R" Us	Aircraft	True
+usn_a-4f	A-4F	Skyhawk Emporium - A-4s "R" Us	Aircraft	True
+usn_a-6e	A-6E	Base Game	Aircraft	True
+usn_a-7e	A-7E	Base Game	Aircraft	True
+usn_ch-46	CH-46	Base Game	Helicopter	False
+usn_ch-46d	CH-46D	US Naval Aviation	Helicopter	False
+usn_e-2c	E-2C	Base Game	Aircraft	False
+usn_e-2d	E-2D	US Naval Aviation	Aircraft	False
+usn_ea-18g	EA-18G	US Naval Aviation	Aircraft	True
+usn_ea-18g_2020	EA-18G (2020)	US Naval Aviation	Aircraft	True
+usn_ea-6b	EA-6B	Base Game	Aircraft	True
+usn_eka-3b	EKA-3B	Base Game	Aircraft	False
+usn_ep-3e	EP-3E	US Naval Aviation	Aircraft	False
+usn_ep-3e_late	EP-3E (Late)	US Naval Aviation	Aircraft	False
+usn_es-3a	ES-3A	US Naval Aviation	Aircraft	False
+usn_f-14a	F-14A	Base Game	Aircraft	True
+usn_f-14b	F-14B	US Naval Aviation	Aircraft	True
+usn_f-35c	F-35C	US Naval Aviation	Aircraft	True
+usn_f-35c_blk4	F-35C Block 4	US Naval Aviation	Aircraft	True
+usn_f-4j	F-4J	Base Game	Aircraft	True
+usn_fa-18a	F/A-18A	Base Game	Aircraft	True
+usn_fa-18a+	F/A-18A+	US Naval Aviation	Aircraft	True
+usn_fa-18c(n)	F/A-18C(N)	US Naval Aviation	Aircraft	True
+usn_fa-18d	F/A-18D	US Naval Aviation	Aircraft	True
+usn_fa-18e	F/A-18E	US Naval Aviation	Aircraft	True
+usn_fa-18e_blk3	F/A-18E Block III	US Naval Aviation	Aircraft	True
+usn_fa-18f	F/A-18F	US Naval Aviation	Aircraft	True
+usn_fa-18f_blk3	F/A-18F Block III	US Naval Aviation	Aircraft	True
+usn_fa-18f_blk3c	F/A-18F Block III (CFT)	US Naval Aviation	Aircraft	True
+usn_hh-60h	HH-60H	US Naval Aviation	Helicopter	True
+usn_ka-3b	KA-3B	Base Game	Aircraft	False
+usn_mh-60r	MH-60R	US Naval Aviation	Helicopter	True
+usn_mh-60r_p2	MH-60R (Phase II)	Euromod - Modern US Navy	Helicopter	True
+usn_mh-60s	MH-60S	Euromod - Modern US Navy	Helicopter	True
+usn_p-2h	P-2H	Base Game	Aircraft	True
+usn_p-3c	P-3C	Base Game	Aircraft	True
+usn_p-8a	P-8A	US Naval Aviation	Aircraft	True
+usn_qh-50c	QH-50C	Base Game	Helicopter	True
+usn_qh-50d	QH-50D	Base Game	Helicopter	True
+usn_ra-3b	RA-3B	Base Game	Aircraft	False
+usn_ra-5c	RA-5C	Base Game	Aircraft	False
+usn_s-2e	S-2E	Base Game	Aircraft	True
+usn_s-3a	S-3A	Base Game	Aircraft	True
+usn_s-3b	S-3B	Albert's S-3B	Aircraft	True
+usn_sh-2f	SH-2F	Base Game	Helicopter	True
+usn_sh-3h	SH-3H	Base Game	Helicopter	True
+usn_sh-60b	SH-60B	US Naval Aviation	Helicopter	True
+usn_sh-60b_late	SH-60B (Late)	Euromod - Modern US Navy	Helicopter	True
+usn_sh-60f	SH-60F	US Naval Aviation	Helicopter	True
+usn_v-19a	V-19A	Base Game	VTOL	True
+wp_il-38	Il-38	Base Game	Aircraft	True
+wp_ka-25	Ka-25PL	Base Game	Helicopter	True
+wp_ka-25ts	Ka-25TS	Base Game	Helicopter	False
+wp_ka-27	Ka-27PL	1143.5 Lijepaya	Helicopter	True
+wp_ka-29	Ka-29	Base Game	Helicopter	True
+wp_lim-6	Lim-6	Base Game	Aircraft	True
+wp_mi-14	Mi-14PL	Base Game	Helicopter	True
+wp_mig-17	MiG-17	Base Game	Aircraft	True
+wp_mig-17as	MiG-17AS	More MiGs	Aircraft	True
+wp_mig-17f	MiG-17F	More MiGs	Aircraft	True
+wp_mig-21	MiG-21bis	Base Game	Aircraft	True
+wp_mig-21bis	MiG-21bis	More MiGs	Aircraft	True
+wp_mig-21bis_lazur-m	MiG-21bis Lazur-M	More MiGs	Aircraft	True
+wp_mig-21bis_lazur-m_82	MiG-21bis Lazur-M	More MiGs	Aircraft	True
+wp_mig-21mf	MiG-21MF	More MiGs	Aircraft	True
+wp_mig-21pfm	MiG-21PFM	More MiGs	Aircraft	True
+wp_mig-21sm	MiG-21SM	More MiGs	Aircraft	True
+wp_mig-23a	MiG-23A	More MiGs	Aircraft	True
+wp_mig-23m	MiG-23M	More MiGs	Aircraft	True
+wp_mig-23mf	MiG-23MF	More MiGs	Aircraft	True
+wp_mig-23ml	MiG-23ML	More MiGs	Aircraft	True
+wp_mig-23mla	MiG-23MLA	More MiGs	Aircraft	True
+wp_mig-23mld	MiG-23MLD	More MiGs	Aircraft	True
+wp_mig-23ms	MiG-23MS	More MiGs	Aircraft	True
+wp_mig-25bm	MiG-25BM	Base Game	Aircraft	True
+wp_mig-25p	MiG-25P	Base Game	Aircraft	True
+wp_mig-25pd	MiG-25PD	Base Game	Aircraft	True
+wp_mig-25pu	MiG-25PU	Base Game	Aircraft	True
+wp_mig-25rb	MiG-25RB	Base Game	Aircraft	True
+wp_mig-27	MiG-27	Base Game	Aircraft	True
+wp_mig-28	MiG-28	Base Game	Aircraft	True
+wp_p-42	P-42	Base Game	Aircraft	True
+wp_p-42_rldn	P-42RLDN	Base Game	Aircraft	False
+wp_su-15	Su-15	Base Game	Aircraft	True
+wp_su-24a	Su-24A	Base Game	Aircraft	True
+wp_su-24km	Su-24KM	Ulyanovsk	Aircraft	True
+wp_su-24m	Su-24M	Base Game	Aircraft	True
+wp_su-27	Su-27P	Sukhoi Su-27	Aircraft	True
+wp_su-27k	Su-27K	1143.5 Lijepaya	Aircraft	True
+wp_su-27km	Su-27KM	Ulyanovsk	Aircraft	True
+wp_su-27ku	Su-27KU	1143.5 Lijepaya	Aircraft	True
+wp_su-27kub	Su-27KUB	1143.5 Lijepaya	Aircraft	True
+wp_su-27sm	Su-27SM	Sukhoi Su-27	Aircraft	True
+wp_su-30m	Su-30M	Sukhoi Su-27	Aircraft	True
+wp_su-30mkk	?	Sukhoi Su-27	Aircraft	True
+wp_su-30sm	Su-30SM	Sukhoi Su-27	Aircraft	True
+wp_su-33	Su-33	1143.5 Kuznetsov	Aircraft	True
+wp_su-35s	Su-35S	Sukhoi Su-27	Aircraft	True
+wp_su-47k	Su-47K	Su-47K	Aircraft	True
+wp_taifun	Ko-45	Base Game	Aircraft	True
+wp_taifun_ew	Ko-45E EW	Base Game	Aircraft	True
+wp_tu-142m	Tu-142M	Base Game	Aircraft	True
+wp_tu-16	Tu-16	Base Game	Aircraft	True
+wp_tu-16k	TU-16K	Base Game	Aircraft	True
+wp_tu-16p	TU-16P	Base Game	Aircraft	False
+wp_tu-22m2	TU-22M2	More MiGs	Aircraft	True
+wp_tu-95rt	Tu-95RT	Base Game	Aircraft	False
+wp_yak-38	Yak-38	Base Game	VTOL	True
+wp_yak-44	Yak-44	1143.5 Lijepaya	Aircraft	False
+yns_su-33	Su-33	1143.5 Kuznetsov	Aircraft	True

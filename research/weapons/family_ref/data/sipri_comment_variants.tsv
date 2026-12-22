@@ -1,0 +1,3 @@
+family	designation	comment_regex	target	kind	reason
+Penguin	Penguin-2	\bMod-?7\b|AGM-119	Penguin Mk 2 Mod 7	variant	SIPRI's Penguin-2 Mod-7 deliveries (US AGM-119B) are the Penguin Mk 2 Mod 7, not plain Penguin Mk 2 (controller ruling, Dec 14)
+Penguin	Penguin-2	\bMod-?\d	Penguin-2	group	a Penguin-2 line naming another Mod has no master row: never plain Penguin Mk 2

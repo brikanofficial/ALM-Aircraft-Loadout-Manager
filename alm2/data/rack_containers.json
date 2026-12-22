@@ -1,0 +1,29 @@
+{
+  "_doc": "Loaded racks ALM adopts as racks of their own round only (FORMAT.md 3m; rackrules.own_racks). 2026-12-12 Brikan, question card: loaded launchers and rocket rails get a count (\"Give them a count\"), and where ALM has no rack of its own the mod's rack is adopted (\"adopt the mods rack where we are missing bomb rack, convert to ALM use\"). The round of such a container is a family with a count stepper 1..n on that container only (in-memory copies with fewer rounds); no other family uses it, ALM's racks do not replace it, and it adds no rack capacity to the pylon's other families. Values say what it is: launcher / rails (missiles or rockets), dedicated (a bomb rack made for one store: the SDB's BRU-61/A, the BBM2's 4 x GJ). Not listed: wp_at-6_rack (Ka-29) - its stock option hangs two racks on a two-position group, which the sheet format cannot split per round; it keeps its count by rack (x1 / x2 racks of two 9M114).",
+  "own_racks": {
+    "mr_gripen_brimstone_rail": "launcher",
+    "sov_mi24d_9m17_twin": "launcher",
+    "sov_mi8tv_9m17_twin": "launcher",
+    "gre_hvar_rack": "rails",
+    "swe_lp_a_antishipheavy_1": "rails",
+    "swe_lp_a_antishipheavy_2": "rails",
+    "swe_lp_a_antishipheavy_3": "rails",
+    "swe_lp_a_antishipheavy_5": "rails",
+    "swe_lp_a_antishipheavy_6": "rails",
+    "swe_lp_a_antishipheavy_7": "rails",
+    "swe_lp_a_cas_1": "rails",
+    "swe_lp_a_cas_2": "rails",
+    "swe_lp_a_cas_3": "rails",
+    "swe_lp_a_cas_4": "rails",
+    "swe_lp_a_casr_1": "rails",
+    "swe_lp_a_casr_2": "rails",
+    "swe_lp_a_casr_3": "rails",
+    "swe_lp_a_casr_4": "rails",
+    "usn_gbu-39_quad": "dedicated",
+    "mr_gripen_gbu39_bru61": "dedicated",
+    "mr_gripen_e_gbu39_bru61s": "dedicated",
+    "usn_bru-61a_storm": "dedicated",
+    "usn_gbu-53_quad": "dedicated",
+    "plaaf_4xgj": "dedicated"
+  }
+}

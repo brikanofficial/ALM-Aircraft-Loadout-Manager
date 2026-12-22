@@ -1,0 +1,26 @@
+"""Clay views of one object in a work blend. python3 v2clay.py <blend> <object> <out prefix>"""
+import sys, math
+sys.path.insert(0, '/home/claude/models/pyl_j11b/scripts')
+import bpy
+import bhelp as H
+blend, which, out = sys.argv[1:4]
+bpy.ops.wm.open_mainfile(filepath=blend)
+sc = bpy.context.scene
+for o in sc.objects:
+    o.hide_render = (o.name != which)
+cols = [(0.62, 0.65, 0.68), (0.35, 0.36, 0.38), (0.75, 0.75, 0.72), (0.08, 0.08, 0.08), (0.1, 0.1, 0.1), (0.05, 0.05, 0.05), (0.3, 0.32, 0.2), (0.9, 0.9, 0.9), (0.45, 0.5, 0.35)]
+for i, m in enumerate(bpy.data.objects[which].data.materials):
+    m.diffuse_color = (*cols[i % len(cols)], 1)
+H.workbench((1400, 700))
+sc.display.shading.show_backface_culling = False
+for nm, d, ortho, tgt in (('side', (1, 0, 0), 3.0, (0, 0.05, -0.15)), ('front', (0, -1, 0), 0.75, (0, 0, -0.17)), ('below', (0, 0, -1), 3.0, (0, 0.05, -0.15)),
+                          ('q34', (0.7, -0.8, -0.45), None, (0, 0, -0.18)), ('lock', (0.55, -0.35, -0.75), None, (0, 0.0, -0.30))):
+    for o in [o for o in bpy.data.objects if o.type == 'CAMERA']:
+        bpy.data.objects.remove(o)
+    if nm == 'lock':
+        H.camera(tgt, d, dist=1.3, lens=50)
+    else:
+        H.camera(tgt, d, ortho=ortho, dist=6 if ortho else 3.6, lens=45)
+    if d == (0, 0, -1):
+        sc.camera.rotation_euler = (math.pi, 0, math.pi / 2)
+    H.render('%s_%s.png' % (out, nm))

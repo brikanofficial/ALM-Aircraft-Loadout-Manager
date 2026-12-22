@@ -1,0 +1,166 @@
+{
+ "_doc": "TASK_371 (plugin FORMAT_REQUESTS 8): sheet field `origin` = the airframe design's country of origin, in the game's nation names (ui/Default/Settings_UI_General.ini [NationFlags]; the game has no Russia flag: Soviet and Russian designs are Soviet; a joint design 'UK/Germany/Italy', the plugin shows the first). `aircraft` (sheet id -> origin) wins, then the first `rules` entry whose regex matches the designation = the sheet id without its operator prefix (text before the first '_'). A licence build is its builder's design only when substantially redesigned (J-11B, H-6K, Westland Sea King / Wessex = builder; licence F-16, Su-27SK, Mirage 5 copies, Agusta-Bell 212 = original designer). No match: no field (the plugin shows the operator's flag).",
+ "aircraft": {
+  "pla_h-6d": "Soviet",
+  "ara_dagger": "France",
+  "ara_uh1": "US",
+  "sov_su25": "Soviet",
+  "sov_su7bm": "Soviet",
+  "sov_su7bmk": "Soviet",
+  "sov_su7um": "Soviet",
+  "usaf_b36": "US",
+  "usn_ad-5": "US",
+  "usn_ad-5n": "US",
+  "usn_ad-5w": "US",
+  "usn_ad-6": "US",
+  "usn_ad-7": "US"
+ },
+ "rules": [
+  [
+   "^j-11b",
+   "China",
+   "Shenyang J-11B family: Chinese redesign of the Su-27 (avionics, composites, WS-10 option)"
+  ],
+  [
+   "^j-11a?$",
+   "Soviet",
+   "J-11 / J-11A: licence-assembled Su-27SK"
+  ],
+  [
+   "^(j-15|j-16|j-10|j-8|jz-8|q-5|sh-5|z-18|z-20|y-8|y-9)",
+   "China",
+   "Chinese designs (J-15 / J-16 Su-27 derivatives redesigned in China; Q-5 from the MiG-19; Y-8 re-engineered An-12, the FQ ASW variant redesigned; Z-18 from the Z-8)"
+  ],
+  [
+   "^j-7",
+   "China",
+   "Chengdu J-7II / E / C / IIIA: re-engineered MiG-21 (J-7E new wing)"
+  ],
+  [
+   "^j-5",
+   "Soviet",
+   "Shenyang J-5: licence MiG-17F"
+  ],
+  [
+   "^h-6(k|j|n)",
+   "China",
+   "Xian H-6K / J / N: redesigned (D-30KP engines, new nose and cockpit)"
+  ],
+  [
+   "^h-6",
+   "Soviet",
+   "Xian H-6A / D: licence Tu-16"
+  ],
+  [
+   "^z-(8|9)",
+   "France",
+   "Changhe Z-8 = Super Frelon, Harbin Z-9 = licence AS365 Dauphin"
+  ],
+  [
+   "^(ps-1|t-2|f-1|sh-60k)$",
+   "Japan",
+   "ShinMaywa PS-1, Mitsubishi T-2 / F-1, Mitsubishi SH-60K (redesigned cabin and rotor)"
+  ],
+  [
+   "^(viggen|j35|j-35|j32|a32|j29|gripen)",
+   "Sweden",
+   "Saab"
+  ],
+  [
+   "^(kf21|fa50)",
+   "South_Korea",
+   "KAI KF-21, FA-50"
+  ],
+  [
+   "^cp-107",
+   "Canada",
+   "Canadair CP-107 Argus (redesigned from the Bristol Britannia)"
+  ],
+  [
+   "^(n22|searchmaster)",
+   "Australia",
+   "GAF Nomad / Searchmaster"
+  ],
+  [
+   "^(c-95|p-95)$",
+   "Brazil",
+   "Embraer EMB-110 / EMB-111"
+  ],
+  [
+   "^pucara",
+   "Argentina",
+   "FMA IA 58 Pucara"
+  ],
+  [
+   "^ec_665",
+   "France/Germany",
+   "Eurocopter Tiger"
+  ],
+  [
+   "^(nh90|sh90)",
+   "France/Germany/Italy/Netherlands",
+   "NHIndustries NH90"
+  ],
+  [
+   "^tornado",
+   "UK/Germany/Italy",
+   "Panavia Tornado"
+  ],
+  [
+   "^(taifun|ef2000)",
+   "UK/Germany/Italy/Spain",
+   "Eurofighter Typhoon"
+  ],
+  [
+   "^a400m",
+   "Spain/France/Germany/UK",
+   "Airbus A400M"
+  ],
+  [
+   "^(merlin|sh-101)",
+   "UK/Italy",
+   "AgustaWestland EH101 / AW101"
+  ],
+  [
+   "^(m2k|mirage|rafale|super_etendard|f1[a-z]|br1150|alouette|sa[-_]|as[-_]|ec_725|h700|dagger)",
+   "France",
+   "Dassault / Breguet / Sud / Aerospatiale / Eurocopter France designs (Mirage 5 copies and upgrades such as the Dagger / Nesher and Pantera stay French)"
+  ],
+  [
+   "^(canberra|vulcan|victor|hunter|gr[13]$|frs1|av-8a$|p1154|nimrod|wessex|wasp|scout|lynx|sea_lynx|sea_king|mk99|sh-14|ah-12a)",
+   "UK",
+   "British designs (Westland Wessex / Sea King re-engineered from Sikorsky; Lynx incl. Dutch SH-14 / Korean Mk99; Dutch AH-12A = Wasp)"
+  ],
+  [
+   "^(mig|su-|yak|tu|il|ka-|mi|be12|m4$|lim|p-42)",
+   "Soviet",
+   "Soviet / Russian designs (Lim-6 = Polish-built MiG-17, Mi-2 = PZL-built Mil design; MiG-28 / P-42 / Su-47K the game's own)"
+  ],
+  [
+   "^ah_mk_1$",
+   "US",
+   "Westland Apache AH Mk 1: licence AH-64D (RR engines), not a redesign"
+  ],
+  [
+   "^(f|fa|ef|cf|ea|rf|kf|f-|a-|av-8b|b-52|c-130|p-3|ap-3|cp-140|ep-140|p-8|p8|p-2|s-2|s-3|sh-2|sh-3|sh-60|mh-60|mh60|hh-60|uh-60|s-70|s-55|s-61|ch-124|hss-2|hu_16|shu_16|qh-50|mq-9|uh-1|ah-1|ah-64|v-19|md500|ab212|ab47)",
+   "US",
+   "US designs, incl. licence builds that were not redesigned (Agusta-Bell 212 / 47, Mitsubishi F-4EJ / HSS-2 / SH-60J, Canadian CH-124 / CP-140, Korean KF-16, F-104S)"
+  ],
+  [
+   "^(tsr2|lightning)",
+   "UK",
+   "BAC TSR-2 (canceled 1965; the RAF design and the what-if export and RN versions) and English Electric / BAC Lightning: British designs (2.0.3 new sheets)"
+  ],
+  [
+   "^(b-?29|b-?47)",
+   "US",
+   "Boeing B-29 Superfortress and B-47 Stratojet (2.0.3 new sheets)"
+  ],
+  [
+   "^ash-3",
+   "US",
+   "Agusta-Sikorsky ASH-3D: licence-built SH-3D, not substantially redesigned, so Sikorsky's design (2.0.3 new sheet)"
+  ]
+ ],
+ "_2.0.5": "2026-12-19: 11 sheet ids the rules do not match (no hyphen in the id, or a designation the rules lack): Bell UH-1 (ara_uh1), Sukhoi Su-7 / Su-25 (sov_su7bm, sov_su7bmk, sov_su7um, sov_su25), Convair B-36 (usaf_b36), Douglas AD-5 / AD-6 / AD-7 Skyraider (usn_ad-*)."
+}

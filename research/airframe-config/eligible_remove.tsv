@@ -1,0 +1,231 @@
+aircraft	family	store	variant	workbook	page	nations	variant_operators	stations
+am_f104g	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S2
+am_f104g	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S2
+am_f104g	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S2
+am_f104s	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S3 W1S2
+am_f104s	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S3 W1S2
+am_f104s	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S3 W1S2
+am_f104sasa	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S3 W1S2
+am_f104sasa	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S3 W1S2
+am_f104sasa	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S3 W1S2
+am_tornado_adv	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ITA	USA	W1S5 W1S7 W1S8 W1S6
+am_tornado_adv	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ITA	USA	W1S5 W1S7 W1S8 W1S6
+am_tornado_adv	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ITA	USA	W1S5 W1S7 W1S8 W1S6
+am_tornado_ecr	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S2
+am_tornado_ecr	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S2
+am_tornado_ecr	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S2
+am_tornado_ids	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S2
+am_tornado_ids	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S2
+am_tornado_ids	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S2
+am_tornado_ids_95	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S2
+am_tornado_ids_95	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S2
+am_tornado_ids_95	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ITA	USA	W1S1 W1S2
+ara_a-4q	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ARG	USA	W1S2 W1S4
+ara_a-4q	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ARG	USA	W1S2 W1S4
+ara_a-4q	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ARG	USA	W1S2 W1S4
+ara_dagger	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ARG	USA	W1S1 W1S2
+ara_dagger	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ARG	USA	W1S1 W1S2
+ara_dagger	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ARG	USA	W1S1 W1S2
+ara_p-3b	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ARG	USA	W2S4 W2S1
+ara_p-3b	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ARG	USA	W2S4 W2S1
+ara_p-3b	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ARG	USA	W2S4 W2S1
+arg_a-4q_new	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ARG	USA	W1S1 W1S3
+arg_a-4q_new	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ARG	USA	W1S1 W1S3
+arg_a-4q_new	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ARG	USA	W1S1 W1S3
+ch_f-16	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_f-16	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_f-16	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_f-16_mlu	aim-9~2006	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_f-16_mlu	aim-9~2006	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_f-16_mlu	aim-9~2006	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_f-5e	aim-9~1973	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_f-5e	aim-9~1973	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_f-5e	aim-9~1973	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_mirage_v_pantera	aim-9~1988	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_mirage_v_pantera	aim-9~1988	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_mirage_v_pantera	aim-9~1988	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_mirage_vc	aim-9~1995	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_mirage_vc	aim-9~1995	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_mirage_vc	aim-9~1995	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_mirage_vfc	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_mirage_vfc	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+ch_mirage_vfc	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S2
+chi_hunter_fga71	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S4
+chi_hunter_fga71	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S4
+chi_hunter_fga71	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	CHL	USA	W1S1 W1S4
+fin_j35fs	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	FIN	USA	W1S1 W1S3 W1S4 W1S2
+fin_j35fs	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	FIN	USA	W1S1 W1S3 W1S4 W1S2
+fin_j35fs	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	FIN	USA	W1S1 W1S3 W1S4 W1S2
+fr_f-8efn	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	FRA	USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	FRA	USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	FRA	USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn_early	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	FRA	USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn_early	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	FRA	USA	W1S2 W1S6 W1S1 W1S5
+fr_f-8efn_early	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	FRA	USA	W1S2 W1S6 W1S1 W1S5
+fr_mirage_iii	aim-9~1965	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ARG AUS FRA CHE	USA	W1S1 W1S5
+fr_mirage_iii	aim-9~1965	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ARG AUS FRA CHE	USA	W1S1 W1S5
+fr_mirage_iii	aim-9~1965	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ARG AUS FRA CHE	USA	W1S1 W1S5
+gre_f-4e	aim-9~1972	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	GRC	USA	W1S3 W1S4
+gre_f-4e	aim-9~1972	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	GRC	USA	W1S3 W1S4
+gre_f-4e	aim-9~1972	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	GRC	USA	W1S3 W1S4
+hn_p-3b	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	GRC	USA	W2S4 W2S1
+hn_p-3b	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	GRC	USA	W2S4 W2S1
+hn_p-3b	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	GRC	USA	W2S4 W2S1
+iaf_f-4e_kurnass	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ISR	USA	W1S1 W1S5 W1S2 W1S3 W1S7 W1S4
+iaf_f-4e_kurnass	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ISR	USA	W1S1 W1S5 W1S2 W1S3 W1S7 W1S4
+iaf_f-4e_kurnass	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ISR	USA	W1S1 W1S5 W1S2 W1S3 W1S7 W1S4
+idf_a-4h	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ISR	USA	W1S1 W1S5
+idf_a-4h	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ISR	USA	W1S1 W1S5
+idf_a-4h	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ISR	USA	W1S1 W1S5
+idf_a-4h	aim-9~1965	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ISR	USA	W1S2 W1S4
+idf_a-4h	aim-9~1965	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ISR	USA	W1S2 W1S4
+idf_a-4h	aim-9~1965	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ISR	USA	W1S2 W1S4
+idn_a-4e	aim-9~1978	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	IDN	USA	W1S2 W1S4
+idn_a-4e	aim-9~1978	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	IDN	USA	W1S2 W1S4
+idn_a-4e	aim-9~1978	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	IDN	USA	W1S2 W1S4
+iriaf_f-4d	aim-9~1967	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	IRN	USA	W1S3 W1S4
+iriaf_f-4d	aim-9~1967	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	IRN	USA	W1S3 W1S4
+iriaf_f-4d	aim-9~1967	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	IRN	USA	W1S3 W1S4
+iriaf_f-4e	aim-9~1972	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	IRN	USA	W1S3 W1S4
+iriaf_f-4e	aim-9~1972	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	IRN	USA	W1S3 W1S4
+iriaf_f-4e	aim-9~1972	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	IRN	USA	W1S3 W1S4
+jasdf_f-1	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	JPN	USA	W1S1 W1S2 W1S6 W1S7
+jasdf_f-1	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	JPN	USA	W1S1 W1S2 W1S6 W1S7
+jasdf_f-1	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	JPN	USA	W1S1 W1S2 W1S6 W1S7
+jasdf_f-35b	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	JPN	USA	W2S1 W2S2
+jasdf_f-35b	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	JPN	USA	W2S1 W2S2
+jasdf_f-35b	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	JPN	USA	W2S1 W2S2
+jasdf_f-4ej	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	JPN	USA	W1S10 W1S12 W1S13 W1S11
+jasdf_f-4ej	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	JPN	USA	W1S10 W1S12 W1S13 W1S11
+jasdf_f-4ej	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	JPN	USA	W1S10 W1S12 W1S13 W1S11
+jasdf_t-2	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	JPN	USA	W1S1 W1S7
+jasdf_t-2	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	JPN	USA	W1S1 W1S7
+jasdf_t-2	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	JPN	USA	W1S1 W1S7
+jasdf_t-2	aim-9~1975	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	JPN	USA	W1S2 W1S6
+jasdf_t-2	aim-9~1975	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	JPN	USA	W1S2 W1S6
+jasdf_t-2	aim-9~1975	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	JPN	USA	W1S2 W1S6
+mm_av-8b_plus	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ITA	USA	W1S7 W1S25 W1S4 W1S8
+mm_av-8b_plus	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ITA	USA	W1S7 W1S25 W1S4 W1S8
+mm_av-8b_plus	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ITA	USA	W1S7 W1S25 W1S4 W1S8
+ms_p1154	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	GBR	USA	W1S1 W1S5 W1S6 W1S2
+ms_p1154	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	GBR	USA	W1S1 W1S5 W1S6 W1S2
+ms_p1154	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	GBR	USA	W1S1 W1S5 W1S6 W1S2
+ph_f-8h	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	PHL	USA	W1S2 W1S6 W1S1 W1S5
+ph_f-8h	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	PHL	USA	W1S2 W1S6 W1S1 W1S5
+ph_f-8h	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	PHL	USA	W1S2 W1S6 W1S1 W1S5
+raaf_f-111c	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	AUS	USA	W2S5 W2S6
+raaf_f-111c	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	AUS	USA	W2S5 W2S6
+raaf_f-111c	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	AUS	USA	W2S5 W2S6
+raaf_f-111c_aup	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	AUS	USA	W2S5 W2S6
+raaf_f-111c_aup	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	AUS	USA	W2S5 W2S6
+raaf_f-111c_aup	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	AUS	USA	W2S5 W2S6
+raaf_f-35a	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	AUS	USA	W4S1 W4S2
+raaf_f-35a	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	AUS	USA	W4S1 W4S2
+raaf_f-35a	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	AUS	USA	W4S1 W4S2
+raaf_f-35a_blk4	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	AUS	USA	W4S1 W4S2
+raaf_f-35a_blk4	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	AUS	USA	W4S1 W4S2
+raaf_f-35a_blk4	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	AUS	USA	W4S1 W4S2
+raaf_fa-18a	aim-9~1985-2004	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	AUS	USA	W1S8 W1S9
+raaf_fa-18a	aim-9~1985-2004	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	AUS	USA	W1S8 W1S9
+raaf_fa-18a	aim-9~1985-2004	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	AUS	USA	W1S8 W1S9
+raaf_fa-18a_2011	aim-9~1985-2004	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	AUS	USA	W1S8 W1S9
+raaf_fa-18a_2011	aim-9~1985-2004	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	AUS	USA	W1S8 W1S9
+raaf_fa-18a_2011	aim-9~1985-2004	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	AUS	USA	W1S8 W1S9
+raaf_fa-18f	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	AUS	USA	W1S2 W1S4 W1S26 W1S24 W1S23 W1S25 W1S3 W1S1
+raaf_fa-18f	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	AUS	USA	W1S2 W1S4 W1S26 W1S24 W1S23 W1S25 W1S3 W1S1
+raaf_fa-18f	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	AUS	USA	W1S2 W1S4 W1S26 W1S24 W1S23 W1S25 W1S3 W1S1
+raf_gr3	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	GBR	USA	W1S1 W1S5
+raf_gr3	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	GBR	USA	W1S1 W1S5
+raf_tsr2_gr2	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	GBR	USA	W2S1 W2S4
+raf_tsr2_gr2	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	GBR	USA	W2S1 W2S4
+raf_tsr2_gr2	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	GBR	USA	W2S1 W2S4
+ran_a-4au_new	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	AUS	USA	W1S1 W1S5
+ran_a-4au_new	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	AUS	USA	W1S1 W1S5
+ran_a-4au_new	aim-9~1972	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	AUS	USA	W1S2 W1S4
+ran_a-4au_new	aim-9~1972	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	AUS	USA	W1S2 W1S4
+ran_a-4g_new	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	AUS NZL	USA	W1S1 W1S2 W1S4 W1S5
+ran_a-4g_new	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	AUS NZL	USA	W1S1 W1S2 W1S4 W1S5
+ran_f-35b	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	AUS	USA	W2S1 W2S2
+ran_f-35b	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	AUS	USA	W2S1 W2S2
+ran_f-35b	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	AUS	USA	W2S1 W2S2
+ran_f-35b_late	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	AUS	USA	W2S1 W2S2
+ran_f-35b_late	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	AUS	USA	W2S1 W2S2
+ran_f-35b_late	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	AUS	USA	W2S1 W2S2
+rcaf_cf-18	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	CAN	USA	W1S14 W1S2 W1S1 W1S13
+rcaf_cf-18	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	CAN	USA	W1S14 W1S2 W1S1 W1S13
+rcaf_cf-18	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	CAN	USA	W1S14 W1S2 W1S1 W1S13
+rcaf_ef-188b	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	CAN	USA	W1S14 W1S13
+rcaf_ef-188b	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	CAN	USA	W1S14 W1S13
+rcaf_ef-188b	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	CAN	USA	W1S14 W1S13
+rn_frs1	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	GBR	USA	W1S1 W1S5
+rn_frs1	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	GBR	USA	W1S1 W1S5
+rn_nimrod_mr2	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	GBR	USA	W1S7 W1S6
+rn_nimrod_mr2	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	GBR	USA	W1S7 W1S6
+rnzaf_a-4_kahu	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	NZL	USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4_kahu	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	NZL	USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4_kahu	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	NZL	USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4gk	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	NZL	USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4gk	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	NZL	USA	W1S1 W1S2 W1S4 W1S5
+rnzaf_a-4k	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	NZL	USA	W1S1 W1S5
+rnzaf_a-4k	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	NZL	USA	W1S1 W1S5
+rnzaf_a-4k	aim-9~1969	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	NZL	USA	W1S2 W1S4
+rnzaf_a-4k	aim-9~1969	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	NZL	USA	W1S2 W1S4
+rok_f15k	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	KOR	USA	W1S1 W1S5 W1S6 W1S2
+rok_f15k	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	KOR	USA	W1S1 W1S5 W1S6 W1S2
+rok_f15k	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	KOR	USA	W1S1 W1S5 W1S6 W1S2
+rok_f35a	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	KOR	USA	W2S1 W2S2
+rok_f35a	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	KOR	USA	W2S1 W2S2
+rok_f35a	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	KOR	USA	W2S1 W2S2
+rok_f4e	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	KOR	USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+rok_f4e	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	KOR	USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+rok_f4e	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	KOR	USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+rok_fa50	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	KOR	USA	W1S2 W1S1
+rok_fa50	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	KOR	USA	W1S2 W1S1
+rok_fa50	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	KOR	USA	W1S2 W1S1
+rok_kf16	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	KOR	USA	W1S1 W1S2
+rok_kf16	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	KOR	USA	W1S1 W1S2
+rok_kf16	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	KOR	USA	W1S1 W1S2
+rok_p-3c	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	KOR	USA	W2S4 W2S1
+rok_p-3c	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	KOR	USA	W2S4 W2S1
+rok_p-3c	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	KOR	USA	W2S4 W2S1
+rsaf_tsr2_gr51	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	SAU	USA	W2S1 W2S4
+rsaf_tsr2_gr51	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	SAU	USA	W2S1 W2S4
+rsaf_tsr2_gr51	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	SAU	USA	W2S1 W2S4
+sin_hunter_fga74	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	SGP	USA	W1S1 W1S5 W1S6 W1S4
+sin_hunter_fga74	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	SGP	USA	W1S1 W1S5 W1S6 W1S4
+sin_hunter_fga74	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	SGP	USA	W1S1 W1S5 W1S6 W1S4
+spa_av-8a	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S5
+spa_av-8a	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S5
+spa_av-8b	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b_plus	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b_plus	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S2 W1S6 W1S7
+spa_av-8b_plus	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S2 W1S6 W1S7
+spa_ef2000	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S3 W1S4 W1S2
+spa_ef2000	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S3 W1S4 W1S2
+spa_ef2000	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S3 W1S4 W1S2
+spa_f-18a	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S3 W1S4 W1S2
+spa_f-18a	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S3 W1S4 W1S2
+spa_f-18a	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S3 W1S4 W1S2
+spa_f-4c	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ESP	USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+spa_f-4c	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ESP	USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+spa_f-4c	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ESP	USA	W1S10 W1S3 W1S12 W1S13 W1S4 W1S11
+spa_f104g	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S7 W1S5 W1S6 W1S8 W1S2
+spa_f104g	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S7 W1S5 W1S6 W1S8 W1S2
+spa_f104g	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S7 W1S5 W1S6 W1S8 W1S2
+spa_mirage_iii	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S5
+spa_mirage_iii	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S5
+spa_mirage_iii	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ESP	USA	W1S1 W1S5
+spa_p-3a	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	ESP	USA	W2S4 W2S1
+spa_p-3a	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	ESP	USA	W2S4 W2S1
+spa_p-3a	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	ESP	USA	W2S4 W2S1
+sui_hunter_f58	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	CHE	USA	W1S1 W1S4
+sui_hunter_f58	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	CHE	USA	W1S1 W1S4
+sui_hunter_f58	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	CHE	USA	W1S1 W1S4
+swe_j29f	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	SWE	USA	W1S1 W1S2
+swe_j29f	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	SWE	USA	W1S1 W1S2
+swe_j29f	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	SWE	USA	W1S1 W1S2
+swe_j35f	aim-9	usn_aim-9c	AIM-9C	Air-to-air missiles	AIM-9	SWE	USA	W1S1 W1S3 W1S4 W1S2
+swe_j35f	aim-9	usn_aim-9g	AIM-9G	Air-to-air missiles	AIM-9	SWE	USA	W1S1 W1S3 W1S4 W1S2
+swe_j35f	aim-9	usn_aim-9h	AIM-9H	Air-to-air missiles	AIM-9	SWE	USA	W1S1 W1S3 W1S4 W1S2

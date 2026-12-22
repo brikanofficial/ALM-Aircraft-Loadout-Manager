@@ -1,0 +1,17 @@
+{
+ "_about": "ALM release config for tools/release.py. 2.0.6 -> 2.0.7 (2026-12-20: button widths, [NotOffered] cargo, Dec 20 mod updates: 24 sheets changed, 1 added).",
+ "old_version": "2.0.6",
+ "new_version": "2.0.7",
+ "repo": "C:\\Users\\<user>\\OneDrive\\Documents\\Modding Projects\\Sea Power\\Aircraft Loadout Manager",
+ "old_dll_sha1": "b7d437c0be988604af974dfa17b19ea507f0aecd",
+ "old_core_sha1": "64cfa5d76285726d4b3fb3b7eff6ddb1bcf521ca",
+ "bin": "plugin\\dist_test",
+ "new_dll_sha1": "76afcaa9cab64d27aa80e6a2dab615287f0b1e91",
+ "new_core_sha1": "3b57c0a550719ea407dd2c892f10e833087046f7",
+ "changelog_line": "2.0.7 (2026-12-20): Weapon version buttons show their full names. Paratroopers, supplies and vehicles can no longer be picked by hand; the premade loadouts that carry them are unchanged. Sheets follow the Dec 20 updates of US Naval Aviation and five other mods.",
+ "text_edits": [],
+ "work": "C:\\Users\\<user>\\alm2build\\release",
+ "backups": "..\\..\\_mod_backups",
+ "sheets_only": null,
+ "_sheets_only": "2026-12-19: null = every rebuilt sheet ships. The store years change ~325 aircraft's presets, and the 2026-12-16 game update plus 21 Workshop updates changed many sheets, so the Dec 15 list (SH-60 + PLAB carriers only) no longer covers 2.0.5. Was: 2026-12-15: 2.0.5 ships the 8 SH-60 sheets (AGM-119B swap) and the 9 PLAB carriers only; the ~200 sheets changed by today's Workshop updates wait for a reviewed release (6 generator tests flag them)."
+}

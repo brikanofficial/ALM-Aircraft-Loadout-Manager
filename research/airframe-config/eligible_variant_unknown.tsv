@@ -1,0 +1,28 @@
+workbook	page	nation	n_aircraft	aircraft
+Air-to-surface missiles	AGM-142	IND	2	iaf_m2ki iaf_m2kti
+Air-to-surface missiles	AGM-65	GBR	1	ms_p1154
+Air-to-surface missiles	AGM-65	IDN	1	usaf_f-5e
+Air-to-surface missiles	AGM-65	JOR	1	usaf_f-5e
+Air-to-surface missiles	AGM-65	MAR	1	usaf_f-5e
+Air-to-surface missiles	AGM-65	MYS	1	usaf_f-5e
+Air-to-surface missiles	AGM-65	SGP	1	sin_hunter_fga74
+Air-to-surface missiles	AGM-65	THA	1	usaf_f-5e
+Air-to-surface missiles	AGM-65	TWN	1	usaf_f-5e
+Air-to-surface missiles	AGM-78	ISR	1	iaf_f-4e_kurnass
+Air-to-surface missiles	AGM-84	CHL	1	ch_p-3ach
+Air-to-surface missiles	AM-39	BRA	2	fr_as_332f fr_ec_725
+Air-to-surface missiles	AM-39	CHL	2	fr_as_332f fr_as_532sc
+Air-to-surface missiles	AM-39	IRQ	3	fr_f1e fr_sa-321 fr_sa-321g
+Air-to-surface missiles	AM-39	KWT	1	fr_f1c
+Air-to-surface missiles	AM-39	LBY	1	fr_f1e
+Air-to-surface missiles	AM-39	PER	1	mgp_ash-3d
+Air-to-surface missiles	JSM	JPN	1	jasdf_f-35b
+Air-to-surface missiles	Kh-23	DDR	4	wp_mig-23mf wp_mig-23ml wp_mig-23mla wp_mig-23mld
+Air-to-surface missiles	Kh-23	IRQ	2	wp_mig-23mf wp_mig-23ml
+Air-to-surface missiles	Kh-25	CSK	2	sov_su25 sov_su7um
+Air-to-surface missiles	Kh-25	POL	1	sov_su7um
+Air-to-surface missiles	Kh-29	CSK	1	sov_su25
+Air-to-surface missiles	Kh-31	CHN	2	wp_su-30mkk wp_su-35s
+Air-to-surface missiles	Sea Eagle	SAU	1	rsaf_tsr2_gr51
+Air-to-surface missiles	Sea Skua	KOR	2	rok_mk99 rok_mk99_a
+Bombs	GBU-15	AUS	2	raaf_f-111c raaf_f-111c_aup

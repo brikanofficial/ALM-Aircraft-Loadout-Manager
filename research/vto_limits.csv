@@ -1,0 +1,21 @@
+aircraft_file,vto_kg,source_url,confidence,note
+mm_av-8b_plus,9415,https://en.wikipedia.org/wiki/McDonnell_Douglas_AV-8B_Harrier_II,medium,"20,755 lb vertical; US Navy history page gives 18,900 lb"
+spa_av-8b,9415,https://en.wikipedia.org/wiki/McDonnell_Douglas_AV-8B_Harrier_II,medium,"20,755 lb vertical; US Navy history page gives 18,900 lb"
+spa_av-8b_plus,9415,https://en.wikipedia.org/wiki/McDonnell_Douglas_AV-8B_Harrier_II,medium,"20,755 lb vertical; US Navy history page gives 18,900 lb"
+usmc_av-8b+,9415,https://en.wikipedia.org/wiki/McDonnell_Douglas_AV-8B_Harrier_II,medium,"20,755 lb vertical; US Navy history page gives 18,900 lb"
+rn_frs1,7992,https://en.wikipedia.org/wiki/British_Aerospace_Sea_Harrier,medium,"17,620 lb vertical (Jane's via Wikipedia; may be FA2 figures)"
+wp_yak-38,11300,https://en.wikipedia.org/wiki/Yakovlev_Yak-38,medium,"Yak-38M vertical 11,300 kg (original Yak-38 10,300 kg)"
+kaloija_yak-38m1,11300,https://en.wikipedia.org/wiki/Yakovlev_Yak-38,low,Yak-38M figure
+jgsdf_mv-22b,23859,https://www.navair.navy.mil/product/MV-22B-Osprey,high,"52,600 lb vertical"
+usmc_mv-22b,23859,https://www.navair.navy.mil/product/MV-22B-Osprey,high,"52,600 lb vertical"
+usn_v-19a,8391,http://www.aerospaceprojectsreview.com/blog/?p=113,medium,"Grumman Design 698: 18,500 lb vertical (user sources)"
+raf_gr1,,,,no vertical takeoff weight found; short takeoff limit applies
+raf_gr3,,,,no vertical takeoff weight found; short takeoff limit applies
+spa_av-8a,,,,no vertical takeoff weight found; short takeoff limit applies
+usmc_av-8a,,,,no vertical takeoff weight found; short takeoff limit applies
+ms_p1154,,,,"no vertical takeoff weight found (forum post only: 9,571 kg, not used)"
+jasdf_f-35b,,,,STOVL: no vertical takeoff weight published; short takeoff limit applies
+ran_f-35b,,,,STOVL: no vertical takeoff weight published; short takeoff limit applies
+ran_f-35b_late,,,,STOVL: no vertical takeoff weight published; short takeoff limit applies
+usmc_f-35b,,,,STOVL: no vertical takeoff weight published; short takeoff limit applies
+usmc_f-35b_blk4,,,,STOVL: no vertical takeoff weight published; short takeoff limit applies

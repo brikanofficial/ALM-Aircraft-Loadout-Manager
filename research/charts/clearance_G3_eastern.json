@@ -1,0 +1,1775 @@
+{
+ "H-6J|type-3-500": {
+  "cleared_from": 2019,
+  "source": "https://thediplomat.com/2020/11/how-the-descendants-of-a-1950s-bomber-transformed-chinas-strike-reach",
+  "status": "sourced",
+  "operator": "PLANAF (now PLAAF)",
+  "quote": "The first H-6J unit was thought to have been stood up in early 2019",
+  "translation": "",
+  "note": "CORRECTION from 2003. H-6J first flew 2014 (Diplomat). Bomb carriage on the naval H-6J not specifically confirmed; airframe year used."
+ },
+ "H-6K (early)|type-3-500": {
+  "cleared_from": 2011,
+  "source": "https://thediplomat.com/2020/11/how-the-descendants-of-a-1950s-bomber-transformed-chinas-strike-reach",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "the first operational unit entered service in 2011 with the PLA Air Force",
+  "translation": "",
+  "note": "CORRECTION from 2003. H-6K first flew Jan 2007 (some sources: service Oct 2009). Wing-pylon bombing confirmed by Sina 2019 photo of an Eastern TC H-6K with 36 x 250 kg low-drag bombs; 500 kg on pylons assumed. 'Late' H-6K (H-6KG-style, ~2020) gated by its own airframe year."
+ },
+ "H-6K (late)|type-3-500": {
+  "cleared_from": 2011,
+  "source": "https://thediplomat.com/2020/11/how-the-descendants-of-a-1950s-bomber-transformed-chinas-strike-reach",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "the first operational unit entered service in 2011 with the PLA Air Force",
+  "translation": "",
+  "note": "CORRECTION from 2003. H-6K first flew Jan 2007 (some sources: service Oct 2009). Wing-pylon bombing confirmed by Sina 2019 photo of an Eastern TC H-6K with 36 x 250 kg low-drag bombs; 500 kg on pylons assumed. 'Late' H-6K (H-6KG-style, ~2020) gated by its own airframe year."
+ },
+ "H-6N|type-3-500": {
+  "cleared_from": 2019,
+  "source": "https://english.www.gov.cn/news/topnews/201910/01/content_WS5d92f0a1c6d0bcf8c4c14798.html",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "China unveiled for the first time its new type of long-range strategic bombers",
+  "translation": "",
+  "note": "CORRECTION from 2003. H-6N unveiled 1 Oct 2019 (first batch may have entered service 2018 per the Diplomat); bomb bay replaced by a semi-recessed missile station (CASI), so only wing-pylon bombs. Bomb carriage not specifically confirmed."
+ },
+ "J-10A|gb-3": {
+  "cleared_from": 2012,
+  "source": "https://en.wikipedia.org/wiki/TG_PGB",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "The series was renamed at Zhuhai Airshow 2012 as the Tian Ge",
+  "translation": "",
+  "note": "GB3 = 250 kg laser-guided bomb (NORINCO GB/TG series; GB1 shown Zhuhai 2008, TG250 in the 2012 line-up). zh.wikipedia lists GB3 among J-10/10A bombs. PLAAF service use unconfirmed (The Diplomat 2018: LT-2 the only guided bomb fielded in quantity). 2012 = earliest public existence; CORRECTION from 2000."
+ },
+ "J-10C|gb-3": {
+  "cleared_from": 2018,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-10",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "于2018年4月16日开始担负战斗值班任务",
+  "translation": "began combat-duty (alert) tasks on 16 April 2018",
+  "note": "J-10C first flew early 2015; combat duty from 16 Apr 2018. GB3 LGB; K/JDC01A pod. CORRECTION from 2003/2005."
+ },
+ "J-10C|pl-12": {
+  "cleared_from": 2018,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-10",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "于2018年4月16日开始担负战斗值班任务",
+  "translation": "began combat-duty (alert) tasks on 16 April 2018",
+  "note": "J-10C first flew early 2015; combat duty from 16 Apr 2018. PL-12 (main MRAAM is PL-15). CORRECTION from 2003/2005."
+ },
+ "J-10C|pl-8": {
+  "cleared_from": 2018,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-10",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "于2018年4月16日开始担负战斗值班任务",
+  "translation": "began combat-duty (alert) tasks on 16 April 2018",
+  "note": "J-10C first flew early 2015; combat duty from 16 Apr 2018. J-10C's standard SRAAM is PL-10; PL-8 carriage assumed from the J-10A. CORRECTION from 2003/2005."
+ },
+ "J-11A|aa-11": {
+  "cleared_from": 1999,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-11",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "1999年9月，歼-11开始交付空军服役。",
+  "translation": "in Sept 1999 the J-11 began delivery to the Air Force",
+  "note": "Spot-check of stock default 1982: licence Su-27SK used only R-73/R-27 (QQ 2025), from J-11 delivery 1999."
+ },
+ "J-11A|fab-250": {
+  "cleared_from": 1999,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-11",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "1999年9月，歼-11开始交付空军服役。",
+  "translation": "in Sept 1999 the J-11 began delivery to the Air Force",
+  "note": "Licence Su-27SK: unguided bombs/rockets only (aerocorner; QQ 2025: no precision AG). J-11A = later batches with R-77E (year not found; gated by airframe). CORRECTION from 1962."
+ },
+ "J-11BGH|aa-10": {
+  "never": true,
+  "source": "https://www.chinanews.com.cn/m/mil/2015/09-02/7502814.shtml",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "机载武器换装PL-12主动雷达制导空空导弹",
+  "translation": "airborne weapons changed to the PL-12 active-radar-guided air-to-air missile",
+  "note": "NOT CONFIRMED: the J-11B line replaced Russian R-27 with PL-8/PL-12 (domestic Type 1493 fire control). Western lists of R-27/R-73 for 'the J-11' are generic to the family. Treated as never; revisit if a source shows retained capability."
+ },
+ "J-11BGH|aa-11": {
+  "never": true,
+  "source": "https://www.chinanews.com.cn/m/mil/2015/09-02/7502814.shtml",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "机载武器换装PL-12主动雷达制导空空导弹",
+  "translation": "airborne weapons changed to the PL-12 active-radar-guided air-to-air missile",
+  "note": "NOT CONFIRMED: the J-11B line replaced Russian R-73 with PL-8/PL-12 (domestic Type 1493 fire control). Western lists of R-27/R-73 for 'the J-11' are generic to the family. Treated as never; revisit if a source shows retained capability."
+ },
+ "J-11BGH|fab-250": {
+  "cleared_from": 2022,
+  "source": "https://militarywatchmagazine.com/article/first-j-11bgh-fighters-with-aesa-radars-join-china-s-naval-aviation-how-capable-are-they",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "only confirmed on March 17",
+  "translation": "",
+  "note": "first naval unit with J-11BGH confirmed 17 Mar 2022. J-11B carries 500 kg bombs (QQ 2025) and 250-3/4 bombs (Sina 2019, rare). CORRECTION from 1975."
+ },
+ "J-11BGH|fab-500": {
+  "cleared_from": 2022,
+  "source": "https://militarywatchmagazine.com/article/first-j-11bgh-fighters-with-aesa-radars-join-china-s-naval-aviation-how-capable-are-they",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "only confirmed on March 17",
+  "translation": "",
+  "note": "first naval unit with J-11BGH confirmed 17 Mar 2022. J-11B carries 500 kg bombs (QQ 2025) and 250-3/4 bombs (Sina 2019, rare). CORRECTION from 1975."
+ },
+ "J-11BG|aa-10": {
+  "never": true,
+  "source": "https://www.chinanews.com.cn/m/mil/2015/09-02/7502814.shtml",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "机载武器换装PL-12主动雷达制导空空导弹",
+  "translation": "airborne weapons changed to the PL-12 active-radar-guided air-to-air missile",
+  "note": "NOT CONFIRMED: the J-11B line replaced Russian R-27 with PL-8/PL-12 (domestic Type 1493 fire control). Western lists of R-27/R-73 for 'the J-11' are generic to the family. Treated as never; revisit if a source shows retained capability."
+ },
+ "J-11BG|aa-11": {
+  "never": true,
+  "source": "https://www.chinanews.com.cn/m/mil/2015/09-02/7502814.shtml",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "机载武器换装PL-12主动雷达制导空空导弹",
+  "translation": "airborne weapons changed to the PL-12 active-radar-guided air-to-air missile",
+  "note": "NOT CONFIRMED: the J-11B line replaced Russian R-73 with PL-8/PL-12 (domestic Type 1493 fire control). Western lists of R-27/R-73 for 'the J-11' are generic to the family. Treated as never; revisit if a source shows retained capability."
+ },
+ "J-11BG|fab-250": {
+  "cleared_from": 2019,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-11",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "《簡氏》2019年報道",
+  "translation": "Janes reported in 2019",
+  "note": "AESA upgrade first reported 2019 (light-gray radome). J-11B carries 500 kg bombs (QQ 2025) and 250-3/4 bombs (Sina 2019, rare). CORRECTION from 1975."
+ },
+ "J-11BG|fab-500": {
+  "cleared_from": 2019,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-11",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "《簡氏》2019年報道",
+  "translation": "Janes reported in 2019",
+  "note": "AESA upgrade first reported 2019 (light-gray radome). J-11B carries 500 kg bombs (QQ 2025) and 250-3/4 bombs (Sina 2019, rare). CORRECTION from 1975."
+ },
+ "J-11BH|aa-10": {
+  "never": true,
+  "source": "https://www.chinanews.com.cn/m/mil/2015/09-02/7502814.shtml",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "机载武器换装PL-12主动雷达制导空空导弹",
+  "translation": "airborne weapons changed to the PL-12 active-radar-guided air-to-air missile",
+  "note": "NOT CONFIRMED: the J-11B line replaced Russian R-27 with PL-8/PL-12 (domestic Type 1493 fire control). Western lists of R-27/R-73 for 'the J-11' are generic to the family. Treated as never; revisit if a source shows retained capability."
+ },
+ "J-11BH|aa-11": {
+  "never": true,
+  "source": "https://www.chinanews.com.cn/m/mil/2015/09-02/7502814.shtml",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "机载武器换装PL-12主动雷达制导空空导弹",
+  "translation": "airborne weapons changed to the PL-12 active-radar-guided air-to-air missile",
+  "note": "NOT CONFIRMED: the J-11B line replaced Russian R-73 with PL-8/PL-12 (domestic Type 1493 fire control). Western lists of R-27/R-73 for 'the J-11' are generic to the family. Treated as never; revisit if a source shows retained capability."
+ },
+ "J-11BH|fab-250": {
+  "cleared_from": 2010,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-11",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "為海軍航空兵發展的殲-11B型，自2010年起交付",
+  "translation": "naval J-11B, delivered from 2010",
+  "note": "naval J-11B. J-11B carries 500 kg bombs (QQ 2025) and 250-3/4 bombs (Sina 2019, rare). CORRECTION from 1975."
+ },
+ "J-11BH|fab-500": {
+  "cleared_from": 2010,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-11",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "為海軍航空兵發展的殲-11B型，自2010年起交付",
+  "translation": "naval J-11B, delivered from 2010",
+  "note": "naval J-11B. J-11B carries 500 kg bombs (QQ 2025) and 250-3/4 bombs (Sina 2019, rare). CORRECTION from 1975."
+ },
+ "J-11B|aa-10": {
+  "never": true,
+  "source": "https://www.chinanews.com.cn/m/mil/2015/09-02/7502814.shtml",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "机载武器换装PL-12主动雷达制导空空导弹",
+  "translation": "airborne weapons changed to the PL-12 active-radar-guided air-to-air missile",
+  "note": "NOT CONFIRMED: the J-11B line replaced Russian R-27 with PL-8/PL-12 (domestic Type 1493 fire control). Western lists of R-27/R-73 for 'the J-11' are generic to the family. Treated as never; revisit if a source shows retained capability."
+ },
+ "J-11B|aa-11": {
+  "never": true,
+  "source": "https://www.chinanews.com.cn/m/mil/2015/09-02/7502814.shtml",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "机载武器换装PL-12主动雷达制导空空导弹",
+  "translation": "airborne weapons changed to the PL-12 active-radar-guided air-to-air missile",
+  "note": "NOT CONFIRMED: the J-11B line replaced Russian R-73 with PL-8/PL-12 (domestic Type 1493 fire control). Western lists of R-27/R-73 for 'the J-11' are generic to the family. Treated as never; revisit if a source shows retained capability."
+ },
+ "J-11B|fab-250": {
+  "cleared_from": 2007,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-11",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "首批量產機於2007年服役",
+  "translation": "the first production aircraft entered service in 2007",
+  "note": "prototypes 2003/2004, test aircraft to CFTE 2006. J-11B carries 500 kg bombs (QQ 2025) and 250-3/4 bombs (Sina 2019, rare). CORRECTION from 1975."
+ },
+ "J-11B|fab-500": {
+  "cleared_from": 2007,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-11",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "首批量產機於2007年服役",
+  "translation": "the first production aircraft entered service in 2007",
+  "note": "prototypes 2003/2004, test aircraft to CFTE 2006. J-11B carries 500 kg bombs (QQ 2025) and 250-3/4 bombs (Sina 2019, rare). CORRECTION from 1975."
+ },
+ "J-11|aa-11": {
+  "cleared_from": 1999,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-11",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "1999年9月，歼-11开始交付空军服役。",
+  "translation": "in Sept 1999 the J-11 began delivery to the Air Force",
+  "note": "Spot-check of stock default 1982: licence Su-27SK used only R-73/R-27 (QQ 2025), from J-11 delivery 1999."
+ },
+ "J-11|fab-250": {
+  "cleared_from": 1999,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-11",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "1999年9月，歼-11开始交付空军服役。",
+  "translation": "in Sept 1999 the J-11 began delivery to the Air Force",
+  "note": "Licence Su-27SK: unguided bombs/rockets only (aerocorner; QQ 2025: no precision AG). J-11A = later batches with R-77E (year not found; gated by airframe). CORRECTION from 1962."
+ },
+ "J-15T|gb-500": {
+  "cleared_from": 2025,
+  "source": "http://www.news.cn/20250922/fbe3cb9b4d7d4c3c9b6852760fec7f1c/c.html",
+  "status": "sourced",
+  "operator": "PLAN",
+  "quote": "已于此前成功完成在福建舰上的首次弹射起飞",
+  "translation": "(the J-15T, J-35, KJ-600) have completed their first catapult launches on the Fujian",
+  "note": "CORRECTION from 2017/2008: CATOBAR J-15T prototype flew ~2016, unveiled at the Sept 2025 parade; first Fujian catapult launches reported 22 Sept 2025. 500 kg guided bombs carriage not individually sourced."
+ },
+ "J-15T|kd-88": {
+  "cleared_from": 2025,
+  "source": "http://www.news.cn/20250922/fbe3cb9b4d7d4c3c9b6852760fec7f1c/c.html",
+  "status": "sourced",
+  "operator": "PLAN",
+  "quote": "已于此前成功完成在福建舰上的首次弹射起飞",
+  "translation": "(the J-15T, J-35, KJ-600) have completed their first catapult launches on the Fujian",
+  "note": "CORRECTION from 2017/2008: CATOBAR J-15T prototype flew ~2016, unveiled at the Sept 2025 parade; first Fujian catapult launches reported 22 Sept 2025. KD-88 (spot-check of stock default 2008) carriage not individually sourced."
+ },
+ "J-15T|type-3-250": {
+  "cleared_from": 2025,
+  "source": "http://www.news.cn/20250922/fbe3cb9b4d7d4c3c9b6852760fec7f1c/c.html",
+  "status": "sourced",
+  "operator": "PLAN",
+  "quote": "已于此前成功完成在福建舰上的首次弹射起飞",
+  "translation": "(the J-15T, J-35, KJ-600) have completed their first catapult launches on the Fujian",
+  "note": "CORRECTION from 2017/2008: CATOBAR J-15T prototype flew ~2016, unveiled at the Sept 2025 parade; first Fujian catapult launches reported 22 Sept 2025. 250 kg bombs carriage not individually sourced."
+ },
+ "J-15T|yj-12": {
+  "never": true,
+  "source": "https://www.spasconsulting.com/p/images-confirm-that-newly-unveiled",
+  "status": "sourced",
+  "operator": "PLAAF / PLAN",
+  "quote": "too large and heavy to be carried by either the J-16 or the J-15T",
+  "translation": "",
+  "note": "Analyst view: air-launched YJ-12 carried only by H-6K/J/N/G/L; no confirmed fighter carriage (ifeng 2020 speculates about a J-16 belly station; weaponsystems.net 'possibly'). Treated as never; revisit if photographed."
+ },
+ "J-16|gb-500": {
+  "cleared_from": 2020,
+  "source": "https://mil.ifeng.com/c/7uHAufPPh8H",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "根据公开报道主要承担的还是夺取并保持空中优势类任务",
+  "translation": "according to public reports it mainly performed air-superiority tasks",
+  "note": "CORRECTION from 2017: the 2017 Sina document shows prototype trials (500 kg guided weapons (prototype seen with TL500/GB6 dispenser, Mar 2016)). ifeng (Feb 2020): J-16 units only then began showing strike loads (YJ-83K) after years of air-superiority use. J-16 entered service ~2014-15."
+ },
+ "J-16|type-3-250": {
+  "cleared_from": 2020,
+  "source": "https://mil.ifeng.com/c/7uHAufPPh8H",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "根据公开报道主要承担的还是夺取并保持空中优势类任务",
+  "translation": "according to public reports it mainly performed air-superiority tasks",
+  "note": "CORRECTION from 2017: the 2017 Sina document shows prototype trials (250 kg bombs (prototype seen with 250 kg cluster bombs, Mar 2016)). ifeng (Feb 2020): J-16 units only then began showing strike loads (YJ-83K) after years of air-superiority use. J-16 entered service ~2014-15."
+ },
+ "J-16|yj-12": {
+  "never": true,
+  "source": "https://www.spasconsulting.com/p/images-confirm-that-newly-unveiled",
+  "status": "sourced",
+  "operator": "PLAAF / PLAN",
+  "quote": "too large and heavy to be carried by either the J-16 or the J-15T",
+  "translation": "",
+  "note": "Analyst view: air-launched YJ-12 carried only by H-6K/J/N/G/L; no confirmed fighter carriage (ifeng 2020 speculates about a J-16 belly station; weaponsystems.net 'possibly'). Treated as never; revisit if photographed."
+ },
+ "J-7II (MiG-21F-13 lineage)|pl-5": {
+  "cleared_from": 1987,
+  "source": "https://www.key.aero/forum/modern-military-aviation/2716-a-brief-history-of-pla-air-to-air-missiles",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "The IR PL-5B entered production in September 1986",
+  "translation": "",
+  "note": "Default confirmed (game store year 1987). PLA 7th Air Division J-7II flew with PL-5 in the 1980s (easternorbat.com); J-7IIH GJ3-D beam handles PL-2/PL-5B/PL-8 (en.wikipedia J-7 variants)."
+ },
+ "J-8B|type-3-250": {
+  "cleared_from": 1995,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-8",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "直至1995年12月完成设计定型",
+  "translation": "design finalisation completed only in December 1995",
+  "note": "CORRECTION (earlier than the 2016 article date): J-8B (J-8II Batch 02) finalised Dec 1995, then delivered; first J-8II batch to units Dec 1989 (guancha.cn). J-8 family can carry ten 250-2/250-3 or five 500 kg bombs, but was flown as an interceptor (migflug)."
+ },
+ "J-8E|pl-8": {
+  "never": true,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-8",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "增加使用霹雳-5 空对空导弹的能力",
+  "translation": "added the ability to use the PL-5 air-to-air missile",
+  "note": "J-8E = mid-life upgrade of the nose-intake J-8A (first flight 24 Nov 1992, appraisal Jul 1993); sources name PL-5 only, no PL-8. PL-8 belongs to the J-8B Block 02 / J-8H/F. Treated as never; revisit if a source shows PL-8 on the J-8E."
+ },
+ "J-8F|type-3-250": {
+  "cleared_from": 2002,
+  "source": "https://zh.wikipedia.org/wiki/%E6%AD%BC-8",
+  "status": "sourced",
+  "operator": "PLAAF",
+  "quote": "2000年12月20日该型号首飞，2002年交付部队使用",
+  "translation": "first flight 20 Dec 2000, delivered to units in 2002",
+  "note": "CORRECTION (earlier than the 2016 article date). J-8F added precision air-to-ground capability; unguided 250 kg bombs as J-8B."
+ },
+ "Ka-27PL|as-20": {
+  "cleared_from": 2003,
+  "source": "https://en.wikipedia.org/wiki/Kh-35",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF)",
+  "quote": "Kh-35 (3M-24) - Base naval version for Russia (2003).",
+  "translation": "",
+  "note": "Spot-check: default confirmed. Helicopter version Kh-35V for Ka-27/Ka-28 (aviaru.rf Kh-35 page, photo of Ka-27PL with Kh-35V). Exact Kh-35V service year not found."
+ },
+ "Ka-28 (export)|as-20": {
+  "never": true,
+  "source": "https://www.globalsecurity.org/military/world/china/yu-7.htm",
+  "status": "sourced",
+  "operator": "PLAN",
+  "quote": "the Ka-28 can carry two Russian-made APR-3E anti-submarine torpedoes",
+  "translation": "",
+  "note": "China bought 14 Ka-28 ASW helicopters (late 1990s/early 2000s, CMSI report); no evidence China acquired Kh-35/Kh-35V for them (Kh-35V exists for Russian Ka-27PL). Treated as never for the PLAN; revisit if a Chinese Kh-35 purchase is found."
+ },
+ "Lim-6bis|fab-250": {
+  "cleared_from": 1963,
+  "source": "http://www.samolotypolskie.pl/samoloty/2283/126/Lim-5-PZL-Lim-62",
+  "status": "sourced",
+  "operator": "Poland",
+  "quote": "Pierwsze 10 egz. otrzymał 53 PLM-Sz w Mirosławcu 28.03.1963 r.",
+  "translation": "the 53rd fighter-attack regiment at Miroslawiec received the first 10 on 28.03.1963",
+  "note": "CORRECTION (earlier than the 2007 document default, which is only the article date). FAB-250 trials on CM 10-30 from 28 Aug 1962 (shinden.org); 250-kg bombs in the final Lim-6bis fit (airwar lim6). State tests Apr-Jun 1964, formal acceptance 14 Sep 1964 (MAPS museum PDF) - use 1964 if formal acceptance is wanted."
+ },
+ "MiG-17 / MiG-17F|fab-100": {
+  "cleared_from": 1952,
+  "source": "https://www.airwar.ru/enc/fighter/mig17.html",
+  "status": "sourced",
+  "operator": "USSR / Warsaw Pact",
+  "quote": "серийные МиГ-17 получили возможность нести ... две бомбы по 50 или 100 кг",
+  "translation": "series MiG-17s gained the ability to carry two 50 or 100 kg bombs",
+  "note": "Production ordered 1 Sep 1951 (MAP order 851); D4-50 bomb holders added during production; service from 1952. MiG-17F (1953) adds 250 kg."
+ },
+ "MiG-17F|fab-100": {
+  "cleared_from": 1953,
+  "source": "http://allscale.ru/product/716",
+  "status": "sourced",
+  "operator": "USSR / Warsaw Pact",
+  "quote": "Принят на вооружение 15 июля 1953 года.",
+  "translation": "accepted into service 15 July 1953",
+  "note": "MiG-17F (SF): VK-1F engine and two underwing bombs up to 250 kg; accepted 15 Jul 1953."
+ },
+ "MiG-21 (generic 4-pylon sheet)|fab-100": {
+  "cleared_from": 1965,
+  "source": "https://www.airbase.ru/hangar/russia/mikoyan/mig/21",
+  "status": "sourced",
+  "operator": "Warsaw Pact",
+  "quote": "МиГ-21С (1965 г.) - серийный истребитель.",
+  "translation": "MiG-21S (1965) - series-production fighter",
+  "note": "Generic sheet copies the bis layout; first 4-pylon fighter variants MiG-21R/S date from 1965 (vhu.sk also gives MiG-21S 1965). Use the variant year if the generic airframe stands for a later model."
+ },
+ "MiG-21 (generic 4-pylon sheet)|fab-250": {
+  "cleared_from": 1965,
+  "source": "https://www.airbase.ru/hangar/russia/mikoyan/mig/21",
+  "status": "sourced",
+  "operator": "Warsaw Pact",
+  "quote": "МиГ-21С (1965 г.) - серийный истребитель.",
+  "translation": "MiG-21S (1965) - series-production fighter",
+  "note": "Generic sheet copies the bis layout; first 4-pylon fighter variants MiG-21R/S date from 1965 (vhu.sk also gives MiG-21S 1965). Use the variant year if the generic airframe stands for a later model."
+ },
+ "MiG-21F-13 (Finland)|fab-250": {
+  "never": true,
+  "source": "https://www.airuniversity.af.edu/Portals/10/AUPress/Papers/WF_97_Moxley_learning_from_the_best.1.pdf",
+  "status": "sourced",
+  "operator": "Finland",
+  "quote": "the FINAF trained and equipped exclusively for air- to- air combat",
+  "translation": "",
+  "note": "Finnish AF never cleared or stocked air-to-ground stores for its MiG-21s; the AG mission came only with the late-1990s reform (F/A-18). Last Finnish MiG-21 flight 7.3.1998 (ilmailumuseot.fi). Never cleared for this operator. Soviet type clearance would be 1960-61 (airwar mig21f13: bombs, 2 x PU-12-40 for S-24). POLICY CHOICE for the user."
+ },
+ "MiG-21F-13 (Finland)|fab-500": {
+  "never": true,
+  "source": "https://www.airuniversity.af.edu/Portals/10/AUPress/Papers/WF_97_Moxley_learning_from_the_best.1.pdf",
+  "status": "sourced",
+  "operator": "Finland",
+  "quote": "the FINAF trained and equipped exclusively for air- to- air combat",
+  "translation": "",
+  "note": "Finnish AF never cleared or stocked air-to-ground stores for its MiG-21s; the AG mission came only with the late-1990s reform (F/A-18). Last Finnish MiG-21 flight 7.3.1998 (ilmailumuseot.fi). Never cleared for this operator. Soviet type clearance would be 1960-61 (airwar mig21f13: bombs, 2 x PU-12-40 for S-24). POLICY CHOICE for the user."
+ },
+ "MiG-21F-13 (Finland)|s-24": {
+  "never": true,
+  "source": "https://www.airuniversity.af.edu/Portals/10/AUPress/Papers/WF_97_Moxley_learning_from_the_best.1.pdf",
+  "status": "sourced",
+  "operator": "Finland",
+  "quote": "the FINAF trained and equipped exclusively for air- to- air combat",
+  "translation": "",
+  "note": "Finnish AF never cleared or stocked air-to-ground stores for its MiG-21s; the AG mission came only with the late-1990s reform (F/A-18). Last Finnish MiG-21 flight 7.3.1998 (ilmailumuseot.fi). Never cleared for this operator. Soviet type clearance would be 1960-61 (airwar mig21f13: bombs, 2 x PU-12-40 for S-24). POLICY CHOICE for the user."
+ },
+ "MiG-21MF|aa-8": {
+  "cleared_from": 1974,
+  "source": "https://www.airwar.ru/weapon/avv/r60.html",
+  "status": "sourced",
+  "operator": "USSR / Warsaw Pact",
+  "quote": "К-60 под наименованием Р-60 была принята на вооружение",
+  "translation": "the K-60 was accepted into service under the name R-60",
+  "note": "R-60 accepted 18 Dec 1973, so first service year 1974; carrier list names MiG-21MF; date of the MF/export retrofit not found, 1974 is the earliest possible (WP export of R-60 may be later)."
+ },
+ "MiG-21MF|fab-100": {
+  "cleared_from": 1972,
+  "source": "https://luftfahrtmuseum-rothenburg.de/flugzeuge/mig-21/mig-21-mf",
+  "status": "sourced",
+  "operator": "Warsaw Pact (NVA, Poland)",
+  "quote": "Von Mai 1972 bis Februar 1974 wurden 47 MiG-21MF ... der NVA zugeführt",
+  "translation": "From May 1972 to Feb 1974, 47 MiG-21MF were delivered to the NVA",
+  "note": "MF built from 1970 (aviadejavu/airbase.ru); first WP deliveries 1972 (NVA May 1972, Poland Nov 1972). Same page: bombs, also multiple bomb racks. Use 1970 if Soviet MF use counts."
+ },
+ "MiG-21MF|fab-250": {
+  "cleared_from": 1972,
+  "source": "https://luftfahrtmuseum-rothenburg.de/flugzeuge/mig-21/mig-21-mf",
+  "status": "sourced",
+  "operator": "Warsaw Pact (NVA, Poland)",
+  "quote": "Von Mai 1972 bis Februar 1974 wurden 47 MiG-21MF ... der NVA zugeführt",
+  "translation": "From May 1972 to Feb 1974, 47 MiG-21MF were delivered to the NVA",
+  "note": "MF built from 1970 (aviadejavu/airbase.ru); first WP deliveries 1972 (NVA May 1972, Poland Nov 1972). Same page: bombs, also multiple bomb racks. Use 1970 if Soviet MF use counts."
+ },
+ "MiG-21SM|aa-8": {
+  "cleared_from": 1974,
+  "source": "https://www.airwar.ru/weapon/avv/r60.html",
+  "status": "sourced",
+  "operator": "USSR / Warsaw Pact",
+  "quote": "К-60 под наименованием Р-60 была принята на вооружение",
+  "translation": "the K-60 was accepted into service under the name R-60",
+  "note": "R-60 accepted 18 Dec 1973, so first service year 1974; carrier list names MiG-21SM; retrofit date not found, 1974 is the earliest possible."
+ },
+ "MiG-21SM|fab-100": {
+  "cleared_from": 1968,
+  "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%93-21",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "бомбы и зажигательные баки калибром до 500 кг",
+  "translation": "bombs and incendiary tanks of up to 500 kg caliber",
+  "note": "MiG-21SM built 1968-1971 for the VVS; four underwing pylons with bombs up to 500 kg; MBD racks for 100 kg bombs on the inner pylons (airwar mig21sm)."
+ },
+ "MiG-21SM|fab-250": {
+  "cleared_from": 1968,
+  "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%93-21",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "бомбы и зажигательные баки калибром до 500 кг",
+  "translation": "bombs and incendiary tanks of up to 500 kg caliber",
+  "note": "MiG-21SM built 1968-1971 for the VVS; four underwing pylons with bombs up to 500 kg; MBD racks for 100 kg bombs on the inner pylons (airwar mig21sm)."
+ },
+ "MiG-21bis (Finland)|fab-100": {
+  "never": true,
+  "source": "https://www.airuniversity.af.edu/Portals/10/AUPress/Papers/WF_97_Moxley_learning_from_the_best.1.pdf",
+  "status": "sourced",
+  "operator": "Finland",
+  "quote": "the FINAF trained and equipped exclusively for air- to- air combat",
+  "translation": "",
+  "note": "Finnish AF never cleared or stocked air-to-ground stores for its MiG-21s; the AG mission came only with the late-1990s reform (F/A-18). Last Finnish MiG-21 flight 7.3.1998 (ilmailumuseot.fi). Never cleared for this operator. Soviet type clearance would be 1972 (airwar mig21b). POLICY CHOICE for the user."
+ },
+ "MiG-21bis (Finland)|fab-250": {
+  "never": true,
+  "source": "https://www.airuniversity.af.edu/Portals/10/AUPress/Papers/WF_97_Moxley_learning_from_the_best.1.pdf",
+  "status": "sourced",
+  "operator": "Finland",
+  "quote": "the FINAF trained and equipped exclusively for air- to- air combat",
+  "translation": "",
+  "note": "Finnish AF never cleared or stocked air-to-ground stores for its MiG-21s; the AG mission came only with the late-1990s reform (F/A-18). Last Finnish MiG-21 flight 7.3.1998 (ilmailumuseot.fi). Never cleared for this operator. Soviet type clearance would be 1972 (airwar mig21b). POLICY CHOICE for the user."
+ },
+ "MiG-21bis (Finland)|fab-500": {
+  "never": true,
+  "source": "https://www.airuniversity.af.edu/Portals/10/AUPress/Papers/WF_97_Moxley_learning_from_the_best.1.pdf",
+  "status": "sourced",
+  "operator": "Finland",
+  "quote": "the FINAF trained and equipped exclusively for air- to- air combat",
+  "translation": "",
+  "note": "Finnish AF never cleared or stocked air-to-ground stores for its MiG-21s; the AG mission came only with the late-1990s reform (F/A-18). Last Finnish MiG-21 flight 7.3.1998 (ilmailumuseot.fi). Never cleared for this operator. Soviet type clearance would be 1972 (airwar mig21b). POLICY CHOICE for the user."
+ },
+ "MiG-21bis (Finland)|s-24": {
+  "never": true,
+  "source": "https://www.airuniversity.af.edu/Portals/10/AUPress/Papers/WF_97_Moxley_learning_from_the_best.1.pdf",
+  "status": "sourced",
+  "operator": "Finland",
+  "quote": "the FINAF trained and equipped exclusively for air- to- air combat",
+  "translation": "",
+  "note": "Finnish AF never cleared or stocked air-to-ground stores for its MiG-21s; the AG mission came only with the late-1990s reform (F/A-18). Last Finnish MiG-21 flight 7.3.1998 (ilmailumuseot.fi). Never cleared for this operator. Soviet type clearance would be 1972 (airwar mig21b). POLICY CHOICE for the user."
+ },
+ "MiG-21bis Lazur-M (1982)|fab-100": {
+  "cleared_from": 1972,
+  "source": "https://www.airwar.ru/enc/fighter/mig21b.html",
+  "status": "sourced",
+  "operator": "USSR / Warsaw Pact",
+  "quote": "в том же году самолет приняли на вооружение",
+  "translation": "that same year the aircraft was accepted into service",
+  "note": "MiG-21bis: first 35 built and accepted 1972; free-fall bombs 50-500 kg in the stock armament (airwar enc_e page), FAB-100 on MBD-2-67U inner pylons."
+ },
+ "MiG-21bis Lazur-M (1982)|fab-250": {
+  "cleared_from": 1972,
+  "source": "https://www.airwar.ru/enc/fighter/mig21b.html",
+  "status": "sourced",
+  "operator": "USSR / Warsaw Pact",
+  "quote": "в том же году самолет приняли на вооружение",
+  "translation": "that same year the aircraft was accepted into service",
+  "note": "MiG-21bis: first 35 built and accepted 1972; free-fall bombs 50-500 kg in the stock armament (airwar enc_e page), FAB-100 on MBD-2-67U inner pylons."
+ },
+ "MiG-21bis Lazur-M|aa-8": {
+  "cleared_from": 1974,
+  "source": "https://www.airwar.ru/weapon/avv/r60.html",
+  "status": "sourced",
+  "operator": "USSR / Warsaw Pact",
+  "quote": "К-60 под наименованием Р-60 была принята на вооружение",
+  "translation": "the K-60 was accepted into service under the name R-60",
+  "note": "R-60 accepted 18 Dec 1973, so first service year 1974; carrier list names MiG-21bis; R-60 trials were flown on the MiG-21."
+ },
+ "MiG-21bis Lazur-M|fab-100": {
+  "cleared_from": 1972,
+  "source": "https://www.airwar.ru/enc/fighter/mig21b.html",
+  "status": "sourced",
+  "operator": "USSR / Warsaw Pact",
+  "quote": "в том же году самолет приняли на вооружение",
+  "translation": "that same year the aircraft was accepted into service",
+  "note": "MiG-21bis: first 35 built and accepted 1972; free-fall bombs 50-500 kg in the stock armament (airwar enc_e page), FAB-100 on MBD-2-67U inner pylons."
+ },
+ "MiG-21bis Lazur-M|fab-250": {
+  "cleared_from": 1972,
+  "source": "https://www.airwar.ru/enc/fighter/mig21b.html",
+  "status": "sourced",
+  "operator": "USSR / Warsaw Pact",
+  "quote": "в том же году самолет приняли на вооружение",
+  "translation": "that same year the aircraft was accepted into service",
+  "note": "MiG-21bis: first 35 built and accepted 1972; free-fall bombs 50-500 kg in the stock armament (airwar enc_e page), FAB-100 on MBD-2-67U inner pylons."
+ },
+ "MiG-21bis|fab-100": {
+  "cleared_from": 1972,
+  "source": "https://www.airwar.ru/enc/fighter/mig21b.html",
+  "status": "sourced",
+  "operator": "USSR / Warsaw Pact",
+  "quote": "в том же году самолет приняли на вооружение",
+  "translation": "that same year the aircraft was accepted into service",
+  "note": "MiG-21bis: first 35 built and accepted 1972; free-fall bombs 50-500 kg in the stock armament (airwar enc_e page), FAB-100 on MBD-2-67U inner pylons."
+ },
+ "MiG-21bis|fab-250": {
+  "cleared_from": 1972,
+  "source": "https://www.airwar.ru/enc/fighter/mig21b.html",
+  "status": "sourced",
+  "operator": "USSR / Warsaw Pact",
+  "quote": "в том же году самолет приняли на вооружение",
+  "translation": "that same year the aircraft was accepted into service",
+  "note": "MiG-21bis: first 35 built and accepted 1972; free-fall bombs 50-500 kg in the stock armament (airwar enc_e page), FAB-100 on MBD-2-67U inner pylons."
+ },
+ "MiG-23 (sheet wp_mig-23a)|aa-2": {
+  "cleared_from": 1982,
+  "source": "https://aerocorner.com/aircraft/mikoyan-gurevich-mig-23/",
+  "status": "sourced",
+  "operator": "fictional / USSR",
+  "quote": "560 ML and MLA aircraft were converted between May 1982 and May 1985",
+  "translation": "",
+  "note": "FICTIONAL carrier MiG-23 (game ini: CarrierCapable=True, N019K radar, SPO-15); the real MiG-23K/A carrier project (1977, airwar mig23ml) was never built. Year = MiG-23MLD weapon fit (R-13M/R-3S, 16 x FAB-100 per airwar MLA/MLD text). Quote from aerocorner.com MiG-23 page. Modeling choice."
+ },
+ "MiG-23 (sheet wp_mig-23a)|fab-100": {
+  "cleared_from": 1982,
+  "source": "https://aerocorner.com/aircraft/mikoyan-gurevich-mig-23/",
+  "status": "sourced",
+  "operator": "fictional / USSR",
+  "quote": "560 ML and MLA aircraft were converted between May 1982 and May 1985",
+  "translation": "",
+  "note": "FICTIONAL carrier MiG-23 (game ini: CarrierCapable=True, N019K radar, SPO-15); the real MiG-23K/A carrier project (1977, airwar mig23ml) was never built. Year = MiG-23MLD weapon fit (R-13M/R-3S, 16 x FAB-100 per airwar MLA/MLD text). Quote from aerocorner.com MiG-23 page. Modeling choice."
+ },
+ "MiG-23MF|aa-2": {
+  "cleared_from": 1978,
+  "source": "https://www.airwar.ru/enc/fighter/mig23mf.html",
+  "status": "sourced",
+  "operator": "Warsaw Pact / export",
+  "quote": "Болгария, получившая эти истребители в 1978 г.",
+  "translation": "Bulgaria, which received these fighters in 1978",
+  "note": "MiG-23MF (export M for the Warsaw Pact) created 1977, built 1978-83; first importer Bulgaria 1978. Stock default 1974 is earlier than the type existed; MF armament: R-3S/R-3R/K-13M."
+ },
+ "MiG-23MF|aa-8": {
+  "cleared_from": 1978,
+  "source": "https://www.airwar.ru/enc/fighter/mig23mf.html",
+  "status": "sourced",
+  "operator": "Warsaw Pact / export",
+  "quote": "Болгария, получившая эти истребители в 1978 г.",
+  "translation": "Bulgaria, which received these fighters in 1978",
+  "note": "MiG-23MF (export M for the Warsaw Pact) created 1977, built 1978-83; first importer Bulgaria 1978. MF armament lists R-60."
+ },
+ "MiG-23MF|fab-100": {
+  "cleared_from": 1978,
+  "source": "https://www.airwar.ru/enc/fighter/mig23mf.html",
+  "status": "sourced",
+  "operator": "Warsaw Pact / export",
+  "quote": "Болгария, получившая эти истребители в 1978 г.",
+  "translation": "Bulgaria, which received these fighters in 1978",
+  "note": "MiG-23MF (export M for the Warsaw Pact) created 1977, built 1978-83; first importer Bulgaria 1978. MF armament: free-fall bombs, RBK."
+ },
+ "MiG-23MLA|aa-2": {
+  "cleared_from": 1978,
+  "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+  "status": "sourced",
+  "operator": "USSR (export from 1981)",
+  "quote": "The fighter first flew in 1977, with mass production beginning in 1978",
+  "translation": "",
+  "note": "MLA/MLD text: two R-13M, R-13M1 or R-3S. Same page: sales to foreign customers from 1981 - use 1981 for WP/export operators."
+ },
+ "MiG-23MLA|fab-100": {
+  "cleared_from": 1978,
+  "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+  "status": "sourced",
+  "operator": "USSR (export from 1981)",
+  "quote": "The fighter first flew in 1977, with mass production beginning in 1978",
+  "translation": "",
+  "note": "up to 16 x FAB-100. Same page: sales to foreign customers from 1981 - use 1981 for WP/export operators."
+ },
+ "MiG-23MLD|aa-2": {
+  "cleared_from": 1982,
+  "source": "https://aerocorner.com/aircraft/mikoyan-gurevich-mig-23/",
+  "status": "sourced",
+  "operator": "USSR / export",
+  "quote": "560 ML and MLA aircraft were converted between May 1982 and May 1985",
+  "translation": "",
+  "note": "MLA/MLD text: two R-13M, R-13M1 or R-3S. Soviet MLDs were conversions from 1982; new-build export MLD production 1984-85 (airwar mig23mld)."
+ },
+ "MiG-23MLD|fab-100": {
+  "cleared_from": 1982,
+  "source": "https://aerocorner.com/aircraft/mikoyan-gurevich-mig-23/",
+  "status": "sourced",
+  "operator": "USSR / export",
+  "quote": "560 ML and MLA aircraft were converted between May 1982 and May 1985",
+  "translation": "",
+  "note": "up to 16 x FAB-100. Soviet MLDs were conversions from 1982; new-build export MLD production 1984-85 (airwar mig23mld)."
+ },
+ "MiG-23ML|aa-2": {
+  "cleared_from": 1976,
+  "source": "https://www.airwar.ru/enc/fighter/mig23ml.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "МиГ-23МЛ серийно выпускался для ВВС СССР в 1976-81 гг.",
+  "translation": "the MiG-23ML was series-built for the Soviet VVS in 1976-81",
+  "note": "ML armament: 4 x R-13M, R-13M1 or R-3S. (Mladenov via en.wikipedia gives ML/MLA production 1978-83; Ukrainian aviamuseum gives 1976-83.)"
+ },
+ "MiG-23ML|fab-100": {
+  "cleared_from": 1976,
+  "source": "https://www.airwar.ru/enc/fighter/mig23ml.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "МиГ-23МЛ серийно выпускался для ВВС СССР в 1976-81 гг.",
+  "translation": "the MiG-23ML was series-built for the Soviet VVS in 1976-81",
+  "note": "ML armament: 4 x FAB-500 or 16 x FAB-100. (Mladenov via en.wikipedia gives ML/MLA production 1978-83; Ukrainian aviamuseum gives 1976-83.)"
+ },
+ "MiG-23MS|aa-7": {
+  "never": true,
+  "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%93-23",
+  "status": "sourced",
+  "operator": "export",
+  "quote": "вооружение, включавшее лишь УР малой дальности: Р-13М, Р3С и Р-3Р",
+  "translation": "armament comprising only short-range missiles: R-13M, R-3S and R-3R",
+  "note": "NEVER cleared: R-23 (no Sapfir-23 radar on the MS). The chart copied the MiG-23ML layout (same_as)."
+ },
+ "MiG-23MS|aa-8": {
+  "never": true,
+  "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%93-23",
+  "status": "sourced",
+  "operator": "export",
+  "quote": "вооружение, включавшее лишь УР малой дальности: Р-13М, Р3С и Р-3Р",
+  "translation": "armament comprising only short-range missiles: R-13M, R-3S and R-3R",
+  "note": "NEVER cleared: R-60 (not in the MS weapon list). The chart copied the MiG-23ML layout (same_as)."
+ },
+ "MiG-23MS|as-7": {
+  "never": true,
+  "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%93-23",
+  "status": "sourced",
+  "operator": "export",
+  "quote": "вооружение, включавшее лишь УР малой дальности: Р-13М, Р3С и Р-3Р",
+  "translation": "armament comprising only short-range missiles: R-13M, R-3S and R-3R",
+  "note": "NEVER cleared: Kh-23 (not in the MS weapon list; no Delta-NG). The chart copied the MiG-23ML layout (same_as)."
+ },
+ "MiG-23MS|fab-100": {
+  "cleared_from": 1973,
+  "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%93-23",
+  "status": "sourced",
+  "operator": "export",
+  "quote": "В 1973 г. завершилось создание первой экспортной модификации",
+  "translation": "in 1973 the first export variant was completed",
+  "note": "MiG-23MS (export, simplified Almaz-23 system); airwar mig23ms armament: free-fall bombs, RBK, ZB up to 500 kg. First users Egypt, Syria, Libya, Algeria, Iraq."
+ },
+ "MiG-23M|aa-2": {
+  "cleared_from": 1974,
+  "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "first officially commissioned into the Soviet Air Forces (VVS) on 4 January 1974",
+  "translation": "",
+  "note": "airwar mig23m armament: R-3S, R-3R or K-13M (2-4), free-fall bombs, RBK, ZB up to 500 kg."
+ },
+ "MiG-23M|fab-100": {
+  "cleared_from": 1974,
+  "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "first officially commissioned into the Soviet Air Forces (VVS) on 4 January 1974",
+  "translation": "",
+  "note": "airwar mig23m armament: R-3S, R-3R or K-13M (2-4), free-fall bombs, RBK, ZB up to 500 kg."
+ },
+ "MiG-25BM|aa-8": {
+  "cleared_from": 1982,
+  "source": "https://www.airwar.ru/enc/fighter/mig25bm.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "Самолеты МиГ-25БМ строились серийно в Горьком в 1982-1985 гг.",
+  "translation": "MiG-25BMs were series-built at Gorky in 1982-1985",
+  "note": "Default confirmed. State tests 1977-80 (Kh-58U 1981); airwar armament: 2-4 R-60M."
+ },
+ "MiG-25BM|fab-500": {
+  "cleared_from": 1982,
+  "source": "https://www.airwar.ru/enc/fighter/mig25bm.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "Самолеты МиГ-25БМ строились серийно в Горьком в 1982-1985 гг.",
+  "translation": "MiG-25BMs were series-built at Gorky in 1982-1985",
+  "note": "Default confirmed. State tests 1977-80 (Kh-58U 1981); airwar armament: up to 4,000 kg of bombs."
+ },
+ "MiG-27|aa-2": {
+  "cleared_from": 1975,
+  "source": "https://www.airwar.ru/enc/fighter/mig27.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "были приняты на вооружение в феврале 1975 года под названием МиГ-27",
+  "translation": "were accepted into service in February 1975 as the MiG-27",
+  "note": "Default 1962 was far too early. R-3S (R-13M per airwar chart) on glove points."
+ },
+ "MiG-27|fab-100": {
+  "cleared_from": 1975,
+  "source": "https://www.airwar.ru/enc/fighter/mig27.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "были приняты на вооружение в феврале 1975 года под названием МиГ-27",
+  "translation": "were accepted into service in February 1975 as the MiG-27",
+  "note": "Default 1962 was far too early. MBD2-67U 4 x 100 kg."
+ },
+ "MiG-27|fab-250": {
+  "cleared_from": 1975,
+  "source": "https://www.airwar.ru/enc/fighter/mig27.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "были приняты на вооружение в феврале 1975 года под названием МиГ-27",
+  "translation": "were accepted into service in February 1975 as the MiG-27",
+  "note": "Default 1962 was far too early. bombs to 500 kg."
+ },
+ "MiG-27|rbk-500": {
+  "cleared_from": 1975,
+  "source": "https://www.airwar.ru/enc/fighter/mig27.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "были приняты на вооружение в феврале 1975 года под названием МиГ-27",
+  "translation": "were accepted into service in February 1975 as the MiG-27",
+  "note": "Default 1962 was far too early. RBK per chart."
+ },
+ "MiG-27|s-24": {
+  "cleared_from": 1975,
+  "source": "https://www.airwar.ru/enc/fighter/mig27.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "были приняты на вооружение в феврале 1975 года под названием МиГ-27",
+  "translation": "were accepted into service in February 1975 as the MiG-27",
+  "note": "Default 1962 was far too early. S-24 listed."
+ },
+ "Q-5 (original, bomb bay)|fab-500": {
+  "cleared_from": 1970,
+  "source": "http://news.cntv.cn/military/20120109/108385.shtml",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "机身内部武器舱，可挂载两枚250或500千克的航空炸弹",
+  "translation": "internal weapons bay that can carry two 250 or 500 kg bombs",
+  "note": "Series production end-1969, units early 1970s. 'fab-500' stands for the Chinese 500 kg bomb here."
+ },
+ "Q-5 (original, bomb bay)|type-3-250": {
+  "cleared_from": 1970,
+  "source": "http://news.cntv.cn/military/20120109/108385.shtml",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "1969年底开始批量生产，70年代初开始列装部队",
+  "translation": "series production from end-1969, units equipped from the early 1970s",
+  "note": "Original Q-5 internal bay: two 250 or 500 kg bombs (same article); globalsecurity: the 250/500/1000-3 low-drag series was the Q-5's primary armament. en.wikipedia: introduction 1970."
+ },
+ "Q-5A / Q-5I family (10 external stations)|fab-500": {
+  "cleared_from": 1983,
+  "source": "http://news.cntv.cn/military/20120109/108385.shtml",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "1981年10月20日决定量产",
+  "translation": "series production decided 20 Oct 1981",
+  "note": "Default 1983 kept (confirmed within about a year): Q-5I development from 1976, first flight end-1980, production decided Oct 1981; A-5C export deliveries from Jan 1983; Q-5IA batch production from Jan 1985 (zh.wikipedia). 500 kg bombs on the under-fuselage beams (same article)."
+ },
+ "Q-5A / Q-5I family (10 external stations)|type-3-250": {
+  "cleared_from": 1983,
+  "source": "http://news.cntv.cn/military/20120109/108385.shtml",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "1981年10月20日决定量产",
+  "translation": "series production decided 20 Oct 1981",
+  "note": "Default 1983 kept (confirmed within about a year): Q-5I development from 1976, first flight end-1980, production decided Oct 1981; A-5C export deliveries from Jan 1983; Q-5IA batch production from Jan 1985 (zh.wikipedia). Q-5IA/A-5C mainly carry 250 kg bombs incl. Chinese 250-2 and 250-3 (same article)."
+ },
+ "Su-15 / Su-15TM|fab-250": {
+  "cleared_from": 1975,
+  "source": "https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-istrebitel-perekhvatchik-su-15tm-sssr",
+  "status": "sourced",
+  "operator": "USSR (PVO)",
+  "quote": "по требованию военных ... предусмотрена возможность использования оружия по наземным целям",
+  "translation": "at the military's request, provision was made for weapons against ground targets",
+  "note": "Su-15TM (with ground-attack provision: 2 x FAB-250 instead of tanks) adopted 21 Jan 1975 (also airwar su15tm). TM reached units spring 1972. Plain Su-15: bombs only 'in exceptional cases' (avvakul.ru)."
+ },
+ "Su-24 (early, 6 points)|as-10": {
+  "never": true,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "Кайра-24 ... было решено установить на Су-24М",
+  "translation": "Kaira-24 ... was to be installed on the Su-24M",
+  "note": "NEVER on the early Su-24: Kh-25ML (game wp_as-10 = laser homing) need the Kaira-24 laser/TV station introduced on the Su-24M. Early Su-24 guided weapons were only Kh-23, Kh-28, Kh-58 (airwar su24)."
+ },
+ "Su-24 (early, 6 points)|as-14": {
+  "never": true,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "Кайра-24 ... было решено установить на Су-24М",
+  "translation": "Kaira-24 ... was to be installed on the Su-24M",
+  "note": "NEVER on the early Su-24: Kh-29L/T (spot-check of stock default 1980: stock is also unrealistic) need the Kaira-24 laser/TV station introduced on the Su-24M. Early Su-24 guided weapons were only Kh-23, Kh-28, Kh-58 (airwar su24)."
+ },
+ "Su-24 (early, 6 points)|fab-100": {
+  "cleared_from": 1975,
+  "source": "https://www.airwar.ru/enc/bomber/su24.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "Четвертого февраля 1975г. вышло специальное Постановление ... о принятии",
+  "translation": "on 4 February 1975 a decree on acceptance (into service) was issued",
+  "note": "Su-24 accepted 4 Feb 1975; bombs 100-1500 kg."
+ },
+ "Su-24 (early, 6 points)|fab-1500": {
+  "cleared_from": 1975,
+  "source": "https://www.airwar.ru/enc/bomber/su24.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "Четвертого февраля 1975г. вышло специальное Постановление ... о принятии",
+  "translation": "on 4 February 1975 a decree on acceptance (into service) was issued",
+  "note": "Su-24 accepted 4 Feb 1975; 3 x FAB-1500 on BD4-U."
+ },
+ "Su-24 (early, 6 points)|kab-500": {
+  "never": true,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "Кайра-24 ... было решено установить на Су-24М",
+  "translation": "Kaira-24 ... was to be installed on the Su-24M",
+  "note": "NEVER on the early Su-24: KAB-500L/Kr need the Kaira-24 laser/TV station introduced on the Su-24M. Early Su-24 guided weapons were only Kh-23, Kh-28, Kh-58 (airwar su24)."
+ },
+ "Su-24 (early, 6 points)|rbk-250": {
+  "cleared_from": 1975,
+  "source": "https://www.airwar.ru/enc/bomber/su24.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "Четвертого февраля 1975г. вышло специальное Постановление ... о принятии",
+  "translation": "on 4 February 1975 a decree on acceptance (into service) was issued",
+  "note": "Su-24 accepted 4 Feb 1975; RBK-250/500."
+ },
+ "Su-24 (early, 6 points)|s-24": {
+  "cleared_from": 1975,
+  "source": "https://www.airwar.ru/enc/bomber/su24.html",
+  "status": "sourced",
+  "operator": "USSR",
+  "quote": "Четвертого февраля 1975г. вышло специальное Постановление ... о принятии",
+  "translation": "on 4 February 1975 a decree on acceptance (into service) was issued",
+  "note": "Su-24 accepted 4 Feb 1975; NAR 57-370 mm incl. 240 mm."
+ },
+ "Su-24KM (carrier Su-24M, Ulyanovsk set)|as-10": {
+  "cleared_from": 1983,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR (fictional carrier variant)",
+  "quote": "акт о принятии машины на вооружение был подписан лишь в 83-м",
+  "translation": "the act accepting the aircraft into service was signed only in '83",
+  "note": "FICTIONAL carrier Su-24M; Su-24M years used. First series Su-24M 1979, accepted 1983; Kh-25ML via Kaira-24 (stock default 1975 corrected)."
+ },
+ "Su-24KM (carrier Su-24M, Ulyanovsk set)|as-14": {
+  "cleared_from": 1983,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR (fictional carrier variant)",
+  "quote": "акт о принятии машины на вооружение был подписан лишь в 83-м",
+  "translation": "the act accepting the aircraft into service was signed only in '83",
+  "note": "FICTIONAL carrier Su-24M; Su-24M years used. First series Su-24M 1979, accepted 1983; Kh-29L/T via Kaira-24 (stock default 1980 corrected)."
+ },
+ "Su-24KM (carrier Su-24M, Ulyanovsk set)|as-17": {
+  "cleared_from": 1988,
+  "source": "http://militaryrussia.ru/blog/topic-951.html",
+  "status": "sourced",
+  "operator": "USSR (fictional carrier variant)",
+  "quote": "В 1988 г. ракета принята на вооруджение ВВС СССР.",
+  "translation": "in 1988 the missile was accepted by the Soviet Air Force",
+  "note": "FICTIONAL carrier Su-24M; Su-24M years used. Default confirmed. Kh-31P joint state tests on MiG-27M and Su-24M ended March 1988 (Fantasmagoria pod); Kh-31A state tests on Su-24M Mar-Dec 1989. NOTE: line Su-24M units were never modified for Kh-31 (no funds; xn--80aafy5bs.xn--p1ai Kh-31 article)."
+ },
+ "Su-24KM (carrier Su-24M, Ulyanovsk set)|fab-100": {
+  "cleared_from": 1983,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR (fictional carrier variant)",
+  "quote": "акт о принятии машины на вооружение был подписан лишь в 83-м",
+  "translation": "the act accepting the aircraft into service was signed only in '83",
+  "note": "FICTIONAL carrier Su-24M; Su-24M years used. First series Su-24M 1979, accepted 1983; 38 x 100 kg."
+ },
+ "Su-24KM (carrier Su-24M, Ulyanovsk set)|fab-250": {
+  "cleared_from": 1983,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR (fictional carrier variant)",
+  "quote": "акт о принятии машины на вооружение был подписан лишь в 83-м",
+  "translation": "the act accepting the aircraft into service was signed only in '83",
+  "note": "FICTIONAL carrier Su-24M; Su-24M years used. First series Su-24M 1979, accepted 1983; FAB-250 listed."
+ },
+ "Su-24KM (carrier Su-24M, Ulyanovsk set)|kab-500": {
+  "cleared_from": 1983,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR (fictional carrier variant)",
+  "quote": "акт о принятии машины на вооружение был подписан лишь в 83-м",
+  "translation": "the act accepting the aircraft into service was signed only in '83",
+  "note": "FICTIONAL carrier Su-24M; Su-24M years used. First series Su-24M 1979, accepted 1983; KAB-500L/Kr via Kaira-24 (stock default 1975 corrected)."
+ },
+ "Su-24KM (carrier Su-24M, Ulyanovsk set)|rbk-250": {
+  "cleared_from": 1983,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR (fictional carrier variant)",
+  "quote": "акт о принятии машины на вооружение был подписан лишь в 83-м",
+  "translation": "the act accepting the aircraft into service was signed only in '83",
+  "note": "FICTIONAL carrier Su-24M; Su-24M years used. First series Su-24M 1979, accepted 1983; RBK-250 listed."
+ },
+ "Su-24KM (carrier Su-24M, Ulyanovsk set)|s-24": {
+  "cleared_from": 1983,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR (fictional carrier variant)",
+  "quote": "акт о принятии машины на вооружение был подписан лишь в 83-м",
+  "translation": "the act accepting the aircraft into service was signed only in '83",
+  "note": "FICTIONAL carrier Su-24M; Su-24M years used. First series Su-24M 1979, accepted 1983; S-24B listed."
+ },
+ "Su-24M|as-10": {
+  "cleared_from": 1983,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR / Russia",
+  "quote": "акт о принятии машины на вооружение был подписан лишь в 83-м",
+  "translation": "the act accepting the aircraft into service was signed only in '83",
+  "note": "First series Su-24M 1979, accepted 1983; Kh-25ML via Kaira-24 (stock default 1975 corrected)."
+ },
+ "Su-24M|as-14": {
+  "cleared_from": 1983,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR / Russia",
+  "quote": "акт о принятии машины на вооружение был подписан лишь в 83-м",
+  "translation": "the act accepting the aircraft into service was signed only in '83",
+  "note": "First series Su-24M 1979, accepted 1983; Kh-29L/T via Kaira-24 (stock default 1980 corrected)."
+ },
+ "Su-24M|as-17": {
+  "cleared_from": 1988,
+  "source": "http://militaryrussia.ru/blog/topic-951.html",
+  "status": "sourced",
+  "operator": "USSR / Russia",
+  "quote": "В 1988 г. ракета принята на вооруджение ВВС СССР.",
+  "translation": "in 1988 the missile was accepted by the Soviet Air Force",
+  "note": "Default confirmed. Kh-31P joint state tests on MiG-27M and Su-24M ended March 1988 (Fantasmagoria pod); Kh-31A state tests on Su-24M Mar-Dec 1989. NOTE: line Su-24M units were never modified for Kh-31 (no funds; xn--80aafy5bs.xn--p1ai Kh-31 article)."
+ },
+ "Su-24M|fab-100": {
+  "cleared_from": 1983,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR / Russia",
+  "quote": "акт о принятии машины на вооружение был подписан лишь в 83-м",
+  "translation": "the act accepting the aircraft into service was signed only in '83",
+  "note": "First series Su-24M 1979, accepted 1983; 38 x 100 kg."
+ },
+ "Su-24M|fab-250": {
+  "cleared_from": 1983,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR / Russia",
+  "quote": "акт о принятии машины на вооружение был подписан лишь в 83-м",
+  "translation": "the act accepting the aircraft into service was signed only in '83",
+  "note": "First series Su-24M 1979, accepted 1983; FAB-250 listed."
+ },
+ "Su-24M|kab-500": {
+  "cleared_from": 1983,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR / Russia",
+  "quote": "акт о принятии машины на вооружение был подписан лишь в 83-м",
+  "translation": "the act accepting the aircraft into service was signed only in '83",
+  "note": "First series Su-24M 1979, accepted 1983; KAB-500L/Kr via Kaira-24 (stock default 1975 corrected)."
+ },
+ "Su-24M|rbk-250": {
+  "cleared_from": 1983,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR / Russia",
+  "quote": "акт о принятии машины на вооружение был подписан лишь в 83-м",
+  "translation": "the act accepting the aircraft into service was signed only in '83",
+  "note": "First series Su-24M 1979, accepted 1983; RBK-250 listed."
+ },
+ "Su-24M|s-24": {
+  "cleared_from": 1983,
+  "source": "https://www.airwar.ru/enc/bomber/su24m.html",
+  "status": "sourced",
+  "operator": "USSR / Russia",
+  "quote": "акт о принятии машины на вооружение был подписан лишь в 83-м",
+  "translation": "the act accepting the aircraft into service was signed only in '83",
+  "note": "First series Su-24M 1979, accepted 1983; S-24B listed."
+ },
+ "Su-27 (S/P)|fab-250": {
+  "cleared_from": 1990,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27",
+  "status": "sourced",
+  "operator": "USSR / Russia (VVS; not PVO)",
+  "quote": "При принятии на вооружение в ВВС самолёт получил обозначение Су-27С",
+  "translation": "on acceptance into VVS service the aircraft was designated Su-27S",
+  "note": "Official acceptance 23 Aug 1990 (Su-27S strike-capable; Su-27P could not attack ground targets). key.aero: unguided AG only possible from the 14th production batch; from 1989 new-build Su-27P had AG wiring removed. CORRECTION from 1982. Su-27P: never."
+ },
+ "Su-27 (S/P)|fab-500": {
+  "cleared_from": 1990,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27",
+  "status": "sourced",
+  "operator": "USSR / Russia (VVS; not PVO)",
+  "quote": "При принятии на вооружение в ВВС самолёт получил обозначение Су-27С",
+  "translation": "on acceptance into VVS service the aircraft was designated Su-27S",
+  "note": "Official acceptance 23 Aug 1990 (Su-27S strike-capable; Su-27P could not attack ground targets). key.aero: unguided AG only possible from the 14th production batch; from 1989 new-build Su-27P had AG wiring removed. CORRECTION from 1982. Su-27P: never."
+ },
+ "Su-27KU (side-by-side trainer/strike, project)|aa-11": {
+  "cleared_from": 1999,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27%D0%9A%D0%A3%D0%91",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF) - project",
+  "quote": "Первый полёт 29 апреля 1999 года Статус проект закрыт",
+  "translation": "first flight 29 April 1999; status: project closed",
+  "note": "PROJECT aircraft (one Su-27KUB/Su-33UB prototype, project closed): no weapon was ever cleared. 1999 = first flight, used as a modeling floor; 9999 if strictly 'never'. Spot-check of a stock default."
+ },
+ "Su-27KU (side-by-side trainer/strike, project)|aa-12": {
+  "cleared_from": 1999,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27%D0%9A%D0%A3%D0%91",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF) - project",
+  "quote": "Первый полёт 29 апреля 1999 года Статус проект закрыт",
+  "translation": "first flight 29 April 1999; status: project closed",
+  "note": "PROJECT aircraft (one Su-27KUB/Su-33UB prototype, project closed): no weapon was ever cleared. 1999 = first flight, used as a modeling floor; 9999 if strictly 'never'."
+ },
+ "Su-27KU (side-by-side trainer/strike, project)|as-14": {
+  "cleared_from": 1999,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27%D0%9A%D0%A3%D0%91",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF) - project",
+  "quote": "Первый полёт 29 апреля 1999 года Статус проект закрыт",
+  "translation": "first flight 29 April 1999; status: project closed",
+  "note": "PROJECT aircraft (one Su-27KUB/Su-33UB prototype, project closed): no weapon was ever cleared. 1999 = first flight, used as a modeling floor; 9999 if strictly 'never'. Spot-check of a stock default."
+ },
+ "Su-27KU (side-by-side trainer/strike, project)|as-17": {
+  "cleared_from": 1999,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27%D0%9A%D0%A3%D0%91",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF) - project",
+  "quote": "Первый полёт 29 апреля 1999 года Статус проект закрыт",
+  "translation": "first flight 29 April 1999; status: project closed",
+  "note": "PROJECT aircraft (one Su-27KUB/Su-33UB prototype, project closed): no weapon was ever cleared. 1999 = first flight, used as a modeling floor; 9999 if strictly 'never'. Spot-check of a stock default."
+ },
+ "Su-27KU (side-by-side trainer/strike, project)|fab-250": {
+  "cleared_from": 1999,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27%D0%9A%D0%A3%D0%91",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF) - project",
+  "quote": "Первый полёт 29 апреля 1999 года Статус проект закрыт",
+  "translation": "first flight 29 April 1999; status: project closed",
+  "note": "PROJECT aircraft (one Su-27KUB/Su-33UB prototype, project closed): no weapon was ever cleared. 1999 = first flight, used as a modeling floor; 9999 if strictly 'never'."
+ },
+ "Su-27KU (side-by-side trainer/strike, project)|kab-500": {
+  "cleared_from": 1999,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27%D0%9A%D0%A3%D0%91",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF) - project",
+  "quote": "Первый полёт 29 апреля 1999 года Статус проект закрыт",
+  "translation": "first flight 29 April 1999; status: project closed",
+  "note": "PROJECT aircraft (one Su-27KUB/Su-33UB prototype, project closed): no weapon was ever cleared. 1999 = first flight, used as a modeling floor; 9999 if strictly 'never'. Spot-check of a stock default."
+ },
+ "Su-27KUB|aa-11": {
+  "cleared_from": 1999,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27%D0%9A%D0%A3%D0%91",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF) - project",
+  "quote": "Первый полёт 29 апреля 1999 года Статус проект закрыт",
+  "translation": "first flight 29 April 1999; status: project closed",
+  "note": "PROJECT aircraft (one Su-27KUB/Su-33UB prototype, project closed): no weapon was ever cleared. 1999 = first flight, used as a modeling floor; 9999 if strictly 'never'. Spot-check of a stock default."
+ },
+ "Su-27KUB|aa-12": {
+  "cleared_from": 1999,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27%D0%9A%D0%A3%D0%91",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF) - project",
+  "quote": "Первый полёт 29 апреля 1999 года Статус проект закрыт",
+  "translation": "first flight 29 April 1999; status: project closed",
+  "note": "PROJECT aircraft (one Su-27KUB/Su-33UB prototype, project closed): no weapon was ever cleared. 1999 = first flight, used as a modeling floor; 9999 if strictly 'never'."
+ },
+ "Su-27KUB|as-14": {
+  "cleared_from": 1999,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27%D0%9A%D0%A3%D0%91",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF) - project",
+  "quote": "Первый полёт 29 апреля 1999 года Статус проект закрыт",
+  "translation": "first flight 29 April 1999; status: project closed",
+  "note": "PROJECT aircraft (one Su-27KUB/Su-33UB prototype, project closed): no weapon was ever cleared. 1999 = first flight, used as a modeling floor; 9999 if strictly 'never'."
+ },
+ "Su-27KUB|as-17": {
+  "cleared_from": 1999,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27%D0%9A%D0%A3%D0%91",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF) - project",
+  "quote": "Первый полёт 29 апреля 1999 года Статус проект закрыт",
+  "translation": "first flight 29 April 1999; status: project closed",
+  "note": "PROJECT aircraft (one Su-27KUB/Su-33UB prototype, project closed): no weapon was ever cleared. 1999 = first flight, used as a modeling floor; 9999 if strictly 'never'. Spot-check of a stock default."
+ },
+ "Su-27KUB|fab-250": {
+  "cleared_from": 1999,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27%D0%9A%D0%A3%D0%91",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF) - project",
+  "quote": "Первый полёт 29 апреля 1999 года Статус проект закрыт",
+  "translation": "first flight 29 April 1999; status: project closed",
+  "note": "PROJECT aircraft (one Su-27KUB/Su-33UB prototype, project closed): no weapon was ever cleared. 1999 = first flight, used as a modeling floor; 9999 if strictly 'never'."
+ },
+ "Su-27KUB|fab-500": {
+  "cleared_from": 1999,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27%D0%9A%D0%A3%D0%91",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF) - project",
+  "quote": "Первый полёт 29 апреля 1999 года Статус проект закрыт",
+  "translation": "first flight 29 April 1999; status: project closed",
+  "note": "PROJECT aircraft (one Su-27KUB/Su-33UB prototype, project closed): no weapon was ever cleared. 1999 = first flight, used as a modeling floor; 9999 if strictly 'never'."
+ },
+ "Su-27KUB|kab-500": {
+  "cleared_from": 1999,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27%D0%9A%D0%A3%D0%91",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF) - project",
+  "quote": "Первый полёт 29 апреля 1999 года Статус проект закрыт",
+  "translation": "first flight 29 April 1999; status: project closed",
+  "note": "PROJECT aircraft (one Su-27KUB/Su-33UB prototype, project closed): no weapon was ever cleared. 1999 = first flight, used as a modeling floor; 9999 if strictly 'never'."
+ },
+ "Su-27K|fab-250": {
+  "cleared_from": 2016,
+  "source": "https://www.airwar.ru/enc/fighter/su33.html",
+  "status": "sourced",
+  "operator": "USSR / Russia (AV-MF)",
+  "quote": "Су-27К оставался истребителем завоевания господства в воздухе без каких-либо ударных функций",
+  "translation": "the Su-27K remained an air-superiority fighter without any strike functions",
+  "note": "Su-27K/Su-33 first stage had no strike role (airwar; official acceptance 31 Aug 1998). Bombing came with the SVP-24-33 'Gefest' upgrade, Sept 2016, before the Syria deployment (en.wikipedia Su-33; ru.wikipedia Su-33). Western refs list a secondary unguided AG capability - use 1998 if that is accepted. CORRECTION from 1962."
+ },
+ "Su-27SM|aa-10": {
+  "cleared_from": 2003,
+  "source": "https://www.airwar.ru/enc/fighter/su27sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "26 декабря 2003 г. первые пять модернизированных самолетов Су-27СМ были переданы ВВС",
+  "translation": "on 26 Dec 2003 the first five modernised Su-27SM were handed to the Air Force",
+  "note": "spot-check: R-27 since the base Su-27; SM airframe from 2003. globalsecurity: first production-run SM handed over 23 Nov 2004."
+ },
+ "Su-27SM|aa-11": {
+  "cleared_from": 2003,
+  "source": "https://www.airwar.ru/enc/fighter/su27sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "26 декабря 2003 г. первые пять модернизированных самолетов Су-27СМ были переданы ВВС",
+  "translation": "on 26 Dec 2003 the first five modernised Su-27SM were handed to the Air Force",
+  "note": "spot-check: R-73 since the base Su-27; SM airframe from 2003. globalsecurity: first production-run SM handed over 23 Nov 2004."
+ },
+ "Su-27SM|aa-12": {
+  "cleared_from": 2004,
+  "source": "https://www.airwar.ru/enc/fighter/su27sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "26 декабря 2003 г. первые пять модернизированных самолетов Су-27СМ были переданы ВВС",
+  "translation": "on 26 Dec 2003 the first five modernised Su-27SM were handed to the Air Force",
+  "note": "spot-check of stock default 1994: RVV-AE/R-77 only with the SM upgrade (SUV-VESh). globalsecurity: first production-run SM handed over 23 Nov 2004."
+ },
+ "Su-27SM|as-14": {
+  "cleared_from": 2004,
+  "source": "https://www.airwar.ru/enc/fighter/su27sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "26 декабря 2003 г. первые пять модернизированных самолетов Су-27СМ были переданы ВВС",
+  "translation": "on 26 Dec 2003 the first five modernised Su-27SM were handed to the Air Force",
+  "note": "spot-check of stock default 1980: Kh-29T/L only with the SM upgrade. globalsecurity: first production-run SM handed over 23 Nov 2004."
+ },
+ "Su-27SM|as-17": {
+  "cleared_from": 2004,
+  "source": "https://www.airwar.ru/enc/fighter/su27sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "26 декабря 2003 г. первые пять модернизированных самолетов Су-27СМ были переданы ВВС",
+  "translation": "on 26 Dec 2003 the first five modernised Su-27SM were handed to the Air Force",
+  "note": "spot-check of stock default 1988: Kh-31P/A only with the SM upgrade. globalsecurity: first production-run SM handed over 23 Nov 2004."
+ },
+ "Su-27SM|as-18": {
+  "cleared_from": 2004,
+  "source": "https://www.airwar.ru/enc/fighter/su27sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "26 декабря 2003 г. первые пять модернизированных самолетов Су-27СМ были переданы ВВС",
+  "translation": "on 26 Dec 2003 the first five modernised Su-27SM were handed to the Air Force",
+  "note": "2 x Kh-59M in the SM weapon list (needs control pod); first GSI stage 2004. globalsecurity: first production-run SM handed over 23 Nov 2004."
+ },
+ "Su-27SM|fab-250": {
+  "cleared_from": 2003,
+  "source": "https://www.airwar.ru/enc/fighter/su27sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "26 декабря 2003 г. первые пять модернизированных самолетов Су-27СМ были переданы ВВС",
+  "translation": "on 26 Dec 2003 the first five modernised Su-27SM were handed to the Air Force",
+  "note": "unguided bombs 100-500 kg (carried over from Su-27S). globalsecurity: first production-run SM handed over 23 Nov 2004."
+ },
+ "Su-27SM|fab-500": {
+  "cleared_from": 2003,
+  "source": "https://www.airwar.ru/enc/fighter/su27sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "26 декабря 2003 г. первые пять модернизированных самолетов Су-27СМ были переданы ВВС",
+  "translation": "on 26 Dec 2003 the first five modernised Su-27SM were handed to the Air Force",
+  "note": "as fab-250. globalsecurity: first production-run SM handed over 23 Nov 2004."
+ },
+ "Su-27SM|kab-500": {
+  "cleared_from": 2004,
+  "source": "https://www.airwar.ru/enc/fighter/su27sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "26 декабря 2003 г. первые пять модернизированных самолетов Су-27СМ были переданы ВВС",
+  "translation": "on 26 Dec 2003 the first five modernised Su-27SM were handed to the Air Force",
+  "note": "KAB-500Kr in the SM weapon list; first GSI stage passed 2004 (ru.wikipedia). globalsecurity: first production-run SM handed over 23 Nov 2004."
+ },
+ "Su-30MKK|aa-10": {
+  "cleared_from": 2000,
+  "source": "https://www.airwar.ru/enc/fighter/su30mkk.html",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "Все они должны были быть поставлены КНР в 2000 году.",
+  "translation": "all of them were to be delivered to the PRC in 2000",
+  "note": "First Su-30MKKs delivered to the PLAAF Dec 2000; airwar MKK weapon list includes R-27 (spot-check). CORRECTION from 1980 for the unknown pairs."
+ },
+ "Su-30MKK|aa-11": {
+  "cleared_from": 2000,
+  "source": "https://www.airwar.ru/enc/fighter/su30mkk.html",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "Все они должны были быть поставлены КНР в 2000 году.",
+  "translation": "all of them were to be delivered to the PRC in 2000",
+  "note": "First Su-30MKKs delivered to the PLAAF Dec 2000; airwar MKK weapon list includes R-73 (spot-check). CORRECTION from 1980 for the unknown pairs."
+ },
+ "Su-30MKK|aa-12": {
+  "cleared_from": 2000,
+  "source": "https://www.airwar.ru/enc/fighter/su30mkk.html",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "Все они должны были быть поставлены КНР в 2000 году.",
+  "translation": "all of them were to be delivered to the PRC in 2000",
+  "note": "First Su-30MKKs delivered to the PLAAF Dec 2000; airwar MKK weapon list includes RVV-AE (spot-check, stock 1994). CORRECTION from 1980 for the unknown pairs."
+ },
+ "Su-30MKK|as-14": {
+  "cleared_from": 2000,
+  "source": "https://www.airwar.ru/enc/fighter/su30mkk.html",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "Все они должны были быть поставлены КНР в 2000 году.",
+  "translation": "all of them were to be delivered to the PRC in 2000",
+  "note": "First Su-30MKKs delivered to the PLAAF Dec 2000; airwar MKK weapon list includes Kh-29T/TE/L. CORRECTION from 1980 for the unknown pairs."
+ },
+ "Su-30MKK|as-17": {
+  "cleared_from": 2000,
+  "source": "https://www.airwar.ru/enc/fighter/su30mkk.html",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "Все они должны были быть поставлены КНР в 2000 году.",
+  "translation": "all of them were to be delivered to the PRC in 2000",
+  "note": "First Su-30MKKs delivered to the PLAAF Dec 2000; airwar MKK weapon list includes Kh-31P/A (spot-check, stock 1988). CORRECTION from 1980 for the unknown pairs."
+ },
+ "Su-30MKK|as-18": {
+  "cleared_from": 2000,
+  "source": "https://www.airwar.ru/enc/fighter/su30mkk.html",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "Все они должны были быть поставлены КНР в 2000 году.",
+  "translation": "all of them were to be delivered to the PRC in 2000",
+  "note": "First Su-30MKKs delivered to the PLAAF Dec 2000; airwar MKK weapon list includes Kh-59M (spot-check, stock 1994). CORRECTION from 1980 for the unknown pairs."
+ },
+ "Su-30MKK|fab-250": {
+  "cleared_from": 2000,
+  "source": "https://www.airwar.ru/enc/fighter/su30mkk.html",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "Все они должны были быть поставлены КНР в 2000 году.",
+  "translation": "all of them were to be delivered to the PRC in 2000",
+  "note": "First Su-30MKKs delivered to the PLAAF Dec 2000; airwar MKK weapon list includes FAB-250M54. CORRECTION from 1980 for the unknown pairs."
+ },
+ "Su-30MKK|fab-500": {
+  "cleared_from": 2000,
+  "source": "https://www.airwar.ru/enc/fighter/su30mkk.html",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "Все они должны были быть поставлены КНР в 2000 году.",
+  "translation": "all of them were to be delivered to the PRC in 2000",
+  "note": "First Su-30MKKs delivered to the PLAAF Dec 2000; airwar MKK weapon list includes FAB-500M62. CORRECTION from 1980 for the unknown pairs."
+ },
+ "Su-30MKK|kab-500": {
+  "cleared_from": 2000,
+  "source": "https://www.airwar.ru/enc/fighter/su30mkk.html",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "Все они должны были быть поставлены КНР в 2000 году.",
+  "translation": "all of them were to be delivered to the PRC in 2000",
+  "note": "First Su-30MKKs delivered to the PLAAF Dec 2000; airwar MKK weapon list includes KAB-500Kr. CORRECTION from 1980 for the unknown pairs."
+ },
+ "Su-30M|aa-10": {
+  "cleared_from": 2010,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-30%D0%A1%D0%9C",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "В 2010 году завершены заводские лётные испытания первого серийного Су-30М2",
+  "translation": "in 2010 factory flight tests of the first series Su-30M2 were completed",
+  "note": "Spot-check of a stock default (1982-1994). Assumes the sheet is the Su-30M2."
+ },
+ "Su-30M|aa-11": {
+  "cleared_from": 2010,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-30%D0%A1%D0%9C",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "В 2010 году завершены заводские лётные испытания первого серийного Су-30М2",
+  "translation": "in 2010 factory flight tests of the first series Su-30M2 were completed",
+  "note": "Spot-check of a stock default (1982-1994). Assumes the sheet is the Su-30M2."
+ },
+ "Su-30M|aa-12": {
+  "cleared_from": 2010,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-30%D0%A1%D0%9C",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "В 2010 году завершены заводские лётные испытания первого серийного Су-30М2",
+  "translation": "in 2010 factory flight tests of the first series Su-30M2 were completed",
+  "note": "Spot-check of a stock default (1982-1994). Assumes the sheet is the Su-30M2."
+ },
+ "Su-30M|as-14": {
+  "cleared_from": 2010,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-30%D0%A1%D0%9C",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "В 2010 году завершены заводские лётные испытания первого серийного Су-30М2",
+  "translation": "in 2010 factory flight tests of the first series Su-30M2 were completed",
+  "note": "ASSUMES the sheet's 'Su-30M' (Russia) is the Su-30M2. If it is the 1990s Su-30M/T-10PM demonstrator, it never entered Russian service. Su-30M2 = Russian Su-30MK2 with Kh-29T, Kh-31, Kh-59M, KAB-500Kr."
+ },
+ "Su-30M|as-17": {
+  "cleared_from": 2010,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-30%D0%A1%D0%9C",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "В 2010 году завершены заводские лётные испытания первого серийного Су-30М2",
+  "translation": "in 2010 factory flight tests of the first series Su-30M2 were completed",
+  "note": "Spot-check of a stock default (1982-1994). Assumes the sheet is the Su-30M2."
+ },
+ "Su-30M|as-18": {
+  "cleared_from": 2010,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-30%D0%A1%D0%9C",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "В 2010 году завершены заводские лётные испытания первого серийного Су-30М2",
+  "translation": "in 2010 factory flight tests of the first series Su-30M2 were completed",
+  "note": "Spot-check of a stock default (1982-1994). Assumes the sheet is the Su-30M2."
+ },
+ "Su-30M|fab-250": {
+  "cleared_from": 2010,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-30%D0%A1%D0%9C",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "В 2010 году завершены заводские лётные испытания первого серийного Су-30М2",
+  "translation": "in 2010 factory flight tests of the first series Su-30M2 were completed",
+  "note": "ASSUMES the sheet's 'Su-30M' (Russia) is the Su-30M2. If it is the 1990s Su-30M/T-10PM demonstrator, it never entered Russian service. Su-30M2 = Russian Su-30MK2 with Kh-29T, Kh-31, Kh-59M, KAB-500Kr."
+ },
+ "Su-30M|fab-500": {
+  "cleared_from": 2010,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-30%D0%A1%D0%9C",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "В 2010 году завершены заводские лётные испытания первого серийного Су-30М2",
+  "translation": "in 2010 factory flight tests of the first series Su-30M2 were completed",
+  "note": "ASSUMES the sheet's 'Su-30M' (Russia) is the Su-30M2. If it is the 1990s Su-30M/T-10PM demonstrator, it never entered Russian service. Su-30M2 = Russian Su-30MK2 with Kh-29T, Kh-31, Kh-59M, KAB-500Kr."
+ },
+ "Su-30M|kab-500": {
+  "cleared_from": 2010,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-30%D0%A1%D0%9C",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "В 2010 году завершены заводские лётные испытания первого серийного Су-30М2",
+  "translation": "in 2010 factory flight tests of the first series Su-30M2 were completed",
+  "note": "ASSUMES the sheet's 'Su-30M' (Russia) is the Su-30M2. If it is the 1990s Su-30M/T-10PM demonstrator, it never entered Russian service. Su-30M2 = Russian Su-30MK2 with Kh-29T, Kh-31, Kh-59M, KAB-500Kr."
+ },
+ "Su-30SM|aa-10": {
+  "cleared_from": 2012,
+  "source": "https://www.airwar.ru/enc/fighter/su30sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Поставка самолетов заказчику ведется с декабря 2012 года.",
+  "translation": "deliveries to the customer since December 2012",
+  "note": "Spot-check of a stock default (1982-1994)."
+ },
+ "Su-30SM|aa-11": {
+  "cleared_from": 2012,
+  "source": "https://www.airwar.ru/enc/fighter/su30sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Поставка самолетов заказчику ведется с декабря 2012 года.",
+  "translation": "deliveries to the customer since December 2012",
+  "note": "Spot-check of a stock default (1982-1994)."
+ },
+ "Su-30SM|as-14": {
+  "cleared_from": 2012,
+  "source": "https://www.airwar.ru/enc/fighter/su30sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Поставка самолетов заказчику ведется с декабря 2012 года.",
+  "translation": "deliveries to the customer since December 2012",
+  "note": "Su-30SM (Russian Su-30MKI): first flight 21 Sep 2012, first two delivered end 2012; AG weapon set per ru.wikipedia (bombs 8 x 500 / 28 x 250 kg, Kh-29, KAB). First combat AG use Syria from autumn 2015. CORRECTION from 1980/1985."
+ },
+ "Su-30SM|as-17": {
+  "cleared_from": 2012,
+  "source": "https://www.airwar.ru/enc/fighter/su30sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Поставка самолетов заказчику ведется с декабря 2012 года.",
+  "translation": "deliveries to the customer since December 2012",
+  "note": "Spot-check of a stock default (1982-1994)."
+ },
+ "Su-30SM|as-18": {
+  "cleared_from": 2012,
+  "source": "https://www.airwar.ru/enc/fighter/su30sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Поставка самолетов заказчику ведется с декабря 2012 года.",
+  "translation": "deliveries to the customer since December 2012",
+  "note": "Spot-check of a stock default (1982-1994)."
+ },
+ "Su-30SM|fab-100": {
+  "cleared_from": 2012,
+  "source": "https://www.airwar.ru/enc/fighter/su30sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Поставка самолетов заказчику ведется с декабря 2012 года.",
+  "translation": "deliveries to the customer since December 2012",
+  "note": "Su-30SM (Russian Su-30MKI): first flight 21 Sep 2012, first two delivered end 2012; AG weapon set per ru.wikipedia (bombs 8 x 500 / 28 x 250 kg, Kh-29, KAB). First combat AG use Syria from autumn 2015. CORRECTION from 1980/1985."
+ },
+ "Su-30SM|fab-250": {
+  "cleared_from": 2012,
+  "source": "https://www.airwar.ru/enc/fighter/su30sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Поставка самолетов заказчику ведется с декабря 2012 года.",
+  "translation": "deliveries to the customer since December 2012",
+  "note": "Su-30SM (Russian Su-30MKI): first flight 21 Sep 2012, first two delivered end 2012; AG weapon set per ru.wikipedia (bombs 8 x 500 / 28 x 250 kg, Kh-29, KAB). First combat AG use Syria from autumn 2015. CORRECTION from 1980/1985."
+ },
+ "Su-30SM|fab-500": {
+  "cleared_from": 2012,
+  "source": "https://www.airwar.ru/enc/fighter/su30sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Поставка самолетов заказчику ведется с декабря 2012 года.",
+  "translation": "deliveries to the customer since December 2012",
+  "note": "Su-30SM (Russian Su-30MKI): first flight 21 Sep 2012, first two delivered end 2012; AG weapon set per ru.wikipedia (bombs 8 x 500 / 28 x 250 kg, Kh-29, KAB). First combat AG use Syria from autumn 2015. CORRECTION from 1980/1985."
+ },
+ "Su-30SM|kab-1500": {
+  "cleared_from": 2012,
+  "source": "https://www.airwar.ru/enc/fighter/su30sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Поставка самолетов заказчику ведется с декабря 2012 года.",
+  "translation": "deliveries to the customer since December 2012",
+  "note": "Su-30SM (Russian Su-30MKI): first flight 21 Sep 2012, first two delivered end 2012; AG weapon set per ru.wikipedia (bombs 8 x 500 / 28 x 250 kg, Kh-29, KAB). First combat AG use Syria from autumn 2015. CORRECTION from 1980/1985."
+ },
+ "Su-30SM|kab-500": {
+  "cleared_from": 2012,
+  "source": "https://www.airwar.ru/enc/fighter/su30sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Поставка самолетов заказчику ведется с декабря 2012 года.",
+  "translation": "deliveries to the customer since December 2012",
+  "note": "Su-30SM (Russian Su-30MKI): first flight 21 Sep 2012, first two delivered end 2012; AG weapon set per ru.wikipedia (bombs 8 x 500 / 28 x 250 kg, Kh-29, KAB). First combat AG use Syria from autumn 2015. CORRECTION from 1980/1985."
+ },
+ "Su-30SM|rbk-250": {
+  "cleared_from": 2012,
+  "source": "https://www.airwar.ru/enc/fighter/su30sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Поставка самолетов заказчику ведется с декабря 2012 года.",
+  "translation": "deliveries to the customer since December 2012",
+  "note": "Su-30SM (Russian Su-30MKI): first flight 21 Sep 2012, first two delivered end 2012; AG weapon set per ru.wikipedia (bombs 8 x 500 / 28 x 250 kg, Kh-29, KAB). First combat AG use Syria from autumn 2015. CORRECTION from 1980/1985."
+ },
+ "Su-30SM|rbk-500": {
+  "cleared_from": 2012,
+  "source": "https://www.airwar.ru/enc/fighter/su30sm.html",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Поставка самолетов заказчику ведется с декабря 2012 года.",
+  "translation": "deliveries to the customer since December 2012",
+  "note": "Su-30SM (Russian Su-30MKI): first flight 21 Sep 2012, first two delivered end 2012; AG weapon set per ru.wikipedia (bombs 8 x 500 / 28 x 250 kg, Kh-29, KAB). First combat AG use Syria from autumn 2015. CORRECTION from 1980/1985."
+ },
+ "Su-33|fab-250": {
+  "cleared_from": 2016,
+  "source": "https://www.airwar.ru/enc/fighter/su33.html",
+  "status": "sourced",
+  "operator": "Russia (AV-VMF)",
+  "quote": "Су-27К оставался истребителем завоевания господства в воздухе без каких-либо ударных функций",
+  "translation": "the Su-27K remained an air-superiority fighter without any strike functions",
+  "note": "Su-27K/Su-33 first stage had no strike role (airwar; official acceptance 31 Aug 1998). Bombing came with the SVP-24-33 'Gefest' upgrade, Sept 2016, before the Syria deployment (en.wikipedia Su-33; ru.wikipedia Su-33). Western refs list a secondary unguided AG capability - use 1998 if that is accepted. CORRECTION from 1962."
+ },
+ "Su-33|fab-500": {
+  "cleared_from": 2016,
+  "source": "https://www.airwar.ru/enc/fighter/su33.html",
+  "status": "sourced",
+  "operator": "Russia (AV-VMF)",
+  "quote": "Су-27К оставался истребителем завоевания господства в воздухе без каких-либо ударных функций",
+  "translation": "the Su-27K remained an air-superiority fighter without any strike functions",
+  "note": "Spot-check of stock default 1962: Su-27K/Su-33 first stage had no strike role (airwar; official acceptance 31 Aug 1998). Bombing came with the SVP-24-33 'Gefest' upgrade, Sept 2016, before the Syria deployment (en.wikipedia Su-33; ru.wikipedia Su-33). Western refs list a secondary unguided AG capability - use 1998 if that is accepted. CORRECTION from 1962."
+ },
+ "Su-35S|aa-10": {
+  "cleared_from": 2014,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-35%D0%A1",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Начало эксплуатации 12 февраля 2014 года",
+  "translation": "start of service use 12 February 2014",
+  "note": "Spot-check of a stock default (1982-1990)."
+ },
+ "Su-35S|aa-11": {
+  "cleared_from": 2014,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-35%D0%A1",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Начало эксплуатации 12 февраля 2014 года",
+  "translation": "start of service use 12 February 2014",
+  "note": "Spot-check of a stock default (1982-1990)."
+ },
+ "Su-35S|as-14": {
+  "cleared_from": 2014,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-35%D0%A1",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Начало эксплуатации 12 февраля 2014 года",
+  "translation": "start of service use 12 February 2014",
+  "note": "First batch delivered to the test center 2012; line service from 12 Feb 2014; AG list: Kh-29T, Kh-59M, KAB-500Kr/OD, KAB-1500Kr/LG, unguided. Deployed to Syria Feb 2016. Use 2012 if test-center deliveries count. CORRECTION from 1982/1985/1994."
+ },
+ "Su-35S|as-17": {
+  "cleared_from": 2014,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-35%D0%A1",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Начало эксплуатации 12 февраля 2014 года",
+  "translation": "start of service use 12 February 2014",
+  "note": "Spot-check of a stock default (1982-1990)."
+ },
+ "Su-35S|as-18": {
+  "cleared_from": 2014,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-35%D0%A1",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Начало эксплуатации 12 февраля 2014 года",
+  "translation": "start of service use 12 February 2014",
+  "note": "First batch delivered to the test center 2012; line service from 12 Feb 2014; AG list: Kh-29T, Kh-59M, KAB-500Kr/OD, KAB-1500Kr/LG, unguided. Deployed to Syria Feb 2016. Use 2012 if test-center deliveries count. CORRECTION from 1982/1985/1994."
+ },
+ "Su-35S|fab-100": {
+  "cleared_from": 2014,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-35%D0%A1",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Начало эксплуатации 12 февраля 2014 года",
+  "translation": "start of service use 12 February 2014",
+  "note": "First batch delivered to the test center 2012; line service from 12 Feb 2014; AG list: Kh-29T, Kh-59M, KAB-500Kr/OD, KAB-1500Kr/LG, unguided. Deployed to Syria Feb 2016. Use 2012 if test-center deliveries count. CORRECTION from 1982/1985/1994."
+ },
+ "Su-35S|fab-250": {
+  "cleared_from": 2014,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-35%D0%A1",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Начало эксплуатации 12 февраля 2014 года",
+  "translation": "start of service use 12 February 2014",
+  "note": "First batch delivered to the test center 2012; line service from 12 Feb 2014; AG list: Kh-29T, Kh-59M, KAB-500Kr/OD, KAB-1500Kr/LG, unguided. Deployed to Syria Feb 2016. Use 2012 if test-center deliveries count. CORRECTION from 1982/1985/1994."
+ },
+ "Su-35S|fab-500": {
+  "cleared_from": 2014,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-35%D0%A1",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Начало эксплуатации 12 февраля 2014 года",
+  "translation": "start of service use 12 February 2014",
+  "note": "First batch delivered to the test center 2012; line service from 12 Feb 2014; AG list: Kh-29T, Kh-59M, KAB-500Kr/OD, KAB-1500Kr/LG, unguided. Deployed to Syria Feb 2016. Use 2012 if test-center deliveries count. CORRECTION from 1982/1985/1994."
+ },
+ "Su-35S|kab-1500": {
+  "cleared_from": 2014,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-35%D0%A1",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Начало эксплуатации 12 февраля 2014 года",
+  "translation": "start of service use 12 February 2014",
+  "note": "First batch delivered to the test center 2012; line service from 12 Feb 2014; AG list: Kh-29T, Kh-59M, KAB-500Kr/OD, KAB-1500Kr/LG, unguided. Deployed to Syria Feb 2016. Use 2012 if test-center deliveries count. CORRECTION from 1982/1985/1994."
+ },
+ "Su-35S|kab-500": {
+  "cleared_from": 2014,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-35%D0%A1",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Начало эксплуатации 12 февраля 2014 года",
+  "translation": "start of service use 12 February 2014",
+  "note": "First batch delivered to the test center 2012; line service from 12 Feb 2014; AG list: Kh-29T, Kh-59M, KAB-500Kr/OD, KAB-1500Kr/LG, unguided. Deployed to Syria Feb 2016. Use 2012 if test-center deliveries count. CORRECTION from 1982/1985/1994."
+ },
+ "Su-35S|rbk-250": {
+  "cleared_from": 2014,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-35%D0%A1",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Начало эксплуатации 12 февраля 2014 года",
+  "translation": "start of service use 12 February 2014",
+  "note": "First batch delivered to the test center 2012; line service from 12 Feb 2014; AG list: Kh-29T, Kh-59M, KAB-500Kr/OD, KAB-1500Kr/LG, unguided. Deployed to Syria Feb 2016. Use 2012 if test-center deliveries count. CORRECTION from 1982/1985/1994."
+ },
+ "Su-35S|rbk-500": {
+  "cleared_from": 2014,
+  "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-35%D0%A1",
+  "status": "sourced",
+  "operator": "Russia",
+  "quote": "Начало эксплуатации 12 февраля 2014 года",
+  "translation": "start of service use 12 February 2014",
+  "note": "First batch delivered to the test center 2012; line service from 12 Feb 2014; AG list: Kh-29T, Kh-59M, KAB-500Kr/OD, KAB-1500Kr/LG, unguided. Deployed to Syria Feb 2016. Use 2012 if test-center deliveries count. CORRECTION from 1982/1985/1994."
+ },
+ "Tu-16K-10-26|fab-500": {
+  "cleared_from": 1973,
+  "source": "https://gvgoebel.nekoweb.org/av/avtu16_1.html",
+  "status": "sourced",
+  "operator": "USSR (AV-MF)",
+  "quote": "conversion performed on a number of aircraft by the AVMF in the early 1970s",
+  "translation": "",
+  "note": "Only the Tu-16K-10-26B sub-variant got bomb adapters on the wing missile beams (12 racks, 100-1500 kg; ru.wikipedia Tu-16). K-10-26 itself accepted 12 Nov 1969 (aviaport). Exact B year not found; 1973 = conservative end of 'early 1970s'."
+ },
+ "Tu-22M2|fab-500": {
+  "cleared_from": 1976,
+  "source": "https://www.airwar.ru/enc/bomber/tu22m2.html",
+  "status": "sourced",
+  "operator": "USSR (DA, AV-MF)",
+  "quote": "комплекс К-22М в августе 1976 года принимается на вооружение",
+  "translation": "the K-22M complex was accepted into service in August 1976",
+  "note": "External MBD3-U9-68 racks: 2 under fuselage + 2 under wing (militaryrussia topic-258). First units 1974; official acceptance Aug 1976. Default 1967 was far too early."
+ },
+ "Yak-38M1 (mod variant)|aa-8": {
+  "cleared_from": 1985,
+  "source": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-38%D0%9C",
+  "status": "sourced",
+  "operator": "USSR (fictional / mod)",
+  "quote": "Начало эксплуатации | июнь 1985",
+  "translation": "entered service June 1985",
+  "note": "FICTIONAL mod variant of the Yak-38M; Yak-38M year used (state tests stage B ended June 1985). R-60/R-60M were already Yak-38 weapons from 1977 - use 1977 if the M1 is treated as a Yak-38."
+ },
+ "Yak-38M1 (mod variant)|as-7": {
+  "cleared_from": 1985,
+  "source": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-38%D0%9C",
+  "status": "sourced",
+  "operator": "USSR (fictional / mod)",
+  "quote": "Начало эксплуатации | июнь 1985",
+  "translation": "entered service June 1985",
+  "note": "FICTIONAL mod variant of the Yak-38M; Yak-38M year used (state tests stage B ended June 1985). Kh-23M with Delta-NG2 were already Yak-38 weapons from 1977 - use 1977 if the M1 is treated as a Yak-38."
+ },
+ "Yak-38M1 (mod variant)|fab-100": {
+  "cleared_from": 1985,
+  "source": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-38%D0%9C",
+  "status": "sourced",
+  "operator": "USSR (fictional / mod)",
+  "quote": "Начало эксплуатации | июнь 1985",
+  "translation": "entered service June 1985",
+  "note": "FICTIONAL mod variant of the Yak-38M; Yak-38M year used (state tests stage B ended June 1985). OFAB-100 were already Yak-38 weapons from 1977 - use 1977 if the M1 is treated as a Yak-38."
+ },
+ "Yak-38|fab-100": {
+  "cleared_from": 1977,
+  "source": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-38",
+  "status": "sourced",
+  "operator": "USSR (AV-MF)",
+  "quote": "11 августа 1977 года ... самолёт Як-36М был принят на вооружение",
+  "translation": "on 11 August 1977 the Yak-36M was accepted into service",
+  "note": "airwar yak38 weapon list: OFAB-100-120, OFAB-100NV, 250-kg bombs."
+ },
+ "Z-9F (2020)|yu-7": {
+  "cleared_from": 2021,
+  "source": "http://chinese-military-aviation.blogspot.com/p/helicopters-i.html",
+  "status": "sourced",
+  "operator": "PLAN",
+  "quote": "indicated that the Z-9F ASW helicopter has entered the service with PLAN",
+  "translation": "",
+  "note": "Z-9F first seen Dec 2017, in service by Mar 2021 image; carries up to two Yu-7K torpedoes (also twz.com). Yu-7 itself certified 1994, service mid-1990s (globalmil). CORRECTION from 1996."
+ },
+ "J-5 (Chinese MiG-17F)|type-3-250": {
+  "never": true,
+  "source": "http://mil.news.sina.com.cn/p/2006-04-25/0724366098.html",
+  "status": "sourced",
+  "operator": "PLAAF / PLANAF",
+  "quote": "主要装备强5(A-5)、歼6(J-6)、歼7(J-7)、歼8(J-8)和歼轰7(JH-7)战机使用",
+  "translation": "(the low-drag bombs) mainly equip Q-5, J-6, J-7, J-8 and JH-7 aircraft",
+  "note": "RECHECK G1/G3 (Dec 2026). Absence-based, moderate confidence. Same article: before the 1980s PLAAF bombs were mainly high-drag Type 1/2; Type 3/4 low-drag bombs were deployed mainly afterward, especially from the 1990s. The J-5 (100-250 kg bombs, Sina weapons DB) left PLAAF service around 1990 (zh.wikipedia). Google AI (lead only) also says the J-5 did not carry the 250-3."
+ },
+ "F-5 (export J-5 / MiG-17F)|type-3-250": {
+  "never": true,
+  "source": "http://mil.news.sina.com.cn/p/2006-04-25/0724366098.html",
+  "status": "sourced",
+  "operator": "PLA (export F-5)",
+  "quote": "主要装备强5(A-5)、歼6(J-6)、歼7(J-7)、歼8(J-8)和歼轰7(JH-7)战机使用",
+  "translation": "(the low-drag bombs) mainly equip Q-5, J-6, J-7, J-8 and JH-7 aircraft",
+  "note": "RECHECK G1/G3 (Dec 2026). Same basis as J-5 (Chinese MiG-17F)|type-3-250: the type-3 low-drag series is listed for Q-5/J-6/J-7/J-8/JH-7, not the J-5/F-5, and was deployed mainly after the 1980s. No export F-5 user found with 250-3 bombs. Absence-based, moderate confidence."
+ },
+ "MiG-17AS|fab-250": {
+  "cleared_from": 1962,
+  "source": "https://www.globalsecurity.org/military/world/russia/mig-17-strike.htm",
+  "status": "sourced",
+  "operator": "USSR / Warsaw Pact",
+  "quote": "under the name of the aircraft MiG-17AS was put into production",
+  "translation": "",
+  "note": "RECHECK G1/G3 (Dec 2026). CORRECTION from 1962. MiG-17AS = MiG-17A/F with the AS-21 rocket system; CoM decree 11 May 1954, production at plants 31 (Sep) and 126 (Oct) 1954 (globalsecurity; airwar.ru mig17ib: AS-21 fitted to MiG-17A and MiG-17F, which became MiG-17AS). airwar.ru mig17: 'Допускалась подвеска двух бомб калибра 50, 100 или 250 кг' (two 50, 100 or 250 kg bombs on the D-4-50 wing holders = drop-tank stations were permitted). The game's MiG-17AS (More MiGs: UB-16, AA-2) reflects the later 1960s multirole fit; keep 1962 if the year should follow that fit. set to 1962 to match the game's 1960s MiG-17AS (UB-16/AA-2 fit); 1954 was the earlier rocket-armed AS"
+ }
+}

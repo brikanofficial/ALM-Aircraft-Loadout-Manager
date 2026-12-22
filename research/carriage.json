@@ -1,0 +1,40 @@
+{
+ "about": "TASK_352: how ONE bomb hangs on a pylon where research overrides the stock default (FORMAT.md 3d). Stock default (alm2/carriage.py): count 1 is direct on the pylon when a stock loadout hangs a single bomb directly on that pylon station, else one bomb on the rack stock uses there (TER before MER). Each rule names the aircraft, the pylon game stations (k.j, or \"wing\" = every wing station with a bomb family) and its sources. Read by alm2/carriage.py (counts, parts).",
+ "rules": [
+  {
+   "id": "usaf_f4_mau12",
+   "title": "USAF-type F-4 inboard pylon: MAU-12 ejector rack built into the pylon",
+   "aircraft": {"usaf_f-4e": ["1.3", "1.4"], "usaf_f-4d": ["1.3", "1.4"], "rok_f4e": ["1.3", "1.4"], "iriaf_f-4e": ["1.3", "1.4"],
+                "iriaf_f-4d": ["1.3", "1.4"], "gre_f-4e": ["1.3", "1.4"], "spa_f-4c": ["1.3", "1.4"], "iaf_f-4e_kurnass": ["1.5", "1.7"]},
+   "single": "direct",
+   "direct_part": "MAU-12",
+   "adapter_part": "MAU-12_Adapter",
+   "rail_part": "MAU-12_LAU-7",
+   "rule": "1 bomb hangs directly on the pylon's MAU-12 ejector rack (part MAU-12 shown). While a Sidewinder rail station of the pylon is loaded it hangs on the Special Weapons Adapter instead (the model's adapter position: the one-position group the adapter part shows with, e.g. GBU10), lower and clear of the rails. 2-3 on the TER as stock has it; the LAU-88 never shows the adapter. A model without a separate adapter position (adapter part shown with every store: iaf_f-4e_kurnass, spa_f-4c) gets direct only.",
+   "sources": ["user message 2026-12-05 (TASK_352): MAU-12 inboard pylon with built-in ejector rack, single bomb direct (Mk 84, GBU-10); the Special Weapons Adapter bolted into the MAU-12 carries a single store or a TER lower, clear of the AIM-9 rails; 3rd TFW example: left CBU-87 on the SWA (rails fitted), right one direct; never with the LAU-88",
+               "https://phantomphacts.blogspot.com/2018 (THE F-4 INBOARD PYLONS: the Air Force MAU-12 pylon carries a single bomb on its own ejector rack; a TER for three)"]
+  },
+  {
+   "id": "usn_f4_lau17",
+   "title": "USN / USMC F-4 inboard pylon: LAU-17/A pylon + bomb adapter, no ejector rack of its own",
+   "aircraft": {"usn_f-4j": ["1.3", "1.4"]},
+   "single": "TER",
+   "max_count": 3,
+   "rule": "free-fall bombs always on a TER: one bomb = a TER carrying one, on its center (bottom) station; 2-3 on the TER; no MER on the inboard pylons; single missiles and pods on the adapter as stock has them. A stock loadout that hangs a bomb directly (StrikeLongRange Mk 83) is still reproduced as stock has it.",
+   "sources": ["user message 2026-12-05 (TASK_352)",
+               "https://phantomphacts.blogspot.com/2018 (Navy LAU-17/A pylon: an adapter is fitted for air-to-ground weapons, a TER for bombs; no MER on the inboard pylons)",
+               "https://www.tapatalk.com/groups/hyperscale/f-4-phantom-pylon-attachment-weapons-load-t483974.html (USN / USMC F-4 pylons had no internal ejector racks: bombs on a MER or a TER)",
+               "https://sam.gov/opp/3adb3b1e78eb44608d39dad7c4b71eef/view (TER-9/A: a store loaded single goes on the centre station)"]
+  },
+  {
+   "id": "av8b_bru36",
+   "title": "AV-8B family wing pylons: BRU-36A/A parent rack, ITER / DITER for 2-3",
+   "aircraft": {"usmc_av-8b+": "wing", "mm_av-8b_plus": "wing", "spa_av-8b_plus": "wing", "spa_av-8b": "wing"},
+   "single": "direct",
+   "rule": "the pylon's parent rack (BRU-36A/A) carries a single store directly (no TER shown); 2-3 on the ITER / DITER (BRU-42 / BRU-70): 2 = the two shoulders, 3 = all three",
+   "sources": ["user message 2026-12-05 (TASK_352)",
+               "https://www.l3harris.com/sites/default/files/2020-08/l3harris-release-systems-product-catalog-sas.pdf (BRU-70 DITER on the AV-8B Harrier)",
+               "http://man.fas.org/dod-101/sys/ac/equip/ter.htm (BRU-42 ITER attaches to the aircraft's parent rack)"]
+  }
+ ]
+}
