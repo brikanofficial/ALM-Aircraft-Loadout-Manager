@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- 3.7.11: AircraftLoadoutManager.Core.dll - ALM's game-independent code (src/Core: sheets, rules, editor, Keel API shim) and Keel 0.9.0's
+       startup preparation helper ([Keel] Prepare= in _info.ini; Core/Prepared.cs). References nothing but .NET: Keel refuses a helper that
+       references the game, Unity, Harmony, BepInEx, Anchor Chain or Keel. The plugin (Alm.csproj) references it. Build: see build.sh. -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>AircraftLoadoutManager.Core</AssemblyName>
+    <RootNamespace>Alm.Core</RootNamespace>
+    <Version>2.0.7</Version>
+    <InformationalVersion>2.0.7</InformationalVersion>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src/Core/*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Remove="System.Net.Http" />
+  </ItemGroup>
+</Project>

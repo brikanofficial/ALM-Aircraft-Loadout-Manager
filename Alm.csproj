@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Aircraft Loadout Manager, plugin 3.0. Build: see build.sh (obj/bin are kept outside the game folder). -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>AircraftLoadoutManager</AssemblyName>
+    <RootNamespace>Alm</RootNamespace>
+    <Version>2.0.7</Version>
+    <InformationalVersion>2.0.7</InformationalVersion>
+    <!-- C# 12, nullable and implicit usings; our own files opt out of nullable -->
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <RefsDir Condition="'$(RefsDir)' == ''">$(HOME)/clm/refs</RefsDir>
+    <!-- Controls & Settings (Workshop 3839698527): the shared UI library, a required Workshop item, never shipped with ALM -->
+    <ControlsDll Condition="'$(ControlsDll)' == ''">$(HOME)/mnt/1286220/3839698527/Controls.dll</ControlsDll>
+    <!-- 3.7.11: AircraftLoadoutManager.Core.dll as build.sh builds it -->
+    <CoreDll Condition="'$(CoreDll)' == ''">$(HOME)/alm2build/bin/AircraftLoadoutManager.Core.dll</CoreDll>
+    <!-- CS0436: publicized type clashes; MSB3277: reference version notes -->
+    <NoWarn>$(NoWarn);CS0436</NoWarn>
+    <MSBuildWarningsAsMessages>$(MSBuildWarningsAsMessages);MSB3277</MSBuildWarningsAsMessages>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- 3.7.11: src/Core is its own library, AircraftLoadoutManager.Core.dll (AlmCore.csproj, built first by build.sh) -->
+    <Compile Include="src/Game/*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- the implicit System.Net.Http using has nothing to bind to in the game's profile and is not needed -->
+    <Using Remove="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Krafs.Publicizer" Version="2.2.1" PrivateAssets="all" />
+    <!-- compiler-generated members stay private: publicised event backing fields clash with the events the UI source subscribes to -->
+    <Publicize Include="Seapower-Scripts" IncludeCompilerGeneratedMembers="false" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="$(RefsDir)/*.dll" Private="false" />
+    <Reference Include="$(ControlsDll)" Private="false" />
+    <!-- 3.7.11: ALM's own library, shipped next to AircraftLoadoutManager.dll -->
+    <!-- by path, not by name: a name is looked up among the project folder's own files first, which finds the last build's copy
+         in dist_test (so new Core members were missing; found 2026-12-19) -->
+    <Reference Include="$(CoreDll)" Private="false" />
+  </ItemGroup>
+</Project>

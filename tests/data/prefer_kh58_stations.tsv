@@ -1,0 +1,24 @@
+# Stations of the installed sheets whose AS-11 family lists both Kh-58 copies - wp_as-11 (base game, 'Kh-58') and wp_as-11a (Ulyanovsk mod, 'AS-11A', Workshop 3835497237);
+# [Prefer] wp_as-11a = wp_as-11 hides the AS-11A (Brikan, 2026-12-13 card: only the base game's Kh-58).
+# aircraft<TAB>station<TAB>hidden store<TAB>preferred store - found from the sheets' JSON.
+wp_mig-25bm	W1S1	wp_as-11a	wp_as-11
+wp_mig-25bm	W1S2	wp_as-11a	wp_as-11
+wp_mig-25bm	W1S3	wp_as-11a	wp_as-11
+wp_mig-25bm	W1S4	wp_as-11a	wp_as-11
+wp_su-24a	W1S1	wp_as-11a	wp_as-11
+wp_su-24a	W1S4	wp_as-11a	wp_as-11
+wp_su-24km	W1S1	wp_as-11a	wp_as-11
+wp_su-24km	W1S4	wp_as-11a	wp_as-11
+wp_su-24km	W1S6	wp_as-11a	wp_as-11
+wp_su-24m	W1S1	wp_as-11a	wp_as-11
+wp_su-24m	W1S4	wp_as-11a	wp_as-11
+wp_su-27km	W1S2	wp_as-11a	wp_as-11
+wp_su-27km	W2S1	wp_as-11a	wp_as-11
+wp_su-27km	W4S6	wp_as-11a	wp_as-11
+wp_su-27km	W4S7	wp_as-11a	wp_as-11
+wp_su-27kub	W1S7	wp_as-11a	wp_as-11
+wp_su-27kub	W1S8	wp_as-11a	wp_as-11
+wp_taifun	W2S5	wp_as-11a	wp_as-11
+wp_taifun	W2S6	wp_as-11a	wp_as-11
+wp_taifun_ew	W1S5	wp_as-11a	wp_as-11
+wp_taifun_ew	W1S6	wp_as-11a	wp_as-11

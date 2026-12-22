@@ -1,0 +1,594 @@
+# The game's merged English names (Name,Nickname,Type) of the stores on the installed station sheets, as the running
+# game merges them in the dev setup (base game + the enabled mods of usersettings.ini, first mod wins).
+adf_fz90	FZ90 70 mm,,FFAR
+am_as34	AS.34,Kormoran,ASM
+am_as34_2	AS.34,Kormoran II,ASM
+am_aspide_1_air	Aspide Mk. 1A,,AAM
+am_boz	BOZ chaff pod
+am_cldp	CLDP
+am_f104_tank	1500 l. Droptank
+am_kb44	KB 44,,Anti-Tank Cluster Bomblet
+am_slyflash	Skyflash,,AAM
+am_stabo	STABO,,Anti-Runway Bomblet
+am_tornado_adv_tank	1800 l. Droptank
+am_tornado_ids_tank	1800 l. Droptank
+eu_mu_90_air	MU90,Impact,ASW Torpedo
+eu_pars_3_lr	PARS 3 LR,,ATGM
+fr_a244s_mod1	A244/S Mod1,,ASW
+fr_am-39	AM.39,Exocet,ASM
+fr_am-39_b2	AM39 B2,Exocet,ASM
+fr_as-30l	AS-30L,,Land Attack
+fr_as11	AS.11,,ATGM
+fr_as12	AS.12,,AGM
+fr_asmp-a	ASMP-A,,ASMP
+fr_gbu-12	GBU-12,GBU-12,Paveway II
+fr_gbu-24	GBU-24,Paveway II,Guided Bomb
+fr_gbu-49	GBU-49,Paveway IV,AGM
+fr_gun_pod	Gun Pod 30mm
+fr_hot_3	Euromissile HOT 3,,air-to-surface
+fr_l3	L3,,ASW Torpedo
+fr_m2k_tank_1200	1700L Fueltank
+fr_meteor	Meteor,,BVRAAM
+fr_mica-em	MICA-EM,,AAM
+fr_mica-ir	MICA-IR,,AAM
+fr_mica-ng-em	MICA-EM NG,,AAM
+fr_mica-ng-ir	MICA-IR NG,,AAM
+fr_mistral_air	Mistral,,SAM
+fr_mu_90_air	MU 90,,ASW Torpido
+fr_pgm2000_tv	PGM2000,TV,AGM
+fr_pgm500_tv	PGM500,TV,AGM
+fr_r530em	R.530F,,SARH AAM
+fr_r550	R.550,Magic 1,AAM
+fr_r550-2	R.550-2,Magic-2,AAM
+fr_samp_t21	SAMP-21,,Bomb
+fr_samp_t25	SAMP-25,,Bomb
+fr_sbu-38	SBU-38,Hammer,AASM
+fr_sbu-54	SBU-54,Hammer,AASM
+fr_sbu-64	SBU-64,Hammer,AASM
+fr_scalp-eg	SCALP-EG,Storm Shadow,AGM
+fr_sneb	SNEB,,FFAR
+fr_super-530d	Super 530D,,AAM
+fr_super-530f	Super 530F,,AAM
+fr_tank_1170_f1	1170 l. Droptank
+fr_tank_1200	1200L Fueltank
+fs	Special Forces
+fs2	Special Forces
+gre_hvar	5-Inch Rocket,HVAR,FFAR
+gre_tank_225	851L,Fuel Tank,225 Gallon tank or 851 Liters
+gre_tank_300	300 gal. Droptank
+gre_tank_450	1700L,Fuel Tank,450 Gallon tank or 1700 Liters
+iaf_agm-142_tv	AGM-142,Popeye TV,AGM
+iriaf_tank_600_f-4e	2270 l. Droptank
+is_derby	Derby,,AAM
+is_gabriel_3as	Gabriel 3AS,,ASM
+is_python3	Python 3,,AAM
+is_python4	Python 4,,AAM
+isaf_shafrir_2	Shafrir 2,,AAM
+it_a-244s_air	A.244/S,,ASW Torpedo
+it_marte_mk2	MBDA Marte ER,,ASuW
+it_mu_90_air	MU 90,,ASW Torpido
+jasdf_asm-1	ASM-1,,ASM
+knm_penguin_mk2	AGM-119,Penguin Mk. 2,ASM
+mm_a244_air	A.244,,ASW Torpedo
+mm_a244s_air	A.244/S,,ASW Torpedo
+mm_a244s_mod1_air	A.244/S Mod.1,,ASW Torpedo
+mm_marte	Marte MK 2/S,,ASM
+mm_mu_90	MU90,Impact,ASW Torpedo
+nato_paratrooper	Paratrooper
+nato_paratrooper2	Paratrooper
+para	Paratroopers
+pla_pl-2	PL-2A,,IR AAM
+pla_pl-2b	PL-2B,,IR AAM
+pla_pl-5b	PL-5B,,IR AAM
+pla_pl-5c	PL-5C,,IR AAM
+pla_type-2	Type-100-2,,Bomb
+pla_type-3-250	Type-250-3,,Bomb
+pla_type-3-500	Type-500-3,,Bomb
+pla_yj-1	YJ-1,,ASM
+pla_yj-6	YJ-6,,ASM
+plaaf_130-ⅱ_rocket	130-2 FFAR,HE,AGM
+plaaf_1400l_fueltank	1400L Fuel Tank
+plaaf_1400l_fueltank_new	1400L Fuel Tank
+plaaf_500-ⅲ	500-Ⅲ,,unguided bomb
+plaaf_750l_fueltank	750L Fuel Tank
+plaaf_800l_fueltank	800L Fuel Tank
+plaaf_800l_fueltank_new	800L Fuel Tank
+plaaf_90-ⅰ_rocket	90-1 FFAR,HEAT,AGM
+plaaf_akf-98	AKF-98,,Cluster Dispenser
+plaaf_akf-98a	AKF-98A,,Anti-radiation CM
+plaaf_aspide-1a	Aspide-1A,,AAM
+plaaf_bbm2	BBM2,,Guided Glide Bomb
+plaaf_cj-20	CJ-20,,AGM
+plaaf_gb-1000	GB-1000,,LGB
+plaaf_gb-250	GB-250,,LGB
+plaaf_gb-3	GB-3,,LGB
+plaaf_gb-500	GB-500,,LGB
+plaaf_h-6j_esm_pod	RKL-600电子侦察吊舱,,电子侦察吊舱
+plaaf_hf-14	HF-14,,Rocket Pod
+plaaf_hf-6	HF-6,,Rocket Pod
+plaaf_hs-90a	BRM-90A,HEAT,Laser-guided Rocket
+plaaf_jl-1	JL-1,,Nuclear BM
+plaaf_kab-1500kr	KAB-1500Kr,,Guided Bomb
+plaaf_kd-63	KD-63,,AGM
+plaaf_kd-63b	KD-63B,,AGM
+plaaf_kd-63c	KD-63C,,AGM
+plaaf_kd-88	KD-88,,AGM
+plaaf_kd-88_pod	KD-88 Data-link Pod,,Data-link Pod
+plaaf_kd-88a	KD-88,,AGM
+plaaf_kh-29te	Kh-29TE,,AGM
+plaaf_ld-8a	LD-8A,,Anti-radiation
+plaaf_ld-8a_s	LD-8A,,Anti-radiation
+plaaf_ls-6_250	LS-6 (250kg),Glide Bomb,AGM
+plaaf_ls-6_500	LS-6 (500kg),Glide Bomb,AGM
+plaaf_ls-6_500_zc	LS-6 500kg (ER),Glide Bomb,AGM
+plaaf_mer_ls-6_250_6	LS-6 (250kg),Glide Bomb,AGM
+plaaf_mer_ls-6_500_4l	LS-6 (500kg),Glide Bomb,AGM
+plaaf_mer_ls-6_500_4r	LS-6 (500kg),Glide Bomb,AGM
+plaaf_pl-10	PL-10,,AAM
+plaaf_pl-12	PL-12,,AAM
+plaaf_pl-12a	PL-12A,,AAM
+plaaf_pl-15	PL-15,,AAM
+plaaf_pl-15_s	PL-15,,AAM
+plaaf_pl-17	PL-17,,Long-range AAM
+plaaf_pl-2	PL-2,,AAM
+plaaf_pl-5b	PL-5B,,AAM
+plaaf_pl-5c	PL-5C,,AAM
+plaaf_pl-8	PL-8,,AAM
+plaaf_pl-8b	PL-8B,,AAM
+plaaf_rkl-700a	RKL-700A EW Pod,,EW Pod
+plaaf_wz-8	WZ-8 Reconnaissance Drone,,Surface Reconnaissance
+plaaf_yj-12	YJ-12,,AShM
+plaaf_yj-21	YJ-21,,hypersonic ASBM
+plaaf_yj-91_l111	YJ-91,L111,Anti-radiation
+plaaf_yj-91_l112	YJ-91,L112,Anti-radiation
+plaaf_yj-91_l113	YJ-91,L113,Anti-radiation
+plaaf_yj-91a	YJ-91A,,Anti-radiation
+plaaf_yj-98	YJ-98,,ASM
+plan_ksb-2_dc	KSB-2,,Aerial Depth Charge
+plan_skf-1	SKF-1,,Passive Sonobuoy
+plan_skf-12	SKF-12,,Passive Sonobuoy
+plan_skf-14	SKF-14,,Passive Sonobuoy
+plan_skf-15	SKF-15,,Active Sonobuoy
+plan_skf-16	SKF-16,,PassiveSonobuoy
+plan_skf-18	SKF-18,,Passive Sonobuoy
+plan_skf-2	SKF-2,,Passive Sonobuoy
+plan_skf-20	SKF-20,,ActiveSonobuoy
+plan_yj-15	YJ-15,,AShM
+plan_yj-83kh	YJ-83KH,,AShM
+plan_yj-9	YJ-9,,AGM
+plan_yu-12_air	Yu-12,Torpedo,ASW
+plan_yu-12_ship	Yu-12,Torpedo,ASW
+plan_yu-7c_air	Y-7C,,ASW
+raaf_agm-142e	AGM-142E,Raptor,Land Strike
+raaf_agm-154c	AGM-154C,JSOW Block II,Land Attack
+raaf_agm-154c-1	AGM-154C-1,JSOW Block III,Land Attack
+raaf_agm-158a	AGM-158A,JASSM,Land Attack
+raf_aim-132	AIM-132,ASRAAM,AAM
+raf_bl755	BL755,,Anti-Tank Cluster Bomb
+ran_ssq-801	SSQ-801 Barra,DIFAR,Sonobuoy
+ran_ssq-801b	SSQ-801B Barra,DIFAR,Sonobuoy
+rcn_crv7_ap	CRV7 (SAP),,FFAR
+rcn_crv7_he	CRV7 (HE),,FFAR
+rcn_mk30_air	Mk.30 Dealer,,ASW Torpedo
+rcn_mk43_air	Mk-43 Mod 2,,ASW Torpedo
+rn_cp123	CP-123,Paveway II,Guided Bomb
+rn_dc_mk11	Mark XI,,Depth Bomb
+rn_mk13_1000lb	Mk.13 1000lb,,Bomb
+rn_sea_skua	Sea Skua,,ASM
+rn_ssq-904	SSQ-904,,Sonobuoy
+rn_ssq-906	SSQ-906,,Sonobuoy
+rn_ssq-906g	SSQ-906G,,Sonobuoy
+rn_ssq-926	SSQ-926,ALFEA,Active Sonobuoy
+rn_ssq-955	SSQ-955,HIDAR,Sonobuoy
+rn_ssq-955b	SSQ-955B,HIDAR,Sonobuoy
+rn_ssq-963a	SSQ-963A,CAMBS III,Active Sonobuoy
+rn_ssq-963b	SSQ-963B,CAMBS IV,Active Sonobuoy
+rn_ssq-963c	SSQ-963C,CAMBS V,Active Sonobuoy
+rn_ssq-963d	SSQ-963D,CAMBS VI,Active Sonobuoy
+rn_starstreak_air	ATASK,,AAM
+rn_stingray_mod0_air	Stingray Mod 0,,ASW Torpedo
+rn_stingray_mod1_air	Stingray Mod 1,,ASW Torpedo
+rnn_mk_11	Mk 11,250LB,Depth Charge
+rnn_tank_685	685L Tank,An inflatable bladder fuel tank which is placed inside the cabin,can hold 685 liters of extra fuel.
+rnzaf_crv7	CRV7,,FFAR
+spa_agm-114m	AGM-114M,Hellfire,ASM
+spa_agm-119b	AGM-119B,Penguin,ASM
+spa_agm-65f	AGM-65F,Maverick,ASM
+spa_aim-120b	AIM-120B,AMRAAM,AAM
+spa_aim-120c	AIM-120C,AMRAAM,AAM
+spa_aim-9juli	AIM-9JULI,Sidewinder,AAM
+spa_av-8b_gau12	25mm
+spa_av-8b_tank_left	1135 l. Droptank
+spa_av-8b_tank_right	1135 l. Droptank
+spa_bme-330	BME-330,,Cluster Bomb
+spa_bmep-330	BMEP-330,,Cluster Bomb
+spa_br-125	BR-125,,Bomb
+spa_br-250	BR-250,,Bomb
+spa_br-500	BR-500,,Bomb
+spa_brp-250	BRP-250,,Bomb
+spa_brps-250	BRPS-250,,Bomb
+spa_brps-500	BRPS-500,,Bomb
+spa_ef2000_fueltank	1000 l. Droptank
+spa_f-18a_fueltank	1249 l. Droptank
+spa_iris-t	IRIS-T,IRIS-T,AAM
+spa_kepd-350	KEPD-350,Taurus,Land Attack
+spa_meteor	METEOR,METEOR,AAM
+spa_miii_fueltank_1300	RP62 1300lt fueltank.
+spa_mk43_mod3_air	Mk-43 mod 3,,ASW Torpedo
+spa_sh-60b_120gal_tank	455 l. Droptank
+spa_ssq-53	AN/SSQ-53,DIFAR,Passive Sonobuoy
+spa_ssq-62	AN/SSQ-62,DICASS,Active Sonobuoy
+su_aa-10d	R-27ET,,AAM
+su_aa-11	R-73,,AAM
+su_aa-12	R-77,,AAM
+su_aa-12_1	R-77-1,,AAM
+su_aa-12_m	R-77M,,AAM
+su_aa-13	R-37M,,AAM
+su_aa-13_folding_fin	R-37M,,AAM
+su_as-17	KH-31A,,ASM
+su_as-17a	KH-31P,,ARM
+su_as-18	Kh-59M,,ASM
+su_as-20	Kh-35,,ASM
+su_kab-1500kr	KAB-1500KR,,AGM
+su_kh-35	Kh-35,,AGM
+su_kh-38	Kh-38ME,,AGM
+su_ss-n-22_air	P-270,Sunburn,ASM
+supply	Supply
+uae_black_shaheen	Black Shaheen,,AGM
+uav_agm-114k	AGM-114K,Hellfire,agm
+uav_gbu-12d	GBU-12D,Paveway II,AGM
+uav_gbu-49	GBU-49,Paveway IV,AGM
+usa_agm-114b_zz	AGM-114B,Hellfire,ASM
+usa_agm-114k	AGM 114 K,Hellfire II,air-to-surface
+usa_agm-114k_hh	AGM-114K,Hellfire II,ASM
+usa_agm-114l_mm	AGM-114L,Longbow Hellfire,ASM
+usa_agm-114m_bf	AGM-114M,Hellfire II,ASM
+usa_agm-114r2_hob	AGM-114R2,Hellfire II Romeo,ASM
+usa_agm-114r_mp	AGM-114R,Hellfire II Romeo,ASM
+usa_aim-92	AIM-92,Stinger,AAM
+usa_apkws_2_m282	M282,APKWS Ⅱ,GFFAR
+usa_bgm-71a	BGM-71A,TOW,ATGM
+usa_bgm-71c	BGM-71C,I-TOW,ATGM
+usa_bgm-71d	BGM-71D,TOW 2,ATGM
+usaf_agm-65d2	AGM-65D-2,Maverick,AGM
+usaf_agm-65g2	AGM-65G-2,Maverick,AGM
+usaf_agm-86c	AGM-86C,CALCM,Land Attack
+usaf_aim-120a	AIM-120A,AAMRAM,AAM
+usaf_aim-9e	AIM-9E,Sidewinder,IR AAM
+usaf_aim-9j	AIM-9J,Sidewinder,IR AAM
+usaf_aim-9p	AIM-9P,Sidewinder,IR AAM
+usaf_cbu-24	CBU-24,,Cluster Bomb
+usaf_gbu-15	GBU-15,,Guided Bomb
+usaf_gbu-2	GBU-2,Paveway I,Guided Bomb
+usaf_m117	M117,,Bomb
+usaf_m118	M118,,Demolition Bomb
+usaf_tank_150_f-5	567 l. Droptank
+usaf_tank_230_av-8a	871 l. Droptank
+usaf_tank_370_f-4e	1400 l. Droptank
+usaf_tank_370_f-5	1400 l. Droptank
+usaf_tank_600_f-4e	2270 l. Droptank
+usaf_tank_610_f-15	2309 l. Droptank
+usmc_25mm_gunpod	GAU-12,GAU-12 Equalizer,The General Dynamics GAU-12/U Equalizer is a five-barrel 25 mm Gatling-type rotary cannon. The GAU-12/U is used by the United States
+usmc_agm-65e	AGM-65E,Maverick,AGM
+usmc_tank_230_av-8b	871 l. Droptank
+usn_adm-160b	ADM-160B,MALD,Miniature Air-Launched Decoy is a low-cost
+usn_agm-119_air	AGM-119,Penguin Mk2,ASM
+usn_agm-122a	AGM-122A,Sidearm,ARM
+usn_agm-123	AGM-123,Skipper,ASM
+usn_agm-12b	AGM-12B,Bullpup,AGM
+usn_agm-154c	AGM-154C,JSOW Block II,AGM
+usn_agm-158b-2	AGM-158B-2,JASSM-ER,AGM
+usn_agm-158c-3	AGM-158C-3,LRASM-ER,ASM
+usn_agm-45	AGM-45B,Shrike,ARM
+usn_agm-62e	AGM-62E,Walleye II ERDL,AGM
+usn_agm-65b	AGM-65B,Maverick,AGM
+usn_agm-65d	AGM-65D,Maverick,AGM
+usn_agm-65e	AGM-65E,Maverick,AGM
+usn_agm-65f	AGM-65F,Maverick,AGM
+usn_agm-78	AGM-78D,STARM,ARM
+usn_agm-84a	AGM-84A,Harpoon,ASM
+usn_agm-84c	AGM-84C,Harpoon,ASM
+usn_agm-84d	AGM-84D,Harpoon,ASM
+usn_agm-88a	AGM-88A,HARM,ARM
+usn_agm-88b	AGM-88B,Block II HARM,ARM
+usn_agm-88b_blk3a	AGM-88B,Block IIIA HARM,ARM
+usn_agm-88e	AGM-88E,Block VII AARGM,ARM
+usn_agm-88g	AGM-88G,AARGM-ER,ARM
+usn_aim-120b	AIM-120B,AMRAAM,AAM
+usn_aim-120c5	AIM-120C-5,AMRAAM,AAM
+usn_aim-120c7	AIM-120C7,AMRAAM,AAM
+usn_aim-120d	AIM-120D,AMRAAM,AAM
+usn_aim-120d3	AIM-120D3,AMRAAM,AAM
+usn_aim-174b	AIM-174B,Gunslinger,AAM
+usn_aim-424	AIM-424,,AAM
+usn_aim-54a	AIM-54A,Phoenix,AR AAM
+usn_aim-54c	AIM-54C,Phoenix,AAM
+usn_aim-7e	AIM-7E,Sparrow,SARH AAM
+usn_aim-7e2	AIM-7E-2,Sparrow,SARH AAM
+usn_aim-7e4	AIM-7E-4,Sparrow,SARH AAM
+usn_aim-7f	AIM-7F,Sparrow,SARH AAM
+usn_aim-7m	AIM-7M,Sparrow,SARH AAM
+usn_aim-7p	AIM-7P,Sparrow,AAM
+usn_aim-9b	AIM-9B,Sidewinder,IR AAM
+usn_aim-9d	AIM-9D,Sidewinder,IR AAM
+usn_aim-9g	AIM-9G,Sidewinder,IR AAM
+usn_aim-9h	AIM-9H,Sidewinder,IR AAM
+usn_aim-9l	AIM-9L,Sidewinder,IR AAM
+usn_aim-9m	AIM-9M,Sidewinder,IR AAM
+usn_aim-9x	AIM-9X,Sidewinder,AAM
+usn_alq-167	AN/ALQ-167,Bullwinkle,ECM Pod
+usn_bsu-49	BSU-49,A high-drag bomb developed based on the MK-82,which is more accurate than the MK-82 and designed for low altitude release
+usn_d-704	D-704 Refueling Pod
+usn_f-35_gun_pod	GAU-22,GAU-22 Equalizer,The GAU-22/A is a four-barrel version of the GAU-12/U designed for use on the F-35 Lightning II. The GAU-22/A's major difference is the use of four barrels
+usn_fa-18_tank_330	1250 l. Droptank
+usn_gbu-10	GBU-10/B,Paveway II,Guided Bomb
+usn_gbu-12	GBU-12/B,Paveway II,Guided Bomb
+usn_gbu-12d	GBU-12D,,Guided Bomb
+usn_gbu-16	GBU-16/B,Paveway II,Guided Bomb
+usn_gbu-24	GBU-24,Paveway III,Guided Bomb
+usn_gbu-31v1	GBU-31(V)1,JDAM,Land Strike
+usn_gbu-31v4	GBU-31(V)4,JDAM,Guided Bomb
+usn_gbu-32v2	GBU-32(V)2,JDAM,Guided Bomb
+usn_gbu-39	GBU-39,SDB,Guided Bomb
+usn_gbu-53	GBU-53,SDB_II,Guided Bomb
+usn_gbu-75_jdam_lr	GBU-75,JDAM-LR,Guided Bomb
+usn_haawc_p8	HAAWC,ASROC,ASW
+usn_hydra	Hydra 70,,FFAR
+usn_jsm	JSM,Anti Ship,ASM
+usn_jsm_land	JSM LAND,Land Attack,AGM
+usn_lau-3a_apache	LAU-3A is an American 19-tube launcher pod for 2.75-inch (70 mm) Folding-Fin Aerial Rockets (FFAR,the precursor to the HYDRA-70),widely used by U.S. and allied aircraft from the late 1950s through the Vietnam War.
+usn_mk-81	Mk-81,,Bomb
+usn_mk-82	MK 82,,Bomb
+usn_mk-82_snakeye	MK 82 Snakeye,,Retarded Bomb
+usn_mk-83	MK 83,,Bomb
+usn_mk-84	MK 84,,Bomb
+usn_mk13	Mk-13,,ASuW Torpedo
+usn_mk44_air	MK 44,Mod 3,ASW Torpedo
+usn_mk46_5_air	MK 46 Mod 5,NEARTIP,ASW/ASuW Torpedo
+usn_mk46_air	MK 46 Mod 2,,ASW Torpedo
+usn_mk46_mod5_air	MK 46 Mod 5,NEARTIP,ASW/ASuW Torpedo
+usn_mk50_air	MK 50,ALWT,ASW Torpedo
+usn_mk54_2_air	MK 54 Mod 2,LHT,ASuW/ASW Torpedo
+usn_mk54_air	MK 54,LHT,ASW Torpedo
+usn_mk54_dc	MK 54,,Depth Bomb
+usn_pod_tarps_late	TARPS Pod,Recon,Late KS-152/KS-87B/AAD-5 combination TARPS recon pod
+usn_rockeye	CBU-100,Rockeye II,Cluster Bomb
+usn_ssq-101	AN/SSQ-101A,ADAR,Active Sonobuoy
+usn_ssq-41	AN/SSQ-41,LOFAR,Passive Sonobuoy
+usn_ssq-47	AN/SSQ-47,Range-Only,Active Sonobuoy
+usn_ssq-53	AN/SSQ-53,DIFAR,Passive Sonobuoy
+usn_ssq-53b	AN/SSQ-53B,DIFAR,Sonobuoy
+usn_ssq-53d	AN/SSQ-53D,DIFAR,Sonobuoy
+usn_ssq-53f	AN/SSQ-53F,DIFAR,Sonobuoy
+usn_ssq-53h	AN/SSQ-53H,DIFAR,Sonobuoy
+usn_ssq-62	AN/SSQ-62,DICASS,Active Sonobuoy
+usn_ssq-62b	AN/SSQ-62B,DICASS,Active Sonobuoy
+usn_ssq-62c	AN/SSQ-62C,DICASS,Active Sonobuoy
+usn_ssq-62d	AN/SSQ-62D/B,DICASS,Active Sonobuoy
+usn_ssq-62e	AN/SSQ-62E,DICASS,Active Sonobuoy
+usn_ssq-62g	AN/SSQ-62G,DICASS,Active Sonobuoy
+usn_ssq-77	AN/SSQ-77,VLAD,Passive Sonobuoy
+usn_ssq-77b	AN/SSQ-77B,VLAD,Sonobuoy
+usn_ssq-77c	AN/SSQ-77C,VLAD,Sonobuoy
+usn_tank_1200_f-18	F/A-18E/F Center Mount Tank
+usn_tank_150_v-19a	567 l. Droptank
+usn_tank_267_f-14	1010 l. Droptank
+usn_tank_300_a-6	1135 l. Droptank
+usn_tank_300_a-6_c	1135 l. Droptank
+usn_tank_370_f-18	F-18 Fule Tanks,,Fule Tank
+usn_tank_600_f-4j	2270 l. Droptank
+usn_tank_60gal_sh-2	227 l. Droptank
+usn_tank_610_f-18	F/A-18E/F Fuel Tank
+usn_walleye	AGM-62A,Walleye,Guided Bomb
+usn_walleye2	AGM-62B,Walleye II,Guided Bomb
+usn_zuni	Zuni,,FFAR
+vehicle	Vehicle
+wp_aa-10a	AA-10A,Alamo,AAM
+wp_aa-10b	AA-10B,Alamo,AAM
+wp_aa-10c	AA-10C,Alamo,AAM
+wp_aa-10d	AA-10D,Alamo,AAM
+wp_aa-11	R-73A,,AAM
+wp_aa-12	R-77,,AAM
+wp_aa-13	AA-13,Axehead,AAM
+wp_aa-2-2	R-13M1,,AAM
+wp_aa-2a	R-3S,,AAM
+wp_aa-2c	R-3R,,AAM
+wp_aa-2d	R-13M,,AAM
+wp_aa-3e	R-98MR,,AAM
+wp_aa-3f	R-98MT,,AAM
+wp_aa-6a	R-40R,,AAM
+wp_aa-6b	R-40T,,AAM
+wp_aa-6c	R-40RD,,AAM
+wp_aa-6d	R-40TD,,AAM
+wp_aa-7a	R-23R,,AAM
+wp_aa-7b	R-23T,,AAM
+wp_aa-7c	R-24R,,AAM
+wp_aa-7d	R-24T,,AAM
+wp_aa-8	R-60MK,,AAM
+wp_aa-8a	R-60,,AAM
+wp_as-10	Kh-25,,ASM
+wp_as-11	Kh-58,,ARM
+wp_as-11a	AS-11A,Kilter,ASM
+wp_as-12	Kh-25MP,,ARM
+wp_as-13	Kh-59,Ovod,ASM
+wp_as-14a	Kh-29L,,AGM
+wp_as-14b	Kh-29T,,AGM
+wp_as-17a	AS-17A,Krypton,ARM
+wp_as-17b	AS-17B,Krypton,ASM
+wp_as-2	K-10,,ASM
+wp_as-20	AS-20,Kayak,ASM
+wp_as-27	AS-27,Moskit,ASM
+wp_as-2b	K-10SP,,ARM
+wp_as-4	Kh-22PG,Burya,ASM
+wp_as-4b	Kh-22PSI,Burya,Land Attack
+wp_as-4c	Kh-22P,Burya,ARM
+wp_as-6	Kh-26,,ASM
+wp_as-7	Kh-23,Grom,ASM
+wp_at-1	AT-1,,ASW Torpedo
+wp_at-2	AT-2M,,ASW Torpedo
+wp_at-6	9M114,Kokon,ATGM
+wp_fab-100	OFAB-100,,Bomb
+wp_fab-1500_m54	FAB-1500 M-54,,Bomb
+wp_fab-250	FAB-250,,Bomb
+wp_fab-3000_m54	FAB-3000 M-54,,Bomb
+wp_fab-500	FAB-500 M-62,,Bomb
+wp_fab-500_m54	FAB-500 M-54,,Bomb
+wp_fab-9000_m54	FAB-9000 M-54,,Bomb
+wp_fueltank3000_w	3000 l. Droptank
+wp_fueltank400_w	400 l. Droptank
+wp_fueltank450_w	450 l. Droptank
+wp_fueltank600_f	600 l. Droptank
+wp_fueltank800_f	800 l. Droptank
+wp_fueltank800_w	800 l. Droptank
+wp_kab-500l	KAB-500L,,Guided Bomb
+wp_kh-66	Kh-66,,AGM
+wp_plab-100	PLAB-100,,Depth Bomb
+wp_rbk-250	RBK-250,,Cluster Bomb
+wp_rbk-500	RBK-500,,Cluster Bomb
+wp_rgb-1	RGB-1,Basic Search,Passive Sonobuoy
+wp_rgb-15_sonobuoy	RGB-15,Basic Search,Passive Sonobuoy
+wp_rgb-25_sonobuoy	RGB-25,Refined Search,Passive Sonobuoy
+wp_rgb-3	RGB-3,Tracking,Active Sonobuoy
+wp_rgb-55_sonobuoy	RGB-55,Tracking,Active Sonobuoy
+wp_rgb-75_sonobuoy	RGB-75,Long-Range Search,Passive Sonobuoy
+wp_rgb-nm1	RGB-NM-1,,Passive Sonobuoy
+wp_s-24	S-24,,FFAR
+wp_s-25	S-25,,FFAR
+wp_s-5	S-5,,FFAR
+wp_s-8	S-8,,FFAR
+wp_tank_5280_mig-25	5280 l Droptank
+wp_tank_800_ko-45	800 l. Droptank
+wp_ub-32-57	UB-32-57,,Rocket Pod
+wp_umgt-1	UMGT-1,,ASW Torpedo
+# Warsaw Pact Air Power (Workshop 3844882150), language_en/sov_tu4_ammunition_names.ini (#!extend of ammunition_names)
+sov_tu4ks_ks1	KS-1 Komet,KS-1,Anti-ship missile
+f4d_aero6a	Aero 6A rocket pod (7),Aero 6A,Rocket Launcher
+f4d_aero7a	Aero 7A rocket pod (19),Aero 7A,Rocket Launcher
+fr_r550_magic_2	R.550,Magic 2,AAM
+lgt_firestreak	Firestreak,Firestreak,IR AAM
+lgt_red_top	Red Top,Red Top,IR AAM
+lgt_rocket_pack	2 in rocket pack (22),2in pack,Rocket Launcher
+lgt_tank_260	260 gal overwing tank,,Fuel Tank
+tsr_martel_aj168	AJ.168,Martel,ASM
+tsr_martel_as37	AS.37,Martel,ARM
+tsr_red_beard	Red Beard,Nuclear,Nuclear Bomb
+tsr_sea_eagle	Sea Eagle,Sea Eagle,ASM
+tsr_tank_450	450 gal tank,,Fuel Tank
+tsr_we177a	WE.177A,Nuclear,Nuclear Bomb
+tsr_we177b	WE.177B,Nuclear,Nuclear Bomb
+tsr_we177c	WE.177C,Nuclear,Nuclear Bomb
+alm_g-alfea	G-ALFEA,ALFEA,Active Sonobuoy
+alm_hqs-12	HQS-12,Passive,Passive Sonobuoy
+alm_hqs-13b	HQS-13B,DIFAR,Passive Sonobuoy
+alm_hqs-13d	HQS-13D,DIFAR,Passive Sonobuoy
+alm_hqs-13f	HQS-13F,DIFAR,Passive Sonobuoy
+alm_hqs-13g-1	HQS-13G-1,DIFAR,Passive Sonobuoy
+alm_hqs-13h	HQS-13H,DIFAR,Passive Sonobuoy
+alm_hqs-32	HQS-32,CASS,Active Sonobuoy
+alm_hqs-33	HQS-33,DICASS,Active Sonobuoy
+alm_hqs-33b	HQS-33B,DICASS,Active Sonobuoy
+alm_hqs-33c	HQS-33C,DICASS,Active Sonobuoy
+alm_hqs-33d	HQS-33D,DICASS,Active Sonobuoy
+alm_hqs-6	HQS-6A,LOFAR,Passive Sonobuoy
+alm_hqs-6b	HQS-6B,LOFAR,Passive Sonobuoy
+alm_hqs-7	HQS-7,Long-life LOFAR,Passive Sonobuoy
+alm_hqs-8	HQS-8,Long-life LOFAR,Passive Sonobuoy
+alm_hqs-9	HQS-9,Long-life LOFAR,Passive Sonobuoy
+alm_kan-ssq-53d	KAN/SSQ-53D,DIFAR,Passive Sonobuoy
+alm_mk1c	Mk 1C,Directional,Passive Sonobuoy
+alm_rgb-1	RGB-1,Basic Search,Passive Sonobuoy
+alm_rgb-15	RGB-15,Basic Search,Passive Sonobuoy
+alm_rgb-16	RGB-16,Long-Range Search,Passive Sonobuoy
+alm_rgb-16mk	RGB-16MK,Long-Range Search,Passive Sonobuoy
+alm_rgb-1a	RGB-1A,Basic Search,Passive Sonobuoy
+alm_rgb-2	RGB-2,Refined Search,Passive Sonobuoy
+alm_rgb-25	RGB-25,Refined Search,Passive Sonobuoy
+alm_rgb-25b	RGB-25B,Refined Search,Passive Sonobuoy
+alm_rgb-25k	RGB-25K,Refined Search,Passive Sonobuoy
+alm_rgb-26	RGB-26,Refined Search,Passive Sonobuoy
+alm_rgb-3	RGB-3,Tracking,Active Sonobuoy
+alm_rgb-36	RGB-36,Tracking,Active Sonobuoy
+alm_rgb-41	RGB-41,Basic Search,Passive Sonobuoy
+alm_rgb-48	RGB-48,Refined Search,Passive Sonobuoy
+alm_rgb-55a	RGB-55A,Tracking,Active Sonobuoy
+alm_rgb-75	RGB-75,Long-Range Search,Passive Sonobuoy
+alm_rgb-n	RGB-N,Iva,Passive Sonobuoy
+alm_rgb-nm	RGB-NM,Chinara,Passive Sonobuoy
+alm_rgb-nm-1	RGB-NM-1,Zhetva,Passive Sonobuoy
+alm_skf-1	SKF-1,,Passive Sonobuoy
+alm_skf-2	SKF-2,,Passive Sonobuoy
+alm_ssq-101	AN/SSQ-101,ADAR,Passive Sonobuoy
+alm_ssq-101a	AN/SSQ-101A,ADAR,Passive Sonobuoy
+alm_ssq-101b	AN/SSQ-101B,ADAR,Passive Sonobuoy
+alm_ssq-101c	AN/SSQ-101C,ADAR,Passive Sonobuoy
+alm_ssq-125b	AN/SSQ-125B,MAC Source,Active Sonobuoy
+alm_ssq-2	AN/SSQ-2B,Broadband,Passive Sonobuoy
+alm_ssq-23b	AN/SSQ-23B,Julie,Passive Sonobuoy
+alm_ssq-28	AN/SSQ-28,Jezebel LOFAR,Passive Sonobuoy
+alm_ssq-41	AN/SSQ-41,LOFAR,Passive Sonobuoy
+alm_ssq-41a	AN/SSQ-41A,LOFAR,Passive Sonobuoy
+alm_ssq-41b	AN/SSQ-41B,LOFAR,Passive Sonobuoy
+alm_ssq-41n	AN/SSQ-41N,Calibrated LOFAR,Passive Sonobuoy
+alm_ssq-47a	AN/SSQ-47A,Range-Only,Active Sonobuoy
+alm_ssq-47b	AN/SSQ-47B,Range-Only,Active Sonobuoy
+alm_ssq-48	AN/SSQ-48,Jezebel LOFAR,Passive Sonobuoy
+alm_ssq-50	AN/SSQ-50A,CASS,Active Sonobuoy
+alm_ssq-53	AN/SSQ-53,DIFAR,Passive Sonobuoy
+alm_ssq-530	AN/SSQ-530,DIFAR,Passive Sonobuoy
+alm_ssq-53a	AN/SSQ-53A,DIFAR,Passive Sonobuoy
+alm_ssq-53b	AN/SSQ-53B,DIFAR,Passive Sonobuoy
+alm_ssq-53d	AN/SSQ-53D,DIFAR,Passive Sonobuoy
+alm_ssq-53e	AN/SSQ-53E,DIFAR,Passive Sonobuoy
+alm_ssq-53f	AN/SSQ-53F,DIFAR,Passive Sonobuoy
+alm_ssq-53g	AN/SSQ-53G,DIFAR,Passive Sonobuoy
+alm_ssq-53h	AN/SSQ-53H,DIFAR,Passive Sonobuoy
+alm_ssq-62	AN/SSQ-62,DICASS,Active Sonobuoy
+alm_ssq-62a	AN/SSQ-62A,DICASS,Active Sonobuoy
+alm_ssq-62b	AN/SSQ-62B,DICASS,Active Sonobuoy
+alm_ssq-62c	AN/SSQ-62C,DICASS,Active Sonobuoy
+alm_ssq-62d	AN/SSQ-62D,DICASS,Active Sonobuoy
+alm_ssq-62e	AN/SSQ-62E,DICASS,Active Sonobuoy
+alm_ssq-62f	AN/SSQ-62F,DICASS,Active Sonobuoy
+alm_ssq-62g	AN/SSQ-62G,DICASS,Active Sonobuoy
+alm_ssq-75	AN/SSQ-75,ERAPS,Active Sonobuoy
+alm_ssq-77	AN/SSQ-77,VLAD,Passive Sonobuoy
+alm_ssq-77a	AN/SSQ-77A,VLAD,Passive Sonobuoy
+alm_ssq-77b	AN/SSQ-77B,VLAD,Passive Sonobuoy
+alm_ssq-77c	AN/SSQ-77C,VLAD,Passive Sonobuoy
+alm_ssq-801	SSQ-801A Barra,Directional,Passive Sonobuoy
+alm_ssq-904	SSQ-904,Mini-Jezebel,Passive Sonobuoy
+alm_ssq-906g	SSQ-906G,LOFAR,Passive Sonobuoy
+alm_ssq-926	SSQ-926,ALFEA,Active Sonobuoy
+alm_ssq-955a	SSQ-955,HIDAR,Passive Sonobuoy
+alm_ssq-955b	SSQ-955B,HIDAR,Passive Sonobuoy
+alm_ssq-963a	SSQ-963A,CAMBS,Active Sonobuoy
+alm_ssq-963b	SSQ-963B,CAMBS,Active Sonobuoy
+alm_ssq-963c	SSQ-963C,CAMBS,Active Sonobuoy
+alm_ssq-963d	SSQ-963D,CAMBS,Active Sonobuoy
+alm_plab-250-120	PLAB-250-120,,Depth Bomb
+alm_plab-50	PLAB-50,,Depth Bomb
+fr_mistral	Mistral,,SAM
+fr_r530	R.530,Matra R.530,AAM
+fr_r530e	R.530E,Matra R.530E,AAM
+ger_aim-9l-i	AIM-9L/I,Sidewinder,AAM
+hn_mk54_air	MK 54,LHT,ASW Torpedo
+swe_rb24	RB24,,AAM
+swe_rb24j	RB24J,,AAM
+usa_agm-179_laser	AGM-179L,JAGM-Laser,AGM
+usa_agm-179_radar	AGM-179R,JAGM-Radar,AGM
+usaf_agm-65g	AGM-65G,Maverick,AGM
+usaf_aim-9p-3	AIM-9P-3,Sidewinder,AAM
+usaf_aim-9p-4	AIM-9P-4,Sidewinder,AAM
+usaf_aim-9p-5	AIM-9P-5,Sidewinder,AAM
+usn_agm-88c	AGM-88C,Block IV HARM,ARM
+usn_agm-88c_blk5	AGM-88C,Block V HARM,ARM
+usn_aim-120a	AIM-120A,AMRAAM,AAM
+usn_aim-120c	AIM-120C,AMRAAM,AAM
+usn_aim-260	AIM-260,JATM,AAM
+usn_aim-7d	AIM-7D,Sparrow,SARH AAM
+usn_aim-9c	AIM-9C,Sidewinder,AAM
+usn_aim-9s	AIM-9S,Sidewinder,AAM
+usn_mk46_mod0_air	MK 46 Mod 0,,ASW Torpedo
+usn_mk46_mod1_air	MK 46 Mod 1,,ASW Torpedo
+usn_mk54_1_air	MK 54 Mod 1,LHT,ASuW/ASW Torpedo
+wp_umgt-1m	UMGT-1M,Orlan,ASW Torpedo
