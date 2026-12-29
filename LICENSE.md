@@ -20,7 +20,10 @@ When you share ALM or something made from it, keep this file and the notice abov
 
 - Sea Power itself, its files and its names. They belong to the game's makers. ALM's config files follow the game's
   file formats and refer to the game's and other mods' aircraft and weapons by their file names.
-- Other mods. ALM reads them from your own installation and contains none of their files.
+- Other mods. ALM reads them from your own installation, and this repository contains none of their files.
+- 200 weapon INI files of the installed mod that started from another mod's or the game's file. They are not in this repository;
+  [mod/based-on-other-mods/](mod/based-on-other-mods/README.md) names the originals and their authors. ALM's own values shown there
+  are covered.
 - Packages the build downloads (for example Krafs.Publicizer and xunit). They come under their own licenses.
 - Copies of other people's works in `research/`. Each keeps its own status; [research/SOURCES.md](research/SOURCES.md) names them.
 - The facts collected in `research/` (dates, weights, operators). Facts are free for anyone; the license covers the

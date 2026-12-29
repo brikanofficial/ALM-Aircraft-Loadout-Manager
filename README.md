@@ -44,6 +44,7 @@ package `alm2/` from the installed game and the installed aircraft mods. `FORMAT
 | Folder | What it is | Version |
 |---|---|---|
 | `mod/Aircraft Loadout Manager/` | the mod as it is installed: aircraft sheets, ALM's own models and textures, their config files, icons | 2.0.8 |
+| `mod/based-on-other-mods/` | the 200 weapon files that are not in `mod/`: where each one comes from and what ALM changed | 2.0.8 |
 | `plugin/` | the source of the two DLLs | 2.0.8 |
 | `FORMAT.md` | the format of the aircraft sheets | 2.0.8 |
 | `research/` | the research behind weapons, racks, dates and operators, with its source lists; the newest weapon reference workbooks are in `research/weapons/reference/2026-12-28/` | 2.0.8 |
@@ -55,8 +56,12 @@ package `alm2/` from the installed game and the installed aircraft mods. `FORMAT
 ## What is not here
 
 - The game's files and assemblies, and files of other mods. The generator reads them from your own installation.
-- Two parts of the installed mod, so `mod/` alone does not run: the two DLLs, which are built from `plugin/`, and 200 weapon config
-  files (`ammunition/`), which are not included for now.
+- Two parts of the installed mod, so `mod/` alone does not run:
+  - the two DLLs, which are built from `plugin/`;
+  - 200 weapon INI files (`ammunition/`). ALM made them from weapon files of other mods or of the base game, and what ALM did not
+    change in them is still the original authors' work. So they are not published here under ALM's license.
+    [mod/based-on-other-mods/](mod/based-on-other-mods/README.md) lists each file with its original mod and authors, and shows
+    ALM's own values.
 - Packaged model zips, exported previews and work textures (the shipped models and textures are in `mod/`).
 - Pages, photos and documents that belong to others. [research/SOURCES.md](research/SOURCES.md) links every source; copies are
   included only where the work is in the public domain or its license allows it.
