@@ -8,7 +8,7 @@ Copyright (c) 2026 brikanofficial
 
 | What | License | Text |
 |---|---|---|
-| Code: all source code and scripts (`*.cs`, `*.csproj`, `*.py`, `*.ps1`, `*.cmd`), wherever they are in the repository | PolyForm Noncommercial License 1.0.0 | [LICENSES/PolyForm-Noncommercial-1.0.0.md](LICENSES/PolyForm-Noncommercial-1.0.0.md) |
+| Code: all source code and scripts (`*.cs`, `*.csproj`, `*.py`, `*.ps1`, `*.cmd`), wherever they are in the repository, and the two DLLs built from it | PolyForm Noncommercial License 1.0.0 | [LICENSES/PolyForm-Noncommercial-1.0.0.md](LICENSES/PolyForm-Noncommercial-1.0.0.md) |
 | Everything else: models, textures, the mod's data and config files, research, documentation | Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) | [LICENSES/CC-BY-NC-4.0.txt](LICENSES/CC-BY-NC-4.0.txt) |
 
 Required Notice: Copyright (c) 2026 brikanofficial (https://github.com/brikanofficial/ALM-Aircraft-Loadout-Manager)

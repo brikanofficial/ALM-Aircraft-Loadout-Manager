@@ -33,6 +33,13 @@ The script finds the game in the usual Steam folders, or set `ALM2_GAME` to the 
 `ALM_OUT` for another folder), builds both projects and puts the two DLLs in `plugin\dist_test`. Nothing is written to
 the game folder. `.\build.ps1 test` runs the unit tests of `src/Core`; they need no game.
 
+The two DLLs as the mod ships them are in `mod/Aircraft Loadout Manager/`, so they can be inspected without building or installing
+anything. They are built from exactly this source: on December 29, 2026 a build from this repository gave the same two files, byte
+for byte. To repeat that, set the build stamp first (.NET SDK 11.0.101 and game build 0.9.3-261216b were used):
+
+    $env:SourceRevisionId = "1af0defb681874df5a2df64b63707e987055cbb4"
+    .\build.ps1 plugin
+
 The build uses [Krafs.Publicizer](https://github.com/krafs/Publicizer) to reach non-public members of the game's
 script assembly at compile time, as BepInEx plugins commonly do.
 
@@ -43,7 +50,7 @@ package `alm2/` from the installed game and the installed aircraft mods. `FORMAT
 
 | Folder | What it is | Version |
 |---|---|---|
-| `mod/Aircraft Loadout Manager/` | the mod as it is installed: aircraft sheets, ALM's own models and textures, their config files, icons | 2.0.8 |
+| `mod/Aircraft Loadout Manager/` | the mod as it is installed: the two DLLs, aircraft sheets, ALM's own models and textures, their config files, icons | 2.0.8 |
 | `mod/based-on-other-mods/` | the 200 weapon files that are not in `mod/`: where each one comes from and what ALM changed | 2.0.8 |
 | `plugin/` | the source of the two DLLs | 2.0.8 |
 | `FORMAT.md` | the format of the aircraft sheets | 2.0.8 |
@@ -56,12 +63,10 @@ package `alm2/` from the installed game and the installed aircraft mods. `FORMAT
 ## What is not here
 
 - The game's files and assemblies, and files of other mods. The generator reads them from your own installation.
-- Two parts of the installed mod, so `mod/` alone does not run:
-  - the two DLLs, which are built from `plugin/`;
-  - 200 weapon INI files (`ammunition/`). ALM made them from weapon files of other mods or of the base game, and what ALM did not
-    change in them is still the original authors' work. So they are not published here under ALM's license.
-    [mod/based-on-other-mods/](mod/based-on-other-mods/README.md) lists each file with its original mod and authors, and shows
-    ALM's own values.
+- 200 weapon INI files of the installed mod (`ammunition/`), so `mod/` alone is not complete. ALM made them from weapon files of
+  other mods or of the base game, and what ALM did not change in them is still the original authors' work. So they are not published
+  here under ALM's license. [mod/based-on-other-mods/](mod/based-on-other-mods/README.md) lists each file with its original mod and
+  authors, and shows ALM's own values.
 - Packaged model zips, exported previews and work textures (the shipped models and textures are in `mod/`).
 - Pages, photos and documents that belong to others. [research/SOURCES.md](research/SOURCES.md) links every source; copies are
   included only where the work is in the public domain or its license allows it.
