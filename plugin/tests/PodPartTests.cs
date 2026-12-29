@@ -91,7 +91,7 @@ namespace Alm.Tests
                 }
             }
             with.Sort(StringComparer.Ordinal);
-            Assert.Equal(new[] { "alm_aero-6a-rocket-pod-7", "alm_aero-7a-rocket-pod-19", "alm_agm-28-hound-dog-pylon", "alm_agm-28-hound-dog-pylon_agm-28b", "alm_an-aas-38", "alm_an-aes-1-almds", "alm_an-asd-12-sharp", "alm_an-asq-173-ldt-scam", "alm_areos-pod-reco-ng", "alm_atlis-ii", "alm_atlis-ii-with-pylon", "alm_boz-102-ec-left", "alm_boz-102-ec-right", "alm_g-139-hiac-1", "alm_lau-5003-crv7-he", "alm_lau-5003-crv7-sap", "alm_lau-5003-variant-not-stated", "alm_legion-pod-irst21", "alm_litening", "alm_litening-mr-gripen-litening", "alm_litening-usaf-aaq-28-litening", "alm_litening-usn-aaq-28-litening", "alm_orpheus", "alm_reccelite", "alm_spk-39", "alm_tarps-pod", "alm_tarps-pod_f-14b", "alm_yings-iii" }, with);
+            Assert.Equal(new[] { "alm_aero-6a-rocket-pod-7", "alm_aero-7a-rocket-pod-19", "alm_agm-28-hound-dog-pylon", "alm_agm-28-hound-dog-pylon_agm-28b", "alm_an-aas-38", "alm_an-aes-1-almds", "alm_an-asd-12-sharp", "alm_an-asq-173-ldt-scam", "alm_areos-pod-reco-ng", "alm_atlis-ii", "alm_atlis-ii-with-pylon", "alm_boz-102-ec-left", "alm_boz-102-ec-right", "alm_g-139-hiac-1", "alm_lau-5003-crv7-he", "alm_lau-5003-crv7-sap", "alm_lau-5003-variant-not-stated", "alm_legion-pod-irst21", "alm_litening", "alm_litening-mr-gripen-litening", "alm_litening-usaf-aaq-28-litening", "alm_litening-usn-aaq-28-litening", "alm_orpheus", "alm_raketkapsel-m-70", "alm_raketkapsel-m-70_gripen", "alm_reccelite", "alm_spk-39", "alm_tarps-pod", "alm_tarps-pod_f-14b", "alm_yings-iii" }, with);
         }
     }
 }
