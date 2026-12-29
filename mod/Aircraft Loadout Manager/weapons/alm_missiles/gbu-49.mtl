@@ -1,0 +1,4 @@
+newmtl gbu-49
+map_Kd gbu-49_diff.png
+newmtl gbu-49_dome
+map_Kd gbu-49_dome_diff.png

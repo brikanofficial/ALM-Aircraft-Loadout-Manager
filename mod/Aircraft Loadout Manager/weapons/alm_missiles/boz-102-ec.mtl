@@ -1,0 +1,4 @@
+newmtl boz-102-ec
+map_Kd boz-102-ec_diff.png
+newmtl boz-102-ec_glass
+map_Kd boz-102-ec_glass_diff.png

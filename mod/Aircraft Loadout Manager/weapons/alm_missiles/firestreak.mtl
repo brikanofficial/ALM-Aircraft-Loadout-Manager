@@ -1,0 +1,4 @@
+newmtl firestreak
+map_Kd firestreak_diff.png
+newmtl firestreak_dome
+map_Kd firestreak_dome_diff.png

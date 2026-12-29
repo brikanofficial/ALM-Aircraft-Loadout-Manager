@@ -1,0 +1,4 @@
+newmtl kh-38
+map_Kd kh-38_diff.png
+newmtl kh-38ml_dome
+map_Kd kh-38ml_dome_diff.png

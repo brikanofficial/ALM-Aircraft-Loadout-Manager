@@ -1,0 +1,4 @@
+newmtl iris-t
+map_Kd iris-t_diff.png
+newmtl iris-t_dome
+map_Kd iris-t_dome_diff.png

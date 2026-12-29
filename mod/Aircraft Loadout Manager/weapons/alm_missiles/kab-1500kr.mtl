@@ -1,0 +1,4 @@
+newmtl kab-1500kr
+map_Kd kab-1500kr_diff.png
+newmtl kab-1500kr_dome
+map_Kd kab-1500kr_dome_diff.png

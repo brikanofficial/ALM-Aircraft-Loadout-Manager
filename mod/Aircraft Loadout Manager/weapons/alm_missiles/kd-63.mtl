@@ -1,0 +1,4 @@
+newmtl kd-63
+map_Kd kd-63_diff.png
+newmtl kd-63_window
+map_Kd kd-63_window_diff.png

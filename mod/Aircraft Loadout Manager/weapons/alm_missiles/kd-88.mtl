@@ -1,0 +1,4 @@
+newmtl kd-88
+map_Kd kd-88_diff.png
+newmtl kd-88_dome
+map_Kd kd-88_dome_diff.png

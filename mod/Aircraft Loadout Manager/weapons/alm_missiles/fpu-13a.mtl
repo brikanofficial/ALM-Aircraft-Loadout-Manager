@@ -1,0 +1,4 @@
+newmtl fpu-13a
+map_Kd fpu-13a_diff.png
+newmtl fpu-13a_glass
+map_Kd fpu-13a_glass_diff.png

@@ -1,0 +1,4 @@
+newmtl h1_77gal_tank_right
+map_Kd h1_77gal_tank_right_diff.png
+newmtl h1_77gal_tank_left
+map_Kd h1_77gal_tank_left_diff.png

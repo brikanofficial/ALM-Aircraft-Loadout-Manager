@@ -1,0 +1,4 @@
+newmtl gbu-53
+map_Kd gbu-53_diff.png
+newmtl gbu-53_dome
+map_Kd gbu-53_dome_diff.png
