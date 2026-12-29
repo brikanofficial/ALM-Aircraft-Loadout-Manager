@@ -1,0 +1,4 @@
+newmtl yings-iii
+map_Kd yings-iii_diff.png
+newmtl yings-iii_glass
+map_Kd yings-iii_glass_diff.png
