@@ -1,0 +1,4 @@
+newmtl an-aas-38
+map_Kd an-aas-38_diff.png
+newmtl an-aas-38_glass
+map_Kd an-aas-38_glass_diff.png

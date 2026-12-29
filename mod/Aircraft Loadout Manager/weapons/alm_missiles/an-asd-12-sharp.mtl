@@ -1,0 +1,5 @@
+newmtl an-asd-12-sharp
+map_Kd an-asd-12-sharp_diff.png
+newmtl an-asd-12-sharp_glass
+Kd 0.06 0.06 0.07
+d 0.55

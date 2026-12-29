@@ -1,0 +1,4 @@
+newmtl aj-168
+map_Kd aj-168_diff.png
+newmtl aj-168_dome
+map_Kd aj-168_dome_diff.png

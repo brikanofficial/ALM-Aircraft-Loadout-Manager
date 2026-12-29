@@ -1,0 +1,4 @@
+newmtl aim-132
+map_Kd aim-132_diff.png
+newmtl aim-132_dome
+map_Kd aim-132_dome_diff.png

@@ -1,0 +1,8 @@
+newmtl agm-114f
+Kd 1 1 1
+map_Kd agm-114f_diff.png
+
+newmtl agm-114f_dome
+Kd 1 1 1
+d 0.1
+map_Kd agm-114f_dome_diff.png

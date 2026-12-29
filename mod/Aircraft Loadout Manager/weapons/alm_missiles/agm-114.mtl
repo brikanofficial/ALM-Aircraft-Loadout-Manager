@@ -1,0 +1,4 @@
+newmtl agm-114
+map_Kd agm-114k_diff.png
+newmtl agm-114_dome
+map_Kd agm-114_dome_diff.png

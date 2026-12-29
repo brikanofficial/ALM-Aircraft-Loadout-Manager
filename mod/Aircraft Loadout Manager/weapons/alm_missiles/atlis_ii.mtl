@@ -1,0 +1,4 @@
+newmtl atlis_ii
+map_Kd atlis_ii_diff.png
+newmtl atlis_ii_glass
+map_Kd atlis_ii_glass_diff.png

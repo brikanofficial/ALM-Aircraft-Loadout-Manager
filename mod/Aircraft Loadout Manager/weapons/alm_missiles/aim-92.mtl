@@ -1,0 +1,4 @@
+newmtl aim-92
+map_Kd aim-92_diff.png
+newmtl aim-92_glass
+map_Kd aim-92_glass_diff.png

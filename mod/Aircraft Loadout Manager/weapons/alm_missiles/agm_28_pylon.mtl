@@ -1,0 +1,4 @@
+newmtl agm_28_pylon
+map_Kd agm_28_pylon_diff.png
+newmtl agm_28_pylon_glass
+map_Kd agm_28_pylon_glass_diff.png

@@ -1,0 +1,4 @@
+newmtl aim-4c
+map_Kd aim-4c_diff.png
+newmtl aim-4c_dome
+map_Kd aim-4c_dome_diff.png

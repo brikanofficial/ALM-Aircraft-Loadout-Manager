@@ -1,0 +1,4 @@
+newmtl areos-pod
+map_Kd areos-pod_diff.png
+newmtl areos-pod_glass
+map_Kd areos-pod_glass_diff.png

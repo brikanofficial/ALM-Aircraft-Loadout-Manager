@@ -1,0 +1,4 @@
+newmtl an_aes_1_almds
+map_Kd an_aes_1_almds_diff.png
+newmtl an_aes_1_almds_glass
+map_Kd an_aes_1_almds_glass_diff.png
