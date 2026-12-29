@@ -1,0 +1,4 @@
+newmtl red-top
+map_Kd red-top_diff.png
+newmtl red-top_dome
+map_Kd red-top_dome_diff.png

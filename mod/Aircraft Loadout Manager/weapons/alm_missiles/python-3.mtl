@@ -1,0 +1,4 @@
+newmtl python-3
+map_Kd python-3_diff.png
+newmtl python-3_dome
+map_Kd python-3_dome_diff.png

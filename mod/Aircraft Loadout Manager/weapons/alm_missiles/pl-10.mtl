@@ -1,0 +1,4 @@
+newmtl pl-10
+map_Kd pl-10_diff.png
+newmtl pl-10_dome
+map_Kd pl-10_dome_diff.png

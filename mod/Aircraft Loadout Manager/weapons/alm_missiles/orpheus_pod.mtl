@@ -1,0 +1,4 @@
+newmtl orpheus_pod
+map_Kd orpheus_pod_diff.png
+newmtl orpheus_pod_glass
+map_Kd orpheus_pod_glass_diff.png

@@ -1,0 +1,4 @@
+newmtl litening
+map_Kd litening_diff.png
+newmtl litening_glass
+map_Kd litening_glass_diff.png

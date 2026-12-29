@@ -1,0 +1,4 @@
+newmtl reccelite
+map_Kd reccelite_diff.png
+newmtl reccelite_glass
+map_Kd reccelite_glass_diff.png

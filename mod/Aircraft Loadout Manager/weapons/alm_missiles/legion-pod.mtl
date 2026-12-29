@@ -1,0 +1,4 @@
+newmtl legion-pod
+map_Kd legion-pod_diff.png
+newmtl legion-pod_glass
+map_Kd legion-pod_glass_diff.png

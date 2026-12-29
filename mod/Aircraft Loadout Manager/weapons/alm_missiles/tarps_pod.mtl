@@ -1,0 +1,4 @@
+newmtl tarps_pod
+map_Kd tarps_pod_diff.png
+newmtl tarps_pod_glass
+map_Kd tarps_pod_glass_diff.png

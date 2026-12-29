@@ -1,0 +1,4 @@
+newmtl spk-39
+map_Kd spk-39_diff.png
+newmtl spk-39_glass
+map_Kd spk-39_glass_diff.png
