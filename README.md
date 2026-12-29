@@ -3,8 +3,8 @@
 Everything the Sea Power mod "Aircraft Loadout Manager" is made from: the plugin's code, the tools that write the
 mod's data files, ALM's own models, and the research behind the data.
 
-The `main` branch is the released version (each release has a tag, `v2.0.7`, ...). Work on the next version is on a
-`next-*` branch.
+The mod, its plugin source and the research are those of **version 2.0.8** (December 28, 2026). The generator, the tools, the tests
+and the model sources are still those of 2.0.7; the table below says which is which.
 
 ## The plugin (the two DLLs)
 
@@ -39,25 +39,25 @@ script assembly at compile time, as BepInEx plugins commonly do.
 ## The data the mod ships
 
 The mod's aircraft sheets (one JSON file per aircraft: stations, weapons, counts, racks) are written by the Python
-package `alm2/` from the installed game and the installed aircraft mods. `FORMAT.md` describes the sheet format,
-`DESIGN.md` the approach.
+package `alm2/` from the installed game and the installed aircraft mods. `FORMAT.md` describes the sheet format.
 
-| Folder | What it is |
-|---|---|
-| `alm2/` | the sheet generator (`python -m alm2 ...`) and its own data tables (`alm2/data`) |
-| `tools/` | build, release and maintenance scripts |
-| `tests/` | the generator's tests |
-| `storecheck/`, `storecheck_tests/` | the store check: does each load hang on its rack and leave the aircraft cleanly |
-| `payload/`, `additions/`, `overlays/` | files the mod ships as they are: ALM's own racks, pylons, bombs and their config |
-| `models/` | how ALM's own 3D models were made: scripts, notes and Blender sources |
-| `research/` | the research behind weapons, racks, dates and operators, with its source lists |
-| `docs/`, `notes/`, `*.md` | design notes and task reports |
+| Folder | What it is | Version |
+|---|---|---|
+| `mod/Aircraft Loadout Manager/` | the mod as it is installed: aircraft sheets, ALM's own models and textures, their config files, icons | 2.0.8 |
+| `plugin/` | the source of the two DLLs | 2.0.8 |
+| `FORMAT.md` | the format of the aircraft sheets | 2.0.8 |
+| `research/` | the research behind weapons, racks, dates and operators, with its source lists; the newest weapon reference workbooks are in `research/weapons/reference/2026-12-28/` | 2.0.8 |
+| `alm2/` | the sheet generator (`python -m alm2 ...`) and its own data tables (`alm2/data`) | 2.0.7 |
+| `tools/`, `tests/` | build, release and maintenance scripts; the generator's tests | 2.0.7 |
+| `payload/`, `additions/`, `overlays/` | the parts of the mod the generator and the release tool put together; `mod/` holds the current ones | 2.0.7 |
+| `models/` | how ALM's own 3D models were made: scripts, notes and Blender sources | 2.0.7 |
 
 ## What is not here
 
 - The game's files and assemblies, and files of other mods. The generator reads them from your own installation.
-- The generated aircraft sheets. They are in the released mod and are rebuilt by `python -m alm2 build`.
-- Packaged model zips, exported previews and work textures (the shipped models and textures are in `payload/`).
+- Two parts of the installed mod, so `mod/` alone does not run: the two DLLs, which are built from `plugin/`, and 200 weapon config
+  files (`ammunition/`), which are not included for now.
+- Packaged model zips, exported previews and work textures (the shipped models and textures are in `mod/`).
 - Pages, photos and documents that belong to others. [research/SOURCES.md](research/SOURCES.md) links every source; copies are
   included only where the work is in the public domain or its license allows it.
 
