@@ -24,6 +24,18 @@
    ],
    "status": "sourced"
   },
+  "US_BRU42A": {
+   "name": "BRU-42/A ITER triple ejector rack (US Navy / Marine Corps; Harrier II)",
+   "nation": "USA (exported with the AV-8B)",
+   "capacity": 3,
+   "max_store_kg": 454,
+   "sources": [
+    "https://www.history.navy.mil/content/dam/nhhc/research/histories/naval-aviation/naval-aircraft/current-aircraft-inventory/pdf/av-8b.pdf",
+    "https://www.navair.navy.mil/node/22046",
+    "https://www.globalsecurity.org/military/library/policy/navy/nrtc/14313_ch10.pdf"
+   ],
+   "status": "sourced"
+  },
   "US_MER": {
    "name": "MER: A/A37B-6 / MER-10 / BRU-41 IMER multiple ejector rack (two clusters of three); Ordtech: 6 x 750 lb, 5,000 lb total; BRU-41: 1,000 lb per station",
    "nation": "USA (exported with US aircraft)",
@@ -460,6 +472,42 @@
    ],
    "status": "sourced",
    "notes": "2026-12-12 (Brikan, B-52G card 'Build the I-beam'; FORMAT.md 3n): ALM container alm_rk_b52_ibeam, the whole I-beam model; the id's bare form IBEAM2MER is what the B-52G chart's rack text 'I-beam + 2 MER-10' names; kind 'other': one container with 12 places (a MER-kind rack is capped at the 6 places of a MER part, TASK_361)"
+  },
+  "CH_F16_TER": {
+   "name": "TER-9/A triple ejector rack as assumed on Chile's F-16s (Mk 82 only)",
+   "nation": "USA (assumed with Chile's F-16s)",
+   "capacity": 3,
+   "max_store_kg": 454,
+   "kind": "TER",
+   "families": [
+    "mk-82",
+    "mk-82~2006"
+   ],
+   "sources": [
+    "https://marsethistoria.nl/onewebmedia/Publicaties/DE%20BEWAPENING%20VAN%20DE%20VLIEGTUIGEN%20VAN%20DE%20KONINKLIJKE%20LUCHTMACHT%20mei%202025.pdf",
+    "https://info.publicintelligence.net/USAF-F16.pdf",
+    "https://marvineng.com/product/ter-9a-triple-ejector-rack"
+   ],
+   "language": "nl",
+   "translation": "'Tenslotte verwierf de KLu triple ejector racks (TER-9A) waarmee drie Mark 82 bommen aan één vleugelophangpunt (3-7) konden worden aangebracht' = 'Finally the Dutch air force acquired triple ejector racks (TER-9A) with which three Mark 82 bombs could be fitted to one wing station (3-7)'",
+   "notes": "Brikan 2026-12-23 (card 'Both F-16s, marked as assumed'): two and three Mk 82 only. No source shows this rack on a Chilean F-16. Plain TER-9/A, not the MOD: the Dutch history and the USAF F-16A/B manual name the TER-9/A; only the maker ties the MOD to the F-16. A rack id of its own so the Mk 82 limit does not bind other TER-9/A users.",
+   "status": "assumed"
+  },
+  "GB_ML_TWIN": {
+   "name": "ML Light Weight Twin Store Carrier (two 1,000 lb class stores side by side; RAF Harrier GR.1 / GR.3)",
+   "nation": "United Kingdom",
+   "capacity": 2,
+   "max_store_kg": 500,
+   "kind": "other",
+   "families": [
+    "mk-13:bomb"
+   ],
+   "sources": [
+    "https://aviadejavu.ru/Site/Crafts/Craft20187.htm",
+    "https://www.pprune.org/archive/index.php/t-506624.html"
+   ],
+   "notes": "Brikan 2026-12-22 19:09 UTC (card 'Yes, GR.1 and GR.3'); model approved 2026-12-23 08:35 UTC. Listed limit per side 500 kg and 420 mm (model notes, Jane's). Only the 1,000 lb bomb is shown on it.",
+   "status": "sourced"
   }
  },
  "aircraft": {
@@ -562,7 +610,7 @@
      ],
      "max_kg": 1500,
      "max_kg_source": "TASK_365 cap = max(upper bound 1500 kg user_ai, heaviest stock load 773 kg, documented store 1450 kg) -> upper bound of the user's AI range (user_ai); official per-station limits never published",
-     "notes": "Inner wing stations carried 1,300/1,700 l tanks in 1982; no source for bombs or racks there; single direct only. TASK_363 (2026-12-06): Argentina had US TERs (inventory: FAA A-4C centerline TER, official FAA history, es); the stock TER on this inner-wing pylon shows it hangs here; weight: no Dagger pylon rating found, capped at the stock baseline 773 kg. Rule: TER (x2 added). TASK_364 (2026-12-06): Pylon cap 773 -> 1300 kg (Dagger / Nesher inboard station: 1,300-1,500 kg (1,300 / 1,700 L tanks, JL-100, LAU-10 / 60, multi-bomb racks); lower bound of the user's AI figure, user_ai); replaces the stock-maximum cap; official per-station limits were never published. TASK_365 (2026-12-06): cap 1300 -> 1500 kg (upper bound of the user's AI range (user_ai)). User reading 2026-12-06: the AI's per-station figures are probably the total external limit spread over a 'full' load on every station under MTOW, not structural station ratings.",
+     "notes": "Inner wing stations carried 1,300/1,700 l tanks in 1982; no source for bombs or racks there; single direct only. TASK_363 (2026-12-06): Argentina had US TERs (inventory: FAA A-4C centerline TER, official FAA history, es); the stock TER on this inner-wing pylon shows it hangs here; weight: no Dagger pylon rating found, capped at the stock baseline 773 kg. Rule: TER (x2 added). TASK_364 (2026-12-06): Pylon cap 773 -> 1300 kg (Dagger / Nesher inboard station: 1,300-1,500 kg (1,300 / 1,700 L tanks, JL-100, LAU-10 / 60, multi-bomb racks); lower bound of the user's AI figure, user_ai); replaces the stock-maximum cap; official per-station limits were never published. TASK_365 (2026-12-06): cap 1300 -> 1500 kg (upper bound of the user's AI range (user_ai)). User reading 2026-12-06: the AI's per-station figures are probably the total external limit spread over a 'full' load on every station under MTOW, not structural station ratings. 2026-12-28 offer list: RPK-10 not added; it would replace the sourced TER for two and three bombs, and no source names Argentina.",
      "sources": [
       "https://vdoc.pub/documents/sea-harrier-frs-1-vs-mirage-iii-dagger-south-atlantic-1982-3h25p9da8ecg",
       "https://www.aereo.jor.br/2017/05/02/malvinas-35-anos-por-que-as-bombas-nao-explodiram-2/"
@@ -624,7 +672,7 @@
      ],
      "max_kg": 1500,
      "max_kg_source": "TASK_365 cap = max(upper bound 1500 kg user_ai, heaviest stock load 773 kg, documented store 1450 kg) -> upper bound of the user's AI range (user_ai); official per-station limits never published",
-     "notes": "Inner wing stations carried 1,300/1,700 l tanks in 1982; no source for bombs or racks there; single direct only. TASK_363 (2026-12-06): Argentina had US TERs (inventory: FAA A-4C centerline TER, official FAA history, es); the stock TER on this inner-wing pylon shows it hangs here; weight: no Dagger pylon rating found, capped at the stock baseline 773 kg. Rule: TER (x2 added). TASK_364 (2026-12-06): Pylon cap 773 -> 1300 kg (Dagger / Nesher inboard station: 1,300-1,500 kg (1,300 / 1,700 L tanks, JL-100, LAU-10 / 60, multi-bomb racks); lower bound of the user's AI figure, user_ai); replaces the stock-maximum cap; official per-station limits were never published. TASK_365 (2026-12-06): cap 1300 -> 1500 kg (upper bound of the user's AI range (user_ai)). User reading 2026-12-06: the AI's per-station figures are probably the total external limit spread over a 'full' load on every station under MTOW, not structural station ratings.",
+     "notes": "Inner wing stations carried 1,300/1,700 l tanks in 1982; no source for bombs or racks there; single direct only. TASK_363 (2026-12-06): Argentina had US TERs (inventory: FAA A-4C centerline TER, official FAA history, es); the stock TER on this inner-wing pylon shows it hangs here; weight: no Dagger pylon rating found, capped at the stock baseline 773 kg. Rule: TER (x2 added). TASK_364 (2026-12-06): Pylon cap 773 -> 1300 kg (Dagger / Nesher inboard station: 1,300-1,500 kg (1,300 / 1,700 L tanks, JL-100, LAU-10 / 60, multi-bomb racks); lower bound of the user's AI figure, user_ai); replaces the stock-maximum cap; official per-station limits were never published. TASK_365 (2026-12-06): cap 1300 -> 1500 kg (upper bound of the user's AI range (user_ai)). User reading 2026-12-06: the AI's per-station figures are probably the total external limit spread over a 'full' load on every station under MTOW, not structural station ratings. 2026-12-28 offer list: RPK-10 not added; it would replace the sourced TER for two and three bombs, and no source names Argentina.",
      "sources": [
       "https://vdoc.pub/documents/sea-harrier-frs-1-vs-mirage-iii-dagger-south-atlantic-1982-3h25p9da8ecg",
       "https://www.aereo.jor.br/2017/05/02/malvinas-35-anos-por-que-as-bombas-nao-explodiram-2/"
@@ -1079,15 +1127,18 @@
     "W1S5": {
      "single": "direct",
      "racks": [
+      "FR_PM3",
       "FR_CL4_250"
      ],
      "max_kg": 1150,
      "max_kg_source": "TASK_365 cap = max(upper bound 1100 kg user_ai, heaviest stock load 773 kg, documented store 1150 kg) -> heaviest documented store: full 1,300 L tank, about 1,150 kg (user's AI list; escadrilles.org: AS-30 / AS-37 / bomb beam / AN52 on the ventral point); official per-station limits never published",
-     "notes": "Centerline: Mirage 5 option list 'launcher for four 250 kg bombs'; drawn by the model's own TER (draw_as TER: at most 3). Ex-French Mirage 5F airframes (Spanish sources); no Chile-specific source for the carrier (assumed for Chile). TASK_362: Google AI pass (es): no Chile-specific source. User decision 2026-12-05: keep the French RPK 4-bomb rack stand-in (no rule change). TASK_363 (2026-12-06): Re-searched (es, en): Infodefensa 2026 (FACh F-5: Mark 80 series, practice and cluster bombs, rockets), museoaeronautico.dgac.gob.cl (Mirage 50DCM), FACh Mirage 50 / Elkan histories: no Chilean MER / TER / RPK / carrier source; Chile's own rack inventory stays unproven. User decision 2026-12-05 (keep) stands; status assumed. TASK_364 (2026-12-06): User decision 2026-12-06: drawing this nation's carrier with a TER part is acceptable where no part for that rack exists (no French / Israeli carrier mesh in the base game or Euromod, REPORT_364). TASK_364 (2026-12-06): Pylon cap None -> 1100 kg (Mirage 5 / 50 (Nesher / Dagger figures) center station: about 1,100 kg (1,300 L tank, centerline racks such as 2 x 500 lb or 1 x 1,000 lb); lower bound of the user's AI figure, user_ai); replaces the stock-maximum cap; official per-station limits were never published. TASK_365 (2026-12-06): cap 1100 -> 1150 kg (heaviest documented store: full 1,300 L tank, about 1,150 kg (user's AI list; escadrilles.org: AS-30 / AS-37 / bomb beam / AN52 on the ventral point)). User reading 2026-12-06: the AI's per-station figures are probably the total external limit spread over a 'full' load on every station under MTOW, not structural station ratings.",
+     "notes": "Centerline: Mirage 5 option list 'launcher for four 250 kg bombs'; drawn by the model's own TER (draw_as TER: at most 3). Ex-French Mirage 5F airframes (Spanish sources); no Chile-specific source for the carrier (assumed for Chile). TASK_362: Google AI pass (es): no Chile-specific source. User decision 2026-12-05: keep the French RPK 4-bomb rack stand-in (no rule change). TASK_363 (2026-12-06): Re-searched (es, en): Infodefensa 2026 (FACh F-5: Mark 80 series, practice and cluster bombs, rockets), museoaeronautico.dgac.gob.cl (Mirage 50DCM), FACh Mirage 50 / Elkan histories: no Chilean MER / TER / RPK / carrier source; Chile's own rack inventory stays unproven. User decision 2026-12-05 (keep) stands; status assumed. TASK_364 (2026-12-06): User decision 2026-12-06: drawing this nation's carrier with a TER part is acceptable where no part for that rack exists (no French / Israeli carrier mesh in the base game or Euromod, REPORT_364). TASK_364 (2026-12-06): Pylon cap None -> 1100 kg (Mirage 5 / 50 (Nesher / Dagger figures) center station: about 1,100 kg (1,300 L tank, centerline racks such as 2 x 500 lb or 1 x 1,000 lb); lower bound of the user's AI figure, user_ai); replaces the stock-maximum cap; official per-station limits were never published. TASK_365 (2026-12-06): cap 1100 -> 1150 kg (heaviest documented store: full 1,300 L tank, about 1,150 kg (user's AI list; escadrilles.org: AS-30 / AS-37 / bomb beam / AN52 on the ventral point)). User reading 2026-12-06: the AI's per-station figures are probably the total external limit spread over a 'full' load on every station under MTOW, not structural station ratings. 2026-12-28 offer list (rows fr_sa 66): PM3 centreline tandem bomb beam, centreline. ASSUMED: same airframe as a sourced carrier.",
      "sources": [
       "https://dn760001.eu.archive.org/0/items/mirage_202108/Mirage_text.pdf",
       "https://museoaeronautico.dgac.gob.cl/2026/05/29/dassault-mirage-50dcm-pantera",
-      "https://www.infodefensa.com/texto-diario/mostrar/3077956/chile-pone-venta-aviones-combate-mirage-m5m-elkan-m50-pantera"
+      "https://www.infodefensa.com/texto-diario/mostrar/3077956/chile-pone-venta-aviones-combate-mirage-m5m-elkan-m50-pantera",
+      "https://www.escadrilles.org/gros-plan/mirage-3e",
+      "https://www.tapatalk.com/groups/hyperscale/mirage-5-load-out-t485266.html"
      ],
      "language": "es",
      "translation": "museoaeronautico.dgac.gob.cl: 'Chile recibio 8 Mirage 50FC, antiguos Mirage 5 del Armee de L'Air' = 'Chile received 8 Mirage 50FC, former French Air Force Mirage 5s'; infodefensa: 'ocho Mirage 5F usados de la Fuerza Aerea de Francia ... denominados ... Mirage 50C' = 'eight used French Air Force Mirage 5F ... designated Mirage 50C'.",
@@ -1316,15 +1367,18 @@
     "W1S5": {
      "single": "direct",
      "racks": [
+      "FR_PM3",
       "FR_CL4_250"
      ],
      "max_kg": 1150,
      "max_kg_source": "TASK_365 cap = max(upper bound 1100 kg user_ai, heaviest stock load 740 kg, documented store 1150 kg) -> heaviest documented store: full 1,300 L tank, about 1,150 kg (user's AI list; escadrilles.org: AS-30 / AS-37 / bomb beam / AN52 on the ventral point); official per-station limits never published",
-     "notes": "Centerline: Mirage 5 option list 'launcher for four 250 kg bombs'; drawn by the model's own TER (draw_as TER: at most 3). Ex-French Mirage 5F airframes (Spanish sources); no Chile-specific source for the carrier (assumed for Chile). TASK_362: Google AI pass (es): no Chile-specific source. User decision 2026-12-05: keep the French RPK 4-bomb rack stand-in (no rule change). TASK_363 (2026-12-06): Re-searched (es, en): Infodefensa 2026 (FACh F-5: Mark 80 series, practice and cluster bombs, rockets), museoaeronautico.dgac.gob.cl (Mirage 50DCM), FACh Mirage 50 / Elkan histories: no Chilean MER / TER / RPK / carrier source; Chile's own rack inventory stays unproven. User decision 2026-12-05 (keep) stands; status assumed. TASK_364 (2026-12-06): User decision 2026-12-06: drawing this nation's carrier with a TER part is acceptable where no part for that rack exists (no French / Israeli carrier mesh in the base game or Euromod, REPORT_364). TASK_364 (2026-12-06): Pylon cap None -> 1100 kg (Mirage 5 / 50 (Nesher / Dagger figures) center station: about 1,100 kg (1,300 L tank, centerline racks such as 2 x 500 lb or 1 x 1,000 lb); lower bound of the user's AI figure, user_ai); replaces the stock-maximum cap; official per-station limits were never published. TASK_365 (2026-12-06): cap 1100 -> 1150 kg (heaviest documented store: full 1,300 L tank, about 1,150 kg (user's AI list; escadrilles.org: AS-30 / AS-37 / bomb beam / AN52 on the ventral point)). User reading 2026-12-06: the AI's per-station figures are probably the total external limit spread over a 'full' load on every station under MTOW, not structural station ratings.",
+     "notes": "Centerline: Mirage 5 option list 'launcher for four 250 kg bombs'; drawn by the model's own TER (draw_as TER: at most 3). Ex-French Mirage 5F airframes (Spanish sources); no Chile-specific source for the carrier (assumed for Chile). TASK_362: Google AI pass (es): no Chile-specific source. User decision 2026-12-05: keep the French RPK 4-bomb rack stand-in (no rule change). TASK_363 (2026-12-06): Re-searched (es, en): Infodefensa 2026 (FACh F-5: Mark 80 series, practice and cluster bombs, rockets), museoaeronautico.dgac.gob.cl (Mirage 50DCM), FACh Mirage 50 / Elkan histories: no Chilean MER / TER / RPK / carrier source; Chile's own rack inventory stays unproven. User decision 2026-12-05 (keep) stands; status assumed. TASK_364 (2026-12-06): User decision 2026-12-06: drawing this nation's carrier with a TER part is acceptable where no part for that rack exists (no French / Israeli carrier mesh in the base game or Euromod, REPORT_364). TASK_364 (2026-12-06): Pylon cap None -> 1100 kg (Mirage 5 / 50 (Nesher / Dagger figures) center station: about 1,100 kg (1,300 L tank, centerline racks such as 2 x 500 lb or 1 x 1,000 lb); lower bound of the user's AI figure, user_ai); replaces the stock-maximum cap; official per-station limits were never published. TASK_365 (2026-12-06): cap 1100 -> 1150 kg (heaviest documented store: full 1,300 L tank, about 1,150 kg (user's AI list; escadrilles.org: AS-30 / AS-37 / bomb beam / AN52 on the ventral point)). User reading 2026-12-06: the AI's per-station figures are probably the total external limit spread over a 'full' load on every station under MTOW, not structural station ratings. 2026-12-28 offer list (rows fr_sa 66): PM3 centreline tandem bomb beam, centreline. ASSUMED: same airframe as a sourced carrier.",
      "sources": [
       "https://dn760001.eu.archive.org/0/items/mirage_202108/Mirage_text.pdf",
       "https://museoaeronautico.dgac.gob.cl/2026/05/29/dassault-mirage-50dcm-pantera",
-      "https://www.infodefensa.com/texto-diario/mostrar/3077956/chile-pone-venta-aviones-combate-mirage-m5m-elkan-m50-pantera"
+      "https://www.infodefensa.com/texto-diario/mostrar/3077956/chile-pone-venta-aviones-combate-mirage-m5m-elkan-m50-pantera",
+      "https://www.escadrilles.org/gros-plan/mirage-3e",
+      "https://www.tapatalk.com/groups/hyperscale/mirage-5-load-out-t485266.html"
      ],
      "language": "es",
      "translation": "museoaeronautico.dgac.gob.cl: 'Chile recibio 8 Mirage 50FC, antiguos Mirage 5 del Armee de L'Air' = 'Chile received 8 Mirage 50FC, former French Air Force Mirage 5s'; infodefensa: 'ocho Mirage 5F usados de la Fuerza Aerea de Francia ... denominados ... Mirage 50C' = 'eight used French Air Force Mirage 5F ... designated Mirage 50C'.",
@@ -1553,15 +1607,18 @@
     "W1S5": {
      "single": "direct",
      "racks": [
+      "FR_PM3",
       "FR_CL4_250"
      ],
      "max_kg": 1150,
      "max_kg_source": "TASK_365 cap = max(upper bound 1100 kg user_ai, heaviest stock load 773 kg, documented store 1150 kg) -> heaviest documented store: full 1,300 L tank, about 1,150 kg (user's AI list; escadrilles.org: AS-30 / AS-37 / bomb beam / AN52 on the ventral point); official per-station limits never published",
-     "notes": "Centerline: Mirage 5 option list 'launcher for four 250 kg bombs'; drawn by the model's own TER (draw_as TER: at most 3). Ex-French Mirage 5F airframes (Spanish sources); no Chile-specific source for the carrier (assumed for Chile). TASK_362: Google AI pass (es): no Chile-specific source. User decision 2026-12-05: keep the French RPK 4-bomb rack stand-in (no rule change). TASK_363 (2026-12-06): Re-searched (es, en): Infodefensa 2026 (FACh F-5: Mark 80 series, practice and cluster bombs, rockets), museoaeronautico.dgac.gob.cl (Mirage 50DCM), FACh Mirage 50 / Elkan histories: no Chilean MER / TER / RPK / carrier source; Chile's own rack inventory stays unproven. User decision 2026-12-05 (keep) stands; status assumed. TASK_364 (2026-12-06): User decision 2026-12-06: drawing this nation's carrier with a TER part is acceptable where no part for that rack exists (no French / Israeli carrier mesh in the base game or Euromod, REPORT_364). TASK_364 (2026-12-06): Pylon cap None -> 1100 kg (Mirage 5 / 50 (Nesher / Dagger figures) center station: about 1,100 kg (1,300 L tank, centerline racks such as 2 x 500 lb or 1 x 1,000 lb); lower bound of the user's AI figure, user_ai); replaces the stock-maximum cap; official per-station limits were never published. TASK_365 (2026-12-06): cap 1100 -> 1150 kg (heaviest documented store: full 1,300 L tank, about 1,150 kg (user's AI list; escadrilles.org: AS-30 / AS-37 / bomb beam / AN52 on the ventral point)). User reading 2026-12-06: the AI's per-station figures are probably the total external limit spread over a 'full' load on every station under MTOW, not structural station ratings.",
+     "notes": "Centerline: Mirage 5 option list 'launcher for four 250 kg bombs'; drawn by the model's own TER (draw_as TER: at most 3). Ex-French Mirage 5F airframes (Spanish sources); no Chile-specific source for the carrier (assumed for Chile). TASK_362: Google AI pass (es): no Chile-specific source. User decision 2026-12-05: keep the French RPK 4-bomb rack stand-in (no rule change). TASK_363 (2026-12-06): Re-searched (es, en): Infodefensa 2026 (FACh F-5: Mark 80 series, practice and cluster bombs, rockets), museoaeronautico.dgac.gob.cl (Mirage 50DCM), FACh Mirage 50 / Elkan histories: no Chilean MER / TER / RPK / carrier source; Chile's own rack inventory stays unproven. User decision 2026-12-05 (keep) stands; status assumed. TASK_364 (2026-12-06): User decision 2026-12-06: drawing this nation's carrier with a TER part is acceptable where no part for that rack exists (no French / Israeli carrier mesh in the base game or Euromod, REPORT_364). TASK_364 (2026-12-06): Pylon cap None -> 1100 kg (Mirage 5 / 50 (Nesher / Dagger figures) center station: about 1,100 kg (1,300 L tank, centerline racks such as 2 x 500 lb or 1 x 1,000 lb); lower bound of the user's AI figure, user_ai); replaces the stock-maximum cap; official per-station limits were never published. TASK_365 (2026-12-06): cap 1100 -> 1150 kg (heaviest documented store: full 1,300 L tank, about 1,150 kg (user's AI list; escadrilles.org: AS-30 / AS-37 / bomb beam / AN52 on the ventral point)). User reading 2026-12-06: the AI's per-station figures are probably the total external limit spread over a 'full' load on every station under MTOW, not structural station ratings. 2026-12-28 offer list (rows fr_sa 66): PM3 centreline tandem bomb beam, centreline. ASSUMED: same airframe as a sourced carrier.",
      "sources": [
       "https://dn760001.eu.archive.org/0/items/mirage_202108/Mirage_text.pdf",
       "https://museoaeronautico.dgac.gob.cl/2026/05/29/dassault-mirage-50dcm-pantera",
-      "https://www.infodefensa.com/texto-diario/mostrar/3077956/chile-pone-venta-aviones-combate-mirage-m5m-elkan-m50-pantera"
+      "https://www.infodefensa.com/texto-diario/mostrar/3077956/chile-pone-venta-aviones-combate-mirage-m5m-elkan-m50-pantera",
+      "https://www.escadrilles.org/gros-plan/mirage-3e",
+      "https://www.tapatalk.com/groups/hyperscale/mirage-5-load-out-t485266.html"
      ],
      "language": "es",
      "translation": "museoaeronautico.dgac.gob.cl: 'Chile recibio 8 Mirage 50FC, antiguos Mirage 5 del Armee de L'Air' = 'Chile received 8 Mirage 50FC, former French Air Force Mirage 5s'; infodefensa: 'ocho Mirage 5F usados de la Fuerza Aerea de Francia ... denominados ... Mirage 50C' = 'eight used French Air Force Mirage 5F ... designated Mirage 50C'.",
@@ -7608,6 +7665,85 @@
     }
    }
   },
+  "spa_av-8b": {
+   "operator": "Spain",
+   "family": "AV-8B Harrier II (USMC, Italy, Spain)",
+   "sources": [
+    "https://man.fas.org/dod-101/sys/ac/equip/docs/7_5_1.pdf",
+    "https://forum.warthunder.com/t/mcdonnell-douglas-av-8b-na-harrier-ii-a-truly-american-harrier/9603",
+    "https://www.defensa.com/espana/harrier-armada-espanola-recibiran-nuevos-soportes-para-emplear-6"
+   ],
+   "pylons": {
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "US_BRU42A"
+     ],
+     "max_kg": 907,
+     "max_kg_source": "https://forum.warthunder.com/t/mcdonnell-douglas-av-8b-na-harrier-ii-a-truly-american-harrier/9603",
+     "notes": "Entry of the Spanish AV-8B+ (same pylons). Spanish BRU-42 use is inferred from the BRU-70/A order that replaces it. BRU-36 parent rack carries one store; Spanish Navy Harriers used the BRU-42 ITER and from 2015-16 the BRU-70/A DITER triple rack (20 bought). Inboard and center wing pylons 2,000 lb each (Jane's text quoted on a War Thunder forum post: weak source); 3 x Mk 83 exceeds it.",
+     "sources": [
+      "https://man.fas.org/dod-101/sys/ac/equip/docs/7_5_1.pdf",
+      "https://forum.warthunder.com/t/mcdonnell-douglas-av-8b-na-harrier-ii-a-truly-american-harrier/9603",
+      "https://www.defensa.com/espana/harrier-armada-espanola-recibiran-nuevos-soportes-para-emplear-6"
+     ],
+     "language": "es",
+     "translation": "defensa.com (2015): 'El BRU-70/A es un soporte (Bomb Release Unit) o \"rack\" triple ... permite la ubicacion de tres bombas ... a diferencia del anterior rack, el BRU-42' = 'the BRU-70/A is a triple rack holding three bombs ... unlike the previous rack, the BRU-42' - 20 of 181 for the Spanish Navy Harriers.",
+     "status": "assumed"
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "US_BRU42A"
+     ],
+     "max_kg": 907,
+     "max_kg_source": "https://forum.warthunder.com/t/mcdonnell-douglas-av-8b-na-harrier-ii-a-truly-american-harrier/9603",
+     "notes": "Entry of the Spanish AV-8B+ (same pylons). Spanish BRU-42 use is inferred from the BRU-70/A order that replaces it. BRU-36 parent rack carries one store; Spanish Navy Harriers used the BRU-42 ITER and from 2015-16 the BRU-70/A DITER triple rack (20 bought). Inboard and center wing pylons 2,000 lb each (Jane's text quoted on a War Thunder forum post: weak source); 3 x Mk 83 exceeds it.",
+     "sources": [
+      "https://man.fas.org/dod-101/sys/ac/equip/docs/7_5_1.pdf",
+      "https://forum.warthunder.com/t/mcdonnell-douglas-av-8b-na-harrier-ii-a-truly-american-harrier/9603",
+      "https://www.defensa.com/espana/harrier-armada-espanola-recibiran-nuevos-soportes-para-emplear-6"
+     ],
+     "language": "es",
+     "translation": "defensa.com (2015): 'El BRU-70/A es un soporte (Bomb Release Unit) o \"rack\" triple ... permite la ubicacion de tres bombas ... a diferencia del anterior rack, el BRU-42' = 'the BRU-70/A is a triple rack holding three bombs ... unlike the previous rack, the BRU-42' - 20 of 181 for the Spanish Navy Harriers.",
+     "status": "assumed"
+    },
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "US_BRU42A"
+     ],
+     "max_kg": 907,
+     "max_kg_source": "https://forum.warthunder.com/t/mcdonnell-douglas-av-8b-na-harrier-ii-a-truly-american-harrier/9603",
+     "notes": "Entry of the Spanish AV-8B+ (same pylons). Spanish BRU-42 use is inferred from the BRU-70/A order that replaces it. BRU-36 parent rack carries one store; Spanish Navy Harriers used the BRU-42 ITER and from 2015-16 the BRU-70/A DITER triple rack (20 bought). Inboard and center wing pylons 2,000 lb each (Jane's text quoted on a War Thunder forum post: weak source); 3 x Mk 83 exceeds it.",
+     "sources": [
+      "https://man.fas.org/dod-101/sys/ac/equip/docs/7_5_1.pdf",
+      "https://forum.warthunder.com/t/mcdonnell-douglas-av-8b-na-harrier-ii-a-truly-american-harrier/9603",
+      "https://www.defensa.com/espana/harrier-armada-espanola-recibiran-nuevos-soportes-para-emplear-6"
+     ],
+     "language": "es",
+     "translation": "defensa.com (2015): 'El BRU-70/A es un soporte (Bomb Release Unit) o \"rack\" triple ... permite la ubicacion de tres bombas ... a diferencia del anterior rack, el BRU-42' = 'the BRU-70/A is a triple rack holding three bombs ... unlike the previous rack, the BRU-42' - 20 of 181 for the Spanish Navy Harriers.",
+     "status": "assumed"
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "US_BRU42A"
+     ],
+     "max_kg": 907,
+     "max_kg_source": "https://forum.warthunder.com/t/mcdonnell-douglas-av-8b-na-harrier-ii-a-truly-american-harrier/9603",
+     "notes": "Entry of the Spanish AV-8B+ (same pylons). Spanish BRU-42 use is inferred from the BRU-70/A order that replaces it. BRU-36 parent rack carries one store; Spanish Navy Harriers used the BRU-42 ITER and from 2015-16 the BRU-70/A DITER triple rack (20 bought). Inboard and center wing pylons 2,000 lb each (Jane's text quoted on a War Thunder forum post: weak source); 3 x Mk 83 exceeds it.",
+     "sources": [
+      "https://man.fas.org/dod-101/sys/ac/equip/docs/7_5_1.pdf",
+      "https://forum.warthunder.com/t/mcdonnell-douglas-av-8b-na-harrier-ii-a-truly-american-harrier/9603",
+      "https://www.defensa.com/espana/harrier-armada-espanola-recibiran-nuevos-soportes-para-emplear-6"
+     ],
+     "language": "es",
+     "translation": "defensa.com (2015): 'El BRU-70/A es un soporte (Bomb Release Unit) o \"rack\" triple ... permite la ubicacion de tres bombas ... a diferencia del anterior rack, el BRU-42' = 'the BRU-70/A is a triple rack holding three bombs ... unlike the previous rack, the BRU-42' - 20 of 181 for the Spanish Navy Harriers.",
+     "status": "assumed"
+    }
+   }
+  },
   "spa_av-8b_plus": {
    "operator": "Spain",
    "family": "AV-8B Harrier II (USMC, Italy, Spain)",
@@ -7620,7 +7756,7 @@
     "W1S2": {
      "single": "direct",
      "racks": [
-      "US_TER"
+      "US_BRU42A"
      ],
      "max_kg": 907,
      "max_kg_source": "https://forum.warthunder.com/t/mcdonnell-douglas-av-8b-na-harrier-ii-a-truly-american-harrier/9603",
@@ -7637,7 +7773,7 @@
     "W1S3": {
      "single": "direct",
      "racks": [
-      "US_TER"
+      "US_BRU42A"
      ],
      "max_kg": 907,
      "max_kg_source": "https://forum.warthunder.com/t/mcdonnell-douglas-av-8b-na-harrier-ii-a-truly-american-harrier/9603",
@@ -7654,7 +7790,7 @@
     "W1S5": {
      "single": "direct",
      "racks": [
-      "US_TER"
+      "US_BRU42A"
      ],
      "max_kg": 907,
      "max_kg_source": "https://forum.warthunder.com/t/mcdonnell-douglas-av-8b-na-harrier-ii-a-truly-american-harrier/9603",
@@ -7671,7 +7807,7 @@
     "W1S6": {
      "single": "direct",
      "racks": [
-      "US_TER"
+      "US_BRU42A"
      ],
      "max_kg": 907,
      "max_kg_source": "https://forum.warthunder.com/t/mcdonnell-douglas-av-8b-na-harrier-ii-a-truly-american-harrier/9603",
@@ -10307,28 +10443,51 @@
    "pylons": {
     "W1S3": {
      "single": "direct",
-     "racks": [],
+     "racks": [
+      "FR_RPK4"
+     ],
      "max_kg": null,
      "max_kg_source": null,
-     "notes": "No multiple bomb rack is documented on pre-upgrade FAP Mirage 5Ps, and there is no evidence Peru used the US TER (the stock usn_ter_mk82_3 is a stand-in). Direct single carriage is assumed from standard Mirage 5 practice, not a Peru source. The RPK-10 tank/bomb carrier appears only on 5P4s (1995).",
+     "notes": "No multiple bomb rack is documented on pre-upgrade FAP Mirage 5Ps, and there is no evidence Peru used the US TER (the stock usn_ter_mk82_3 is a stand-in). Direct single carriage is assumed from standard Mirage 5 practice, not a Peru source. The RPK-10 tank/bomb carrier appears only on 5P4s (1995). 2026-12-28 offer list (rows fr_sa 65): RPK combined tank/bomb carrier (RPK-10/17), inner wing. ASSUMED: same airframe as a sourced carrier. Earlier research found the RPK-10 only on the later 5P4.",
      "sources": [
       "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
-      "https://www.tapatalk.com/groups/hyperscale/mirage-5-load-out-t485266.html"
+      "https://www.tapatalk.com/groups/hyperscale/mirage-5-load-out-t485266.html",
+      "https://www.aire.org/mirage-3-3a/"
      ],
      "status": "sourced"
     },
     "W1S5": {
      "single": "direct",
-     "racks": [],
+     "racks": [
+      "FR_PM3"
+     ],
      "max_kg": null,
      "max_kg_source": null,
-     "notes": "No centerline bomb rack (US TER/MER, FR_CLB4 four-bomb carrier, FR_PM3) is documented for FAP Mirages; the stock MER/TER loads have no Peru evidence. The AS-30 hangs singly on the centerline (France Aviation, Mirage III/5). Mk 82 Snakeye loading appears in a photo caption, with no station or rack. Unlike the Spain/Argentina/Chile research, no four-bomb centerline adaptor was found for Peru.",
+     "notes": "No centerline bomb rack (US TER/MER, FR_CLB4 four-bomb carrier, FR_PM3) is documented for FAP Mirages; the stock MER/TER loads have no Peru evidence. The AS-30 hangs singly on the centerline (France Aviation, Mirage III/5). Mk 82 Snakeye loading appears in a photo caption, with no station or rack. Unlike the Spain/Argentina/Chile research, no four-bomb centerline adaptor was found for Peru. 2026-12-28 offer list (rows fr_sa 66): PM3 centreline tandem bomb beam, centreline. ASSUMED: same airframe as a sourced carrier.",
      "sources": [
       "https://archive.org/stream/mirage_202108/Mirage_djvu.txt",
       "https://www.cavok.com.br/o-voo-do-mirage-5-meio-seculo-de-historia-na-fap",
-      "https://observatoriomalvinas.legisrn.gov.ar/malvinas-el-apoyo-de-peru-a-argentina-contado-por-protagonistas-de-ese-pais/"
+      "https://observatoriomalvinas.legisrn.gov.ar/malvinas-el-apoyo-de-peru-a-argentina-contado-por-protagonistas-de-ese-pais/",
+      "https://www.escadrilles.org/gros-plan/mirage-3e",
+      "https://www.tapatalk.com/groups/hyperscale/mirage-5-load-out-t485266.html"
      ],
      "status": "sourced"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_RPK4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 65): RPK combined tank/bomb carrier (RPK-10/17), inner wing. ASSUMED: same airframe as a sourced carrier. Earlier research found the RPK-10 only on the later 5P4.",
+     "sources": [
+      "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+      "https://www.aire.org/mirage-3-3a/",
+      "https://www.tapatalk.com/groups/hyperscale/mirage-5-load-out-t485266.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
     }
    }
   },
@@ -10358,12 +10517,16 @@
     },
     "W1S5": {
      "single": "direct",
-     "racks": [],
+     "racks": [
+      "FR_PM3"
+     ],
      "max_kg": null,
      "max_kg_source": null,
-     "notes": "No 5P4 centerline load documented. No four-bomb centerline adaptor (FR_CLB4), FR_PM3 or US MER/TER found for Peru.",
+     "notes": "No 5P4 centerline load documented. No four-bomb centerline adaptor (FR_CLB4), FR_PM3 or US MER/TER found for Peru. 2026-12-28 offer list (rows fr_sa 66): PM3 centreline tandem bomb beam, centreline. ASSUMED: same airframe as a sourced carrier.",
      "sources": [
-      "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5"
+      "https://razonyfuerza.mforos.com/549933/11680908-duda-con-mig-29-sm?pag=5",
+      "https://www.escadrilles.org/gros-plan/mirage-3e",
+      "https://www.tapatalk.com/groups/hyperscale/mirage-5-load-out-t485266.html"
      ],
      "status": "sourced"
     }
@@ -10528,6 +10691,1580 @@
       "https://gvgoebel.nekoweb.org/av/avbucc.html"
      ],
      "status": "assumed"
+    }
+   }
+  },
+  "ch_f-16_mlu": {
+   "operator": "Chile",
+   "family": "F-16AM/BM MLU (ex-Dutch)",
+   "sources": [
+    "https://marsethistoria.nl/onewebmedia/Publicaties/DE%20BEWAPENING%20VAN%20DE%20VLIEGTUIGEN%20VAN%20DE%20KONINKLIJKE%20LUCHTMACHT%20mei%202025.pdf"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "CH_F16_TER"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "Real stations 3 / 7. ASSUMED (medium): the Dutch air force carried three Mk 82 on the TER-9A on stations 3 / 7 of the F-16s it later sold to Chile; whether racks came with them is not documented. No pylon rating opened. The mod's own Strike and StrikeLaser loadouts hang three Mk 82 / three GBU-12D on a TER at these stations (they do not load here: usaf_aim-120d is in no installed mod).",
+     "sources": [
+      "https://marsethistoria.nl/onewebmedia/Publicaties/DE%20BEWAPENING%20VAN%20DE%20VLIEGTUIGEN%20VAN%20DE%20KONINKLIJKE%20LUCHTMACHT%20mei%202025.pdf"
+     ],
+     "status": "assumed",
+     "basis": "inventory",
+     "language": "nl",
+     "translation": "'Tenslotte verwierf de KLu triple ejector racks (TER-9A) waarmee drie Mark 82 bommen aan één vleugelophangpunt (3-7) konden worden aangebracht' = 'Finally the Dutch air force acquired triple ejector racks (TER-9A) with which three Mark 82 bombs could be fitted to one wing station (3-7)'",
+     "rack_place": {
+      "CH_F16_TER": {
+       "position": [
+        0.0,
+        0.001331,
+        -0.00694
+       ],
+       "from": "the mod's own parts TER_Rack_Left / TER_Rack_Right ([+-0.044221, 0.0235, -0.031334], 3 deg) seen from game station 1.5 / 1.6: same top height (usn_ter top 0.00031), same place along the wing chord. Used only while the F-16 hull model is not installed (no lift measurable)."
+      }
+     }
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "CH_F16_TER"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "Real stations 3 / 7. ASSUMED (medium): the Dutch air force carried three Mk 82 on the TER-9A on stations 3 / 7 of the F-16s it later sold to Chile; whether racks came with them is not documented. No pylon rating opened. The mod's own Strike and StrikeLaser loadouts hang three Mk 82 / three GBU-12D on a TER at these stations (they do not load here: usaf_aim-120d is in no installed mod).",
+     "sources": [
+      "https://marsethistoria.nl/onewebmedia/Publicaties/DE%20BEWAPENING%20VAN%20DE%20VLIEGTUIGEN%20VAN%20DE%20KONINKLIJKE%20LUCHTMACHT%20mei%202025.pdf"
+     ],
+     "status": "assumed",
+     "basis": "inventory",
+     "language": "nl",
+     "translation": "'Tenslotte verwierf de KLu triple ejector racks (TER-9A) waarmee drie Mark 82 bommen aan één vleugelophangpunt (3-7) konden worden aangebracht' = 'Finally the Dutch air force acquired triple ejector racks (TER-9A) with which three Mark 82 bombs could be fitted to one wing station (3-7)'",
+     "rack_place": {
+      "CH_F16_TER": {
+       "position": [
+        0.0,
+        0.001331,
+        -0.00694
+       ],
+       "from": "the mod's own parts TER_Rack_Left / TER_Rack_Right ([+-0.044221, 0.0235, -0.031334], 3 deg) seen from game station 1.5 / 1.6: same top height (usn_ter top 0.00031), same place along the wing chord. Used only while the F-16 hull model is not installed (no lift measurable)."
+      }
+     }
+    }
+   }
+  },
+  "ch_f-16": {
+   "operator": "Chile",
+   "family": "F-16C/D Block 50",
+   "sources": [
+    "https://info.publicintelligence.net/USAF-F16.pdf",
+    "https://www.infodefensa.com/texto-diario/mostrar/6129575/comandante-guerrero-fach-toma-mando-f-16c-d-block-50-grupo-aviacion-n-3"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "CH_F16_TER"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "Real stations 3 / 7. ASSUMED (low to medium): F-16 type capability only (USAF F-16A/B manual names the TER-9/A); Chilean articles list the Mk 82 but no triple rack. No pylon rating opened. The mod's own Strike and StrikeLaser loadouts hang three Mk 82 / three GBU-12D on a TER at these stations (they load since 2026-12-28 with the stand-in for usaf_aim-120d).",
+     "sources": [
+      "https://info.publicintelligence.net/USAF-F16.pdf",
+      "https://www.infodefensa.com/texto-diario/mostrar/6129575/comandante-guerrero-fach-toma-mando-f-16c-d-block-50-grupo-aviacion-n-3"
+     ],
+     "status": "assumed",
+     "basis": "inventory",
+     "rack_place": {
+      "CH_F16_TER": {
+       "position": [
+        0.0,
+        0.00109,
+        -0.002295
+       ],
+       "from": "the mod's own parts TER_Rack_Left / TER_Rack_Right ([+-0.044221, 0.0235, -0.031334], 3 deg) seen from game station 1.9 / 1.10 (since 2026-12-28, the stock strike loadouts' own stations): same top height (usn_ter top 0.00031), same place along the wing chord. Used only while the F-16 hull model is not installed (no lift measurable)."
+      }
+     }
+    },
+    "W1S6": {
+     "single": "direct",
+     "racks": [
+      "CH_F16_TER"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "Real stations 3 / 7. ASSUMED (low to medium): F-16 type capability only (USAF F-16A/B manual names the TER-9/A); Chilean articles list the Mk 82 but no triple rack. No pylon rating opened. The mod's own Strike and StrikeLaser loadouts hang three Mk 82 / three GBU-12D on a TER at these stations (they load since 2026-12-28 with the stand-in for usaf_aim-120d).",
+     "sources": [
+      "https://info.publicintelligence.net/USAF-F16.pdf",
+      "https://www.infodefensa.com/texto-diario/mostrar/6129575/comandante-guerrero-fach-toma-mando-f-16c-d-block-50-grupo-aviacion-n-3"
+     ],
+     "status": "assumed",
+     "basis": "inventory",
+     "rack_place": {
+      "CH_F16_TER": {
+       "position": [
+        0.0,
+        0.00109,
+        -0.002295
+       ],
+       "from": "the mod's own parts TER_Rack_Left / TER_Rack_Right ([+-0.044221, 0.0235, -0.031334], 3 deg) seen from game station 1.9 / 1.10 (since 2026-12-28, the stock strike loadouts' own stations): same top height (usn_ter top 0.00031), same place along the wing chord. Used only while the F-16 hull model is not installed (no lift measurable)."
+      }
+     }
+    },
+    "W1S7": {
+     "single": "direct",
+     "racks": [],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "Real stations 4 / 6. ASSUMED: one store on the pylon; no source shows a triple rack there on a Chilean F-16 and the model has no rack part for them.",
+     "sources": [
+      "https://info.publicintelligence.net/USAF-F16.pdf",
+      "https://www.infodefensa.com/texto-diario/mostrar/6129575/comandante-guerrero-fach-toma-mando-f-16c-d-block-50-grupo-aviacion-n-3"
+     ],
+     "status": "assumed",
+     "basis": "inventory"
+    },
+    "W1S8": {
+     "single": "direct",
+     "racks": [],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "Real stations 4 / 6. ASSUMED: one store on the pylon; no source shows a triple rack there on a Chilean F-16 and the model has no rack part for them.",
+     "sources": [
+      "https://info.publicintelligence.net/USAF-F16.pdf",
+      "https://www.infodefensa.com/texto-diario/mostrar/6129575/comandante-guerrero-fach-toma-mando-f-16c-d-block-50-grupo-aviacion-n-3"
+     ],
+     "status": "assumed",
+     "basis": "inventory"
+    }
+   }
+  },
+  "raf_gr1": {
+   "operator": "United Kingdom",
+   "family": "Harrier GR.1 / GR.3",
+   "sources": [
+    "https://aviadejavu.ru/Site/Crafts/Craft20187.htm",
+    "https://www.pprune.org/archive/index.php/t-506624.html"
+   ],
+   "pylons": {
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "GB_ML_TWIN"
+     ],
+     "max_kg": 907,
+     "max_kg_source": "https://www.aircraftinformation.info/JB_AIF/usattack/av8_3.html",
+     "notes": "Inner pylon. Photo of XV742: two 1,000 lb bombs side by side on each inner pylon; the outer pylons and the centreline carry one store each there, so no pairs on those. Rating: 2,000 lb inboard, 650 lb outboard (that page, on the AV-8A, same wing; it cites Mason, Hawker Aircraft since 1920). CONFLICT: aeronaut.media (Birth of the Harrier, part 7) gives 545 kg for the inner pylons, which the photo of two 1,000 lb bombs contradicts.",
+     "sources": [
+      "https://aviadejavu.ru/Site/Crafts/Craft20187.htm",
+      "https://www.pprune.org/archive/index.php/t-506624.html"
+     ],
+     "status": "sourced",
+     "max_kg_status": "sourced"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "GB_ML_TWIN"
+     ],
+     "max_kg": 907,
+     "max_kg_source": "https://www.aircraftinformation.info/JB_AIF/usattack/av8_3.html",
+     "notes": "Inner pylon. Photo of XV742: two 1,000 lb bombs side by side on each inner pylon; the outer pylons and the centreline carry one store each there, so no pairs on those. Rating: 2,000 lb inboard, 650 lb outboard (that page, on the AV-8A, same wing; it cites Mason, Hawker Aircraft since 1920). CONFLICT: aeronaut.media (Birth of the Harrier, part 7) gives 545 kg for the inner pylons, which the photo of two 1,000 lb bombs contradicts.",
+     "sources": [
+      "https://aviadejavu.ru/Site/Crafts/Craft20187.htm",
+      "https://www.pprune.org/archive/index.php/t-506624.html"
+     ],
+     "status": "sourced",
+     "max_kg_status": "sourced"
+    }
+   }
+  },
+  "raf_gr3": {
+   "operator": "United Kingdom",
+   "family": "Harrier GR.1 / GR.3",
+   "sources": [
+    "https://aviadejavu.ru/Site/Crafts/Craft20187.htm",
+    "https://www.pprune.org/archive/index.php/t-506624.html"
+   ],
+   "pylons": {
+    "W1S2": {
+     "single": "direct",
+     "racks": [
+      "GB_ML_TWIN"
+     ],
+     "max_kg": 907,
+     "max_kg_source": "https://www.aircraftinformation.info/JB_AIF/usattack/av8_3.html",
+     "notes": "Inner pylon, as the GR.1 (photo of XV742). ASSUMED (medium): no GR.3 photo with the carrier found. Outer pylons and centreline: one store. Rating: 2,000 lb inboard, 650 lb outboard (that page, on the AV-8A, same wing; it cites Mason, Hawker Aircraft since 1920). CONFLICT: aeronaut.media (Birth of the Harrier, part 7) gives 545 kg for the inner pylons, which the photo of two 1,000 lb bombs contradicts.",
+     "sources": [
+      "https://aviadejavu.ru/Site/Crafts/Craft20187.htm",
+      "https://www.pprune.org/archive/index.php/t-506624.html"
+     ],
+     "status": "assumed",
+     "max_kg_status": "sourced"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "GB_ML_TWIN"
+     ],
+     "max_kg": 907,
+     "max_kg_source": "https://www.aircraftinformation.info/JB_AIF/usattack/av8_3.html",
+     "notes": "Inner pylon, as the GR.1 (photo of XV742). ASSUMED (medium): no GR.3 photo with the carrier found. Outer pylons and centreline: one store. Rating: 2,000 lb inboard, 650 lb outboard (that page, on the AV-8A, same wing; it cites Mason, Hawker Aircraft since 1920). CONFLICT: aeronaut.media (Birth of the Harrier, part 7) gives 545 kg for the inner pylons, which the photo of two 1,000 lb bombs contradicts.",
+     "sources": [
+      "https://aviadejavu.ru/Site/Crafts/Craft20187.htm",
+      "https://www.pprune.org/archive/index.php/t-506624.html"
+     ],
+     "status": "assumed",
+     "max_kg_status": "sourced"
+    }
+   }
+  },
+  "usaf_f105d": {
+   "operator": "USA",
+   "family": "usaf_f105d",
+   "sources": [
+    "https://migflug.com/aircraft/f-105-thunderchief"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "US_MER"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows usaf 82): MER on F-105 centerline, centerline. Sourced for this aircraft.",
+     "sources": [
+      "https://migflug.com/aircraft/f-105-thunderchief"
+     ],
+     "status": "sourced",
+     "basis": "documented"
+    }
+   }
+  },
+  "usaf_f105f": {
+   "operator": "USA",
+   "family": "usaf_f105f",
+   "sources": [
+    "https://migflug.com/aircraft/f-105-thunderchief"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "US_MER"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows usaf 82): MER on F-105 centerline, centerline. Sourced for this aircraft.",
+     "sources": [
+      "https://migflug.com/aircraft/f-105-thunderchief"
+     ],
+     "status": "sourced",
+     "basis": "documented"
+    }
+   }
+  },
+  "bre_m2kb": {
+   "operator": "Brazil",
+   "family": "bre_m2kb",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "bre_m2kc_rdi": {
+   "operator": "Brazil",
+   "family": "bre_m2kc_rdi",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "eaf_m2kbm": {
+   "operator": "Egypt",
+   "family": "eaf_m2kbm",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "eaf_m2kem": {
+   "operator": "Egypt",
+   "family": "eaf_m2kem",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "fap_m2kdp": {
+   "operator": "Peru",
+   "family": "fap_m2kdp",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "fap_m2kp": {
+   "operator": "Peru",
+   "family": "fap_m2kp",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "fr_super_etendard": {
+   "operator": "France",
+   "family": "fr_super_etendard",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "gre_m2k-5_bg": {
+   "operator": "Greece",
+   "family": "gre_m2k-5_bg",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "gre_m2k-5_mk2": {
+   "operator": "Greece",
+   "family": "gre_m2k-5_mk2",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "gre_m2k-5_mk2_late": {
+   "operator": "Greece",
+   "family": "gre_m2k-5_mk2_late",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "gre_m2kbg": {
+   "operator": "Greece",
+   "family": "gre_m2kbg",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "gre_m2keg": {
+   "operator": "Greece",
+   "family": "gre_m2keg",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "iaf_m2kh": {
+   "operator": "India",
+   "family": "iaf_m2kh",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "iaf_m2ki": {
+   "operator": "India",
+   "family": "iaf_m2ki",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "iaf_m2kth": {
+   "operator": "India",
+   "family": "iaf_m2kth",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "iaf_m2kti": {
+   "operator": "India",
+   "family": "iaf_m2kti",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "qeaf_m2k-5dda": {
+   "operator": "Qatar",
+   "family": "qeaf_m2k-5dda",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "qeaf_m2k-5dda_late": {
+   "operator": "Qatar",
+   "family": "qeaf_m2k-5dda_late",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "qeaf_m2k-5eda": {
+   "operator": "Qatar",
+   "family": "qeaf_m2k-5eda",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "qeaf_m2k-5eda_late": {
+   "operator": "Qatar",
+   "family": "qeaf_m2k-5eda_late",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "uae_m2k-9": {
+   "operator": "United Arab Emirates",
+   "family": "uae_m2k-9",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "uae_m2k-9_dad": {
+   "operator": "United Arab Emirates",
+   "family": "uae_m2k-9_dad",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "uae_m2k_dad": {
+   "operator": "United Arab Emirates",
+   "family": "uae_m2k_dad",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    }
+   }
+  },
+  "uae_m2k_ead": {
+   "operator": "United Arab Emirates",
+   "family": "uae_m2k_ead",
+   "sources": [
+    "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+    "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+    "https://www.dstorm.eu/pages/loadout/miragef1.html"
+   ],
+   "pylons": {
+    "W1S5": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S3": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
+    },
+    "W1S4": {
+     "single": "direct",
+     "racks": [
+      "FR_AUF2",
+      "FR_CLB4"
+     ],
+     "max_kg": null,
+     "max_kg_source": null,
+     "notes": "2026-12-28 offer list (rows fr_sa 68): CLB 4 and AUF-1 / AUF-2, centreline and inner wing. ASSUMED: same airframe as a sourced carrier.",
+     "sources": [
+      "http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm",
+      "https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html",
+      "https://www.dstorm.eu/pages/loadout/miragef1.html"
+     ],
+     "status": "assumed",
+     "basis": "documented"
     }
    }
   }
@@ -11280,6 +13017,26 @@
      "no Chilean source; user decision 2026-12-05: keep"
     ],
     "sources": []
+   },
+   "CH_F16_TER": {
+    "status": "assumed",
+    "evidence": [
+     "no Chilean source; Chile's F-16 MLUs are ex-Dutch and the Dutch F-16s had the TER-9A; Brikan 2026-12-23: both F-16s, marked as assumed"
+    ],
+    "sources": [
+     "https://marsethistoria.nl/onewebmedia/Publicaties/DE%20BEWAPENING%20VAN%20DE%20VLIEGTUIGEN%20VAN%20DE%20KONINKLIJKE%20LUCHTMACHT%20mei%202025.pdf"
+    ]
+   }
+  },
+  "United Kingdom": {
+   "GB_ML_TWIN": {
+    "status": "sourced",
+    "evidence": [
+     "photo of Harrier GR.1 XV742 with two 1,000 lb bombs on each inner pylon"
+    ],
+    "sources": [
+     "https://aviadejavu.ru/Site/Crafts/Craft20187.htm"
+    ]
    }
   }
  }

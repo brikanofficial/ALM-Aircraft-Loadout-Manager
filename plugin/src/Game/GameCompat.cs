@@ -37,6 +37,9 @@ namespace Alm
         /// methods PylonTankFuel patches besides DropFueltanks. Build 261116 drops tanks as stores and has none of it.
         public static readonly bool DropTanks = HasDropTanks();
 
+        /// WeaponSystemHardpoint.Rearm (beta): rounds hung again on deck. Build 261116 has none, so its pods need no second look.
+        public static readonly bool Rearms = HasMethod(typeof(WeaponSystemHardpoint), "Rearm");
+
         static bool HasDropTanks()
         {
             var buddy = typeof(ObjectBase).Assembly.GetType("SeaPower.BuddyRefueling", false);   // the game's own assembly

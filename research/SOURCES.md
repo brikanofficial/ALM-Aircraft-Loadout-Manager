@@ -1,6 +1,6 @@
 # Sources
 
-ALM's research and models cite 3208 web addresses on 866 sites. [SOURCES.tsv](SOURCES.tsv) lists every one with the files that
+ALM's research and models cite 3225 web addresses on 870 sites. [SOURCES.tsv](SOURCES.tsv) lists every one with the files that
 cite it.
 
 The pages, photos and documents behind these links belong to their authors, so they are linked here and not copied. Copies
@@ -48,7 +48,7 @@ Aircraft pages of AviationsMilitaires.net, read for weapon and service data (plu
 | aviationsmilitaires.net | 238 |
 | globalsecurity.org | 73 |
 | airwar.ru | 72 |
-| man.fas.org | 48 |
+| man.fas.org | 50 |
 | designation-systems.net | 46 |
 | ru.wikipedia.org | 45 |
 | forecastinternational.com | 37 |
@@ -56,7 +56,7 @@ Aircraft pages of AviationsMilitaires.net, read for weapon and service data (plu
 | example.org | 32 |
 | ruslet.webnode.cz | 29 |
 | navy.mil | 28 |
-| history.navy.mil | 24 |
+| history.navy.mil | 25 |
 | defensa.com | 23 |
 | theaviationist.com | 23 |
 | militaryperiscope.com | 21 |

@@ -48,6 +48,7 @@ namespace Alm.Tests
             Assert.Equal("a-244~1976", st.FamilyFor("a-244~1970", "it_a-244s_air").Family);     // saved with the old year
             Assert.Equal("a-244~1976", st.FamilyFor("a-244", "IT_A-244S_AIR").Family);          // or with none
             Assert.Null(st.FamilyFor("a-244~1970", "usn_mk46_air"));                            // a version it does not list: no guess
+            Assert.Equal("a-244~1976", st.FamilyFor("it_a-244s_air", "it_a-244s_air").Family);  // 2.0.8: a family once named after its store
             Assert.Null(st.FamilyFor("mk-46", "it_a-244s_air"));                                // another family
             var r = Picking.Resolve(sh, st, "@a-244~1970|it_a-244s_air|1", 1990);
             Assert.True(r.Carries); Assert.Null(r.Why); Assert.Equal("a-244~1976", r.Fam.Family);

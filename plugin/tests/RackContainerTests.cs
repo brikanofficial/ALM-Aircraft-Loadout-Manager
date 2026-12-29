@@ -22,6 +22,27 @@ namespace Alm.Tests
         static string Payload => TestEnv.Get(TestEnv.Payload);
         static bool HavePayload => Payload.Length > 0 && Directory.Exists(Path.Combine(Payload, "stations"));
 
+        /// FORMAT.md 3zb: the places measured for a store reach the game (until 2026-12-25 the rack file's own were written instead)
+        [Fact] public void A_placed_rack_writes_the_sheets_places_and_has_a_name_of_its_own()
+        {
+            ContainerSpec Rack(double y, bool placed) => new ContainerSpec
+            {
+                Base = "alm_rk_x", Round = "bomb", Placed = placed, Attachments = { 2 },
+                UnitPositions = { new[] { 0.0015923, y, -0.0153943 } }, UnitRotations = { new[] { 0.0, 0, 45 } },
+            };
+            var file = Rack(-0.003, false); var own = Rack(-0.003, true);
+            Assert.Equal("1,2,3", file.PositionText(0, "1,2,3"));
+            Assert.Equal("0.001592,-0.003,-0.015394", file.PositionText(0, ""));      // a file without places (ALM's J-11 pylons)
+            Assert.Equal("0.001592,-0.003,-0.015394", own.PositionText(0, "1,2,3"));
+            Assert.Equal("0,0,45", own.RotationText(0, "0,0,0"));
+            Assert.Equal("0,0,0", own.PositionText(1, ""));
+            Assert.Equal(Picking.ContainerName("alm_rk_x", new[] { 2 }, "bomb"), file.MakeName());
+            Assert.StartsWith(file.MakeName() + "_p", own.MakeName());
+            Assert.Equal(own.MakeName(), Rack(-0.003, true).MakeName());
+            Assert.NotEqual(own.MakeName(), Rack(-0.004, true).MakeName());
+            Assert.True(PylonTanks.IsAlmRack(own.MakeName().Replace("alm_rk_x", "alm_rk_rpk")));
+        }
+
         [Fact] public void Container_names_stay_unique_with_ten_or_more_attachments()
         {
             Assert.Equal("alm3_usn_ter_mk82_3_a13_usn_mk-82", Picking.ContainerName("usn_ter_mk82_3", new[] { 1, 3 }, "usn_mk-82"));   // attachments 1-9: the digits run together
@@ -93,7 +114,9 @@ namespace Alm.Tests
                 {
                     Assert.NotNull(r.Container);
                     Assert.Equal(e.Container, r.Container.Base);
-                    Assert.Equal(Picking.ContainerName(e.Container, e.Attachments, version), r.Value.Split('|')[0]);
+                    string plain = Picking.ContainerName(e.Container, e.Attachments, version);
+                    if (e.Placed) Assert.StartsWith(plain + "_p", r.Value.Split('|')[0]);   // FORMAT.md 3zb
+                    else Assert.Equal(plain, r.Value.Split('|')[0]);
                     Assert.Equal(e.Attachments, r.Container.Attachments);
                     sub++;
                 }

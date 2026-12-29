@@ -276,6 +276,8 @@ spa_sh-3dv1	W1S1	usn_mk46_mod5_air	usn_mk46_5_air
 spa_sh-3dv1	W1S2	usn_mk46_mod5_air	usn_mk46_5_air
 spa_sh-60b	W1S1	usn_mk46_mod5_air	usn_mk46_5_air
 spa_sh-60b	W1S2	usn_mk46_mod5_air	usn_mk46_5_air
+tur_ab212	W1S1	usn_mk46_mod5_air	usn_mk46_5_air
+tur_ab212	W1S2	usn_mk46_mod5_air	usn_mk46_5_air
 spa_sh-60b_block1	W1S1	usn_mk46_mod5_air	usn_mk46_5_air
 spa_sh-60b_block1	W1S2	usn_mk46_mod5_air	usn_mk46_5_air
 spa_sh-60bv1	W1S1	usn_mk46_mod5_air	usn_mk46_5_air
@@ -316,6 +318,8 @@ usn_sh-60b	W1S1	usn_mk46_mod5_air	usn_mk46_5_air
 usn_sh-60b	W1S2	usn_mk46_mod5_air	usn_mk46_5_air
 usn_sh-60b_late	W1S8	usn_mk46_mod5_air	usn_mk46_5_air
 usn_sh-60b_late	W1S7	usn_mk46_mod5_air	usn_mk46_5_air
+usn_sh-60b_y2k	W1S8	usn_mk46_mod5_air	usn_mk46_5_air
+usn_sh-60b_y2k	W1S7	usn_mk46_mod5_air	usn_mk46_5_air
 usn_sh-60f	W1S1	usn_mk46_mod5_air	usn_mk46_5_air
 usn_sh-60f	W1S2	usn_mk46_mod5_air	usn_mk46_5_air
 usn_v-19a	W1S1	usn_mk46_mod5_air	usn_mk46_5_air

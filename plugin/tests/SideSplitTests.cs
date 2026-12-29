@@ -105,10 +105,11 @@ namespace Alm.Tests
                 else def = Def(s, "Strike", ("W1S13", op("W1S13", "1.24:usn_mk-82")), ("W1S26", op("W1S26", "usn_mk-82")),
                                ("W1S4", op("W1S4", "1.4:usn_aim-9")));
                 var plan = Plan.Build(s, def, 2005);
-                Assert.Equal(new[] { "L" }, plan.SplitShown["Ter2"]);
+                // 2026-12-21 (FORMAT.md 3p): the two Mk 82 hang on the base game TER, so the mod's outer rack shows on neither wing
+                Assert.True(!plan.SplitShown.ContainsKey("Ter2") || plan.SplitShown["Ter2"].Count == 0);
                 Assert.Equal(new[] { "R" }, plan.SplitShown["Rail2"]);
-                Assert.Empty(plan.SplitShown["Ter"]);
-                Assert.DoesNotContain("Ter2", plan.Hide);                            // the game shows the part; the plugin shows one half
+                Assert.True(!plan.SplitShown.ContainsKey("Ter") || plan.SplitShown["Ter"].Count == 0);
+                Assert.Contains("Ter2", plan.Hide);
                 Assert.Contains("Ter", plan.Hide);
                 // a stock loadout unchanged: left alone (looks like stock)
                 var e = new Editor(s) { Year = 2005 };

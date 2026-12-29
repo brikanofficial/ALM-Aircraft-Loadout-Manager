@@ -232,7 +232,7 @@ Result (this build): 465 families, 66 with more than one version; largest AIM-9 
 | `designation` | the designation key, `""` for a family without one |
 | `type` | `[General] Type` of its stores |
 | `tables` | up to 12 `aircraft:DateBased_Key` that joined members (informative) |
-| `versions` | `[{store, label, type, year, year_source, unit_mass_kg, icon, layer}]`, every version any station of this aircraft offers, oldest first |
+| `versions` | `[{store, label, type, year, year_source, unit_mass_kg, icon, layer, beam}]`, every version any station of this aircraft offers, oldest first; `beam: true` only on a laser-guided air-to-air missile (Starstreak; ALM's type "BR AAM") |
 | `category` | revision 7: the chip of the internal-stores pop-up: `Torpedo`, `Depth charge`, `Bomb`, `Guided` (a bomb with `[Guidance] GuidanceType` > 0), `Cluster` (warhead type 4, a `[Submunition]` section, or a cluster name: Rockeye, CBU, BL755, RBK, BK90, KB44, MW-1, BME-330), `Missile`, `Rocket` (also a container whose rounds are rockets), `Sonobuoy`, `Paratrooper`, `Supply`, `Fuel tank`, `Pod`; the most common category of the family's versions (newest wins a tie) |
 
 `versions[]`: `store` ammunition file name; `label` the file name without its prefix in capitals (`AIM-7E2`), for lists - prefer the game's display name when the plugin has it; `year` / `year_source` the version's own year by the IOC rules of section 3 (base-game dates win; 0 = always available); `unit_mass_kg` the mass of ONE store (a container: with its rounds); `icon` as in section 3; `layer` the layer that owns the file.
@@ -405,7 +405,7 @@ TASK_370b adds, only where they apply (absent = as before):
 
 | field | meaning |
 |---|---|
-| `container_place` | [x, y, z] game units, station axes, relative to the game station's point: where the container hangs. The generator raises (or lowers) the rack along the station's up axis until its top contact face meets the visible pylon / fuselage (`counts.Solver.alm_lift`: height-field match, then a nearest-sample check; 4 mm left). The plugin writes it as a one-position group of its own (`<loadout>_G<k>_<j>Positions`, rotation 0) and loads `<container>\|<that group>`: the game places a container at station point + Euler(station rotation) x group position, its rounds ride on its attachments. The single-store fallback (in-memory racks off) stays at the station point. |
+| `container_place` | [x, y, z] game units, station axes, relative to the game station's point: where the container hangs. The generator raises (or lowers) the rack along the station's up axis until its top contact face meets the visible pylon / fuselage (`counts.Solver.alm_lift`: height-field match, then a nearest-sample check; 4 mm left). The plugin writes it as a one-position group of its own (`<loadout>_G<k>_<j>Positions`, rotation 0) and loads `<container>\|<that group>`: the game places a container at station point + Euler(station rotation) x group position, its rounds ride on its attachments. The single-store fallback (in-memory racks off) stays at the station point. 2026-12-23: where the airframe's model is in no installed mod, research `rack_place` {rack id: {position, from}} of the pylon entry gives it (Chile's F-16s, from the mod's own rack part). |
 | `parts_hide` | optional parts the entry's `parts_option` stock option would show that the ALM rack replaces (the model's own MER / TER / BRU-55 / launcher, another station's pod): parts that do not come within 0.10 m of the airframe the station has without a pick, or lie more than 0.6 m from the station point; parts named "pyl..." always stay. The plugin hides them while this entry is picked unless another station's pick shows them on its own; split parts are never listed. Plugin 3.7.2 (TASK_372b): "on its own" = a pick that does not list the part in its own `parts_hide` (Plan.NeededByOthers) - two ALM racks that replace one carriage (B-52D I-beam halves W2S1 + W2S2, EF-18B outer BRU-55 W1S1 + W1S3) leave it hidden. |
 | `rack_fuel_kg` | fuel the rack itself carries (RPK-10: 390 kg). `rack_mass_kg` is the empty rack. The plugin counts it as fuel (filled with the loadout's fuel percentage); in game the container's [General] Fuel adds to the aircraft's loadout fuel and the plugin keeps it when fuel tanks are dropped (plugin Core/PylonTanks.cs). |
 
@@ -417,14 +417,12 @@ the ALM rack too (J-16 / J-15T / SH-5 x6 on the Chinese MER).
 
 ## 3h. TASK_371 (ALM 3.7.1): mass overrides, shared stations, same-rack and ground checks (revision unchanged; optional fields)
 
-- **Mass override** (`research/mass_overrides.csv`: aircraft_file, layer, game_empty_kg, game_max_fuel_kg, empty_kg, max_fuel_kg,
-  source_url, confidence, note; `alm2/build.py` `apply_mass_override`): where another mod's aircraft file holds an implausible
-  mass (Italian Navy mod `mm_s-2f_tracker`: EmptyMass 18,234 kg / MaxFuel 5,700 kg - an S-2F is 8,308 kg empty with 520 US gal),
-  the sheet's `mass.empty_kg` / `max_fuel_kg` carry the researched figures - the plugin's takeoff weight uses them - and the game's
-  own values move to the extra fields `mass.game_empty_kg` / `game_max_fuel_kg` with `mass.override` {source, confidence, note};
-  note `mass_override`. The row applies only to the named layer and only while the file still holds the recorded values (a fixed
-  file ends it by itself, note `mass_override_skipped`). The game's flight model keeps the file's values. Older plugins: same
-  fields read, no change needed.
+- **Aircraft weights** (`additions/aircraft_weights/<aircraft>.ini`, 2.0.3; 2.0.8 for `mm_s-2f_tracker`): where another mod's
+  aircraft file holds an implausible `EmptyMass` / `MaxFuel`, ALM ships a small `#!extend aircraft/<aircraft>.ini` file with the
+  researched figures and their sources. The game reads it before the aircraft file, so its flight model, fuel and ALM's takeoff
+  weight all use the same values, and the mod's own file stays as it is. The scan reads the additions as a layer: `mass.empty_kg` /
+  `max_fuel_kg` are the game's values and need no extra field. Up to 2.0.7 `research/mass_overrides.csv` corrected only what ALM
+  showed (`mass.game_empty_kg`, `mass.override`, note `mass_override`); that list, its fields and its notes are gone.
 - **Shared stations** (`research/shared_stations.json`, `build.apply_shared_stations`): game stations that are ONE real station
   carry one load. Between their stock options: conflict rows of kind `shared_station` (enforced; section 4 - `Blocks` holds for
   any kind but `clearance`); every offered count entry of one lists every pick of the other in its `clears` (stock options by
@@ -711,6 +709,7 @@ Each pair is listed once (a before b in station order). Options of one station e
   * stock option x stock option: a `conflicts` row, kind `overlap` (kind `part` with `part` / `island` "" for a sub-model another position's option shows, when no overlap row exists for the pair), `distance_m` / `depth_m` 0.0, `enforce` true; `in_stock` = the stock loadouts that carry both (then `enforce` false, override `a stock loadout carries both`);
   * a count entry whose `source` is not `stock` (derived arrangements, bay subsets): its `clears` - `{station, option}` for a stock option of the other position, `{station, family, count}` for another such entry (both ways);
   * `layout.fix_blocking` (revision 10) then treats them like the wing relations: dropped / unenforced where a stock loadout (or its mirror image) carries both picks at game-station level, missing mirror relations added (`blocking`).
+- **Blocked rows (2026-12-28, `overrides.json` kind `bay_block`).** The other way round: `{aircraft, kind: "bay_block", a, a_option, b, b_option, reason, reviewed}` keeps two picks of a bay apart that the measurement leaves together, because ALM's own version of one of them is larger than the mod's store that was measured. bays.apply_blocks writes an enforced `conflicts` row and a `clears` entry on both counts; layout.fix_blocking adds the mirror side.
 - **Lifted rows (TASK_352 step 0, `overrides.json` kind `bay_conflict`).** A person may lift a bay clash row: `{aircraft, kind: "bay_conflict", a, a_option, b, b_option, reason, reviewed}` (sheet station ids and option ids, either order). `build` writes that row with `enforce` false and the reason in `override` (`bays.apply_lifts`); `layout.fix_blocking` never adds it back as the mirror of an enforced row on the other side. Current entries (user, 2026-12-05, bomb bay clash review `review/bays`, every one "user: lifted in the bomb bay clash review, 2026-12-05"): plan_j-35 G5 (front LS-6 250 x middle PL-15, 4 rows), rcaf_cp-140_late C3 (M117 x GBU-16 neighbors, 6 rows), wp_su-27km S2 (AA-13 x AS-12 four abreast, 4 rows), usn_f-35c F3 (B4 AIM-120 x B6 GBU-31, 1 row), usn_p-8a / raaf_p8 P1 (Mk 54 x HAAWC, 2 rows each).
 - **Stack columns** (section 13): two levels of one column load together by the column rule. A clash between two levels is written like any other relation; in the current sheets every enforced one is between two DIFFERENT families (which the column rule already never combines); no family clashes with itself across the levels of a column.
 - **Result (current build).** 22 of the 58 sheets get relations: 549 rows (322 enforced, 227 stock-carried and unenforced, 1 of kind `part`) and 209 count-entry clears; 36 sheets have none (P-3 family, EP-140B, A400M, S-2 / S-3, Nimrod, P-2H, V-19A, F-35A / B, B-52D, PS-1, P-42). `plan_j-35`: 32 enforced rows, every one of them a missile / bomb pair of one bay half (B10 PL-15 vs B3 LS-6 250, B4 LS-6 250 vs every store of B8 except its stock LS-6 250, the left half the same with the mirror-completed B1 / B2) - each half carries missiles OR bombs, as the mod intends; no stock loadout is affected. Others: CP-140 early / late (42 / 122 enforced: the mod's depth-charge stations pass through the column stores), Su-27KM (34), F-35C / Blk 4 (17 / 18 + clears), rok_f35a, Ka-25, CP-107 family (4 each), P-8A / RAAF P-8 (2), Y-8FQ / Y-9FQ (2), B-52G (3 + 121 clears: Mk 84 fore / aft vs the M117 rack in the middle); all-stock (unenforced) relations only: BR1150, Ka-29, Su-47K.
@@ -755,7 +754,7 @@ Every optional sub-model (every part any stock loadout hides) has one rule. A cu
 
 **Carrier choice** (TASK_350, floating sweep): among the parts a store touches equally well (within 5 cm, the same stock evidence), a part that is NOT the own model of a rack the option does not use comes first (part names compared with `-` read as `_`: `BRU_55_Right` is the model of group `BRU-55`). F/A-18D: the AIM-9 on composite station 1.12 is 1 mm from `BRU_55_Right` and 3 mm from the composite rack `pyl_aa_2_r`; it now shows the rack, not the BRU-55 (only this sheet changed over the 433).
 
-**Part-rule overrides** (TASK_350): an `overrides.json` entry of kind `part_rule` `{aircraft, kind, part, stations, store, reason, reviewed}` removes stock evidence a person declared false: the options of `stations` ([] = any) whose stores include `store` ("" = any) do not show `part` (a store that would then float still gets its carrier from the sweep). Current entries: usmc_av-8b+ / mm_av-8b_plus `Ter2` vs the outer 230 gal tanks W1S13 / W1S14 (they hang on the fixed mid pylon; the only evidence was `Ferry`, which hides no TER at all).
+**Part-rule overrides** (TASK_350): an `overrides.json` entry of kind `part_rule` `{aircraft, kind, part, stations, store, reason, reviewed}` removes stock evidence a person declared false: the options of `stations` ([] = any) whose stores include `store` ("" = any) do not show `part` (a store that would then float still gets its carrier from the sweep). With `hides` true the options no longer hide `part` instead (2026-12-24, usn_mh-60s `cabin_doors_closed`). Current entries: usmc_av-8b+ / mm_av-8b_plus `Ter2` vs the outer 230 gal tanks W1S13 / W1S14 (they hang on the fixed mid pylon; the only evidence was `Ferry`, which hides no TER at all).
 
 **Evaluation** (the generator validates the rules with exactly this; picks = station id -> picked option, Empty stations absent):
 1. any `shown_when` condition holds -> **visible** (a store that hangs on the part always wins);
@@ -910,7 +909,6 @@ Meshes are loaded as the game loads them (prefab part by name, ini transform), s
 | `orphan_loadout_section` | loadout sections whose loadout is not in `AvailableLoadouts` (not offered by the game, ignored) |
 | `loadout_section_beyond_systems` | loadout section for a weapon system number above `NumberOfWeaponSystems` |
 | `empty_mass_not_given` | the aircraft file has no `EmptyMass` (`mass.empty_given` false): the game uses 8669 kg (aircraft) / 1000 kg (helicopters); the detail says when a researched takeoff limit exists that cannot be checked. None in the current build. |
-| `mass_override` / `mass_override_skipped` | TASK_371 (section 3h): the takeoff weight uses researched empty mass / internal fuel instead of the aircraft file's (another mod's implausible figures); skipped = the file no longer holds the recorded values. |
 | `shared_stations` | TASK_371 (section 3h): n pairs of game stations are one real station each - one load per pair. |
 | `alias_counts_dropped` | TASK_371 (section 3h): counts of a clearance-dated alias family that the plain family of the station already offers were dropped (or the alias was not published). |
 | `parts_geometry_stale` | `build/parts/<aircraft>.json` was measured for other stations / stores; the part rules used stock evidence only until `python3 -m alm2 parts` runs again |
@@ -991,6 +989,8 @@ The game stops loading a weapon system at a station value whose ammunition file 
 - `python3 -m alm2 substitutes` (also at the end of `scan`) writes `build/scan/substitutes.json` (every missing plain reference: aircraft, loadout, station; the substitute or the reason) and adds the substitutes' store records to `stores.json`; `families.build_families` counts the substitutes as carried stores.
 
 Current result (36 missing files referenced by 16 aircraft, 6 resolved): `gre_mk_54` -> `usn_mk54_air` (Main Pack; gre_ab212 ASW, gre_hu_16b ASWKiller), `rn_as11` -> `fr_as11` (base; fr_sa-319 CAS), `usa_lau-3a` -> `usn_lau-3a` (base; raac_ah_mk_1), `br_mk_11` -> `rn_dc_mk11` (base; rok_mk99 / _a ASWBomb), `ods_aim-9m` -> `usn_aim-9m` (base; usaf_f-16c_blk40, which gets its first sheet), `usn_agm-88` -> `usn_agm-88a` (base; never reached: rok_kf16's SEAD systems stop at an unresolved file before it). Not resolved: AIM-120D, Python 5, YJ-91, AGM-154 / -158, GBU-31 / -32 / -39 / -53 / -54, LAU-7 / -34 / -117 launchers (none in either pool), F-16 / J-8 fuel tanks, Litening / Sniper / Shehab / ALQ pods, `fr_sonoflash`, the ODS TER (types never substituted / no designation).
+
+2026-12-28 (Brikan's card): `CHOSEN` adds stand-ins the rules above do not find: usaf_aim-120d -> usn_aim-120d (US Naval Aviation), plaaf_yj-91 -> plaaf_yj-91_l113, pla_800l_ft_icm -> plaaf_800l_fueltank, pla_1400l_ft_icm -> plaaf_1400l_fueltank (PLAAF pack). Stock loadouts stay as they are.
 
 The plugin (3.4.11+, Core `Rules.Installed`, set to the game's own lookup `Utils.openIniFile("/ammunition", ...)`) does not offer a version whose file the running game does not have: `Picking.VersionReason` / `Resolve` / `Editor.Unavailable` give "not installed", the close-up's version list and the internal stores window's Add list leave it out.
 
@@ -3542,3 +3542,482 @@ A stock option never asks it ("we do not touch the stock loadouts"): every prema
 Sheet field `reference`: what was applied on the aircraft: `added`, `removed`, `nation_years` (station rows), `families_dropped`
 [{station, family}], `stock_kept` (removal rows left alone because a stock loadout carries the store), `skipped` [{station,
 family, store, why}]. `ALM2_REFERENCE=none` builds without the research; `ALM2_REFERENCE=<folder>` reads another folder.
+
+## 3p. The base game TER in place of a mod's position-modelled TER (2.0.8, `alm2/data/game_ter.json`, `alm2/racks.py`)
+
+Brikan 2026-12-21 (AV-8B+: "the lugs always face the hardpoint", "replace with a ALM TER rack"). The AV-8B+ of the
+US Naval Aviation and Italian Navy mods model their TER as one game station per position (section 3d), with the three
+positions written upright and almost beside the rack: the shoulder bombs' lugs point straight up, and the bottom bomb's
+fins sit 3 mm from theirs. ALM has no TER model of its own; its US TER is the base game's (`usn_ter`, containers
+`usn_ter_mk82_3` / `_mk83_3` / `_gbu12`), whose shoulder attachments are rolled 45 degrees to the rack arms.
+
+On an aircraft `game_ter.json` lists:
+
+- the counts step offers, on the pylon's own game station, 2..3 of every bomb family on the base game TER container
+  (`source` `base_container`, `mount` `container`, bottom + outboard shoulder for two), raised to the pylon with
+  `container_place` (the lift of 3g) and with `parts_option` "" (no stock option's part rules: the pylon alone); the
+  mod's positions stay the last candidate;
+- `racks.merge` keeps that entry where it is offered (a count a stock loadout uses also when it is over the researched
+  weight limit: note `stock_over_max_kg`), names the stock position options in `stock_options` so presets still
+  resolve to it, gives the mirrored side the lift of its source side, and writes `parts_hide` = the mod's rack part(s)
+  of that pylon; a count the base TER cannot place keeps the position entry of 3d;
+- the part conditions of a position no longer become `{rack: TER}` but one condition per family's position option
+  (`parts_option` of the entries that still hang on the positions): the mod's rack shows only with those;
+- `parts_check.presets_reproduced` is counted again after the merge and `parts_check.game_ter` is true: read through
+  ALM, a stock loadout's bomb counts hang on the base game TER, so fewer stock hide lists come out, by design.
+
+Plugin: `Plan.HideList` honors `parts_hide` also for a loadout whose picks equal a stock loadout's (else that copy
+would show the mod's rack and the base game TER together). The mods' loadout files are not changed; a stock loadout the
+game loads without ALM looks as the mod draws it. Counts signature element: `racks.game_ter_element`.
+
+### 3p addition (2026-12-22): ALM's own TER model in the base game TER's place (`game_ter.json` `alm_rack`, `racks.json` `lock_points_mm`)
+
+Brikan 2026-12-22 (card "The two AV-8B+ first"): on the aircraft `alm_rack` names, the container of 3p is ALM's own rack
+(`alm_rk_ter9a`, the TER-9/A model, research rack id `US_TER9A` that no aircraft's research names) instead of a base game TER
+container: `source` `alm_rack`, `rack` "TER", `rack_id`, attachments bottom + outboard shoulder for two. Everything else
+of 3p holds (lift to the pylon, `parts_option` "", `parts_hide`, stock options, mirrored side).
+
+- **Hook points** (`counts_candidates.hook_points`): a rack whose `racks.json` entry gives `lock_points_mm` (the middle of
+  each station's two hooks, rack frame, mm) hangs every store with the top of its lugs at that point. The store's axis is
+  the lock point moved along the station's own direction (its roll: (sin r, -cos r)) by the height of the store's top
+  near its lugs (|z| < 0.3 m, |x| < 0.06 m); a store model without lugs counts its body radius + 25 mm. Written as
+  `unit_positions` (the family default's) and `unit_positions_by_store` (3j) where the versions differ. The ini's own
+  AttachmentPosition lines are the Mk 82 values and serve only a plugin older than 3.7.3.
+- **BRU-42/A on the AV-8B family** (2026-12-22, Brikan: "AV-8 series used the BRU-42/A bomb rack"): `alm_rack` names `alm_rk_bru42a` for
+  both AV-8B+ of 3p. The Spanish AV-8B and AV-8B+ get it through their research entries (rack id `US_BRU42A`, `alm_sources`): an ALM
+  TER whose entry has `lock_points_mm` is filled like the base game TER (bottom + outboard shoulder for two), hung at the hook
+  points and raised to the pylon (`_alm_fit`); `stock_counts_on_rack` lists the AV-8B+, whose mod rack is then hidden.
+- **Signature**: the rack's hook points and mesh hash are part of the counts signature, so a corrected rack re-counts its aircraft.
+- **No fall back on the mod's rack**: a count of 2 or 3 the replacing TER cannot hold (GBU-16: its wings meet the rack) is
+  not offered (`geometry.status` `rack-overlap`), unless a stock loadout carries that count on the mod's positions.
+
+## 3q. The lighter MBD3-U6-68: placement by body radius, preferred locks, one bomb per row (2.0.8, 2026-12-23, `payload/racks.json`)
+
+Brikan 2026-12-23 (card "Good, hand it to the builder"): `models/racks/mbd3_u6_68/v1-optimized` replaces the old rack model. Optional fields
+of a `racks.json` entry, all read by the generator only:
+
+- `lock_points_mm` now also places the stores of a rack whose `kind` is not `TER`; the lock choice stays `almracks.order`.
+- `body_gap_mm` (34.6): the store's axis lies its body radius near the lugs + this gap from the lock point, along the station's roll
+  (the pads hold the body), in place of the hook height of section 3p.
+- `preferred_locks` `{"3": [1, 4, 6]}`: the lock set tried first for that count.
+- `one_per_row` `{stores, rows}`: the named stores never hang twice in one row of locks (`almracks.row_clash`, status `rack-overlap`).
+  FAB-250M-62: a Russian textbook gives it locks 1, 4 and 6 only. **Assumption:** which lock has which number (1 left front, 2 left rear,
+  3 right front, 4 right rear, 5 bottom front, 6 bottom rear).
+
+The J-11 containers `alm_rk_j11*_pyl_mbd3` are one mesh of ALM's pylon and this rack, written by `tools/combine_pylon_mbd3.py`; run it again
+after a change of either model. `alm_rk_cn_mer6` keeps its own model.
+
+`alm_rk_cn_mer6` (2026-12-24, `models/racks/cn_six_bomb_rack/v8-optimized`, mesh `cn_six.obj`): `lock_points_mm` = the top line of a 299 mm
+bomb, `body_gap_mm` 0. `fore_aft_mm` {store: mm, + = forward}: for a store mesh whose pivot is not at the middle of its lugs;
+`pla_type-3-250` -127, so its nose is where the photos show it (1,927 mm before the rack's middle). Photos show the rack on the JH-7 / JH-7A
+only; `measure_below_m` 0.005 lets its plugs and cables reach up into the pylon. On the H-6 bombers, J-16, J-15T and SH-5 it is assumed; the J-8B keeps the
+mod's rack, because ALM's touches the aircraft there. Its mass is assumed too (no figure was found).
+
+BRU-33A/A (2026-12-23, `models/racks/bru33a/v3-optimized`): `alm_rk_bru33` uses the same fields, `body_gap_mm` 0 (lock point = top of the bomb).
+`check.pair_distance` tests up to `PAIR_POINTS` evenly spaced near points instead of 200 random ones, so a result no longer depends on
+what was tested before it.
+
+## 3r. ALM's model of a mod's own rack; one weapon with an upper and a lower mesh (2.0.8, 2026-12-23, `payload/racks.json`, plugin)
+
+Brikan 2026-12-23 (card "Both right, make the lighter versions"): the F-84's HVAR launcher (`alm_rk_f84_hvar`, model
+`f84_hvar_launcher/v3-optimized`) takes the place of the mod's `gre_hvar_rack` (an own rack of section 3m) for loads built in ALM. The
+mod's loadout files are not changed. Optional fields of a `racks.json` entry, read by the generator only:
+
+- `own_rack_of`: the mod's rack container it replaces. The counts step tries it before the stock option and before the mod's rack, only on
+  the stations `station_place` lists; the stock option stays named in `stock_options`, so presets still resolve. Never a rack for another
+  aircraft (`rack_ids` empty; it is in the counts signature only of an aircraft that loads the mod's rack: `almracks.own_rack_element`).
+- `station_place` `{aircraft: {station: [x, y, z]}}` (game units): written as `container_place` instead of a measured lift, because the
+  posts of the model run on into the wing. `embed_mm` says so: the part above the rack's origin is left out of the airframe check.
+- `rounds_touch`: the lower rocket hangs on the upper one, so contact between the rack's own rounds is no `rack-overlap`.
+
+Upper and lower mesh (plugin, `Core/RoundMeshes.cs`, `Game/RoundMeshSwap.cs`): a container names one store for all attachments, so a round
+whose model differs with its place is one weapon with both meshes in one .obj. The round's `[Models]` `ResourcesMesh` is the lower one,
+`AlmUpperMesh` the upper one; the rack's `[Ammunition]` `AlmUpperAttachments` lists the attachments that carry the upper one (renumbered in
+in-memory racks). Set when the game makes the round (loading and rearming), on the hanging and the launch mesh. A round without
+`AlmUpperMesh` is never touched. First weapon: `alm_hvar_m34`
+(`additions/`, model `rockets/hvar_m34/v1-optimized`), a version of `gre_hvar` that takes its place in the lists (`[Prefer]`). Its two
+objects are moved on import so that both hang right on the rack's places, which are for the `gre_hvar` pivot.
+
+## 3s. Single rail and twin rail of one pylon; a missile on another missile's launcher (2.0.8, 2026-12-23)
+
+**`alm2/data/rail_pairs.json`** (F-8C to L, the F-8E(FN)s and the Philippine F-8H): the aircraft file gives one pylon two game stations, the
+single rail (1 / 2) and the inner rail of the Y-rack (3 / 4), whose outer rail is a sheet station of its own (W1S5 / W1S6). The single rail
+and the outer rail exclude each other (conflict kind `part`), so a hand-picked inner missile cleared the outer one, which the mod's own
+loadouts carry together. The count-1 entry is now the single rail's stock option, and its `adapter` (section 3d) is the stock option on the
+twin rail, `when` = the outer rail. An `adapter` that is a stock option has `option`, `stock_options` and `carriage` "pylon"; the editor's
+message says "moved to the twin rail" / "back on the single rail". Entry, station, option and parts always belong to one rail (before, a few
+entries named one rail's option and the other's station).
+
+**Chart row `on_group_of`** `"agm-179"` (AH-1Z `agm-114` rows): a chart missile without stock options hangs on the stock position group of
+that family, counts 1 to the chart's count, each checked like any load. The US Naval Aviation mod now names only the AGM-179 on its M299
+launchers. In the counts signature only of an aircraft whose rows have it.
+
+## 3t. ALM's missile launchers (2.0.8, 2026-12-23)
+
+**`payload/racks.json` `launcher`** on an ALM container: `families` (the family name before `~`), `counts`, `stations` (aircraft -> sheet
+stations), `assumed` (aircraft -> why, where no source names the launcher there) and `place` (the container's place in game units, used
+as it is: for an airframe whose model no installed mod has, Chile's F-16s, and for a launcher that reaches above its own mounting face, the
+2P32M-K-4V). `rack_ids` is empty: research racks and charts never pick it.
+
+| container | carries | counts |
+| --- | --- | --- |
+| `alm_rk_lau88a` LAU-88/A | AGM-65 | 2, 3 |
+| `alm_rk_lau117a` LAU-117/A | AGM-65 | 1 |
+| `alm_rk_lau117a_f16` LAU-117/A, F-16 version | AGM-65 | 1 |
+| `alm_rk_lau7a` LAU-7/A | AIM-9 | 1 |
+| `alm_rk_lau151a` LAU-151/A | AIM-120 (F-35 wing pylons; the missile's place is an estimate) | 1 |
+| `alm_rk_2p32mk4v` 2P32M-K-4V | 9M17P (Mi-24D, Mi-8TV) | 1, 2 |
+| `alm_rk_lavett04` Lavett 04 | RB 04 (AJ 37, AJS 37 W1S2/W1S5; `place` by the pylon's feet, 300 mm behind the mod's missile; mass an estimate) | 1 |
+| `alm_rk_brimstone` AGML III | Brimstone (JAS 39C, 39E) | 1 to 3 |
+| `alm_rk_balk_a_*` Balk A | Sb 47, Sb 61, 100 kg bomb (A 32A), one record per bomb; `place` per station | 1 |
+| `alm_rk_balk_b_*` Balk B | 250, 500, 600 kg bomb (A 32A), one record per bomb; `place` per station | 1 |
+
+On a listed station the counts of `counts` are tried on the launcher first (`source` "alm_rack"), hung like any ALM rack (section 3g). Order
+on the LAU-88/A: bottom rail, outboard, inboard. **Where the launcher does not fit, the count keeps the place it had without it.** The
+entry's `stock_options` still name the stock options of that count, so presets resolve; the game's premade loadouts are not touched. A
+station whose own model already shows a launcher is not listed (it would show twice).
+
+## 3u. ALM's rack in the place of the base game's six-bomb rack (2.0.8, 2026-12-23)
+
+**`payload/racks.json` `stand_in_for`** `"MER"` on `alm_rk_bru41a`: wherever a load built in ALM hung on the base game's `usn_mer` because the
+aircraft's own MER is not modeled, the BRU-41/A is tried first. Another nation's own rack with an ALM model (the H-6 bombers' Chinese
+six-bomb rack, the Dagger's Nafgan) comes before it. An aircraft with a MER in its own model keeps it, and the F-5Es keep the
+MER-5E. `sourced_on` lists the aircraft a source names (the F/A-18A); everywhere else it is assumed.
+
+## 3v. Corrections for ALM racks on single aircraft (2.0.8, 2026-12-23)
+
+**`alm2/data/rack_fixes.json`** `pylon_fwd_m` (2026-12-24): on the four H-6 bombers every ALM rack hangs 0.983 m forward of the station point, where the mod
+hangs its own. `pylon_side_m`: on the Australian and Canadian Hornets the mods' station points lie 11 cm beside the pylon; every
+ALM rack there hangs under the middle of the pylon's lower edge (`container_place` x). `hide_parts`: a rack part of the model that the pick's
+part rules would leave visible inside the ALM rack (iriaf_f-4e outer pylons: its triple rack inside the BRU-41/A; 2026-12-28 usmc_av-8b+ inner pylons: its Maverick rail above the LAU-117/A; usmc_f-35b bay: its empty second BRU-61/A). `mod_rack_parts` (2026-12-24):
+stations with two alternative pylon models (J-16, J-15T W1S7 / W1S8): an ALM rack of the TER / MER family takes the mod's own rack option as
+`parts_option`, with no `source_group`, so only the lower pylon shows, also with another store on the other wing. `braced_rack` (2026-12-24, J-16, J-15T, SH-5):
+the finished entry names a container that shows the Chinese six-bomb rack and the pylon's sway braces in one model, one per pylon width
+(`alm_rk_cn_mer6_079` / `_108` / `_154` / `_206`, meshes and atlas written by `tools/combine_cn_six_braces.py`; run it again after a change of either model).
+All checks up to there run with the plain rack; storecheck reads the finished one. `plain_pylon` (2026-12-24,
+JSOW on the Super Hornets): a store that hangs on the pylon itself; `hide` (written as the entry's `parts_hide`) leaves out the launcher parts the model
+would show inside it, each of which holds its own copy of the pylon, `parts_option` names the stock option that shows the plain pylon and `at_station` hangs the store at that
+option's station point instead of on another store's group. All are part of the listed
+aircraft's counts signature. An airframe without an installed model gets no BRU-41/A stand-in, its place cannot be measured.
+
+## 3w. A pylon with a left and a right model (2.0.8, 2026-12-23)
+
+The A 32A's Rb 04 is one store of the mod, pylon and missile together (`swe_lp_rb04c` / `d`), on both wings. ALM's Balk G has a left and a right
+model, so there are four ALM stores (`additions/ammunition/alm_lp_rb04c_left` ...), versions of the mod's store in `alm_versions.json` with
+`only_at` `{aircraft: [station]}` (left W1S4, right W1S10); `[Prefer]` hides the mod's version from picking, premades keep it. The pylon
+hangs on the mod's own station point: projected into a museum photo, the wing's leading edge and fence fit there and do not fit with the
+pylon moved 1.03 m back. The missile therefore sits 1.03 m further forward than the mod's.
+
+The five Swedish bombs of the A 32A (`alm_250-kg-bomb`, `alm_500-kg-bomb`, `alm_600-kg-bomb`, `alm_sb-m-61`, `alm_sb-m-47`, 2026-12-23) are versions
+of the mod's bombs with ALM's own models, and `[Prefer]` hides the mod's version from picking. Both versions hang on the same Balk record, so
+the mesh in `additions/weapons/alm_bombs` is moved along y (-11 to +54 mm) against the model in `models/bombs`: the bomb then sits against
+the Balk as the model's notes ask. Export those meshes again with that shift when a model changes (the shift is written in each ini).
+The Viggens' `alm_m-71` (2026-12-24) needs no shift: its rack `alm_rk_se_m71` (model `bomblavett_m71`) has `lock_points_mm` and
+`body_gap_mm` 0 (3p), so each version of the bomb touches the release units by its own body radius.
+`judged_by` names the version whose shape decides whether a load fits on that rack: the mod's m/71 is 304 mm wide over its fins, more than the
+284 mm between two bombs, but `[Prefer]` hides it from picking; ALM's is 264 mm wide.
+
+`alm_aim-120a` and `alm_aim-120b` (2026-12-24, one mesh `weapons/alm_missiles/aim_120ab.obj`, two materials) stand for the copies of three mods
+(`usn_` / `usaf_aim-120a`, `usn_` / `spa_aim-120b`). Warhead, guidance and flight are those of the `usn_` copies. From then on an ALM version follows
+its stock stores on every aircraft (`alm2/refdata.py`): the reference data that adds a stock store to a station brings the ALM one along,
+one that takes the last of them off takes it too (sheet `reference` counts neither), and without `nation_years` rows of its own it has the stock store's nations and years. It is also
+offered in the families the loading charts create (`counts_common._with_alm`), which gave the Tu-4KS `alm_ofab-250-270` too.
+Where the store check takes a preferred store off every count of a station and the store under it fits, the plugin offers that one
+(`Editor.GivesWay`): the AIM-120A/B on W1S23 / W1S24 of the Block III Super Hornets, where ALM's fin meets the rail by 12 mm (limit 10).
+`alm_aim-120c-5` (for `usn_aim-120c5` and `spa_aim-120c`) and `alm_aim-120c7` (one mesh `aim_120c.obj`, two materials), `alm_aim-120d` and `alm_aim-120d3` (`aim_120d.obj`) do the same there, as do
+the Hellfires `alm_agm-114b`, `k`, `m`, `r`, `r2` (`agm-114.obj`; the glass dome is a sub-model with its own material) and `alm_agm-114m_spa` (`agm-114_spa.obj`: the same mesh moved to the pivot of the Spanish copy), `alm_agm-114l` (`agm-114l.obj`, no dome) and
+`alm_pl-15` (`pl_15.obj`; `not_on` plan_j-35, whose bays take the round with folding fins). `alm_r-37m` (all fins open), `alm_r-37m_folded` and `alm_r-37`
+(`ResourcesMeshForLaunch` = the round with folded upper tail fins, shown until `ResourcesMeshSwitchTime` 3 s after launch, then `ResourcesMesh`; both meshes in one
+`*_states.obj`; `alm_r-37`, carried in the Su-27KM's bays only, has all four fins folded: `r_37_bay_states.obj`). `alm_kh-35` (for `su_as-20` and `wp_as-20`, wings folded and
+intake covered for 3 s) works the same way in the bays of the Su-27KM and Su-47K (mesh 22 mm higher, up to the roof); `alm_kh-35_low` is the same missile 56 mm lower for pylons, where its hangers would otherwise stand in the rail; `su_kh-35` is the Kh-35U: `alm_kh-35u` (`kh-35u_low.obj`, 61 mm lower) stands for it on the Su-35S. `alm_agm-158a`, `b-2` and `c-3` stand for the mods' JASSM and LRASM (same pivot and hanger height, no shift); `alm_agm-158b`, `c` and `c-1` have no mod store and come in through `data/reference/versions.json`. `alm_python-4_left` and `alm_python-4_right` stand for `is_python4` on the wing tips of `ch_f-5e` (`tools/turn_missile_mesh.py`: turned by 90 degrees and moved 11.5 mm outward, hangers in the rail, because that mod turns the missile twice and its hangers point down), `alm_python-4` (9 mm lower) on its outer pylons; a pick mirrored to the other wing takes the twin with the same id ending in `_left` / `_right` (`Picking.OtherSide`). `alm_agm-154c` and `alm_agm-154c-1` (one mesh `agm_154c_low_states.obj`, wings open 0.5 s after launch) hang 50 mm lower than the mods' JSOW so that the lugs, not the body, meet the pylon. `alm_agm-154a` / `b` (`agm_154a_low_states.obj`) and the Hellfires `alm_agm-114a`, `c`, `f` (own mesh `agm-114f.obj`), `n`, `p`, `k-2`, `k-2a`, `n-5` stand for no mod store: they have no `alm_versions.json` entry and no `[Prefer]` line, and come in only through `data/reference/versions.json` (aircraft, stations, nations, years from the sheet). The F/A-18C(N) and D got the AGM-154 family from a loading chart row (`on_group_of` gbu-24: the bare bomb pylon). `alm_r-77` and `alm_r-77-1` (open fins, `not_on` the Su-27KM and Su-47K) and `alm_r-77_folded`, `alm_r-77-1_folded` (`only_at` those two aircraft's bays,
+open 1 s after launch). `alm_r-77_low`, `alm_r-77_low_folded` and both R-77-1 use meshes lowered by 94.2 mm (`tools/lower_missile_mesh.py`): `su_aa-12` and `su_aa-12_1`
+have their pivot that far above the body axis, `wp_aa-12` has it on the axis. The `*_states.obj` and its texture sheet are written by `tools/combine_missile_states.py`. In `alm2/seating.py` an ALM
+store without a measured height of its own takes that of the stock store it stands for, not the family default's.
+
+## 3x. A rack that takes the place of the mods' own model of it (2.0.8, 2026-12-23)
+
+The BRU-61/A (`alm_rk_bru61a_gbu53`, `_gbu39`, `_gbu39g`: one record per bomb model, so every nose lands in the same place; ALM's own GBU-39, `alm_gbu-39` and with the Swedish year
+`alm_gbu-39_swe`, shares the record of the mod's bomb through `lock_points_mm`, the lug tops; with `keep_round` the mod's bomb keeps the record's places) is a `launcher`
+record (3t, counts 1 to 4) with `as_mod_rack`: it hangs on the game station of the family's stock option, the middle of its four places at
+the middle of the stock load's, and its height is measured against the pylon; in a bay and on the stations of `mod_height` the stock height
+stays (Super Hornets' inner pylons: the model shows the HARM's launcher there and the rack closes against it). `hide_named` hides the
+airframe's own rack parts (Super Hornets `bru-61a_*`). A game station turned upside down (weapon bay of the F-35C and the Korean F-35A)
+would turn the rack too, so these keep the model's own rack. Stock loadouts keep the mods' racks.
+
+## 3y. The Chinese triple bomb rack (2.0.8, 2026-12-24)
+
+`alm_rk_cn_tri_gb250` and `alm_rk_cn_tri_gb3` are `launcher` records (3t) of one model, `j10ce_triple_rack`; one record per bomb because the
+bomb's radius sets its place. No designation is known, so the label is plain. The outer bombs roll 5.95 degrees with the underside outwards.
+`counts_at` ({aircraft: [counts]}) replaces `counts` for one aircraft: the J-10s keep the twin rack for two bombs. `measure_below_m` leaves
+every triangle that reaches higher than this out of the measured mesh: the four steel links stand 85 mm above the pivot, beside or inside the
+pylon, and would otherwise push the rack down. The game draws the whole model. On the J-10s
+`place` puts the rack 24 cm further aft than the station, so the links (1.10 m apart) stand on the mod's short pylon (1.08 m at that height), as on the photos. Stock loadouts keep the mods' racks.
+
+## 3z. Bombs that a mod models lugs down (2.0.8, 2026-12-24)
+
+Some mods model a bomb with its lugs on the underside and turn it over (roll 180) wherever they hang it: `usn_gbu-53`, `plaaf_bbm2`,
+`usn_gbu-75_jdam_lr`. An ALM rack for such a round turns it too (`alm_rk_bru61a_gbu53`: AttachmentRotation 0,0,180, and 12 mm lower than the
+GBU-39 because its lug side is flat). The other way round, a bomb that borrows a place from another store's position group never takes that
+half turn over (`counts_candidates.upright`; F/A-18E middle pylons, GBU-75 place). Test: `tests/test_upside_down_208.py`.
+
+## 3za. A missile on the model's own rails (2.0.8, 2026-12-24)
+
+A chart missile without stock options can take the place of another missile of the station: chart row `on_group_of` (3t) names that family.
+With a position group it hangs on the group's places; without one (Block III Super Hornets, AIM-120 in the place of the AIM-260) at the
+station point, and the parts shown are those of that option, so the launcher is always drawn. On the side rails of a twin launcher
+(LAU-115 with two LAU-127s, stations W1S7 to W1S10 and W1S23 to W1S26) `alm2/data/rail_places.json` gives the place: along the rail, the mount side
+towards the rail's face, the body on it. `tools/rail_places.py` measures it from the model; the mod's own AIM-260 is not moved. The middle
+side rails need the middle pylon too (`overrides.json`, kind `part_rule` with `shows`: the options of those stations show the part). An AIM-120
+is never hung on a bare air-to-ground pylon of these aircraft (W1S15, W1S16).
+
+On the F-35s a single AIM-120 under a wing pylon hangs on ALM's LAU-151/A (`alm_rk_lau151a`, 3t), also where the mod's own loadout shows a bare
+pylon or a LAU-117 (a Maverick launcher). `place`: the rail's top face on the pylon's lower edge, its middle midway between the pylon's two
+sway brace posts, measured from the models. The mods' premade loadouts are not changed. The outer AIM-9X stations keep the mods' rail (one part with the
+pylon). Test: `tests/test_missile_rails_208.py`.
+
+## 3z. The J-10 twin bomb rack (2.0.8, 2026-12-25)
+
+`alm_rk_j10_twin` is a `launcher` record (3t) of the model `j10_twin_bomb_rack` (v3-optimized; v2 is void) for two `pla_type-3-250` on the J-10A and J-10C, where the mod has its
+own twin rack (`plaaf_j-10_bombx2_pyl`, premades keep it). `pylon_of` ({aircraft: {station: position group}}) names the stock group whose pylon shows: on the wing
+the mod's twin rack hangs on its longer pylon (`bombx2_mid_pyl`), not on the one of the single 250 kg bomb. `place` closes the flat top on the pylon's underside; the pointed front
+ends stand 55 mm higher beside the pylon (`measure_below_m`). GB-250 (tail fins of two bombs would meet), GB-3 and LS-6-250 keep the other Chinese twin rack.
+`alm_pl-10_low` (mesh 13 mm lower: hangers in the rail, body just under it) stands for `plaaf_pl-10` on launch rails, `alm_pl-10` in the bays of the J-35.
+
+**Hangers inside the rail** (Brikan, 2026-12-25: "Hangers do need to go inside the launch rail"). The hangers of ALM's own missiles stand in the rail and the body hangs about 3 mm
+under it. Where a mod's place leaves the body 7 mm or more under the rail, `alm2/data/hanger_seats.json` (measured by `tools/hanger_seat.py`, never typed) raises the ALM store,
+also on a stock place, by `unit_positions_by_store`; the mod's own store and the premade loadouts keep their exact place. Bays and ALM's own racks are left out.
+`alm_kh-31a` (for `su_as-17`, `wp_as-17b`) and `alm_kh-31p` (`su_as-17a`, `wp_as-17a`) carry intake cones and the booster nozzle until 3 s after launch (`*_carried`);
+`tools/hanger_seat.py` seats them both ways: up where they hang low, down where a mod's rail cuts into the body.
+`alm_aim-174b` (for `usn_aim-174b`, F/A-18E/F Block III) hangs on the plain pylon (`plain_pylon`, 3v) at the station points 19 to 22 instead of the
+mod's 30 to 33, where the mod's HARM launcher runs through the missile. Its mesh is moved 30 mm down and 127 mm back (`lower_missile_mesh.py ... aim_174b_low 30 -127`):
+the lugs stand about 40 mm in the pylon, centered on the station point like the AGM-158's. The mod's own loadouts keep the mod's place, pylon and missile.
+`alm_brimstone` (for `mr_gripen_brimstone`, JAS 39C and 39E) hangs on `alm_rk_brimstone` at the launcher's own places, unmoved: its connector block ends
+6 mm under the web of the rail, so the places must not be raised by more than about 4 mm.
+`alm_derby` (for `is_derby`, `ch_f-5e` W1S3 to W1S6): the mesh is moved 11 mm down and 410 mm forward (`lower_missile_mesh.py ... derby_low 11 410`). At the mod's place
+the rear hanger would hang in the open behind both pylons; moved, all three stand 16 mm in the pylon and the body hangs 3 mm under it.
+`alm_iris-t` (for `spa_iris-t`) and `alm_iris-t_rb98` (for `mr_gripen_rb98`: the same missile under its Swedish name and year) share one upright mesh with a glass nose (`Dome`). `alm2/data/rail_seats.json` (measured by `tools/rail_seat.py`, never typed)
+gives its place and roll on every rail: `at` in metres in the mod missile's axes, `roll` in degrees added to its rotation, one per missile on a twin launcher. The sheet entry then has
+`unit_rotations_by_store` beside `unit_positions_by_store`; a store that is not listed keeps `unit_rotations`. The body hangs 3 mm off the rail, the hangers in the middle of it. Under the
+Spanish F/A-18's outer pylons it hangs 240 mm further forward, because the mod's rail ends before the rear hanger. On the F-4C the fins would cut into the slanted pylon adapter: ALM's missile is not offered there and the mod's own one stays.
+
+`alm_firestreak` and `alm_red-top` (for `lgt_firestreak`, `lgt_red_top`) hang under the Lightning's round pylon, which has no launching shoe. `tools/rail_seat.py` only sets their
+height there (`height_only`): 3 mm of air between the two meshes at the closest point, so the Firestreak goes 6 mm up and the Red Top 8 mm down; the Red Top's small top connector
+(`plug`) may enter the pylon. Both change to an open tail 0.1 s after launch.
+
+## 3zb. Racks whose stores hang at the sheet's places: `placed` (2.0.8, 2026-12-25)
+
+The plugin used to write the rack file's own AttachmentPosition lines into its in-memory racks and the sheet's `unit_positions` only where the
+file had none. The places measured per store on ALM's racks (3p `lock_points_mm`, `unit_positions_by_store`) therefore never reached the game.
+A count entry of an ALM rack (`alm_rk_*`) whose places differ from the file's by more than 0.7 mm now has `placed: true` and is always made in
+memory; the plugin then writes the sheet's places and rotations. The in-memory name of such a rack ends in a mark of its places (`_p<hash>`),
+because the same rack with the same round can hang differently on another station.
+
+The game adds AttachmentPosition to the station point without turning it, but the rack turns with the station. `counts_common.rack_places` turns
+the places with the rack, so on a tilted station (B-52G, MiG-23/27, Super Hornets, JAS 39E and others) the stores stay in their hooks. Loads of the
+stock loadouts and the mods' own racks are not touched.
+
+## 3zc. Missiles parallel to their rail: `pitch` in rail_seats.json (2.0.8, 2026-12-26)
+
+Some mods hang a missile up to 0.9 degrees askew to its own rail. For the stores of tools/rail_seat.py with `level` (PL-12, PL-12A, ASRAAM) the tool fits a
+line to the lowest part of the rail and writes `pitch` (degrees about the missile's own x axis, + nose down) next to `at` and `roll`. seating.py turns the store
+with it and writes the result into `unit_rotations_by_store`; the mod's own store and the premade loadouts keep their place.
+
+## 3zd. ALM's bombs under their pylon and turned over on a rack (2.0.8, 2026-12-26)
+
+tools/rail_seat.py also seats bombs (`bomb` in its table: GBU-31 in four versions, GBU-32(V)2, GBU-53): the top of the body 3 mm under the lowest part of what hangs
+above it, the lugs left out because they go into the rack; under the middle of a pylon the mod's bomb hangs beside, and parallel to an evenly slanted one (`pitch`).
+In a bay ALM's bomb never hangs lower than the mod's own; until 2026-12-26 the counts solver skipped the seats of bay stations altogether.
+The Sea Eagle and the Taurus KEPD 350 are seated the same way: `lug_z` where their lugs are, `hosts` {mod's store: metres forward}, `from` {mod's store: height the
+measuring starts at} because the mods' Taurus meshes have other origins. An aircraft without a model (ch_f-16) keeps the mod's place.
+The mod's GBU-53 has its lugs down, ALM's has them up: on the mod's quad rack `roll` 180 in rail_seats.json, on ALM's BRU-61/A `roll_by_store` {store: degrees} in
+racks.json (roll of every place of that store; with `lock_points_mm`). Both end up in `unit_rotations_by_store`; a container entry with it is always `placed`.
+The store check (VERSION 22) takes two equal short parts on the very top, a standard lug spacing apart, for lugs even beside a step of a strake, and turns each version as `unit_rotations_by_store` says; before, it used the default version's rotation.
+The GBU-49 (alm_gbu-49) too: `along` starts 60 cm behind its middle, so that a small tab of its tail unit stays under the pylon (3 mm of air) and the lugs reach 7 to 11 mm into it; `along_on` {aircraft: stretch}
+for a pylon that ends earlier (fr_mq-9a). One ALM store that stands for two mods' copies (alm_kepd-350) puts both into one family (families.py); the plugin finds a saved pick whose family
+was named after a store the renamed family still lists (Station.FamilyFor: mr_gripen_kepd350 -> kepd-350, mr_gripen_gbu49 -> gbu-49).
+
+## 3ze. More keys of a `bomb` rule in tools/rail_seat.py, and two families rules (2.0.8, 2026-12-27)
+`lug_z` ((from, to), (from, to)): lugs that are not the same distance before and behind the pivot. `hosts` {mod store: metres forward}. `fwd_at` {(aircraft, station): metres forward} beats it, so that both lugs
+stand in that pylon's own feet (JSM, BK 90 on the AJS 37's wing). `from` {mod store: height the rays start at}. `along_on` {aircraft: (from, to)}.
+families.py: two nameless mod copies with an ALM version each (mr_viggen_bk90 -> alm_bk-90, mr_gripen_bk90 -> alm_bk-90_gripen) stay two families. One ALM store for two copies that only sit in launchers
+(alm_9m17p) makes one family, named by the first copy.
+The 9M17P sits 182 mm behind the launcher's middle; the launcher's two plugs reach 11 mm into its tail. The store check lists that as a clash, but rack loads are only listed, never taken out.
+
+## 3zf. Nation years on every version (2.0.8, 2026-12-27)
+nation_years.json now also dates versions the research added (`only` in version_nations: the nation's year is replaced, no nation is added), ALM stores next to a dated mod store (their own year for a nation
+beats the inherited one) and families that arrive after refdata.apply (overlay stations, added_options.json; refdata.late_families). A nation that had a store before its present year in ALM: the store's
+year in service_years.json `_overrides_ini` goes down, and every other nation of the store is written with the old year (MU90, Meteor, AGM-119B, Mk 46 Mod 1).
+The 213 held rows came in the same way on 2026-12-27 (Brikan's card "All 213"): with them R-37 1988, PL-8B 1994, AS-18 1988 and the Fantasmagoria pod 1982 went down. late_families works per station family: a
+family that dates a version lower than the store itself (the MiG-21PFM's second R-13M family has year 0) still gets the nations' years.
+
+## 3zg. WE.177 (2.0.8, 2026-12-27)
+alm_we-177a / b / c on the three TSR-2s; one obj, two meshes (B and C share one). The parachute is the game's own effect: [Particles] ParachuteEffect + ParachuteEffectPosition (the end cap's face, -1,771 and -2,153 mm),
+[Physics] ParachuteSlowDown, ParachuteEndVelocity, ParachuteDeployDelay. For a bomb the game never reads ParachuteDeployMaxAltitude and MaxAngleWithParachute. tools/rail_seat.py `bay_in`: metres toward the middle of a
+bay when nothing is above the bomb (the TSR-2's bay wall is 220 mm from the place, the fin tips 221: 10 mm in).
+
+## 3zh. YJ-12 (2.0.8, 2026-12-27)
+alm_yj-12 on W1S1 to W1S4 of the H-6J, H-6K early, H-6K late and H-6N; one obj, two objects (yj-12_carried with covers, yj-12 open), switch after 3 s like the Kh-31A. tools/rail_seat.py `gap`: metres of air between
+pylon and body for a bomb seat in place of CLEAR_M (.022 here, from photos of the H-6J). Moved 1.30 m back so that the pylon's front end stands 1,670 mm behind the nose; tests/test_seating_208.py names the four aircraft in `far`.
+
+## 3zi. LaunchReliability is a fraction (2.0.8, 2026-12-27)
+The game compares a random number from 0 to 1 with it (weapon failures on), so 97 never misfires. 47 ALM stores held percent numbers copied from mods or sheet rows; they are 0.95 / 0.97 / 0.98 now (Brikan's card "Correct both, build and
+sheets"). 45 ALM sonobuoys took 97 or 99 from the Euromod file (3629144864) through `#!alias`; they have their own [Guidance] LaunchReliability=0.97 or 0.99 now (card "Yes, correct the 45 buoys"). tools/release.py plan stops and names every ALM
+ammunition ini whose value is above 1, its own or the one of the file it aliases; tests/test_launch_reliability_208.py checks the same.
+
+## 3zj. RB 27 and RB 28 on the Drakens (2.0.8, 2026-12-27)
+alm_aim-26b (host swe_rb27) and alm_aim-4c (host swe_rb28), ALM's own models, on swe_j35f and fin_j35fs: RB 27 W1S1/2, RB 28 W1S1 to W1S4. Seats by `level`: body 3 mm under the pylon, hanger shoes 8 to 11 mm (RB 27) and 4 to 6 mm (RB 28)
+inside it, pitch 0.17 degrees with the pylon; RB 27 7 mm lower, RB 28 11 mm higher than the mods' missiles. The stores carry the sheet's US years (1962, 1957); nation_years.json holds Sweden 1965 and Finland 1974 for both. The RB 28's dark
+glass nose is the sub-model [Dome]. usaf_aim-4c (F-101B, 3853562906) stays as it is: ALM's model has Swedish markings and the handoff named only the Drakens.
+
+## 3zk. Kh-38ML and Kh-38MA on the Su-35S (2.0.8, 2026-12-27)
+Host su_kh-38, wp_su-35s W1S5/6 only (`only_at`); the wings don't fold, so the Su-47K's bay keeps su_kh-38. One kh-38.obj: `*_carried` (closed tail) until 0.05 s after launch, then the open nozzle; the ML has the clear nose as [Dome]. The ML
+has no Frequency, PeakPower or AntiJammerBonus (laser, passive 5.5 nmi). Years 2020 (planned, estimate) and 2015. tools/rail_seat.py: new keys `shift` (y, z from the mod missile's origin to ALM's) and `still` (no search along the rail) for
+`level`. Hangers at the launcher's two gaps, 0.355 m behind the mod's origin; body 3 mm under the launcher's lowest feet, about 20 mm under its long flat part. The store check lists "goes 15 mm into agm_c1 (fin)": measured, it is the four hanger heads.
+
+## 3zl. KD-88, KD-88A, their data-link pod, Martel AJ.168 and AS.37 (2.0.8, 2026-12-27)
+- alm_kd-88 (2006 / 2008, clear nose as [Dome]) and alm_kd-88a (2017 / 2019) on the H-6J/K/N, J-10A/C, J-16 and J-15T. One state. Lugs 1,462 mm apart; J-10: the pylon is 1,120 mm long, so both pairs stand about 170 mm past its ends, and the inner upper
+  wing tip's pod goes about 5 cm into the aircraft (the mod's own missile about 1.6 cm); moving it fore or aft does not change that. Listed by the store check, still offered.
+- J-15T W1S5/6: `plain_pylon` with the family's full name (`W1S5|kd-88~2025`) and an option the pylon's rule names itself (`1.5:plaaf_pl-12a`, not one it names by group); the mod's missile there now 60 mm under the point instead of 68 mm over it.
+- alm_kd-88-data-link-pod, a container (350 kg, 2006 / 2008); height only, z as the mod's.
+- alm_aj-168 (1972 / 1974; `*_carried` until 0.5 s after launch, clear nose) and alm_as-37 (1972 / 1974; UK 1974; 0.05 s) on the five TSR-2s, 350 mm behind the mod's place: lugs midway under the pylon. The cap leaving at ignition is an estimate of the model's notes.
+- An ALM version can give a family a new name (tsr_martel_as37 is as-37 now): the names in research/charts and data/seating.json have to follow, otherwise chart-added places disappear (raf_tsr2_gr2 W2S1/4).
+
+## 3zm. ADM-160B MALD (2.0.8, 2026-12-27)
+alm_adm-160b (host usn_adm-160b) on usn_fa-18e_blk3, usn_fa-18f_blk3 and usn_fa-18f_blk3c W1S3/4: 113.4 kg, 602 knots, 500 nmi, price 340, LaunchReliability 0.97, 2009 / 2010, no [OnBoardSystems] (Brikan's card "No jammer, price 340"; a blank
+ECM on the sheet means none), RCS Medium stays. `adm-160b_folded` until 1 s after release, then `adm-160b`. Lugs (+-178 mm) midway between the outer pylon's two sway braces, 575 mm behind the mod's origin (`far` in tests/test_seating_208.py);
+body 3 mm under the lips of the pylon's rail, lugs about 20 mm into its groove. The model's only outer pylon ends in that missile rail, there is no bare one; the store check notes "needs-rail".
+
+## 3zn. AGM-142E Raptor (2.0.8, 2026-12-27)
+alm_agm-142e (host raaf_agm-142e) on raaf_f-111c_aup W2S3 to W2S6 and iaf_m2ki / iaf_m2kti W1S5. One object, one state. Year 2000 as ALM dates the mod's copy, Australia 2006 (the sheet has 2006 / 2008 for the store: six years later for the
+Indian Mirages, so Brikan's choice). Underside of the pylon 316 mm over the axis (photos 317 to 325). F-111C: the pylon's one hook holds the rear lug (W2S5/6 +106 mm, W2S3/4 -66 mm from the mod's place); `along` ends behind that hook,
+which would otherwise push the missile 90 mm down.
+
+## 3zo. KD-63, KD-63B, KD-63C (2.0.8, 2026-12-27)
+alm_kd-63 (2004 / 2006, clear window as sub-model [Window]), alm_kd-63b (2013 / 2015), alm_kd-63c (2024 / 2026), one obj, on the H-6J, H-6K early and late and H-6N W1S1 to W1S4. Hangers in the pylon's two feet: 540 mm (W1S1/2) and 280 mm
+(W1S3/4) in front of the mod's place (`far`). rail_seat `gap` .057: the feet's pads reach 61 mm under the flat underside and lie on the body. A pylon more than 330 mm over the axis needs `from` (start of the ray) and `lim`, otherwise the log
+says "nothing above it" and the store stays at the mod's place without a failing test.
+
+## 3zp. YJ-83KH, KD-88 nozzle, AGM-142E year (2.0.8, 2026-12-27)
+AGM-142E: the store's own year is 2004 now (Brikan's card "2004, India's own version"), Australia stays 2006; the 2000 in 3zn is out of date. KD-88 / KD-88A: new files with an engine nozzle, same names, size, pivot and lugs.
+alm_yj-83kh (host plan_yj-83kh, 2017 / 2019) on plaaf_j-16 and plan_j-15t W1S5 to W1S10. Seat z +.72 m (`far` .73), because the mod's origin lies about .6 m behind the middle of its missile: the nose stays within about .12 m of the mod's,
+the blade antenna stands in front of every pylon. Lugs 56 mm into the pylons. Wings clear the intake by about 50 mm on W1S9/10 at rest; the check's straight-forward launch path meets the intake there (listed only, as for the KD-88; the missile falls for 2 s first).
+
+## 3zq. YJ-91 family, YJ-91A anti-ship, AN/ALQ-131, Kh-31 ramjet (2.0.8, 2026-12-27)
+One model (yj-91.obj, `yj-91_carried` until 3 s after launch) for five stores. alm_yj-91-l-111/-112/-113 take over plaaf_yj-91_l111/2/3. alm_yj-91a takes over plaaf_yj-91a and is named "YJ-91": the mod's store of that name hunts radars.
+alm_yj-91a-antiship ("YJ-91A", Brikan's card "Make two missiles") is a new store: `only_at` plan_j-15t W1S7 to W1S9, replaces nothing, no [Prefer] line, the premade loadouts keep the mod's own store. Active radar with the Kh-31A's seeker values (estimate).
+Its flight path is low all the way (Brikan: as in real life; US Army ODIN: 20 m, then 7 m): MaxLoftAlt 66 = SeaSkimmingAlt 66, SeaSkimmingMaxDescentAngle 30, SeaSkimmingNoseUp 1, SeaSkimmingStartDistToTarget 1000 (from the launch on), TerminalApproachDist 8, TerminalAlt 23,
+no TerminalDiveDistance (the game's own .3 nmi; the 4 of the radar-hunting one would make it dive in a straight line from 4 nmi). Range 27 nmi and 1,654 knots (card). The game adds the wave height in rough sea. Checked only with a 2D copy of the game's guidance formulas: it levels off without touching the sea; from 40,000 ft it needs about 14 nmi to get down.
+Seats: the hosts' origin, moved ahead on J-10A/C (1.04), J-11BG/BGH (.12), J-15DT W1S5/6 (.50), J-15T W1S9 (.80); `far` 1.05.
+alm_an-alq-131 (Container, host usaf_alq-131v2+, 1986 / 1988) on raaf_f-111c_aup W2S6, seat [0, .071, .18]: gap -.006 brings the pod's plates onto the pylon (the measured height is the brace pads').
+alm_kh-31a / alm_kh-31p: v2-optimized files (open ramjet with a chamber inside, estimated), same names, size, pivot and hangers; new texture layout, so never mix v1 and v2 files.
+
+## 3zr. LS-6/500, AKF-98A, Kh-31M; `places_mm`, `spread` (2.0.8, 2026-12-27)
+alm_ls-6-500 (host plaaf_ls-6_500, 2010 / 2012) and alm_akf-98a (host plaaf_akf-98a, 2022 / 2024): folded mesh on the aircraft, open 2 s and 1 s after release. The LS-6/500 is 3.09 m long, the two places of the Chinese twin rack are 2.74 m apart:
+payload/racks.json has `places_mm` {store: {number on the rack: [[x, y, z], ...]}} (mm from the rack's origin) for a store that needs its own places; alm2/counts_candidates.py writes them to unit_positions_by_store, every other store keeps the rack's.
+tools/rail_seat.py, bomb mode: `spread` moves two bombs side by side outward by that much each (LS-6/500 on the J-11BG/BGH W1S5/6: fin tips crossed by 37 mm; 28 mm each, 4 mm of touch left). J-35 bay: at the mod's place, fin tips 25 mm in the bay roof; the store check lets only the two outer ones be loaded together.
+alm_kh-31m (extra version beside the Kh-31A under su_as-17 and wp_as-17b, no [Prefer] line; 2015 / 2017, 715 kg, warhead 28, 86 nm: Brikan's card "Use the published figures"). `only_at`: Russian aircraft, not the export Su-30MKK. Left off the Su-24M / MK W1S5 (nose 11 to 17 cm in the bombs beside it, which also closed those pairs for the Kh-31A) and the Su-27KM's bays (about .6 m longer than the door opening). Seats = the Kh-31A's in hanger_seats.json. tests/test_ls6_kh31m_208.py.
+
+## 3zs. Drop tanks FPU-8/A and Aero 1D; Spanish mod update of Dec 27 (2.0.8, 2026-12-27)
+FPU-8/A (330 US gal), one mesh, three stores that replace the mods' tanks ([Prefer] lines): alm_f-18-fuel-tanks (host usn_tank_370_f-18), alm_1250-l-droptank (usn_fa-18_tank_330, `only_at` the F/A-18A of the US and Australia, not the Super Etendard), alm_1249-l-droptank (spa_f-18a_fueltank). Mass 99.8 kg empty (the mods had 0), fuel as in the sheet: 1148 / 970 / 1000 kg.
+Aero 1D (300 US gal), two meshes: alm_aero-1d (wing, with fins, 90 kg) and alm_aero-1d-centerline (no fins, 83 kg), fuel 925 kg, host usn_tank_aero1d, `only_at` per station on 11 A-4s. Empty weights worked out from the Navy's Standard Aircraft Characteristics for the TA-4F (NAVAIR 00-110AA4-7, Jan 1970). Two [Prefer] lines (Brikan's card, Dec 27: "Only ALM's white tank"): the mod's tank, painted by squadron, is no longer offered for picking; premade loadouts keep it with its paint.
+tools/rail_seat.py, bomb mode: several `lug_z` ranges leave lugs and connections out of the body line; `fwd_at` {(aircraft, station): z}: F/A-18A W1S5 -.20, so the tank clears the lowered nose gear. The Aero 1D hangs with 28 mm of air under the pylon, as on the photo.
+Spanish mod 3630495619, update of Dec 27: spa_ha-200 and spa_ha-220 have their own weapons (five new names in store_names_alm.ini), spa_f104g's stations are renumbered (W1S7>W1S3, W1S8>W1S4, W1S9>W1S7, W1S10>W1S8, W1S11>W1S9). The approved removals in alm2/data/reference are keyed by station id and had to follow; test_refdata_205 catches this by its count (1,643 removed). tests/test_tanks_208.py.
+
+## 3zt. Drop tanks FPU-12/A (Super Hornet, CF-18) and Hunter 230 gallon; HA-220 gun pod with 1,200 rounds per minute (2.0.8, 2026-12-27)
+FPU-12/A (480 US gal), one mesh, three stores: alm_f-a-18e-f-fuel-tank (host usn_tank_610_f-18, 10 Super Hornets and Growlers, fuel 1800 kg), alm_f-a-18e-f-center-mount-tank (usn_tank_1200_f-18, RAAF F/A-18F, 4500 kg), alm_1817-l-droptank (rcaf_cf-18_tank_1820, CF-18 and EF-188B, 1412 kg, 1990/1992). Empty 172.8 kg (381 lb, A1-F18EA-NFM-200); the CF-18's 141 kg (310 lb, Canadian paper of 1990). The fuel is the sheet's; published for the Super Hornet's tank: 3,264 lb = 1,480 kg.
+CF-18 (Brikan's cards "Both tanks" and "Yes, from 1990"): also the 330 gallon FPU-8/A as alm_1250-l-droptank_cf-18. The sheet has one row with two ids in version_of; in ALM it is a store of its own, because one ALM store with two hosts joins the hosts into one family, and the F/A-18A's family would have been renamed (saved loadouts). service_years: rcaf_cf-18_tank_1820 1982 > 1990.
+Hunter 230 gallon tank: two stores for the strut, alm_1045-l-droptank_left (W1S2) and _right (W1S3), `only_at` on 18 Hunters; the Mirror switch pairs them (Picking.OtherSide). Empty 125 kg with its strut (275 lb, A.P.101B-1307-1).
+alm_hasa-m3-12-7-mm-gun-pod (host spa_cal50_gunpod, Brikan's card "Real rate, 1,200"): the mod's file and mesh with SystemName=ALM_HASA_M3_Gunpod; the section stands in additions/systems/alm_gun_pods.ini (#!extend systems/weapons.ini), a copy of the mod's with FireRate=1200.
+[Prefer] lines for all of them; premade loadouts keep the mods' stores.
+tools/rail_seat.py, bomb mode, new keys: `own` (along counts from ALM's own store, not from the host's), `under` {(aircraft, station): part}: measure against this one pylon part, shown or not. Used where the load shows a pylon with a missile launcher (Growler W1S27/28, Super Hornet W1S5/6): the tank hangs on the same pylon and covers the launcher, as the mod's tank does. tests/test_tanks_208.py.
+
+### 3zu. Lightning overwing tank and Hunter 100 gallon tank (Dec 27 2026)
+alm_260-gal-overwing-tank_left (W2S1) / _right (W2S2), `only_at` the four Lightnings, host lgt_tank_260, one obj with two objects, fuel 943, 1966/1968. Empty 100 kg, an ESTIMATE from all-metal tanks of the same volume (no published figure found; coordinator, sheet rev 238). It lies ON the flat top of the pylon (y -285 from the axis, z -1.03 to +1.58): origin where the mod's tank has it, the belly touches at the rear and the pylon goes up to 65 mm into it at the front. Nose 1.8 degrees outboard (photos of XS925). Clear of the wing by 60 mm, of the flaps by 373 mm.
+alm_455-l-droptank-hun-tank-100, host hun_tank_100, one model for all stations of the 18 Hunters, fuel 358, 1955/1957, empty 68 kg (150 lb, A.P.101B-1307-1). Skin on the flat pylon foot, .094 m ahead of and .014 m under the mod's origin. The lowered main gear leg runs through it on the inner stations, as through the mod's.
+tools/rail_seat.py, new mode `place`: a measured place, written as it stands for every offered group arrangement of the host. Seats may carry `yaw` (degrees, + nose to the right; alm2/seating.py hangers; not together with pitch). tests/test_tanks_208.py.
+
+### 3zv. GAU-12/U gun pods of the Harrier, Super Hornet tank fuel (Dec 27 2026)
+alm_gau-12-u (host usmc_25mm_gunpod: usmc_av-8b+, mm_av-8b_plus W1S12) and alm_gau-12-u_spain (host spa_av-8b_gau12: spa_av-8b, spa_av-8b_plus W1S8): one row in the sheet, one model (gun pod, ammunition pod and fairing in one object), two stores, because one ALM store under both hosts would join the two mods' families and need both mods' guns and rounds. Placed by tools/rail_seat.py `place`: pivot (0, -.886, .180) and (0, -.906, .750) on the aircraft. MountPosition puts the flash 1.91 m behind the front opening, about as far as in both mods (1.8 m); not seen in the game yet; Spain has its own section [ALM_GAU-12_Spain] in additions/systems/alm_gun_pods.ini, a copy of [GAU12] with the positions taken out.
+alm_f-a-18e-f-fuel-tank and -center-mount-tank: Fuel 1480 (Brikan's card "Real figure, 1,480 kg"); the mod's own tank in the premade loadouts keeps 1,800 and 4,500.
+
+### 3zw. Rocket pods with the rocket of their years; F-35 gun pod; Seahawk, AV-8B and F-104 tip tanks (Dec 27 2026)
+New round alm_2-75in-ffar-m151 (Brikan's card "Add a ground attack FFAR"), a copy of usn_hydra with the sheet's figures, 1965/1967. Pods: alm_lau-3-a (19 FFAR, 1966/1968, host usn_lau-3a, `only_at` 26 aircraft), alm_lau-61c-a (19 Hydra, 1985/1987, host usn_lau-3a, the five Marine Corps helicopters), alm_lau-61c-a_mh-60s (host usn_lau-3a_apache), alm_m261 (19 Hydra, 1986/1988, host usa_lau-3a_apache, adf_ah-64e), alm_lau-32b-a (7 FFAR, 1966/1968, host spa_lau32, spa_ha-220). They use the hosts' meshes. First years per nation in reference/nation_years.json. The modern helicopters with usn_lau-3a (Tiger, Caracal, Lynx) keep the mod's pod: no FFAR row, and they fly after 1985. The premade loadouts keep the game's pods.
+alm_lau-10a-a_f-5a (Dec 28; 4 usn_zuni, 48 kg empty, 1966/1968, host usn_lau-3a on usaf_f-5a W1S3/W1S4, .057 over its place): Norway only; reference/nation_only.json (new: aircraft, store, the only nations with their first years) takes usn_lau-3a and with it alm_lau-3-a off Norway there. ara_p-95: usn_lau-68 is not picked by hand ([NotOffered] store@aircraft). Real empty weights: LAU-3/A 36, M261 37, LAU-61C/A 71 kg (were 10; rounded up, Brikan 2026-12-28), LAU-32B/A 28 (was the mod's 38). Weights and fuel of all pods and tanks are whole kilograms, rounded up (Brikan, Dec 28; Pods and racks rev 264); Aero 1D centerline tank 84 kg (183 lb).
+alm_gau-22-a, host usn_f-35_gun_pod, `not_on` rok_f35a. Pivot = belly skin on the centerline. F-35B: .277 m over the mod's origin. F-35C: .331 m up and .580 m forward (photo); its belly drops toward the tail there, so the level pod goes up to about 180 mm into it at the rear and closes at the bow. MountPosition just inside the opening the barrels fire through, as in the mod ([GAU-22] of Workshop 3737267013 puts the flash 1.34 m behind the mount).
+alm_750-l-droptank, host usn_sh60_tank, 14 Seahawks/Black Hawks, one model for both sides, fuel 370, empty 64 kg, 1984/1986. alm_871-l-droptank_left / _right, host usmc_tank_230_av-8b, `only_at` usmc_av-8b+ and mm_av-8b_plus, one obj with two objects, fuel 925, empty 90 kg, 1983/1985, Italy 1994. alm_1500-l-droptank, host am_f104_tank, the pair of wing tip tanks in one store as in the mod, at the aircraft's origin, fuel 1,035, empty 209 kg for both, 1963/1965; its light gray paint (-gray files) stays unused in models/. Spain (Dec 28): alm_1135-l-droptank-spa-av-8b-tank-left / -right (hosts spa_av-8b_tank_left / _right, `only_at` spa_av-8b and spa_av-8b_plus, fuel 910, empty 90 kg, 1987/1988) and alm_645-l-droptank (host spa_tank_170_f-104g, 1965) use the same mesh files, no Spanish paint. F-104 pylon tank: alm_740-l-droptank_f-104s (one tank, host am_tornado_ids_tank, `only_at` the two F-104S, fuel 592, empty 81 kg, 1969/1971) and alm_740-l-droptank (the pair, host spa_tank_195_f-104g, fuel 1,184, empty 162 kg, 1965), both at the mod's place. alm_1800-l-droptank (shown as 1500 l.), host am_tornado_ids_tank, `not_on` the two F-104S, fuel 1,200, no published empty weight (none given), 1981/1983, 2.1 degrees nose down under the pylon; its files are named tornado-tank-1500.*, because 1500-l-droptank.* are the F-104's.
+Dec 28, second batch: alm_2250-l-droptank (host am_tornado_adv_tank, Tornado F.3, fuel 1,800, empty 200 kg, 1995/1997), .30 m ahead of the station so that the upper fin tip clears the moving tailplane at full sweep. alm_1100-l-droptank (host mr_gripen_tank1100, JAS 39A/C/E, fuel 880, no published empty weight, 1996/1997); the 39E's center tank is already blocked together with every store on the two belly stations. alm_boz-chaff-pod_left / _right (host am_boz, `only_at` W1S13 / W1S12 of the Tornado IDS, IDS 95 and ECR, 300 kg, 1982/1984), no seat; MountPosition = the tail opening.
+alm_238-l-tank-pol-mi2urn-tank-l / -r (hosts pol_mi2urn_tank_l / _r, fuel 188, 1967/1969), at the mod's place; struts and hose belong to the store and fall with it when the tanks are dropped. alm_aim-4c without the red Swedish word on its arrows (card); alm_aim-4c_f-101b, the same model as a store of its own for the F-101B (host usaf_aim-4c, 1957, card: ALM model, Swedish word removed): lugs toward the turning door on both faces, the outer pair sunk halfway into it (the real door has recesses there).
+Fuel by the reference sheet rev 253 (Dec 28): alm_1817-l-droptank 1,480 kg, the 330 gallon Hornet tanks (alm_1250-l-droptank, _cf-18, alm_1249-l-droptank, alm_f-18-fuel-tanks) 1,018 kg.
+alm_1100l (host gre_tank_300, Greek HU-16B, fuel 925, empty 90 kg, 1975/1977): .30 m aft of the station, lugs under the middle of the pylon.
+J-10 tanks: alm_1600-l-droptank (host plaaf_1600l_fueltank_j-10, 1,360 kg, empty 130) brings its own pylon, 3.2 degrees nose down; the aircraft's bomb_in_pyl stays shown and lies inside it. The object 1600-l-droptank_without-pylon in the same file is not used. alm_800-l-droptank-plaaf-800l-fueltank-j-10 (639 kg, empty 68), .077 lower than the mod's.
+Greek F-84F and RF-84F tanks: alm_1700l (host gre_tank_450, 1,327 kg, empty 109) and alm_851l (host gre_tank_225, 663 kg, empty 58). The big one hangs lower than the mod's tank (.109 on the F-84F, .036 on the RF-84F), which sank into the pylon.\nHA-220 machine gun pod: alm_hasa-m3-12-7-mm-gun-pod now has ALM's own model (hasa-m3-gun-pod) and fires from its muzzle.
+J-8 tanks: alm_800-l-droptank-j-8f-finish / -j-8i-finish (hosts plaaf_800l_fueltank_new / plaaf_800l_fueltank, one model, 639 kg, empty 68, 1981/1983), alm_1400l-fuel-tank (host plaaf_1400l_fueltank) and alm_1400l-fuel-tank_j-8f (host plaaf_1400l_fueltank_new; one store under two hosts would merge them), 1,120 kg, empty 104, 1995/1997. JZ-8F: tank .055 higher and .37 further forward, round its fixed ESM pod; the missile rail inside the wing pylon is hidden (rack_fixes.json plain_pylon).
+alm_ls-6-250 (host plaaf_ls-6_250, 2019/2021, `not_at` plan_j-35 W1S1/2/4/5: the bay is 4.7 m long, two bombs 4.9 m, so one per lane on W1S7/9/11/13, 1.22 m behind the mod's place, lugs at the roof; store_names_alm.ini [NotOffered] `store@aircraft:stations` keeps the mod's shorter bomb off the rear places, premade loadouts keep theirs). JZ-8F: the SAR pod hides behind the centerline tank (rack_fixes.json plain_pylon). racks.json `places_mm` takes "any" for every number of bombs and may stand beside `lock_points_mm`: Chinese six-bomb rack, 61 mm further apart at each end, hung by the hood of the wing kit.
+alm_negrilla-50 (host spa_negrilla_50, HA-200 and HA-220, 1945/1947), .075 ahead of the mod's place, clear of the rear brace arms.
+Bay clash rows Brikan lifted (overrides.json `bay_conflict`) now also leave the `clears` of a count placed in memory (layout.fix_blocking), so an ALM version of the stock store follows them (J-35: LS-6/250 beside the PL-15 on W1S2/W1S5).
+alm_akan-m-55 (host mr_viggen_akan55, AJ 37 and AJS 37 W1S2/W1S5, 1970/1972): .118 lower than the mod's pod, beam against the pylon; fires from its own muzzle.
+Weights (Brikan, Dec 28: "rounded up to nearest whole number", card "Round all of them up"): every `Mass` of an ALM store, launcher and rack is a whole number, rounded up; the exact figure stays in the comment. A copy of a game file that would inherit a decimal (31 sonobuoys) gets its own `Mass`. racks.json `mass_kg` and part_store_info.json (AAS-38A 173) too. Test: WholeWeights.
+LAU-68 (lau-68.obj): alm_lau-68 (host adf_lau-68), alm_lau-68-usn-lau-68 (Spanish Tiger), alm_lau-68a-a (FFAR; Pucara, AH-1J, AH-1T, AH-1G), alm_lau-68d-a (Hydra; AH-1T, AH-1Z, UH-1Y), the last three host usn_lau-68 with `only_at`. LAU-32B/A (lau-32b-a.obj): alm_lau-32b-a (HA-220), alm_lau-32b-a-usn-lau-68 (Mirage III, Alouette III only Argentina and Portugal, F-86F only Portugal: nation_only.json). Rocket tail end at z -877 / -715 mm.
+alm_rkl-700a-ew-pod (host plaaf_rkl-700a; J-11BG: the mod's twin bomb rack hidden, rack_fixes.json plain_pylon). Litening (litening.obj + sub model litening_glass): alm_litening (spa_litening), -mr-gripen-litening, -usaf-aaq-28-litening, -usn-aaq-28-litening (`not_on` iaf_m2kti, whose Litening pylon is a whole Damocles pod).
+UB-32 (one ub-32.obj, objects ub-32 = full tail, ub-32_heli = tail cut away underneath; 1968/1970): alm_ub-32 (host sov_mi24d_ub32), alm_ub-32-sov-mi8tv-ub32 (sov_mi8tv_ub32), alm_ub-32-wp-ub-32-57 (wp_ub-32-57, J-7II), alm_ub-32-wp-ub-32 (wp_ub-32, Su-27K/KU). Attachment points: the 32 tube mouths, rocket nose 30 mm inside. Mi-24D: 1.86 degrees nose up along its pylons.
+UB-16-57UM, M260 and M261 (2026-12-28; ub-16-57um.obj, m260.obj, m261.obj): alm_ub-16-57um-s-5p-chaff (host sov_yak28pp_ub16_chaff), alm_ub-16-57um (wp_ub-16-57um), alm_m260-apkws-ii (usn_agr-20b_apache), alm_m260 (usn_pod_m260), alm_m261-apkws-ii (usn_lau-3a_apkws, AH-64E only), and the new mesh for alm_m261; rocket nose 30 mm inside the tube. tools/rail_seat.py: `place_at` {(aircraft, station): place} beside `place`; a sheet of an aircraft its mod dropped is skipped. `only_at` of a station put together from several game stations lists the carrying game station too (AV-8B: W1S13 with W1S25, W1S14 with W1S4). tests/test_rocket_pods_208.py, tests/test_tanks_208.py.
+
+### 3zx. Glass on ALM's pods (Dec 28 2026)
+The game reads `[Models] NumberOfSubModels` only for weapons (ResourceLoader.loadWeaponResource). A container on a pylon shows its `ResourcesMesh` alone
+(WeaponSystemHardpoint.LoadWeaponContainerObject). ALM's own pods (file name `alm_*`) name further meshes of the same .obj the way a weapon does: `SubModelN` = a section with
+`Mesh`, `ResourcesMaterialFolder`, `Material`. Plugin: `Core/PodParts.cs` reads them, `Game/PodPartsDraw.cs` (Harmony postfix on LoadWeaponContainerObject) hangs them under
+the pod's object with no offset. First use: the windows of the four Litening stores. Without the patch the pod shows open windows. To check after a game update: the method's
+name and first parameter (IniHandler). Not seen in the game yet.
+
+### 3zz. Paper cones that go with the first shot (Dec 28 2026)
+Brikan's card "cones until the first shot": a sub model of an ALM pod (3zx) with `UntilFirstShot=True` (our key, the game ignores it) shows only while every rocket of that pod still hangs
+in it. `PodCones` in `Game/PodPartsDraw.cs`: LoadWeaponContainer loads one pod at a time (its object, then its rounds), so whatever is made between prefix and finalizer belongs together; after
+WeaponSystemHardpoint.launch and Rearm (beta only, GameCompat.Rearms) and WeaponSystem.LoadAmmoCountFromFile (saved games) the pod's parts are shown or hidden. Each pod on its own. An error turns
+it off for the session and the cones stay as they are. First use: alm_aero-6a-rocket-pod-7 (host f4d_aero6a) and alm_aero-7a-rocket-pod-19 (host f4d_aero7a), 7 and 19 FFAR, 1954/1956 and
+1956/1958; on the F4D-1 the 6A hangs on the bare pylon (rack_fixes.json `plain_pylon` hides `Rails`; a Sidewinder on the other pylon of the same wing still shows them). Not seen in the game yet.
+
+### 3zza. Added stations and tanks drawn as part of the hull (Dec 28 2026)
+Brikan's cards: the Viggen's center tank "Yes, try to make it real", the CH-53's 650 gallon tanks "Make them real tanks", the G-139 pod on the Kurnass "Yes, add the station", the B-47E's
+1,780 gallon tanks "Yes, add two wing stations". Two parts:
+- Stations: `additions/aircraft_stations/<aircraft>.ini`, `#!extend aircraft/<aircraft>.ini`, raises `NumberOfStations` (or adds a `[WeaponSystemN]` of Type=Hardpoint) and gives the new
+  `StationN`. The game reads such files before the aircraft's own, so the higher number wins; the new station comes after the aircraft's own, whose numbers and stock loadouts stay as they are. When the
+  mod adds a station itself, the file must go or move up a number. Such a station has no stock option: its stores are the rows of offers.json (3zy), build.py keeps it because a row names it.
+- Drawn tanks: alm2/data/hull_cuts.json {aircraft: {mesh, pieces [{lo, hi, triangles}]}}, the hull's mesh and its islands (triangles connected through shared vertex positions, mesh-local game units)
+  that are the tank. The build leaves them out of the geometry (geo.assemble), the sheet carries the row as `hull_cut`. Plugin: Core/HullCut.cs finds the islands by box (2 mm) and triangle count, each
+  exactly once, else the hull stays whole (logged); Game/HullCutDraw.cs gives an aircraft with a loadout of ALM's a copy of the hull mesh without them. Stock loadouts and damage meshes keep the drawn tank.
+- 2026-12-28, the first three uses: Viggen center tank (`alm_1500-l-droptank-viggen`, three fins, AJ 37 / AJS 37, station 7 at y -1,252; `..._ja37`, four fins, y -1,464 under the feet of the JA 37's
+  gun pack, whose drawn tank is an island of its own hull mesh), CH-53D/E 650 gallon tanks (a new `[WeaponSystem2]` of two stations), G-139 pod on the Kurnass (station 13). The new station IS the
+  store's pivot, so its row has place 0,0,0.
+- `own_fuel_kg` in hull_cuts.json: the part of the aircraft's own MaxFuel that is the fuel of the drawn tanks. CH-53E: 7,023 kg = 2,277 US gal = 977 gal inside + 2 x 650 gal, so 4,010. build.py takes it off
+  the sheet's `max_fuel_kg`; in the game Game/HullCutDraw.cs (DrawnTankFuelPatch, before HelicopterLoader.ApplyLoadoutInfluences) lowers fuel and range of a helicopter with a loadout of ALM's. The
+  CH-53D's file has only 680 kg and the Viggens' 4,400 kg are internal: nothing taken off. Helicopters get the hull cut too (createHelicopter).
+- 2026-12-28, bundle 2: B-52G stations W2S3 / W2S4 and B-52D W2S5 / W2S6 for the Hound Dog on its own pylon (`alm_agm-28-hound-dog-pylon`, a container with one AGM-28A, `..._agm-28b` with the B; the mod's
+  own `Pylons` part shows only for W2S1 / W2S2 (D: to W2S4), so it stays away by itself; both at once is a conflict of the store check), F-15K center station W1S14 (AN/AWW-13), F-111C rear station W2S7 (AN/AXQ-14).
+- alm_akf-98 is an `#!alias` of the mod's file, so another mod's submunitions stay; its open body is ALM's closed one (`MainAmmunitionMesh`). swe_ls_bomb100 is in `[NotOffered]`: premade loadouts keep it.
+- 2026-12-28, bundle 3: Super Etendard center station W1S5 (600 l tank with its own pylon), B-47E wing stations W4S1 / W4S2 (a new `[WeaponSystem4]` after the tail turret and the chaff; 1780 US gal tanks, one store per side). The B-52G's W2S3 / W2S4 take the Hound Dog's pylon or
+  `alm_b-52-sram-wing-pylon` (a container with six AGM-69A; the outer ones rolled 45 degrees, `AttachmentRotationN`).
+- alm_m70_viggen is an `#!alias` of the Viggen mod's rocket with the Gripen rocket's mesh of the same mod: the Viggen's fins are wider than the tubes. JL-100 on the Lightning: overwing pylon, roll 180.
+- LD-8A: `[NotOffered]` on the J-35's W1S3 and W1S6, both of the mod's stores; ALM's only on the J-16D and J-15DT (`only_at`).
+- 2026-12-28, bundle 4: CC420 (Mirage F1 center line and inner wings, Mirage III / 5P inner wings; 147 kg + 180 rounds of 0.85 kg = the published 300 kg), F-5E 275 US gal tank, Indra CORE, SHARP, Orpheus, AN/ALE-43: offers.json. YJ-15, SPK 39 and LS-6/500 ER are versions of the mods' stores.
+- AN/AAS-38 on the Hornets' left intake station W1S7: a second `place` of the raaf_aas-38 rows (A+, D, EF-18M, EF-18A), a row of its own on the C(N). The CF-18 (gear door) and the A models without a drawn adapter (usn_fa-18a, raaf_fa-18a) keep the mod's pod.
+- J-35: `alm_ls-6-500kg-er` on W1S1 and W1S4 only; the mod's LS-6/500 stores and alm_ls-6-500 are `[NotOffered]` in all four lanes.
+Not seen in the game yet.
+
+### 3zy. Existing stores on more stations: alm2/data/offers.json (Dec 28 2026)
+
+Brikan: "Existing stores first, then new". alm2/offers.py reads {aircraft: [row]}: station, member [system, station], group (a one-position stock group, "" = station point), family, default, place {store: {at m, roll, pitch}}, hide, year (0 = the store's), status (sourced / assumed), source, note. annotate() adds a family without options (alias family~year where the row's year is later than the store's); the counts step makes one entry, exactly at the measured place, and tests it like any other; tools/rail_seat.py leaves those families alone. The sheet has nothing new for the plugin: the entry is an in-memory one with unit_positions_by_store. Stock options and stock loadouts are not touched.
+Part stores: `"store": true` in part_store_info.json makes a pod a part store whose sensors the mod mounts on the aircraft itself (Block III Super Hornets, Targeting_Pod at W1S12); `year` dates it. Its sensors stay the aircraft's.
+Not offered, though researched: ALQ-131 on the F-4EJ (the source names the inboard wing), APKWS pods under the Hellfire launchers of the MH-60R, the Damocles pod of the Super Etendard (the mod's store has no mesh), the BOZ pod of the Nimrod.
+Racks of the same list: pylon entries in research/rack_research.json (AUF-2 for a pair and CLB 4 for three or four on Mirage 2000s and the Super Etendard, PM-3, RPK-10, the MER on the F-105) and launcher stations in payload/racks.json (LAU-117/A on the Italian and Spanish AV-8Bs, BRU-55 with two GBU-32 on Super Hornets). Rows marked assumed say so in `notes`. Counts a rack was already there for keep it.
+
+offers.json, `accepted` ({check code: reason}): what the author of the row measured by hand and found right. The counts solver (`hit`, `gear`) and the store check's marks
+(`clash-airframe`, ...) leave these codes out for this row only. Used by the M35 (fairings lie on the skin) and the FPU-13/A (8 mm to the gear doors).
+
+### 3zzb. One launcher for several missiles on stations of their own (Dec 28 2026)
+
+The Seahawks of the Euromod Modern US Navy hang each Hellfire on a game station of its own and draw the launcher as part of the airframe. ALM's M299 (`alm_m299-hellfire-launcher`) therefore hangs once on a helper station ALM adds (`additions/aircraft_stations/`, 3zza) and the missiles stay where the game has them.
+`alm2/data/shared_launchers.json` names, per aircraft and side: the launcher, its helper station and place, the missile stations with the missile's place on each of the four rails, and the drawn launcher that goes away (`hide`). `alm2/sharedlaunchers.py` writes it into the station sheets before the store check: the entries get `rack_label` and a `companion` with `shared: true` and the launcher's own `mass_kg`; `rack_mass_kg` stays 0.
+The plugin (Families.cs `Companion.Shared`, Plan.cs, Editor.cs) writes a shared companion once however many stations name it, weighs it once, and turns stock picks beside an ALM pick on the same launcher into family picks, so the drawn launcher and ALM's are never shown together. Stock loadouts are not touched until a missile is changed.
+Racks of the same day (payload/racks.json `launcher`): `own_mount` keeps the pylon parts of the family's own stock option (the LAU-127 pair on the LAU-115 the F/A-18 draws, the ADU-703/A under the F-14's Phoenix pallets).
+
+Offers (3zy): `at` and `pitch` are in the station's own axes. A station that already points nose down brings that angle to the store, so the row gives only the difference. A store that no game file names gets its family from the row (`alm2/families.py`).

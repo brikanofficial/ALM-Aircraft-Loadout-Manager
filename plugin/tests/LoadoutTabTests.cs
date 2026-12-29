@@ -398,9 +398,9 @@ namespace Alm.Tests
             if (e2 == null || f2 == null) return;
             Assert.Equal(13222, e2.MaxTakeoffKg, 0);
             Assert.Equal(11860, f2.MaxTakeoffKg, 0);
-            Assert.Equal(8308, f2.EmptyKg, 0);                                                 // the overridden mass.empty_kg, not the mod file's 18,234
+            Assert.Equal(8308, f2.EmptyKg, 0);                                                 // additions/aircraft_weights, not the mod file's 18,234
             Assert.Equal(1415, f2.MaxFuelKg, 0);
-            Assert.Contains(f2.Notes, n => n.Kind == "mass_override");
+            Assert.DoesNotContain(f2.Notes, n => n.Kind.StartsWith("mass_override"));          // the game's own value now, not only shown by ALM
             foreach (var s in new[] { e2, f2 })
             {
                 var e = Ed(s, s == e2 ? "US" : "Italy");

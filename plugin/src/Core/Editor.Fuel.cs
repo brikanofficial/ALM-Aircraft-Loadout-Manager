@@ -213,12 +213,13 @@ namespace Alm.Core
 
         Weights WeighWith(double limitKg, bool limitBlocks, int pct = -1)
         {
-            double stores = 0, fuel = 0, buoys = 0;
+            double stores = 0, fuel = 0, buoys = 0; var shared = new List<Companion>();
             foreach (var st in Sheet.PylonStations)
             {
                 var r = Resolved(st);
                 if (!r.Carries) continue;
                 stores += r.MassKg; fuel += r.FuelKg;
+                if (r.Companion?.Shared == true && !shared.Exists(r.Companion.Same)) { shared.Add(r.Companion); stores += r.Companion.MassKg; }
             }
             if (PooledBuoys)
                 foreach (var b in Buoys) { var t = Sheet.Buoys.FindType(b.Store); if (t != null && b.Count > 0) buoys += t.UnitMassKg * b.Count; }

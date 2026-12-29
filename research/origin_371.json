@@ -13,9 +13,15 @@
   "usn_ad-5n": "US",
   "usn_ad-5w": "US",
   "usn_ad-6": "US",
-  "usn_ad-7": "US"
+  "usn_ad-7": "US",
+  "usn_a1h": "US"
  },
  "rules": [
+  [
+   "^ha-2[02]0",
+   "Spain",
+   "Hispano Aviacion HA-200 Saeta / HA-220 Super Saeta"
+  ],
   [
    "^j-11b",
    "China",
@@ -142,7 +148,7 @@
    "Westland Apache AH Mk 1: licence AH-64D (RR engines), not a redesign"
   ],
   [
-   "^(f|fa|ef|cf|ea|rf|kf|f-|a-|av-8b|b-52|c-130|p-3|ap-3|cp-140|ep-140|p-8|p8|p-2|s-2|s-3|sh-2|sh-3|sh-60|mh-60|mh60|hh-60|uh-60|s-70|s-55|s-61|ch-124|hss-2|hu_16|shu_16|qh-50|mq-9|uh-1|ah-1|ah-64|v-19|md500|ab212|ab47)",
+   "^(f|fa|ef|cf|ea|rf|kf|f-|a-|av-8b|b-52|c-130|p-3|ap-3|cp-140|ep-140|p-8|p8|p-2|s-2|s-3|sh-2|sh-3|sh-60|mh-60|mh60|hh-60|uh-60|s-70|s-55|s-61|ch-124|hss-2|hu_16|shu_16|qh-50|mq-9|ch-53|uh-1|ah-1|ah-64|v-19|md500|ab212|ab47)",
    "US",
    "US designs, incl. licence builds that were not redesigned (Agusta-Bell 212 / 47, Mitsubishi F-4EJ / HSS-2 / SH-60J, Canadian CH-124 / CP-140, Korean KF-16, F-104S)"
   ],

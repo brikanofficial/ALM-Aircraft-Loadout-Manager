@@ -520,10 +520,16 @@ namespace Alm.Tests
             Assert.Contains("PreparedData.Claim(Entry.ModDir, KeelApi.HasWhenPrepared ? KeelApi.WhenPrepared : (Func<string, System.Threading.Tasks.Task>)null, out string notPrepared)", entry);
             Assert.DoesNotContain("PreparedSheets", entry);                                        // neither the switch nor its lines in a new config.ini
             Assert.DoesNotContain("case \"preparedsheets\"", entry);
-            // 2.0.5: the two switches work from config.ini OR the settings page, and an older config.ini gets their lines appended
-            Assert.Contains("public static bool UnrestrictedDate => PageUnrestrictedDate || UnrestrictedMissionDate;", entry);
-            Assert.Contains("public static bool AnyOperatorWeapons => PageAnyOperatorWeapons || WeaponsOfEveryOperator;", entry);
+            // the two switches: config.ini, or the page of Controls & Settings where it can build one (2.0.8: its choice counts, no longer either one)
+            Assert.Contains("public static bool UnrestrictedDate => PageUnrestrictedDate ?? UnrestrictedMissionDate;", entry);
+            Assert.Contains("public static bool AnyOperatorWeapons => PageAnyOperatorWeapons ?? WeaponsOfEveryOperator;", entry);
             Assert.Contains("File.AppendAllText(path, (had.EndsWith(\"\\n\") ? \"\" : \"\\n\") + SwitchLines);", entry);
+            // Brikan 2026-12-29: no error in ALM's name when Controls & Settings refuses the game build, and the switches in the menu only once: the
+            // plugin class is not what its search looks for; ALM asks by a call, and patches the menu itself only after a refusal
+            string options = Plugin(Path.Combine("src", "Game", "OptionsPage.cs"));
+            Assert.DoesNotContain("ISettingsProvider<", entry); Assert.Contains("OptionsPage.Install(harmony);", entry);
+            Assert.DoesNotContain("[HarmonyPatch", options);
+            Assert.True(options.IndexOf("if (why == null) {", StringComparison.Ordinal) < options.IndexOf("harmony.Patch(", StringComparison.Ordinal));
             // every other setting is read and written into a new config.ini
             foreach (var key in new[] { "EnforceNations", "BlockOnLowConfidenceLimit", "BorrowStationsForBuoys", "InMemoryRacks", "AddedStations", "PylonTankFuel", "ShowOtherNationWeapons", "SonobuoysStartFull", "HideModDuplicates", "UnrestrictedMissionDate", "WeaponsOfEveryOperator" })
             {

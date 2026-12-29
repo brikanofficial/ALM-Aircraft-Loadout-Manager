@@ -43,13 +43,14 @@ namespace Alm.Core
         /// 2.0.5: the family of a saved pick ("@family|version|count"): by its id, else the station's family of the same name
         /// (the id without its "~year") that lists the version. A family's "~year" follows its stores' first-service years, so a
         /// loadout saved before a year changed keeps an id the sheet no longer has (mk-82~1983 -> mk-82~1970, aa-8~1974 -> aa-8).
+        /// 2.0.8: or the family that lists the store the old id was named after (mr_gripen_kepd350 -> kepd-350).
         public StationFamily FamilyFor(string id, string version)
         {
             var f = FindFamily(id);
             if (f != null || string.IsNullOrEmpty(id) || string.IsNullOrEmpty(version)) return f;
             string name = BaseName(id);
             foreach (var x in Families)
-                if (BaseName(x.Family) == name && x.Versions.Exists(v => string.Equals(v, version, System.StringComparison.OrdinalIgnoreCase))) return x;
+                if ((BaseName(x.Family) == name || x.Versions.Exists(v => string.Equals(v, name, System.StringComparison.OrdinalIgnoreCase))) && x.Versions.Exists(v => string.Equals(v, version, System.StringComparison.OrdinalIgnoreCase))) return x;
             return null;
         }
         static string BaseName(string family) { int i = family.IndexOf('~'); return i > 0 ? family.Substring(0, i) : family; }
@@ -215,6 +216,8 @@ namespace Alm.Core
         public List<Station> Stations = new List<Station>();
         public List<Conflict> Conflicts = new List<Conflict>();
         public List<PartRule> Parts = new List<PartRule>();
+        /// a tank drawn as part of the hull that ALM offers as a store (FORMAT.md 3zza); null on nearly every aircraft
+        public HullCut HullCut;
         public List<StockPreset> Presets = new List<StockPreset>();
         public BuoyData Buoys = new BuoyData();
         public List<string> Problems = new List<string>();
@@ -316,6 +319,7 @@ namespace Alm.Core
             sh.Origin = Json.S(root, "origin");
             sh.StationsHash = Json.S(root, "stations_hash").Trim().ToLowerInvariant();
             sh.PartStores = PartStores.Parse(Json.Get(root, "part_stores"));
+            sh.HullCut = HullCut.Parse(Json.Get(root, "hull_cut"));
             foreach (var x in Json.A(root, "brought_over_from")) if (x is string hs && hs.Trim().Length > 0) sh.BroughtOverFrom.Add(hs.Trim().ToLowerInvariant());
             foreach (var po in Json.A(root, "part_sensors"))
             {

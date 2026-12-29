@@ -385,7 +385,7 @@ namespace Alm.Tests
 
         // ------------------------------------------------------------------ [Prefer] lines
 
-        const string French = "usa_agm-114k", Usna = "usa_agm-114k_hh";
+        const string French = "usa_agm-114k", Usna = "alm_agm-114k";   // 2026-12-24: ALM's own AGM-114K takes the place of the US Naval Aviation copy (usa_agm-114k_hh)
 
         /// An editor as the game makes one (HideModDuplicates on), with the dev setup's origins and names and ALM's shipped names file.
         static Editor DevEditor(Sheet sh, int year = Rules.NoYear) => new Editor(sh) { Year = year, EnforceNations = false, Mirror = false, StoreOrigin = Origin, StoreGameNames = Game, Names = Alm };
@@ -463,6 +463,19 @@ namespace Alm.Tests
             Assert.Equal(new[] { "x_a", "x_b", "x_c" }, PreferOffered(Ed(s, names: new StoreNames()), "W1S5"));
         }
 
+        [Fact] public void A_preferred_store_that_does_not_fit_gives_way_to_the_other()
+        {
+            // 2.0.8: ALM's AIM-120A on W1S23 / W1S24 of the Block III Super Hornets: its fin meets the rail, the mod's copy fits
+            var s = Prefers(); var e = Ed(s); var w1 = s.Find("W1S1"); var f = w1.FindFamily("h");
+            f.Counts[0].NotFitting.Add("x_us");
+            Assert.Equal(new[] { "x_us" }, PreferOffered(e, "W1S1"));                            // it still fits as x2
+            f.Counts[1].NotFitting.Add("x_us");
+            Assert.Equal(new[] { "x_fr" }, PreferOffered(e, "W1S1"));
+            Assert.Null(e.PreferredOver(w1, "x_fr")); Assert.True(e.HidesVersion(w1, "x_us")); Assert.Equal("x_fr", e.DefaultVersion(w1, f));
+            foreach (var c in f.Counts) c.NotFitting.Add("x_fr");                                 // neither fits: the usual rule
+            Assert.Equal(new[] { "x_us" }, PreferOffered(e, "W1S1"));
+        }
+
         [Fact] public void A_NotOffered_store_is_picked_nowhere_and_a_preset_still_loads_it()
         {
             // 2.0.7 (Brikan 2026-12-20): cargo and paratroopers leave the hand-built loadouts; the premade ones keep them
@@ -480,7 +493,20 @@ namespace Alm.Tests
             // ALM's own file lists the seven cargo stores
             var alm = AlmTable.Value;
             foreach (var c in new[] { "fs", "fs2", "para", "supply", "vehicle", "nato_paratrooper", "nato_paratrooper2" }) Assert.True(alm.NotOffered(c), c);
-            Assert.Equal(7, alm.NotOfferedCount);
+            Assert.Equal(8, alm.NotOfferedCount); Assert.True(alm.NotOffered("swe_ls_bomb100"));
+        }
+
+        [Fact] public void A_NotOffered_line_can_name_stations_of_one_aircraft()
+        {
+            var s = Prefers(); string ac = s.Aircraft;
+            var names = StoreNames.Parse("[NotOffered]\nx_fr@" + ac + ":W1S2,W1S9 = why\n");
+            Assert.Empty(names.Problems); Assert.Equal(0, names.NotOfferedCount); Assert.Equal(2, names.NotOfferedAtCount);
+            Assert.False(names.NotOffered("x_fr")); Assert.True(names.NotOffered("X_FR", ac, "w1s2")); Assert.False(names.NotOffered("x_fr", ac, "W1S1")); Assert.False(names.NotOffered("x_fr", "other", "W1S2"));
+            var e = Ed(s, names: names);
+            Assert.Empty(PreferOffered(e, "W1S2")); Assert.False(e.HidesVersion(s.Find("W1S1"), "x_fr"));
+            Assert.Single(StoreNames.Parse("[NotOffered]\nx_fr@ab = why\n").Problems); Assert.Single(StoreNames.Parse("[NotOffered]\nx_fr@ab: = why\n").Problems);
+            foreach (var w in new[] { "W1S1", "W1S2", "W1S4", "W1S5" }) Assert.True(AlmTable.Value.NotOffered("plaaf_ls-6_250", "plan_j-35", w), w);
+            Assert.Equal(27, AlmTable.Value.NotOfferedAtCount); Assert.True(AlmTable.Value.NotOffered("plaaf_ls-6_500_zc", "plan_j-35", "W1S6")); Assert.False(AlmTable.Value.NotOffered("alm_ls-6-500kg-er", "plan_j-35", "W1S4")); Assert.False(AlmTable.Value.NotOffered("plaaf_ls-6_500_zc", "plaaf_j-16", "W1S9")); Assert.True(AlmTable.Value.NotOffered("plaaf_ld-8a_s", "plan_j-35", "W1S6")); Assert.False(AlmTable.Value.NotOffered("plaaf_ld-8a", "plaaf_j-16d", "W1S12")); Assert.True(AlmTable.Value.NotOffered("swe_lp_pod_mera", "swe_j32e", "W1S5")); Assert.False(AlmTable.Value.NotOffered("plaaf_ls-6_250", "plan_j-35", "W1S9"));
         }
 
         [Fact] public void A_preset_that_loads_the_other_store_still_loads_and_shows_it()
@@ -538,11 +564,32 @@ namespace Alm.Tests
         [Fact] public void The_names_file_prefers_the_US_Naval_Aviation_AGM_114K()
         {
             Assert.Empty(Alm.Problems);
-            Assert.Equal(4, Alm.PreferCount);                                                   // the AGM-114K, Mk 46 Mod 5, Kh-58 and AIM-120C-5 lines
-            Assert.Equal(new[] { Usna }, Alm.PreferredTo(French));
+            Assert.Equal(232, Alm.PreferCount);                                                   // the AGM-114K, Mk 46 Mod 5, Kh-58, AIM-120C-5, OFAB-250-270, HVAR, four Balk G, six Swedish bomb nine AIM-120, nine Hellfire, one PL-15, three R-37, six R-77, four Kh-35, three JSOW, two R-23, one Python 3, two PL-8, one Kh-35U and three AGM-158 lines
+            Assert.Equal(new[] { "alm_ofab-250-270" }, Alm.PreferredTo("sov_il102_fab250"));   // 2.0.8: ALM's OFAB-250-270 replaces the mod's copy
+            Assert.Equal(new[] { "alm_hvar_m34" }, Alm.PreferredTo("gre_hvar"));
+            Assert.Equal(new[] { "alm_lp_rb04c_left", "alm_lp_rb04c_right" }, Alm.PreferredTo("swe_lp_rb04c"));   // 2.0.8: the A 32A's Balk G, one per side
+            Assert.Equal(new[] { "usa_agm-114k_hh", Usna }, Alm.PreferredTo(French));
             Assert.Empty(Alm.PreferredTo(Usna));
             Assert.Equal("AGM-114K", CloseUp.Named(Game(French), null, null, French, Alm).Name);   // still one name: the French copy is hidden, not renamed
             Assert.Equal("AGM-114K", CloseUp.Named(Game(Usna), null, null, Usna, Alm).Name);
+        }
+
+        /// 2.0.8: a store with its own model for each wing (Python 4 of the F-5E wing tips, Rb 04 of the A 32A) mirrors to its twin, not to the mod's copy.
+        [Fact] public void A_store_made_for_one_wing_mirrors_to_its_twin()
+        {
+            Assert.Equal("a_right", Picking.OtherSide("a_left")); Assert.Equal("a_left", Picking.OtherSide("a_right")); Assert.Null(Picking.OtherSide("a"));
+            if (!HaveSheets) return;
+            int seen = 0;
+            foreach (var (ac, sh) in AllSheets().Where(x => x.Item1 == "ch_f-5e" || x.Item1 == "swe_a32a"))
+                foreach (var st in sh.PylonStations)
+                    foreach (var f in st.Families)
+                        foreach (var v in f.Versions.Where(v => v.StartsWith("alm_") && Picking.OtherSide(v) != null))
+                        {
+                            string m = Picking.MirrorPick(sh, sh.Find(st.Pair), Picking.Code(f.Family, v, 1), 2005);
+                            Assert.True(Picking.TryParse(m, out _, out string got, out _));
+                            Assert.Equal(Picking.OtherSide(v), got); seen++;
+                        }
+            Assert.Equal(6, seen);                                                             // Python 4, Rb 04C and Rb 04D, left and right
         }
 
         /// Brikan 2026-12-13 ("use euromod MK 46 M5"): of the two Mk 46 Mod 5 copies, the Euromod Main Pack's usn_mk46_5_air is offered and
@@ -608,8 +655,8 @@ namespace Alm.Tests
         [Fact] public void The_names_file_prefers_the_US_AIM_120C_5()
         {
             Assert.Empty(Alm.Problems);
-            Assert.Equal(new[] { "usn_aim-120c5" }, Alm.PreferredTo("spa_aim-120c"));
-            Assert.Empty(Alm.PreferredTo("usn_aim-120c5"));
+            Assert.Equal(new[] { "usn_aim-120c5", "alm_aim-120c-5" }, Alm.PreferredTo("spa_aim-120c"));   // 2.0.8: ALM's own model above both
+            Assert.Equal(new[] { "alm_aim-120c-5" }, Alm.PreferredTo("usn_aim-120c5"));
         }
 
         const string Kh58Base = "wp_as-11", Kh58Mod = "wp_as-11a";
@@ -674,6 +721,7 @@ namespace Alm.Tests
             foreach (var (ac, sh) in AllSheets())
             {
                 sheets++;
+                if (ac == "usn_sh-60b_late") continue;                // a leftover sheet: its mod replaced it by usn_sh-60b_y2k on 2026-12-23
                 var eds = new[] { DevEditor(sh), DevEditor(sh, 1985), DevEditor(sh, 1994), DevEditor(sh, 2010) };   // no date, before / from 1994
                 foreach (var st in sh.Stations)
                 {
@@ -715,7 +763,9 @@ namespace Alm.Tests
             Assert.Equal(known.OrderBy(x => x, StringComparer.OrdinalIgnoreCase), found.OrderBy(x => x, StringComparer.OrdinalIgnoreCase));
             // 2.0.4: + fr_mq-9a W1S1 / W1S2 (71 -> 73 stations, 18 -> 19 aircraft): the French Air Force MQ-9A's stock uav_agm-114k is swapped to usa_agm-114k_hh
             // (OUTDATED_SWAPS, Dec 8 choice), so the station holds the US Naval Aviation copy while its agm-114 family still lists the French one; the [Prefer] rule hides it (checked above).
-            Assert.Equal(73, usna); Assert.Equal(19, aircraft.Count);                       // the AH-1Z's four universal stations among them
+            Assert.Equal(29, usna); Assert.Equal(11, aircraft.Count);   // 2026-12-24: only stations that still list the French copy; on the others ALM's AGM-114K took its place in the list
+              // 2026-12-23: + usn_sh-60b_y2k W1S1-W1S4
+                                 // the AH-1Z's four universal stations among them
             Assert.True(sheets > 400);
         }
 

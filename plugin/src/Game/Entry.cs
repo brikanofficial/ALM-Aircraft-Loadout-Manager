@@ -20,28 +20,16 @@ namespace Alm
     /// (Keel's default; ALM sets no Keel.NoCompatPack): the data folder is found through Keel.SourceOf from an adapted copy.
     [ACPlugin(Guid, Name, Version, null, new[] { global::Controls.Plugin.Id })]
     [ACDependency(global::Controls.Plugin.Id, "0.4.0", null)]   // 0.4.0: the typed settings pages (ISettingsProvider)
-    public class Entry : IAnchorChainMod, ISettingsProvider<AlmSettings>
+    public class Entry : IAnchorChainMod   // its page under Options - Gameplay: Game/OptionsPage.cs
     {
-        // ALM's page under Options - Gameplay (Controls & Settings finds this interface and saves the values itself)
-        public string Id => Guid;
-        public string Title => Name;
-        public AlmSettings Defaults => new AlmSettings();
-        public AlmSettings Current { get; private set; } = new AlmSettings();
-        public void Apply(AlmSettings values)
-        {
-            Current = values ?? new AlmSettings();
-            Config.PageUnrestrictedDate = Current.UnrestrictedDate;
-            Config.PageAnyOperatorWeapons = Current.AnyOperatorWeapons;
-        }
-
         /// the plugin ID; also the ID of ALM's only Harmony instance (Keel 0.9.0 attributes and removes a broken patch by it) and the
         /// owner of ALM's activity scopes (Activity.Owner)
         public const string Guid = "com.brikan.seapower.aircraftloadoutmanager";
         public const string Name = "Aircraft Loadout Manager";
         /// numeric: Anchor Chain parses it with System.Version (a "-test" suffix would stop Keel loading the plugin) and compares the parts
         /// as numbers (1.10 > 1.9); never compare version strings as text
-        public const string Version = "2.0.7";
-        public const string Build = "2.0.7";
+        public const string Version = "2.0.8";
+        public const string Build = "2.0.8";
         /// The library with ALM's game-independent code (Alm.Core), next to this DLL
         public const string CoreName = "AircraftLoadoutManager.Core";
 
@@ -108,6 +96,8 @@ namespace Alm
                 catch (Exception ex) { failed++; Entry.Log.LogError("Patch " + t.Name + " failed, that part is off: " + ex); }
             }
             double tPatches = total.Elapsed.TotalMilliseconds - t0;
+            try { OptionsPage.Install(harmony); }       // ALM's switches under Options - Gameplay
+            catch (Exception ex) { Entry.Error("Options page (the switches stay in config.ini)", ex); }
             var go = new UnityEngine.GameObject("AircraftLoadoutManager3");
             UnityEngine.Object.DontDestroyOnLoad(go);
             go.AddComponent<Runner>();
@@ -198,24 +188,41 @@ namespace Alm
     /// default; they change what a player may build in the Loadout tab, never the game's premade loadouts.
     public class AlmSettings
     {
-        [Setting("Unrestricted mission date", Help = "Off: a weapon is offered from the year it entered service, as the mission date allows. On: Aircraft Loadout Manager ignores the mission date, so every weapon the aircraft can carry is offered in any year. Weapons the game itself swaps by date still follow the mission date.")]
+        public const string DateLabel = "Unrestricted mission date", DateHelp = "Off: a weapon is offered from the year it entered service, as the mission date allows. On: Aircraft Loadout Manager ignores the mission date, so every weapon the aircraft can carry is offered in any year. Weapons the game itself swaps by date still follow the mission date.";
+        [Setting(DateLabel, Help = DateHelp)]
         public bool UnrestrictedDate { get; set; } = false;
-        [Setting("Weapons of every operator", Help = "Off: an aircraft is offered the weapons its own nation used on it. On: it is offered the weapons of every nation that operated the same aircraft, for example an Iranian F-14A can load what a US F-14A can.")]
+        public const string OperatorsLabel = "Weapons of every operator", OperatorsHelp = "Off: an aircraft is offered the weapons its own nation used on it. On: it is offered the weapons of every nation that operated the same aircraft, for example an Iranian F-14A can load what a US F-14A can.";
+        [Setting(OperatorsLabel, Help = OperatorsHelp)]
         public bool AnyOperatorWeapons { get; set; } = false;
     }
 
     /// Plain settings file: <LocalLow>/Triassic Games/Sea Power/Aircraft Loadout Manager/config.ini
     internal static class Config
     {
-        /// the two 2.0.5 switches. Each is on when the settings page (Entry.Apply) OR config.ini turns it on: the file works where
-        /// Controls & Settings cannot build its pages (its 0.4.0 refuses the game build 261216b), the page once it can.
-        public static bool PageUnrestrictedDate, PageAnyOperatorWeapons;
+        /// the two 2.0.5 switches. config.ini holds them; where Controls & Settings builds ALM's page its saved choice counts instead
+        /// (Page...: null = no such page; the file's values are that page's defaults). ALM's own section of the menu writes config.ini
+        /// (Game/OptionsPage.cs), so the menu always shows what is in force.
+        public static bool? PageUnrestrictedDate, PageAnyOperatorWeapons;
         public static bool UnrestrictedMissionDate = false, WeaponsOfEveryOperator = false;
-        public static bool UnrestrictedDate => PageUnrestrictedDate || UnrestrictedMissionDate;
-        public static bool AnyOperatorWeapons => PageAnyOperatorWeapons || WeaponsOfEveryOperator;
+        public static bool UnrestrictedDate => PageUnrestrictedDate ?? UnrestrictedMissionDate;
+        public static bool AnyOperatorWeapons => PageAnyOperatorWeapons ?? WeaponsOfEveryOperator;
+        const string OldNote = "; The same switch is on ALM's page under Options - Gameplay; either one turns it on.", Note = "; The same switch is in the game's menu under Options - Gameplay; a choice made there counts.";
         const string SwitchLines =
-            "; Ignore the mission date: every weapon the aircraft can carry is offered in any year (weapons the game itself swaps by date still follow it).\n; The same switch is on ALM's page under Options - Gameplay; either one turns it on.\nUnrestrictedMissionDate=false\n" +
-            "; Offer an aircraft the weapons of every nation that operated the same airframe (an Iranian F-14A can load what a US F-14A can).\n; The same switch is on ALM's page under Options - Gameplay; either one turns it on.\nWeaponsOfEveryOperator=false\n";
+            "; Ignore the mission date: every weapon the aircraft can carry is offered in any year (weapons the game itself swaps by date still follow it).\n" + Note + "\nUnrestrictedMissionDate=false\n" +
+            "; Offer an aircraft the weapons of every nation that operated the same airframe (an Iranian F-14A can load what a US F-14A can).\n" + Note + "\nWeaponsOfEveryOperator=false\n";
+
+        /// The two switches as ALM's own section of the options menu leaves them: in force at once and written to config.ini, whose other
+        /// lines stay as they are.
+        public static void SaveSwitches(bool unrestrictedDate, bool everyOperator)
+        {
+            if (UnrestrictedMissionDate == unrestrictedDate && WeaponsOfEveryOperator == everyOperator) return;
+            UnrestrictedMissionDate = unrestrictedDate; WeaponsOfEveryOperator = everyOperator;
+            string path = Path.Combine(Entry.UserDir, "config.ini");
+            string text = File.Exists(path) ? File.ReadAllText(path) : "";
+            File.WriteAllText(path, IniText.Set(IniText.Set(text, "UnrestrictedMissionDate", unrestrictedDate), "WeaponsOfEveryOperator", everyOperator));
+            Entry.Info("Options: " + AlmSettings.DateLabel + (unrestrictedDate ? " on, " : " off, ") + AlmSettings.OperatorsLabel + (everyOperator ? " on." : " off."));
+        }
+
         /// nation rules as the editor asks them: config.ini EnforceNations, unless the settings page lifts them
         public static bool NationRules => EnforceNations && !AnyOperatorWeapons;
 
@@ -273,6 +280,7 @@ namespace Alm
                 }
                 // a config.ini from before 2.0.5: the two new switches are added at its end, nothing else is touched
                 string had = File.ReadAllText(path);
+                if (had.Contains(OldNote)) File.WriteAllText(path, had = had.Replace(OldNote, Note));   // ALM's own remark of 2.0.5, no longer right
                 if (had.IndexOf("UnrestrictedMissionDate", StringComparison.OrdinalIgnoreCase) < 0 && had.IndexOf("WeaponsOfEveryOperator", StringComparison.OrdinalIgnoreCase) < 0)
                     File.AppendAllText(path, (had.EndsWith("\n") ? "" : "\n") + SwitchLines);
                 foreach (var raw in File.ReadAllLines(path))

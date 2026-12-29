@@ -592,3 +592,314 @@ usn_mk46_mod0_air	MK 46 Mod 0,,ASW Torpedo
 usn_mk46_mod1_air	MK 46 Mod 1,,ASW Torpedo
 usn_mk54_1_air	MK 54 Mod 1,LHT,ASuW/ASW Torpedo
 wp_umgt-1m	UMGT-1M,Orlan,ASW Torpedo
+alm_ofab-250-270	OFAB-250-270,ОФАБ-250-270,Bomb
+alm_hvar_m34	5-Inch HVAR,HVAR M34,Rocket
+alm_lp_rb04c_left	Rb 04C,Robot 04C,ASM
+alm_lp_rb04c_right	Rb 04C,Robot 04C,ASM
+alm_lp_rb04d_left	Rb 04D,Robot 04D,ASM
+alm_lp_rb04d_right	Rb 04D,Robot 04D,ASM
+alm_250-kg-bomb	250 kg bomb m/50,Minbomb 250 kg m/50,Bomb
+alm_600-kg-bomb	600 kg bomb m/50,Minbomb 600 kg m/50,Bomb
+alm_500-kg-bomb	500 kg bomb m/56,Sprängbomb 500 kg m/56,Bomb
+alm_sb-m-61	sb m/61,120 kg sprängbomb m/61,Bomb
+alm_m-71	m/71,120 kg sprängbomb m/71,Bomb
+alm_aim-120a	AIM-120A,AMRAAM,AAM
+alm_aim-120b	AIM-120B,AMRAAM,AAM
+alm_aim-120c-5	AIM-120C-5,AMRAAM,AAM
+alm_aim-120c7	AIM-120C7,AMRAAM,AAM
+alm_aim-120d	AIM-120D,AMRAAM,AAM
+alm_aim-120d3	AIM-120D3,AMRAAM,AAM
+alm_agm-114b	AGM-114B,Hellfire,ASM
+alm_agm-114k	AGM-114K,Hellfire II,ASM
+alm_agm-114m	AGM-114M,Hellfire II,ASM
+alm_agm-114m_spa	AGM-114M,Hellfire II,ASM
+alm_agm-114r	AGM-114R,Hellfire II Romeo,ASM
+alm_agm-114r2	AGM-114R2,Hellfire II Romeo,ASM
+alm_agm-114l	AGM-114L,Longbow Hellfire,ASM
+alm_pl-15	PL-15,,AAM
+alm_r-37m	R-37M,,AAM
+alm_r-37m_folded	R-37M (folding fins),,AAM
+alm_r-37	R-37,Axehead,AAM
+alm_kh-35	Kh-35,Kayak,ASM
+alm_kh-35_low	Kh-35,Kayak,ASM
+alm_kh-35u	Kh-35U,Kayak,ASM
+alm_agm-158a	AGM-158A,JASSM,AGM
+alm_agm-158b	AGM-158B,JASSM-ER,AGM
+alm_agm-158b-2	AGM-158B-2,JASSM-ER,AGM
+alm_agm-158c	AGM-158C,LRASM,ASM
+alm_agm-158c-1	AGM-158C-1,LRASM,ASM
+alm_agm-158c-3	AGM-158C-3,LRASM-ER,ASM
+alm_agm-154c	AGM-154C,JSOW Block II,AGM
+alm_agm-154c-1	AGM-154C-1,JSOW Block III,AGM
+alm_agm-114a	AGM-114A,Hellfire,ASM
+alm_agm-114c	AGM-114C,Hellfire,ASM
+alm_agm-114f	AGM-114F,Interim Hellfire,ASM
+alm_agm-114n	AGM-114N,Hellfire II,ASM
+alm_agm-114p	AGM-114P,Hellfire II,ASM
+alm_agm-114k-2	AGM-114K-2,Hellfire II,ASM
+alm_agm-114k-2a	AGM-114K-2A,Hellfire II,ASM
+alm_agm-114n-5	AGM-114N-5,Hellfire II,ASM
+alm_agm-154a	AGM-154A,JSOW,AGM
+alm_agm-154b	AGM-154B,JSOW,AGM
+alm_r-77	R-77,,AAM
+alm_r-77_folded	R-77 (folded fins),,AAM
+alm_r-77_low	R-77,,AAM
+alm_r-77_low_folded	R-77 (folded fins),,AAM
+alm_r-77-1	R-77-1,,AAM
+alm_r-77-1_folded	R-77-1 (folded fins),,AAM
+alm_r-23r	R-23R,Apex,AAM
+alm_r-23t	R-23T,Apex,AAM
+alm_sb-m-47	sb m/47,50 kg sprängbomb m/47,Bomb
+alm_python-3	Python 3,,AAM
+alm_pl-8	PL-8,,AAM
+alm_pl-8b	PL-8B,,AAM
+alm_python-4	Python 4,,AAM
+alm_python-4_left	Python 4,,AAM
+alm_python-4_right	Python 4,,AAM
+alm_pl-10	PL-10,,AAM
+alm_pl-10_low	PL-10,,AAM
+alm_kh-31a	Kh-31A,Krypton,ASM
+alm_kh-31p	Kh-31P,Krypton,ARM
+alm_aim-174b	AIM-174B,Gunslinger,AAM
+wp_9m14	AT-3,Sagger,ATGM
+alm_brimstone	Brimstone,Brimstone,AGM
+alm_derby	Derby,,AAM
+alm_iris-t_rb98	RB 98,IRIS-T,AAM
+alm_iris-t	IRIS-T,,AAM
+alm_firestreak	Firestreak,Firestreak,AAM
+alm_red-top	Red Top,Red Top,AAM
+alm_gbu-39	GBU-39,SDB,Guided Bomb
+alm_gbu-39_swe	GBU-39,SDB,Guided Bomb
+alm_pl-12	PL-12,,AAM
+alm_pl-12a	PL-12A,,AAM
+alm_aim-132	AIM-132,ASRAAM,AAM
+alm_gbu-31-v-4	GBU-31(V)4,JDAM,Guided Bomb
+alm_gbu-31-v-3-b	GBU-31(V)3/B,JDAM,Guided Bomb
+alm_gbu-32-v-2	GBU-32(V)2,JDAM,Guided Bomb
+alm_gbu-53	GBU-53,StormBreaker,Guided Bomb
+alm_gbu-31-v-1	GBU-31(V)1,JDAM,Guided Bomb
+alm_gbu-31-v-2-b	GBU-31(V)2/B,JDAM,Guided Bomb
+alm_sea-eagle	Sea Eagle,Sea Eagle,ASM
+alm_kepd-350	KEPD 350,Taurus,ASM
+alm_gbu-49	GBU-49,Enhanced Paveway II,Guided Bomb
+alm_rb-04e	RB 04E,,ASM
+alm_rb-15f	RB 15F,,ASM
+alm_kab-1500kr	KAB-1500Kr,,Guided Bomb
+alm_rb-04c	RB 04C,,ASM
+alm_rb-04d	RB 04D,,ASM
+alm_jsm	JSM,,ASM
+alm_jsm-land	JSM Land,,AGM
+alm_bk-90	BK 90,,Bomb
+alm_bk-90_gripen	BK 90,,Bomb
+alm_9m17p	9M17P,,ASM
+alm_ks-1-komet	KS-1 Komet,AS-1,ASM
+alm_we-177a	WE.177A,Nuclear,Nuclear Bomb
+alm_we-177b	WE.177B,Nuclear,Nuclear Bomb
+alm_we-177c	WE.177C,Nuclear,Nuclear Bomb
+alm_yj-12	YJ-12,,AShM
+alm_aim-26b	RB 27,Falcon,AAM
+alm_aim-4c	RB 28,Falcon,AAM
+alm_kh-38ma	Kh-38MA,,ASM
+alm_kh-38ml	Kh-38ML,,ASM
+alm_kd-88	KD-88,,ASM
+alm_kd-88a	KD-88A,,ASM
+alm_aj-168	AJ.168,Martel,ASM
+alm_as-37	AS.37,Martel,ARM
+alm_kd-88-data-link-pod	KD-88 Data-link Pod,,Data-link Pod
+alm_adm-160b	ADM-160B,MALD,Decoy
+alm_agm-142e	AGM-142E,Raptor,ASM
+alm_kd-63	KD-63,,ASM
+alm_kd-63b	KD-63B,,ASM
+alm_kd-63c	KD-63C,,ASM
+alm_yj-83kh	YJ-83KH,,AShM
+alm_yj-91-l-111	YJ-91 (L-111),,ASM
+alm_yj-91-l-112	YJ-91 (L-112),,ASM
+alm_yj-91-l-113	YJ-91 (L-113),,ASM
+alm_yj-91a	YJ-91,,ASM
+alm_an-alq-131	AN/ALQ-131,,Defensive Jamming Pod
+alm_yj-91a-antiship	YJ-91A,,ASM
+alm_ls-6-500	LS-6/500,Glide Bomb,Guided Bomb
+alm_akf-98a	AKF-98A,,ASM
+alm_kh-31m	Kh-31M,Krypton,ASM
+alm_f-18-fuel-tanks	F-18 Fuel Tanks,,Fuel Tank
+alm_1250-l-droptank	1250 l. Droptank,,Fuel Tank
+alm_1249-l-droptank	1249 l. Droptank,,Fuel Tank
+alm_aero-1d	Aero 1D,,Fuel Tank
+alm_aero-1d-centerline	Aero 1D,,Fuel Tank
+spa_80mm_rocket	80mm rocket
+spa_negrilla_50	50kg bomb,,Bomb
+spa_tank_34_ha-220	130 l. droptank
+spa_cal50_gunpod	12.7mm
+spa_lau32	2.75" rocket
+alm_f-a-18e-f-fuel-tank	F/A-18E/F Fuel Tank,,Fuel Tank
+alm_f-a-18e-f-center-mount-tank	F/A-18E/F Center Mount Tank,,Fuel Tank
+alm_1045-l-droptank_left	1045 l. Droptank,,Fuel Tank
+alm_1045-l-droptank_right	1045 l. Droptank,,Fuel Tank
+alm_1817-l-droptank	1817 l. Droptank,,Fuel Tank
+alm_hasa-m3-12-7-mm-gun-pod	HASA M3 12.7 mm gun pod,,Gun Pod
+alm_1250-l-droptank_cf-18	1250 l. Droptank,,Fuel Tank
+alm_260-gal-overwing-tank_left	260 gal overwing tank,,Fuel Tank
+alm_260-gal-overwing-tank_right	260 gal overwing tank,,Fuel Tank
+alm_455-l-droptank-hun-tank-100	455 l. Droptank,,Fuel Tank
+alm_gau-12-u	GAU-12/U,,Gun Pod
+alm_gau-12-u_spain	GAU-12/U,,Gun Pod
+alm_2-75in-ffar-m151	2.75 in FFAR M151,,Rocket
+alm_lau-3-a	LAU-3/A,,Rocket Pod
+alm_lau-32b-a	LAU-32B/A,,Rocket Pod
+alm_lau-61c-a	LAU-61C/A,,Rocket Pod
+alm_lau-61c-a_mh-60s	LAU-61C/A,,Rocket Pod
+alm_m261	M261,,Rocket Pod
+alm_gau-22-a	GAU-22/A,,Gun Pod
+alm_750-l-droptank	454 l. Droptank,,Fuel Tank
+alm_871-l-droptank_left	1136 l. Droptank,,Fuel Tank
+alm_871-l-droptank_right	1136 l. Droptank,,Fuel Tank
+alm_1500-l-droptank	645 l. Droptank,,Fuel Tank
+alm_1800-l-droptank	1500 l. Droptank,,Fuel Tank
+alm_1135-l-droptank-spa-av-8b-tank-left	1135 l. Droptank (left),,Fuel Tank
+alm_1135-l-droptank-spa-av-8b-tank-right	1135 l. Droptank (right),,Fuel Tank
+alm_645-l-droptank	645 l. Droptank,,Fuel Tank
+alm_740-l-droptank_f-104s	740 l. Droptank,,Fuel Tank
+alm_740-l-droptank	740 l. Droptank,,Fuel Tank
+alm_2250-l-droptank	2250 l. Droptank,,Fuel Tank
+alm_1100-l-droptank	1100 l. Droptank,,Fuel Tank
+alm_boz-chaff-pod_left	BOZ chaff pod,,Chaff Dispenser Pod
+alm_boz-chaff-pod_right	BOZ chaff pod,,Chaff Dispenser Pod
+alm_238-l-tank-pol-mi2urn-tank-l	238 l. Tank (left),,Fuel Tank
+alm_238-l-tank-pol-mi2urn-tank-r	238 l. Tank (right),,Fuel Tank
+alm_aim-4c_f-101b	AIM-4C,Falcon,AAM
+alm_1100l	1100 l. Droptank,,Fuel Tank
+alm_1600-l-droptank	1600 l. Droptank,,Fuel Tank
+alm_800-l-droptank-plaaf-800l-fueltank-j-10	800 l. Droptank,,Fuel Tank
+alm_1700l	1700L,,Fuel Tank
+alm_851l	851L,,Fuel Tank
+alm_800-l-droptank-j-8f-finish	800 l. Droptank (J-8F finish),,Fuel Tank
+alm_800-l-droptank-j-8i-finish	800 l. Droptank (J-8I finish),,Fuel Tank
+alm_1400l-fuel-tank	1400L Fuel Tank,,Fuel Tank
+alm_1400l-fuel-tank_j-8f	1400L Fuel Tank,,Fuel Tank
+alm_ls-6-250	LS-6/250,Glide Bomb,Guided Bomb
+alm_negrilla-50	Negrilla 50,,Bomb
+alm_akan-m-55	Akan m/55,,Gun Pod
+alm_lau-10a-a_f-5a	LAU-10A/A,,Rocket Pod
+alm_ub-32	UB-32,,Rocket Pod
+alm_ub-32-sov-mi8tv-ub32	UB-32,,Rocket Pod
+alm_ub-32-wp-ub-32-57	UB-32,,Rocket Pod
+alm_ub-32-wp-ub-32	UB-32,,Rocket Pod
+alm_lau-68	LAU-68,,Rocket Pod
+alm_lau-68-usn-lau-68	LAU-68,,Rocket Pod
+alm_lau-68a-a	LAU-68A/A,,Rocket Pod
+alm_lau-68d-a	LAU-68D/A,,Rocket Pod
+alm_lau-32b-a-usn-lau-68	LAU-32B/A,,Rocket Pod
+alm_rkl-700a-ew-pod	RKL-700A EW Pod,,Defensive Jamming Pod
+alm_litening	Litening,,Sensor Pod
+alm_litening-mr-gripen-litening	Litening,,Sensor Pod
+alm_litening-usaf-aaq-28-litening	Litening,,Sensor Pod
+alm_litening-usn-aaq-28-litening	Litening,,Sensor Pod
+alm_ub-16-57um-s-5p-chaff	UB-16-57UM (S-5P chaff),,Rocket Pod
+alm_ub-16-57um	UB-16-57UM,,Rocket Pod
+alm_m260-apkws-ii	M260 (APKWS II),,Rocket Pod
+alm_m260	M260,,Rocket Pod
+alm_m261-apkws-ii	M261 (APKWS II),,Rocket Pod
+alm_aero-6a-rocket-pod-7	Aero 6A,,Rocket Pod
+alm_aero-7a-rocket-pod-19	Aero 7A,,Rocket Pod
+alm_2000-l-droptank-mirage-2000_left	2000 l. Droptank (Mirage 2000),,Fuel Tank
+alm_2000-l-droptank-mirage-2000_right	2000 l. Droptank (Mirage 2000),,Fuel Tank
+alm_barax	Barax,,Defensive Jamming Pod
+alm_450-us-gal-drop-tank-f-105	450 US gal Drop Tank (F-105),,Fuel Tank
+alm_red-beard	Red Beard,,Bomb
+alm_m299-hellfire-launcher	M299 Hellfire launcher,,Launch Rail
+alm_an-alq-167	AN/ALQ-167,,Active Jamming Pod
+alm_legion-pod-irst21	Legion Pod (IRST21),,Sensor Pod
+alm_an-asg-34-irst21-tank-fpu-13-a	FPU-13/A IRST,,Fuel Tank
+alm_astac	ASTAC,,ELINT Pod
+alm_m35-m195	M35 (M195),,Gun Pod
+alm_reccelite	RecceLite,,Reconnaissance Pod
+alm_agm-86b	AGM-86B,ALCM,ASM
+alm_9m14-malyutka	9M14M Malyutka,Sagger,ATGM
+alm_upaz-su-24m	UPAZ (Su-24M),,Refueling Pod
+alm_upaz-1k-su-33	UPAZ-1K (Su-33),,Refueling Pod
+alm_j-15-buddy-refueling-pod	J-15 buddy refueling pod,,Refueling Pod
+alm_yings-iii	YINGS-III,,Sensor Pod
+alm_1700-l-droptank-mirage-iii-5	1700 l. Droptank (Mirage III/5),,Fuel Tank
+alm_atlis-ii	ATLIS II,,Sensor Pod
+alm_atlis-ii-with-pylon	ATLIS II,,Sensor Pod
+alm_areos-pod-reco-ng	AREOS (Pod Reco NG),,Reconnaissance Pod
+alm_an-alq-101-v-8-10-long-gondola	AN/ALQ-101(V)-8 / -10 (long gondola),,Defensive Jamming Pod
+alm_boz-102-ec-left	BOZ-102 EC,,Chaff Dispenser Pod
+alm_boz-102-ec-right	BOZ-102 EC,,Chaff Dispenser Pod
+alm_suu-11-a	SUU-11/A,,Gun Pod
+alm_sppu-22-01	SPPU-22-01,,Gun Pod
+alm_a-a42r-1-31-301	A/A42R-1 (31-301),,Refueling Pod
+alm_tarps-pod	TARPS Pod,,Reconnaissance Pod
+alm_cldp	CLDP,,Sensor Pod
+alm_cldp-variant-not-stated	CLDP,,Sensor Pod
+alm_arexis-electronic-attack-jammer-pod	Arexis Electronic Attack Jammer Pod,,Defensive Jamming Pod
+alm_an-alq-101-v-6-long	AN/ALQ-101(V)-6 (long),,Defensive Jamming Pod
+alm_remora	Remora,,Defensive Jamming Pod
+alm_mk-4-mod-0-hipeg	Mk 4 Mod 0 (HIPEG),,Gun Pod
+alm_adrian	Adrian,,Active Jamming Pod
+alm_petrus	Petrus,,Active Jamming Pod
+alm_suu-25	SUU-25,,Flare Dispenser
+alm_suu-44-a	SUU-44/A,,Flare Dispenser
+alm_an-aes-1-almds	AN/AES-1 ALMDS,,Sensor Pod
+alm_phimat	Phimat,,Chaff Dispenser Pod
+alm_g-139-hiac-1	G-139 HIAC-1,,Reconnaissance Pod
+alm_lau-5003-crv7-he	LAU-5003 (CRV7 HE),,Rocket Pod
+alm_lau-5003-crv7-sap	LAU-5003 (CRV7 SAP),,Rocket Pod
+alm_lau-5003-variant-not-stated	LAU-5003 (variant not stated),,Rocket Pod
+alm_1500-l-droptank-viggen	1326 l. Droptank (Viggen),,Fuel Tank
+alm_1500-l-droptank-viggen_ja37	1326 l. Droptank (Viggen),,Fuel Tank
+alm_77-us-gal-auxiliary-tank-h-1_left	77 US gal auxiliary tank (H-1),,Fuel Tank
+alm_77-us-gal-auxiliary-tank-h-1_right	77 US gal auxiliary tank (H-1),,Fuel Tank
+alm_650-us-gal-sponson-tank-ch-53	650 US gal sponson tank (CH-53),,Fuel Tank
+alm_aim-92	AIM-92,Stinger,AAM
+alm_wz-8-recon-drone	WZ-8 Recon Drone,,ASM
+alm_kh-41	Kh-41,Sunburn,ASM
+alm_rb-05a	RB 05A,,ASM
+alm_yj-9	YJ-9,,ASM
+alm_tarps-pod_f-14b	TARPS Pod,,Reconnaissance Pod
+spa_tank_170_f-104g	645 l. Droptank,,
+spa_tank_195_f-104g	740 l. Droptank,,
+alm_an-alq-71	AN/ALQ-71,,Defensive Jamming Pod
+alm_barracuda	Barracuda,,Defensive Jamming Pod
+alm_ka-u22-u22-a	KA / U22 / U22/A,,Defensive Jamming Pod
+alm_an-aww-13	AN/AWW-13,,Guidance Pod
+alm_an-axq-14	AN/AXQ-14,,Guidance Pod
+alm_box-3_left	BOX 3,,Chaff Dispenser Pod
+alm_box-3_right	BOX 3,,Chaff Dispenser Pod
+alm_an-ale-38-an-ale-41	AN/ALE-38 / AN/ALE-41,,Chaff Dispenser Pod
+alm_b-13l	B-13L,,Rocket Pod
+alm_kh-66	Kh-66,Grom,ASM
+alm_yj-98	YJ-98,,ASM
+alm_akf-98	AKF-98,,ASM
+alm_agm-28a	AGM-28A,Hound Dog,ASM
+alm_agm-28b	AGM-28B,Hound Dog,ASM
+alm_agm-28-hound-dog-pylon	AGM-28A,,ASM
+alm_agm-28-hound-dog-pylon_agm-28b	AGM-28B,,ASM
+alm_330-imp-gal-ferry-tank-harrier	330 imp gal ferry tank (Harrier),,Fuel Tank
+alm_1100-l-droptank-super-etendard	1100 l. Droptank (Super Etendard),,Fuel Tank
+alm_625-l-droptank-super-etendard	625 l. Droptank (Super Etendard),,Fuel Tank
+alm_600-l-droptank-super-etendard-centreline	600 l. Droptank (Super Etendard center),,Fuel Tank
+alm_1780-us-gal-drop-tank-b-47_right	1780 US gal drop tank (B-47),,Fuel Tank
+alm_1780-us-gal-drop-tank-b-47_left	1780 US gal drop tank (B-47),,Fuel Tank
+alm_j-alq-6-right	J/ALQ-6,,Defensive Jamming Pod
+alm_j-alq-6-left	J/ALQ-6,,Defensive Jamming Pod
+alm_an-asq-173-ldt-scam	AN/ASQ-173 LDT/SCAM,,Sensor Pod
+alm_tmv-018-syrel	TMV 018 Syrel,,ELINT Pod
+alm_jl-100	JL-100,,Rocket Pod
+alm_m70_viggen	13.5 cm m/70,Rocket m/70,Rocket
+alm_raketkapsel-m-70	Raketkapsel m/70,,Rocket Pod
+alm_raketkapsel-m-70_gripen	Raketkapsel m/70,,Rocket Pod
+alm_cj-20	CJ-20,,ASM
+alm_ld-8a	LD-8A,,ASM
+alm_agm-69a	AGM-69A,SRAM,ASM
+alm_b-52-sram-wing-pylon	AGM-69A,,ASM
+alm_275-us-gal-drop-tank-f-5e	275 US gal drop tank (F-5E),,Fuel Tank
+alm_cc420	CC420,,Gun Pod
+alm_an-aas-38	AN/AAS-38,,Sensor Pod
+alm_spk-39	SPK 39,,Reconnaissance Pod
+alm_indra-core	Indra CORE,,ELINT Pod
+alm_an-asd-12-sharp	AN/ASD-12 SHARP,,Reconnaissance Pod
+alm_orpheus	Orpheus,,Reconnaissance Pod
+alm_an-ale-43	AN/ALE-43,,Chaff Dispenser Pod
+alm_yj-15	YJ-15,,ASM
+alm_ls-6-500kg-er	LS-6/500 ER,Glide Bomb,Guided Bomb

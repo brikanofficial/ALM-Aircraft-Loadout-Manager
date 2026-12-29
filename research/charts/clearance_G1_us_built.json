@@ -2012,5 +2012,23 @@
   "translation": "",
   "note": "Unverified; no SAC or NATOPS confirmation found.",
   "store": "2,000 lb GP bomb"
+ },
+ "F/A-18C (Night Attack) Hornet|agm-154": {
+  "cleared_from": 1999,
+  "source": "https://man.fas.org/dod-101/sys/smart/agm-154.htm",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "first employed the JSOW during combat over southern Iraq on Jan. 25, 1999",
+  "translation": "",
+  "note": "USS Carl Vinson's air wing (F/A-18C). Navy fact file: integrated on the F/A-18C/D/E/F, deployed January 1999."
+ },
+ "F/A-18D Hornet|agm-154": {
+  "cleared_from": 1999,
+  "source": "https://man.fas.org/dod-101/sys/smart/agm-154.htm",
+  "status": "sourced",
+  "operator": "US Navy / USMC",
+  "quote": "first employed the JSOW during combat over southern Iraq on Jan. 25, 1999",
+  "translation": "",
+  "note": "USS Carl Vinson's air wing (F/A-18C). Navy fact file: integrated on the F/A-18C/D/E/F, deployed January 1999."
  }
 }

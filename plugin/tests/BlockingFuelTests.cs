@@ -194,7 +194,7 @@ namespace Alm.Tests
                         var side = e.SideClears(click);
                         var res = click(e);
                         var own = new HashSet<string>(res.Targets.SelectMany(t => s.Layout.MergeSet(t)));
-                        var lost = before.Where(kv => kv.Value != "empty" && e.Picks[kv.Key] != kv.Value && !own.Contains(kv.Key)).Select(kv => kv.Key).OrderBy(x => x, StringComparer.Ordinal).ToList();
+                        var lost = before.Where(kv => kv.Value != "empty" && e.Picks[kv.Key] != kv.Value && !own.Contains(kv.Key) && !(res.Turned.Contains(kv.Key) && e.Picks[kv.Key] != "empty")).Select(kv => kv.Key).OrderBy(x => x, StringComparer.Ordinal).ToList();
                         n++; if (by.Count > 0) blocked++;
                         if (!by.All(side.Contains) || !by.OrderBy(x => x, StringComparer.Ordinal).SequenceEqual(lost))
                             bad.Add(s.Aircraft + " " + st.Short + " " + f.Family + "/" + v + ": blockers [" + string.Join(",", by) + "] lost [" + string.Join(",", lost) + "]");

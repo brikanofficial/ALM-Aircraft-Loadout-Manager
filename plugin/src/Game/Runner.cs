@@ -39,6 +39,8 @@ namespace Alm
             catch (Exception ex) { Entry.Error("Fuel", ex); Fuel.Clear(); }
             try { PalletSplit.Tick(); }
             catch (Exception ex) { Entry.Error("Pallet split", ex); }
+            try { HullCutDraw.Tick(); }
+            catch (Exception ex) { Entry.Error("Drawn tank", ex); }
         }
     }
 }

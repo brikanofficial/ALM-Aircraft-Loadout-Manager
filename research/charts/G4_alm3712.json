@@ -28,7 +28,7 @@
     "cleared": [
      {
       "store": "AGM-114 Hellfire (4-round M299)",
-      "family": "agm-114",
+      "family": "agm-114", "on_group_of": "agm-179",
       "kind": "missile",
       "count": 4,
       "rack": "M299 launcher",
@@ -109,7 +109,7 @@
     "cleared": [
      {
       "store": "AGM-114 Hellfire (4-round M299)",
-      "family": "agm-114",
+      "family": "agm-114", "on_group_of": "agm-179",
       "kind": "missile",
       "count": 4,
       "rack": "M299 launcher",
@@ -190,7 +190,7 @@
     "cleared": [
      {
       "store": "AGM-114 Hellfire (4-round M299)",
-      "family": "agm-114",
+      "family": "agm-114", "on_group_of": "agm-179",
       "kind": "missile",
       "count": 4,
       "rack": "M299 launcher",
@@ -271,7 +271,7 @@
     "cleared": [
      {
       "store": "AGM-114 Hellfire (4-round M299)",
-      "family": "agm-114",
+      "family": "agm-114", "on_group_of": "agm-179",
       "kind": "missile",
       "count": 4,
       "rack": "M299 launcher",

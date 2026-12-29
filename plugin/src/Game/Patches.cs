@@ -26,6 +26,8 @@ namespace Alm
         {
             try { PalletSplit.Created(__result, aircraftIniName, loadoutVariant); }
             catch (Exception ex) { Entry.Error("createAircraft postfix", ex); }
+            try { HullCutDraw.Created(__result, aircraftIniName, loadoutVariant); }
+            catch (Exception ex) { Entry.Error("createAircraft postfix (drawn tank)", ex); }
             try { SweepHold.Apply(__result, aircraftIniName, loadoutVariant); }       // 2.0.3: swing wings held by their stores
             catch (Exception ex) { Entry.Error("createAircraft postfix (wing sweep)", ex); }
             try { LoadoutTrouble.Spawned(__result, aircraftIniName, loadoutVariant); }   // unusable custom loadout -> message log
@@ -45,6 +47,8 @@ namespace Alm
         // object, not the return type: a game version that returns another type still patches (the prefix with it)
         static void Postfix(object __result, string loadoutVariant, string helicopterIniName)
         {
+            try { HullCutDraw.Created(__result as ObjectBase, helicopterIniName, loadoutVariant); }
+            catch (Exception ex) { Entry.Error("createHelicopter postfix (drawn tank)", ex); }
             try { LoadoutTrouble.Spawned(__result as ObjectBase, helicopterIniName, loadoutVariant); }   // unusable custom loadout -> message log
             catch (Exception ex) { Entry.Error("createHelicopter postfix (loadout warning)", ex); }
         }

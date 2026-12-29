@@ -270,15 +270,20 @@ namespace Alm.Tests
                 r = e.Resolved(inner);
                 Assert.Equal(3, r.Count); Assert.Equal(3, r.Entry.UnitPositions.Count);
                 var plan = Plan.Build(s, e.ToDef(), 2010);
-                Assert.DoesNotContain("Ter", plan.Hide);
-                Assert.Equal("usn_mk-82|{G}".Replace("{G}", plan.Name + "_G1_5"), plan.Sections["WeaponSystem1" + plan.Name]["Station5"]);
+                // 2026-12-21 (FORMAT.md 3p, Brikan: "replace with a ALM TER rack"): the count hangs on the base game TER on the pylon,
+                // raised to it; the mod's own rack part stays hidden
+                Assert.Equal("alm_rk_bru42a", r.Entry.Container);                                // 2026-12-22: ALM's BRU-42/A model in its place
+                Assert.True(r.Entry.ContainerPlace != null && r.Entry.ContainerPlace[1] > 0);
+                Assert.Contains("Ter", plan.Hide);
+                Assert.Contains("alm_rk_bru42a", plan.Sections["WeaponSystem1" + plan.Name]["Station5"]);
                 Assert.False(plan.Sections["WeaponSystem1" + plan.Name].ContainsKey("Station18"));   // ONE game station per pylon
                 Assert.False(e.StepCount("W1S5", 1).Ok);
                 // the stock Strike loadout: the TERs come back exactly as stock loads them
                 e.LoadPreset(s.FindPreset("Strike"));
                 Assert.Equal(3, e.Resolved(inner).Count); Assert.Equal("TER", e.Resolved(inner).Carriage);
                 var stock = s.FindPreset("Strike");
-                Assert.Equal(stock.Hide.OrderBy(x => x), Plan.Build(s, e.ToDef(), 2010).Hide.OrderBy(x => x));
+                Assert.DoesNotContain("Ter", stock.Hide);                                       // the mod's loadout file shows its rack;
+                Assert.Contains("Ter", Plan.Build(s, e.ToDef(), 2010).Hide);                     // read through ALM, the base game TER (3p)
             }
         }
 

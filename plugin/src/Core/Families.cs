@@ -8,6 +8,8 @@ namespace Alm.Core
         public string Store = "", Label = "", Type = "", Icon = ""; public int Year; public double UnitMassKg;
         /// The last year a generated (chart-added) family's version is offered here (the clearance research's "until"); 0 = open.
         public int Until;
+        /// a beam-riding air-to-air missile (laser guidance: Starstreak), listed as "BR AAM"
+        public bool Beam;
     }
 
     public sealed class SheetFamily
@@ -33,11 +35,14 @@ namespace Alm.Core
         /// The launcher's ammunition file (its value carries a position group: "wp_aku-58|AKU58") and its mass; absent on the
         /// overlay companions of FORMAT.md section 14 ("" / 0)
         public string Store = ""; public double MassKg;
+        /// 2026-12-28 (FORMAT.md 3zzb): one launcher for the stores of several stations (M299): written once, weighed once
+        public bool Shared;
+        public bool Same(Companion o) => o != null && System == o.System && Station == o.Station && Value == o.Value;
         /// what the "installed" check asks for
         public string File => Store.Length > 0 ? Store : Value;
         public static Companion Parse(object cp) =>
             Json.Obj(cp) != null && Json.I(cp, "system") > 0 && Json.I(cp, "station") > 0 && Json.S(cp, "value").Length > 0
-                ? new Companion { System = Json.I(cp, "system"), Station = Json.I(cp, "station"), Value = Json.S(cp, "value"), Store = Json.S(cp, "store"), MassKg = Json.D(cp, "mass_kg") }
+                ? new Companion { System = Json.I(cp, "system"), Station = Json.I(cp, "station"), Value = Json.S(cp, "value"), Store = Json.S(cp, "store"), MassKg = Json.D(cp, "mass_kg"), Shared = Json.B(cp, "shared") }
                 : null;
     }
 
@@ -47,6 +52,8 @@ namespace Alm.Core
         public int Count; public bool Offered = true; public int System, Station;
         public string Rack = "", RackLabel = "", Mount = "group", Group = "", SourceGroup = "", Container = "", Option = "", PartsOption = "";
         public bool InMemory; public double RackMassKg;
+        /// 2026-12-25 (FORMAT.md 3zb): the places of this rack's stores are the sheet's (a store with its own height, a tilted station), not the rack file's
+        public bool Placed;
         public List<int> Attachments = new List<int>();
         public List<double[]> UnitPositions = new List<double[]>(), UnitRotations = new List<double[]>();
         public double[] UnitOffset = new double[3];
@@ -83,6 +90,15 @@ namespace Alm.Core
         /// with its top at the pylon's lock face, so a FAB-500 M-54 and M-62 sit at different heights); a store not listed uses UnitPositions
         public Dictionary<string, List<double[]>> UnitPositionsByStore;
         public List<double[]> PositionsFor(string store) => store != null && UnitPositionsByStore != null && UnitPositionsByStore.TryGetValue(store, out var p) && p.Count > 0 ? p : UnitPositions;
+        /// 2026-12-25 (FORMAT.md 3o): the rotations of a store that is turned toward a side rail (ALM's IRIS-T on a wing tip); others use UnitRotations
+        public Dictionary<string, List<double[]>> UnitRotationsByStore;
+        public List<double[]> RotationsFor(string store) => store != null && UnitRotationsByStore != null && UnitRotationsByStore.TryGetValue(store, out var p) && p.Count > 0 ? p : UnitRotations;
+        /// 2026-12-21 (alm2/storecheck_apply.py, sheet key storecheck_versions): versions of this entry the advanced store check fails
+        /// here (the store sits in the airframe, hangs off its carrier or cannot leave) while the entry's other versions are in order
+        public List<string> NotFitting = new List<string>();
+        /// taken out by the advanced store check (sheet `storecheck`): not offered, and the sheet's note says why
+        public bool CheckedOut;
+        public bool DoesNotFit(string version) => NotFitting.Exists(x => string.Equals(x, version, StringComparison.OrdinalIgnoreCase));
         public bool TooHeavy(string version) => OverMaxKg.Exists(x => string.Equals(x, version, StringComparison.OrdinalIgnoreCase));
     }
 
@@ -140,7 +156,7 @@ namespace Alm.Core
             if (f.Category.Length == 0) f.Category = SheetFamily.CategoryOfType(f.Type);
             foreach (var vo in Json.Room(f.Versions, Json.A(fo, "versions")))
             {
-                var v = new FamilyVersion { Store = Json.S(vo, "store"), Label = Json.S(vo, "label"), Type = Json.S(vo, "type"), Icon = Json.S(vo, "icon"), Year = Json.I(vo, "year"), UnitMassKg = Json.D(vo, "unit_mass_kg"), Until = Json.I(vo, "until") };
+                var v = new FamilyVersion { Store = Json.S(vo, "store"), Label = Json.S(vo, "label"), Type = Json.S(vo, "type"), Icon = Json.S(vo, "icon"), Year = Json.I(vo, "year"), UnitMassKg = Json.D(vo, "unit_mass_kg"), Until = Json.I(vo, "until"), Beam = Json.B(vo, "beam") };
                 if (v.Store.Length > 0) f.Versions.Add(v);
             }
             return f;
@@ -169,9 +185,30 @@ namespace Alm.Core
             foreach (var co in Json.Room(f.Counts, Json.A(so, "counts")))
             {
                 var c = Entry(co);
-                if (c.Count > 0 && c.System > 0 && c.Station > 0) f.Counts.Add(c);
+                if (c.Count > 0 && c.System > 0 && c.Station > 0) f.Counts.Add(Shared(c, f.Versions));
             }
             return f;
+        }
+
+        /// The reader pools values, not keys: the store names an entry is keyed by (storecheck_versions, unit_positions_by_store)
+        /// become the family's own version strings, so a sheet holds each name once.
+        static CountEntry Shared(CountEntry c, List<string> versions)
+        {
+            string same(string k) => versions.Find(v => string.Equals(v, k, StringComparison.Ordinal)) ?? k;
+            for (int i = 0; i < c.NotFitting.Count; i++) c.NotFitting[i] = same(c.NotFitting[i]);
+            if (c.UnitPositionsByStore != null)
+            {
+                var d = new Dictionary<string, List<double[]>>(c.UnitPositionsByStore.Count, StringComparer.OrdinalIgnoreCase);
+                foreach (var kv in c.UnitPositionsByStore) d[same(kv.Key)] = kv.Value;
+                c.UnitPositionsByStore = d;
+            }
+            if (c.UnitRotationsByStore != null)
+            {
+                var d = new Dictionary<string, List<double[]>>(c.UnitRotationsByStore.Count, StringComparer.OrdinalIgnoreCase);
+                foreach (var kv in c.UnitRotationsByStore) d[same(kv.Key)] = kv.Value;
+                c.UnitRotationsByStore = d;
+            }
+            return c;
         }
 
         static CountEntry Entry(object co)
@@ -181,7 +218,7 @@ namespace Alm.Core
                     Count = Json.I(co, "count"), Offered = Json.B(co, "offered", true), System = Json.I(co, "system"), Station = Json.I(co, "station"),
                     Rack = Json.S(co, "rack"), RackLabel = Json.S(co, "rack_label"), Mount = Json.S(co, "mount", "group"), Group = Json.S(co, "group"),
                     SourceGroup = Json.S(co, "source_group"), Container = Json.S(co, "container"), Option = Json.S(co, "option"),
-                    PartsOption = Json.S(co, "parts_option"), InMemory = Json.B(co, "in_memory"), RackMassKg = Json.D(co, "rack_mass_kg"),
+                    PartsOption = Json.S(co, "parts_option"), InMemory = Json.B(co, "in_memory"), Placed = Json.B(co, "placed"), RackMassKg = Json.D(co, "rack_mass_kg"),
                     Attachments = Ints(co, "attachments"), UnitPositions = Vecs(co, "unit_positions"), UnitRotations = Vecs(co, "unit_rotations"),
                     UnitOffset = Json.V3(co, "unit_offset"), StockOptions = NullIfEmpty(Json.SL(co, "stock_options")),
                 };
@@ -194,6 +231,8 @@ namespace Alm.Core
                 foreach (var x in Json.Room(c.Clears, Json.A(co, "clears"))) c.Clears.Add(new ClearRef { Station = Json.S(x, "station"), Option = Json.S(x, "option"), Family = Json.S(x, "family"), Count = Json.I(x, "count") });
                 c.Carriage = Json.S(co, "carriage"); c.When = NullIfEmpty(Json.SL(co, "when"));
                 c.OverMaxKg = Json.SL(co, "over_max_kg");
+                if (Json.Obj(Json.Get(co, "storecheck_versions")) is Dictionary<string, object> nf) c.NotFitting = nf.Keys.ToList();
+                c.CheckedOut = Json.A(co, "storecheck").Count > 0;
                 if (Json.A(co, "container_place").Count == 3) c.ContainerPlace = Json.V3(co, "container_place");
                 c.RackFuelKg = Json.D(co, "rack_fuel_kg");
                 c.PartsHide = Json.SL(co, "parts_hide");
@@ -202,6 +241,12 @@ namespace Alm.Core
                     {
                         var l = Vecs(ups, kv.Key);
                         if (l.Count > 0) (c.UnitPositionsByStore ?? (c.UnitPositionsByStore = new Dictionary<string, List<double[]>>(StringComparer.OrdinalIgnoreCase)))[kv.Key] = l;
+                    }
+                if (Json.Obj(Json.Get(co, "unit_rotations_by_store")) is Dictionary<string, object> urs)
+                    foreach (var kv in urs)
+                    {
+                        var l = Vecs(urs, kv.Key);
+                        if (l.Count > 0) (c.UnitRotationsByStore ?? (c.UnitRotationsByStore = new Dictionary<string, List<double[]>>(StringComparer.OrdinalIgnoreCase)))[kv.Key] = l;
                     }
                 c.Companion = Companion.Parse(Json.Get(co, "companion"));
                 var ad = Json.Get(co, "adapter");

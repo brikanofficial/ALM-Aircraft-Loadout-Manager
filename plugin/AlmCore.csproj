@@ -6,8 +6,8 @@
     <TargetFramework>netstandard2.1</TargetFramework>
     <AssemblyName>AircraftLoadoutManager.Core</AssemblyName>
     <RootNamespace>Alm.Core</RootNamespace>
-    <Version>2.0.7</Version>
-    <InformationalVersion>2.0.7</InformationalVersion>
+    <Version>2.0.8</Version>
+    <InformationalVersion>2.0.8</InformationalVersion>
     <LangVersion>12.0</LangVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>

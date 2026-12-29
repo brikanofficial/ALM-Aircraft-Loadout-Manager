@@ -7,6 +7,8 @@ namespace Alm.Core
         public List<string> Changed = new List<string>();
         /// stations emptied because the new pick overlaps them (named in the status line)
         public List<string> Cleared = new List<string>();
+        /// Stations whose one store moved to the pylon's other rail or adapter with this pick (NormalizeCarriage): still loaded, no clear
+        public readonly List<string> Turned = new List<string>();
         /// The stations the pick aims at - the station itself and the mirror station that took the mirrored pick (their
         /// store is replaced, not cleared as a side effect; SideClears leaves them out)
         public List<string> Targets = new List<string>();
@@ -74,7 +76,7 @@ namespace Alm.Core
         /// lists, a family's default version, the bay Add list); a loaded one still shows. So is a store a [Prefer] line of ALM's
         /// names file ranks below another store this station offers now (PreferredOver; no store origin needed).
         public bool HidesVersion(Station st, string version) =>
-            OtherNationsVersion(st, version) || HidesVersion(st, version, 0) || (Names ?? StoreNames.Active).NotOffered(version);   // [NotOffered]: on no station
+            OtherNationsVersion(st, version) || HidesVersion(st, version, 0) || (Names ?? StoreNames.Active).NotOffered(version, Sheet?.Aircraft, st?.Id);   // [NotOffered]: on no station, or not on this one
 
         /// The version is one the reference research gives other nations alone, on every family of this station that has it: not
         /// listed while ShowOtherNations is off, as HidesFamily leaves out a family stock loads for other nations only.
@@ -94,7 +96,20 @@ namespace Alm.Core
         bool HidesVersion(Station st, string version, int depth) =>
             HideModDuplicates && st != null && !string.IsNullOrEmpty(version)
             && (StoreOrigin != null && DupPairs(st).Exists(p => p.Hidden && string.Equals(p.Mod, version, StringComparison.OrdinalIgnoreCase))
-                || PreferredOver(st, version, depth) != null);
+                || PreferredOver(st, version, depth) != null || GivesWay(st, version));
+
+        /// 2026-12-24 (AIM-120A/B on the Block III Super Hornets): a preferred store the store check takes off every count of this station
+        /// gives way to a store it is preferred to that does fit here: that one is offered, the preferred one is not listed.
+        bool GivesWay(Station st, string version)
+        {
+            if (Fits(st, version)) return false;
+            var names = Names ?? StoreNames.Active;
+            return st.Families.Any(f => f.Versions.Exists(v => names.Prefers(version, v) && Fits(st, v) && Rules.InstalledReason(v, Sheet) == null));
+        }
+
+        /// An offered count of the station takes the store (no counts on the sheet: yes).
+        static bool Fits(Station st, string store) =>
+            st.Families.Any(f => HasVersion(f, store) && (!f.Counts.Exists(c => c.Offered) || f.Counts.Exists(c => c.Offered && !c.DoesNotFit(store))));
 
         /// The store [Prefer] lines rank above `version` ("version = preferred"; through other lines too: a = b, b = c
         /// ranks c above a) that hides it on this station - one the close-up lists here and does not hide itself, that can be picked now
@@ -221,7 +236,7 @@ namespace Alm.Core
                         if (other != who.Id && next.ContainsKey(other) && next[other] != "empty") { next[other] = "empty"; res.Cleared.Add(other); }
             // One store moves to the standoff adapter while the pylon's rail stations are loaded (and back) - before the
             // clears, so a loaded rail never clears the store on its pylon and the store never clears the rail
-            NormalizeCarriage(next);
+            var turned = NormalizeCarriage(next);
             Resolved Current(Station s) => Resolved(s, next.TryGetValue(s.Id, out var p) ? p : "empty");
             foreach (var who in pair == null ? new[] { st } : new[] { st, pair })
                 foreach (var id in Picking.Clears(Sheet, who, Current(who), Current))
@@ -231,21 +246,24 @@ namespace Alm.Core
             // the R2 BRU-55 beside the R1 Sparrow is stock, the same pair on the left is not), so without this a mirrored R2 x2 would be
             // "blocked by Left 1" only and clear L1 alone.
             if (pair != null) MirrorClears(st, pair, next, res);
-            if (res.Cleared.Count > 0) NormalizeCarriage(next);
+            if (res.Cleared.Count > 0) turned.AddRange(NormalizeCarriage(next));
             var moved = new List<string>();
             foreach (var kv in next)
-                if (Picks[kv.Key] != kv.Value && Picks[kv.Key] != "empty" && kv.Value != "empty" && Picking.Plain(Picks[kv.Key]) == Picking.Plain(kv.Value)
+                if (Picks[kv.Key] != kv.Value && Picks[kv.Key] != "empty" && kv.Value != "empty" && (Picking.Plain(Picks[kv.Key]) == Picking.Plain(kv.Value) || turned.Contains(kv.Key))
                     && !res.Targets.Contains(kv.Key)) moved.Add(kv.Key);
             foreach (var kv in next) if (Picks[kv.Key] != kv.Value) res.Changed.Add(kv.Key);
+            res.Turned.AddRange(turned.Where(id => next[id] != "empty" && !res.Turned.Contains(id)).Distinct());
             foreach (var id in res.Changed) Picks[id] = next[id];
             if (res.Cleared.Count > 0)
                 res.Message = (res.Message.Length > 0 ? res.Message + " " : "") + "Cleared " + string.Join(", ", res.Cleared.Select(id => Sheet.Find(id)?.Name ?? id)) + " (overlap).";
             foreach (var id in moved)
             {
                 var ms = Sheet.Find(id); var mr = ms == null ? null : Resolved(ms);
-                if (mr == null || !mr.Carries) continue;
+                if (mr == null || !mr.Carries || !mr.OnAdapter && mr.Entry?.Adapter == null) continue;     // joined a shared launcher: nothing moved
                 res.Message = (res.Message.Length > 0 ? res.Message + " " : "") + ms.Name + ": " + Picking.ShortLabel(Sheet, mr)
-                    + (mr.OnAdapter ? " moved to the adapter (rails loaded)." : " back on the pylon.");
+                    + ((mr.OnAdapter ? mr.Entry : mr.Entry?.Adapter)?.Option.Length > 0   // FORMAT.md 3s: a stock option of its own (F-8)
+                        ? (mr.OnAdapter ? " moved to the twin rail (its other rail is loaded)." : " back on the single rail.")
+                        : mr.OnAdapter ? " moved to the adapter (rails loaded)." : " back on the pylon.");
             }
             return res;
         }
@@ -272,18 +290,53 @@ namespace Alm.Core
         /// flag follows the other picks. Returns the stations whose pick changed.
         public List<string> NormalizeCarriage(Dictionary<string, string> picks)
         {
-            var changed = new List<string>();
+            var changed = JoinLaunchers(picks);
             foreach (var id in picks.Keys.ToList())
             {
                 string p = picks[id];
-                if (!Picking.TryParse(p, out string fam, out string ver, out int n, out bool ad)) continue;
+                if (!Picking.TryParse(p, out string fam, out string ver, out int n, out bool ad) && !SingleRail(id, p, out fam, out ver, out n)) continue;
                 var e = Sheet.Find(id)?.FamilyFor(fam, ver)?.Entry(n);
                 bool want = e?.Adapter?.When != null && e.Adapter.When.Exists(w => picks.TryGetValue(w, out var q) && q != "empty");
                 if (want == ad) continue;
                 picks[id] = Picking.Code(fam, ver, n, want);
-                changed.Add(id);
+                if (!changed.Contains(id)) changed.Add(id);
             }
             return changed;
+        }
+
+        /// FORMAT.md 3zzb: once one store hangs on a shared launcher of ALM's, the stock picks beside it (a stock loadout's, on the drawn launcher)
+        /// become the family picks they equal, so all of them hang on the same one.
+        /// Returns those stations: still loaded with the same store, so neither a clear nor a block (PickResult.Turned).
+        List<string> JoinLaunchers(Dictionary<string, string> picks)
+        {
+            var joined = new List<string>();
+            var on = new List<Companion>();
+            foreach (var kv in picks)
+                if (Picking.TryParse(kv.Value, out string fam, out string ver, out int n, out _) && Sheet.Find(kv.Key)?.FamilyFor(fam, ver)?.Entry(n)?.Companion is Companion c && c.Shared) on.Add(c);
+            if (on.Count == 0) return joined;
+            foreach (var id in picks.Keys.ToList())
+                if (AsFamilyPick(id, picks[id], e => e?.Companion?.Shared == true && on.Exists(e.Companion.Same), out string fam, out string ver, out int n)) { picks[id] = Picking.Code(fam, ver, n); joined.Add(id); }
+            return joined;
+        }
+
+        /// FORMAT.md 3s: the adapter alternative is a stock option of its own - the pylon's twin rail (F-8).
+        static bool TwinRail(CountEntry e) => e?.Adapter != null && e.Adapter.Option.Length > 0;
+
+        /// A stock option (a preset's pick) on the single rail of a pylon that has a twin rail too: the family pick it equals, so it moves as well.
+        bool SingleRail(string id, string pick, out string family, out string version, out int count) => AsFamilyPick(id, pick, TwinRail, out family, out version, out count);
+
+        /// The family pick a stock option of one store equals, when its count entry is one `takes` accepts.
+        bool AsFamilyPick(string id, string pick, Func<CountEntry, bool> takes, out string family, out string version, out int count)
+        {
+            family = version = ""; count = 0;
+            var st = Sheet.Find(id); var op = st?.Find(pick); var f = op == null || op.Family.Length == 0 ? null : st.FindFamily(op.Family);
+            var e = f?.Entry(1);
+            if (e == null || !takes(e) || op.System != e.System || op.Station != e.Station) return false;
+            var v = Rules.Resolve(op, Year); if (v == null) return false;
+            string own = f.Versions.Find(x => string.Equals(x, v.Store, StringComparison.OrdinalIgnoreCase)) ?? f.Versions.Find(x => string.Equals(x, v.Round, StringComparison.OrdinalIgnoreCase));
+            if (own == null) return false;
+            family = f.Family; version = own; count = 1;
+            return true;
         }
 
         /// One count up / down on the station's count table (bomb families on racks: 1 = pylon / adapter, 2-3 = TER, 4-6 =
@@ -451,7 +504,7 @@ namespace Alm.Core
         string CodeFor(Station st, StationFamily f, string version, int count)
         {
             var e = f.Entry(count);
-            if (e != null && e.Option.Length > 0)
+            if (e != null && e.Option.Length > 0 && !TwinRail(e) && e.Companion?.Shared != true)      // a twin rail's pick stays a code: it moves with the other rail; so does one on a shared launcher
             {
                 var op = st.Find(e.Option);
                 var v = op == null ? null : Rules.Resolve(op, Year);

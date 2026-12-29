@@ -140,7 +140,7 @@ namespace Alm.Tests
         // ------------------------------------------------------------------ every store of the installed sheets
 
         /// The real designations that look like ids (all capitals or letters + digits): allowed as they are.
-        static readonly HashSet<string> Allowed = new HashSet<string>(StringComparer.Ordinal) { "TALIOS", "LITENING", "BL755", "BBM2", "CRV7", "MU90", "PGM500", "PGM2000", "Supply", "Vehicle" };
+        static readonly HashSet<string> Allowed = new HashSet<string>(StringComparer.Ordinal) { "TALIOS", "LITENING", "BL755", "BBM2", "CRV7", "CC420", "MU90", "PGM500", "PGM2000", "Supply", "Vehicle" };
         static readonly Regex Cjk = new Regex(@"[　-鿿＀-￯]");
 
         /// Why a shown name is raw (an internal id, a file stem, empty, a sentence, characters the UI font has no glyphs for); null = fine.
@@ -198,6 +198,34 @@ namespace Alm.Tests
             Assert.True(seen.Count > 600);
         }
 
+        /// Brikan, 2026-12-29 ("have AIM-9 missiles in multiple categories, aside for the AIM-9C, which is radar guided"): mods name every
+        /// air-to-air missile "AAM", the base game "IR AAM" / "SARH AAM" / "AR AAM", so one family stood under two type buttons.
+        [Fact] public void An_air_to_air_missile_is_typed_by_its_guidance()
+        {
+            if (!HaveSheets) return;
+            var bad = new SortedSet<string>(StringComparer.Ordinal); var nines = new SortedDictionary<string, string>(StringComparer.Ordinal); int n = 0;
+            foreach (var (ac, sh) in AllSheets())
+                foreach (var st in sh.Stations) foreach (var f in st.Families) foreach (var s in f.Versions)
+                {
+                    string icon = sh.FindSheetFamily(f.Family)?.Find(s)?.Icon ?? "";
+                    var g = CloseUp.Named(Game(s), sh, f, s, Alm);
+                    if (Regex.IsMatch(g.Name, @"^AIM-9[A-Z]")) nines[s] = g.Type;
+                    if (!icon.Contains("_aam_")) continue;
+                    n++;
+                    string want = icon.Contains("_aam_ir") ? "IR AAM" : icon.Contains("_aam_sarh") ? "SARH AAM" : icon.Contains("_aam_arh") ? "AR AAM" : "BR AAM";      // the generic icon: today only the laser-guided Starstreak
+                    if (s == "usaf_air-2a") want = "Genie";           // an unguided rocket; its mod's file only simulates a guidance
+                    if (g.Type != want) bad.Add(s + " " + g.Name + ": '" + g.Type + "', not " + want);
+                }
+            _o.WriteLine(n + " places; AIM-9: " + string.Join(", ", nines.Select(k => k.Key + " " + k.Value)));
+            foreach (var b in bad) _o.WriteLine("type: " + b);
+            Assert.True(n > 1000, n + " places");
+            Assert.Empty(bad);
+            Assert.True(nines.Count >= 16, nines.Count + " AIM-9 stores");
+            var ah = Load("raac_ah_mk_1");
+            if (ah != null) Assert.Equal("BR AAM", CloseUp.Named(Game("rn_starstreak_air"), ah, null, "rn_starstreak_air", Alm).Type);
+            Assert.All(nines, k => Assert.Equal(k.Key == "usn_aim-9c" ? "SARH AAM" : "IR AAM", k.Value));
+        }
+
         [Fact] public void The_GRIPEN_RB74_example_resolves_on_its_installed_sheet()
         {
             if (!HaveSheets) return;
@@ -215,7 +243,7 @@ namespace Alm.Tests
         /// A rack name that is still an internal label: underscores, joined words, letters glued to digits ("KB4410", "LAU7"), a count
         /// prefix ("18TYPE500II"), a multiplier ("PL-15x2"), a trailing code ("500-3CH"), a digit before a word ("APU-60-2Left").
         static readonly Regex RawRack = new Regex(@"_|[a-z][A-Z]|^[A-Za-z]{2,}\d|^\d+[A-Za-z]|\dx\d|\d[A-Z]{2,}$|\d[A-Z][a-z]");
-        static readonly HashSet<string> RackAllowed = new HashSet<string>(StringComparer.Ordinal) { "MBD3-U6-68", "MBD3-U2T-1", "MBD2-67U", "MBD3-U6-68 on pylon",
+        static readonly HashSet<string> RackAllowed = new HashSet<string>(StringComparer.Ordinal) { "2P32M-K-4V", "AGML III", "Chinese triple bomb rack", "J-10 twin bomb rack", "BRU-61/A", "Balk A", "Balk B", "MBD3-U6-68", "MBD3-U2T-1", "MBD2-67U", "MBD3-U6-68 on pylon",
             "KD4-248", "KD4-546A", "KD3-547", "KD4-546A + KD3-246A", "KD3-547 + SD3-248" };   // the Tu-4's cassette holders (Soviet designations)
         static bool RawName(string n) => !string.IsNullOrEmpty(n) && !RackAllowed.Contains(n) && RawRack.IsMatch(n);
 
@@ -343,7 +371,7 @@ namespace Alm.Tests
             Assert.Equal("M261 (APKWS II)", t.Apply("x_pod", null, "adf_ah-64e").Name);
             Assert.Equal("M261 (APKWS II)", t.Apply("x_pod", null).Name);
             Assert.Empty(Alm.Problems);
-            Assert.Equal(306, Alm.Count);   /* 2.0.5: +14, stores of updated and new mods */                                                // per-aircraft lines are not counted (2.0.3: +4, R.550 Magic / Magic 2 and two rockets; 2026-12-12: +3 LS-6 MER rack labels; 2.0.4: +4, fr_mistral, gre_as11, gre_as12, fr_am-39_blk2_mod1; -7 entries of stores no sheet offers since the outdated-mod swaps, Ruling P; 2.0.5: +12 real designations, Brikan 2026-12-13 cards; mbda_meteor_mod, "Meteor (F-35 fins)", is on no sheet: not added; 2026-12-13 AGM-119B swap: -1, usn_agm-119_air is on no sheet since the Seahawks carry spa_agm-119b); 2026-12-13 master-list review: +26 names (Soviet designations, torpedo M numbers, US guided bombs, KS-1 Komet, LAU-3/A, WZ-8 ...); the 7 Swedish short names and mr_gripen_gbu39 changed in place; spa_aim-120c ("AIM-120C-5" would show twice with the Euromod usn_aim-120c5 on the spa_f-18a W1S3, W1S4, W1S7, W1S8: left out), sov_tu4ks_ks1 (its own mod already names it "KS-1 Komet", and AircraftSheetTests requires no entry), usn_agm-88c_blk5, it_seakiller_2, usn_mk46_mod0_air, usn_mk46_mod1_air, usn_mk54_1_air, rn_stingray_air, rn_stingray and fr_f17_mod1 are on no sheet: not added)
+            Assert.Equal(329, Alm.Count);   /* 2.0.8: +1, the AIR-2A Genie's type; +4, the pods of the EA-1F (Dec 28 2026 update of Cold War US Air Power), +7, the Mi-28 of the Dec 28 2026 Warsaw Pact Air Power update, +5, the new stores of the Spanish HA-200 and HA-220, +4, the Balk G stores, +1 the F-101B tank, +1 the F-104G underwing tank; 2.0.5: +14, stores of updated and new mods */                                                // per-aircraft lines are not counted (2.0.3: +4, R.550 Magic / Magic 2 and two rockets; 2026-12-12: +3 LS-6 MER rack labels; 2.0.4: +4, fr_mistral, gre_as11, gre_as12, fr_am-39_blk2_mod1; -7 entries of stores no sheet offers since the outdated-mod swaps, Ruling P; 2.0.5: +12 real designations, Brikan 2026-12-13 cards; mbda_meteor_mod, "Meteor (F-35 fins)", is on no sheet: not added; 2026-12-13 AGM-119B swap: -1, usn_agm-119_air is on no sheet since the Seahawks carry spa_agm-119b); 2026-12-13 master-list review: +26 names (Soviet designations, torpedo M numbers, US guided bombs, KS-1 Komet, LAU-3/A, WZ-8 ...); the 7 Swedish short names and mr_gripen_gbu39 changed in place; spa_aim-120c ("AIM-120C-5" would show twice with the Euromod usn_aim-120c5 on the spa_f-18a W1S3, W1S4, W1S7, W1S8: left out), sov_tu4ks_ks1 (its own mod already names it "KS-1 Komet", and AircraftSheetTests requires no entry), usn_agm-88c_blk5, it_seakiller_2, usn_mk46_mod0_air, usn_mk46_mod1_air, usn_mk54_1_air, rn_stingray_air, rn_stingray and fr_f17_mod1 are on no sheet: not added)
             Assert.Equal("LAU-61D/A (APKWS II)", Alm.Apply("usn_lau-3a_apkws", null, "usmc_ah-1z").Name);
             Assert.Equal("M261 (APKWS II)", Alm.Apply("usn_lau-3a_apkws", null, "adf_ah-64e").Name);
             var sh = Load("usmc_ah-1z");

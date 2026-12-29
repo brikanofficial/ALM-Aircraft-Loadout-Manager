@@ -54,6 +54,16 @@ namespace Alm.Tests
 
         static Resolved Empty(Editor e, Station st) => e.Resolved(st, "empty");
 
+        /// The load a clear names is one the advanced store check took out (the whole entry, or its default version).
+        static bool StoreCheckTookOut(Sheet s, Station b, ClearRef c)
+        {
+            if (c.Option.Length > 0) return false;
+            var f = b.FindFamily(c.Family);
+            if (f == null) return false;
+            string v = Picking.DefaultVersion(s, f, Rules.NoYear);
+            return f.Counts.Exists(x => x.Count == c.Count && (x.CheckedOut || x.DoesNotFit(v)));
+        }
+
         static Resolved Target(Sheet s, Editor e, Station b, ClearRef c)
         {
             if (c.Option.Length > 0) return e.Resolved(b, c.Option);
@@ -93,6 +103,7 @@ namespace Alm.Tests
                             {
                                 var b = s.Find(c.Station);
                                 if (b == null) { bad.Add(s.Aircraft + " clear " + a.Id + " -> " + c.Station + " (no station)"); continue; }
+                                if (StoreCheckTookOut(s, b, c)) continue;   // 2026-12-21: a clear towards a load the store check took out is moot
                                 Check(a, ra, b, Target(s, e, b, c), "clear " + a.Id + ":" + f.Family + "x" + ce.Count + " -> " + c.Station + ":" + (c.Option.Length > 0 ? c.Option : c.Family + "x" + c.Count));
                             }
                         }
@@ -118,7 +129,9 @@ namespace Alm.Tests
                         if (hit.Count > 0) bad.Add(s.Aircraft + " " + p.Key + ": " + st.Id + " clears " + string.Join(",", hit));
                         // the same store picked again through the family list (a count entry, as the editor does after a change)
                         if (r.Fam == null || r.Count < 1 || !r.Carries) continue;
-                        var again = e.Resolved(st, Picking.Code(r.Fam.Family, r.Version, r.Count));
+                        var next = new Dictionary<string, string>(e.Picks); next[st.Id] = Picking.Code(r.Fam.Family, r.Version, r.Count);
+                        e.NormalizeCarriage(next);                              // as Pick does: one store moves to the adapter / twin rail
+                        var again = e.Resolved(st, next[st.Id]);
                         if (again.Entry == null) continue;
                         n++;
                         hit = Picking.Clears(s, st, again, x => e.Resolved(x));

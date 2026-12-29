@@ -141,7 +141,7 @@ namespace Alm.Core
         }
 
         public static readonly string[] GroupNames = { "Air-to-air", "Air-surface", "Bombs", "Rockets", "Underwater", "Other" };
-        static readonly string[] Order = { "IR AAM", "SARH AAM", "AR AAM", "AAM", "ARM", "ASM", "Land Attack", "Guided Bomb", "Bomb", "Cluster Bomb" };
+        static readonly string[] Order = { "IR AAM", "SARH AAM", "AR AAM", "BR AAM", "AAM", "ARM", "ASM", "Land Attack", "Guided Bomb", "Bomb", "Cluster Bomb" };
         static readonly Regex Air = new Regex(@"AAM$", RegexOptions.IgnoreCase);
         static readonly Regex Surface = new Regex(@"\b(ASM|ARM|Land Attack|Land Strike|ASuW|AGM|Anti[- ]?Ship|Anti[- ]?Radiation|Cruise)\b", RegexOptions.IgnoreCase);
         static readonly Regex Bombs = new Regex(@"Bomb", RegexOptions.IgnoreCase);
@@ -162,7 +162,7 @@ namespace Alm.Core
             return 5;
         }
 
-        /// Sort key: group, then IR AAM, SARH AAM, AR AAM, AAM, ARM, ASM, Land Attack, Guided Bomb, Bomb, Cluster Bomb, then A-Z.
+        /// Sort key: group, then IR AAM, SARH AAM, AR AAM, BR AAM, AAM, ARM, ASM, Land Attack, Guided Bomb, Bomb, Cluster Bomb, then A-Z.
         public static (int, int, string) Rank(string type)
         {
             int i = Array.FindIndex(Order, o => string.Equals(o, type, StringComparison.OrdinalIgnoreCase));
@@ -202,9 +202,20 @@ namespace Alm.Core
             // a misspelled one, which would give the F/A-18 close-up a "Fule Tank" type button of its own (the name's "Fule" is
             // corrected by the store's entry in ui/store_names_alm.ini)
             if (string.Equals(sheetType, "fueltank", StringComparison.OrdinalIgnoreCase)) g.Type = FallbackType(sheetType);
+            // An air-to-air missile is typed by its guidance, as the base game does it: most mods (and ALM's own missiles) call every one
+            // "AAM", some "BVRAAM" or the missile's own name, so one family stood under two or three type buttons (AIM-9P-5 "AAM" beside
+            // AIM-9M "IR AAM"; Brikan 2026-12-29). A Type in ALM's own entry still wins (the unguided AIR-2A).
+            // Laser guidance is a word of ALM's own: "BR AAM", beam riding (Starstreak; Brikan 2026-12-29).
+            string aam = v != null && v.Beam ? "BR AAM" : AamType(v?.Icon);
+            if (aam != null && !((alm ?? StoreNames.Active).Find(store, sh?.Aircraft)?.Type.Length > 0)) g.Type = aam;
             if (g.Type.Length == 0) g.Type = FallbackType(sheetType);
             return g;
         }
+
+        /// The base game's type word of an air-to-air missile from its sheet icon, which carries the missile file's guidance
+        /// (alm2/icons.py: GuidanceType 1 infrared, 2 semi-active radar, 3 active radar); null = another store or another guidance.
+        public static string AamType(string icon) =>
+            string.IsNullOrEmpty(icon) ? null : icon.Contains("_aam_ir") ? "IR AAM" : icon.Contains("_aam_sarh") ? "SARH AAM" : icon.Contains("_aam_arh") ? "AR AAM" : null;
 
         /// The sheet's version of a store in any of its families (the first with a label); null = none.
         public static FamilyVersion SheetVersion(Sheet sh, string store)

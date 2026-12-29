@@ -10,6 +10,30 @@ namespace Alm.Core
         public string Name = "", Base = "", Round = "", Fallback = "";
         public List<int> Attachments = new List<int>();
         public List<double[]> UnitPositions = new List<double[]>(), UnitRotations = new List<double[]>();
+        /// The sheet's places are written (FORMAT.md 3zb); otherwise the rack file's own come first
+        public bool Placed;
+
+        /// The name for what the rack holds now; a placed rack also carries a mark of its places: the same rack, attachments and round
+        /// can hang differently on another station, and every copy is registered under its name only once
+        public string MakeName() => Picking.ContainerName(Base, Attachments, Round) + (Placed ? "_p" + Mark() : "");
+
+        string Mark()
+        {
+            uint h = 2166136261;
+            foreach (var list in new[] { UnitPositions, UnitRotations })
+                foreach (var v in list)
+                    foreach (char ch in V(v) + ";") h = unchecked((h ^ ch) * 16777619);
+            return h.ToString("x8", CultureInfo.InvariantCulture);
+        }
+
+        static string V(double[] v) => string.Join(",", v.Select(x => x.ToString("0.######", CultureInfo.InvariantCulture)));
+
+        /// The text of attachment i (0-based, in the order of Attachments): `file` = the rack file's own value, "" when it has none
+        public string PositionText(int i, string file) => Text(UnitPositions, i, file);
+        public string RotationText(int i, string file) => Text(UnitRotations, i, file);
+
+        string Text(List<double[]> own, int i, string file) =>
+            i < own.Count && (Placed || string.IsNullOrEmpty(file)) ? V(own[i]) : string.IsNullOrEmpty(file) ? "0,0,0" : file;
     }
 
     /// An in-memory position group (FORMAT 3c `in_memory` + `mount` group): written under a plugin key in [WeaponSystem<k>].
@@ -218,7 +242,7 @@ namespace Alm.Core
             if (e == null) { r.Why = "x" + count + " not offered here"; return r; }
             if (onAdapter && e.Adapter != null) { e = e.Adapter; r.OnAdapter = true; }   // the adapter alternative of one store
             r.Fam = f; r.Entry = e; r.Version = version; r.Count = count; r.System = e.System; r.GameStation = e.Station;
-            r.Rack = e.Rack; r.RackLabel = e.RackLabel; r.Part = PartPick.Of(e); r.Carriage = r.OnAdapter ? "adapter" : CarriageOf(e.Carriage, e.Rack, st.IsBay);
+            r.Rack = e.Rack; r.RackLabel = e.RackLabel; r.Part = PartPick.Of(e); r.Carriage = r.OnAdapter ? e.Carriage : CarriageOf(e.Carriage, e.Rack, st.IsBay);
             var ps = st.Find(version);
             if (ps != null && ps.Part != null)   // a part store picked from the type list (its version is the option id); its mass is the loadout's AdditionalMass
             {
@@ -231,6 +255,7 @@ namespace Alm.Core
             if (!f.Versions.Exists(x => string.Equals(x, version, StringComparison.OrdinalIgnoreCase))) r.Why = version + " is not a version this station takes";
             r.Why = r.Why ?? VersionReason(sh, f, version, ruleYear);
             if (r.Why == null && e.TooHeavy(version)) r.Why = "x" + count + " " + ShortVersion(sh, f, version) + " is over this pylon's weight limit";
+            if (r.Why == null && e.DoesNotFit(version)) r.Why = "x" + count + " " + ShortVersion(sh, f, version) + " does not fit this station";
             if (r.Why == null && e.IsContainer && e.Container.Length > 0) r.Why = Rules.InstalledReason(e.Container, sh);
             if (e.Companion != null) { r.Companion = e.Companion; if (r.Why == null) r.Why = Rules.InstalledReason(e.Companion.File, sh); }
             if (r.Why == null && enforceNations) r.Why = NationReason(st, f, nation) ?? VersionNationReason(f, version, nation, ruleYear);
@@ -238,7 +263,8 @@ namespace Alm.Core
             if (ready != null) { r.Value = ready; PlaceContainer(r, e); return r; }
             if (e.IsContainer && e.Container.Length > 0)
             {
-                var c = new ContainerSpec { Name = ContainerName(e.Container, e.Attachments, version), Base = e.Container, Round = version, Attachments = e.Attachments, UnitPositions = e.PositionsFor(version), UnitRotations = e.UnitRotations };   // per store
+                var c = new ContainerSpec { Placed = e.Placed, Base = e.Container, Round = version, Attachments = e.Attachments, UnitPositions = e.PositionsFor(version), UnitRotations = e.RotationsFor(version) };   // per store
+                c.Name = c.MakeName();
                 c.Fallback = e.Group.Length > 0 ? version + "|" + e.Group : version;
                 r.Container = c;
                 r.Value = c.Name + (e.Group.Length > 0 ? "|" + e.Group : "");
@@ -247,7 +273,7 @@ namespace Alm.Core
             }
             if (!e.InMemory && e.Group.Length > 0) { r.Value = version + "|" + e.Group; return r; }   // a stock group places any version
             if (e.UnitPositions.Count == 0) { r.Value = version; return r; }                           // the station point itself
-            r.Group = new GroupSpec { Positions = e.UnitPositions, Rotations = e.UnitRotations, Offset = e.UnitOffset };
+            r.Group = new GroupSpec { Positions = e.PositionsFor(version), Rotations = e.RotationsFor(version), Offset = e.UnitOffset };   // per store: a seated store (seating.py)
             r.Value = version + "|{G}";
             return r;
         }
@@ -274,6 +300,11 @@ namespace Alm.Core
             return op != null && op.Part != null ? op : null;
         }
 
+        /// The same store made for the other wing (2.0.8: "_left" / "_right" at the end of the id: Python 4 of the F-5E wing tips, Rb 04 of the A 32A), or null.
+        public static string OtherSide(string version) =>
+            version.EndsWith("_left", StringComparison.OrdinalIgnoreCase) ? version.Substring(0, version.Length - 5) + "_right"
+            : version.EndsWith("_right", StringComparison.OrdinalIgnoreCase) ? version.Substring(0, version.Length - 6) + "_left" : null;
+
         public static string MirrorPick(Sheet sh, Station pair, string pick, int year)
         {
             if (pair == null) return null;
@@ -294,7 +325,8 @@ namespace Alm.Core
             }
             var f = pair.FamilyFor(fam, version);
             if (f == null || f.Entry(count) == null) return null;
-            if (!f.Versions.Exists(x => string.Equals(x, version, StringComparison.OrdinalIgnoreCase))) version = DefaultVersion(sh, f, year);
+            if (!f.Versions.Exists(x => string.Equals(x, version, StringComparison.OrdinalIgnoreCase)))
+                version = f.Versions.FirstOrDefault(x => string.Equals(x, OtherSide(version), StringComparison.OrdinalIgnoreCase)) ?? DefaultVersion(sh, f, year);
             return Code(fam, version, count);
         }
 

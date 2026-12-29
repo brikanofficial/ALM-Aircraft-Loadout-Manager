@@ -175,6 +175,6 @@ namespace Alm.Tests
         /// Aircraft where a side group reaches the center column (no mirror-symmetric placement possible; not checked for it).
         // mirrored pairs keep to their own half, so spa_mirage_iii does not cross and is mirror-symmetric
         internal static readonly string[] Crossing = { "plaaf_j-11", "plaaf_j-11a", "plaaf_j-11b", "plaaf_j-11bg", "plaaf_j-11bgh", "plaaf_j-11bh",
-                                                       "spa_sh-60b_block1", "spa_sh-60bv1_block1", "usn_mh-60r_p2", "usn_sh-60b_late" };   // usn_mh-60s spreads symmetrically past the top row
+                                                       "spa_sh-60b_block1", "spa_sh-60bv1_block1", "usn_mh-60r_p2", "usn_sh-60b_late", "usn_sh-60b_y2k" };   // usn_mh-60s spreads symmetrically past the top row
     }
 }

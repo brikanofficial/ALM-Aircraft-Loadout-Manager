@@ -52,6 +52,18 @@ namespace Alm.Core
                 if (sheet.PartStores != null)
                     foreach (var p in sheet.Parts)
                         if (p.IsPartStoreRule && p.HiddenFor(loaded, baseHide) && !same.Contains(p.Name)) same.Add(p.Name);
+                // 2026-12-21 (FORMAT.md 3p): a count that hangs on a rack of ALM's choice instead of the airframe's own rack part
+                // (AV-8B+: the base game TER) names that part in its parts_hide - hidden here too, or the copy would show both racks
+                foreach (var kv in loaded)
+                {
+                    if (kv.Value?.Hide == null) continue;
+                    foreach (var name in kv.Value.Hide)
+                    {
+                        if (same.Contains(name)) continue;
+                        var p = sheet.Parts.Find(x => x.Name == name);
+                        if (p != null && !NeededByOthers(sheet, p, loaded, baseHide)) same.Add(name);
+                    }
+                }
                 return same;
             }
             var presetHide = basePreset?.Hide;   // null = no base stock loadout: a "preset" part takes its default
@@ -133,7 +145,7 @@ namespace Alm.Core
                 if (b == null && round == null) continue;
                 string old = c.Name;
                 c.Base = b ?? c.Base; c.Round = round ?? c.Round;
-                c.Name = Picking.ContainerName(c.Base, c.Attachments, c.Round);
+                c.Name = c.MakeName();
                 racks[old] = c.Name;
             }
             if (racks.Count > 0) Containers = Containers.GroupBy(c => c.Name).Select(g => g.First()).ToList();   // two racks that now hold the same
@@ -177,6 +189,7 @@ namespace Alm.Core
                 return d;
             }
 
+            var shared = new List<Companion>();
             var loaded = new Dictionary<string, PartPick>(StringComparer.Ordinal);   // station id -> what it carries (null = pooled buoys)
             var usedStations = new HashSet<(int, int)>();
             var pickedParts = new List<Option>();   // the part stores the loadout carries
@@ -212,7 +225,9 @@ namespace Alm.Core
                 Sec(r.System)["Station" + r.GameStation.ToString(CultureInfo.InvariantCulture)] = value;
                 if (r.Companion != null)   // e.g. the rack shell at the pylon point while the pods hang at its shoulders
                 {
-                    if (!usedStations.Add((r.Companion.System, r.Companion.Station))) { plan.Errors.Add("Two stores on game station " + r.Companion.System + "." + r.Companion.Station); continue; }
+                    bool there = r.Companion.Shared && shared.Exists(r.Companion.Same);   // the launcher another of its stores already brought
+                    if (r.Companion.Shared) shared.Add(r.Companion);
+                    if (!usedStations.Add((r.Companion.System, r.Companion.Station)) && !there) { plan.Errors.Add("Two stores on game station " + r.Companion.System + "." + r.Companion.Station); continue; }
                     Sec(r.Companion.System)["Station" + r.Companion.Station.ToString(CultureInfo.InvariantCulture)] = r.Companion.Value;
                 }
                 loaded[st.Id] = r.Part;

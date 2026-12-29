@@ -61,7 +61,7 @@ namespace Alm.Core
                 return r2;
             }
             r2.Targets.InsertRange(0, r.Targets.Where(id => !r2.Targets.Contains(id)).ToList());   // both steps aim at them
-            r2.Cleared.InsertRange(0, r.Cleared); r2.Changed.InsertRange(0, r.Changed);
+            r2.Cleared.InsertRange(0, r.Cleared); r2.Turned.InsertRange(0, r.Turned); r2.Changed.InsertRange(0, r.Changed);
             if (r.Message.Length > 0) r2.Message = (r.Message + " " + r2.Message).Trim();
             return r2;
         }
@@ -120,7 +120,7 @@ namespace Alm.Core
             foreach (var st in Sheet.Stations)
             {
                 if (!Picks.TryGetValue(st.Id, out var was) || was == "empty" || res.Targets.Contains(st.Id)) continue;
-                if (!copy.Picks.TryGetValue(st.Id, out var now) || Picking.Plain(now) != Picking.Plain(was)) l.Add(st.Id);   // pylon <-> adapter is no clear
+                if (!copy.Picks.TryGetValue(st.Id, out var now) || Picking.Plain(now) != Picking.Plain(was) && !res.Turned.Contains(st.Id)) l.Add(st.Id);   // pylon <-> adapter / twin rail is no clear
             }
             return l;
         }

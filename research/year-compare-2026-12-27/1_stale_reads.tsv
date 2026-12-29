@@ -1,0 +1,48 @@
+weapon	store	nation	alm_year	sheet_year	difference	confidence	premade_option	aircraft_count	matters_on	clearance_year	aircraft	reason	since_dec19	alm_source	store_year	nation_year_file	row_match	sheet	tab	row
+AGM-65D	usn_agm-65d	UK	1983	2007	24	High	yes	1	1		ms_p1154	no row on Dec 19	no row on Dec 19	research-override	1983	0	row	Air-to-surface missiles	AGM-65	75
+AIM-9P	usaf_aim-9p	South_Korea	1978	1990	12	High	yes	3	3		rok_f4e rok_f5e usaf_f-5e	no row on Dec 19	no row on Dec 19	base	1978	0	row	Air-to-air missiles	AIM-9	268
+AIM-9P	usaf_aim-9p	Indonesia	1978	1989	11	High	yes	2	2		idn_a-4e usaf_f-5e	no row on Dec 19	no row on Dec 19	base	1978	0	row	Air-to-air missiles	AIM-9	265
+AGM-114R2	alm_agm-114r2	France	2015	2025	10	High	no	2	2		fr_ec_665_had-e fr_ec_725	no row on Dec 19	no row on Dec 19	file	2015	0	block	Air-to-surface missiles	AGM-114	134
+Sea Skua	rn_sea_skua	South_Korea	1981	1990	9	High	yes	2	0		rok_mk99 rok_mk99_a	no row on Dec 19	no row on Dec 19	base	1981	0	row	Air-to-surface missiles	Sea Skua	18
+AGM-65D	usn_agm-65d	Singapore	1983	1992	9	High	no	1	1		sin_hunter_fga74	no row on Dec 19	no row on Dec 19	research-override	1983	0	row	Air-to-surface missiles	AGM-65	70
+AGM-65B	usn_agm-65b	Morocco	1975	1983	8	High	yes	1	1		usaf_f-5e	no row on Dec 19	no row on Dec 19	base	1975	0	row	Air-to-surface missiles	AGM-65	44
+AIM-9G	usn_aim-9g	UK	1969	1977	8	High	no	1	1		usaf_f86f	no row on Dec 19	no row on Dec 19	base	1969	0	row	Air-to-air missiles	AIM-9	99
+AIM-9G	usn_aim-9g	UK	1969	1977	8	High	yes	3	3		raf_gr3 rn_frs1 rn_nimrod_mr2	no row on Dec 19	no row on Dec 19	base	1969	0	row	Air-to-air missiles	AIM-9	99
+AIM-9E	usaf_aim-9e	Switzerland	1967	1974	7	High	no	1	1		usaf_f-5e	no row on Dec 19	no row on Dec 19	base	1967	0	row	Air-to-air missiles	AIM-9	80
+AM-39 B1	fr_am-39	Kuwait	1979	1985	6	High	yes	1	1		fr_f1c	no row on Dec 19	no row on Dec 19	base	1979	0	row	Air-to-surface missiles	AM-39	20
+Kh-25MP	wp_as-12	Czech	1980	1986	6	High	yes	1	1		sov_su7um	no row on Dec 19	no row on Dec 19	research	1980	0	row	Air-to-surface missiles	Kh-25	26
+Kh-25MP	wp_as-12	Poland	1980	1986	6	High	yes	1	1		sov_su7um	no row on Dec 19	no row on Dec 19	research	1980	0	row	Air-to-surface missiles	Kh-25	29
+Kh-23	wp_as-7	DDR	1973	1979	6	High	yes	4	2		wp_mig-23mf wp_mig-23ml wp_mig-23mla wp_mig-23mld	no row on Dec 19	no row on Dec 19	research	1973	0	row	Air-to-surface missiles	Kh-23	16
+AGM-65B	usn_agm-65b	RoC	1975	1980	5	High	yes	1	1		usaf_f-5e	no row on Dec 19	no row on Dec 19	base	1975	0	row	Air-to-surface missiles	AGM-65	39
+Kh-29L	wp_as-14a	Czech	1980	1985	5	High	yes	1	1		sov_su25	no row on Dec 19	no row on Dec 19	research	1980	0	row	Air-to-surface missiles	Kh-29	15
+AGM-114R	alm_agm-114r	South_Korea	2012	2016	4	Medium	no	1	1		rok_mh60	no row on Dec 19	no row on Dec 19	file	2012	0	block	Air-to-surface missiles	AGM-114	102
+AIM-9J	usaf_aim-9j	Chile	1972	1976	4	High	no	1	1		usaf_f-5e	row was 1978 on Dec 19	row was 1978 on Dec 19	base	1972	0	row	Air-to-air missiles	AIM-9	125
+AIM-9J	usaf_aim-9j	Chile	1972	1976	4	High	no	1	0	1973	ch_f-5e	row was 1978 on Dec 19	row was 1978 on Dec 19	base	1972	0	row	Air-to-air missiles	AIM-9	125
+AIM-7E	usn_aim-7e	Japan	1975	1971	-4	Medium	yes	1	1		jasdf_f-4ej	row was 1975 on Dec 19	row was 1975 on Dec 19	base	1963	1975	row	Air-to-air missiles	AIM-7	45
+AIM-7E-2	usn_aim-7e2	Israel	1969	1973	4	Medium	yes	1	1		iaf_f-4e_kurnass	no row on Dec 19	no row on Dec 19	base	1969	0	row	Air-to-air missiles	AIM-7	61
+R-24R	wp_aa-7c	Iraq	1980	1984	4	Low	yes	2	1		wp_mig-23mf wp_mig-23ml	no row on Dec 19	no row on Dec 19	base	1980	0	row	Air-to-air missiles	R-24	15
+R-24R	wp_aa-7c	Libya	1980	1984	4	Low	yes	2	1		wp_mig-23mf wp_mig-23mla	no row on Dec 19	no row on Dec 19	base	1980	0	row	Air-to-air missiles	R-24	17
+R-24R	wp_aa-7c	Syria	1980	1984	4	Low	yes	2	2		wp_mig-23mf wp_mig-23ml	no row on Dec 19	no row on Dec 19	base	1980	0	row	Air-to-air missiles	R-24	20
+R-24T	wp_aa-7d	Iraq	1980	1984	4	Low	yes	2	1		wp_mig-23mf wp_mig-23ml	no row on Dec 19	no row on Dec 19	base	1980	0	row	Air-to-air missiles	R-24	34
+R-24T	wp_aa-7d	Libya	1980	1984	4	Low	yes	2	1		wp_mig-23mf wp_mig-23mla	no row on Dec 19	no row on Dec 19	base	1980	0	row	Air-to-air missiles	R-24	36
+R-24T	wp_aa-7d	Syria	1980	1984	4	Low	yes	2	2		wp_mig-23mf wp_mig-23ml	no row on Dec 19	no row on Dec 19	base	1980	0	row	Air-to-air missiles	R-24	39
+R-60	wp_aa-8a	Czech	1974	1978	4	Low	no	1	0		sov_su25	no row on Dec 19	no row on Dec 19	research	1974	0	row	Air-to-air missiles	R-60	12
+Mark XI / Mark XI* (WWII)	rn_dc_mk11	Netherlands	1941	1944	3	Low	yes	1	1		rn_lynx_has2	row was 1971 on Dec 19	row was 1971 on Dec 19	base	1941	0	row	ASW	Mark XI	15
+AIM-9J	usaf_aim-9j	Spain	1972	1975	3	Low	no	2	1		spa_f1e usaf_f-5a	row was 1980 on Dec 19	row was 1980 on Dec 19	base	1972	0	row	Air-to-air missiles	AIM-9	126
+AIM-9P	usaf_aim-9p	Greece	1978	1981	3	High	no	1	1		gre_f-4e	row was 1978 on Dec 19	row was 1978 on Dec 19	base	1978	0	row	Air-to-air missiles	AIM-9	264
+AIM-9P	usaf_aim-9p	Greece	1978	1981	3	High	yes	1	1		usaf_f-5a	row was 1978 on Dec 19	row was 1978 on Dec 19	base	1978	0	row	Air-to-air missiles	AIM-9	264
+AIM-9P	usaf_aim-9p	Jordan	1978	1981	3	High	yes	1	1		usaf_f-5e	no row on Dec 19	no row on Dec 19	base	1978	0	row	Air-to-air missiles	AIM-9	267
+AIM-7E	usn_aim-7e	Iran	1971	1968	-3	Medium	yes	2	1		iriaf_f-4d iriaf_f-4e	row was 1971 on Dec 19	row was 1971 on Dec 19	base	1963	1971	row	Air-to-air missiles	AIM-7	42
+Kh-23	wp_as-7	Iraq	1973	1976	3	Low	yes	2	0		wp_mig-23mf wp_mig-23ml	no row on Dec 19	no row on Dec 19	research	1973	0	row	Air-to-surface missiles	Kh-23	14
+AGM-114K	alm_agm-114k	Netherlands	1994	1996	2	High	no	1	1		fr_ec_725	no row on Dec 19	no row on Dec 19	file	1994	0	block	Air-to-surface missiles	AGM-114	26
+AGM-158B-2	alm_agm-158b-2	Australia	2024	2026	2	Medium	no	1	1		raaf_p8	no row on Dec 19	no row on Dec 19	file	2024	0	block	Air-to-surface missiles	AGM-158	39
+PLAB-50-64	alm_plab-50	Vietnam	1981	1979	-2	Low	no	1	0		sov_be12	row was 1981 on Dec 19	row was 1981 on Dec 19	file	1964	0	block	ASW	PLAB-50	15
+AM-39 B1	fr_am-39	Libya	1979	1981	2	High	yes	1	1		fr_f1e	no row on Dec 19	no row on Dec 19	base	1979	0	row	Air-to-surface missiles	AM-39	15
+Mark XI / Mark XI* (WWII)	rn_dc_mk11	France	1941	1943	2	Low	yes	1	1		rn_lynx_has2	row was 1978 on Dec 19	row was 1978 on Dec 19	base	1941	0	row	ASW	Mark XI	14
+AIM-9J	usaf_aim-9j	Chile	1978	1976	-2	High	no	2	1		chi_hunter_fga71 ch_mirage_vfc	row was 1978 on Dec 19	row was 1978 on Dec 19	base	1972	0	row	Air-to-air missiles	AIM-9	125
+AIM-9P	usaf_aim-9p	Saudi	1978	1980	2	High	yes	2	2		rsaf_tsr2_gr51 usaf_f-5e	no row on Dec 19	no row on Dec 19	base	1978	0	row	Air-to-air missiles	AIM-9	275
+AIM-7E	usn_aim-7e	South_Korea	1979	1977	-2	Medium	yes	1	1		rok_f4e	row was 1979 on Dec 19	row was 1979 on Dec 19	base	1963	1979	row	Air-to-air missiles	AIM-7	46
+JSM	alm_jsm	Japan	2025	2026	1	High	no	1	0		jasdf_f-35b	no row on Dec 19	no row on Dec 19	file	2025	0	block	Air-to-surface missiles	JSM	13
+Mark XI / Mark XI* (WWII)	rn_dc_mk11	Australia	1942	1943	1	Medium	yes	2	2		raaf_searchmaster_b raaf_searchmaster_l	row was 1942 on Dec 19	row was 1942 on Dec 19	base	1941	1942	row	ASW	Mark XI	13
+AIM-9P	usaf_aim-9p	Thailand	1978	1979	1	High	yes	1	1		usaf_f-5e	no row on Dec 19	no row on Dec 19	base	1978	0	row	Air-to-air missiles	AIM-9	277
+AGM-78D	usn_agm-78	Israel	1973	1974	1	Medium	yes	1	1		iaf_f-4e_kurnass	no row on Dec 19	no row on Dec 19	base	1973	0	row	Air-to-surface missiles	AGM-78	13

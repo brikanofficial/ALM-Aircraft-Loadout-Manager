@@ -67,14 +67,15 @@ namespace Alm
                 if (section == "Ammunition")
                 {
                     foreach (var k in copy.Keys.Where(k => k.StartsWith("AttachmentPosition", StringComparison.OrdinalIgnoreCase) || k.StartsWith("AttachmentRotation", StringComparison.OrdinalIgnoreCase)).ToList()) copy.Remove(k);
+                    if (copy.TryGetValue(RoundMeshes.AttachmentsKey, out var upper)) copy[RoundMeshes.AttachmentsKey] = RoundMeshes.Renumber(upper, c.Attachments);   // FORMAT.md 3r
                     copy["Ammunition"] = c.Round;
                     copy["NumberOfAttachments"] = c.Attachments.Count.ToString(System.Globalization.CultureInfo.InvariantCulture);
                     for (int i = 0; i < c.Attachments.Count; i++)
                     {
                         int a = c.Attachments[i];
-                        // the base file's own attachment (authoritative); the sheet's unit position when it has none
-                        string pos = src.readValue("Ammunition", "AttachmentPosition" + a, i < c.UnitPositions.Count ? BuoyPool.V(c.UnitPositions[i]) : "0,0,0", false);
-                        string rot = src.readValue("Ammunition", "AttachmentRotation" + a, i < c.UnitRotations.Count ? BuoyPool.V(c.UnitRotations[i]) : "0,0,0", false);
+                        // the base file's own attachment, unless the sheet places the stores itself (ContainerSpec.Placed)
+                        string pos = c.PositionText(i, src.readValue("Ammunition", "AttachmentPosition" + a, "", false));
+                        string rot = c.RotationText(i, src.readValue("Ammunition", "AttachmentRotation" + a, "", false));
                         copy["AttachmentPosition" + (i + 1)] = pos; copy["AttachmentRotation" + (i + 1)] = rot;
                     }
                 }

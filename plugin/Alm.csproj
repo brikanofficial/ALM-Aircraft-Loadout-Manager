@@ -4,8 +4,8 @@
     <TargetFramework>netstandard2.1</TargetFramework>
     <AssemblyName>AircraftLoadoutManager</AssemblyName>
     <RootNamespace>Alm</RootNamespace>
-    <Version>2.0.7</Version>
-    <InformationalVersion>2.0.7</InformationalVersion>
+    <Version>2.0.8</Version>
+    <InformationalVersion>2.0.8</InformationalVersion>
     <!-- C# 12, nullable and implicit usings; our own files opt out of nullable -->
     <LangVersion>12.0</LangVersion>
     <Nullable>enable</Nullable>

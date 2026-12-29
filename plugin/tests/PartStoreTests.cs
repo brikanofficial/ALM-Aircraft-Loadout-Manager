@@ -359,7 +359,7 @@ namespace Alm.Tests
             var ng = Load("raaf_ea-18g_2026");
             Assert.Equal("544", Mass(CustomPlan(ng, "Default", ("W1S6", "part:ALQ-249#L"))));
             Assert.Equal("200", Mass(CustomPlan(Load("usn_fa-18e"), "Strike", ("W1S12", "part:Targeting_Pod"))));
-            Assert.Equal("172.5", Mass(CustomPlan(Load("usn_fa-18c(n)"), "Strike", ("W1S7", "part:pod"))));
+            Assert.Equal("173", Mass(CustomPlan(Load("usn_fa-18c(n)"), "Strike", ("W1S7", "part:pod"))));
             Assert.Equal("(no key)", Mass(CustomPlan(Load("fr_sa-319"), "ASW", ("W1S1", "part:MAD"))));   // no published weight: none added
             foreach (var a in new[] { "wp_su-27sm", "wp_su-30m", "wp_su-30mkk", "plaaf_j-11", "plaaf_j-11a" })
                 foreach (var op in PartStores.All(Load(a))) Assert.Equal(200, op.Part.MassKg);

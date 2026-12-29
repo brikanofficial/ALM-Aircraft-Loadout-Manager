@@ -63,6 +63,11 @@ namespace Alm.Core
         readonly HashSet<string> _notOffered = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         public bool NotOffered(string store) => !string.IsNullOrWhiteSpace(store) && _notOffered.Contains(store.Trim());
         public int NotOfferedCount => _notOffered.Count;
+        /// 2026-12-28: "store@aircraft:W1S1,W1S2 = why" - not picked by hand on these stations of one aircraft (the rear places of the J-35's bay)
+        readonly HashSet<string> _notOfferedAt = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        public bool NotOffered(string store, string aircraft, string station) =>
+            NotOffered(store) || !string.IsNullOrWhiteSpace(store) && _notOfferedAt.Contains(store.Trim() + "@" + aircraft + ":" + station);
+        public int NotOfferedAtCount => _notOfferedAt.Count;
         /// The [Prefer] entries (Store = the store not offered, Name = the store ranked above it)
         public IEnumerable<Entry> PreferEntries => _preferEntries;
         public int PreferCount => _preferEntries.Count;
@@ -124,6 +129,15 @@ namespace Alm.Core
                 if (section == "notoffered")
                 {
                     if (key.IndexOfAny(new[] { ' ', '\t', '|', '/' }) >= 0) { t.Problems.Add("line " + (i + 1) + ": [NotOffered] takes one store id before '='"); continue; }
+                    int amp = key.IndexOf('@'), col = key.IndexOf(':');
+                    if (amp >= 0 || col >= 0)
+                    {
+                        var ids = col > amp + 1 && amp > 0 ? key.Substring(col + 1).Split(',') : new string[0];
+                        if (ids.Length == 0 || ids.Any(x => x.Length == 0)) { t.Problems.Add("line " + (i + 1) + ": [NotOffered] takes 'store@aircraft:station,station'"); continue; }
+                        foreach (var id in ids)
+                            if (!t._notOfferedAt.Add(key.Substring(0, col + 1) + id)) t.Problems.Add("line " + (i + 1) + ": [NotOffered] " + key.Substring(0, col + 1) + id + " given twice");
+                        continue;
+                    }
                     if (!t._notOffered.Add(key)) { t.Problems.Add("line " + (i + 1) + ": [NotOffered] " + key + " given twice"); continue; }
                     continue;
                 }

@@ -12,9 +12,9 @@ using Xunit.Abstractions;
 namespace Alm.Tests
 {
     /// Generated sheets of particular aircraft. The AH-1Z (usmc_ah-1z, US Naval Aviation) offers the LAU-68 and the APKWS II pod
-    /// on its four universal wing stations from loading-chart research (research/charts, rows flagged pod_family); its TOW is not
-    /// offered in the Custom editor (The War Zone 2016: the AH-1Z cannot fire it), a saved custom loadout leaves it out (logged)
-    /// and the mod's stock presets still load it. The Tu-4 / Tu-4KS (sov_tu4, sov_tu4ks, Warsaw Pact Air Power) offer their stock
+    /// on its four universal wing stations from loading-chart research (research/charts, rows flagged pod_family); its Hellfires
+    /// hang on the M299 launchers the mod's AGM-179 loadouts use (chart row `on_group_of`). A weapon research withdraws is not offered, a saved
+    /// custom loadout leaves it out (logged) and the stock presets still load it (the AH-1Z's TOW until the mod dropped it). The Tu-4 / Tu-4KS (sov_tu4, sov_tu4ks, Warsaw Pact Air Power) offer their stock
     /// bay groups, the researched bay layouts on their cassettes (KD4-248, KD3-547 + SD3-248) and the KS-1 pylons. Sheet tests
     /// use ALM2_STATIONS and return without it. In the "Installed stores" collection (CloseUp.Items reads the static
     /// Rules.Installed).
@@ -24,7 +24,7 @@ namespace Alm.Tests
         readonly ITestOutputHelper _o;
         public AircraftSheetTests(ITestOutputHelper o) { _o = o; }
 
-        const string French = "usa_agm-114k", Usna = "usa_agm-114k_hh";
+        const string French = "usa_agm-114k", Usna = "alm_agm-114k";
         static string Dir => TestEnv.Get(TestEnv.Stations);
         static string Here([CallerFilePath] string f = "") => Path.GetDirectoryName(f) ?? ".";
         static readonly Lazy<StoreNames> AlmTable = new Lazy<StoreNames>(() => StoreNames.Load(Path.Combine(Here(), "..", "data", StoreNames.FileName)));
@@ -77,10 +77,11 @@ namespace Alm.Tests
                 Assert.Equal(new[] { 1 }, Offered(st, "usn_lau-3a_apkws"));                   // added from the chart (Bell / Wikipedia), from 2012
                 bool outer = id == "W1S1" || id == "W1S2";
                 Assert.Equal(outer, st.FindFamily("usn_lau-10a") != null);                    // stock CAS: Zuni outboard only
-                Assert.Equal(outer, st.FindFamily("bgm-71") != null);                         // stock AntiArmor2 (kept, though the AH-1Z is not TOW-capable)
+                Assert.Null(st.FindFamily("bgm-71"));                                         // the mod dropped the TOW (seen 2026-12-23)
+                Assert.Equal(new[] { 4 }, Offered(st, "agm-179"));                            // JAGM: as the premade loadouts carry it
                 // the added pods hang where the stock pod hangs outboard (its rail sub-model), on the station point inboard
                 var e68 = st.FindFamily("usn_lau-68~2011").Entry(1);
-                Assert.Equal(outer ? "LAU-3" : "", e68.Group);
+                Assert.Equal(outer ? "LAU-3" : "", e68.SourceGroup);                          // 2026-12-28: ALM's LAU-68 has its own place, so the group is hung in memory
             }
             foreach (var id in new[] { "W1S6", "W1S7" })
             {
@@ -98,9 +99,9 @@ namespace Alm.Tests
             var sh = Load("usmc_ah-1z"); if (sh == null) return;
             var st = sh.Find("W1S3");
             bool Avail(int year, string store) => CloseUp.Items(Ed(sh, year), st, Game).Where(i => string.Equals(i.Store, store, StringComparison.OrdinalIgnoreCase)).Any(i => i.Available);
-            Assert.False(Avail(2010, "usn_lau-68")); Assert.True(Avail(2011, "usn_lau-68"));
+            Assert.False(Avail(2010, "alm_lau-68d-a")); Assert.True(Avail(2011, "alm_lau-68d-a")); Assert.False(Avail(2011, "usn_lau-68"));   // 2026-12-28: ALM's LAU-68D/A stands in
             Assert.False(Avail(2011, "usn_lau-3a_apkws")); Assert.True(Avail(2012, "usn_lau-3a_apkws"));
-            Assert.True(Avail(2011, "usn_lau-3a"));                                              // the stock 19-tube pod: no year
+            Assert.True(Avail(2011, "alm_lau-61c-a")); Assert.False(Avail(2011, "usn_lau-3a"));   // 2026-12-27: ALM's LAU-61C/A stands in for the stock 19-tube pod
         }
 
         [Fact]
@@ -173,48 +174,114 @@ namespace Alm.Tests
 
         static Editor EdWithoutOrigins(Sheet sh, int year = Rules.NoYear) => new Editor(sh) { Year = year, EnforceNations = false, Mirror = false, Names = Alm };
 
-        // ------------------------------------------------------------------ AH-1Z: no TOW
-        [Fact]
-        public void AH_1Z_TOW_is_not_offered_but_the_stock_preset_still_loads_it()
+        // ------------------------------------------------------------------ a withdrawn weapon (no generated sheet has one since the AH-1Z lost its TOW)
+        /// The AH-1Z with its Zuni pods marked withdrawn, as the generator writes it (family and stock options).
+        Sheet Withdrawn()
         {
-            var sh = Load("usmc_ah-1z"); if (sh == null) return;
+            var sh = Load("usmc_ah-1z"); if (sh == null) return null;
             foreach (var id in new[] { "W1S1", "W1S2" })
             {
                 var st = sh.Find(id);
-                var f = st.FindFamily("bgm-71");
-                Assert.NotNull(f); Assert.Contains("twz.com", f.Withdrawn);
-                Assert.True(st.Options.Where(o => o.Family == "bgm-71").All(o => o.Withdrawn.Length > 0));
-                var e = EdWithoutOrigins(sh, 2015);
-                Assert.True(e.HidesFamily(st, f));
-                Assert.DoesNotContain(CloseUp.Items(e, st, s => null), i => i.Store.StartsWith("usa_bgm-71", StringComparison.OrdinalIgnoreCase));
+                st.FindFamily("usn_lau-10a").Withdrawn = "test reason";
+                foreach (var o in st.Options.Where(o => o.Family == "usn_lau-10a")) o.Withdrawn = "test reason";
             }
-            Assert.Null(sh.Find("W1S3").FindFamily("bgm-71"));
-            var pre = sh.FindPreset("AntiArmor2");
-            Assert.NotNull(pre);
-            var ed = EdWithoutOrigins(sh, 2015);
-            ed.LoadPreset(pre);
-            Assert.Equal("usa_bgm-71a", ed.Resolved(sh.Find("W1S1")).Version);            // the mod's stock loadout is left as it is
-            _o.WriteLine("stock presets loading TOW: " + string.Join(", ", sh.Presets.Where(p => p.Picks.Values.Any(v => v.Contains("bgm-71"))).Select(p => p.Key)));
+            return sh;
         }
 
         [Fact]
-        public void A_saved_custom_loadout_with_TOW_leaves_it_out_and_keeps_the_rest()
+        public void A_withdrawn_weapon_is_not_offered_but_the_stock_preset_still_loads_it()
         {
-            var sh = Load("usmc_ah-1z"); if (sh == null) return;
+            var sh = Withdrawn(); if (sh == null) return;
+            foreach (var id in new[] { "W1S1", "W1S2" })
+            {
+                var st = sh.Find(id); var e = EdWithoutOrigins(sh, 2015);
+                Assert.True(e.HidesFamily(st, st.FindFamily("usn_lau-10a")));
+                Assert.DoesNotContain(CloseUp.Items(e, st, s => null), i => i.Store == "usn_lau-10a");
+            }
             var ed = EdWithoutOrigins(sh, 2015);
-            ed.LoadPreset(sh.FindPreset("AntiArmor2"));
-            var def = ed.ToDef("old custom");                                               // a custom loadout saved with the TOW
-            Assert.Contains(def.Picks.Values, v => v.Contains("bgm-71"));
+            ed.LoadPreset(sh.FindPreset("CAS"));
+            Assert.Equal("1.1:usn_lau-10a|LAU-3", ed.Resolved(sh.Find("W1S1")).Stock.Id);              // the mod's stock loadout is left as it is
+        }
+
+        [Fact]
+        public void A_saved_custom_loadout_with_a_withdrawn_weapon_leaves_it_out_and_keeps_the_rest()
+        {
+            var sh = Withdrawn(); if (sh == null) return;
+            var ed = EdWithoutOrigins(sh, 2015);
+            ed.LoadPreset(sh.FindPreset("CAS"));
+            var def = ed.ToDef("old custom");
+            Assert.Contains(def.Picks.Values, v => v.Contains("usn_lau-10a"));
             var e2 = EdWithoutOrigins(sh, 2015);
             e2.LoadDef(def);                                                                // no exception
             Assert.Equal(2, e2.DroppedPicks.Count);
-            Assert.All(e2.DroppedPicks, d => Assert.Contains("twz.com", d));
+            Assert.All(e2.DroppedPicks, d => Assert.Contains("test reason", d));
             Assert.False(e2.Resolved(sh.Find("W1S1")).Carries);
-            Assert.True(e2.Resolved(sh.Find("W1S3")).Carries);                              // the inboard Hellfires stay
-            var plan = Plan.Build(sh, def, 2015);                                           // the game side writes it without the TOW
+            Assert.True(e2.Resolved(sh.Find("W1S3")).Carries);                              // the inboard pods stay
+            var plan = Plan.Build(sh, def, 2015);                                           // the game side writes it without the weapon
             Assert.Equal(2, plan.Dropped.Count);
             Assert.Empty(plan.Errors);
-            Assert.DoesNotContain(plan.Sections.Values.SelectMany(d => d.Values), v => v.Contains("bgm-71"));
+            Assert.DoesNotContain(plan.Sections.Values.SelectMany(d => d.Values), v => v.Contains("usn_lau-10a"));
+        }
+
+        // ------------------------------------------------------------------ F-8: single rail and twin rail (FORMAT.md 3s)
+        [Theory]
+        [InlineData("usn_f-8c")] [InlineData("usn_f-8e")] [InlineData("usn_f-8j")] [InlineData("ph_f-8h")] [InlineData("fr_f-8efn")]
+        public void F_8_an_inner_Sidewinder_moves_to_the_twin_rail_and_keeps_the_outer_one(string ac)
+        {
+            var sh = Load(ac); if (sh == null) return;
+            foreach (var (inner, outer) in new[] { ("W1S1", "W1S5"), ("W1S2", "W1S6") })
+                foreach (bool outerFirst in new[] { false, true })
+                {
+                    var e = EdWithoutOrigins(sh);
+                    Station i = sh.Find(inner), o = sh.Find(outer);
+                    string iv = i.FindFamily("aim-9").Default, ov = o.FindFamily("aim-9").Default;
+                    if (outerFirst) Assert.True(e.PickStore(outer, "aim-9", ov).Ok);
+                    var r1 = e.PickStore(inner, "aim-9", iv); Assert.True(r1.Ok); Assert.Empty(r1.Cleared);
+                    Assert.Equal(outerFirst, e.Resolved(i).OnAdapter);
+                    if (!outerFirst)
+                    {
+                        var r2 = e.PickStore(outer, "aim-9", ov); Assert.True(r2.Ok); Assert.Empty(r2.Cleared);
+                        Assert.Contains("twin rail", r2.Message);
+                    }
+                    Assert.True(e.Resolved(i).OnAdapter); Assert.True(e.Resolved(i).Carries); Assert.True(e.Resolved(o).Carries);
+                    var plan = Plan.Build(sh, e.ToDef(), Rules.NoYear);
+                    Assert.Empty(plan.Errors);
+                    int n = inner == "W1S1" ? 1 : 2;
+                    var d = plan.Sections["WeaponSystem1" + plan.Name];
+                    Assert.False(d.TryGetValue("Station" + n, out var one) && one.Length > 0 && one != "empty");
+                    Assert.StartsWith(iv, d["Station" + (n + 2)]);
+                    Assert.Contains(n == 1 ? "lau-9_i_l" : "lau-9_i_r", plan.Hide);
+                    Assert.DoesNotContain(n == 1 ? "lau-9_o_r" : "lau-9_o_l", plan.Hide);
+                    var back = e.Pick(outer, "empty"); Assert.True(back.Ok);
+                    Assert.False(e.Resolved(i).OnAdapter); Assert.True(e.Resolved(i).Carries);
+                    Assert.Contains("single rail", back.Message);
+                }
+        }
+
+        [Fact]
+        public void F_8_a_premade_pair_of_inner_Sidewinders_stays_when_the_outer_ones_are_added()
+        {
+            var sh = Load("usn_f-8c"); if (sh == null) return;
+            var e = EdWithoutOrigins(sh);
+            e.LoadPreset(sh.FindPreset("AirToAir"));                                        // the two single rails
+            Assert.StartsWith("1.1:", e.Picks["W1S1"]); Assert.StartsWith("1.2:", e.Picks["W1S2"]);   // the preset is left as it is
+            Assert.Empty(e.PickBlockers(x => x.PickStore("W1S6", "aim-9", "usn_aim-9b")));   // not drawn as blocked
+            var r = e.PickStore("W1S6", "aim-9", "usn_aim-9b");
+            Assert.True(r.Ok); Assert.Empty(r.Cleared); Assert.Contains("twin rail", r.Message);
+            Assert.True(e.Resolved(sh.Find("W1S2")).OnAdapter); Assert.StartsWith("1.1:", e.Picks["W1S1"]);
+        }
+
+        [Fact]
+        public void The_F_84_offers_ALMs_HVAR_in_place_of_the_mods()
+        {
+            var sh = Load("gre_f-84"); if (sh == null) return;
+            foreach (var id in new[] { "W1S3", "W1S4", "W1S5", "W1S6", "W1S7", "W1S8" })
+            {
+                var st = sh.Find(id);
+                Assert.Equal(new[] { 1, 2 }, Offered(st, "gre_hvar"));
+                var items = CloseUp.Items(Ed(sh, 1960), st, Game).Select(i => i.Store).ToList();
+                Assert.Contains("alm_hvar_m34", items); Assert.DoesNotContain("gre_hvar", items);
+            }
         }
 
         // ------------------------------------------------------------------ Tu-4 / Tu-4KS: researched bay layouts

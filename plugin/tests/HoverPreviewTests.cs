@@ -21,7 +21,7 @@ namespace Alm.Tests
             var preview = e.SideClears(click);
             Assert.Equal(before, new Dictionary<string, string>(e.Picks));
             var res = click(e);
-            var changed = before.Where(kv => kv.Value != "empty" && e.Picks[kv.Key] != kv.Value && !res.Targets.Contains(kv.Key)).Select(kv => kv.Key);
+            var changed = before.Where(kv => kv.Value != "empty" && e.Picks[kv.Key] != kv.Value && !res.Targets.Contains(kv.Key) && !(res.Turned.Contains(kv.Key) && e.Picks[kv.Key] != "empty")).Select(kv => kv.Key);
             Assert.Equal(changed.OrderBy(x => x, StringComparer.Ordinal), preview.OrderBy(x => x, StringComparer.Ordinal));
             Assert.Equal(res.Cleared.Distinct().OrderBy(x => x, StringComparer.Ordinal), preview.OrderBy(x => x, StringComparer.Ordinal));
             return preview;
@@ -187,7 +187,7 @@ namespace Alm.Tests
                         var preview = e.SideClears(click);
                         bool same = before.Count == e.Picks.Count && before.All(kv => e.Picks[kv.Key] == kv.Value);
                         var res = click(e);
-                        var changed = before.Where(kv => kv.Value != "empty" && e.Picks[kv.Key] != kv.Value && !res.Targets.Contains(kv.Key)).Select(kv => kv.Key).OrderBy(x => x, StringComparer.Ordinal).ToList();
+                        var changed = before.Where(kv => kv.Value != "empty" && e.Picks[kv.Key] != kv.Value && !res.Targets.Contains(kv.Key) && !(res.Turned.Contains(kv.Key) && e.Picks[kv.Key] != "empty")).Select(kv => kv.Key).OrderBy(x => x, StringComparer.Ordinal).ToList();
                         var cleared = res.Cleared.Distinct().OrderBy(x => x, StringComparer.Ordinal).ToList();
                         var pv = preview.OrderBy(x => x, StringComparer.Ordinal).ToList();
                         n++; if (pv.Count > 0) hits++;
@@ -210,7 +210,7 @@ namespace Alm.Tests
                         var before = new Dictionary<string, string>(e.Picks);
                         var preview = e.SideClears(click).OrderBy(x => x, StringComparer.Ordinal).ToList();
                         var res = click(e);
-                        var changed = before.Where(kv => kv.Value != "empty" && e.Picks[kv.Key] != kv.Value && !res.Targets.Contains(kv.Key)).Select(kv => kv.Key).OrderBy(x => x, StringComparer.Ordinal).ToList();
+                        var changed = before.Where(kv => kv.Value != "empty" && e.Picks[kv.Key] != kv.Value && !res.Targets.Contains(kv.Key) && !(res.Turned.Contains(kv.Key) && e.Picks[kv.Key] != "empty")).Select(kv => kv.Key).OrderBy(x => x, StringComparer.Ordinal).ToList();
                         pods++;
                         if (!preview.SequenceEqual(changed)) bad.Add(s.Aircraft + " pod " + pod.Short + " choice " + c + ": preview [" + string.Join(",", preview) + "] diff [" + string.Join(",", changed) + "]");
                         Assert.All(pod.Stations, id => Assert.Contains(id, res.Targets));

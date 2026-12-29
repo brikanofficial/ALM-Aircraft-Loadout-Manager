@@ -163,6 +163,7 @@ aircraftinformation.info	https://www.aircraftinformation.info/JB_AIF/usaf_fighte
 aircraftinformation.info	https://www.aircraftinformation.info/JB_AIF/usaf_fighters/f5_33.html	research/_work/new203/c.json; research/charts/G2_european_other.json; research/charts/clearance_G2_european_other.json
 aircraftinformation.info	https://www.aircraftinformation.info/JB_AIF/usaf_fighters/f…	research/weapons/family_ref/out/round3/SUMMARY.md
 aircraftinformation.info	https://www.aircraftinformation.info/JB_AIF/usaf_…	research/weapons/family_ref/out/round3/SUMMARY.md; research/weapons/family_ref/out/round4/SUMMARY.md
+aircraftinformation.info	https://www.aircraftinformation.info/JB_AIF/usattack/av8_3.html	research/rack_research.json
 aircraftinformation.info	https://www.aircraftinformation.info/JB…	research/weapons/family_ref/out/round3/SUMMARY.md; research/weapons/family_ref/out/round4/SUMMARY.md
 aire.org	https://www.aire.org/mirage-3-3a	research/charts/clearance_G2_european_other.json
 aire.org	https://www.aire.org/mirage-3-3a/	research/RACK_RESEARCH.md; research/rack_research.json
@@ -422,6 +423,7 @@ aviadejavu.ru	https://aviadejavu.ru/Site/Arts/Art10200.htm	research/buoys/_work/
 aviadejavu.ru	https://aviadejavu.ru/Site/Arts/Art57371.htm	research/weapons/family_ref/data/fuel_tanks.json; research/weapons/family_ref/out/evidence.tsv
 aviadejavu.ru	https://aviadejavu.ru/Site/Arts/Art59789.htm	research/weapons/family_ref/out/applied/v3_state/08.json; research/weapons/family_ref/out/evidence.tsv; research/weapons/family_ref/out/v3/08.base35.json
 aviadejavu.ru	https://aviadejavu.ru/Site/Crafts/Craft19950.htm	research/charts/G3_eastern.json; research/charts/clearance_todo.json
+aviadejavu.ru	https://aviadejavu.ru/Site/Crafts/Craft20187.htm	research/rack_research.json
 aviadejavu.ru	https://aviadejavu.ru/Site/Crafts/Craft20411.htm	research/charts/G4_alm3712.json
 aviadejavu.ru	https://aviadejavu.ru/Site/Crafts/Craft20461.htm	research/buoys/agents/buoys_specs_older.json; research/buoys/buoy_research.json; research/buoys/buoy_research_draft.json
 aviamuseum.com.ua	https://aviamuseum.com.ua/ru/exposition/exposition/kb-mig/184-mig-17	research/weapons/family_ref/data/fuel_tanks.json; research/weapons/family_ref/out/evidence.tsv
@@ -818,6 +820,7 @@ cobhamultra.com	https://www.cobhamultra.com/history/ultras-history	research/buoy
 cobhamultra.com	https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pdf	additions/ammunition/alm_ssq-101b.ini; additions/ammunition/alm_ssq-101c.ini; additions/ammunition/alm_ssq-955a.ini; additions/ammunition/alm_ssq-955b.ini (+28 more)
 cobhamultra.com	https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-ref-card-issue-2021.pd…	research/weapons/family_ref/out/round4/SUMMARY.md
 cobhamultra.com	https://www.cobhamultra.com/media/2566/ul6_9659-sonobuoy-re…	research/weapons/family_ref/out/round4/SUMMARY.md
+cocardes.com	https://www.cocardes.com/2026/12/monter-un-mirage-2000-5f-ukrainien-en.html	research/rack_research.json
 codeonemagazine.com	https://www.codeonemagazine.com/c130_article.html?item_id=186	research/_work/new203/c.json
 collections.rafmuseum.org.uk	https://collections.rafmuseum.org.uk/collection/object/object-47537	research/_work/new203/c.json; research/charts/G2_european_other.json; research/charts/clearance_G2_european_other.json
 combatace.com	https://combatace.com/forums/topic/78465-mbd-soviet-bomb-racks	research/RACK_RESEARCH.md; research/rack_research.json; research/rack_research.task360.json
@@ -1075,6 +1078,7 @@ eduard.com	https://www.eduard.com/out/media/1199_TXT_EN.pdf	research/weapons/fam
 eduard.com	https://www.eduard.com/out/media/672195.pdf	research/weapons/family_ref/out/applied/final/research_edits_08.json; research/weapons/family_ref/out/applied/v3_state/08.json; research/weapons/family_ref/research/results/chunk_10.tsv
 eeas.europa.eu	http://eeas.europa.eu/archives/csdp/missions-and-operations/eunavfor-med/pdf/esp__ab212.pdf	research/_work/new203/b.json; research/charts/G2_european_other.json
 eeas.europa.eu	http://eeas.europa.eu/archives/csdp/missions-and-operations/eunavfor-med/pdf/esp__ab212.pdf,high	research/limits.csv
+eeas.europa.eu	http://eeas.europa.eu/archives/csdp/missions-and-operations/eunavfor-med/pdf/esp__ab212.pdf,medium	research/limits.csv
 eelightningsig.uk	https://www.eelightningsig.uk/f2a-pilots-notes	research/_work/new203/a.json; research/charts/G2_european_other.json
 ejercitodelaireydelespacio.defensa.gob.es	https://ejercitodelaireydelespacio.defensa.gob.es/EA/ejercitodelaire/es/Aeronaves/Aeronave/33db3cef-6ccf-11ee-99f6-005056bf91c5	research/charts/clearance_G1_us_built.json
 ejercitodelaireydelespacio.defensa.gob.es	https://ejercitodelaireydelespacio.defensa.gob.es/EA/oceansky/participantes/ala11.html	research/weapons/family_ref/data/fuel_tanks.json; research/weapons/family_ref/out/evidence.tsv
@@ -1457,6 +1461,7 @@ es.wikipedia.org	https://es.wikipedia.org/wiki/Eurofighter_Typhoon	research/char
 es.wikipedia.org	https://es.wikipedia.org/wiki/FMA_IA-58_Pucar%C3%A1	research/charts/G2_european_other.json
 es.wikipedia.org	https://es.wikipedia.org/wiki/Fuerza_A%C3%A9rea_Peruana	research/charts/clearance_G2_european_other.json
 es.wikipedia.org	https://es.wikipedia.org/wiki/RAFAEL_Derby	research/weapons/family_ref/out/applied/01/research_edits_01.json; research/weapons/family_ref/out/applied/v3_state/01.json; research/weapons/family_ref/out/round4/01.base26.json; research/weapons/family_ref/out/round4/master.base231.json (+6 more)
+escadrilles.org	https://www.escadrilles.org/gros-plan/mirage-3e	research/rack_research.json
 escadrilles.org	https://www.escadrilles.org/histoire-et-histoires/b2-a-orange	research/weapons/family_ref/docs/round4/r4_results_as_returned/r4_07.tsv; research/weapons/family_ref/out/applied/v3_state/01.json; research/weapons/family_ref/out/round4/01.base26.json; research/weapons/family_ref/research/round4/corrections.tsv (+1 more)
 escadrilles.org	https://www.escadrilles.org/histoire-et-histoires/le-mirage-5f-en-service	research/RACK_RESEARCH.md; research/rack_research.json
 escadrilles.org	https://www.escadrilles.org/histoire-et-histoires/mirage-3e	research/charts/G2_european_other.json; research/charts/clearance_todo.json
@@ -1539,7 +1544,7 @@ federalregister.gov	https://www.federalregister.gov/documents/2019/12/20/2019-27
 federalregister.gov	https://www.federalregister.gov/documents/full_text/html/2019/09/25/2019-20838.html	research/buoys/_work/sheet_rows_live.json; research/buoys/_work/tabs_1212.json; research/buoys/_work/tabs_1212_before_62b.json; research/buoys/agents/buoys_airframes_d.json (+3 more)
 ffaa.net	http://www.ffaa.net/aircraft/crusader/crusader_fr.htm	research/weapons/family_ref/docs/round3/r3_results_as_returned/r3_01.tsv; research/weapons/family_ref/out/applied/v3_state/01.json; research/weapons/family_ref/out/round3/01.base25.json; research/weapons/family_ref/out/round3/SUMMARY.md (+5 more)
 ffaa.net	http://www.ffaa.net/aircraft/crusader/c…	research/weapons/family_ref/out/round3/SUMMARY.md; research/weapons/family_ref/out/round4/SUMMARY.md
-ffaa.net	http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm	research/charts/clearance_G2_european_other.json
+ffaa.net	http://www.ffaa.net/aircraft/super-etendard/caracteristiques.htm	research/charts/clearance_G2_european_other.json; research/rack_research.json
 ffaa.net	http://www.ffaa.net/helicopters/super-frelon/caracteristiques.htm	research/charts/G2_european_other.json
 ffaa.net	http://www.ffaa.net/weapons/mica/mica_fr.htm	research/weapons/family_ref/out/evidence.tsv
 ffi.no	https://www.ffi.no/aktuelt/nyheter/den-norske-pingvinen-kan-fly	research/weapons/family_ref/docs/round3/r3_results_as_returned/r3_02.tsv; research/weapons/family_ref/research/round3/results/r3_02.tsv
@@ -1550,6 +1555,7 @@ fht.nu	https://www.fht.nu/fv_bilder_lednsys_ovriga_rb24.html	research/weapons/fa
 fiddlersgreen.net	http://www.fiddlersgreen.net/models/Aircraft/Northrop-F-5.html	research/charts/clearance_G1_us_built.json
 files.simpler.grants.gov	https://files.simpler.grants.gov/opportunities/1974a485-622c-43c6-91bb-3413ac4a49e1/attachments/a0f1d54e-67b0-42dc-a5f1-a0ad6814e4a7/Sonobuoy_101B_SOO_Final.pdf	research/buoys/variants/out_V1_us.json
 film.iwmcollections.org.uk	https://film.iwmcollections.org.uk/record/9477	research/weapons/family_ref/out/applied/v3_state/08.json; research/weapons/family_ref/out/v3/08.base35.json
+fio.es	https://fio.es/2019/03/27/ha-220-super-saeta,medium	research/limits.csv
 flickr.com	https://www.flickr.com/photos/samcom/49266718512	alm2/data/added_options.json
 flight.com.gr	https://flight.com.gr/helldiver-b	research/weapons/family_ref/out/applied/v3_state/04.json; research/weapons/family_ref/out/evidence.tsv; research/weapons/family_ref/out/v3/04.base11.json
 flightglobal.com	https://flightglobal.com/defence/litening-v-service-introduction-to-boost-raf-typhoons/145489.article	research/weapons/family_ref/out/applied/v3_state/08.json; research/weapons/family_ref/out/round2/08.json; research/weapons/family_ref/out/v3/08.base35.json; research/weapons/family_ref/research/round2/results/r2_02.tsv
@@ -1869,6 +1875,7 @@ history.navy.mil	https://www.history.navy.mil/content/dam/nhhc/research/historie
 history.navy.mil	https://www.history.navy.mil/content/dam/nhhc/research/histories/naval-aviation/Naval%20Aviation%20News/1990/1997/september-october/intruder.pdf	research/weapons/family_ref/out/evidence.tsv
 history.navy.mil	https://www.history.navy.mil/content/dam/nhhc/research/histories/naval-aviation/Naval%20Aviation%20News/1990/pdf/nd92.pdf	research/weapons/family_ref/data/fuel_tanks.json; research/weapons/family_ref/out/evidence.tsv
 history.navy.mil	https://www.history.navy.mil/content/dam/nhhc/research/histories/naval-aviation/Naval%20Aviation%20News/2000/2004/november-december/vmat.pdf	research/weapons/family_ref/data/fuel_tanks.json; research/weapons/family_ref/out/evidence.tsv
+history.navy.mil	https://www.history.navy.mil/content/dam/nhhc/research/histories/naval-aviation/naval-aircraft/current-aircraft-inventory/pdf/av-8b.pdf	research/rack_research.json
 history.navy.mil	https://www.history.navy.mil/content/dam/nhhc/res…	research/weapons/family_ref/out/round4/SUMMARY.md
 history.navy.mil	https://www.history.navy.mil/content/da…	research/weapons/family_ref/out/round4/SUMMARY.md
 history.navy.mil	https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/a/a-4-skyhawk.html	research/_work/v1.tsv
@@ -1941,6 +1948,7 @@ indiannavy.gov.in	https://indiannavy.gov.in/node/37563	research/buoys/agents/buo
 indiannavy.gov.in	https://indiannavy.gov.in/sites/default/files/Transition%20to%20Eminence%20(1976%20-%201990)%20-%204th%20Edition.pdf	research/buoys/agents/buoys_east.json; research/buoys/buoy_research.json; research/buoys/buoy_research_draft.json; research/buoys/master/out_M4.json
 info.publicintelligence.net	https://info.publicintelligence.net/F18-ABCD-000.pdf	research/RACK_RESEARCH.md; research/rack_research.json
 info.publicintelligence.net	https://info.publicintelligence.net/F18-EF-200.pdf	research/RACK_RESEARCH.md; research/charts/G1_us_built.json; research/charts/clearance_todo.json; research/rack_research.json
+info.publicintelligence.net	https://info.publicintelligence.net/USAF-F16.pdf	research/rack_research.json
 info.publicintelligence.net	https://info.publicintelligence.net/USNavy-SH60.pdf	research/weapons/family_ref/data/fuel_tanks.json; research/weapons/family_ref/out/evidence.tsv
 infobae.com	https://www.infobae.com/peru/2025/08/05/mirage-2000-de-peru-vs-los-iai-kfir-de-colombia-dos-aviones-de-combate-comprados-hace-40-anos-cual-tiene-mas-poder	research/charts/clearance_G2_european_other.json
 infodefensa.com	https://www.infodefensa.com/texto-diario/mostrar/2964513/armada-chile-realiza-exploracion-aeromaritima-p-3ach-orion-rapa-nui	research/buoys/_work/verified_leads.json; research/buoys/buoy_research.json
@@ -1951,6 +1959,7 @@ infodefensa.com	https://www.infodefensa.com/texto-diario/mostrar/3146159/saes-su
 infodefensa.com	https://www.infodefensa.com/texto-diario/mostrar/3329785/helicoptero-sh-60b-armada-lanza-misiles-hellfire-cont	research/weapons/family_ref/out/applied/v3_state/02.json; research/weapons/family_ref/out/evidence.tsv
 infodefensa.com	https://www.infodefensa.com/texto-diario/mostrar/4129319/helicopteros-fuerzas-armadas-peru	research/_work/new203/b.json; research/charts/G2_european_other.json
 infodefensa.com	https://www.infodefensa.com/texto-diario/mostrar/4715398/f-16-block-50-18-anos-resguardando-cielos-chile	research/charts/clearance_G1_us_built.json
+infodefensa.com	https://www.infodefensa.com/texto-diario/mostrar/6129575/comandante-guerrero-fach-toma-mando-f-16c-d-block-50-grupo-aviacion-n-3	research/rack_research.json
 ingenium.ca	https://ingenium.ca/aviation/en/collection-highlight/mcdonnell-douglas-cf-188b-cf-18b/	research/weapons/family_ref/data/fuel_tanks.json; research/weapons/family_ref/out/evidence.tsv
 inss.org.il	https://www.inss.org.il/he/wp-content/uploads/sites/2/systemfiles/UAE.pdf	research/weapons/family_ref/out/evidence.tsv
 inss.org.il	https://www.inss.org.il/wp-content/uploads/sites/2/systemfiles/Saudia20160103.pdf	research/_work/new203/c.json; research/charts/G2_european_other.json
@@ -2121,6 +2130,7 @@ man.fas.org	https://man.fas.org/dod-101/sys/ac/p-3.htm,high	research/limits.befo
 man.fas.org	https://man.fas.org/dod-101/sys/ac/p-3.htm,low	research/limits.before_mig28.csv; research/limits.csv
 man.fas.org	https://man.fas.org/dod-101/sys/ac/row/etendard.htm	research/charts/G2_european_other.json
 man.fas.org	https://man.fas.org/dod-101/sys/ac/row/j-8.htm	research/weapons/family_ref/data/fuel_tanks.json; research/weapons/family_ref/out/evidence.tsv
+man.fas.org	https://man.fas.org/dod-101/sys/ac/row/mi-2.htm,medium	research/limits.csv
 man.fas.org	https://man.fas.org/dod-101/sys/ac/row/mirage-2000.htm	research/charts/G2_european_other.json; research/charts/clearance_todo.json; research/weapons/family_ref/out/evidence.tsv
 man.fas.org	https://man.fas.org/dod-101/sys/ac/row/mirage-5.htm	research/charts/G2_european_other.json
 man.fas.org	https://man.fas.org/dod-101/sys/ac/row/mirage-f1.htm	research/weapons/family_ref/data/fuel_tanks.json; research/weapons/family_ref/out/evidence.tsv
@@ -2137,6 +2147,7 @@ man.fas.org	https://man.fas.org/dod-101/sys/ship/weaps/docs/ntsp-Sonobuoy.pdf	ad
 man.fas.org	https://man.fas.org/dod-101/sys/ship/weaps/mk-50.htm	research/weapons/family_ref/out/applied/v3_state/05.json; research/weapons/family_ref/out/evidence.tsv; research/weapons/family_ref/out/v3-send/05.base218.json; research/weapons/family_ref/out/v3/05.base18.json
 man.fas.org	https://man.fas.org/dod-101/sys/ship/weaps/sonobuoys.htm	research/buoys/_work/verified_leads.json; research/buoys/agents/buoys_specs_older.json; research/buoys/buoy_research.json; research/buoys/buoy_research_draft.json (+7 more)
 man.fas.org	https://man.fas.org/dod-101/sys/smart/aas-38.htm	research/charts/clearance_G1_us_built.json
+man.fas.org	https://man.fas.org/dod-101/sys/smart/agm-154.htm	research/charts/clearance_G1_us_built.json
 man.fas.org	https://man.fas.org/dod-101/sys/smart/docs/ntsp-Agm-65e-laser-mav.pdf	research/weapons/family_ref/out/applied/v3_state/02.json; research/weapons/family_ref/out/evidence.tsv; research/weapons/family_ref/out/v3/02.base49.json
 man.fas.org	https://man.fas.org/dod-101/sys/smart/docs/ntsp-Agm-88-harm.pdf	research/weapons/family_ref/out/applied/v3_state/02.json; research/weapons/family_ref/out/evidence.tsv; research/weapons/family_ref/out/v3/02.base49.json
 man.fas.org	https://man.fas.org/dod-101/sys/smart/docs/ntsp-Agm65-ir-mav.pdf	research/weapons/family_ref/docs/round3/r3_results_as_returned/r3_01.tsv; research/weapons/family_ref/out/applied/v3_state/02.json; research/weapons/family_ref/out/round3/02.base25.json; research/weapons/family_ref/out/round3/master.base228.json (+3 more)
@@ -2160,6 +2171,8 @@ marines.mil	https://www.marines.mil/News/News-Display/Article/2782603/the-wake-i
 maritime.org	https://maritime.org/doc/cat-0390.htm	research/buoys/audit/audit_rows.json; research/buoys/audit/out_A2.json
 maritime.org	https://maritime.org/doc/jolie/part2.php	research/weapons/family_ref/out/applied/final/research_edits_05.json; research/weapons/family_ref/out/applied/final/research_edits_master.json; research/weapons/family_ref/out/applied/v3_state/05.json; research/weapons/family_ref/out/v3-send/05.base218.json (+2 more)
 maritime.org	https://maritime.org/sound/sonobuoyman/index.php	research/buoys/master/master_rows_1212.json; research/buoys/master/master_rows_1212_before_62b.json; research/buoys/master/master_rows_1212b.json; research/buoys/master/out_M1.json
+marsethistoria.nl	https://marsethistoria.nl/onewebmedia/Publicaties/DE%20BEWAPENING%20VAN%20DE%20VLIEGTUIGEN%20VAN%20DE%20KONINKLIJKE%20LUCHTMACHT%20mei%202025.pdf	research/rack_research.json
+marvineng.com	https://marvineng.com/product/ter-9a-triple-ejector-rack	research/rack_research.json
 marvineng.com	https://marvineng.com/product/ter-9a-triple-ejector-rack/	research/photos/ter-9a/CREDITS.md
 marvineng.com	https://marvineng.com/product_category/ejector-racks/	research/photos/ter-9a/CREDITS.md
 marvineng.com	https://marvineng.com/wp-content/uploads/sites/5/2018/01/TER-9A.pdf	research/photos/ter-9a/CREDITS.md
@@ -2203,6 +2216,8 @@ middleeasttransparent.com	https://middleeasttransparent.com/egypt-receives-first
 mig-21.de	https://www.mig-21.de/english/technicaldataarmament.htm	research/charts/G3_eastern.json; research/charts/clearance_todo.json
 migflug.com	https://migflug.com/aircraft/eurofighter-typhoon/	research/charts/G2_european_other.json
 migflug.com	https://migflug.com/aircraft/f-104-starfighter/	research/charts/G1_us_built.json; research/charts/clearance_todo.json
+migflug.com	https://migflug.com/aircraft/f-105-thunderchief	research/rack_research.json
+migflug.com	https://migflug.com/aircraft/hispano-ha-200,low	research/limits.csv
 migflug.com	https://migflug.com/aircraft/il-28-beagle	research/charts/G3_eastern.json
 migflug.com	https://migflug.com/aircraft/ka-27-helix/	research/buoys/agents/buoys_east.json; research/buoys/buoy_research.json; research/buoys/buoy_research_draft.json
 migflug.com	https://migflug.com/aircraft/super-etendard/	research/charts/G2_european_other.json
@@ -2557,6 +2572,7 @@ polot.net	https://polot.net/en/wsk-mielec-lim-5-m-lim-6-bis-construction-2007-69
 polot.net	https://polot.net/pl/dzialko-lotnicze-gsz-23-2020r	research/weapons/family_ref/out/applied/v3_state/08.json; research/weapons/family_ref/out/evidence.tsv; research/weapons/family_ref/out/v3/08.base35.json
 popsci.com	https://www.popsci.com/missiles-zhuhai-china-displays-new-strike-arsenal	research/weapons/family_ref/docs/round4/r4_results_as_returned/r4_01.tsv; research/weapons/family_ref/out/applied/v3_state/02.json; research/weapons/family_ref/out/round4/02.base27.json; research/weapons/family_ref/out/round4/master.base231.json (+2 more)
 pprune.org	https://www.pprune.org/9258754-post3.html	research/_work/new203/a.json; research/charts/G2_european_other.json
+pprune.org	https://www.pprune.org/archive/index.php/t-506624.html	research/rack_research.json
 prc68.com	http://www.prc68.com/I/Bathythermographs.html	research/buoys/audit/audit_rows.json; research/buoys/audit/audit_variants.json; research/buoys/audit/out_A2.json
 prc68.com	http://www.prc68.com/I/SSQ-57A_Sonobuoy.html	research/weapons/family_ref/out/applied/07/research_edits_07.json; research/weapons/family_ref/out/applied/v3_state/07.json; research/weapons/family_ref/research/results/chunk_07.tsv
 prc68.com	https://prc68.com/I/SSQ-57A_Sonobuoy.html	research/buoys/master/master_rows_1212.json; research/buoys/master/master_rows_1212_before_62b.json; research/buoys/master/master_rows_1212b.json; research/buoys/master/out_M2.json
@@ -2983,6 +2999,7 @@ topwar.ru	https://topwar.ru/243214-aviacionnye-rakety-h-38m-v-specoperacii-unifi
 toutiao.com	https://www.toutiao.com/article/6923725518110130700	research/weapons/family_ref/out/applied/v3_state/03.json; research/weapons/family_ref/out/evidence.tsv
 toutiao.com	https://www.toutiao.com/article/7430066206473847323/	research/weapons/family_ref/docs/round3/r3_results_as_returned/r3_05.tsv; research/weapons/family_ref/research/round3/results/r3_05.tsv
 tpub.com	https://www.tpub.com/aviord321/101.htm	research/weapons/family_ref/out/applied/final/research_edits_08.json; research/weapons/family_ref/out/applied/v3_state/08.json; research/weapons/family_ref/out/round3/08.base21.json; research/weapons/family_ref/out/round3/master.base228.json (+5 more)
+trace.tennessee.edu	https://trace.tennessee.edu/entities/publication/2223f98f-b21a-4e82-b998-17f57b89d7c6	research/charts/G1_us_built.json
 traditions-air.fr	http://www.traditions-air.fr/texte/documents_pdf/20100000_retrospective_cdaoa.pdf	research/weapons/family_ref/out/evidence.tsv
 traditions-air.fr	https://www.traditions-air.fr/texte/documents_pdf/CP_MirageIIIE.pdf	research/charts/clearance_G2_european_other.json
 traditions-air.fr	https://www.traditions-air.fr/texte/documents_pdf/ect_2-2_Cote_dor.pdf	research/weapons/family_ref/docs/round4/r4_results_as_returned/r4_07.tsv; research/weapons/family_ref/out/applied/v3_state/01.json; research/weapons/family_ref/out/round4/01.base26.json; research/weapons/family_ref/research/round4/corrections.tsv (+1 more)
