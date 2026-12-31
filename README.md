@@ -57,6 +57,7 @@ package `alm2/` from the installed game and the installed aircraft mods. `FORMAT
 | `research/` | the research behind weapons, racks, dates and operators, with its source lists; the newest weapon reference workbooks are in `research/weapons/reference/2026-12-28/` | 2.0.8 |
 | `alm2/` | the sheet generator (`python -m alm2 ...`) and its own data tables (`alm2/data`) | 2.0.7 |
 | `tools/`, `tests/` | build, release and maintenance scripts; the generator's tests | 2.0.7 |
+| `tools/dll/` | the tools used to read DLLs, for example to see what a new game build changes; [its README](tools/dll/README.md) says what each one does and how to run it | December 31, 2026 |
 | `payload/`, `additions/`, `overlays/` | the parts of the mod the generator and the release tool put together; `mod/` holds the current ones | 2.0.7 |
 | `models/` | how ALM's own 3D models were made: scripts, notes and Blender sources | 2.0.7 |
 
